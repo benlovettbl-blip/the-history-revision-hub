@@ -1,5 +1,6 @@
 {
   "unit_id": "gcse_cold_war",
+  "plain_english_verified": true,
   "lessons": {
     "lesson_1": [
       {
@@ -38,19 +39,19 @@
         ],
         "stems": [
           {
-            "badge": "IDEOLOGICAL DIVIDE",
-            "stem": "Ideologically, Western ____________ clashed fundamentally with Soviet ____________ over multi-party democracy and..."
+            "badge": "CLASHING SYSTEMS",
+            "stem": "Across Europe, Western democratic ____________ clashed deeply with Soviet ____________ over multi-party elections and state control."
           },
           {
             "badge": "HISTORICAL DISTRUST",
-            "stem": "Mutual suspicion stretching back to ____________ and the August 1939 ____________ meant only common Axis enemies..."
+            "stem": "Mutual suspicion stretching back to ____________ and the August 1939 ____________ meant only common Axis enemies held them together."
           },
           {
             "badge": "WARTIME FRICTION",
-            "stem": "Even while shipping American ____________ supplies, Western delays over opening a ____________ convinced Stalin that..."
+            "stem": "Even while shipping American ____________ supplies, Western delays over opening a ____________ convinced Stalin his allies wanted Russia weakened."
           }
         ],
-        "watch_out": "Do not confuse the August 1939 Nazi-Soviet Pact with the 1941 Grand Alliance—Hitler broke that pact by invading the USSR, pushing Stalin alongside Britain and America.",
+        "watch_out": "Do not confuse the 1939 Nazi-Soviet Pact with the 1941 Grand Alliance—Hitler broke that pact by invading, pushing Stalin alongside Britain and America.",
         "prose_hash": "bc768242eb",
         "prose_fp": "dee5ec82",
         "question_hash": "b059b6e1dc"
@@ -88,18 +89,18 @@
         "stems": [
           {
             "badge": "WESTERN CONCESSION",
-            "stem": "At Tehran, Roosevelt won Stalin’s cooperation by promising ____________ by May 1944 while overruling Churchill’s..."
+            "stem": "At Tehran, Roosevelt won Stalin’s cooperation by promising a ____________ by May 1944 while overruling Churchill’s Balkan plan."
           },
           {
             "badge": "SOVIET PLEDGES",
-            "stem": "In exchange for Western military relief, Stalin agreed to join ____________ and declare war on ____________ once..."
+            "stem": "In exchange for Western military relief, Stalin agreed to join the ____________ and declare war on ____________ after Germany fell."
           },
           {
             "badge": "EASTERN FRONTIERS",
-            "stem": "Territorially, the Big Three redrew Poland by letting the USSR retain ____________ while compensating Warsaw with..."
+            "stem": "Territorially, the Big Three redrew Poland by letting the USSR retain ____________ while compensating Warsaw with ____________."
           }
         ],
-        "watch_out": "Churchill was isolated at Tehran rather than leading a united Western bloc—Roosevelt prioritised winning Stalin’s trust and rejected Churchill’s Balkan strategy.",
+        "watch_out": "Churchill was isolated at Tehran rather than leading a united Western bloc—Roosevelt put winning Stalin’s trust first and rejected Churchill’s Balkan plan.",
         "prose_hash": "3672039b04",
         "prose_fp": "7ca7652d",
         "question_hash": "32f6b45319"
@@ -137,15 +138,15 @@
         "stems": [
           {
             "badge": "GERMAN SETTLEMENT",
-            "stem": "Broad consensus emerged at Yalta to divide both ____________ and ____________ into four zones alongside $20 billion in..."
+            "stem": "Broad consensus emerged at Yalta to divide both ____________ and ____________ into four zones alongside $20 billion in reparations."
           },
           {
             "badge": "DEMOCRATIC PROMISE",
-            "stem": "Officially, Stalin signed the ____________ pledging ____________ across Eastern Europe and promised war against Japan within..."
+            "stem": "Officially, Stalin signed the ____________ pledging ____________ across Eastern Europe and promised war against Japan within three months."
           },
           {
             "badge": "POLISH TENSION",
-            "stem": "Underlying friction surfaced over Poland because Moscow championed the pro-Soviet ____________ whereas Britain backed the..."
+            "stem": "Underlying friction surfaced over Poland because Moscow championed the pro-Soviet ____________ whereas Britain backed the exiled ____________."
           }
         ],
         "watch_out": "Berlin did not sit on the border between East and West zones—Yalta placed four-power Berlin deep inside the Soviet occupation zone.",
@@ -176,7 +177,7 @@
         "context": [
           {
             "hint": "Lessons of 1919",
-            "bullet": "Western leaders remembered harsh Versailles reparations → feared an impoverished, starving Germany turning Communist"
+            "bullet": "Western leaders remembered harsh Versailles reparations → feared a broke, starving Germany turning Communist"
           },
           {
             "hint": "Soviet war ruin",
@@ -190,15 +191,15 @@
         "stems": [
           {
             "badge": "LEADERSHIP CHANGE",
-            "stem": "With Nazi Germany defeated, wartime rapport evaporated as ____________ succeeded Roosevelt and ____________ replaced Churchill..."
+            "stem": "With Nazi Germany defeated, wartime rapport evaporated as ____________ succeeded Roosevelt and ____________ replaced Churchill midway through Potsdam."
           },
           {
             "badge": "POLISH CONFRONTATION",
-            "stem": "Angered by broken Yalta pledges, Truman challenged Stalin for arresting ____________ and imposing a Communist..."
+            "stem": "Angered by broken Yalta pledges, Truman challenged Stalin for arresting ____________ and imposing a Communist government in Warsaw."
           },
           {
             "badge": "REPARATIONS DISPUTE",
-            "stem": "Over Germany’s recovery, Truman resisted crippling ____________ from western zones lest poverty push Germans toward..."
+            "stem": "Over Germany’s recovery, Truman resisted crippling ____________ from western zones lest poverty push Germans toward ____________."
           }
         ],
         "watch_out": "Roosevelt never attended Potsdam—he died in April 1945, meaning anti-communist Harry S. Truman led US negotiations alongside Attlee and Stalin.",
@@ -239,15 +240,15 @@
         "stems": [
           {
             "badge": "SHIFTED LEVERAGE",
-            "stem": "Following the successful ____________ test on 16 July 1945, Truman stiffened his diplomacy because America no longer needed..."
+            "stem": "After testing the world’s first ____________ on 16 July 1945, Truman stiffened his diplomacy without needing Red Army help."
           },
           {
             "badge": "ATOMIC INTIMIDATION",
-            "stem": "Destroying ____________ and ____________ in August 1945 convinced Stalin that Washington used nuclear weapons to..."
+            "stem": "Dropping atomic bombs on ____________ and ____________ in August 1945 convinced Stalin that Washington was using nuclear intimidation."
           },
           {
             "badge": "SOVIET BACKLASH",
-            "stem": "Instead of making Moscow compliant, America’s monopoly pushed Stalin to tighten ____________ and order ____________ to..."
+            "stem": "Instead of making Moscow compliant, America’s monopoly pushed Stalin to tighten ____________ and order ____________ to build a Soviet bomb."
           }
         ],
         "watch_out": "Stalin was not caught off guard when Truman mentioned a powerful new weapon at Potsdam—Soviet spies inside the Manhattan Project had already informed him.",
@@ -270,7 +271,7 @@
           },
           {
             "hint": "Soviet Washington cable",
-            "bullet": "Novikov’s September telegram claimed post-Roosevelt America used overseas bases and atomic might for world supremacy"
+            "bullet": "Novikov’s September telegram claimed post-Roosevelt America used overseas bases and atomic might for world dominance"
           }
         ],
         "context": [
@@ -290,15 +291,15 @@
         "stems": [
           {
             "badge": "WASHINGTON’S VIEW",
-            "stem": "Reporting from Moscow in February 1946, ____________ warned that insecure Soviet leaders would expand unless met with firm..."
+            "stem": "Reporting from Moscow in February 1946, ____________ warned that insecure Soviet leaders would expand unless met with firm ____________."
           },
           {
             "badge": "MOSCOW’S MIRROR",
-            "stem": "Seven months later, Soviet Ambassador ____________ claimed that post-Roosevelt America was pursuing ____________ through bases and..."
+            "stem": "Seven months later, Soviet Ambassador ____________ claimed that post-Roosevelt America was pursuing world dominance through overseas bases and ____________."
           },
           {
             "badge": "MUTUAL MISTRUST",
-            "stem": "Taken together, both secret cables hardened ____________ by convincing each superpower that its rival sought..."
+            "stem": "Taken together, both secret cables hardened ____________ by convincing each superpower that compromise was impossible."
           }
         ],
         "watch_out": "Keep the two authors straight—George Kennan was the American diplomat in Moscow urging containment, while Nikolai Novikov was the Soviet ambassador in Washington.",
@@ -346,7 +347,7 @@
             "stem": "By 1947, Moscow had turned neighbours including ____________ and ____________ into loyal one-party satellite states."
           }
         ],
-        "watch_out": "Do not confuse the Iron Curtain with the Berlin Wall—the Iron Curtain was Churchill’s 1946 metaphor for Europe’s political divide, built fifteen years before the Wall.",
+        "watch_out": "Do not confuse the Iron Curtain with the Berlin Wall—the Iron Curtain was Churchill’s 1946 metaphor, fifteen years before the Wall.",
         "prose_hash": "85759345e8",
         "prose_fp": "5dca6074",
         "question_hash": "2271ffdcc0"
@@ -384,15 +385,15 @@
         "stems": [
           {
             "badge": "BRITISH WITHDRAWAL",
-            "stem": "Prompted by exhausted Britain’s announcement in February 1947, Truman feared ____________ and neighbouring ____________ would fall..."
+            "stem": "Prompted by exhausted Britain’s announcement in February 1947, Truman feared ____________ and neighbouring ____________ would fall to communism."
           },
           {
             "badge": "CONGRESSIONAL PACKAGE",
-            "stem": "Addressing Congress on 12 March 1947, Truman secured ____________ in aid to help free peoples resist..."
+            "stem": "Addressing Congress on 12 March 1947, Truman secured ____________ in aid to help free peoples resist outside pressure."
           },
           {
             "badge": "POLICY TURNING POINT",
-            "stem": "Crucially, the Truman Doctrine abandoned peacetime ____________ and committed America to ____________ the spread of..."
+            "stem": "Crucially, the Truman Doctrine abandoned peacetime ____________ and committed America to ____________ the spread of communism."
           }
         ],
         "watch_out": "Containment aimed to stop communism spreading into new nations—it did not pledge US military force to overturn existing regimes inside Stalin’s Eastern Bloc.",
@@ -433,18 +434,18 @@
         "stems": [
           {
             "badge": "OPEN-BOOK RULES",
-            "stem": "Although George Marshall offered over ____________ in recovery aid, participating nations had to reveal ____________ and trade..."
+            "stem": "Although George Marshall offered over ____________ in recovery aid, participating nations had to reveal ____________ and trade with America."
           },
           {
             "badge": "STALIN’S SUSPICION",
-            "stem": "Denouncing the programme as ____________, Stalin feared American money would lure ____________ away from Moscow’s..."
+            "stem": "Denouncing the programme as ____________, Stalin feared American money would lure ____________ away from Moscow’s control."
           },
           {
             "badge": "FORCED REFUSAL",
-            "stem": "To protect his buffer zone, Stalin barred ____________ and ____________ from joining the Paris talks, splitting Europe..."
+            "stem": "To protect his buffer zone, Stalin barred ____________ and ____________ from joining the Paris recovery talks."
           }
         ],
-        "watch_out": "Distinguish the two halves of containment—the March 1947 Truman Doctrine set the political commitment, while the June 1947 Marshall Plan supplied the economic recovery billions.",
+        "watch_out": "Distinguish the two halves of containment: the March 1947 Truman Doctrine set the political pledge, while June’s Marshall Plan supplied recovery billions.",
         "prose_hash": "f1511667fa",
         "prose_fp": "9993cac1",
         "question_hash": "59fdecdf1d"
@@ -481,16 +482,16 @@
         ],
         "stems": [
           {
-            "badge": "IDEOLOGICAL CONTROL",
-            "stem": "Politically, Stalin founded ____________ in September 1947 to direct Communist parties and expel defiant leaders like ____________ in..."
+            "badge": "MOSCOW DISCIPLINE",
+            "stem": "To tighten political control, Stalin founded ____________ in September 1947 and expelled defiant leaders like ____________ in 1948."
           },
           {
             "badge": "PLANNED INTEGRATION",
-            "stem": "Economically, Moscow created ____________ in January 1949 to specialise satellite industries around ____________ rather than..."
+            "stem": "To answer Marshall Aid, Moscow created ____________ in January 1949 to focus satellite industries around ____________."
           },
           {
             "badge": "HARDENED CAMPS",
-            "stem": "By banning commerce with ____________ and staging Western strikes against Marshall Aid, Stalin locked Europe into..."
+            "stem": "By banning commerce with ____________ and ordering Western strikes against Marshall Aid, Stalin locked Europe into two rival camps."
           }
         ],
         "watch_out": "Never confuse Cominform and Comecon—Cominform enforced political and ideological obedience from 1947, whereas Comecon coordinated Eastern Bloc state economies from 1949.",
@@ -533,18 +534,18 @@
         "stems": [
           {
             "badge": "WESTERN RECOVERY",
-            "stem": "Alarmed as Britain, America, and France merged zones into ____________ and ____________ using Marshall Aid, Stalin feared..."
+            "stem": "Alarmed as Britain, America, and France merged zones into ____________ and ____________ using Marshall Aid, Stalin feared German revival."
           },
           {
             "badge": "CURRENCY TRIGGER",
-            "stem": "Tensions snapped in June 1948 when Western powers introduced the ____________ into Trizonia and West Berlin..."
+            "stem": "Tensions snapped in June 1948 when Western powers introduced the ____________ into Trizonia and West Berlin without consent."
           },
           {
             "badge": "LAND BLOCKADE",
-            "stem": "Exploiting Berlin’s isolation 100 miles inside ____________, Stalin severed land and canal links to force..."
+            "stem": "Exploiting Berlin’s isolation 100 miles inside ____________, Stalin severed land and canal links to starve 2.1 million citizens."
           }
         ],
-        "watch_out": "Stalin did not build a wall in June 1948—the 1948–49 crisis was a road, rail, and canal blockade of West Berlin, thirteen years before the 1961 Wall.",
+        "watch_out": "Stalin did not build a wall in June 1948—that crisis was a road, rail, and canal blockade, thirteen years before the 1961 Wall.",
         "prose_hash": "c4b4599f29",
         "prose_fp": "43d4dc2b",
         "question_hash": "22c986a91a"
@@ -582,15 +583,15 @@
         "stems": [
           {
             "badge": "NON-VIOLENT LIFELINE",
-            "stem": "Refusing either to surrender West Berlin or ram tanks eastward, Truman launched ____________ along three agreed..."
+            "stem": "Refusing either to surrender West Berlin or ram tanks eastward, Truman launched the ____________ along three agreed air corridors."
           },
           {
             "badge": "DAILY TONNAGE",
-            "stem": "Landing every 90 seconds at airports including ____________ and newly built ____________, Allied pilots supplied..."
+            "stem": "Landing every 90 seconds at airports including ____________ and newly built ____________, Allied pilots delivered 13,000 tons daily."
           },
           {
-            "badge": "STALIN’S DILEMMA",
-            "stem": "Because Moscow could only halt unarmed cargo aircraft by ____________, Stalin admitted failure and lifted..."
+            "badge": "STALIN’S BIND",
+            "stem": "Because Moscow could only halt unarmed cargo aircraft by ____________, Stalin admitted failure and lifted the blockade in May 1949."
           }
         ],
         "watch_out": "Operation Vittles was the American codename and Operation Plainfare was the British codename for the same 1948–49 Berlin Airlift.",
@@ -627,15 +628,15 @@
         "stems": [
           {
             "badge": "WESTERN ALARM",
-            "stem": "Convinced by the 1948 ____________ and Stalin’s blockade that Western Europe needed protection, leaders like ____________ pushed..."
+            "stem": "Convinced by the 1948 ____________ and Stalin’s blockade that Europe needed protection, leaders like ____________ pushed for an alliance."
           },
           {
             "badge": "COLLECTIVE DEFENCE",
-            "stem": "Signed in April 1949, ____________ bound twelve nations under ____________ so attacking any single ally meant..."
+            "stem": "Signed in April 1949, ____________ bound twelve nations under ____________ so attacking one member meant attacking all."
           },
           {
             "badge": "PEACETIME PRESENCE",
-            "stem": "Strategically, NATO placed American ____________ and strategic bombers permanently on European soil to deter..."
+            "stem": "Strategically, NATO placed American ____________ and bombers permanently on European soil to deter Soviet attack."
           }
         ],
         "watch_out": "Moscow did not create the Warsaw Pact immediately in 1949—the rival Soviet military alliance formed six years later in May 1955.",
@@ -666,7 +667,7 @@
         "context": [
           {
             "hint": "Rival legitimacy claims",
-            "bullet": "Bonn refused to recognise East Germany officially → entrenched Europe’s central territorial divide for decades"
+            "bullet": "Bonn refused to recognise East Germany officially → locked in Europe’s central division for decades"
           },
           {
             "hint": "Diverging living standards",
@@ -676,15 +677,15 @@
         "stems": [
           {
             "badge": "WEST GERMANY",
-            "stem": "Eleven days after the blockade ended, Western powers united Trizonia into the ____________ governed from ____________ under..."
+            "stem": "Eleven days after the blockade ended, Western powers united Trizonia into the ____________ governed from ____________ under Konrad Adenauer."
           },
           {
             "badge": "EAST GERMANY",
-            "stem": "Five months later in October 1949, Stalin established the one-party ____________ in the east led by..."
+            "stem": "Five months later in October 1949, Stalin established the one-party ____________ in the east led by ____________."
           },
           {
             "badge": "FUTURE FLASHPOINT",
-            "stem": "Deep inside Communist territory, ____________ remained an open capitalist outpost that soon attracted millions of..."
+            "stem": "Deep inside Communist territory, ____________ remained an open capitalist outpost tempting eastern citizens to flee westward."
           }
         ],
         "watch_out": "Keep the German initials distinct—the FRG was democratic West Germany with its capital at Bonn, whereas the GDR was Communist East Germany.",
@@ -725,15 +726,15 @@
         "stems": [
           {
             "badge": "NUCLEAR ESCALATION",
-            "stem": "Once the USSR tested an atomic bomb in ____________, superpower rivalry accelerated into 1,000-times stronger ____________ by 1953..."
+            "stem": "Once the USSR tested an atomic bomb in ____________, superpower rivalry accelerated into far deadlier ____________ by 1953."
           },
           {
             "badge": "MAY 1955 TRIGGER",
-            "stem": "Conventional tensions surged when NATO admitted a rearmed ____________ in May 1955, reviving Soviet fears of..."
+            "stem": "Conventional tensions surged when NATO admitted a rearmed ____________ in May 1955, alarming Moscow."
           },
           {
             "badge": "MILITARY COUNTER-BLOC",
-            "stem": "Within days, Khrushchev bound Moscow and ____________ into the ____________ under unified Soviet military command..."
+            "stem": "Within days, Khrushchev bound Moscow and ____________ into the ____________ under unified Soviet military command."
           }
         ],
         "watch_out": "West Germany joining NATO in May 1955—not the original April 1949 founding of NATO—was the direct trigger for Khrushchev launching the Warsaw Pact.",
@@ -776,15 +777,15 @@
         "stems": [
           {
             "badge": "STALINIST REPRESSION",
-            "stem": "Years of brutal dictatorship under ____________ bred hatred as the ____________ secret police imprisoned hundreds of thousands and..."
+            "stem": "Years of brutal dictatorship under ____________ bred hatred as the ____________ secret police imprisoned 380,000 citizens."
           },
           {
             "badge": "FALLING LIVING STANDARDS",
-            "stem": "Economically, Hungarians resented ____________ rules that diverted cheap coal and machinery to Moscow while wages..."
+            "stem": "Across Hungary, Hungarians deeply resented ____________ rules that diverted cheap coal and machinery to Moscow while living standards fell."
           },
           {
             "badge": "DE-STALINISATION SPARK",
-            "stem": "Encouraged by Khrushchev’s February 1956 ____________ and Polish protests, Budapest students marched on 23 October demanding..."
+            "stem": "Encouraged by Khrushchev’s February 1956 ____________ and Polish protests, Budapest students marched on 23 October demanding free elections."
           }
         ],
         "watch_out": "Khrushchev’s February 1956 Secret Speech attacked Stalin’s personal crimes rather than one-party Communism—Hungarians misread de-Stalinisation as licence for full democracy.",
@@ -825,15 +826,15 @@
         "stems": [
           {
             "badge": "DOMESTIC LIBERALISATION",
-            "stem": "Appointed on 24 October to calm street fighting, Imre Nagy dismantled Stalinist rule by dissolving ____________ and ending..."
+            "stem": "Appointed on 24 October to calm street fighting, Imre Nagy dismantled Stalinist rule by dissolving the ____________ and freeing prisoners."
           },
           {
             "badge": "DEMOCRATIC COALITION",
-            "stem": "Going far beyond Polish reforms, Nagy brought non-communist parties into government and promised ____________ across..."
+            "stem": "Going far beyond Polish reforms, Nagy brought non-communist parties into government and promised ____________ across Hungary."
           },
           {
             "badge": "FATEFUL WITHDRAWAL",
-            "stem": "Most decisively on 1 November, Nagy announced Hungary would quit ____________ and appeal to ____________ as a neutral..."
+            "stem": "Most decisively on 1 November, Nagy announced Hungary would quit the ____________ and appeal to the ____________ as neutral."
           }
         ],
         "watch_out": "Imre Nagy was a reformist Communist initially appointed by Khrushchev—Moscow turned against him only when he ended one-party rule and quit the Warsaw Pact.",
@@ -870,15 +871,15 @@
         "stems": [
           {
             "badge": "DOMINO THREAT",
-            "stem": "Strategically, letting Hungary leave the Warsaw Pact threatened to unravel Soviet control across ____________ and..."
+            "stem": "Strategically, letting Hungary leave the Warsaw Pact threatened to unravel Soviet control across ____________ and ____________."
           },
           {
             "badge": "COMMUNIST HARDLINERS",
-            "stem": "Politically, Khrushchev faced intense pressure from Kremlin conservatives and Chinese leader ____________ to crush..."
+            "stem": "Politically, Khrushchev faced intense pressure from Kremlin conservatives and Chinese leader ____________ to crush the rebellion."
           },
           {
             "badge": "TANK OFFENSIVE",
-            "stem": "Launching ____________ at dawn on 4 November, Khrushchev sent ____________ into Budapest, killing roughly 2,500..."
+            "stem": "At dawn on 4 November, Khrushchev launched ____________, sending ____________ into Budapest and killing 2,500 Hungarians."
           }
         ],
         "watch_out": "Early domestic reforms did not trigger Operation Whirlwind—Nagy’s 1 November withdrawal from the Warsaw Pact crossed Khrushchev’s non-negotiable red line.",
@@ -919,18 +920,18 @@
         "stems": [
           {
             "badge": "NUCLEAR DETERRENCE",
-            "stem": "Despite ____________ broadcasts promising rollback, Eisenhower refused military rescue because fighting inside the Warsaw Pact risked ____________."
+            "stem": "Hungarians expected rescue after ____________ broadcasts promised rollback, yet Eisenhower refused military action to avoid nuclear war."
           },
           {
             "badge": "SUEZ DISTRACTION",
-            "stem": "Simultaneously, the Anglo-French invasion of Egypt during the ____________ split ____________ and diverted UN attention."
+            "stem": "At the same time, the Anglo-French invasion of Egypt during the ____________ split ____________ and diverted UN attention."
           },
           {
             "badge": "LIMITED RESPONSE",
             "stem": "Western action stopped at UN condemnation, ____________ in US aid, and resettling ____________ Hungarian refugees."
           }
         ],
-        "watch_out": "Do not write that the West did nothing for Hungary—it sent $20 million in aid and took 200,000 refugees, but refused military action to avoid nuclear war.",
+        "watch_out": "Do not write that the West did nothing for Hungary—it sent $20 million in aid and took 200,000 refugees, avoiding nuclear war.",
         "prose_hash": "5f98b4b55a",
         "prose_fp": "2c8af55f",
         "question_hash": "ec2a3dc4cb"
@@ -968,18 +969,18 @@
         "stems": [
           {
             "badge": "RESTORED ORTHODOXY",
-            "stem": "Crushing armed resistance, Moscow installed ____________, whose 15-point programme reimposed ____________ and kept Hungary inside..."
+            "stem": "Crushing armed resistance, Moscow installed ____________, whose 15-point programme reimposed ____________ and kept Hungary in the Warsaw Pact."
           },
           {
             "badge": "PURGE AND ARRESTS",
-            "stem": "To stamp out opposition, Kádár’s regime arrested around ____________ activists and executed roughly ____________ while..."
+            "stem": "To stamp out opposition, Kádár’s regime arrested around ____________ activists and executed roughly ____________ fighters."
           },
           {
             "badge": "NAGY’S FATE",
-            "stem": "Despite promising safe passage from the ____________, Soviet agents abducted Imre Nagy and ____________ him in June 1958..."
+            "stem": "Despite promising safe passage from the ____________, Soviet agents abducted Imre Nagy and ____________ him in June 1958."
           }
         ],
-        "watch_out": "Imre Nagy did not die during the November 1956 street battles—he was seized outside the Yugoslav Embassy and hanged after a secret trial in June 1958.",
+        "watch_out": "Imre Nagy did not die in the November 1956 street battles—Soviet agents seized him leaving the Yugoslav Embassy and hanged him in June 1958.",
         "prose_hash": "da893803de",
         "prose_fp": "9776cfc2",
         "question_hash": "cefe1266b6"
@@ -1019,18 +1020,18 @@
         "stems": [
           {
             "badge": "SHOWCASE CONTRAST",
-            "stem": "Throughout the 1950s, prosperous ____________ stood inside East Germany as a sharp contrast to ____________ repression and..."
+            "stem": "Throughout the 1950s, prosperous ____________ stood inside East Germany as a sharp contrast to ____________ repression and low wages."
           },
           {
             "badge": "ECONOMIC BRAIN DRAIN",
-            "stem": "Losing nearly ____________ citizens—including skilled ____________ and engineers—threatened to bankrupt Ulbricht’s Communist state..."
+            "stem": "East Germany lost nearly ____________ citizens—including skilled ____________ and engineers—threatening Ulbricht’s Communist state with collapse."
           },
           {
             "badge": "SIX-MONTH DEMAND",
-            "stem": "On 27 November 1958, Khrushchev demanded Allied troop withdrawal within ____________ to turn West Berlin into..."
+            "stem": "On 27 November 1958, Khrushchev demanded Allied troop withdrawal within ____________ to turn West Berlin into a free city."
           }
         ],
-        "watch_out": "Do not confuse the 1948 and 1958 Berlin crises—Stalin blockaded land routes in 1948, whereas Khrushchev issued a six-month diplomatic ultimatum in 1958 over the refugee brain drain.",
+        "watch_out": "Do not confuse the 1948 and 1958 Berlin crises—Stalin blockaded land routes in 1948, whereas Khrushchev issued a diplomatic ultimatum in 1958.",
         "prose_hash": "143d2b4090",
         "prose_fp": "820651b7",
         "question_hash": "9d7b8f7c0f"
@@ -1068,15 +1069,15 @@
         "stems": [
           {
             "badge": "PROMISING THAW",
-            "stem": "Promising progress at ____________ in September 1959, where Khrushchev dropped his ultimatum, collapsed on 1 May 1960 when..."
+            "stem": "Promising talks at the ____________ in September 1959, where Khrushchev dropped his deadline, collapsed in May 1960."
           },
           {
             "badge": "WEATHER PLANE LIE",
-            "stem": "Caught claiming a ____________ had strayed off course, Washington was humiliated when Moscow produced pilot ____________ and..."
+            "stem": "Washington lied that a ____________ had strayed off course until Moscow produced pilot ____________ and spy cameras."
           },
           {
             "badge": "SUMMIT BREAKDOWN",
-            "stem": "When Eisenhower refused to ____________ in May 1960, Khrushchev stormed out of the ____________ before Berlin talks..."
+            "stem": "When Eisenhower refused to ____________ in May 1960, Khrushchev stormed out of the ____________."
           }
         ],
         "watch_out": "Camp David in September 1959 actually improved relations temporarily—it was the May 1960 Paris Summit that collapsed following the U-2 spy-plane incident.",
@@ -1117,15 +1118,15 @@
         "stems": [
           {
             "badge": "VIENNA SHOWDOWN",
-            "stem": "Emboldened by Kennedy’s recent ____________ fiasco in Cuba, Khrushchev reissued his ____________ at Vienna in June 1961..."
+            "stem": "Emboldened by Kennedy’s recent ____________ fiasco in Cuba, Khrushchev reissued his ____________ at Vienna in June 1961."
           },
           {
             "badge": "KENNEDY’S RESOLVE",
-            "stem": "Refusing to abandon West Berlin, Kennedy mobilised ____________, expanded shelters, and raised defence spending by..."
+            "stem": "Refusing to abandon West Berlin, Kennedy called up ____________, expanded shelters, and raised defence spending by ____________."
           },
           {
             "badge": "BORDER PANIC",
-            "stem": "Fearing war or imminent border closure, over ____________ East Germans escaped into West Berlin during..."
+            "stem": "Fearing war or imminent border closure, over ____________ East Germans escaped into West Berlin in July 1961."
           }
         ],
         "watch_out": "Vienna in June 1961 produced deadlock rather than agreement—Khrushchev’s renewed ultimatum and Kennedy’s military buildup accelerated the refugee rush that triggered the Wall.",
@@ -1166,15 +1167,15 @@
         "stems": [
           {
             "badge": "AUGUST EXODUS",
-            "stem": "Desperate after ____________ refugees crossed in early August 1961, Ulbricht persuaded Khrushchev to close the frontier on..."
+            "stem": "After seeing more than ____________ refugees cross in early August 1961, Ulbricht persuaded Khrushchev to seal the border."
           },
           {
             "badge": "CONCRETE FORTIFICATION",
-            "stem": "Beginning with barbed wire, East Germany built a concrete wall backed by watchtowers and a mined ____________ where..."
+            "stem": "Beginning with barbed wire, East Germany built a concrete wall backed by watchtowers and a mined ____________ where guards shot escapers."
           },
           {
             "badge": "TANK STANDOFF",
-            "stem": "Danger peaked on 27 October 1961 at ____________, where US and Soviet tanks faced off for 18 hours before..."
+            "stem": "Danger peaked on 27 October 1961 at ____________, where US and Soviet tanks faced off for 18 hours without firing."
           }
         ],
         "watch_out": "The Berlin Wall did not run along the central frontier between East and West Germany—it encircled West Berlin deep inside Communist East Germany.",
@@ -1205,7 +1206,7 @@
         "context": [
           {
             "hint": "Shift toward Cuba",
-            "bullet": "Unable to push Western troops out of Berlin, Khrushchev gambled next by deploying missiles in Cuba"
+            "bullet": "Unable to push Western troops out of Berlin, Khrushchev gambled next by placing missiles in Cuba"
           },
           {
             "hint": "Settled European frontier",
@@ -1215,18 +1216,18 @@
         "stems": [
           {
             "badge": "LOWERED WAR RISK",
-            "stem": "Paradoxically, the Wall eased immediate war danger because Ulbricht halted the ____________ while Allied rights in ____________ survived..."
+            "stem": "Paradoxically, the Wall eased immediate war danger because Ulbricht halted the ____________ while Allied rights in ____________ survived."
           },
           {
             "badge": "MORAL DEFEAT",
-            "stem": "In global propaganda, however, shooting citizens at the wire proved Communism had to ____________ rather than..."
+            "stem": "In global propaganda, however, shooting citizens at the wire proved Communism had to ____________ its own people."
           },
           {
             "badge": "BERLIN SOLIDARITY",
-            "stem": "Visiting in June 1963, Kennedy declared ____________ to turn encircled West Berlin into an enduring symbol of..."
+            "stem": "Visiting in June 1963, Kennedy declared ____________ to turn encircled West Berlin into an enduring symbol of freedom."
           }
         ],
-        "watch_out": "Strong answers explain both sides of the Berlin Wall paradox—it inflicted human tragedy and Soviet propaganda shame, yet removed Berlin as an immediate nuclear trigger.",
+        "watch_out": "Explain both sides of the Berlin Wall paradox: it caused human tragedy and Soviet shame, yet ended Berlin as an immediate nuclear trigger.",
         "prose_hash": "f8c3f49e13",
         "prose_fp": "0966be56",
         "question_hash": "ad3ecb8e56"
@@ -1266,15 +1267,15 @@
         "stems": [
           {
             "badge": "CUBAN OVERTHROW",
-            "stem": "After toppling US-backed dictator ____________ in January 1959, Castro alarmed Washington by nationalising American ____________ and..."
+            "stem": "After toppling US-backed dictator ____________ in January 1959, Castro alarmed Washington by nationalising American ____________ and land."
           },
           {
             "badge": "ECONOMIC SANCTIONS",
-            "stem": "Following America’s refusal to recognise Castro, Eisenhower cut ____________ imports and imposed a sweeping ____________ in October 1960..."
+            "stem": "Following America’s refusal to recognise Castro, Eisenhower cut ____________ imports and imposed a sweeping ____________ in October 1960."
           },
           {
             "badge": "MOSCOW PARTNERSHIP",
-            "stem": "Facing economic collapse, Havana turned to ____________, swapping Cuban sugar for vital Soviet ____________ and weapons..."
+            "stem": "Facing economic collapse, Havana turned to ____________, swapping Cuban sugar for vital Soviet ____________ and weapons."
           }
         ],
         "watch_out": "Castro did not seize power in January 1959 as a Kremlin puppet—hostile US sanctions and non-recognition pushed his nationalist government into Khrushchev’s arms.",
@@ -1298,7 +1299,7 @@
             "bullet": "Fearing direct US military invasion, Castro declared Cuba Communist and requested Soviet nuclear protection"
           },
           {
-            "hint": "May 1962 deployment",
+            "hint": "May 1962 missile deal",
             "bullet": "Khrushchev secretly shipped medium-range missiles to defend Cuba and balance US Jupiter missiles in Turkey"
           }
         ],
@@ -1315,18 +1316,18 @@
         "stems": [
           {
             "badge": "SECRET LANDING FAILURE",
-            "stem": "Intended to spark an uprising, the ____________ landing collapsed in 72 hours because Kennedy withheld ____________ and..."
+            "stem": "Intended to spark an uprising, the ____________ landing collapsed in 72 hours because Kennedy withheld ____________."
           },
           {
             "badge": "CUBAN DEFENCE PLEA",
-            "stem": "Convinced Washington would invade directly next, Castro declared Cuba ____________ in December 1961 and asked Khrushchev for..."
+            "stem": "Convinced Washington would invade directly next, Castro declared Cuba ____________ in December 1961 and asked Khrushchev for protection."
           },
           {
             "badge": "STRATEGIC BALANCE",
-            "stem": "Deploying medium-range missiles from May 1962 let Moscow shield Cuba while countering American ____________ stationed in..."
+            "stem": "Placing medium-range missiles from May 1962 let Moscow shield Cuba while countering American ____________ stationed in ____________."
           }
         ],
-        "watch_out": "US Army troops did not land at the Bay of Pigs—Brigade 2506 comprised CIA-trained Cuban exiles, though Castro and Moscow knew Washington directed the plot.",
+        "watch_out": "US Army troops did not land at the Bay of Pigs—Brigade 2506 were CIA-trained Cuban exiles, though Moscow knew Washington backed them.",
         "prose_hash": "63490e1a24",
         "prose_fp": "4a4049a1",
         "question_hash": "be963eb93f"
@@ -1364,15 +1365,15 @@
         "stems": [
           {
             "badge": "MISSILE DISCOVERY",
-            "stem": "Confronted on 14 October with U-2 photographs of sites at ____________, Kennedy convened ____________ to weigh airstrikes against..."
+            "stem": "Confronted on 14 October with U-2 photographs of sites at ____________, Kennedy convened ____________ to weigh airstrikes against diplomacy."
           },
           {
             "badge": "NAVAL QUARANTINE",
-            "stem": "Addressing Americans on 22 October, Kennedy raised readiness to ____________ and ordered a 500-mile ____________ around Cuba..."
+            "stem": "Addressing Americans on 22 October, Kennedy raised readiness to ____________ and ordered a 500-mile ____________ around Cuba."
           },
           {
             "badge": "OCEAN STANDOFF",
-            "stem": "Crucially, naval pressure prevented immediate clash on 24 October when Soviet ships carrying ____________ halted and..."
+            "stem": "Crucially, naval pressure prevented immediate clash on 24 October when Soviet ships carrying ____________ halted and turned back."
           }
         ],
         "watch_out": "Kennedy deliberately chose the word quarantine rather than blockade because under international law a peacetime blockade counted as an act of war.",
@@ -1413,15 +1414,15 @@
         "stems": [
           {
             "badge": "BLACK SATURDAY",
-            "stem": "With tension peaking on 27 October after a Soviet missile killed ____________, both leaders dreaded stumbling into..."
+            "stem": "With tension peaking on 27 October after a Soviet missile killed ____________, both leaders dreaded stumbling into nuclear war."
           },
           {
             "badge": "PUBLIC PLEDGE",
-            "stem": "Adopting Robert Kennedy’s tactic, Washington publicly answered Khrushchev’s first letter by promising ____________ in return for..."
+            "stem": "Adopting Robert Kennedy’s tactic, Washington publicly answered Khrushchev’s first letter by promising ____________ in return for removing missiles."
           },
           {
             "badge": "SECRET TURKEY DEAL",
-            "stem": "Privately, Robert Kennedy assured Ambassador ____________ that American ____________ in Turkey would follow, securing peace on..."
+            "stem": "Privately, Robert Kennedy assured Ambassador ____________ that American ____________ in Turkey would follow, securing peace on 28 October."
           }
         ],
         "watch_out": "Do not portray 28 October as a one-sided Soviet surrender—ending the crisis depended on Kennedy’s secret promise to withdraw US Jupiter missiles from Turkey.",
@@ -1456,24 +1457,24 @@
           },
           {
             "hint": "Soviet ICBM buildup",
-            "bullet": "Determination never to back down again simultaneously drove Moscow to match US nuclear numbers by 1970"
+            "bullet": "Determination never to back down again also drove Moscow to match US nuclear numbers by 1970"
           }
         ],
         "stems": [
           {
             "badge": "RAPID COMMUNICATION",
-            "stem": "Shaken by brushing against Mutually Assured Destruction, Washington and Moscow installed a direct ____________ in June 1963..."
+            "stem": "Shaken by brushing against Mutually Assured Destruction, Washington and Moscow installed a direct ____________ in June 1963."
           },
           {
             "badge": "ARMS CONTROL",
-            "stem": "Diplomatic caution yielded the August 1963 ____________, followed by the 1967 ____________ and 1968 Non-Proliferation Treaty..."
+            "stem": "Diplomatic caution yielded the August 1963 ____________, followed by the 1967 ____________ and 1968 Non-Proliferation Treaty."
           },
           {
             "badge": "POLITICAL FALLOUT",
-            "stem": "Because the Turkish missile swap stayed secret, ____________ won global praise whereas Kremlin rivals ousted ____________ in 1964..."
+            "stem": "Because the Turkish missile swap stayed secret, ____________ won global praise whereas Kremlin rivals ousted ____________ in 1964."
           }
         ],
-        "watch_out": "The 1963 Limited Test Ban Treaty did not abolish nuclear arsenals or underground blasts—it prohibited nuclear testing only in the atmosphere, outer space, and underwater.",
+        "watch_out": "The 1963 Limited Test Ban Treaty did not ban underground blasts or scrap weapons—it stopped tests only in space, air, and underwater.",
         "prose_hash": "11a6988c21",
         "prose_fp": "7f270247",
         "question_hash": "31dbbaee0d"
@@ -1521,14 +1522,14 @@
           },
           {
             "badge": "ECONOMIC DECLINE",
-            "stem": "Under ____________ rules, Czech industry prioritised Soviet heavy goods over ____________, causing living standards to..."
+            "stem": "Across the eastern bloc, ____________ forced Czech factories to produce heavy goods over ____________, causing living standards to drop."
           },
           {
             "badge": "OCTOBER FLASHPOINT",
-            "stem": "Simmering discontent boiled over in October 1967 when police attacked ____________ marching over ____________, destroying..."
+            "stem": "Simmering discontent boiled over in October 1967 when police attacked ____________ marching over ____________, destroying party support for Novotný."
           }
         ],
-        "watch_out": "Czechoslovakia’s crisis grew from internal economic stagnation and StB repression under Novotný—do not confuse its origins with an anti-Soviet street uprising like Hungary in 1956.",
+        "watch_out": "Czechoslovakia’s crisis grew from economic stagnation and StB repression under Novotný—do not confuse its roots with Hungary’s 1956 anti-Soviet revolt.",
         "prose_hash": "e10327d481",
         "prose_fp": "aaf02b19",
         "question_hash": "43f4d1270b"
@@ -1570,7 +1571,7 @@
           },
           {
             "badge": "CIVIL FREEDOMS",
-            "stem": "Across Czechoslovak society, ending ____________ and curbing the ____________ allowed citizens to debate openly and travel..."
+            "stem": "Across Czechoslovak society, ending ____________ and curbing the ____________ allowed citizens to debate openly and travel abroad."
           },
           {
             "badge": "ECONOMIC SHIFT",
@@ -1658,17 +1659,17 @@
           },
           {
             "hint": "Industrial output",
-            "bullet": "Czechoslovakia supplied vital armaments and machinery to Comecon → autonomy threatened wider Soviet military strength"
+            "bullet": "Czechoslovakia supplied vital armaments and machinery to Comecon → greater freedom threatened Soviet military strength"
           }
         ],
         "stems": [
           {
             "badge": "NEIGHBOURING REGIMES",
-            "stem": "Hardline allies led by ____________ and ____________ warned Brezhnev that Prague’s reforms would spread across..."
+            "stem": "Hardline allies led by ____________ and ____________ warned Brezhnev that Prague’s reforms would spread unrest across their borders."
           },
           {
             "badge": "STRATEGIC GEOGRAPHY",
-            "stem": "Geographically, Czechoslovakia shared vital frontiers with capitalist ____________ and the USSR, risking a fatal wedge inside..."
+            "stem": "Geographically, Czechoslovakia shared vital frontiers with capitalist ____________ and the USSR, risking a wedge inside the Warsaw Pact."
           },
           {
             "badge": "WESTERN INFLUENCE",
@@ -1703,7 +1704,7 @@
         "context": [
           {
             "hint": "Reluctance to invade",
-            "bullet": "Remembering global outrage after Hungary in 1956, Brezhnev preferred coercing Dubček into self-censorship over invading"
+            "bullet": "Remembering global outrage after Hungary in 1956, Brezhnev preferred pressuring Dubček into self-censorship over invading"
           },
           {
             "hint": "Rival socialist model",
@@ -1717,14 +1718,14 @@
           },
           {
             "badge": "SUMMIT DIPLOMACY",
-            "stem": "During tense summer talks at ____________ and ____________, Dubček promised loyalty yet refused to reimpose harsh..."
+            "stem": "During tense summer talks at ____________ and ____________, Dubček promised loyalty yet refused to restore censorship."
           },
           {
             "badge": "FINAL STRAW",
             "stem": "Kremlin patience snapped in August after cheering Prague crowds welcomed independent leaders ____________ and ____________."
           }
         ],
-        "watch_out": "Do not skip straight from April’s Action Programme to August’s tanks—Moscow spent months using exercises, the Warsaw Letter, and two summits to coerce Dubček first.",
+        "watch_out": "Do not jump straight from April’s Action Programme to August’s tanks—Moscow first used drills, the Warsaw Letter, and two summits to pressure Dubček.",
         "prose_hash": "32dd907f3b",
         "prose_fp": "cbaa259e",
         "question_hash": "7c2fc5986e"
@@ -1768,11 +1769,11 @@
           },
           {
             "badge": "KREMLIN PRETEXT",
-            "stem": "Moscow justified the assault as ____________ requested by local Communists, even though no senior leader had..."
+            "stem": "Moscow justified the assault as ____________ requested by local Communists, even though no senior leader signed an appeal."
           },
           {
             "badge": "AVOIDING BLOODSHED",
-            "stem": "Rapid occupation succeeded without pitched war because President ____________ ordered Czechoslovak soldiers to remain in..."
+            "stem": "Rapid occupation succeeded without pitched war because President ____________ ordered Czechoslovak soldiers to remain in barracks."
           }
         ],
         "watch_out": "It was a joint Warsaw Pact invasion involving Soviet, Polish, Hungarian, and Bulgarian troops—not a unilateral Red Army invasion alone.",
@@ -1809,7 +1810,7 @@
         "stems": [
           {
             "badge": "HUNGARIAN LESSON",
-            "stem": "Haunted by the bloody crushing of ____________ in 1956, Dubček urged citizens to avoid giving Moscow an excuse for..."
+            "stem": "Haunted by the bloody crushing of ____________ in 1956, Dubček urged citizens to avoid giving Moscow an excuse for slaughter."
           },
           {
             "badge": "CIVIL DEFIANCE",
@@ -1834,7 +1835,7 @@
           },
           {
             "hint": "Sovereignty vs socialism",
-            "bullet": "Published in Pravda in September 1968, it declared socialist rule irreversible and above national sovereignty"
+            "bullet": "Published in Pravda in September 1968, it declared socialist rule permanent and above national sovereignty"
           },
           {
             "hint": "Alliance rules",
@@ -1857,16 +1858,16 @@
         ],
         "stems": [
           {
-            "badge": "IDEOLOGICAL EXCUSE",
+            "badge": "BLOC JUSTIFICATION",
             "stem": "Since Prague had stayed loyal to the ____________, Brezhnev outlined a new doctrine in ____________ to justify invasion."
           },
           {
             "badge": "RED LINES",
-            "stem": "Under the Brezhnev Doctrine, no satellite state could abandon ____________ rule or detach itself from the..."
+            "stem": "Under the Brezhnev Doctrine, no satellite state could abandon ____________ rule or detach itself from the ____________."
           },
           {
             "badge": "BLOC CONSEQUENCE",
-            "stem": "Claiming a collective duty to intervene locked Eastern Europe under Kremlin obedience until ____________ renounced it in..."
+            "stem": "Claiming a collective duty to intervene locked Eastern Europe under Kremlin obedience until ____________ renounced it in 1989."
           }
         ],
         "watch_out": "Know the two non-negotiable pillars of the Brezhnev Doctrine: every satellite had to remain a one-party Communist state AND stay inside the Warsaw Pact.",
@@ -1907,18 +1908,18 @@
         "stems": [
           {
             "badge": "MOSCOW PROTOCOL",
-            "stem": "Following his arrest, Dubček was forced to sign the ____________, restoring censorship and accepting Red Army..."
+            "stem": "Following his arrest, Dubček was forced to sign the ____________, restoring censorship and accepting Red Army garrisons."
           },
           {
             "badge": "NORMALISATION PURGES",
-            "stem": "Replaced by hardliner ____________ in April 1969, Czechoslovakia endured ____________ that expelled nearly 500,000 party members."
+            "stem": "Once Moscow installed hardliner ____________ in April 1969, Czechoslovakia endured ____________ that expelled nearly 500,000 party members."
           },
           {
             "badge": "SILENCING INTELLECTUALS",
             "stem": "Reform-minded journalists and academics were pushed into ____________ while the ____________ resumed strict surveillance."
           }
         ],
-        "watch_out": "Dubček was NOT executed like Imre Nagy in 1958—Moscow demoted him to Ambassador to Turkey and then a forestry clerk to avoid creating a martyr.",
+        "watch_out": "Dubček was not executed like Imre Nagy in 1958—Moscow demoted him to Ambassador to Turkey and then a forestry clerk.",
         "prose_hash": "3032897123",
         "prose_fp": "6b3e9fa3",
         "question_hash": "a64d744fcd"
@@ -2148,7 +2149,7 @@
           },
           {
             "hint": "US conservative critique",
-            "bullet": "American conservatives attacked Gerald Ford for legitimising Soviet domination over captive Eastern European nations"
+            "bullet": "American conservatives attacked Gerald Ford for accepting Soviet control over captive Eastern European nations"
           }
         ],
         "stems": [
@@ -2158,11 +2159,11 @@
           },
           {
             "badge": "SHARED COOPERATION",
-            "stem": "Alongside territorial stability, ____________ boosted Soviet access to Western trade, technology, and scientific research."
+            "stem": "Alongside recognising European borders, ____________ boosted Soviet access to Western trade, technology, and scientific research."
           },
           {
             "badge": "HUMAN RIGHTS BOOMERANG",
-            "stem": "However, ____________ backfired on Moscow when activists formed ____________ and Charter 77 to publicise state repression."
+            "stem": "Soviet leaders soon regretted ____________ when dissidents formed ____________ and Charter 77 to expose political arrests."
           }
         ],
         "watch_out": "Students often confuse the three Helsinki Baskets: Basket 1 covered European borders, Basket 2 covered economic and scientific cooperation, and Basket 3 covered human rights.",
@@ -2197,7 +2198,7 @@
           },
           {
             "hint": "NATO missile decision",
-            "bullet": "Soviet SS-20 missiles prompted NATO to approve deploying US Pershing II and Cruise missiles in Europe"
+            "bullet": "Soviet SS-20 missiles prompted NATO to approve placing US Pershing II and Cruise missiles in Europe"
           }
         ],
         "stems": [
@@ -2214,7 +2215,7 @@
             "stem": "Ratification died permanently after December 1979 when Soviet forces invaded ____________, prompting Carter to withdraw the treaty."
           }
         ],
-        "watch_out": "SALT 2 was signed by Carter and Brezhnev in June 1979, NOT rejected at Vienna—it failed because Carter withdrew it from the US Senate after Afghanistan.",
+        "watch_out": "SALT 2 was signed by Carter and Brezhnev in June 1979, not rejected at Vienna—Carter withdrew it after the Afghan invasion.",
         "prose_hash": "01e0a9007a",
         "prose_fp": "c022fe1d",
         "question_hash": "65572fc224"
@@ -2258,14 +2259,14 @@
           },
           {
             "badge": "BORDER SECURITY",
-            "stem": "Watching the nearby ____________ Revolution, Brezhnev feared Islamic fundamentalism spreading among 30 million Muslims in..."
+            "stem": "Alarmed by the nearby ____________ Revolution, Brezhnev feared Islamic extremism spreading among 30 million Soviet Muslims."
           },
           {
-            "badge": "DOCTRINE IN ACTION",
-            "stem": "Invoking the ____________ in December 1979, Soviet troops stormed Kabul to replace Amin with ____________."
+            "badge": "KABUL INVASION",
+            "stem": "Brezhnev then invoked the ____________ in December 1979, sending troops into Kabul to replace Amin with ____________."
           }
         ],
-        "watch_out": "Afghanistan already had a Communist government since April 1978—Soviet troops invaded to replace unreliable Communist leader Hafizullah Amin with Babrak Karmal, not to overthrow a Western democracy.",
+        "watch_out": "Afghanistan already had a Communist government from 1978—Soviet troops invaded to replace Amin with Babrak Karmal, not to topple a democracy.",
         "prose_hash": "505ad44609",
         "prose_fp": "a625ffe0",
         "question_hash": "9a784e84b7"
@@ -2279,7 +2280,7 @@
           },
           {
             "hint": "Treaty & defence budget",
-            "bullet": "Shelved SALT 2, formed a Rapid Deployment Force, and raised defence spending by 5 per cent"
+            "bullet": "Shelved SALT 2, formed a mobile quick-reaction force, and raised defence spending by 5 per cent"
           },
           {
             "hint": "Economic embargoes",
@@ -2302,7 +2303,7 @@
         ],
         "stems": [
           {
-            "badge": "STRATEGIC DOCTRINE",
+            "badge": "GULF WARNING",
             "stem": "In January 1980, the ____________ warned Moscow that America would use military force to defend the oil-rich ____________."
           },
           {
@@ -2311,10 +2312,10 @@
           },
           {
             "badge": "SECRET CIA AID",
-            "stem": "Through CIA ____________, the USA secretly channelled money and arms via Pakistan to supply the ____________."
+            "stem": "Under covert CIA programme ____________, Washington channelled money and arms via Pakistan to supply the ____________."
           }
         ],
-        "watch_out": "Do not credit Ronald Reagan alone with ending Détente or arming the Mujahideen—Jimmy Carter killed Détente, raised military spending, and launched Operation Cyclone in January 1980.",
+        "watch_out": "Do not credit Reagan alone with ending Détente or arming the Mujahideen—Jimmy Carter shelved SALT 2 and launched Operation Cyclone in 1980.",
         "prose_hash": "252b811f6e",
         "prose_fp": "95f604ef",
         "question_hash": "ff3daca910"
@@ -2363,7 +2364,7 @@
             "stem": "Four years later, Moscow cited athlete security to lead ____________ Eastern Bloc states out of the ____________ Games."
           }
         ],
-        "watch_out": "Remember the exact sequence and locations: the USA led over 60 countries out of Moscow in 1980, and the USSR led 14 allies out of Los Angeles in 1984.",
+        "watch_out": "Keep the boycotts straight: America led 60 nations out of Moscow in 1980; the USSR led 14 out of Los Angeles in 1984.",
         "prose_hash": "ba59434fd7",
         "prose_fp": "1463f784",
         "question_hash": "788ebf5ba3"
@@ -2409,10 +2410,10 @@
           },
           {
             "badge": "GLOBAL ROLLBACK",
-            "stem": "Under the ____________, Washington armed anti-communist guerrillas such as Nicaragua’s Contras and supplied ____________ missiles in Afghanistan."
+            "stem": "Backing anti-communist fighters abroad, the ____________ sent weapons to Nicaragua’s Contras and supplied ____________ missiles in Afghanistan."
           }
         ],
-        "watch_out": "Distinguish the Carter Doctrine from the Reagan Doctrine: Carter vowed to defend the Persian Gulf, whereas Reagan funded anti-communist insurgents worldwide to roll back Soviet influence.",
+        "watch_out": "Distinguish the two doctrines: Carter vowed to defend the Persian Gulf, whereas Reagan armed anti-communist insurgents worldwide to roll back Soviet power.",
         "prose_hash": "3023766adc",
         "prose_fp": "4db0801e",
         "question_hash": "6c5f9fbb53"
@@ -2430,7 +2431,7 @@
           },
           {
             "hint": "Kremlin military fear",
-            "bullet": "Kremlin leaders feared an orbital shield would neutralise Soviet deterrence and hand Washington first-strike capability"
+            "bullet": "Kremlin leaders feared an orbital shield would cancel out Soviet deterrence and hand Washington first-strike capability"
           },
           {
             "hint": "Computing & cost gap",
@@ -2458,10 +2459,10 @@
           },
           {
             "badge": "ECONOMIC TRAP",
-            "stem": "Because Soviet industry lagged badly in ____________ and supercomputers, trying to match America in space risked..."
+            "stem": "Because Soviet industry lagged badly in ____________ and supercomputers, trying to match America in space risked ____________."
           }
         ],
-        "watch_out": "Star Wars did NOT deploy working space lasers in 1983—it was an unbuilt research programme, yet the mere threat of technological bankruptcy terrified the Kremlin.",
+        "watch_out": "Star Wars did not put working space lasers into orbit in 1983—it was an unbuilt research plan, yet cost fears shook the Kremlin.",
         "prose_hash": "09feabf6c0",
         "prose_fp": "2df6b710",
         "question_hash": "5ef8696947"
@@ -2508,7 +2509,7 @@
             "stem": "Crisis deepened in April 1986 when the ____________ nuclear disaster exposed industrial decay and official secrecy."
           }
         ],
-        "watch_out": "Compare superpower economies carefully: military spending absorbed roughly 25 per cent of a much smaller Soviet GDP compared with around 6–7 per cent in the wealthier USA.",
+        "watch_out": "Compare superpower budgets carefully: arms spending absorbed roughly 25 per cent of a smaller Soviet economy versus 6–7 per cent in America.",
         "prose_hash": "47c87c3525",
         "prose_fp": "0f91c381",
         "question_hash": "385b90c347"
@@ -2554,7 +2555,7 @@
           },
           {
             "badge": "POLITICAL OPENNESS",
-            "stem": "Simultaneously, ____________ curbed state censorship so journalists could investigate corruption, Stalinist crimes, and Chernobyl."
+            "stem": "Alongside economic change, Gorbachev’s ____________ curbed state censorship so journalists could investigate corruption, Stalinist crimes, and Chernobyl."
           },
           {
             "badge": "DEMOCRATIC STEPS",
@@ -2599,7 +2600,7 @@
         "stems": [
           {
             "badge": "GENEVA WARMTH",
-            "stem": "Meeting first at ____________ in November 1985, fireside talks built rapport and affirmed that a nuclear war cannot be..."
+            "stem": "Meeting for fireside talks at ____________ in November 1985, both leaders built trust and declared nuclear war unwinnable."
           },
           {
             "badge": "REYKJAVIK AMBITION",
@@ -2656,7 +2657,7 @@
           },
           {
             "badge": "STRICT VERIFICATION",
-            "stem": "Over 2,600 Soviet ____________ and American Pershing II and Cruise missiles were destroyed under mutual ____________ inspections."
+            "stem": "Both sides destroyed over 2,600 Soviet ____________ and American Pershing II and Cruise missiles under ____________ inspections."
           }
         ],
         "watch_out": "Highlight WHY the December 1987 INF Treaty differed from SALT 1: SALT merely limited future growth, whereas INF physically destroyed an entire class of missiles.",
@@ -2700,7 +2701,7 @@
             "stem": "Strolling across Red Square in 1988, Reagan withdrew his ____________ remark before Gorbachev announced ____________ troop cuts at the UN."
           },
           {
-            "badge": "ENDING INTERVENTION",
+            "badge": "PULLING BACK",
             "stem": "Crucially, Gorbachev abandoned the ____________ and pulled the last Soviet soldiers out of ____________ in February 1989."
           },
           {
@@ -2708,7 +2709,7 @@
             "stem": "Finally, meeting new US President ____________ at the December 1989 ____________ Summit, both leaders declared the Cold War over."
           }
         ],
-        "watch_out": "Watch presidential chronology: Gorbachev negotiated Geneva, Reykjavik, INF, and Moscow with Ronald Reagan, but declared the Cold War over at Malta in December 1989 with George H. W. Bush.",
+        "watch_out": "Watch presidential dates: Gorbachev met Reagan at Geneva, Reykjavik, INF, and Moscow, then met George H. W. Bush at Malta in December 1989.",
         "prose_hash": "c499f0efff",
         "prose_fp": "b119f875",
         "question_hash": "b5c4ec1726"
@@ -2748,7 +2749,7 @@
         "stems": [
           {
             "badge": "KREMLIN GREEN LIGHT",
-            "stem": "Christened the ____________ by Gennady Gerasimov, Gorbachev’s refusal to send tanks left Eastern Bloc regimes defenceless."
+            "stem": "Gennady Gerasimov christened Gorbachev’s ____________ policy, whose refusal to send tanks left Eastern Bloc regimes defenceless."
           },
           {
             "badge": "POLISH BREAKTHROUGH",
@@ -2756,7 +2757,7 @@
           },
           {
             "badge": "IRON CURTAIN BREACH",
-            "stem": "Meanwhile, reformist ____________ tore down its border fence with neutral ____________, opening an escape route westwards."
+            "stem": "Between May and September 1989, ____________ tore down its border fence with neutral ____________, opening an escape route westwards."
           }
         ],
         "watch_out": "Poland and Hungary broke Communist monopoly BEFORE the Berlin Wall fell in November 1989—Hungary’s open Austrian border actually triggered the East German exodus.",
@@ -2842,18 +2843,18 @@
         "stems": [
           {
             "badge": "1989 REVOLUTIONS",
-            "stem": "While Czechoslovakia’s peaceful ____________ carried Václav Havel to power, a violent uprising in ____________ overthrew Ceaușescu."
+            "stem": "Czechoslovakia’s November 1989 peaceful ____________ carried Václav Havel to power, while a violent uprising in ____________ overthrew Ceaușescu."
           },
           {
             "badge": "KOHL’S DIPLOMACY",
-            "stem": "West German Chancellor ____________ secured Gorbachev’s agreement to German unity by offering generous ____________."
+            "stem": "Promising economic aid, Chancellor ____________ secured Gorbachev’s agreement to German unity by offering generous ____________."
           },
           {
             "badge": "OCTOBER 1990 REUNIFICATION",
             "stem": "On 3 October 1990, Germany reunited peacefully as a single democratic member of ____________, ending the 1949 divide."
           }
         ],
-        "watch_out": "Do not confuse the fall of the Berlin Wall on 9 November 1989 with formal German reunification—the two German states officially united eleven months later on 3 October 1990.",
+        "watch_out": "Do not confuse the fall of the Berlin Wall on 9 November 1989 with formal German reunification eleven months later on 3 October 1990.",
         "prose_hash": "f86bad4795",
         "prose_fp": "52b24e2c",
         "question_hash": "186c812368"
@@ -2902,7 +2903,7 @@
             "stem": "Climbing atop a tank in Moscow, elected Russian President ____________ rallied crowds and troops to defeat the coup in ____________."
           }
         ],
-        "watch_out": "The August 1991 coup was aimed at saving the Soviet Union, not destroying it—yet its 72-hour collapse fatally weakened Gorbachev and sped up the USSR’s breakup.",
+        "watch_out": "The August 1991 coup aimed to save the Soviet Union, not destroy it—yet its 72-hour collapse fatally weakened Gorbachev and sped up breakup.",
         "prose_hash": "c175b0f498",
         "prose_fp": "5c3d4cb3",
         "question_hash": "16eaa6b8e6"
@@ -2951,7 +2952,7 @@
             "stem": "Breaking the USSR into ____________ independent states left the ____________ as sole superpower and ended the Cold War."
           }
         ],
-        "watch_out": "Do not confuse the fall of the Berlin Wall in November 1989 with the dissolution of the USSR—the Soviet Union itself survived two more years until 25 December 1991.",
+        "watch_out": "Do not confuse the fall of the Berlin Wall in November 1989 with the USSR’s collapse—the Soviet Union survived until 25 December 1991.",
         "prose_hash": "ffe00b5105",
         "prose_fp": "3cd58c18",
         "question_hash": "4ed8b2296c"

@@ -858,9 +858,9 @@ function ensureModalElement() {
           <i class="fa-solid fa-brain" style="color: #34d399;"></i> <span>Test Me</span>
         </button>
 
-        <!-- Mobile Portrait Story-Card Carousel <-> Full Sheet Toggle -->
-        <button type="button" id="infographic-btn-mobile-story-toggle" style="display: none; align-items: center; gap: 5px; padding: 4px 9px; background: #0284c7; color: #ffffff; border: 1px solid #38bdf8; border-radius: 6px; font-size: 0.72rem; font-weight: 700; cursor: pointer; white-space: nowrap;" title="Toggle Mobile Story-Card View vs Full Sheet View">
-          <i class="fa-solid fa-table-cells-large"></i> <span>Full Sheet View</span>
+        <!-- 1-Card-at-a-Time Story View <-> Full Sheet Toggle (Desktop & Mobile) -->
+        <button type="button" id="infographic-btn-mobile-story-toggle" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: #0284c7; color: #ffffff; border: 1px solid #38bdf8; border-radius: 6px; font-size: 0.74rem; font-weight: 700; cursor: pointer; white-space: nowrap;" title="Toggle 1-Card-at-a-Time View vs Full Sheet View">
+          <i class="fa-solid fa-layer-group"></i> <span>1 Card View</span>
         </button>
 
         <!-- Dual Mode Segmented Control (Poster vs Interactive) -->
@@ -1513,7 +1513,7 @@ function setupModalEvents(modal) {
 function navigateInfographic(direction) {
   if (!currentList.length) return;
   stopMobileCarouselAudio();
-  mobileCarouselState.userForcedFullSheet = false;
+  mobileCarouselState.userForcedFullSheet = !isNarrowPortraitInfographicViewport();
   mobileCarouselState.slideIdx = 0;
   currentIndex = (currentIndex + direction + currentList.length) % currentList.length;
   currentItem = currentList[currentIndex];
@@ -1824,31 +1824,42 @@ function renderCurrentItem() {
     drawer.style.display = 'none';
   }
 
-  // Mobile Portrait Story-Card Carousel Check (< 768px portrait + lesson.visual_story_sheet.cards)
-  // Cinema Quick Stories natively handle portrait Top/Bottom layout, so render #infographic-frame directly!
+  // 1-Card-at-a-Time Story Carousel Check (Desktop & Mobile for non-Cinema lesson.visual_story_sheet.cards)
+  // Cinema Quick Stories natively handle single-beat presentation, so render #infographic-frame directly!
   const mobileCarouselHost = modal.querySelector('#infographic-mobile-story-carousel');
   const btnMobileStoryToggle = modal.querySelector('#infographic-btn-mobile-story-toggle');
-  const storySheetMatch = lookupLessonVisualStorySheet(currentItem);
-  const canUseMobileStoryCards = Boolean(
-    !currentItem.cinemaMode && storySheetMatch && isNarrowPortraitInfographicViewport(),
+  const isLegacyVisualStorySheet = Boolean(
+    !currentItem.cinemaMode &&
+    (currentItem.type === 'visual_story_sheet' ||
+      String(currentItem.interactiveUrl || '').includes('_visual_story.html')),
   );
+  const storySheetMatch = lookupLessonVisualStorySheet(currentItem);
+  if (isLegacyVisualStorySheet && currentItem.unit && !storySheetMatch) {
+    const itemSnapshot = currentItem;
+    ensureUnitDataLoadedForStorySheet(currentItem.unit).then((loaded) => {
+      if (loaded && currentItem === itemSnapshot && modal.style.display !== 'none') {
+        renderCurrentItem();
+      }
+    });
+  }
+  const canUseStoryCards = Boolean(!currentItem.cinemaMode && storySheetMatch);
 
   if (btnMobileStoryToggle) {
-    if (canUseMobileStoryCards) {
+    if (canUseStoryCards) {
       btnMobileStoryToggle.style.display = 'inline-flex';
       if (mobileCarouselState.userForcedFullSheet) {
-        btnMobileStoryToggle.innerHTML = '<i class="fa-solid fa-mobile-screen"></i> <span>Story Cards</span>';
-        btnMobileStoryToggle.title = 'Switch back to 1-Card-at-a-Time Mobile Story View';
+        btnMobileStoryToggle.innerHTML = '<i class="fa-solid fa-layer-group"></i> <span>1 Card View</span>';
+        btnMobileStoryToggle.title = 'Switch to 1-Card-at-a-Time Story View';
       } else {
         btnMobileStoryToggle.innerHTML = '<i class="fa-solid fa-table-cells-large"></i> <span>Full Sheet View</span>';
-        btnMobileStoryToggle.title = 'Switch to Full Visual Story Sheet';
+        btnMobileStoryToggle.title = 'Switch to Full 6-Card Visual Story Sheet';
       }
     } else {
       btnMobileStoryToggle.style.display = 'none';
     }
   }
 
-  if (canUseMobileStoryCards && !mobileCarouselState.userForcedFullSheet && mobileCarouselHost) {
+  if (canUseStoryCards && !mobileCarouselState.userForcedFullSheet && mobileCarouselHost) {
     mobileCarouselState.active = true;
     mobileCarouselState.sheet = storySheetMatch.sheet;
     mobileCarouselState.unitId = storySheetMatch.unitId;
@@ -3040,16 +3051,23 @@ export async function openInfographicModal(options) {
   if (!currentItem) return;
 
   stopMobileCarouselAudio();
+  const isNarrowViewport = isNarrowPortraitInfographicViewport();
   mobileCarouselState.userForcedFullSheet = Boolean(
-    options && typeof options === 'object' && options.forceFullSheet,
+    (options && typeof options === 'object' && options.forceFullSheet) ||
+    (!isNarrowViewport && !(options && typeof options === 'object' && typeof options.initialCardIndex === 'number')),
   );
   mobileCarouselState.slideIdx =
     options && typeof options === 'object' && typeof options.initialCardIndex === 'number'
       ? Math.max(0, options.initialCardIndex)
       : 0;
 
+  const isLegacyVisualStorySheet = Boolean(
+    !currentItem.cinemaMode &&
+    (currentItem.type === 'visual_story_sheet' ||
+      String(currentItem.interactiveUrl || '').includes('_visual_story.html')),
+  );
   if (
-    isNarrowPortraitInfographicViewport() &&
+    isLegacyVisualStorySheet &&
     currentItem.unit &&
     !lookupLessonVisualStorySheet(currentItem)
   ) {

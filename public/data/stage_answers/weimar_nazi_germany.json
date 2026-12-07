@@ -1,5 +1,6 @@
 {
   "unit_id": "weimar_nazi_germany",
+  "plain_english_verified": true,
   "lessons": {
     "lesson_1_1": [
       {
@@ -88,7 +89,7 @@
         "stems": [
           {
             "badge": "IMPERIAL ABDICATION",
-            "stem": "Once Field Marshal ____________ warned that soldiers would no longer obey, ____________ fled into Dutch exile."
+            "stem": "After Field Marshal Paul von ____________ warned that soldiers would no longer obey, ____________ fled into Dutch exile."
           },
           {
             "badge": "OUTRACING RADICALS",
@@ -147,7 +148,7 @@
           },
           {
             "badge": "ARMISTICE FALLOUT",
-            "stem": "Because civilian envoy ____________ signed the Compiègne armistice, imperial generals dodged blame for ____________."
+            "stem": "Leaving civilian envoy Matthias ____________ to sign the Compiègne armistice let generals dodge blame for ____________."
           }
         ],
         "watch_out": "The Ebert-Groener Pact saved Weimar from communist revolt in 1918, but keeping monarchist officers left the Republic vulnerable to right-wing coups later.",
@@ -178,7 +179,7 @@
         "context": [
           {
             "hint": "January bloodshed",
-            "bullet": "Violent Spartacist street fighting in Berlin weeks earlier → proved the capital remained too volatile for parliament"
+            "bullet": "Violent Spartacist street fighting in Berlin weeks earlier → proved the capital remained too dangerous for parliament"
           },
           {
             "hint": "Signal to Allies",
@@ -188,7 +189,7 @@
         "stems": [
           {
             "badge": "DEMOCRATIC MANDATE",
-            "stem": "In January 1919, ____________ turnout gave moderate parties 76% of the vote and made ____________ President."
+            "stem": "January 1919 assembly elections drew ____________ turnout, giving moderate parties 76% and making ____________ President."
           },
           {
             "badge": "ESCAPING VIOLENCE",
@@ -237,7 +238,7 @@
           },
           {
             "badge": "UNSTABLE COALITIONS",
-            "stem": "Because ____________ awarded seats strictly by vote share, small fringe parties multiplied and forced weak ____________."
+            "stem": "Because the new system of ____________ awarded seats strictly by vote share, small fringe parties forced weak ____________."
           },
           {
             "badge": "EMERGENCY LOOPHOLE",
@@ -262,7 +263,7 @@
           },
           {
             "hint": "Freikorps firepower",
-            "bullet": "Defence Minister Noske deployed volunteer Freikorps units with machine guns → crushed street rebels ruthlessly"
+            "bullet": "Defence Minister Noske sent volunteer Freikorps units with machine guns → crushed street rebels ruthlessly"
           },
           {
             "hint": "Poisoned left wing",
@@ -286,7 +287,7 @@
           },
           {
             "badge": "PARAMILITARY FORCE",
-            "stem": "Demobilised right-wing ____________ troops crushed the rising with heavy weapons and murdered ____________ and ____________."
+            "stem": "Armed with rifles and artillery, ____________ brigades crushed the Berlin rising and murdered ____________ in custody."
           },
           {
             "badge": "PERMANENT RIFT",
@@ -342,7 +343,7 @@
             "stem": "Right-wing agitators promoted the ____________ myth, claiming democratic ____________ had betrayed an undefeated army."
           }
         ],
-        "watch_out": "In June 1919 Germany signed Article 231 as a blank cheque—the exact £6.6 billion reparations figure was fixed later by the Allied commission in 1921.",
+        "watch_out": "In June 1919 Germany signed Article 231 as a blank cheque—Allies fixed the exact £6.6 billion reparations total later in 1921.",
         "prose_hash": "eca128783c",
         "prose_fp": "8437fb85",
         "question_hash": "dae81c88f6"
@@ -425,18 +426,18 @@
         "stems": [
           {
             "badge": "TARGETED ASSASSINATIONS",
-            "stem": "Between 1919 and 1922, secret ____________ squads murdered Armistice signatory ____________ and Jewish Foreign Minister ____________."
+            "stem": "Between 1919 and 1922, secret ____________ gangs murdered Armistice signatory Matthias Erzberger and Foreign Minister ____________."
           },
           {
             "badge": "JUDICIAL SYMPATHY",
-            "stem": "Holdover conservative ____________ excused nationalist terror as patriotic duty and handed down remarkably ____________."
+            "stem": "In court, biased imperial ____________ punished left-wing rebels harshly while giving right-wing killers ____________."
           },
           {
             "badge": "ENCOURAGING EXTREMISM",
             "stem": "Executing left-wing rebels while sparing right-wing gunmen undermined the rule of law and emboldened future ____________."
           }
         ],
-        "watch_out": "Do not muddle the victims’ roles—Matthias Erzberger was assassinated in 1921 for signing the 1918 Armistice, whereas Walther Rathenau was Foreign Minister killed in 1922.",
+        "watch_out": "Do not muddle the victims—Matthias Erzberger was killed in 1921 for signing the Armistice, whereas Walther Rathenau was Foreign Minister in 1922.",
         "prose_hash": "03268188d1",
         "prose_fp": "4b8ad2ac",
         "question_hash": "8897e99c51"
@@ -525,7 +526,7 @@
         "stems": [
           {
             "badge": "BUDGET DISCIPLINE",
-            "stem": "Upon becoming Chancellor, ____________ ended ____________ in the Ruhr and slashed government expenditure."
+            "stem": "Upon becoming Chancellor in August 1923, ____________ ended ____________ in the Ruhr so factories could reopen."
           },
           {
             "badge": "RESTORING TRUST",
@@ -533,7 +534,7 @@
           },
           {
             "badge": "PERMANENT FOOTING",
-            "stem": "Transitioning to the ____________ in 1924 stabilised prices, even though ruined middle-class ____________ remained uncompensated."
+            "stem": "In August 1924, the permanent gold-backed ____________ replaced temporary notes and restored lasting confidence in ____________."
           }
         ],
         "watch_out": "Stresemann was Chancellor for barely three months in late 1923—from November 1923 until his death in 1929 he served continuously as Foreign Minister.",
@@ -574,14 +575,14 @@
           },
           {
             "badge": "INDUSTRIAL REVIVAL",
-            "stem": "Influxes of ____________ capital financed modern factories and public infrastructure, cutting unemployment."
+            "stem": "After Dawes, nearly three billion dollars in ____________ modernised German coalmines, railways, and housing."
           },
           {
             "badge": "STRUCTURAL VULNERABILITY",
             "stem": "Yet building prosperity on short-term foreign credit meant Stresemann later warned Germany was ____________."
           }
         ],
-        "watch_out": "The 1924 Dawes Plan did not reduce the total £6.6 billion reparations figure—it only eased annual instalments; the 1929 Young Plan reduced the overall debt.",
+        "watch_out": "The 1924 Dawes Plan did not cut the £6.6 billion total—it only eased annual payments until the 1929 Young Plan reduced debt.",
         "prose_hash": "d062bbedd0",
         "prose_fp": "9679d8a9",
         "question_hash": "2253406798"
@@ -676,7 +677,7 @@
           },
           {
             "badge": "INTERNATIONAL PRESTIGE",
-            "stem": "Sharing the 1926 ____________ with French Minister Aristide Briand confirmed Germany’s diplomatic rehabilitation."
+            "stem": "In December 1926, sharing the ____________ with French Minister Aristide Briand showed Germany’s return to diplomacy."
           }
         ],
         "watch_out": "Joining the League was not symbolic fluff—securing a permanent Council seat gave Germany great-power veto status to negotiate Rhineland evacuation and debt cuts.",
@@ -717,7 +718,7 @@
           },
           {
             "badge": "NATIONALIST COALITION",
-            "stem": "Media mogul ____________ joined forces with ____________ to demand criminal prosecution of ministers who signed."
+            "stem": "Furious nationalists led by press baron ____________ and ____________ launched a noisy referendum campaign against the plan."
           },
           {
             "badge": "BOOST FOR HITLER",
@@ -768,7 +769,7 @@
           },
           {
             "badge": "WELFARE & HOUSING",
-            "stem": "Passing the 1927 ____________ protected 17 million earners while town councils constructed over ____________ modern homes."
+            "stem": "Welfare widened in 1927 when the ____________ protected seventeen million workers while councils built over ____________ modern homes."
           },
           {
             "badge": "UNEVEN RECOVERY",
@@ -821,7 +822,7 @@
           },
           {
             "badge": "PERSISTENT CONSERVATISM",
-            "stem": "Nevertheless, lower ____________ for female workers and rural hostility toward working wives kept traditional roles entrenched."
+            "stem": "Even with new city freedoms, ____________ still faced double shifts at home while male unions resented ____________."
           }
         ],
         "watch_out": "The liberated New Woman represented mainly young, unmarried urban earners—most working-class and rural German women still faced low wages and heavy domestic duties.",
@@ -858,11 +859,11 @@
         "stems": [
           {
             "badge": "DESIGN PHILOSOPHY",
-            "stem": "Founded by architect ____________ in 1919, the Bauhaus school taught that everyday ____________ must follow practical function."
+            "stem": "In 1919, architect Walter ____________ founded the Bauhaus school to teach that form must follow ____________."
           },
           {
             "badge": "GEOMETRIC MODERNISM",
-            "stem": "Showcased at its ____________ campus, Bauhaus replaced heavy ornament with tubular steel, concrete, and ____________."
+            "stem": "At its famous Dessau campus, the ____________ replaced heavy stone decoration with steel frames and ____________."
           },
           {
             "badge": "PUBLIC IMPACT",
@@ -909,11 +910,11 @@
           },
           {
             "badge": "BITING SATIRE",
-            "stem": "War veterans ____________ and ____________ contrasted crippled soldiers on pavements with greedy wartime ____________."
+            "stem": "Disillusioned war veterans Otto Dix and ____________ exposed Weimar’s wounds by painting crippled beggars beside ____________."
           },
           {
             "badge": "POLITICAL BACKLASH",
-            "stem": "Ending imperial ____________ let artists criticise elites openly, yet outraged conservatives who later attacked ____________."
+            "stem": "By refusing to romanticise modern life, ____________ painters used cold realism and ____________ to expose social suffering."
           }
         ],
         "watch_out": "New Objectivity was not escapist entertainment—artists like Dix and Grosz deliberately shocked audiences by exposing poverty, war trauma, and greed.",
@@ -950,7 +951,7 @@
         "stems": [
           {
             "badge": "CINEMA INNOVATION",
-            "stem": "Working at Berlin’s ____________ studios, director ____________ won worldwide acclaim with his 1927 epic Metropolis."
+            "stem": "At Europe’s largest film stages, ____________ near Berlin, director ____________ amazed audiences worldwide with Metropolis."
           },
           {
             "badge": "MORAL BACKLASH",
@@ -958,7 +959,7 @@
           },
           {
             "badge": "LASTING ALIENATION",
-            "stem": "Branding modern art ____________ deepened Germany’s cultural divide long before the ____________ struck in 1929."
+            "stem": "Traditionalists attacked Berlin’s cabarets and galleries as ____________, widening Germany’s cultural divide long before the ____________ struck."
           }
         ],
         "watch_out": "Weimar’s Golden Twenties culture did not unite Germany—modern Berlin thrilled international audiences while alienating millions of traditionalist voters.",
@@ -1010,7 +1011,7 @@
             "stem": "Entering a fifty-member club let Hitler take charge of ____________ and transform beer-cellar talks into mass meetings."
           }
         ],
-        "watch_out": "Hitler did not found the party—Anton Drexler founded the DAP in January 1919, and card 555 reflected numbering starting at 500 rather than 555 members.",
+        "watch_out": "Hitler did not found the party—Anton Drexler started the DAP in 1919, and card 555 came from numbering that began at 500.",
         "prose_hash": "7035cc2a1c",
         "prose_fp": "1c65f218",
         "question_hash": "0b47598010"
@@ -1054,7 +1055,7 @@
           },
           {
             "badge": "RACIAL EXCLUSION",
-            "stem": "Crucially, ____________ placed racial anti-Semitism at the party’s core by denying ____________ to German Jews."
+            "stem": "At the core of party beliefs, ____________ declared that no person of ____________ could remain a German citizen."
           }
         ],
         "watch_out": "Nazi socialism was strictly racial, not Marxist—benefits applied only to ethnic Germans, and Hitler later dropped anti-capitalist pledges to win business donors.",
@@ -1103,7 +1104,7 @@
           },
           {
             "badge": "PRINT MEGAPHONE",
-            "stem": "Purchasing the ____________ newspaper helped lift NSDAP membership from 1,100 to ____________ by summer 1921."
+            "stem": "Buying a struggling Munich paper, the ____________, gave the party a megaphone and lifted membership to ____________ by 1921."
           }
         ],
         "watch_out": "Do not confuse 1920–1921 growth with mass national popularity—at 3,000 members, the NSDAP was still a tiny Bavarian fringe party.",
@@ -1144,7 +1145,7 @@
         "stems": [
           {
             "badge": "LEADERSHIP CLASH",
-            "stem": "When founder ____________ discussed merging with rival groups in July 1921, Hitler issued a dramatic ____________."
+            "stem": "When party founder Anton Drexler discussed merging with ____________ in July 1921, Hitler issued a dramatic ____________."
           },
           {
             "badge": "STAR SPEAKER LEVERAGE",
@@ -1152,7 +1153,7 @@
           },
           {
             "badge": "ABSOLUTE OBEDIENCE",
-            "stem": "Enforcing the ____________ abolished internal party voting and bound every branch to ____________."
+            "stem": "From July 1921 onward, enforcing the ____________ ended internal party voting and forced every branch to obey ____________."
           }
         ],
         "watch_out": "Hitler did not found the Nazi Party—Anton Drexler founded the DAP in 1919, and Hitler seized total control through his July 1921 ultimatum.",
@@ -1193,14 +1194,14 @@
           },
           {
             "badge": "MEETING PROTECTION",
-            "stem": "Wearing surplus colonial ____________, stormtroopers guarded Nazi beer-hall rallies while smashing ____________ and Communist meetings."
+            "stem": "Dressed in cheap surplus brown shirts, ____________ guarded Nazi speakers and smashed ____________ meetings across Munich."
           },
           {
             "badge": "GROWING TEMPTATION",
-            "stem": "Swelling past ____________ armed men by autumn 1923 encouraged Hitler to attempt an armed ____________."
+            "stem": "By autumn 1923, Röhm’s restless private army topped ____________ men and tempted Hitler to seize power by ____________."
           }
         ],
-        "watch_out": "Do not confuse the SA and SS in the early 1920s—the SA Brownshirts were the mass street force under Röhm, while the SS began later in 1925.",
+        "watch_out": "Do not confuse the SA and SS—the SA Brownshirts were Röhm’s mass street force from 1921, whereas Hitler formed the SS in 1925.",
         "prose_fp": "f2f8876b"
       }
     ],
@@ -1265,7 +1266,7 @@
           },
           {
             "hint": "Lenient Landsberg sentence",
-            "bullet": "Judges acquitted Ludendorff and gave Hitler the minimum five-year term → early parole freed him after barely nine months"
+            "bullet": "Judges cleared Ludendorff and gave Hitler a minimum five-year term → early parole freed him after barely nine months"
           }
         ],
         "context": [
@@ -1289,7 +1290,7 @@
           },
           {
             "badge": "LENIENT PUNISHMENT",
-            "stem": "Despite treason carrying life imprisonment, judges acquitted ____________ and freed Hitler from Landsberg after ____________."
+            "stem": "Although treason carried life imprisonment, sympathetic judges cleared ____________ and freed Hitler from Landsberg after ____________."
           }
         ],
         "watch_out": "The Munich Putsch failed militarily, yet the 1924 treason trial was a major propaganda win that gave Hitler nationwide publicity.",
@@ -1306,7 +1307,7 @@
           },
           {
             "hint": "Core racial goals",
-            "bullet": "Mein Kampf demanded Aryan supremacy, fierce hatred of Jews and communism, one Führer, and eastern Lebensraum living space"
+            "bullet": "Mein Kampf demanded Aryan racial dominance, hatred of Jews and communism, one Führer, and eastern Lebensraum living space"
           },
           {
             "hint": "Legal election shift",
@@ -1329,8 +1330,8 @@
             "stem": "In Landsberg Fortress, Hitler dictated ____________ to deputy ____________, laying out his racial and political goals."
           },
           {
-            "badge": "IDEOLOGICAL PILLARS",
-            "stem": "His manifesto demanded Aryan supremacy, destruction of communism, and ____________ conquered across Poland and ____________."
+            "badge": "CORE PARTY BELIEFS",
+            "stem": "His manifesto demanded Aryan racial dominance, destruction of communism, and ____________ conquered across Poland and ____________."
           },
           {
             "badge": "TACTICAL RETHINK",
@@ -1381,7 +1382,7 @@
           },
           {
             "badge": "DISCIPLINED INSTRUMENT",
-            "stem": "Winning over ____________ as Berlin chief alongside forming the elite ____________ created an obedient national machine."
+            "stem": "After winning over young ____________ as Berlin chief, Hitler united every branch behind ____________."
           }
         ],
         "watch_out": "Joseph Goebbels initially sided with Gregor Strasser’s northern anti-capitalist faction before Hitler charmed him at Bamberg in 1926 and made him Berlin Gauleiter.",
@@ -1420,7 +1421,7 @@
         "stems": [
           {
             "badge": "PROSPERITY BARRIER",
-            "stem": "Because Stresemann’s ____________ loans and Locarno diplomacy brought calmer prosperity, voters rejected extremist ____________."
+            "stem": "Because Stresemann’s recovery and ____________ loans brought calmer prosperity, ordinary voters rejected violent ____________ in May 1928."
           },
           {
             "badge": "ELECTORAL MARGINALISATION",
@@ -1522,7 +1523,7 @@
           },
           {
             "badge": "SIDELINING PARLIAMENT",
-            "stem": "Relying on Hindenburg’s ____________ decrees after March 1930 fatally weakened Reichstag democracy from within."
+            "stem": "When MPs rejected his harsh cuts, ____________ bypassed parliament and ruled through ____________ presidential decrees."
           }
         ],
         "watch_out": "Do not confuse the two crises—1923 hyperinflation destroyed savings through runaway prices, whereas the 1929–1932 Depression caused falling output and six million unemployed.",
@@ -1557,13 +1558,13 @@
           },
           {
             "hint": "Arsonist firefighter tactic",
-            "bullet": "SA stormtroopers fuelled street violence themselves → simultaneously convinced conservative voters only Nazism could restore order"
+            "bullet": "SA stormtroopers fuelled street violence themselves → yet convinced conservative voters that only Nazism could restore order"
           }
         ],
         "stems": [
           {
             "badge": "BOLSHEVIK PANIC",
-            "stem": "Watching the Communist ____________ pass 100 seats and battle in the streets terrified property-owning ____________ families."
+            "stem": "Seeing the Communist Party pass ____________ seats and battle in factory districts terrified ____________ Germany."
           },
           {
             "badge": "TARGETED REASSURANCE",
@@ -1610,7 +1611,7 @@
         "stems": [
           {
             "badge": "TARGETED MESSAGING",
-            "stem": "Propaganda chief ____________ tailored pledges to every group, promising jobless workers ____________ and farmers tariffs."
+            "stem": "Nazi propaganda chief Joseph ____________ tailored pledges to every group, offering jobless workers ____________ and farmers food tariffs."
           },
           {
             "badge": "MODERN REACH",
@@ -1618,7 +1619,7 @@
           },
           {
             "badge": "ORDER AND FEAR",
-            "stem": "By running ____________ and confronting Communists, 400,000 uniformed ____________ reassured fearful middle-class voters."
+            "stem": "Running soup kitchens for the jobless while confronting ____________ helped 400,000 uniformed ____________ project disciplined order."
           }
         ],
         "watch_out": "Goebbels did not rely on one rigid message—he deliberately tailored flexible promises to workers, farmers, shopkeepers, and businessmen alike.",
@@ -1657,18 +1658,18 @@
         "stems": [
           {
             "badge": "LARGEST PARTY",
-            "stem": "Capturing 37.3% and ____________ Reichstag seats in July 1932 doubled Nazi strength, yet remained below a ____________."
+            "stem": "In July 1932, winning 37.3% and ____________ seats made the Nazis the largest ____________ party."
           },
           {
             "badge": "PRESIDENTIAL SNOBBERY",
-            "stem": "Field Marshal ____________ distrusted SA street thuggery and refused to make a former ____________ Chancellor."
+            "stem": "Even after Hitler won 13.4 million ____________ votes, President Hindenburg still refused to make the ____________ Chancellor."
           },
           {
             "badge": "REICHSTAG PARALYSIS",
             "stem": "Because Nazis and Communists blocked any democratic coalition, real power shifted to Hindenburg’s ____________ circle."
           }
         ],
-        "watch_out": "July 1932 was the highest share—37.3%—the Nazis ever won in a free Weimar election; Hitler was never voted straight into the Chancellery by a majority.",
+        "watch_out": "July 1932 was the highest share—37.3%—the Nazis won in a free election; Hitler never won a majority vote for Chancellor.",
         "prose_hash": "88a864092b",
         "prose_fp": "00ab265d",
         "question_hash": "4c74343f69"
@@ -1719,7 +1720,7 @@
             "stem": "Fearing the movement had passed its electoral peak, ____________ urged entering a coalition before support evaporated."
           }
         ],
-        "watch_out": "Even after losing 34 seats in November 1932, the Nazis with 196 seats remained by far the largest party in the Reichstag—weakened, but still indispensable.",
+        "watch_out": "Even after losing 34 seats in November 1932, the Nazis with 196 seats remained the largest party—weakened, yet still vital to any government.",
         "prose_hash": "ea4a8004d0",
         "prose_fp": "e6c4392a",
         "question_hash": "cb89192d80"
@@ -1755,7 +1756,7 @@
         "stems": [
           {
             "badge": "PAPEN’S GAMBLES",
-            "stem": "Leading an unelected ____________, Franz von Papen lifted the ban on the ____________ and dismissed Prussia’s socialist government."
+            "stem": "Leading an unelected Cabinet of ____________, Franz von Papen lifted the ban on the ____________ and dismissed Prussia’s government."
           },
           {
             "badge": "ARMY WARNING",
@@ -1784,7 +1785,7 @@
           },
           {
             "hint": "Secret Cologne meeting",
-            "bullet": "On 4 January 1933, Papen met Hitler secretly at banker Kurt von Schröder’s villa → agreed to topple Schleicher and share power"
+            "bullet": "On 4 January 1933, Papen met Hitler at banker Schröder’s villa → agreed to topple Schleicher and share power"
           }
         ],
         "context": [
@@ -1943,15 +1944,15 @@
         "stems": [
           {
             "badge": "ARSON PRETEXT",
-            "stem": "Seizing upon the arrest of ____________ on 27 February 1933, Hitler and Göring framed the blaze as..."
+            "stem": "After police arrested Dutch communist ____________ inside the burning hall, Hitler and Göring claimed the fire signalled a ____________."
           },
           {
             "badge": "PUBLIC PANIC",
-            "stem": "By spreading sensational press claims of ____________, Nazi leaders engineered widespread fear to justify..."
+            "stem": "Spreading panic about an imminent ____________ let Nazi leaders justify an immediate ____________ on the left."
           },
           {
             "badge": "ELECTORAL TIMING",
-            "stem": "Occurring days before the ____________, this manufactured Communist scare helped a minority Nazi cabinet..."
+            "stem": "Occurring six days before ____________, the blaze convinced frightened middle-class voters that only ____________ could stop civil war."
           }
         ],
         "watch_out": "Van der Lubbe insisted he acted alone—do not state as fact that the KPD organised the fire, only that Hitler claimed they did.",
@@ -1990,7 +1991,7 @@
         "stems": [
           {
             "badge": "EMERGENCY DECREE",
-            "stem": "Using ____________ on 28 February 1933, the Reichstag Fire Decree swept away ____________ and allowed detention without trial."
+            "stem": "Signed by Hindenburg under ____________ on 28 February 1933, the Reichstag Fire Decree suspended ____________ and allowed arrest without trial."
           },
           {
             "badge": "MASS ARRESTS",
@@ -1998,7 +1999,7 @@
           },
           {
             "badge": "ONE-PARTY RULE",
-            "stem": "Smashing ____________ in May 1933 and outlawing all rival parties in ____________ completed Germany’s one-party dictatorship."
+            "stem": "After SA squads smashed ____________ in May 1933, a July law banned all rival parties to create a ____________."
           }
         ],
         "watch_out": "The Reichstag Fire Decree was never repealed—it remained the legal basis for Nazi police arrests without trial right through to 1945.",
@@ -2032,7 +2033,7 @@
             "bullet": "Fulfilled Hitler's post-Munich Putsch strategy → destroying Weimar democracy legally from inside parliament"
           },
           {
-            "hint": "One-party consolidation",
+            "hint": "One-party rule secured",
             "bullet": "Enabled crushing trade unions in May 1933 and outlawing all rival parties in July"
           },
           {
@@ -2043,15 +2044,15 @@
         "stems": [
           {
             "badge": "MARCH ELECTION RESULT",
-            "stem": "Winning ____________ on 5 March 1933 left Hitler short of a solo majority, so he pushed the ____________."
+            "stem": "Winning only 43.9% on ____________ left Hitler short of a majority, so he brought the ____________ before parliament."
           },
           {
             "badge": "INTIMIDATED VOTE",
-            "stem": "With 81 ____________ MPs barred and armed SS ringing the Kroll Opera House, only the ____________ under Otto Wels voted no."
+            "stem": "With 81 Communist MPs barred and armed ____________ ringing the Kroll Opera House, only the ____________ under Otto Wels voted no."
           },
           {
             "badge": "LEGAL DICTATORSHIP",
-            "stem": "Passed by ____________ votes to 94, the Enabling Act handed Hitler four years of lawmaking power without ____________."
+            "stem": "Passing by 444 votes to ____________, the Enabling Act saw the Reichstag surrender its powers for ____________."
           }
         ],
         "watch_out": "Distinguish the two 1933 measures—the February Reichstag Fire Decree suspended civil liberties, whereas the March Enabling Act gave Hitler lawmaking power without parliament.",
@@ -2135,7 +2136,7 @@
         "stems": [
           {
             "badge": "CONSTITUTIONAL VACUUM",
-            "stem": "Within hours of ____________ dying on 2 August 1934, Hitler merged the presidency and chancellorship into ____________."
+            "stem": "Within hours of President ____________ dying on 2 August 1934, Hitler merged both offices as ____________ and Reich Chancellor."
           },
           {
             "badge": "UNCONDITIONAL ALLEGIANCE",
@@ -2186,11 +2187,11 @@
         "stems": [
           {
             "badge": "ELITE TRANSFORMATION",
-            "stem": "Under ____________, the black-uniformed SS grew into a 240,000-man elite vetted for ____________."
+            "stem": "From 1929, police chief ____________ built the black-uniformed SS into 240,000 men vetted for ____________."
           },
           {
             "badge": "CAMP SYSTEM",
-            "stem": "Starting with ____________ in March 1933, SS guards detained political opponents indefinitely under ____________."
+            "stem": "Starting at Dachau near ____________ in March 1933, SS Death’s Head units ran ____________ for Communists and critics."
           },
           {
             "badge": "SURVEILLANCE REACH",
@@ -2237,7 +2238,7 @@
         "stems": [
           {
             "badge": "INFORMER NETWORK",
-            "stem": "With barely ____________ officers across seventy million people, the Gestapo relied on tip-offs from neighbours and ____________."
+            "stem": "Numbering barely 30,000 plainclothes ____________ across seventy million citizens, the Gestapo depended on voluntary reports from neighbours and ____________."
           },
           {
             "badge": "ABOVE THE LAW",
@@ -2245,10 +2246,10 @@
           },
           {
             "badge": "INDEFINITE DETENTION",
-            "stem": "Using ____________, police sent suspected critics straight to ____________ or Sachsenhausen without trial."
+            "stem": "Anyone accused of anti-Nazi ____________ could be held indefinitely under ____________ at Dachau or Sachsenhausen without charge."
           }
         ],
-        "watch_out": "Do not claim the Gestapo had agents on every street corner—there were only around 30,000 officers, so public fear and voluntary informers made them seem everywhere.",
+        "watch_out": "Do not claim the Gestapo stood on every corner—around 30,000 officers relied on public fear and voluntary informers to seem everywhere.",
         "prose_fp": "6b5d4389"
       },
       {
@@ -2329,7 +2330,7 @@
         "stems": [
           {
             "badge": "TACTICAL COMPROMISE",
-            "stem": "Signed in July 1933 to neutralise ____________, the Concordat initially promised Rome protection for ____________."
+            "stem": "Signed in July 1933 to bar ____________ from politics, the Concordat initially promised Rome safe ____________."
           },
           {
             "badge": "TOTALITARIAN RIVALRY",
@@ -2340,7 +2341,7 @@
             "stem": "Staging public show trials of priests on ____________ charges aimed to discredit Catholic moral authority among families."
           }
         ],
-        "watch_out": "Signing the 1933 Concordat was a temporary tactical manoeuvre to neutralise Catholic political opposition, not genuine Nazi respect for Catholicism.",
+        "watch_out": "Signing the 1933 Concordat was a temporary move to silence Catholic political opposition, not genuine Nazi respect for Catholicism.",
         "prose_hash": "ad2ea352be",
         "prose_fp": "0fab205d",
         "question_hash": "ed153182aa"
@@ -2374,7 +2375,7 @@
           },
           {
             "hint": "Theological focus",
-            "bullet": "Most Confessional pastors defended scripture and church autonomy rather than plotting democratic regime change"
+            "bullet": "Most Confessional pastors defended scripture and church independence rather than plotting to overthrow Hitler"
           }
         ],
         "stems": [
@@ -2388,7 +2389,7 @@
           },
           {
             "badge": "CONFESSIONAL DEFIANCE",
-            "stem": "Led by ____________ and Dietrich Bonhoeffer, ____________ pastors joined the Confessional Church to defend Christian independence."
+            "stem": "Founded by Martin Niemöller and ____________ in 1934, the ____________ drew six thousand pastors who insisted Christ ruled the Church."
           }
         ],
         "watch_out": "Keep Protestant and Catholic responses separate—the Reich Church and Confessional Church were Protestant, whereas the 1933 Concordat and Mit Brennender Sorge were Catholic.",
@@ -2474,15 +2475,15 @@
         "stems": [
           {
             "badge": "MASS ACCESSIBILITY",
-            "stem": "Priced affordably at ____________, the People's Receiver lifted German household radio ownership past ____________ by 1939."
+            "stem": "Sold for 76 marks on easy ____________, the People’s Receiver lifted German household radio ownership past ____________ by 1939."
           },
           {
             "badge": "TECHNICAL CENSORSHIP",
-            "stem": "Deliberately built with ____________ alongside prison penalties for foreign listening, sets shut out stations like the BBC."
+            "stem": "Built with limited reception ____________ and backed by foreign broadcast bans, sets shut out stations like the ____________."
           },
           {
             "badge": "COMMUNAL REACH",
-            "stem": "Combined with 6,000 ____________ in workplaces and streets, Nazi broadcasts became unavoidable in daily life."
+            "stem": "Alongside cheap home sets, 6,000 ____________ in squares, cafés, and factories ensured nobody escaped ____________."
           }
         ],
         "watch_out": "Owning a Volksempfänger did not just entertain families—its deliberately restricted range trapped listeners inside an echo chamber free from foreign news.",
@@ -2509,7 +2510,7 @@
         "context": [
           {
             "hint": "Weimar chaos contrast",
-            "bullet": "Disciplined torchlight order deliberately contrasted with memories of fractious Weimar coalitions and street brawls"
+            "bullet": "Disciplined torchlight order deliberately contrasted with memories of divided Weimar coalitions and street brawls"
           },
           {
             "hint": "Crowd conformity pressure",
@@ -2519,11 +2520,11 @@
         "stems": [
           {
             "badge": "CROWD IMMERSION",
-            "stem": "Gathering up to ____________ uniformed participants at Nuremberg submerged individual doubts beneath collective belonging."
+            "stem": "At Nuremberg every September, ____________ uniformed SA, SS, and Hitler Youth marchers paraded with torches beneath ____________."
           },
           {
             "badge": "THEATRICAL DESIGN",
-            "stem": "Architect ____________ encircled Zeppelin Field with 152 searchlights to create an awe-inspiring ____________."
+            "stem": "Nazi chief architect Albert ____________ encircled Zeppelin Field with 152 anti-aircraft searchlights to stage his famous ____________."
           },
           {
             "badge": "NATIONWIDE REACH",
@@ -2552,7 +2553,7 @@
           },
           {
             "hint": "Racial myth punctured",
-            "bullet": "African American athlete Jesse Owens won four golds and broke records → undermined Aryan supremacy"
+            "bullet": "African American athlete Jesse Owens won four golds and broke records → undercut Aryan racial claims"
           }
         ],
         "context": [
@@ -2572,7 +2573,7 @@
           },
           {
             "badge": "DOMESTIC PRESTIGE",
-            "stem": "Topping the medal table with ____________ inside a vast 100,000-seat arena bolstered pride in national recovery."
+            "stem": "Topping the medal table with ____________ inside a vast 100,000-seat arena boosted pride in national recovery."
           },
           {
             "badge": "UNINTENDED BACKFIRE",
@@ -2623,7 +2624,7 @@
           },
           {
             "badge": "STONE MONUMENTALISM",
-            "stem": "Replacing jazz and ____________ design with Albert Speer’s neoclassical buildings left German culture imposing yet stripped of ____________."
+            "stem": "Replacing jazz music and ____________ glass flats with Speer’s monumental stone buildings stripped German culture of ____________."
           }
         ],
         "watch_out": "Ironically, Munich’s 1937 Degenerate Art exhibition drew far more visitors than the official Nazi art show—proof that many Germans still craved modern culture.",
@@ -2717,7 +2718,7 @@
           },
           {
             "badge": "SHATTERED BY 1938",
-            "stem": "Yet persistent ____________ combined with Gestapo infiltration allowed the regime to break most networks before war."
+            "stem": "Despite brave sabotage and ____________, continuing socialist-communist splits and Gestapo spies broke both networks before ____________."
           }
         ],
         "watch_out": "Left-wing underground cells kept anti-Nazi ideas alive, yet fierce SPD-KPD rivalry and Gestapo arrests prevented them threatening Hitler's grip on power.",
@@ -2799,7 +2800,7 @@
         "stems": [
           {
             "badge": "AFFLUENT SUBCULTURE",
-            "stem": "Drawn mainly from ____________ families in cities like Hamburg, Swing Youth rebelled through lifestyle rather than politics."
+            "stem": "Drawn from wealthier homes in ____________ and Berlin, Swing Youth defied Nazi conformity with foreign records and ____________."
           },
           {
             "badge": "CULTURAL REJECTION",
@@ -2807,7 +2808,7 @@
           },
           {
             "badge": "RACIAL DEFIANCE",
-            "stem": "Accepting ____________ into illegal dance clubs infuriated Himmler, triggering Gestapo closures and camp detentions."
+            "stem": "Welcoming Jewish friends into secret ____________ where teenagers jitterbugged to Louis Armstrong infuriated ____________, who ordered raids and camp arrests."
           }
         ],
         "watch_out": "Exam questions frequently contrast youth groups: Edelweiss Pirates were working-class street hikers, whereas Swing Youth were middle-class urban jazz fans.",
@@ -2840,13 +2841,13 @@
           },
           {
             "hint": "Non-revolutionary aims",
-            "bullet": "Pre-war church critics mostly defended religious autonomy rather than calling to overthrow the Nazi state"
+            "bullet": "Pre-war church critics mostly defended religious freedom rather than calling to overthrow the Nazi state"
           }
         ],
         "stems": [
           {
             "badge": "PROTESTANT RESISTANCE",
-            "stem": "Co-founding the ____________ in 1934, Pastor ____________ preached openly against Nazi interference until his 1937 arrest."
+            "stem": "In 1934, Protestant pastor ____________ co-founded the ____________ and preached boldly until his 1937 arrest."
           },
           {
             "badge": "CATHOLIC PROTEST",
@@ -3030,7 +3031,7 @@
           },
           {
             "badge": "HUMAN TOLL",
-            "stem": "More than ____________ German citizens—disproportionately working-class—lost their right to have children against their will."
+            "stem": "Between 1934 and 1939, over ____________ German citizens—half of them women—were sterilised against their will."
           },
           {
             "badge": "MARRIAGE SCREENING",
@@ -3094,7 +3095,7 @@
         "passage": [
           {
             "hint": "Combat sports focus",
-            "bullet": "Baldur von Schirach's Hitlerjugend prioritised boxing, obstacle courses, and rifle shooting over classroom study"
+            "bullet": "Baldur von Schirach's Hitlerjugend put fitness, route marches, and rifle shooting ahead of classroom study"
           },
           {
             "hint": "Weekend fieldcraft camps",
@@ -3141,7 +3142,7 @@
         "passage": [
           {
             "hint": "Age-staged youth leagues",
-            "bullet": "Girls joined the Young Girls’ League at ten, then entered the League of German Maidens BDM at fourteen in white blouses"
+            "bullet": "Girls joined the Young Girls’ League at ten, then entered the League of German Maidens at fourteen in white blouses"
           },
           {
             "hint": "Fitness and domestic skills",
@@ -3173,7 +3174,7 @@
           },
           {
             "badge": "RACIAL CONDITIONING",
-            "stem": "Through lessons in ____________, BDM leaders instructed girls to choose only healthy ____________ husbands."
+            "stem": "Through lessons in racial ____________, BDM leaders instructed teenage girls to marry healthy ____________ husbands."
           }
         ],
         "watch_out": "Do not describe the BDM as purely indoor housework—outdoor sport, hikes, and summer camps made the league genuinely popular with many teenage girls.",
@@ -3208,7 +3209,7 @@
         "stems": [
           {
             "badge": "ELIMINATING RIVALS",
-            "stem": "To monopolise leisure time, authorities systematically banned ____________ before passing the first Hitler Youth Law in ____________."
+            "stem": "To control youth leisure time, authorities banned or absorbed ____________ before passing the first Hitler Youth Law in ____________."
           },
           {
             "badge": "CLOSING LOOPHOLES",
@@ -3219,7 +3220,7 @@
             "stem": "Replacing fun campfires with harsh military drill actually pushed resentful teenagers toward dissident groups like ____________."
           }
         ],
-        "watch_out": "Distinguish the two laws: the December 1936 law established the principle of state youth service, while the March 1939 Youth Service Duty made attendance strictly compulsory.",
+        "watch_out": "Separate the two laws: December 1936 made the HJ the sole official group, whereas March 1939 made membership legally compulsory.",
         "prose_hash": "6e5abace81",
         "prose_fp": "a8308b25",
         "question_hash": "7962ef2cdf"
@@ -3253,10 +3254,10 @@
         "stems": [
           {
             "badge": "STAFFROOM PURGE",
-            "stem": "Using the ____________, authorities dismissed Jewish and politically unreliable educators within months of taking power."
+            "stem": "Under the April 1933 ____________, authorities sacked Jewish, socialist, and democratic teachers within months of taking power."
           },
           {
-            "badge": "IDEOLOGICAL RETRAINING",
+            "badge": "STAFFROOM TRAINING CAMPS",
             "stem": "Enrolling 97% of staff, the ____________ drilled teachers in racial biology during mandatory holiday camps."
           },
           {
@@ -3300,11 +3301,11 @@
         "stems": [
           {
             "badge": "CURRICULUM REWRITE",
-            "stem": "Under Education Minister ____________, schools doubled ____________ to 15% and rewrote history around racial struggle."
+            "stem": "Education Minister Bernhard Rust rewrote ____________ across Germany and doubled timetable hours for ____________ to 15%."
           },
           {
             "badge": "SUBJECT INDOCTRINATION",
-            "stem": "Compulsory ____________ taught skull measurement, while maths sums calculated ____________ and the cost of disabled care."
+            "stem": "Lessons in compulsory racial ____________ taught skull measurement, while maths sums calculated ____________ and disabled care costs."
           },
           {
             "badge": "ELITE CADRES",
@@ -3396,7 +3397,7 @@
         "stems": [
           {
             "badge": "LABOUR CONSCRIPTION",
-            "stem": "Made compulsory in ____________ for men aged 18 to 25, the ____________ required six months of manual camp service."
+            "stem": "Made compulsory in July ____________ for men aged eighteen to twenty-five, the ____________ required six months of camp labour."
           },
           {
             "badge": "BARRACKS DISCIPLINE",
@@ -3439,7 +3440,7 @@
         "stems": [
           {
             "badge": "MILITARY DRAFT",
-            "stem": "Reintroducing ____________ in March 1935 removed 1.4 million young men from the labour market into the Wehrmacht."
+            "stem": "Breaking Versailles in March 1935, Hitler reintroduced ____________ and expanded the army to ____________ soldiers by 1939."
           },
           {
             "badge": "STATISTICAL EXCLUSIONS",
@@ -3488,7 +3489,7 @@
           },
           {
             "badge": "WORKPLACE CONDITIONS",
-            "stem": "Meanwhile, ____________ improved factory canteens and washrooms, even though employees had to complete upgrades unpaid."
+            "stem": "Inside German factories, the ____________ scheme urged bosses to improve washrooms and canteens, though workers often painted ____________."
           },
           {
             "badge": "UNFULFILLED PROMISE",
@@ -3511,7 +3512,7 @@
           },
           {
             "hint": "Guns before butter",
-            "bullet": "Prioritising weapons pushed average factory weeks from 43 to nearly 49 hours by 1939 → curbed butter, meat, and fruit imports"
+            "bullet": "Putting guns before butter pushed factory weeks from 43 to nearly 49 hours → curbed butter, meat, and fruit"
           },
           {
             "hint": "Mixed living standards",
@@ -3535,7 +3536,7 @@
           },
           {
             "badge": "LONGER WORKING HOURS",
-            "stem": "Choosing ____________ over consumer goods pushed average factory weeks from 43 to nearly ____________ hours by 1939."
+            "stem": "Putting guns before butter pushed ____________ weeks from forty-three to nearly ____________ hours by 1939."
           },
           {
             "badge": "WORKER TRADE-OFFS",
@@ -3575,7 +3576,7 @@
         ],
         "stems": [
           {
-            "badge": "IDEOLOGICAL FOUNDATION",
+            "badge": "RACIAL HIERARCHY",
             "stem": "Rooted in biological racism, Nazi propaganda ranked Aryan ____________ at the top and branded minorities ____________."
           },
           {
@@ -3584,10 +3585,10 @@
           },
           {
             "badge": "EUGENIC COMPULSION",
-            "stem": "In July 1933, ____________ ordered the forced sterilisation of roughly ____________ disabled citizens."
+            "stem": "In July 1933, a new ____________ ordered forced sterilisation for around ____________ people with disabilities."
           }
         ],
-        "watch_out": "German Jews made up less than 1% of the 1933 population and were deeply integrated—early boycotts relied on SA intimidation while July 1933 eugenics launched state sterilisation.",
+        "watch_out": "German Jews were under 1% of the 1933 population—early SA boycotts targeted shops before July 1933 laws began forced sterilisation.",
         "prose_hash": "73ddf4d821",
         "prose_fp": "952b996e",
         "question_hash": "b8fc4328ed"
@@ -3627,18 +3628,18 @@
         "stems": [
           {
             "badge": "RACIAL PERSECUTION",
-            "stem": "Rooted in ____________, Nazi policy branded Slavs inferior and interned ____________ inside camps like Berlin-Marzahn."
+            "stem": "Driven by Social Darwinist ideas, Nazi policy branded ____________ inferior and interned ____________ inside camps like Berlin-Marzahn."
           },
           {
             "badge": "PARAGRAPH 175 CRACKDOWN",
-            "stem": "Tightening criminal ____________ in 1935 led to nearly 50,000 convictions and sent gay men to camps in ____________."
+            "stem": "Tightening criminal Paragraph 175 in ____________ led to nearly 50,000 convictions and sent gay men to camps wearing ____________."
           },
           {
             "badge": "EUGENIC PROPAGANDA",
-            "stem": "Alongside forced ____________, state propaganda films conditioned citizens to resent people with ____________ as costly burdens."
+            "stem": "Alongside forced sterilisations, state films urged ____________ to view people with ____________ as costly burdens."
           }
         ],
-        "watch_out": "Do not narrow Nazi persecution to Jewish citizens alone—Roma and Sinti, Slavs, gay men, and people with disabilities were all systematically targeted.",
+        "watch_out": "Do not narrow Nazi persecution to Jewish citizens alone—Roma and Sinti, Slavs, gay men, and disabled people were all deliberately targeted.",
         "prose_fp": "e449223d"
       },
       {
@@ -3674,7 +3675,7 @@
           },
           {
             "badge": "BIOLOGICAL SEPARATION",
-            "stem": "Simultaneously, the Law for the Protection of German Blood criminalised ____________ between Jews and Aryans."
+            "stem": "At the same time, the Law for the Protection of German Blood outlawed ____________ between Jews and Aryans."
           },
           {
             "badge": "RACIAL DEFINITION",
@@ -3727,7 +3728,7 @@
           },
           {
             "badge": "CAMP ESCALATION",
-            "stem": "Rounding up ____________ Jewish men into concentration camps shifted policy from gradual laws to mass terror."
+            "stem": "Over the following days, Gestapo officers marched ____________ Jewish men into camps to terrorise families into ____________."
           }
         ],
         "watch_out": "Goebbels claimed Kristallnacht was spontaneous public anger, yet secret orders telling police not to intervene prove it was state-directed terror.",
@@ -3772,11 +3773,11 @@
           },
           {
             "badge": "ECONOMIC SEIZURE",
-            "stem": "Through compulsory ____________, Jewish businesses and homes were handed to Aryan buyers for a fraction of their value."
+            "stem": "Under compulsory rules known as ____________, Jewish businesses and homes were handed to ____________ for tiny sums."
           },
           {
             "badge": "FORCED EXODUS",
-            "stem": "Supervised by Heydrich's ____________, persecution forced over half of German Jews out before war began in 1939."
+            "stem": "Pressed by Heydrich’s office for ____________ in 1939, roughly half of Germany’s ____________ fled abroad penniless before war."
           }
         ],
         "watch_out": "Prior to September 1939, Nazi policy aimed at economic plunder and forced emigration—systematic mass extermination camps began later during World War Two.",

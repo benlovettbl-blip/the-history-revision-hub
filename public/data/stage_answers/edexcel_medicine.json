@@ -1,5 +1,6 @@
 {
   "unit_id": "edexcel_medicine",
+  "plain_english_verified": true,
   "lessons": {
     "lesson_1_1": [
       {
@@ -21,7 +22,7 @@
         "context": [
           {
             "hint": "Parish doom paintings",
-            "bullet": "Vivid church wall paintings of Hell → reinforced daily fear of divine judgement among illiterate peasants"
+            "bullet": "Vivid church wall paintings of Hell → kept fear of divine judgement alive among ordinary villagers"
           },
           {
             "hint": "Invisible microbes unknown",
@@ -35,15 +36,15 @@
         "stems": [
           {
             "badge": "DIVINE AUTHORITY",
-            "stem": "Dominated by the ____________, medieval Christians interpreted sudden epidemics not as physical malfunctions, but as ____________."
+            "stem": "Because the Roman Catholic Church dominated medieval life, Christians saw sudden epidemics not as physical failure, but as ____________."
           },
           {
             "badge": "SIN & PURGATORY",
-            "stem": "Rooted in teachings on ____________ and shortening time in ____________, communities prioritised prayer, fasting, and..."
+            "stem": "Rooted in teachings on ____________ and shortening time in Purgatory, medieval communities turned to ____________ and fasting first."
           },
           {
             "badge": "WIDER WORLDVIEW",
-            "stem": "Lacking any scientific concept of ____________, illiterate parishioners surrounded by church imagery naturally blamed..."
+            "stem": "Without any scientific knowledge of ____________, ordinary villagers surrounded by church doom paintings naturally blamed ____________ for sickness."
           }
         ],
         "watch_out": "Medieval Christians did not reject all earthly remedies—they prayed and confessed first because saving the immortal soul outweighed curing the mortal body.",
@@ -88,7 +89,7 @@
           },
           {
             "badge": "ENFORCED EXILE",
-            "stem": "Following formal separation ceremonies, sufferers were banished to ____________ and compelled to carry ____________ along rural roads."
+            "stem": "After formal separation ceremonies, leprosy sufferers were banished to ____________ and forced to carry ____________ along rural roads."
           },
           {
             "badge": "RELIGIOUS PARADOX",
@@ -129,7 +130,7 @@
         "stems": [
           {
             "badge": "CLINICAL TIMING",
-            "stem": "Guided by illustrated ____________, university physicians refused to bleed or operate until ____________ favoured the affected organ."
+            "stem": "Using illustrated parchment charts, university physicians checked ____________ carefully before ordering bloodletting or ____________ on any patient."
           },
           {
             "badge": "PLAGUE CAUSATION",
@@ -252,15 +253,15 @@
         "passage": [
           {
             "hint": "Natural bodily causes",
-            "bullet": "Natural bodily causes → physical fluid imbalances rather than evil spirits"
+            "bullet": "Classical medicine taught disease had physical natural causes → doctors observed pulse, fever, and rashes at the bedside"
           },
           {
             "hint": "Galen’s Latin texts",
-            "bullet": "Galen’s Latin texts → preserved Roman medical books studied at Oxford and Cambridge"
+            "bullet": "Monastic libraries copied Galen’s Latin treatises by hand → professors at Oxford and Cambridge taught every page as truth"
           },
           {
-            "hint": "Fixed university dogma",
-            "bullet": "Fixed university dogma → taught as unchallengeable truth without fresh dissection"
+            "hint": "Book debates over tests",
+            "bullet": "Students trained through book debates for years → rarely tested Galen’s claims through fresh human dissection"
           }
         ],
         "context": [
@@ -275,19 +276,19 @@
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "CLASSICAL TRAINING",
+            "stem": "Inside medieval university faculties, medical students trained through book debates on ____________ rather than performing ____________."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "BEDSIDE CLUES",
+            "stem": "Drawing on ancient Greek texts, educated doctors checked a patient’s ____________, fever, and ____________ for natural causes."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "CHURCH BOOKSTORES",
+            "stem": "Because monastic libraries copied ____________ by hand, professors treated his Roman medical treatises as ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Students debated Galen’s pages at Oxford and Cambridge without testing his claims through fresh human dissection.",
+        "watch_out": "Medieval university students debated Galen’s Latin books at Oxford and Cambridge without testing his anatomical claims through fresh human dissection.",
         "prose_fp": "87f9a047"
       },
       {
@@ -327,7 +328,7 @@
           },
           {
             "badge": "ENDURING PRESTIGE",
-            "stem": "Backed by ____________ and flexible enough to explain every symptom, humoral theory went unquestioned for centuries."
+            "stem": "Backed by ancient Greek tradition and ____________, humoral theory could explain every symptom and went unquestioned for centuries."
           }
         ],
         "watch_out": "Medieval belief in the Four Humours was rational, not foolish—sufferers genuinely observed blood, phlegm, and vomit changing during fevers and winter chills.",
@@ -368,7 +369,7 @@
           },
           {
             "badge": "PRACTICAL REMEDIES",
-            "stem": "Accordingly, physicians prescribed ____________ to cool hot fevers while countering excess phlegm with ____________."
+            "stem": "To rebalance excess humours, physicians prescribed ____________ to cool hot fevers while treating cold phlegm with ____________."
           },
           {
             "badge": "HIDDEN FLAW",
@@ -454,15 +455,15 @@
         "stems": [
           {
             "badge": "URBAN STENCH",
-            "stem": "Surrounded by overflowing ____________ and rotting ____________ in crowded towns, physicians naturally linked foul smells to mass sickness."
+            "stem": "In crowded medieval towns choked with ____________ and rotting offal, physicians naturally linked foul smells to ____________."
           },
           {
-            "badge": "HUMORAL MECHANISM",
-            "stem": "According to ____________, breathing pestilential vapours poisoned the lungs and threw ____________ out of equilibrium."
+            "badge": "MIASMA VAPOURS",
+            "stem": "Physicians believed breathing in ____________ poisoned the lungs and threw ____________ inside the body out of balance."
           },
           {
             "badge": "CIVIC RESPONSE",
-            "stem": "Consequently, municipal councils ordered ____________ and burned ____________ to purify corrupt air during epidemics."
+            "stem": "To fight bad air during outbreaks, town councils ordered street dung cleared and burned ____________ to ____________."
           }
         ],
         "watch_out": "Miasma blamed poisonous foul-smelling vapours themselves, not airborne bacteria—germs remained completely unknown until Louis Pasteur's work in 1861.",
@@ -501,7 +502,7 @@
         "stems": [
           {
             "badge": "SPIRITUAL FIRST AID",
-            "stem": "Believing that God sent sickness to punish sin, medieval families prioritised ____________, fasting, and ____________ before taking herbs."
+            "stem": "Because medieval families believed God sent sickness to punish sin, they put ____________ and fasting before ____________."
           },
           {
             "badge": "EPIDEMIC EXTREMES",
@@ -550,11 +551,11 @@
           },
           {
             "badge": "VARIED TECHNIQUES",
-            "stem": "Using sharp ____________, heated ____________, or freshwater ____________ on delicate skin, practitioners bled young and old alike."
+            "stem": "To drain excess blood, practitioners opened veins with sharp ____________ or applied ____________ onto scratched skin."
           },
           {
             "badge": "WIDESPREAD HABIT",
-            "stem": "Accessible via local ____________ and repeated each spring as ____________, routine bleeding dangerously weakened sick patients."
+            "stem": "Available through local town barber-surgeons, routine spring ____________ often left already sick patients dangerously ____________."
           }
         ],
         "watch_out": "Physicians rarely held the fleam themselves—they diagnosed the humour and checked star charts, while lower-status barber-surgeons performed the bleeding.",
@@ -665,7 +666,7 @@
           },
           {
             "hint": "Purifying indoor air",
-            "bullet": "Burned fragrant lavender indoors and smoky tar barrels outside → aimed to neutralise pestilential vapours before sickness struck"
+            "bullet": "Burned fragrant lavender indoors and smoky tar barrels outside → aimed to clear foul vapours before sickness struck"
           }
         ],
         "context": [
@@ -732,7 +733,7 @@
           },
           {
             "badge": "ELITE CLIENTELE",
-            "stem": "Charging exorbitant ____________, these learned doctors served ____________ exclusively while leaving manual cutting to craftsmen."
+            "stem": "With fewer than a hundred qualified doctors in England, only ____________ could afford a university physician’s ____________."
           },
           {
             "badge": "GEOGRAPHIC EXCLUSION",
@@ -773,15 +774,15 @@
         "stems": [
           {
             "badge": "PRACTICAL TRAINING",
-            "stem": "Operating through regulated ____________ rather than universities, apothecaries mastered mixing ____________ and mineral powders."
+            "stem": "Trained through regulated guild ____________ rather than universities, apothecaries mastered mixing local herbs and ____________."
           },
           {
             "badge": "AFFORDABLE RETAIL",
-            "stem": "Townspeople avoided steep ____________ by consulting shop counters directly for inexpensive ____________ and warming cordials."
+            "stem": "Ordinary townspeople avoided high ____________ by buying inexpensive ____________ and chest cordials straight from apothecary shops."
           },
           {
             "badge": "TRADE CONNECTIONS",
-            "stem": "Importing ____________ alongside local plants let apothecaries supply both modest craftworkers and wealthy households."
+            "stem": "By blending local garden herbs with ____________, apothecaries stocked cheap remedies for workers and luxury compounds for the rich."
           }
         ],
         "watch_out": "Apothecaries were skilled guild tradesmen, not ignorant street quacks—they served seven-year apprenticeships and mixed complex prescriptions for physicians too.",
@@ -818,15 +819,15 @@
         "stems": [
           {
             "badge": "CRAFT APPRENTICESHIP",
-            "stem": "Educated through hands-on ____________ rather than Latin faculties, barber-surgeons shared sharp razors and trade status with ____________."
+            "stem": "Trained through hands-on guild apprenticeships rather than ____________, barber-surgeons shared sharp razors and trade status with ____________."
           },
           {
             "badge": "OPERATIVE DUTIES",
-            "stem": "Handling messy ____________, tooth extraction, and emergency ____________ placed them socially far beneath scholarly physicians."
+            "stem": "Because barber-surgeons handled bloody ____________ and tooth extraction, elite scholarly physicians looked down on them as ____________."
           },
           {
             "badge": "SURGICAL RISKS",
-            "stem": "Lacking ____________ or antiseptics, sealing wounds with red-hot irons caused severe shock and fatal ____________."
+            "stem": "Working without anaesthetics or ____________, surgeons sealed wounds with ____________, causing agonising shock and fatal gangrene."
           }
         ],
         "watch_out": "Low social status did not mean zero skill—experienced surgeons like John Arderne developed effective opium pain salves and practical battlefield operations.",
@@ -857,7 +858,7 @@
           },
           {
             "hint": "Clean monastic plumbing",
-            "bullet": "Monastery piped water systems, herb gardens, and regular laundry → offered cleaner recovery spaces than crowded urban tenements"
+            "bullet": "Monastery piped water systems, herb gardens, and regular laundry → offered cleaner recovery spaces than crowded town streets"
           }
         ],
         "stems": [
@@ -912,11 +913,11 @@
           },
           {
             "badge": "HOUSEHOLD SKILL",
-            "stem": "Guided by handwritten ____________ and local herb gardens, mothers and wise women brewed remedies and delivered all ____________."
+            "stem": "Using handwritten recipe books called ____________ and cottage herbs, mothers and wise women delivered all ____________."
           },
           {
-            "badge": "INSTITUTIONAL BARRIERS",
-            "stem": "Legally excluded from ____________, female healers nursed communities at home despite risking ____________ when patients died."
+            "badge": "GUILD & DEGREE BANS",
+            "stem": "Barred from university medical degrees, village ____________ still nursed sick neighbours despite risking ____________ when patients died."
           }
         ],
         "watch_out": "Do not assume medieval women were absent from healthcare because universities banned them—women delivered the vast majority of everyday nursing and midwifery.",
@@ -1004,11 +1005,11 @@
           },
           {
             "badge": "LETHAL SPEED",
-            "stem": "Victims died within ____________ at nearly ____________ mortality, wiping out whole households before help arrived."
+            "stem": "Attacking the lungs directly, pneumonic plague killed victims within ____________ at nearly ____________ death rates."
           },
           {
             "badge": "WINTER CROWDING",
-            "stem": "Huddling inside unventilated ____________ alongside close attendance by ____________ accelerated airborne transmission across villages."
+            "stem": "Families huddling inside unventilated cottages spread ____________ rapidly through coughing without needing ____________ at all."
           }
         ],
         "watch_out": "Medieval chroniclers did not diagnose two separate bacterial strains—they saw one pestilence, whereas modern historians distinguish flea-borne bubonic from airborne pneumonic plague.",
@@ -1048,15 +1049,15 @@
             "stem": "Blaming the epidemic on ____________ and foul air rather than bacteria meant medieval remedies never targeted the true infection."
           },
           {
-            "badge": "HARMFUL SYMPATHETIC CURES",
-            "stem": "Folk practices like ____________ or strapping ____________ onto groin sores introduced lethal septicaemia."
+            "badge": "HARMFUL FOLK CURES",
+            "stem": "Folk cures such as lancing buboes or strapping ____________ onto groin sores introduced lethal ____________."
           },
           {
             "badge": "ELITE HELPLESSNESS",
-            "stem": "Even nobles swallowing ____________ or enduring repeated ____________ died at catastrophic rates because no remedy killed bacteria."
+            "stem": "Even wealthy nobles swallowing ____________ or enduring repeated ____________ died because no medieval remedy killed plague bacteria."
           }
         ],
-        "watch_out": "Strapping a plucked live hen to a bubo was not random madness—it followed sympathetic logic trying to draw poison out, though it worsened bacterial infection.",
+        "watch_out": "Strapping a plucked live hen to a bubo followed medieval logic trying to draw poison out, yet it worsened deadly bacterial blood poisoning.",
         "prose_hash": "3d977244da",
         "prose_fp": "103bf719",
         "question_hash": "824e97f9e7"
@@ -1101,7 +1102,7 @@
             "stem": "Because authorities knew nothing of ____________, shutting families under ____________ doomed healthy relatives indoors."
           }
         ],
-        "watch_out": "Edward III's 1349 cleaning orders prove medieval rulers did take rational public health action—it failed because miasma missed rat fleas, not because people ignored filth.",
+        "watch_out": "Edward III’s 1349 cleaning orders prove medieval rulers took rational action—it failed because miasma missed rat fleas, not because people ignored filth.",
         "prose_hash": "efaef815de",
         "prose_fp": "94a4ee73",
         "question_hash": "1e7c1ccb43"
@@ -1139,11 +1140,11 @@
           },
           {
             "badge": "BARGAINING POWER",
-            "stem": "Surviving labourers demanded ____________ and moved freely between manors, eroding traditional ____________."
+            "stem": "Because farms lacked workers, surviving peasants demanded ____________ and moved freely between estates, weakening ____________."
           },
           {
             "badge": "POLITICAL BACKLASH",
-            "stem": "When landlords enforced wage caps through the ____________, bitter resistance culminated in the ____________."
+            "stem": "When Parliament tried freezing wages through the ____________, deep peasant anger eventually erupted in the ____________."
           }
         ],
         "watch_out": "Keep social and medical impacts distinct in exam answers—the Black Death weakened feudalism through labour shortages, yet left medieval medical ideas almost unchanged.",
@@ -1186,7 +1187,7 @@
           },
           {
             "badge": "IDENTICAL ACCURACY",
-            "stem": "Mass-producing uniform editions and detailed ____________ removed scribe errors and let European scholars debate breakthroughs simultaneously."
+            "stem": "Mass-producing uniform editions and detailed ____________ removed copyist errors and let European scholars debate ____________."
           },
           {
             "badge": "VERNACULAR ACCESS",
@@ -1235,7 +1236,7 @@
           },
           {
             "badge": "WIDER RENAISSANCE SHIFT",
-            "stem": "Combined with lifelike ____________ and weaker Church censorship, humanist inquiry laid the intellectual foundation for Vesalius."
+            "stem": "Alongside lifelike Renaissance art and weaker Church censorship, ____________ laid the groundwork for ____________."
           }
         ],
         "watch_out": "Renaissance humanists did not start out trying to destroy ancient writers—recovering pure Greek texts of Galen revealed contradictions that pushed them toward human dissection.",
@@ -1280,10 +1281,10 @@
           },
           {
             "badge": "NEW TOOLS",
-            "stem": "Using ____________ and air pumps, Fellows investigated living physiology directly rather than reciting ancient Latin authorities."
+            "stem": "Using microscopes and air pumps, ____________ investigated living bodies directly rather than reciting ____________."
           }
         ],
-        "watch_out": "King Charles II gave the Royal Society prestige and a Royal Charter in 1662, not massive taxpayer funding—Fellows paid subscriptions to fund their own experiments.",
+        "watch_out": "Charles II gave the Royal Society prestige and a 1662 Royal Charter, not massive state funding—Fellows paid subscriptions themselves.",
         "prose_hash": "26caeb2924",
         "prose_fp": "9ad7af38",
         "question_hash": "a7f78a7ea2"
@@ -1366,7 +1367,7 @@
           },
           {
             "badge": "OPTICAL & CAUSAL LIMITS",
-            "stem": "Distorted by blurry ____________ and lacking any proof microbes caused disease, physicians kept blaming ____________ and humours."
+            "stem": "Blurry colour fringes on early ____________ left physicians without proof of microbes, so they kept blaming ____________."
           },
           {
             "badge": "CONCEPTUAL BARRIER",
@@ -1413,7 +1414,7 @@
           },
           {
             "badge": "CLINICAL LOGGING",
-            "stem": "Meticulously recording ____________, skin tone, and fever stages showed him nature often recovered better without harsh ____________."
+            "stem": "Carefully recording a patient’s ____________, skin tone, and fever stages showed Sydenham that nature often recovered without ____________."
           },
           {
             "badge": "EMPIRICAL NETWORK",
@@ -1438,7 +1439,7 @@
           },
           {
             "hint": "Bedside proof over dogma",
-            "bullet": "Championed cinchona and opium laudanum tincture because clinical results worked → prioritised outcomes over ancient theory"
+            "bullet": "Championed cinchona and opium laudanum because clinical results worked → put patient outcomes above ancient theory"
           }
         ],
         "context": [
@@ -1462,7 +1463,7 @@
           },
           {
             "badge": "GLOBAL EMPIRICISM",
-            "stem": "Arriving via ____________ trade and overcoming suspicion of Jesuit bark, cinchona proved ____________ outweighed ancient authority."
+            "stem": "Brought from Peru through ____________ trade, cinchona bark proved real ____________ at the bedside outweighed ancient authority."
           }
         ],
         "watch_out": "Sydenham did not know mosquitoes spread malaria parasites or isolate pure chemical quinine—he proved empirically at the bedside that Peruvian cinchona bark worked.",
@@ -1503,7 +1504,7 @@
           },
           {
             "badge": "COOL THERAPY",
-            "stem": "Sydenham ordered fresh ____________, removed heavy quilts, and nourished patients gently with ____________."
+            "stem": "To cool feverish smallpox sufferers, Sydenham threw open ____________ and served light broths with ____________."
           },
           {
             "badge": "CLINICAL OUTCOME",
@@ -1527,7 +1528,7 @@
             "bullet": "Proved different people with the same disease showed identical core symptoms → destroyed Galen's personal humoral theory"
           },
           {
-            "hint": "Separating measles and scarlet fever",
+            "hint": "Separating similar fevers",
             "bullet": "Published Observationes Medicae in 1676 distinguishing measles from scarlet fever → founded accurate differential diagnosis"
           }
         ],
@@ -1544,11 +1545,11 @@
         "stems": [
           {
             "badge": "SPECIES CLASSIFICATION",
-            "stem": "Borrowing taxonomy from ____________, Sydenham grouped illnesses into uniform ____________ rather than unique personal humoral upsets."
+            "stem": "Borrowing classification methods from ____________, Sydenham grouped illnesses into uniform ____________ rather than unique personal imbalances."
           },
           {
             "badge": "DIFFERENTIAL DIAGNOSIS",
-            "stem": "In his 1676 treatise ____________, comparing shared symptom patterns allowed him to separate ____________ from ____________."
+            "stem": "In his 1676 Latin textbook ____________, comparing symptom patterns allowed Sydenham to separate measles from ____________."
           },
           {
             "badge": "THERAPEUTIC IMPACT",
@@ -1596,8 +1597,8 @@
             "stem": "Without any knowledge of ____________, even Sydenham attributed epidemics to ____________ and retained purges for several illnesses."
           },
           {
-            "badge": "EVERYDAY CONTINUITY",
-            "stem": "Driven by patient expectations and seen during the 1665 ____________, traditional ____________ persisted throughout the eighteenth century."
+            "badge": "EVERYDAY HABITS",
+            "stem": "Driven by patient expectations and seen during the 1665 ____________, traditional ____________ lasted throughout the eighteenth century."
           }
         ],
         "watch_out": "Avoid portraying Sydenham as a modern germ scientist—he blamed atmospheric miasma for epidemics and still prescribed bleeding and purging for many non-feverish conditions.",
@@ -1685,11 +1686,11 @@
           },
           {
             "badge": "PAN-EUROPEAN REACH",
-            "stem": "Over two hundred layered ____________ allowed universities across Europe to verify identical ____________ simultaneously."
+            "stem": "Over two hundred layered woodcuts allowed ____________ across Europe to study identical ____________ at the same time."
           },
           {
             "badge": "REPLACING MANUSCRIPTS",
-            "stem": "Superseding distorted monastic ____________, numbered plates established visual accuracy as essential to medical science."
+            "stem": "Replacing distorted hand-copied monastic ____________, numbered printed plates set visual accuracy as the standard for ____________."
           }
         ],
         "watch_out": "Vesalius did not achieve The Fabrica in isolation—its impact depended equally on Renaissance studio artists and Basel's movable-type printing technology.",
@@ -1706,7 +1707,7 @@
           },
           {
             "hint": "Three-segment breastbone",
-            "bullet": "Demonstrated the human sternum had three parts rather than seven → exposed Galen's reliance on dissecting monkeys"
+            "bullet": "Proved the human sternum had three parts rather than seven → exposed Galen’s reliance on dissecting monkeys"
           },
           {
             "hint": "Solid heart septum",
@@ -1716,7 +1717,7 @@
         "context": [
           {
             "hint": "Five-lobed liver myth",
-            "bullet": "Also refuted Galen's pig-based claim that human livers had five lobes → dismantled classical organ anatomy systematically"
+            "bullet": "Also refuted Galen’s pig-based claim that human livers had five lobes → disproved classical organ errors step by step"
           },
           {
             "hint": "Catalyst for Harvey",
@@ -1820,7 +1821,7 @@
           },
           {
             "badge": "TUDOR TRAINING",
-            "stem": "Supported by Henry VIII and the 1540 ____________, public dissections entrenched ____________ as the basis of surgical training."
+            "stem": "Supported by Henry VIII and the 1540 ____________, annual felon dissections made ____________ the core of surgical training."
           },
           {
             "badge": "CURATIVE LIMITS",
@@ -1919,7 +1920,7 @@
             "stem": "Proving a fixed supply recycled in a ____________ undermined the ancient justification for routine ____________."
           }
         ],
-        "watch_out": "State Galen's exact error clearly in exams: Galen claimed the liver endlessly made new blood from food to burn as fuel, whereas Harvey proved one fixed supply circulated.",
+        "watch_out": "State Galen’s exact error: he claimed the liver endlessly made new blood from food to burn as fuel, whereas Harvey proved one fixed supply circulated.",
         "prose_hash": "d25c351000",
         "prose_fp": "e35720ff",
         "question_hash": "8a303aa40f"
@@ -1937,7 +1938,7 @@
           },
           {
             "hint": "Finger valve check",
-            "bullet": "Pressing a finger backward along a swollen vein failed to push blood past valves → proved veins flowed solely toward the heart"
+            "bullet": "Pressing backward along a swollen vein hit one-way valves → proved veins carried blood solely toward the heart"
           }
         ],
         "context": [
@@ -2001,7 +2002,7 @@
             "stem": "Mocked by traditionalist peers as a ____________, Harvey lost private ____________ while universities resisted teaching circulation for decades."
           },
           {
-            "badge": "BEDSIDE CONTINUITY",
+            "badge": "BEDSIDE HABITS",
             "stem": "Because knowing blood circulated cured no ____________, physicians carried on ____________ sick patients regardless."
           },
           {
@@ -2033,7 +2034,7 @@
         "context": [
           {
             "hint": "Science and technology link",
-            "bullet": "Demonstrates how improved seventeenth-century lens technology solved an anatomical puzzle naked-eye dissection could not see"
+            "bullet": "Shows how improved seventeenth-century lenses solved an anatomical puzzle naked-eye dissection could not see"
           },
           {
             "hint": "Modern physiology cornerstone",
@@ -2054,7 +2055,7 @@
             "stem": "Confirming a completely sealed vessel network vindicated Harvey and laid the essential groundwork for modern ____________."
           }
         ],
-        "watch_out": "Harvey died in 1657 without ever seeing capillaries—credit Marcello Malpighi in 1661 with using a compound microscope to observe the link between arteries and veins.",
+        "watch_out": "Harvey died in 1657 without seeing capillaries—credit Marcello Malpighi in 1661 for spotting them with a microscope.",
         "prose_hash": "0e6df5c7b0",
         "prose_fp": "192bb738",
         "question_hash": "9d4a7b91c7"
@@ -2084,7 +2085,7 @@
           },
           {
             "hint": "Country town blockades",
-            "bullet": "Rural towns demanded clean health certificates → blocked destitute Londoners from fleeing the capital"
+            "bullet": "Rural towns demanded clean health certificates → blocked poor Londoners from fleeing the capital"
           },
           {
             "hint": "Physician fee barriers",
@@ -2094,15 +2095,15 @@
         "stems": [
           {
             "badge": "SLUM ENVIRONMENT",
-            "stem": "Outbreaks devastated impoverished parishes like ____________ because overcrowded timber slums and uncollected rubbish fostered ____________."
+            "stem": "Plague tore through poor suburban parishes like ____________ where overcrowded timber slums and uncollected rubbish bred ____________."
           },
           {
             "badge": "ELITE EVACUATION",
-            "stem": "Whereas ____________ and wealthy merchants escaped to rural estates in ____________, destitute labourers remained trapped inside the city."
+            "stem": "While King Charles II and wealthy merchants fled to ____________, trapped ____________ faced the outbreak inside London."
           },
           {
             "badge": "ABANDONED CITIZENS",
-            "stem": "Because over thirty ____________ fled alongside senior clergy, over four hundred thousand poor Londoners faced the epidemic without ____________."
+            "stem": "Because over thirty qualified ____________ and parish priests fled London, four hundred thousand poor citizens lost ____________."
           }
         ],
         "watch_out": "Do not claim the rich survived through better Renaissance treatments—wealthy elites survived primarily by fleeing London altogether.",
@@ -2150,7 +2151,7 @@
             "stem": "Although Renaissance pioneers like ____________ transformed human anatomy, their discoveries provided zero clinical cures for ____________."
           },
           {
-            "badge": "HERBAL & FOLK CONTINUITY",
+            "badge": "FOLK & HERBAL CARE",
             "stem": "To block foul vapours and draw out poison, citizens carried ____________ while folk healers strapped ____________ onto swelling buboes."
           }
         ],
@@ -2196,7 +2197,7 @@
           },
           {
             "badge": "VISIBLE WARNINGS",
-            "stem": "Watchmen painted ____________ onto quarantined doors alongside a warning prayer, ensuring passers-by avoided ____________."
+            "stem": "Armed street watchmen painted ____________ onto quarantined doors with a prayer so passers-by avoided ____________."
           },
           {
             "badge": "CIVIC INFRASTRUCTURE",
@@ -2230,7 +2231,7 @@
             "bullet": "Rat fleas regurgitated Yersinia pestis into human bites → killing predators worsened the true biological vector"
           },
           {
-            "hint": "Entrenched miasma orthodoxy",
+            "hint": "Deep-rooted miasma belief",
             "bullet": "Centuries-old Galenic miasma beliefs linked bad air to pestilence → blinded officials to insect-borne contagion"
           }
         ],
@@ -2245,7 +2246,7 @@
           },
           {
             "badge": "WASTED FUMIGATION",
-            "stem": "Meanwhile, burning ____________ at street corners and smoking ____________ targeted foul smells rather than the real bacterial cause."
+            "stem": "Meanwhile, burning coal, pitch, and ____________ at crossroads and smoking ____________ targeted foul smells rather than rat fleas."
           }
         ],
         "watch_out": "Londoners did not suspect rats in 1665—officials culled cats and dogs because they thought stray pets spread miasma and contagion on their fur.",
@@ -2286,7 +2287,7 @@
         "stems": [
           {
             "badge": "DEMOGRAPHIC CATASTROPHE",
-            "stem": "Recording over ____________ fatalities in the weekly ____________ proved that a quarter of London remained defenceless against epidemic disease."
+            "stem": "Parish clerks tallying over ____________ deaths in the weekly ____________ exposed Londoners’ helplessness against epidemic plague."
           },
           {
             "badge": "THEORY-PRACTICE GAP",
@@ -2337,7 +2338,7 @@
           },
           {
             "badge": "ATMOSPHERIC ORTHODOXY",
-            "stem": "Clinging to traditional ____________ theory, authorities insisted urban epidemics like cholera arose from ____________ poisoning the blood."
+            "stem": "Clinging tightly to traditional ____________, medical authorities insisted urban epidemics like cholera arose from ____________ poisoning the blood."
           },
           {
             "badge": "PRACTICAL CONSEQUENCE",
@@ -2406,7 +2407,7 @@
             "bullet": "Influential physician Charlton Bastian defended spontaneous generation → argued internal human diseases arose from chemical imbalances"
           },
           {
-            "hint": "Entrenched miasma loyalty",
+            "hint": "Deep-rooted miasma loyalty",
             "bullet": "Senior medical figures clung to traditional miasma orthodoxy → resisted overturning careers built on bad air"
           }
         ],
@@ -2476,11 +2477,11 @@
           },
           {
             "badge": "VISUAL CONTRAST",
-            "stem": "Applying industrial ____________ such as methyl violet coloured specific bacterial cells while leaving surrounding tissue ____________."
+            "stem": "Using synthetic chemical dyes like ____________ coloured transparent bacterial cell walls so individual ____________ stood out clearly."
           },
           {
             "badge": "EXACT SPECIFICITY",
-            "stem": "Starting with ____________ in 1876, Koch’s reproducible methods proved that each individual human disease had its own ____________."
+            "stem": "Testing anthrax in sheep during ____________ allowed Koch’s rules to prove each disease had one ____________."
           }
         ],
         "watch_out": "Distinguish Pasteur from Koch clearly: Pasteur proved germs caused decay in 1861, whereas Koch proved specific microbes caused specific human diseases from 1876.",
@@ -2517,7 +2518,7 @@
         "stems": [
           {
             "badge": "HEREDITARY MYTH SHATTERED",
-            "stem": "Isolating the ____________ in 1882 shocked physicians who had long assumed the fatal lung condition was ____________."
+            "stem": "When Koch isolated the ____________ in 1882, he proved the lung killer was infectious rather than ____________."
           },
           {
             "badge": "SNOW VINDICATED",
@@ -2554,7 +2555,7 @@
         "context": [
           {
             "hint": "Slum housing density",
-            "bullet": "Cramped Georgian tenements prevented isolating inoculated patients → live contagion tore rapidly through poor neighbourhoods"
+            "bullet": "Cramped Georgian slum housing prevented isolating inoculated patients → live contagion tore rapidly through poor neighbourhoods"
           },
           {
             "hint": "Laissez-faire state absence",
@@ -2564,7 +2565,7 @@
         "stems": [
           {
             "badge": "LIVE CONTAGION RISK",
-            "stem": "Because variolation introduced ____________ directly into healthy skin, roughly two to three percent of patients died from ____________."
+            "stem": "Because variolation rubbed live ____________ directly into open skin, two to three percent of patients died from ____________."
           },
           {
             "badge": "COMMUNITY SPREAD",
@@ -2572,7 +2573,7 @@
           },
           {
             "badge": "FINANCIAL EXCLUSION",
-            "stem": "Steep ____________ charged by commercial practitioners meant poor labourers could never afford ____________, leaving slums unprotected."
+            "stem": "Commercial practitioners charged steep ____________ for weeks of isolation, leaving poor workers unable to afford ____________."
           }
         ],
         "watch_out": "Never confuse inoculation with vaccination: eighteenth-century inoculation used live human smallpox matter, whereas Jenner’s 1796 vaccination used mild cowpox.",
@@ -2599,7 +2600,7 @@
         "context": [
           {
             "hint": "John Hunter’s mentorship",
-            "bullet": "Trained under surgeon John Hunter to test rather than speculate → Jenner prioritised systematic clinical observation"
+            "bullet": "Trained under surgeon John Hunter to test rather than guess → Jenner put careful clinical experiments first"
           },
           {
             "hint": "Pre-germ scientific limit",
@@ -2652,7 +2653,7 @@
           },
           {
             "hint": "Gillray’s print satire",
-            "bullet": "Cheap Georgian print shops spread James Gillray’s 1802 cow-sprouting cartoon → amplified anxieties among illiterate citizens"
+            "bullet": "Cheap Georgian print shops spread James Gillray’s 1802 cow-sprouting cartoon → amplified fears among ordinary citizens"
           }
         ],
         "stems": [
@@ -2666,7 +2667,7 @@
           },
           {
             "badge": "PUBLIC ANXIETY",
-            "stem": "Satirical prints by ____________ alongside accidental contamination from ____________ delayed widespread public trust for decades."
+            "stem": "Satirical anti-vaccine prints by ____________ alongside tragic blunders with ____________ delayed public trust for decades."
           }
         ],
         "watch_out": "Opposition to Jenner was not merely religious superstition—commercial inoculators fought to protect high profits, and dirty needles genuinely caused fatal errors.",
@@ -2707,7 +2708,7 @@
           },
           {
             "badge": "LANDMARK 1840 STATUTE",
-            "stem": "Under the ____________, local poor-rate taxes funded free infant vaccination while dangerous ____________ was made a crime."
+            "stem": "Under the landmark 1840 ____________, local poor-rate taxes funded free infant vaccination while dangerous ____________ became criminal."
           },
           {
             "badge": "SHIFTING STATE ROLE",
@@ -2724,7 +2725,7 @@
         "passage": [
           {
             "hint": "Fines & prison threats",
-            "bullet": "1853 and 1871 Acts fined or jailed non-compliant parents → hit impoverished working-class families hardest"
+            "bullet": "1853 and 1871 Acts fined or jailed non-compliant parents → hit poor working-class families hardest"
           },
           {
             "hint": "Civil liberty resentment",
@@ -2748,11 +2749,11 @@
         "stems": [
           {
             "badge": "MANDATORY PENALTIES",
-            "stem": "Passing the ____________ in 1853 subjected parents who refused infant immunisation within three months to heavy ____________."
+            "stem": "Under the 1853 Compulsory ____________, parents who refused infant vaccination faced repeated ____________ or imprisonment."
           },
           {
             "badge": "LIBERTY BACKLASH",
-            "stem": "Campaigners in the ____________ condemned state enforcement through ____________ as an intolerable intrusion into family freedom."
+            "stem": "Angry protesters in the ____________ condemned Poor Law officers policing ____________ as tyrannical interference in family life."
           },
           {
             "badge": "LONG-TERM OUTCOME",
@@ -2779,7 +2780,7 @@
           },
           {
             "hint": "Untrained drunken nurses",
-            "bullet": "Illiterate, untrained nurses echoed Dickens’s Betsy Prig → neglected hygiene, feeding, and basic patient care"
+            "bullet": "Untrained cleaners echoed Dickens’s Betsy Prig → neglected ward hygiene, daily feeding, and basic patient comfort"
           }
         ],
         "context": [
@@ -2817,16 +2818,16 @@
         "question_hash": "571e9993a2",
         "passage": [
           {
-            "hint": "Crimean War",
-            "bullet": "Crimean War → official specification focus term: Crimean War"
+            "hint": "Crimean War scandal",
+            "bullet": "Press reports exposed filthy conditions at Scutari hospital → War Minister Sidney Herbert sent Nightingale with thirty-eight nurses"
           },
           {
             "hint": "Scutari hospital sanitation",
-            "bullet": "Scutari hospital sanitation → official specification focus term: Scutari hospital sanitation"
+            "bullet": "Nightingale and the Sanitary Commission scrubbed wards, boiled laundry, and cleared drains → cut hospital mortality sharply"
           },
           {
-            "hint": "Death rate plummeted",
-            "bullet": "Death rate plummeted → official specification focus term: Death rate plummeted"
+            "hint": "Reforming British hospitals",
+            "bullet": "Returning in 1856 with statistical tables → Nightingale proved bad sanitation in British hospitals killed more than operations"
           }
         ],
         "context": [
@@ -2841,19 +2842,19 @@
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "CRIMEAN SANITATION",
+            "stem": "Working beside the Sanitary Commission at ____________, Nightingale scrubbed wards and boiled laundry to cut ____________ sharply."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "STATISTICAL EVIDENCE",
+            "stem": "Returning to Britain in 1856, ____________ used Royal Commission tables to prove bad ____________ killed hospital patients."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "NATIONAL REFORM",
+            "stem": "Presenting stark evidence to ____________ and Cabinet ministers forced charity trustees to overhaul overcrowded ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question. Scrubbing wards, flushing drains, boiling linen, and clean food cut hospital mortality from 42% to 2% in six months.",
+        "watch_out": "Nightingale did not stay at army barracks—her 1856 statistics proved poor sanitation inside overcrowded British hospitals killed more patients than operations.",
         "prose_fp": "60d15253"
       },
       {
@@ -2893,7 +2894,7 @@
           },
           {
             "badge": "DATA PERSUASION",
-            "stem": "Using pioneering ____________ diagrams, she convinced MPs and generals that most wartime deaths stemmed from ____________."
+            "stem": "Using pioneering polar area ____________, she persuaded MPs and Queen Victoria that wartime deaths stemmed from ____________."
           }
         ],
         "watch_out": "Nightingale rejected Germ Theory for decades—her career proves a flawed theory of causation like miasma could still inspire life-saving sanitary prevention.",
@@ -2934,11 +2935,11 @@
           },
           {
             "badge": "CONTINUOUS AIRFLOW",
-            "stem": "Architects positioned ____________ directly opposite each other so fresh air constantly circulated across patient beds."
+            "stem": "Hospital builders fitted tall ____________ directly opposite each other so fresh breezes dispersed ____________."
           },
           {
             "badge": "DISINFECTABLE MATERIALS",
-            "stem": "Lining wards with ____________ and polished hardwood meant staff could scrub surfaces clean with ____________."
+            "stem": "Replacing porous plaster with ____________ and polished hardwood allowed nurses to scrub wards with ____________."
           }
         ],
         "watch_out": "Remember that Nightingale’s Notes on Hospitals reshaped physical building design—hospital reform was architectural and environmental, not just better bedside nursing.",
@@ -2952,16 +2953,16 @@
         "question_hash": "5c08916d4c",
         "passage": [
           {
-            "hint": "St Thomas' Training School",
-            "bullet": "St Thomas' Training School → official specification focus term: St Thomas' Training School"
+            "hint": "St Thomas’ Training School",
+            "bullet": "Founded at St Thomas’ Hospital in 1860 with £44,000 Nightingale Fund → trained nurses under disciplined matrons"
           },
           {
-            "hint": "Nightingale Fund",
-            "bullet": "Nightingale Fund → official specification focus term: Nightingale Fund"
+            "hint": "Professional nursing status",
+            "bullet": "Trained Nightingale matrons spread strict hygiene across British infirmaries → turned nursing into a respected profession"
           },
           {
-            "hint": "Professional disciplined matrons",
-            "bullet": "Professional disciplined matrons → official specification focus term: Professional disciplined matrons"
+            "hint": "Clean places of cure",
+            "bullet": "Combining pavilion wards, trained nurses, and Lister’s antiseptics → turned Victorian hospitals into clean places of cure"
           }
         ],
         "context": [
@@ -2976,19 +2977,19 @@
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "TRAINING SCHOOL",
+            "stem": "Funded by £44,000 from the ____________, Florence Nightingale opened a formal training school at ____________ in 1860."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "PROFESSIONAL STATUS",
+            "stem": "By 1900, educated, disciplined ____________ trained in ward hygiene turned nursing from drunken labour into ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "HOSPITAL TRANSFORMATION",
+            "stem": "Paired with Joseph Lister’s ____________, Nightingale’s airy pavilion wards and trained nurses made British hospitals places of ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Trained Nightingale matrons spread strict hygiene, clean linen, and scientific nursing across hospitals in Britain.",
+        "watch_out": "Trained Nightingale matrons transformed hospital nursing across Britain’s voluntary infirmaries and workhouses, turning it into a respected scientific vocation.",
         "prose_fp": "083fe9e9"
       }
     ],
@@ -2999,16 +3000,16 @@
         "question_hash": "483862eac9",
         "passage": [
           {
-            "hint": "Speed-focused surgery pain",
-            "bullet": "Speed-focused surgery pain → official specification focus term: Speed-focused surgery pain"
+            "hint": "Speed-focused painful surgery",
+            "bullet": "Conscious patients writhed in agony while orderlies held them → forced surgeons like Robert Liston to amputate in seconds"
           },
           {
             "hint": "Surgical shock mortality",
-            "bullet": "Surgical shock mortality → official specification focus term: Surgical shock mortality"
+            "bullet": "Prolonged pain and heavy blood loss triggered acute surgical shock → caused heart failure on wooden operating tables"
           },
           {
-            "hint": "Ether & nitrous oxide",
-            "bullet": "Ether & nitrous oxide → official specification focus term: Ether & nitrous oxide"
+            "hint": "Flammable ether limits",
+            "bullet": "Robert Liston used ether anaesthetic in December 1846 → proved painless surgery worked, though ether irritated lungs and burned"
           }
         ],
         "context": [
@@ -3023,19 +3024,19 @@
         ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "RACING THE CLOCK",
+            "stem": "Because pre-1846 patients stayed conscious and felt ____________, surgeons like Robert Liston restricted operations to ____________."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "FATAL SHOCK",
+            "stem": "Prolonged agony and heavy blood loss triggered acute ____________, causing heart failure on wooden ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "FLAMMABLE ETHER",
+            "stem": "Although Robert Liston proved painless surgery worked using ____________ in December 1846, its fumes irritated ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Severe traumatic shock and haemorrhage killed over 40% of operative patients, preventing surgeons from attempting delicate internal thoracic or abdominal procedures.",
+        "watch_out": "Before 1846, pain and shock forced thirty-second amputations—ether proved unconscious surgery worked, yet irritated lungs and burned near gas lamps.",
         "prose_fp": "7d34fb4a"
       },
       {
@@ -3120,7 +3121,7 @@
           },
           {
             "badge": "BLACK PERIOD TOLL",
-            "stem": "Consequently, the twenty-year ____________ saw mortality reach fifty percent from post-operative ____________ and sepsis."
+            "stem": "Between 1847 and 1865, the ____________ saw surgical mortality reach fifty percent from ____________ and sepsis."
           }
         ],
         "watch_out": "Chloroform itself did not cause wound gangrene—mortality rose during the Black Period because painless surgery encouraged longer, deeper operations using dirty instruments.",
@@ -3157,11 +3158,11 @@
         "stems": [
           {
             "badge": "SCIENTIFIC APPLICATION",
-            "stem": "Inspired by ____________’s 1861 research, Joseph Lister deduced that post-operative sepsis was caused by living ____________."
+            "stem": "Guided by Louis Pasteur’s ____________, Joseph Lister realised living airborne microbes rather than air rotted ____________."
           },
           {
             "badge": "CHEMICAL BARRIER",
-            "stem": "Borrowing ____________ from Carlisle sewage works, he soaked lint dressings to heal an eleven-year-old boy’s ____________ in 1865."
+            "stem": "After seeing carbolic acid treat ____________ in Carlisle, Lister dressed Jamie Greenlees’s compound fracture cleanly in ____________."
           },
           {
             "badge": "MEASURED SUCCESS",
@@ -3256,11 +3257,11 @@
             "stem": "Wealthy local ratepayers fiercely resisted establishing health boards because building sewers required raising ____________."
           },
           {
-            "badge": "IDEOLOGICAL BARRIER",
-            "stem": "Rooted in ____________ attitudes, politicians argued state interference violated private property rights, leaving slums exposed to ____________."
+            "badge": "LAISSEZ-FAIRE POLITICS",
+            "stem": "Guided by laissez-faire beliefs, politicians argued ____________ violated private property rights and left slums exposed to ____________."
           }
         ],
-        "watch_out": "Do not write that the government did nothing before 1875—Parliament passed the 1848 Public Health Act, yet its fatal flaw was being voluntary rather than compulsory.",
+        "watch_out": "The government did act before 1875—Parliament passed the 1848 Public Health Act, yet its fatal flaw was being voluntary rather than compulsory.",
         "prose_hash": "bf48770bc9",
         "prose_fp": "db3d152d",
         "question_hash": "a31fd47060"
@@ -3301,11 +3302,11 @@
             "stem": "Mapping every fatality during the 1854 Soho outbreak revealed deaths tightly clustered around the ____________."
           },
           {
-            "badge": "DECISIVE INTERVENTION",
-            "stem": "Once sceptical parish officials agreed to ____________ on 8 September 1854, the localised epidemic ____________."
+            "badge": "PUMP HANDLE ACTION",
+            "stem": "Once sceptical parish officials agreed to ____________ on 8 September 1854, the localised outbreak ____________."
           }
         ],
-        "watch_out": "John Snow did NOT discover the cholera bacterium—he proved statistically in 1854 that dirty water spread cholera, whereas Robert Koch isolated Vibrio cholerae in 1883.",
+        "watch_out": "John Snow did not discover the cholera bacterium—he proved dirty water spread cholera in 1854, whereas Robert Koch isolated the germ in 1883.",
         "prose_hash": "fa1ad819bd",
         "prose_fp": "0cf8d7ac",
         "question_hash": "622ba946cf"
@@ -3319,7 +3320,7 @@
           },
           {
             "hint": "Polluted versus clean intake",
-            "bullet": "Southwark drew sewage-laden Thames water, whereas Lambeth pumped clean water upstream at Thames Ditton"
+            "bullet": "Southwark drew sewage-filled Thames water, whereas Lambeth pumped clean water upstream at Thames Ditton"
           },
           {
             "hint": "Eightfold mortality gap",
@@ -3350,7 +3351,7 @@
             "stem": "Despite rigorous statistical proof of ____________, conservative medical boards clung to miasma because Snow could not identify ____________."
           }
         ],
-        "watch_out": "Even after Snow’s Soho map and South London water study in 1854, the General Board of Health rejected his waterborne theory because Germ Theory did not yet exist.",
+        "watch_out": "Even after Snow’s Soho map and 1854 South London study, the General Board of Health rejected waterborne cholera because Germ Theory did not exist.",
         "prose_hash": "878c6c8e06",
         "prose_fp": "5abe610f",
         "question_hash": "70093d3b25"
@@ -3368,7 +3369,7 @@
           },
           {
             "hint": "Unintended clean water",
-            "bullet": "Built to banish miasma smells, removing sewage from drinking water → eradicated London cholera after 1866"
+            "bullet": "Built to banish miasma smells, removing sewage from drinking water → ended London cholera after 1866"
           }
         ],
         "context": [
@@ -3388,7 +3389,7 @@
           },
           {
             "badge": "ENGINEERING SCALE",
-            "stem": "Civil engineer ____________ constructed eighty-two miles of underground interceptors to carry London’s raw waste eastward to ____________."
+            "stem": "Backed by £3 million, ____________ constructed eighty-two miles of underground interceptors carrying waste eastward to ____________."
           },
           {
             "badge": "IRONIC SUCCESS",
@@ -3429,15 +3430,15 @@
         "stems": [
           {
             "badge": "ELECTORAL PRESSURE",
-            "stem": "Enfranchising town labourers under the ____________ alongside acceptance of ____________ compelled Benjamin Disraeli’s government to act."
+            "stem": "Giving town labourers the vote under the ____________ and accepting Germ Theory pushed ____________ to act."
           },
           {
             "badge": "MANDATORY PROVISION",
             "stem": "Unlike the permissive 1848 law, the ____________ legally forced every municipal council to maintain ____________ and clean water."
           },
           {
-            "badge": "PERMANENT ENFORCEMENT",
-            "stem": "Appointing dedicated ____________ in every district buried ____________ by making public health a binding government duty."
+            "badge": "BINDING COUNCIL DUTIES",
+            "stem": "Forcing every local council to appoint ____________ ended ____________ by making clean water a legal duty."
           }
         ],
         "watch_out": "Always link two catalysts to the 1875 Public Health Act: scientific proof from Germ Theory AND political pressure from working-class male voters enfranchised in 1867.",
@@ -3476,7 +3477,7 @@
         "stems": [
           {
             "badge": "MENDELIAN PUZZLE",
-            "stem": "Rediscovering ____________’s pea-plant experiments in 1900 proved traits passed via genes, yet the ____________ remained a mystery."
+            "stem": "Rediscovering Gregor Mendel’s pea-plant ____________ in 1900 proved traits passed in ratios, yet the ____________ remained a mystery."
           },
           {
             "badge": "OPTICAL CEILING",
@@ -3484,7 +3485,7 @@
           },
           {
             "badge": "FLAWED HYPOTHESIS",
-            "stem": "Because ____________ appeared chemically varied and complex, researchers mistakenly assumed they carried hereditary instructions until the 1950s."
+            "stem": "Because bodily proteins looked ____________ than nucleic acids, researchers mistakenly assumed proteins stored ____________ until the 1940s."
           }
         ],
         "watch_out": "Germ Theory did not explain every illness—hereditary conditions like haemophilia and cystic fibrosis have zero bacterial cause and required genetics to explain.",
@@ -3529,7 +3530,7 @@
           },
           {
             "badge": "SHARED MEASUREMENTS",
-            "stem": "When ____________ passed this image to James Watson without permission, Cambridge theorists gained the exact data to ____________."
+            "stem": "Once Maurice Wilkins showed ____________ to James Watson without permission, Cambridge theorists gained the exact measurements to ____________."
           }
         ],
         "watch_out": "Watson and Crick did NOT take Photograph 51—Rosalind Franklin and Raymond Gosling produced the X-ray diffraction image at King’s College London.",
@@ -3569,7 +3570,7 @@
             "stem": "Building three-dimensional wire models at Cambridge, Watson and Crick proved adenine paired strictly with ____________ and cytosine with ____________."
           },
           {
-            "badge": "COPYING MECHANISM",
+            "badge": "CELLULAR COPYING",
             "stem": "During cell division, the ____________ unzips so each single strand serves as a template to assemble ____________."
           },
           {
@@ -3577,7 +3578,7 @@
             "stem": "Publishing in Nature in April 1953 explained how ____________ pass across generations and how copying errors trigger ____________."
           }
         ],
-        "watch_out": "Discovering DNA’s double helix in 1953 explained the CAUSE of hereditary illness, yet it did not create gene cures or map individual diseases—that took fifty years.",
+        "watch_out": "Discovering DNA’s double helix in 1953 explained the cause of hereditary illness, yet it did not create gene cures—that took decades.",
         "prose_hash": "cb3085fc51",
         "prose_fp": "5d3befea",
         "question_hash": "04b3837c26"
@@ -3619,7 +3620,7 @@
           },
           {
             "badge": "OPEN ACCESS SCIENCE",
-            "stem": "Backed by the ____________ and international labs, publishing the entire genome freely online sped up global ____________."
+            "stem": "Working closely alongside Britain’s ____________, six nations published decoded genetic sequences free online each night to speed ____________."
           }
         ],
         "watch_out": "The Human Genome Project mapped where faulty genes sit on chromosomes so doctors can diagnose inherited risk—it did NOT cure genetic disorders.",
@@ -3656,7 +3657,7 @@
         "stems": [
           {
             "badge": "PROACTIVE PREVENTION",
-            "stem": "Routine ____________ such as testing for faulty BRCA genes lets high-risk patients choose preventative surgery before ____________ appear."
+            "stem": "Cheap genetic blood tests like ____________ screening let high-risk women elect preventative surgery before ____________ form."
           },
           {
             "badge": "THERAPEUTIC BOTTLENECK",
@@ -3664,7 +3665,7 @@
           },
           {
             "badge": "HISTORICAL PATTERN",
-            "stem": "Consequently, twenty-first-century genetics has transformed ____________ and risk management far more than curative ____________."
+            "stem": "So far, twenty-first-century genetics has transformed ____________ and risk management far more than curative ____________."
           }
         ],
         "watch_out": "In extended essays, never exaggerate modern DNA’s impact on treatment: genetics revolutionised diagnosis and preventative screening, whereas infectious cures came from antibiotics.",
@@ -3680,22 +3681,22 @@
         "question_hash": "cdba42dcb9",
         "passage": [
           {
-            "hint": "Wilhelm Röntgen & Glasgow",
-            "bullet": "Wilhelm Röntgen & Glasgow → 1895 physics breakthrough opened in Glasgow hospitals by 1896"
+            "hint": "Röntgen & Glasgow clinic",
+            "bullet": "Wilhelm Röntgen discovered X-rays in 1895 → John Macintyre opened Glasgow’s hospital radiology department in 1896"
           },
           {
-            "hint": "Six British mobile X-ray vans",
-            "bullet": "Six British mobile X-ray vans → army radiological vehicles scanning casualties behind the trenches"
+            "hint": "Six mobile X-ray vans",
+            "bullet": "British Army sent six mobile X-ray vans to the Western Front → scanned casualties behind the trenches"
           },
           {
-            "hint": "Pre-surgery shrapnel detection",
-            "bullet": "Pre-surgery shrapnel detection → spotted bullets and metal fragments cleanly without blind probing"
+            "hint": "Pre-surgery shrapnel checks",
+            "bullet": "X-rays spotted jagged bullets and shell fragments before surgery → ended blind probing inside torn flesh"
           }
         ],
         "context": [
           {
             "hint": "Manured Flanders soil",
-            "bullet": "Shrapnel carried manure-laden Western Front soil into wounds → fast X-ray location prevented fatal gas gangrene"
+            "bullet": "Shrapnel carried manure-filled Western Front soil into wounds → fast X-ray location prevented fatal gas gangrene"
           },
           {
             "hint": "Early battlefield limits",
@@ -3704,19 +3705,19 @@
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "HOSPITAL ADOPTION",
+            "stem": "Following Wilhelm Röntgen’s 1895 discovery, ____________ opened the world’s first hospital radiology department in ____________."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "WARTIME MOBILITY",
+            "stem": "During the First World War, ____________ mobile X-ray vans behind the trenches located ____________ before operations."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "SURGICAL ADVANTAGE",
+            "stem": "Spotting dense bone and metal on X-ray plates ended ____________ with metal forceps inside ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question. Clinical X-rays from 1896 and six British mobile vans in WWI spotted bullets and shrapnel without blind probing.",
+        "watch_out": "Clinical X-rays from 1896 and six British mobile vans in the First World War spotted bullets without blind probing, though glass tubes overheated.",
         "prose_fp": "ddd55bed"
       },
       {
@@ -3756,7 +3757,7 @@
           },
           {
             "badge": "LABORATORY SYNERGY",
-            "stem": "Combined with automated ____________ and microscopic ____________, doctors diagnosed internal tumours long before advanced symptoms developed."
+            "stem": "Working alongside routine blood tests and ____________, flexible endoscopes identified ulcers and tumours without ____________."
           }
         ],
         "watch_out": "Endoscopes started in the 1950s as diagnostic viewing tools—only later, when paired with miniature instruments, did they enable keyhole surgery for treatment.",
@@ -3797,14 +3798,14 @@
           },
           {
             "badge": "COMPUTERISED SLICES",
-            "stem": "Invented by ____________ in 1971, CT scanners combined rotating X-ray beams with computers to assemble ____________."
+            "stem": "Built by British engineer ____________ in 1971, CT scanners combined rotating X-rays with computers to create ____________."
           },
           {
             "badge": "MAGNETIC CLARITY",
-            "stem": "During the 1980s, ____________ pushed soft-tissue diagnosis even further by using magnetic fields with zero ____________."
+            "stem": "During the 1980s, hospital ____________ scanned delicate brain and spinal tissue safely using magnetic fields without ____________."
           }
         ],
-        "watch_out": "Keep the physics clear: CT scans still use rotating X-ray radiation linked to a computer, whereas MRI scans use magnets and radio waves with zero radiation.",
+        "watch_out": "Keep the physics clear: CT scans still use rotating X-ray beams with computers, whereas MRI uses magnets and radio waves without radiation.",
         "prose_hash": "d73a4371c5",
         "prose_fp": "c232d646",
         "question_hash": "0c75204824"
@@ -3849,7 +3850,7 @@
             "stem": "Researchers proved these modern killers stemmed from daily habits including ____________, sedentary work, and ____________."
           }
         ],
-        "watch_out": "Lifestyle diseases rose partly because medical progress succeeded—people stopped dying young from TB or diphtheria and lived long enough to develop cancer and heart disease.",
+        "watch_out": "Lifestyle diseases rose partly because medical progress succeeded—people stopped dying young from infections and lived long enough for cancer.",
         "prose_hash": "a197709d66",
         "prose_fp": "152d8481",
         "question_hash": "75a111da4f"
@@ -3938,7 +3939,7 @@
           },
           {
             "badge": "HISTORIC FIRST",
-            "stem": "Curing ____________ internally made Salvarsan 606 the first chemical cure to kill bacteria safely inside living patients."
+            "stem": "Destroying syphilis microbes inside living patients made ____________ the world’s first internal ____________."
           }
         ],
         "watch_out": "Salvarsan 606 was a synthetic chemical magic bullet, NOT an antibiotic—antibiotics like penicillin are derived from living moulds rather than industrial arsenic dyes.",
@@ -3975,7 +3976,7 @@
         "stems": [
           {
             "badge": "BEYOND SYPHILIS",
-            "stem": "In 1932, ____________ discovered that bright-red dye ____________ killed lethal streptococcal microbes inside laboratory mice."
+            "stem": "Screening leather dyes in 1932, ____________ proved bright-red ____________ killed deadly streptococcal bacteria in laboratory mice."
           },
           {
             "badge": "HUMAN BREAKTHROUGH",
@@ -3997,16 +3998,16 @@
         "question_hash": "896360fa12",
         "passage": [
           {
-            "hint": "1911 National Insurance gaps",
-            "bullet": "1911 National Insurance gaps → panel GP care covered working men only, excluding women and children"
+            "hint": "1911 Insurance gaps",
+            "bullet": "1911 National Insurance Act covered working men only → left wives, children, and pensioners facing unaffordable bills"
           },
           {
-            "hint": "Wartime Emergency Medical Service",
-            "bullet": "Wartime Emergency Medical Service → state-directed WWII hospitals treating casualties free of fees"
+            "hint": "Wartime hospital service",
+            "bullet": "Second World War Emergency Medical Service united hospitals → treated air-raid and military casualties free of fees"
           },
           {
-            "hint": "Public demand for NHS",
-            "bullet": "Public demand for NHS → wartime solidarity built overwhelming support for free universal care"
+            "hint": "Beveridge Report demand",
+            "bullet": "Evacuation exposed child poverty and the 1942 Beveridge Report → built strong public demand for universal care"
           }
         ],
         "context": [
@@ -4021,19 +4022,19 @@
         ],
         "stems": [
           {
-            "badge": "KEY MECHANISM",
-            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+            "badge": "PRE-1948 PATCHWORK",
+            "stem": "Passed in Britain, the 1911 ____________ gave panel GP cover to working men only, leaving ____________ behind."
           },
           {
-            "badge": "CHANGE & CONTINUITY",
-            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+            "badge": "WARTIME SOLIDARITY",
+            "stem": "Uniting council and voluntary wards, the ____________ proved free tax-funded ____________ worked across Britain."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+            "badge": "DEMAND FOR REFORM",
+            "stem": "Backed by wartime evacuation and the ____________, post-war voters demanded universal care funded through ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: WWII’s state-run Emergency Medical Service proved unified tax-funded hospitals worked, building irresistible public support for the 1948 NHS.",
+        "watch_out": "Before 1948, the 1911 National Insurance Act excluded wives and children—wartime Emergency Medical Service hospitals proved tax-funded care worked.",
         "prose_fp": "ad4ee2d6"
       },
       {
@@ -4051,7 +4052,7 @@
           },
           {
             "hint": "Free universal healthcare",
-            "bullet": "Launched on 5 July 1948 and funded by central taxation → gave free care at the point of delivery plus mass vaccinations"
+            "bullet": "Launched on 5 July 1948 via central taxation → gave free care at delivery plus mass vaccinations"
           }
         ],
         "context": [
@@ -4067,7 +4068,7 @@
         "stems": [
           {
             "badge": "BMA RESISTANCE",
-            "stem": "Initially, over ninety percent of doctors opposed Aneurin Bevan's ____________ through the ____________ because they feared losing..."
+            "stem": "Initially, over ninety percent of doctors opposed Aneurin Bevan’s ____________ through the ____________ to protect private income."
           },
           {
             "badge": "BEVAN'S COMPROMISE",
@@ -4075,7 +4076,7 @@
           },
           {
             "badge": "UNIVERSAL ACCESS",
-            "stem": "Launched on ____________ and funded through central taxation, the NHS transformed care by offering ____________ and mass vaccinations."
+            "stem": "Opening on 5 July 1948, the ____________ provided free treatment at delivery and mass ____________ against polio."
           }
         ],
         "watch_out": "Doctors did not oppose healthcare for the poor—they feared losing professional independence and private fees until Bevan offered capitation payments and private beds.",
@@ -4117,7 +4118,7 @@
             "stem": "Because medical progress created an ____________, millions more pensioners now require decades of chronic care and medication."
           },
           {
-            "badge": "STRUCTURAL DILEMMA",
+            "badge": "FUNDING STRAIN",
             "stem": "Funding ever-pricier pharmaceuticals and scans while preserving Bevan’s ____________ principle creates relentless financial strain."
           }
         ],
@@ -4157,18 +4158,18 @@
         "stems": [
           {
             "badge": "ACCIDENTAL OBSERVATION",
-            "stem": "Although Fleming observed a bacteria-free ____________ around ____________ mould in 1928, his discovery stalled because..."
+            "stem": "Although Fleming spotted a bacteria-free halo around ____________ in 1928, crude broth remained too ____________ for injections."
           },
           {
             "badge": "PURIFICATION OBSTACLE",
-            "stem": "Unable to chemically ____________ or ____________ pure active penicillin from crude broth, Fleming left it as..."
+            "stem": "Because Alexander Fleming could not ____________ or stabilise pure penicillin after 1929, it remained an unused ____________."
           },
           {
             "badge": "INSTITUTIONAL LIMITS",
-            "stem": "Working as a lone ____________ without specialist ____________ or research funding meant St Mary's could not..."
+            "stem": "Working at St Mary’s without ____________ or purification equipment meant Fleming never tested ____________ inside living patients."
           }
         ],
-        "watch_out": "Fleming did not invent injectable penicillin medicine in 1928—he observed mould juice killing surface bacteria on a dish, but abandoned purifying it for internal human infection.",
+        "watch_out": "Fleming did not invent injectable penicillin in 1928—he spotted mould juice killing dish bacteria, then abandoned purifying it.",
         "prose_hash": "37c97d566d",
         "prose_fp": "30cbfb50",
         "question_hash": "97181ce007"
@@ -4206,18 +4207,18 @@
         "stems": [
           {
             "badge": "TEAMWORK & GRANTS",
-            "stem": "Faced with unstable mould juice, ____________ and ____________ secured vital grants from ____________ to assemble..."
+            "stem": "To purify unstable mould broth, ____________ and Ernst Chain won vital grants to unite Oxford ____________."
           },
           {
             "badge": "TECHNICAL INGENUITY",
-            "stem": "Improvising a brewing rig from ____________ and ____________, technician Norman Heatley overcame equipment shortages by..."
+            "stem": "Improvising wartime laboratory apparatus from ____________ and hospital bedpans, Norman Heatley brewed mould broth in ____________."
           },
           {
             "badge": "STABLE END PRODUCT",
-            "stem": "Freeze-drying the purified liquid yielded a stable ____________, transforming a fragile curiosity into..."
+            "stem": "Using chemical back-extraction and freeze-drying, Heatley turned fragile liquid into a ____________ safe for ____________."
           }
         ],
-        "watch_out": "Do not credit Florey and Chain alone—technician Norman Heatley built the improvised extraction and freeze-drying rig that made purification work, despite missing out on the 1945 Nobel Prize.",
+        "watch_out": "Do not credit Florey and Chain alone—Norman Heatley built the improvised bedpan rig and freeze-drying method that made purification work.",
         "prose_hash": "41921b697e",
         "prose_fp": "a6d1940d",
         "question_hash": "179510f34c"
@@ -4251,18 +4252,18 @@
         "stems": [
           {
             "badge": "EXPERIMENTAL PROOF",
-            "stem": "Clinically tested first in May 1940 on ____________ infected with ____________, purified penicillin proved it could..."
+            "stem": "Testing eight mice infected with ____________ in May 1940 proved purified penicillin could cure fatal ____________."
           },
           {
             "badge": "TRAGIC SHORTAGE",
-            "stem": "Even after doctors recycled traces from ____________, Oxford policeman ____________ died because..."
+            "stem": "Even after doctors recycled penicillin traces from ____________, Oxford policeman ____________ died when supplies ran out."
           },
           {
             "badge": "INDUSTRIAL LESSON",
-            "stem": "Coupled with Britain's wartime ____________, Alexander's relapse proved saving human lives required..."
+            "stem": "Although Albert Alexander rallied dramatically at first, his relapse proved Oxford needed ____________ to save ____________."
           }
         ],
-        "watch_out": "Albert Alexander did not die because penicillin failed or poisoned him—his infection cleared rapidly at first, and he died solely because Oxford's tiny hand-brewed supply ran out.",
+        "watch_out": "Albert Alexander did not die because penicillin failed—his infection cleared at first, and he died because Oxford’s hand-brewed supply ran out.",
         "prose_hash": "9104a05507",
         "prose_fp": "1e262120",
         "question_hash": "a58e687237"
@@ -4290,21 +4291,21 @@
           },
           {
             "hint": "Surface vs deep growth",
-            "bullet": "Oxford bedpans grew mould only on shallow liquid surfaces → aerated tanks multiplied submerged fungal growth"
+            "bullet": "Oxford bedpans grew mould only on shallow surfaces → aerated tanks multiplied submerged mould growth"
           }
         ],
         "stems": [
           {
             "badge": "YIELD BREAKTHROUGH",
-            "stem": "Transferring research to ____________ in July 1941 unlocked a two-hundredfold yield jump using ____________ and..."
+            "stem": "Flying mould spores to Peoria in ____________ unlocked a two-hundredfold yield jump using ____________ and cantaloupe mould."
           },
           {
             "badge": "DEEP FERMENTATION",
-            "stem": "Backed by ____________, US pharmaceutical firms pumped sterile air through ____________ to replace slow surface brewing."
+            "stem": "Backed by US government funding, ____________ pumped sterile air through multi-thousand-gallon ____________ round the clock."
           },
           {
             "badge": "WARTIME PAYOFF",
-            "stem": "Producing ____________ in time for June 1944 meant Allied troops landing on D-Day avoided..."
+            "stem": "By D-Day in June 1944, ____________ supplied 2.3 million doses, saving thousands of Allied troops from ____________."
           }
         ],
         "watch_out": "Penicillin was not mass-produced by chemical synthesis like Salvarsan 606 or Prontosil—it is a living mould product that required biological deep-tank fermentation.",
@@ -4341,18 +4342,18 @@
         "stems": [
           {
             "badge": "MEDICAL TRANSFORMATION",
-            "stem": "Despite saving thousands of Allied soldiers and conquering ____________ via the NHS, penicillin's success bred complacency when..."
+            "stem": "After free NHS penicillin conquered ____________ and syphilis, Fleming warned careless under-dosing would breed ____________."
           },
           {
-            "badge": "EVOLUTIONARY MECHANISM",
-            "stem": "Repeated ____________ in clinics and farms killed weaker microbes while allowing mutated strains to..."
+            "badge": "BACTERIAL EVOLUTION",
+            "stem": "Widespread clinical over-prescription and ____________ exposed bacteria to weak doses, helping mutated strains evolve ____________."
           },
           {
             "badge": "MODERN STEWARDSHIP",
             "stem": "Confronting resistant superbugs like ____________ today requires strict ____________ alongside hospital infection control."
           }
         ],
-        "watch_out": "Never write that human patients become immune or resistant to penicillin—it is the bacteria themselves, such as MRSA, that mutate and evolve resistance to the drug.",
+        "watch_out": "Never write that human patients become resistant to penicillin—it is bacteria themselves, like MRSA, that mutate and evolve drug resistance.",
         "prose_hash": "0c25cc05f0",
         "prose_fp": "1510f81b",
         "question_hash": "c807203448"
@@ -4373,7 +4374,7 @@
             "bullet": "Early wheezing and fatigue mimic a mild smoker's cough → patients delay visiting GPs during silent growth"
           },
           {
-            "hint": "Late Stage 3 or 4 diagnosis",
+            "hint": "Late Stage 3 diagnosis",
             "bullet": "By the time coughed blood prompts Stage 3 or 4 diagnosis → cancer has spread to lymph nodes and other organs"
           }
         ],
@@ -4390,18 +4391,18 @@
         "stems": [
           {
             "badge": "SILENT GROWTH",
-            "stem": "Because spongy inner lung tissue contains very few ____________, early tumours grow for months without causing..."
+            "stem": "Because spongy inner lung tissue contains very few ____________, early tumours grow without causing ____________."
           },
           {
             "badge": "DELAYED GP VISITS",
-            "stem": "Patients often dismiss early wheezing and fatigue as a harmless ____________, delaying medical help until..."
+            "stem": "Patients often dismiss early wheezing and fatigue as a harmless ____________, delaying GP visits during ____________."
           },
           {
             "badge": "SURGERY TOO LATE",
-            "stem": "When coughed blood finally leads to a late ____________ diagnosis, curative surgery often fails because cancer has reached..."
+            "stem": "When coughed blood finally leads to a late ____________ diagnosis, curative surgery fails because cancer has ____________."
           }
         ],
-        "watch_out": "Do not blame late lung cancer diagnosis solely on poor NHS equipment—the biological lack of lung pain receptors hides early tumours before patients feel ill.",
+        "watch_out": "Do not blame late diagnosis solely on NHS equipment—the biological lack of lung pain receptors hides early tumours before patients feel ill.",
         "prose_fp": "ac08b2e9"
       },
       {
@@ -4437,18 +4438,18 @@
         "stems": [
           {
             "badge": "CROSS-SECTIONAL IMAGING",
-            "stem": "Whereas flat 2D X-rays obscured small nodules behind ____________, rotating ____________ build detailed 3D slices to..."
+            "stem": "Whereas flat 2D X-rays hid small nodules behind ____________, rotating ____________ build detailed 3D organ slices."
           },
           {
             "badge": "METABOLIC TRACING",
-            "stem": "Injecting ____________ during a ____________ illuminates rapidly dividing malignant cells, showing oncologists whether..."
+            "stem": "During a PET-CT scan, injecting ____________ illuminates fast-dividing malignant cells to show active spread across ____________."
           },
           {
             "badge": "CELLULAR CONFIRMATION",
-            "stem": "Guiding a flexible ____________ down the airways allows specialists to biopsy tissue and identify..."
+            "stem": "By sliding a flexible ____________ down the airways, specialists take a ____________ to confirm the exact cancer subtype."
           }
         ],
-        "watch_out": "CT and PET-CT scans locate and stage suspicious lung growths, but they cannot confirm cellular pathology alone—doctors still need a bronchoscopy tissue biopsy to type the tumour.",
+        "watch_out": "CT and PET-CT scans locate suspicious growths, yet cannot confirm cell type alone—doctors need a bronchoscopy tissue biopsy.",
         "prose_hash": "19f2e0e094",
         "prose_fp": "8cc30b84",
         "question_hash": "0f3da8e631"
@@ -4482,11 +4483,11 @@
         "stems": [
           {
             "badge": "KEYHOLE ADVANTAGE",
-            "stem": "Traditional open thoracotomy required traumatic ____________, whereas ____________ removes diseased lung lobes through..."
+            "stem": "Traditional open thoracotomy required traumatic ____________, whereas ____________ removes diseased lobes through tiny incisions."
           },
           {
             "badge": "ROBOTIC PRECISION",
-            "stem": "Tracking a patient's breathing in real time, ____________ fires high-dose radiation from hundreds of angles to..."
+            "stem": "Tracking a patient’s breathing in real time, ____________ fires high-dose radiation beams while sparing ____________."
           },
           {
             "badge": "WIDER ELIGIBILITY",
@@ -4527,15 +4528,15 @@
         "stems": [
           {
             "badge": "GENETIC PROFILING",
-            "stem": "Sequencing biopsy ____________ for driver mutations such as ____________ allows oncologists to replace one-size-fits-all drugs with..."
+            "stem": "Pathologists sequence biopsy tumour ____________ for mutations such as ____________ to match daily oral tablets."
           },
           {
             "badge": "PRECISION BLOCKADE",
-            "stem": "Unlike blunt chemotherapy that damages ____________, targeted pharmacotherapy selectively blocks..."
+            "stem": "Unlike blunt chemotherapy that damages ____________, targeted genetic drugs block specific ____________."
           },
           {
             "badge": "IMMUNE ACTIVATION",
-            "stem": "Alongside molecular blockers, ____________ strips away tumour camouflage so the patient's own ____________ can..."
+            "stem": "Working beside targeted pills, ____________ unmasks disguised cancer cells so the patient’s own ____________ destroys tumours."
           }
         ],
         "watch_out": "While DNA discoveries have not yet cured most inherited genetic conditions, tumour DNA sequencing directly guides targeted drugs and immunotherapy against acquired lung cancer mutations.",
@@ -4572,18 +4573,18 @@
         "stems": [
           {
             "badge": "SHIFT TO PREVENTION",
-            "stem": "Recognising that even high-tech oncology rarely cures late disease, Parliament passed the ____________ to protect workers from..."
+            "stem": "Recognising that high-tech oncology rarely cures late disease, Parliament passed the ____________ to ban indoor ____________."
           },
           {
             "badge": "DE-GLAMORISING TOBACCO",
-            "stem": "Introducing ____________ in 2016 replaced alluring brand logos with ____________ to deter young first-time smokers."
+            "stem": "Passed in 2016, drab ____________ covered in graphic health warnings stripped away youth brand appeal alongside ____________."
           },
           {
-            "badge": "LONG-TERM STATE INTERVENTION",
+            "badge": "STATUTORY STATE ACTION",
             "stem": "Building on the 1965 ____________ and steep tobacco taxes, statutory bans overcame ____________ to cut cancer rates."
           }
         ],
-        "watch_out": "Distinguish government persuasion from statutory compulsion—health campaigns and Stop Smoking clinics advise citizens voluntarily, whereas the 2007 indoor ban and 2016 plain-pack law coerce compliance.",
+        "watch_out": "Distinguish advice from law—health campaigns advise smokers voluntarily, whereas the 2007 indoor ban and 2016 plain-pack law legally force compliance.",
         "prose_hash": "4c5fbf1da2",
         "prose_fp": "3be7f56f",
         "question_hash": "1929212e75"
@@ -4596,16 +4597,16 @@
         "question_hash": "5018ad2e98",
         "passage": [
           {
-            "hint": "German-held Passchendaele Ridge",
-            "bullet": "German-held Passchendaele Ridge → enemy high ground directed artillery into low-lying British lines"
+            "hint": "German high ground",
+            "bullet": "German forces held Passchendaele Ridge on three sides → directed observed artillery straight down into British trenches"
           },
           {
-            "hint": "Flooded Flanders clay craters",
-            "bullet": "Flooded Flanders clay craters → shattered drainage and autumn rain filled shell holes with liquid mud"
+            "hint": "Flooded Flanders craters",
+            "bullet": "Shellfire shattered farm drainage ditches and autumn rain → turned Flanders clay into deep liquid mud"
           },
           {
-            "hint": "Exhausting muddy carries",
-            "bullet": "Exhausting muddy carries → stretcher-bearer squads sank waist-deep in heavy mire"
+            "hint": "Waist-deep muddy carries",
+            "bullet": "Stretcher-bearer squads sank waist-deep in mire → turned every rescue across craters into an exhausting ordeal"
           }
         ],
         "context": [
@@ -4614,25 +4615,25 @@
             "bullet": "Relentless shelling destroyed Flanders' pre-war agricultural drainage dykes → high water tables flooded every dug trench"
           },
           {
-            "hint": "Repeated salient offensives",
-            "bullet": "Major battles in 1914, 1915, and 1917 churned the exact same salient → packed mud with unburied debris"
+            "hint": "Repeated battleground churning",
+            "bullet": "Major battles in 1914, 1915, and 1917 churned the exact same sector → packed mud with unburied debris"
           }
         ],
         "stems": [
           {
-            "badge": "PRACTICAL ENFORCEMENT",
-            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+            "badge": "HIGH GROUND DANGER",
+            "stem": "Defending the low-lying Ypres sector exposed British troops to ____________ from German forces holding ____________."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+            "badge": "FLOODED FLANDERS CLAY",
+            "stem": "Because artillery shattered farmland drainage ditches, autumn rain turned shell craters into ____________ that drowned ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+            "badge": "STRETCHER BEARER ORDEAL",
+            "stem": "Hauling casualties across deep Flanders mire forced ____________ to sink waist-deep while carrying ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Shellfire shattered drainage and rain turned craters into liquid mud, drowning wounded men and bogging stretcher teams down.",
+        "watch_out": "Shellfire shattered Flanders drainage and rain filled craters with liquid mud, drowning wounded men and bogging stretcher teams down.",
         "prose_fp": "ce9641e4"
       },
       {
@@ -4641,16 +4642,16 @@
         "question_hash": "eca6539554",
         "passage": [
           {
-            "hint": "Frontline, support & reserve lines",
-            "bullet": "Frontline, support & reserve lines → three parallel defensive trench lines holding troops in depth"
+            "hint": "Three parallel trench lines",
+            "bullet": "Frontline, support, and reserve lines ran behind No Man’s Land → structured British defences in depth"
           },
           {
-            "hint": "Narrow communication trenches",
-            "bullet": "Narrow communication trenches → covered links carrying troops, supplies, and stretchers rearward"
+            "hint": "Narrow communication ditches",
+            "bullet": "Narrow communication trenches linked parallel lines → moved fresh infantry, ammunition, and stretchers under earth cover"
           },
           {
-            "hint": "Sharp bends delaying stretchers",
-            "bullet": "Sharp bends delaying stretchers → tight corners made moving six-foot canvas stretchers slow"
+            "hint": "Sharp angled corners",
+            "bullet": "Tight, muddy ditches with sharp bends limited blast damage → made carrying six-foot stretchers intensely difficult"
           }
         ],
         "context": [
@@ -4660,24 +4661,24 @@
           },
           {
             "hint": "Stretcher cornering trade-off",
-            "bullet": "Tight right-angled traverses that saved men from shrapnel → forced stretcher bearers to lift casualties awkwardly overhead"
+            "bullet": "Tight right-angled corners saved men from shrapnel → forced stretcher bearers to lift casualties awkwardly overhead"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "DEFENCE IN DEPTH",
+            "stem": "Behind No Man’s Land, British sectors arranged three parallel lines called the ____________, support, and ____________ trenches."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "COVERED LINKS",
+            "stem": "Connecting those parallel ditches, narrow ____________ let fresh infantry, food rations, and ____________ move under earth cover."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "STRETCHER BOTTLENECK",
+            "stem": "Built with tight bends to limit shell blasts, muddy ditches made carrying ____________ around sharp corners intensely ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Carrying long canvas stretchers round tight muddy corners in crowded communication trenches slowed casualty evacuation drastically.",
+        "watch_out": "Carrying long six-foot canvas stretchers round tight muddy corners in narrow communication trenches slowed casualty evacuation drastically.",
         "prose_fp": "8e91280c"
       },
       {
@@ -4709,15 +4710,15 @@
         "stems": [
           {
             "badge": "CHOKED ARTERIES",
-            "stem": "Connecting the ____________, support, and reserve trenches, narrow ____________ rapidly jammed whenever..."
+            "stem": "Because narrow communication trenches linked the ____________ and support lines, ditches jammed whenever ____________ collided."
           },
           {
             "badge": "EXHAUSTING TRANSIT",
-            "stem": "Hauling a single stretcher through ____________ against incoming ammunition parties delayed retrieval by..."
+            "stem": "Hauling a single stretcher through ____________ against incoming ammunition parties delayed rescue by up to ____________."
           },
           {
             "badge": "LETHAL MEDICAL COST",
-            "stem": "Every hour lost wedged inside shattered ____________ narrowed the window for surgeons to stop..."
+            "stem": "Every hour lost wedged inside shattered ____________ let wound infection spread before ____________ reached the casualty."
           }
         ],
         "watch_out": "Communication trenches ran perpendicular between the three parallel battle lines rather than facing the enemy—they jammed because reinforcements going up met stretchers coming back.",
@@ -4731,16 +4732,16 @@
         "question_hash": "cbf8a19dd7",
         "passage": [
           {
-            "hint": "Arras underground chalk tunnels",
-            "bullet": "Arras underground chalk tunnels → eight miles of connected ancient chalk quarries beneath Arras"
+            "hint": "Dry Arras chalk hills",
+            "bullet": "Dry white chalk around Arras allowed deep subterranean rooms → shielded surgical work from German artillery overhead"
           },
           {
-            "hint": "Thompson's Cave 700-bed hospital",
-            "bullet": "Thompson's Cave 700-bed hospital → underground medical facility with operating theatres and 700 beds"
+            "hint": "Thompson’s Cave 700 beds",
+            "bullet": "RAMC engineers built Thompson’s Cave 800 yards behind the front → held 700 beds, theatres, and wards"
           },
           {
-            "hint": "Electric lighting & water",
-            "bullet": "Electric lighting & water → modern utilities that allowed safe surgical operations beneath artillery fire"
+            "hint": "Electric light & water",
+            "bullet": "Generator-driven electric lights and piped running water → let surgeons treat critical casualties cleanly underground"
           }
         ],
         "context": [
@@ -4755,19 +4756,19 @@
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "CHALK SHELTER",
+            "stem": "Unlike collapsing Flanders clay dugouts, firm white ____________ around Arras let engineers carve deep ____________."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "BOMBPROOF HOSPITAL",
+            "stem": "Located 800 yards behind the line, ____________ held 700 hospital beds, operating theatres, and a ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "MODERN UTILITIES",
+            "stem": "Equipped underground with generator-driven ____________ and piped water, Arras surgeons operated cleanly beneath ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question. Sheltered inside Thompson’s Cave beneath Arras, 700 hospital beds ran with electric lights and piped water below German shellfire.",
+        "watch_out": "Sheltered inside Thompson’s Cave beneath Arras, 700 hospital beds ran with electric lights and piped water safely below German shellfire.",
         "prose_fp": "f2397041"
       },
       {
@@ -4799,18 +4800,18 @@
         "stems": [
           {
             "badge": "LOGISTICAL SHOCK",
-            "stem": "Sustaining ____________ on the opening day of the ____________ overwhelmed frontline stretcher teams and exposed..."
+            "stem": "On 1 July 1916, ____________ on the Somme swamped frontline aid posts and exposed ____________."
           },
           {
             "badge": "SYSTEMIC ADAPTATION",
-            "stem": "Managing giant industrial offensives compelled the RAMC to modernise ____________ and expand ____________ closer to..."
+            "stem": "Managing giant industrial battles forced the RAMC to upgrade ____________ and build forward ____________."
           },
           {
             "badge": "CAMBRAI INNOVATION",
-            "stem": "Preparing for surprise tank warfare at ____________ in November 1917 spurred deployment of the first..."
+            "stem": "Preparing for surprise tank warfare at ____________ in November 1917 spurred setting up the first ____________."
           }
         ],
-        "watch_out": "Evacuation was not static across 1914–1918—the catastrophic medical bottlenecks of 1 July 1916 on the Somme directly forced expanded rail triage and Cambrai's 1917 pre-stored blood bank.",
+        "watch_out": "Evacuation evolved rapidly—the 1 July 1916 Somme bottlenecks forced better motor transport and Cambrai’s 1917 pre-stored blood depot.",
         "prose_hash": "b367c3f42e",
         "prose_fp": "99276a20",
         "question_hash": "fedf9484a4"
@@ -4846,18 +4847,18 @@
         "stems": [
           {
             "badge": "CIRCULATORY FAILURE",
-            "stem": "Standing motionless in ____________ while wearing tight soaked ____________ constricted blood flow until..."
+            "stem": "Standing for days in ____________ while wearing tight soaked ____________ starved toes and heels of blood flow."
           },
           {
             "badge": "TISSUE BREAKDOWN",
-            "stem": "Once starved blood vessels ruptured inside numb, swollen feet, rotting flesh turned ____________ and..."
+            "stem": "Once cold-starved tissue swelled inside tight boots, numb feet lost feeling and rotted into ____________."
           },
           {
             "badge": "SURGICAL LAST RESORT",
-            "stem": "With over ____________ hospitalised in winter 1914–1915, surgeons performed ____________ to prevent fatal septicaemia."
+            "stem": "Across winter 1914–1915, over ____________ British soldiers needed ____________ to stop fatal blood poisoning."
           }
         ],
-        "watch_out": "Trench foot was not sub-zero frostbite—it was a cold-immersion vascular injury caused by standing for days in wet mud above freezing while tight soaked puttees restricted blood flow.",
+        "watch_out": "Trench foot was not frostbite—it was a cold-water injury caused by standing in wet mud while tight puttees cut off blood flow.",
         "prose_hash": "5937c522e9",
         "prose_fp": "209e3a0c",
         "question_hash": "f177aabb93"
@@ -4895,14 +4896,14 @@
           },
           {
             "badge": "MUTUAL SUPERVISION",
-            "stem": "Pairing soldiers in a mandatory ____________ ensured exhausted men inspected and massaged..."
+            "stem": "Pairing soldiers in a mandatory ____________ ensured exhausted men dried and massaged each other’s ____________."
           },
           {
-            "badge": "COMMAND ENFORCEMENT",
-            "stem": "Holding battalion officers liable to ____________ if cases spiked transformed voluntary medical advice into..."
+            "badge": "OFFICER ACCOUNTABILITY",
+            "stem": "Facing court-martial if trench-foot rates spiked forced ____________ to run twice-daily ____________ along duckboarded ditches."
           }
         ],
-        "watch_out": "Whale oil was never a cure once trench foot or gangrene developed—it worked strictly as a preventative waterproof grease alongside dry socks, drainage, and officer-enforced inspections.",
+        "watch_out": "Whale oil never cured trench foot once gangrene began—it worked strictly as a waterproof grease alongside dry socks and inspections.",
         "prose_hash": "097f27602d",
         "prose_fp": "ee9af66d",
         "question_hash": "88f8cc6d3c"
@@ -4936,18 +4937,18 @@
         "stems": [
           {
             "badge": "VECTOR TRANSMISSION",
-            "stem": "Scratching bites from ____________ living in warm woollen seams rubbed infected faeces into skin, transmitting..."
+            "stem": "When soldiers scratched bites from ____________ hiding in woollen seams, bacteria entered broken skin and caused ____________."
           },
           {
             "badge": "MANPOWER DRAIN",
-            "stem": "Recorded initially as ____________, trench fever incapacitated men for ____________ with recurring fevers and shin pain."
+            "stem": "Called Pyrexia of Unknown Origin, ____________ laid up frontline men for ____________ with severe shin pain."
           },
           {
             "badge": "INDUSTRIAL DELOUSING",
-            "stem": "Unlike frontline candle-burning that missed eggs, rear ____________ and ____________ eradicated infestations temporarily."
+            "stem": "Unlike frontline candle-burning that missed eggs, rear ____________ and steam autoclaves killed ____________ inside uniforms."
           }
         ],
-        "watch_out": "Doctors did not know body lice caused trench fever at first. Until 1918 proved the link, medical records logged it as PUO, meaning Pyrexia of Unknown Origin.",
+        "watch_out": "Doctors did not know body lice caused trench fever until 1918—earlier records listed it as PUO, or Pyrexia of Unknown Origin.",
         "prose_hash": "875d4a954a",
         "prose_fp": "b0f0120d",
         "question_hash": "7ed1aa3720"
@@ -4981,18 +4982,18 @@
         "stems": [
           {
             "badge": "SANITARY HAZARD",
-            "stem": "Contaminated ____________ and swarms of flies risked decimating battalions through dehydrating ____________ outbreaks."
+            "stem": "Overflowing frontline latrines and corpse-feeding ____________ risked spreading dehydrating ____________ across whole battalions."
           },
           {
             "badge": "WASTE CONTAINMENT",
-            "stem": "Enforcing five-foot latrine pits disinfected daily with ____________ stopped faecal bacteria reaching..."
+            "stem": "Digging five-foot latrine pits disinfected daily with ____________ trapped faecal bacteria safely inside ____________."
           },
           {
             "badge": "SAFE HYDRATION",
             "stem": "Purifying supply carts via ____________ while forbidding men from drinking ____________ prevented Boer War-scale epidemics."
           }
         ],
-        "watch_out": "Despite appalling mud, the British Army on the Western Front avoided mass cholera and typhoid epidemics because the RAMC enforced chlorinated water supplies, lime latrines, and anti-typhoid inoculation.",
+        "watch_out": "The British Army avoided mass cholera and typhoid on the Western Front through chlorinated water, lime latrines, and anti-typhoid jabs.",
         "prose_hash": "0bbb00b7d6",
         "prose_fp": "02cd054d",
         "question_hash": "88a98c1e1d"
@@ -5026,7 +5027,7 @@
         "stems": [
           {
             "badge": "PSYCHOLOGICAL BREAKDOWN",
-            "stem": "Exposed to relentless ____________ and dugout burials, over 80,000 soldiers developed ____________ marked by mutism and..."
+            "stem": "Relentless artillery shelling and ____________ caused over 80,000 soldiers to suffer ____________ marked by tremors and mutism."
           },
           {
             "badge": "MILITARY SCEPTICISM",
@@ -5037,7 +5038,7 @@
             "stem": "Specialist hospitals such as ____________ in Edinburgh replaced harsh discipline for officers with ____________ and rest."
           }
         ],
-        "watch_out": "Neither were all shell-shock sufferers shot for cowardice nor were all 80,000 sent to Craiglockhart—most ordinary soldiers went to forward NYDN centres for rest near the front.",
+        "watch_out": "Not all shell-shock sufferers were shot or sent to Craiglockhart—most ordinary soldiers went to forward NYDN rest centres near the front.",
         "prose_hash": "792aa06c3f",
         "prose_fp": "d6b08959",
         "question_hash": "af207c5777"
@@ -5073,10 +5074,10 @@
         "stems": [
           {
             "badge": "WEAPON DOMINANCE",
-            "stem": "Accounting for roughly ____________ of Western Front wounds, ____________ inflicted far wider tissue cavitation than..."
+            "stem": "High-explosive shells and shrapnel caused ____________ of British wounds, inflicting wider damage than ____________."
           },
           {
-            "badge": "CONTAMINATION MECHANISM",
+            "badge": "WOUND CONTAMINATION",
             "stem": "Unlike smooth rifle bullets, slow jagged shrapnel splinters carried ____________ and ____________ deep into compound fractures."
           },
           {
@@ -5084,7 +5085,7 @@
             "stem": "Severing major vessels like the ____________ plunged casualties into fatal ____________ before stretcher teams arrived."
           }
         ],
-        "watch_out": "Shrapnel did not cause deadly wound sepsis because the metal itself was rusty—infection exploded because jagged fragments carried shreds of manure-soaked woollen uniform deep into torn muscle.",
+        "watch_out": "Shrapnel caused deadly infection not from rusty metal, but because jagged pieces dragged manure-soaked uniform cloth deep into torn muscle.",
         "prose_hash": "defb09c664",
         "prose_fp": "9421d87d",
         "question_hash": "639c604f85"
@@ -5122,11 +5123,11 @@
           },
           {
             "badge": "ANAEROBIC MULTIPLICATION",
-            "stem": "Driven deep into oxygen-starved ____________ by shrapnel, bacilli multiplied rapidly because..."
+            "stem": "Driven deep into oxygen-starved ____________ by shrapnel, bacteria multiplied rapidly inside airless ____________."
           },
           {
             "badge": "THERAPEUTIC CRISIS",
-            "stem": "Unlike tetanus—which ____________ prevented from late 1914—gas gangrene had no chemical cure, forcing..."
+            "stem": "While anti-tetanus serum prevented ____________ from late 1914, gas gangrene forced surgeons to cut away ____________."
           }
         ],
         "watch_out": "Never write that anti-tetanus serum prevented gas gangrene—serum conquered tetanus lockjaw, whereas Clostridium welchii gas gangrene had no vaccine or antibiotic cure during 1914–1918.",
@@ -5143,7 +5144,7 @@
           },
           {
             "hint": "Improvised urine pads",
-            "bullet": "Defenceless Allied troops soaked cloth pads in ammonia-rich urine → neutralised acidic chlorine vapours in emergency"
+            "bullet": "Defenceless Allied troops soaked cloth pads in ammonia-rich urine → countered acidic chlorine vapours in emergency"
           },
           {
             "hint": "Delayed colourless gas",
@@ -5153,7 +5154,7 @@
         "context": [
           {
             "hint": "Interim chemical hoods",
-            "bullet": "Rapid British deployment of chemical-soaked Hypo and PH fabric gas helmets in 1915 → bridged protection before box respirators"
+            "bullet": "Rapid British issue of chemical-soaked Hypo and PH fabric helmets in 1915 → bridged protection before box respirators"
           },
           {
             "hint": "Fickle prevailing winds",
@@ -5163,18 +5164,18 @@
         "stems": [
           {
             "badge": "CHEMICAL SUFFOCATION",
-            "stem": "Unleashed at Second Ypres in April 1915, ____________ reacted with lung moisture to suffocate soldiers in..."
+            "stem": "Unleashed at Second Ypres in April 1915, ____________ reacted with lung water to drown men in ____________."
           },
           {
             "badge": "FRONTLINE IMPROVISATION",
-            "stem": "Lacking gas masks at first, troops pressed ____________ to their faces because urinary ammonia..."
+            "stem": "Lacking gas masks at first, troops pressed ____________ to their faces because urinary ammonia ____________."
           },
           {
             "badge": "ESCALATING LETHALITY",
-            "stem": "Replacing visible green clouds with colourless ____________ in December 1915 proved deadlier because symptoms..."
+            "stem": "Replacing green clouds with colourless ____________ in December 1915 proved six times deadlier because lung collapse ____________."
           }
         ],
-        "watch_out": "Phosgene did not burn outer skin—that was mustard gas from 1917. Phosgene was deadlier than chlorine because it was colourless and delayed fatal lung flooding for 48 hours.",
+        "watch_out": "Phosgene did not burn outer skin—mustard gas did that from 1917. Phosgene was colourless and drowned lungs up to 48 hours later.",
         "prose_hash": "ed049b1d69",
         "prose_fp": "4031e28c",
         "question_hash": "e6fc782322"
@@ -5187,8 +5188,8 @@
             "bullet": "Soft peaked cloth caps in 1914 offered zero overhead protection → falling shrapnel caused epidemic skull fractures"
           },
           {
-            "hint": "Parapet head exposure",
-            "bullet": "Trench warfare shielded torsos behind earthworks while heads peered over parapets → concentrated fatal wounds in craniums"
+            "hint": "Exposed trench heads",
+            "bullet": "Trench earthworks shielded torsos while heads peered over sandbag walls → concentrated fatal wounds in skulls"
           },
           {
             "hint": "Pressed-steel rim deflection",
@@ -5208,7 +5209,7 @@
         "stems": [
           {
             "badge": "INITIAL VULNERABILITY",
-            "stem": "Wearing only ____________ in 1914 while peering over trench parapets left British infantry defenceless against..."
+            "stem": "Soft peaked cloth caps in 1914 left infantry defenceless when ____________ peered above ____________."
           },
           {
             "badge": "ENGINEERING SOLUTION",
@@ -5219,7 +5220,7 @@
             "stem": "Issuing steel helmets from late 1915 achieved an estimated ____________ in fatal penetrating cranial injuries."
           }
         ],
-        "watch_out": "Do not claim the Brodie steel helmet stopped direct high-velocity rifle bullets—its shallow steel bowl and wide brim were designed to deflect overhead air-burst shrapnel.",
+        "watch_out": "The Brodie steel helmet did not stop direct rifle bullets—its shallow steel bowl and wide rim deflected falling air-burst shrapnel.",
         "prose_hash": "92c961291b",
         "prose_fp": "00d5dbbd",
         "question_hash": "deaf6ade20"
@@ -5253,18 +5254,18 @@
         "stems": [
           {
             "badge": "SKIN-PENETRATING PERSISTENCE",
-            "stem": "Fired inside artillery shells from July 1917, oily ____________ bypassed masks by soaking through ____________ and lingering in..."
+            "stem": "Fired inside shells from July 1917, oily ____________ soaked through wool uniforms and lingered in ____________."
           },
           {
             "badge": "RESPIRATOR SUCCESS",
-            "stem": "Issuing the charcoal-filtered ____________ in 1916 saved lungs so effectively that poison gas caused under..."
+            "stem": "Issued from 1916, the charcoal-filtered ____________ protected lungs so well that gas caused under ____________."
           },
           {
             "badge": "DECONTAMINATION BURDEN",
-            "stem": "Even when non-fatal, severe ____________ and chemical burns forced the RAMC to open dedicated..."
+            "stem": "Even when non-fatal, severe ____________ and chemical burns forced medical units to open ____________."
           }
         ],
-        "watch_out": "Avoid exaggerating poison gas mortality—although gas terrified soldiers and blinded thousands temporarily, the 1916 Small Box Respirator kept gas below 3 percent of total British war deaths.",
+        "watch_out": "Do not overstate poison gas deaths—the 1916 Small Box Respirator kept gas below 3 percent of all British war fatalities.",
         "prose_hash": "8f6c362d70",
         "prose_fp": "f889fbcc",
         "question_hash": "a8841580a6"
@@ -5294,24 +5295,24 @@
           },
           {
             "hint": "Exposed upright targets",
-            "bullet": "Standing upright above parapets to manoeuvre rigid canvas stretchers → inflicted heavy casualties among trained bearers"
+            "bullet": "Standing upright above sandbag walls to lift rigid stretchers → caused heavy casualties among trained bearers"
           }
         ],
         "stems": [
           {
             "badge": "SCARCE MANPOWER",
-            "stem": "Allocating just ____________ per thousand-man battalion meant mass offensives rapidly overwhelmed ____________ squads."
+            "stem": "With only sixteen dedicated ____________ per battalion, big battles rapidly overwhelmed four-man ____________."
           },
           {
             "badge": "PHYSICAL OBSTACLES",
-            "stem": "Wading through ____________ and tangled wire under fire turned a 200-yard carry to the ____________ into..."
+            "stem": "Hauling heavy stretchers across ____________ and barbed wire turned a 200-yard carry into an ____________."
           },
           {
             "badge": "IMMEDIATE STABILISATION",
             "stem": "Before lifting fallen men, bearers injected ____________ and tied ____________ to keep casualties alive in transit."
           }
         ],
-        "watch_out": "Each battalion of roughly 1,000 soldiers had only 16 dedicated stretcher bearers—and deep Flanders mud often took 6 to 8 men per stretcher, leaving wounded men stranded for hours.",
+        "watch_out": "Each battalion had only 16 stretcher bearers—and deep Flanders mud often took 6 to 8 men per stretcher, delaying rescues for hours.",
         "prose_hash": "f2fbecdd3a",
         "prose_fp": "ff4164de",
         "question_hash": "4e7bdc2906"
@@ -5345,7 +5346,7 @@
         "stems": [
           {
             "badge": "UNSUITABLE ENVIRONMENT",
-            "stem": "Situated inside dirty ____________ just 200 yards from the trenches, the Regimental Aid Post could not perform..."
+            "stem": "Sheltered inside dirty sandbagged ____________ 200 yards from firing trenches, the Regimental Aid Post could not perform ____________."
           },
           {
             "badge": "LIFE-SAVING FIRST AID",
@@ -5353,10 +5354,10 @@
           },
           {
             "badge": "INITIAL SORTING",
-            "stem": "Patching up ____________ to rejoin trench defence freed stretcher teams to rush shocked casualties toward..."
+            "stem": "Returning lightly wounded men to duty freed orderlies to rush shocked casualties toward ____________ for ____________."
           }
         ],
-        "watch_out": "Never state that operations or female nurses were found at the Regimental Aid Post—it had one Regimental Medical Officer doing rapid bandaging, splinting, and pain relief under fire.",
+        "watch_out": "There were no operations or female nurses at the Regimental Aid Post—just one medical officer stopping bleeding and shock under fire.",
         "prose_hash": "dc106e368c",
         "prose_fp": "1f295bf5",
         "question_hash": "c83e9785d1"
@@ -5394,7 +5395,7 @@
           },
           {
             "badge": "MOTORISED SPEED",
-            "stem": "Replacing slow horse wagons on paved French roads from 1915, ____________ delivered casualties to surgery before..."
+            "stem": "Replacing slow horse wagons on paved French roads from 1915, ____________ carried casualties to surgery without ____________."
           },
           {
             "badge": "TERRAIN LIMITATION",
@@ -5413,15 +5414,15 @@
         "passage": [
           {
             "hint": "Casualty Clearing Stations",
-            "bullet": "Casualty Clearing Stations → large hospital stations located 7 to 12 miles behind frontline"
+            "bullet": "Located 7 to 12 miles behind the front near railway junctions → held up to a thousand casualties"
           },
           {
-            "hint": "Specialist surgical operating huts",
-            "bullet": "Specialist surgical operating huts → equipped huts with anaesthetists, nurses, and operating tables"
+            "hint": "Forward military nurses",
+            "bullet": "RAMC doctors worked alongside trained QAIMNS nurses and VAD assistants → comforted patients and ran theatres"
           },
           {
-            "hint": "Crucial 24-hour infection window",
-            "bullet": "Crucial 24-hour infection window → performing surgery within 24 hours to prevent fatal gas gangrene"
+            "hint": "Three-way triage sorting",
+            "bullet": "Strict three-way triage separated walking wounded, minor cases, and emergencies → gave urgent cases immediate surgery"
           }
         ],
         "context": [
@@ -5436,19 +5437,19 @@
         ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "RAILWAY HUB ACCESS",
+            "stem": "Positioned seven to twelve miles behind the line near ____________, each Casualty Clearing Station held up to ____________."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "SKILLED NURSING CARE",
+            "stem": "Working alongside RAMC surgeons, trained ____________ and VAD assistants monitored infections and prepared ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "THREE-WAY TRIAGE",
+            "stem": "Using strict three-way triage, medical officers separated minor cases from ____________ needing immediate ____________."
           }
         ],
-        "watch_out": "",
+        "watch_out": "Casualty Clearing Stations were the furthest forward units where female QAIMNS nurses worked and surgeons performed urgent life-saving operations.",
         "prose_fp": "f6bd9bf9"
       },
       {
@@ -5457,16 +5458,16 @@
         "question_hash": "f9f27130cc",
         "passage": [
           {
-            "hint": "Base hospitals near French ports",
-            "bullet": "Base hospitals near French ports → massive hospitals at Boulogne and Rouen offering specialist care"
+            "hint": "Coastal Base Hospitals",
+            "bullet": "Giant Base Hospitals at Boulogne, Le Havre, and Rouen → ran major surgery and specialist orthopaedic and gas wards"
           },
           {
-            "hint": "Ambulance trains & canal barges",
-            "bullet": "Ambulance trains & canal barges → smooth transport along French waterways and railways avoiding shock"
+            "hint": "Smooth rail and barges",
+            "bullet": "Heated ambulance trains and converted canal barges → spared head and abdominal wounds painful bumps in transit"
           },
           {
-            "hint": "'Blighty' ship evacuations",
-            "bullet": "'Blighty' ship evacuations → repatriating permanently disabled soldiers to hospital ships for Britain"
+            "hint": "Homeward hospital ships",
+            "bullet": "Permanently disabled casualties boarded hospital ships home to Britain → gave long-term recovery across coordinated stages"
           }
         ],
         "context": [
@@ -5481,19 +5482,19 @@
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "SPECIALIST WARDS",
+            "stem": "Inside giant coastal Base Hospitals at ____________ and Rouen, surgeons grouped severe casualties into specialist ____________ wards."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "SMOOTH WATER TRANSIT",
+            "stem": "Converted hospital canal barges glided along calm waterways so ____________ and abdominal wounds avoided painful ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "HOMEWARD EVACUATION",
+            "stem": "Once stabilised in France, permanently disabled soldiers travelled home aboard ____________ for long-term ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Separating emergency CCS stabilisation from Base Hospital specialist wards raised recovery rates across severe trauma cases.",
+        "watch_out": "Emergency surgery happened at Casualty Clearing Stations, whereas coastal Base Hospitals at Boulogne and Rouen ran complex operations and specialist wards.",
         "prose_fp": "8dbc267b"
       }
     ],
@@ -5527,18 +5528,18 @@
         "stems": [
           {
             "badge": "ANTISEPTIC INADEQUACY",
-            "stem": "Pre-war aseptic routines and surface ____________ failed in Flanders because chemical washes damaged ____________ without reaching..."
+            "stem": "Pre-war aseptic routines and surface ____________ failed in Flanders because chemicals damaged white blood cells without reaching ____________."
           },
           {
             "badge": "SURGICAL EXCISION",
-            "stem": "Performing radical ____________ under anaesthetic removed every shred of ____________ and contaminated uniform."
+            "stem": "Cutting away dead muscle and ____________ during surgical debridement removed food for bacteria and ____________."
           },
           {
             "badge": "DELAYED CLOSURE",
-            "stem": "Leaving excised wounds open to ____________ for forty-eight hours killed anaerobic bacteria before..."
+            "stem": "Leaving excised wounds open to ____________ for forty-eight hours killed anaerobic microbes before ____________."
           }
         ],
-        "watch_out": "Aseptic operating theatres already existed before 1914—the wartime lesson was that sterile instruments alone could not save already-infected shrapnel wounds without radical debridement and delayed stitching.",
+        "watch_out": "Sterile operating theatres existed before 1914—wartime surgeons learned sterile tools could not save dirty shrapnel wounds without debridement.",
         "prose_hash": "7559b6afdc",
         "prose_fp": "e6dddbaf",
         "question_hash": "43b324adde"
@@ -5571,19 +5572,19 @@
         ],
         "stems": [
           {
-            "badge": "CLINICAL DILEMMA",
-            "stem": "Where jagged shrapnel lay dangerously close to ____________, scalpel excision alone risked..."
+            "badge": "BLEEDING HAZARD",
+            "stem": "Where deep jagged wounds lay right beside ____________, cutting wide open risked fatal ____________."
           },
           {
             "badge": "SELECTIVE ANTISEPSIS",
-            "stem": "Developed in 1915, ____________ used mild ____________ to kill deep anaerobic microbes while sparing healthy tissue."
+            "stem": "In 1915, Alexis Carrel and Henry Dakin used mild ____________ to kill deep bacteria while sparing ____________."
           },
           {
-            "badge": "DELIVERY MECHANISM",
-            "stem": "Piping freshly mixed fluid continuously through ____________ flushed bacterial poisons out of open wounds."
+            "badge": "CONTINUOUS TUBING",
+            "stem": "Gravity-fed antiseptic flowed continuously through ____________ stitched into wounds, flushing away toxins every ____________."
           }
         ],
-        "watch_out": "Carrel-Dakin solution could never simply be poured onto an outer bandage—it lost strength rapidly so pharmacists mixed it fresh on-site and piped it continuously through internal rubber tubes.",
+        "watch_out": "Carrel-Dakin fluid could not be poured on bandages—it lost strength fast, so staff mixed it fresh and piped it through tubes.",
         "prose_hash": "ec267dfb58",
         "prose_fp": "04b0a5c3",
         "question_hash": "cc4f8884cc"
@@ -5617,7 +5618,7 @@
         "stems": [
           {
             "badge": "ANATOMICAL LETHALITY",
-            "stem": "Without rigid immobilisation, violent thigh spasms pulled broken ____________ ends across the ____________, causing..."
+            "stem": "Without rigid support, violent thigh muscle spasms pulled broken ____________ across the ____________, tearing it open."
           },
           {
             "badge": "MECHANICAL TRACTION",
@@ -5628,7 +5629,7 @@
             "stem": "Fitting traction splints over boots before stretcher transit lifted femur-fracture survival from ____________ to ____________."
           }
         ],
-        "watch_out": "Robert Jones did not invent the Thomas splint in 1915—his uncle Hugh Owen Thomas designed it in the nineteenth century, and Jones revolutionised survival by mandating frontline RAP fitting.",
+        "watch_out": "Robert Jones did not invent the Thomas splint—his uncle designed it earlier, and Jones saved lives by ordering frontline use in 1915.",
         "prose_hash": "4177e97145",
         "prose_fp": "6e5a8e0f",
         "question_hash": "08cc2d4f40"
@@ -5642,7 +5643,7 @@
           },
           {
             "hint": "Forward mobile vans",
-            "bullet": "RAMC deployed mobile X-ray trucks directly to Casualty Clearing Stations → brought pre-operative imaging near the front"
+            "bullet": "RAMC sent mobile X-ray trucks directly to Casualty Clearing Stations → brought imaging near the front"
           },
           {
             "hint": "Multi-angle shrapnel triangulation",
@@ -5656,7 +5657,7 @@
           },
           {
             "hint": "Allied radiology cars",
-            "bullet": "Marie Curie equipped twenty mobile radiology cars in France → demonstrated rapid frontline radiography across Allied armies"
+            "bullet": "Marie Curie equipped twenty mobile radiology cars in France → proved rapid frontline radiography worked across Allied lines"
           }
         ],
         "stems": [
@@ -5665,15 +5666,15 @@
             "stem": "Probing blindly inside torn flesh without radiographs risked severing ____________ and driving ____________ deeper."
           },
           {
-            "badge": "MOBILE DEPLOYMENT",
-            "stem": "Parking dynamo-powered ____________ outside Casualty Clearing Stations allowed radiographers to take angled plates that..."
+            "badge": "MOBILE X-RAY UNITS",
+            "stem": "Mounted inside light trucks, dynamo-powered ____________ let radiographers expose two angled plates before ____________."
           },
           {
             "badge": "OPERATIVE PAYOFF",
-            "stem": "Pinpointing exact metal trajectories shortened ____________ and extracted contaminated shrapnel before..."
+            "stem": "Pinpointing exact metal depth shortened ____________ and cut tissue damage so surgeons halted ____________."
           }
         ],
-        "watch_out": "X-rays were discovered by Wilhelm Röntgen in 1895, not during the First World War—the 1914–1918 breakthrough was deploying mobile X-ray vans forward to Casualty Clearing Stations.",
+        "watch_out": "Wilhelm Röntgen discovered X-rays in 1895—the First World War breakthrough was sending mobile X-ray vans to Casualty Clearing Stations.",
         "prose_hash": "ad04e4b879",
         "prose_fp": "01d1c261",
         "question_hash": "0c663721e3"
@@ -5700,7 +5701,7 @@
             "bullet": "Mobile vans carried three alternating X-ray tubes cooled in turn → kept Casualty Clearing Station radiography running longer"
           },
           {
-            "hint": "Spore-laden khaki fibres",
+            "hint": "Dirty khaki wool fibres",
             "bullet": "Clostridium spores clung primarily to buried manure-soaked cloth rather than metal → missing cloth guaranteed post-op gangrene"
           }
         ],
@@ -5718,7 +5719,7 @@
             "stem": "Because radiographs revealed metal alone, surgeons still relied on meticulous ____________ to clear every wound."
           }
         ],
-        "watch_out": "X-rays showed dense metal bullets and shrapnel clearly, but they could NOT detect shreds of manure-soaked woollen uniform—missing buried cloth remained the chief cause of post-op gangrene.",
+        "watch_out": "X-rays showed dense metal bullets clearly, yet passed straight through woollen uniform scraps—missing buried cloth still caused post-op gangrene.",
         "prose_hash": "32e70939c7",
         "prose_fp": "11319dc8",
         "question_hash": "526f1ec5d0"
@@ -5754,18 +5755,18 @@
         "stems": [
           {
             "badge": "CLOTTING OBSTACLE",
-            "stem": "Before 1915, rapid ____________ outside veins forced doctors to connect live donors directly via ____________."
+            "stem": "Before 1915, rapid blood ____________ inside syringes forced doctors to link donors directly via ____________."
           },
           {
             "badge": "CHEMICAL BREAKTHROUGH",
-            "stem": "Discovering that ____________ at 0.2 percent safely prevented clotting allowed ____________ to separate donor from patient."
+            "stem": "Proving 0.2 percent sodium ____________ stopped clotting safely allowed doctors to collect blood into sterile ____________."
           },
           {
             "badge": "FRONTLINE IMPACT",
-            "stem": "Combined with Landsteiner's earlier ____________, indirect flask transfusions rescued casualties dying from..."
+            "stem": "Combined with Karl Landsteiner’s ____________, indirect flask transfusions rescued wounded soldiers from fatal ____________."
           }
         ],
-        "watch_out": "Do not confuse Landsteiner with Lewisohn—Karl Landsteiner discovered ABO blood groups in 1901, whereas Richard Lewisohn's 1915 sodium citrate stopped blood clotting outside the body.",
+        "watch_out": "Do not confuse Landsteiner and Lewisohn—Landsteiner found ABO blood groups in 1901, while Lewisohn’s 1915 citrate stopped clotting.",
         "prose_hash": "72bafcf3ca",
         "prose_fp": "aec5f9d9",
         "question_hash": "84d6e2e4ef"
@@ -5803,14 +5804,14 @@
           },
           {
             "badge": "PRESERVATION FORMULA",
-            "stem": "In 1916, ____________ and ____________ combined a ____________ solution with ice-chest refrigeration to feed cells."
+            "stem": "In 1916, Peyton Rous and J. R. Turner added a ____________ mixture inside chilled iceboxes to nourish ____________."
           },
           {
             "badge": "LOGISTICAL PAYOFF",
-            "stem": "Extending viable storage up to ____________ freed Casualty Clearing Stations from hunting live donors during..."
+            "stem": "Extending safe storage up to ____________ let medical depots stockpile universal donor blood before ____________."
           }
         ],
-        "watch_out": "Sodium citrate and glucose performed two separate jobs—citrate stopped blood clotting immediately, while Rous and Turner's 1916 glucose fed red blood cells so chilled bottles lasted four weeks.",
+        "watch_out": "Citrate and glucose had separate jobs—citrate stopped clotting immediately, while Rous and Turner’s 1916 glucose fed red blood cells for four weeks.",
         "prose_hash": "66a754cef5",
         "prose_fp": "62134086",
         "question_hash": "5e2e2437a1"
@@ -5844,15 +5845,15 @@
         "stems": [
           {
             "badge": "PRE-BATTLE PREPARATION",
-            "stem": "Ahead of the November 1917 ____________, Captain ____________ packed 22 bottles of universal donor blood into..."
+            "stem": "Ahead of the November 1917 ____________, Captain Oswald Robertson packed 22 bottles of universal blood into ____________."
           },
           {
             "badge": "CLINICAL RESUSCITATION",
-            "stem": "Transfusing stored ____________ blood rescued eleven out of twenty men suffering catastrophic ____________."
+            "stem": "Transfusing pre-stored Type O ____________ rescued eleven out of twenty shocked casualties suffering catastrophic ____________."
           },
           {
             "badge": "SURGICAL GATEWAY",
-            "stem": "Restoring ____________ before operating prevented fatal collapse under anaesthetic and created the blueprint for ____________."
+            "stem": "Quickly raising dangerously low ____________ before operating kept shocked men alive under ____________."
           }
         ],
         "watch_out": "Robertson did not bleed random untested donors—he deliberately bottled Type O universal donor blood beforehand so shocked soldiers could receive emergency transfusions without cross-matching.",
@@ -5889,11 +5890,11 @@
         "stems": [
           {
             "badge": "ANAESTHETIC CHOICE",
-            "stem": "Operating on Passchendaele casualties in 1917, ____________ replaced general anaesthesia with ____________ to prevent dangerous..."
+            "stem": "Operating at Passchendaele in 1917, Harvey Cushing replaced ____________ with local scalp injections to stop ____________."
           },
           {
             "badge": "DELICATE EXTRACTION",
-            "stem": "Using ____________ instead of metal forceps drew deep shrapnel splinters out without tearing fragile..."
+            "stem": "Guiding surgical electromagnets down ____________ drew out deep steel splinters without tearing fragile ____________."
           },
           {
             "badge": "MORTALITY DROP",
@@ -5945,7 +5946,7 @@
             "stem": "Centralising over 11,000 operations under ____________ at ____________ in Kent rebuilt shattered jaws, noses, and confidence."
           }
         ],
-        "watch_out": "Harold Gillies did not perform multi-stage plastic reconstruction in French Casualty Clearing Stations—patients were evacuated home to Queen's Hospital in Sidcup, Kent, for months of staged grafts.",
+        "watch_out": "Harold Gillies did not run facial plastic surgery in French clearing stations—patients went home to Queen’s Hospital in Sidcup, Kent.",
         "prose_hash": "a9d1fcf378",
         "prose_fp": "fd5734bb",
         "question_hash": "1cc7229214"

@@ -490,6 +490,69 @@
   color: #94a3b8;
 }
 
+/* Desktop & Classroom Projector Scaling for 1-Card-at-a-Time Story View */
+@media screen and (min-width: 768px) {
+  .msc-shell {
+    max-width: 820px;
+    padding: 16px 24px 18px;
+    gap: 12px;
+  }
+
+  .msc-step-pill,
+  .msc-fullsheet-btn {
+    font-size: 0.82rem;
+    padding: 5px 12px;
+  }
+
+  .msc-audio-btn {
+    padding: 10px 14px;
+    font-size: 0.88rem;
+  }
+
+  .msc-card {
+    padding: 20px 24px;
+    gap: 13px;
+  }
+
+  .msc-badge,
+  .msc-date {
+    font-size: 0.82rem;
+  }
+
+  .msc-heading {
+    font-size: 1.52rem;
+  }
+
+  .msc-img-frame {
+    height: clamp(220px, 34vh, 340px);
+    padding: 10px;
+  }
+
+  .msc-stat-banner {
+    font-size: 0.94rem;
+    padding: 9px 14px;
+  }
+
+  .msc-prose {
+    font-size: 1.12rem;
+    line-height: 1.65;
+  }
+
+  .msc-bridge-text {
+    font-size: 0.94rem;
+  }
+
+  .msc-nav-btn {
+    min-width: 128px;
+    padding: 11px 18px;
+    font-size: 0.94rem;
+  }
+
+  .msc-nav-counter {
+    font-size: 0.92rem;
+  }
+}
+
 @media screen and (max-width: 767.98px) {
   #hub-infographic-modal .btn-text-desktop {
     display: none;
