@@ -1447,13 +1447,13 @@ function renderNottingHillExamPages(cfg, page2Num, page3Num, page4Num, booklet, 
           <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
         </div>
 
-        <div style="display: grid; grid-template-columns: 0.94fr 1.06fr; gap: 6px; margin-bottom: 4px;">
+        <div style="display: grid; grid-template-columns: 1.10fr 0.90fr; gap: 6px; margin-bottom: 4px;">
           <div style="border: 1.3px solid #000000; padding: 5px 7px; background: #ffffff; display: flex; flex-direction: column; gap: 3px;">
             <div style="font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.24; color: #000000;">
               <strong>Source A:</strong> ${esc(srcACap)}
             </div>
-            <div style="flex: 1; min-height: 31mm; max-height: 39mm; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #ffffff;">
-              <img src="${b64A}" alt="${esc(cfg.sourceA.title)}" class="archival-image" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%); display: block;">
+            <div style="flex: 1; min-height: 52mm; max-height: 60mm; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #ffffff;">
+              <img src="${b64A}" alt="${esc(cfg.sourceA.title)}" class="archival-image" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12); display: block;">
             </div>
           </div>
 

@@ -23384,91 +23384,11 @@ window.UNIT_DATA = {
               "studio_voice_label": "Editorial Declaration by CBS Eve…"
             }
           ],
-          "image": "/images/usa/maps/usa_map_l12_tet_offensive_cambodia_laos_1968_71.svg",
-          "image_alt": "Historical GIS atlas map of Indochina (1968–1971) with a zoomed Saigon Capital Sector inset, showing coordinated January 1968 Tet Offensive strikes across over 100 South Vietnamese cities including Khe Sanh, Huế, and the Saigon US Embassy compound breach, the March 1968 My Lai massacre, Nixon’s 1969–1970 Cambodia bombing and incursion, and the 1971 ARVN Operation Lam Son 719 incursion into Laos",
-          "caption": "Reference Map: The coordinated January 1968 Tet Offensive (including Khe Sanh, Huế, and the Saigon US Embassy breach), the My Lai massacre (March 1968), and President Nixon’s cross-border widening of the war into Cambodia (1969–70) and Laos (Operation Lam Son 719, 1971) under 'Vietnamisation'.",
+          "image": "/images/vietnam_war_tet_offensive_theater_map.png",
+          "image_alt": "US Military Academy map of South Vietnam showing the January to February 1968 Tet Offensive attacks across Khe Sanh, Hue, Da Nang, Kontum, Ban Me Thuot, and Saigon",
+          "caption": "Reference Map: The Tet Offensive (29 January – 25 February 1968, US Military Academy / Public Domain) — showing coordinated Vietcong and North Vietnamese strikes from Khe Sanh and Huế in the north to Saigon in the south.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 30 January 1968, during the **Tet** Lunar New Year holiday truce, eighty thousand Vietcong and North Vietnamese troops launched the surprise **Tet Offensive**. Striking over one hundred South Vietnamese cities and military bases at once, they caught US intelligence completely off guard. In Saigon, nineteen Vietcong commandos blasted into the **US Embassy** courtyard and fought for six bloody hours.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fierce street fighting raged for nearly four weeks in the ancient imperial city of **Hue** before US Marines and South Vietnamese forces retook all captured towns. Although Southern Vietcong ranks suffered devastating losses, the scale of the offensive stunned Washington and shattered claims that victory was near.</p>",
-          "stage_hook_map": {
-            "id": "usa-l12-tet-cambodia-laos-vietnamization-map",
-            "title": "The Tet Offensive (Jan 1968), Cambodia & Laos Incursions & 'Vietnamisation' (1968–71)",
-            "subtitle": "Tet 1968, My Lai, Cambodia (1970) & Laos Lam Son 719 (1971) · Tap numbered pins or enlarge for Whiteboard Mode",
-            "image": "/images/usa/maps/usa_map_l12_tet_offensive_cambodia_laos_1968_71.svg",
-            "hotspots": [
-              {
-                "id": "spot-1",
-                "x": 47.2,
-                "y": 46.3,
-                "color": "#9f1239",
-                "label": "1. Khe Sanh Siege (Jan–Apr 68)",
-                "badge": "77-Day NVA Diversion/Siege",
-                "date": "21 Jan – 8 Apr 1968",
-                "title": "Khe Sanh Combat Base: 77-Day NVA Siege Near the DMZ & Lao Border",
-                "details": "Ten days before Tet, over 20,000 NVA regulars besieged 6,000 US Marines at Khe Sanh near the 17th Parallel and Laotian frontier. Fearing a repeat of France’s 1954 defeat at Dien Bien Phu, General Westmoreland focused vast US airpower (Operation Niagara) on holding Khe Sanh—helping divert American attention right before communist forces struck South Vietnam’s cities.",
-                "hinge": "How did the NVA siege at remote Khe Sanh help catch US commanders off guard when the urban Tet Offensive began on 30–31 January 1968?"
-              },
-              {
-                "id": "spot-2",
-                "x": 50.1,
-                "y": 47.1,
-                "color": "#be123c",
-                "label": "2. Huế Citadel (Jan–Feb 1968)",
-                "badge": "Cronkite \"Stalemate\" Broadcast",
-                "date": "31 Jan – 25 Feb 1968",
-                "title": "Battle of Huế (26 Days): House-to-House Fighting & Walter Cronkite’s Verdict",
-                "details": "NVA and Vietcong battalions captured almost all of Huế, Vietnam’s historic imperial capital, executing thousands of suspected South Vietnamese officials before US Marines and ARVN retook the walled Citadel in 26 days of devastating urban combat. Reporting from the rubble on 27 February 1968, CBS anchor Walter Cronkite concluded the war was \"mired in stalemate\"—prompting LBJ to remark, \"If I’ve lost Cronkite, I’ve lost Middle America.\"",
-                "hinge": "Why did televised images of 26 days of urban warfare in Huế destroy the Johnson administration’s claim that the Vietcong were nearly defeated?"
-              },
-              {
-                "id": "spot-3",
-                "x": 47.1,
-                "y": 76.4,
-                "color": "#be123c",
-                "label": "3. Saigon & US Embassy Breach",
-                "badge": "100+ Cities Attacked",
-                "date": "30–31 January 1968",
-                "title": "Saigon & The US Embassy Compound Breach: Military Defeat Turned Media Triumph",
-                "details": "Breaking the Lunar New Year (Tet) truce, ~84,000 Vietcong and NVA troops assaulted over 100 cities, provincial capitals, and bases simultaneously. In Saigon, a 19-man VC sapper squad blasted through the outer wall of the US Embassy and fought inside the courtyard for six hours. Militarily, Tet decimated the Vietcong (~50,000 losses and no popular uprising), yet politically it broke LBJ, who halted most northern bombing and withdrew from the 1968 presidential race on 31 March.",
-                "hinge": "Why do historians describe the January 1968 Tet Offensive as a tactical military defeat for the Vietcong yet a decisive psychological victory?"
-              },
-              {
-                "id": "spot-4",
-                "x": 54.6,
-                "y": 53.7,
-                "color": "#881337",
-                "label": "4. My Lai Massacre (Mar 1968)",
-                "badge": "Exposed Nov 1969 • Moral Shock",
-                "date": "16 March 1968",
-                "title": "My Lai / Son My (Quang Ngai): Search-and-Destroy Brutality & Anti-War Outrage",
-                "details": "On 16 March 1968, frustrated soldiers of Charlie Company (US Americal Division) entered the hamlet of My Lai expecting Vietcong fighters and murdered between 347 and 504 unarmed women, children, and elderly villagers—halted only when helicopter pilot Hugh Thompson Jr intervened. Concealed by the Army for 18 months until journalist Seymour Hersh exposed it in November 1969 (with only Lt William Calley convicted), My Lai shattered beliefs in American moral superiority.",
-                "hinge": "Why did the November 1969 revelation of the My Lai massacre and its 18-month military cover-up intensify domestic opposition to the war so dramatically?"
-              },
-              {
-                "id": "spot-5",
-                "x": 44.3,
-                "y": 69.8,
-                "color": "#1d4ed8",
-                "label": "5. Cambodia Incursion (1969–70)",
-                "badge": "Secret Bombing → Kent State",
-                "date": "Mar 1969 – Jun 1970",
-                "title": "Operation Menu (1969) & The US/ARVN Invasion of Cambodia (April–June 1970)",
-                "details": "Under his 1969 \"Vietnamisation\" policy, President Richard Nixon withdrew US troops gradually while handing combat duties to ARVN. Yet to buy time and destroy NVA/VC headquarters in neutral Cambodia, Nixon secretly bombed border sanctuaries (Operation Menu, March 1969) and sent 30,000+ US and ARVN ground troops into Cambodia on 30 April 1970—sparking nationwide US campus strikes, the shooting of four students at Kent State (4 May 1970), and Senate passage of the Cooper-Church Amendment.",
-                "hinge": "Why did Nixon’s April 1970 Cambodia incursion trigger furious protests across US universities when he had promised to wind down American involvement?"
-              },
-              {
-                "id": "spot-6",
-                "x": 45.4,
-                "y": 46,
-                "color": "#1e3a8a",
-                "label": "6. Laos: Op. Lam Son 719 (1971)",
-                "badge": "Vietnamisation Tested & Flawed",
-                "date": "8 Feb – 25 Mar 1971",
-                "title": "Operation Lam Son 719 (Feb–Mar 1971): ARVN’s Cross-Border Test in Laos",
-                "details": "Barred by Congress from using US ground troops outside South Vietnam, Nixon backed 17,000 ARVN soldiers invading southern Laos along Route 9 toward Tchepone (February–March 1971) to cut the Ho Chi Minh Trail, supported only by US airpower and helicopters. Counter-attacked by 36,000 NVA regulars with tanks and anti-aircraft guns, ARVN suffered nearly 50% casualties and retreated hastily—demonstrating that Vietnamisation could not survive without US ground forces.",
-                "hinge": "What did the chaotic ARVN retreat from Laos during Operation Lam Son 719 (March 1971) reveal about the realistic prospects of Nixon’s \"Vietnamisation\" strategy?"
-              }
-            ]
-          }
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 30 January 1968, during the **Tet** Lunar New Year holiday truce, eighty thousand Vietcong and North Vietnamese troops launched the surprise **Tet Offensive**. Striking over one hundred South Vietnamese cities and military bases at once, they caught US intelligence completely off guard. In Saigon, nineteen Vietcong commandos blasted into the **US Embassy** courtyard and fought for six bloody hours.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fierce street fighting raged for nearly four weeks in the ancient imperial city of **Hue** before US Marines and South Vietnamese forces retook all captured towns. Although Southern Vietcong ranks suffered devastating losses, the scale of the offensive stunned Washington and shattered claims that victory was near.</p>"
         },
         {
           "act": 2,
@@ -23685,7 +23605,87 @@ window.UNIT_DATA = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Central to Nixon's exit strategy was **Vietnamisation** — termed \"Vietnamization\" in Washington — which trained South Vietnam's ARVN past one million men to replace departing Americans. Yet deep flaws within Saigon's officer corps undermined the handover. Corruption, ghost soldiers on payrolls, and heavy desertions crippled ARVN units during joint attacks on **Cambodia** in 1970 and a panicked retreat from **Laos** in 1971.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At the same time, Nixon and National Security Advisor **Henry Kissinger** secretly bombed communist sanctuaries inside neutral Cambodia from March 1969. When North Vietnam launched its conventional **Easter Offensive** in spring 1972, Nixon ordered heavy bombing of North Vietnam around **Hanoi** and Haiphong to save Saigon from collapse.</p>",
           "image": "/images/usa/kt3/usa_l12_b3_arvn_armor_cambodia_incursion_1970.jpg",
           "image_alt": "Column of South Vietnamese M113 armored personnel carriers flying unit pennants advancing along a dirt road into Cambodia during the Spring 1970 Cambodian Incursion",
-          "caption": "Widening the War to Save Vietnamisation (Spring 1970): South Vietnamese M113 armoured cavalry carriers advance across the border during the US–ARVN Cambodian Incursion (April–June 1970). Though allied forces seized weapon caches, North Vietnamese headquarters slipped deeper inland and the Ho Chi Minh Trail survived."
+          "caption": "Widening the War to Save Vietnamisation (Spring 1970): South Vietnamese M113 armoured cavalry carriers advance across the border during the US–ARVN Cambodian Incursion (April–June 1970). Though allied forces seized weapon caches, North Vietnamese headquarters slipped deeper inland and the Ho Chi Minh Trail survived.",
+          "stage_hook_map": {
+            "id": "usa-l12-tet-cambodia-laos-vietnamization-map",
+            "title": "The Tet Offensive (Jan 1968), Cambodia & Laos Incursions & 'Vietnamisation' (1968–71)",
+            "subtitle": "Tet 1968, My Lai, Cambodia (1970) & Laos Lam Son 719 (1971) · Tap numbered pins or enlarge for Whiteboard Mode",
+            "image": "/images/usa/maps/usa_map_l12_tet_offensive_cambodia_laos_1968_71.svg",
+            "hotspots": [
+              {
+                "id": "spot-1",
+                "x": 47.2,
+                "y": 46.3,
+                "color": "#9f1239",
+                "label": "1. Khe Sanh Siege (Jan–Apr 68)",
+                "badge": "77-Day NVA Diversion/Siege",
+                "date": "21 Jan – 8 Apr 1968",
+                "title": "Khe Sanh Combat Base: 77-Day NVA Siege Near the DMZ & Lao Border",
+                "details": "Ten days before Tet, over 20,000 NVA regulars besieged 6,000 US Marines at Khe Sanh near the 17th Parallel and Laotian frontier. Fearing a repeat of France’s 1954 defeat at Dien Bien Phu, General Westmoreland focused vast US airpower (Operation Niagara) on holding Khe Sanh—helping divert American attention right before communist forces struck South Vietnam’s cities.",
+                "hinge": "How did the NVA siege at remote Khe Sanh help catch US commanders off guard when the urban Tet Offensive began on 30–31 January 1968?"
+              },
+              {
+                "id": "spot-2",
+                "x": 50.1,
+                "y": 47.1,
+                "color": "#be123c",
+                "label": "2. Huế Citadel (Jan–Feb 1968)",
+                "badge": "Cronkite \"Stalemate\" Broadcast",
+                "date": "31 Jan – 25 Feb 1968",
+                "title": "Battle of Huế (26 Days): House-to-House Fighting & Walter Cronkite’s Verdict",
+                "details": "NVA and Vietcong battalions captured almost all of Huế, Vietnam’s historic imperial capital, executing thousands of suspected South Vietnamese officials before US Marines and ARVN retook the walled Citadel in 26 days of devastating urban combat. Reporting from the rubble on 27 February 1968, CBS anchor Walter Cronkite concluded the war was \"mired in stalemate\"—prompting LBJ to remark, \"If I’ve lost Cronkite, I’ve lost Middle America.\"",
+                "hinge": "Why did televised images of 26 days of urban warfare in Huế destroy the Johnson administration’s claim that the Vietcong were nearly defeated?"
+              },
+              {
+                "id": "spot-3",
+                "x": 47.1,
+                "y": 76.4,
+                "color": "#be123c",
+                "label": "3. Saigon & US Embassy Breach",
+                "badge": "100+ Cities Attacked",
+                "date": "30–31 January 1968",
+                "title": "Saigon & The US Embassy Compound Breach: Military Defeat Turned Media Triumph",
+                "details": "Breaking the Lunar New Year (Tet) truce, ~84,000 Vietcong and NVA troops assaulted over 100 cities, provincial capitals, and bases simultaneously. In Saigon, a 19-man VC sapper squad blasted through the outer wall of the US Embassy and fought inside the courtyard for six hours. Militarily, Tet decimated the Vietcong (~50,000 losses and no popular uprising), yet politically it broke LBJ, who halted most northern bombing and withdrew from the 1968 presidential race on 31 March.",
+                "hinge": "Why do historians describe the January 1968 Tet Offensive as a tactical military defeat for the Vietcong yet a decisive psychological victory?"
+              },
+              {
+                "id": "spot-4",
+                "x": 54.6,
+                "y": 53.7,
+                "color": "#881337",
+                "label": "4. My Lai Massacre (Mar 1968)",
+                "badge": "Exposed Nov 1969 • Moral Shock",
+                "date": "16 March 1968",
+                "title": "My Lai / Son My (Quang Ngai): Search-and-Destroy Brutality & Anti-War Outrage",
+                "details": "On 16 March 1968, frustrated soldiers of Charlie Company (US Americal Division) entered the hamlet of My Lai expecting Vietcong fighters and murdered between 347 and 504 unarmed women, children, and elderly villagers—halted only when helicopter pilot Hugh Thompson Jr intervened. Concealed by the Army for 18 months until journalist Seymour Hersh exposed it in November 1969 (with only Lt William Calley convicted), My Lai shattered beliefs in American moral superiority.",
+                "hinge": "Why did the November 1969 revelation of the My Lai massacre and its 18-month military cover-up intensify domestic opposition to the war so dramatically?"
+              },
+              {
+                "id": "spot-5",
+                "x": 44.3,
+                "y": 69.8,
+                "color": "#1d4ed8",
+                "label": "5. Cambodia Incursion (1969–70)",
+                "badge": "Secret Bombing → Kent State",
+                "date": "Mar 1969 – Jun 1970",
+                "title": "Operation Menu (1969) & The US/ARVN Invasion of Cambodia (April–June 1970)",
+                "details": "Under his 1969 \"Vietnamisation\" policy, President Richard Nixon withdrew US troops gradually while handing combat duties to ARVN. Yet to buy time and destroy NVA/VC headquarters in neutral Cambodia, Nixon secretly bombed border sanctuaries (Operation Menu, March 1969) and sent 30,000+ US and ARVN ground troops into Cambodia on 30 April 1970—sparking nationwide US campus strikes, the shooting of four students at Kent State (4 May 1970), and Senate passage of the Cooper-Church Amendment.",
+                "hinge": "Why did Nixon’s April 1970 Cambodia incursion trigger furious protests across US universities when he had promised to wind down American involvement?"
+              },
+              {
+                "id": "spot-6",
+                "x": 45.4,
+                "y": 46,
+                "color": "#1e3a8a",
+                "label": "6. Laos: Op. Lam Son 719 (1971)",
+                "badge": "Vietnamisation Tested & Flawed",
+                "date": "8 Feb – 25 Mar 1971",
+                "title": "Operation Lam Son 719 (Feb–Mar 1971): ARVN’s Cross-Border Test in Laos",
+                "details": "Barred by Congress from using US ground troops outside South Vietnam, Nixon backed 17,000 ARVN soldiers invading southern Laos along Route 9 toward Tchepone (February–March 1971) to cut the Ho Chi Minh Trail, supported only by US airpower and helicopters. Counter-attacked by 36,000 NVA regulars with tanks and anti-aircraft guns, ARVN suffered nearly 50% casualties and retreated hastily—demonstrating that Vietnamisation could not survive without US ground forces.",
+                "hinge": "What did the chaotic ARVN retreat from Laos during Operation Lam Son 719 (March 1971) reveal about the realistic prospects of Nixon’s \"Vietnamisation\" strategy?"
+              }
+            ]
+          }
         },
         {
           "act": 5,

@@ -115,14 +115,14 @@ const wfConfigs = [
       'The British sector of the Western Front: theatre of war in Flanders and northern France; Ypres, Somme, Arras, Cambrai; trench system (frontline, support, reserve, communication trenches; saps); terrain, clay, water table, mud; underground systems at Arras (Thompson’s Cave).',
     sourceIndex: 0,
     sourceBadge: 'SOURCE A',
-    sourceSubtitle: 'Contemporary Aerial Reconnaissance • Flanders Sector',
-    sourceDate: '3 January 1918',
+    sourceSubtitle: 'Royal Flying Corps Aerial Reconnaissance • Loos–Hulluch Sector',
+    sourceDate: 'July 1917',
     workbookSource: {
-      src: '/images/aerial_trench_ypres.jpg',
+      src: '/images/great_war_part2/gw2_l2_b1_aerial_trench_system_loos_1917.jpg',
       caption:
-        'Belgian Military Aviation vertical aerial reconnaissance photograph of the Flanders front ("Tranchée du Cimetière", 3 January 1918, altitude 1,500m), revealing zig-zagging communication trenches, traverses, and water-filled artillery shell craters across the Ypres sector.',
+        'Royal Flying Corps vertical aerial reconnaissance photograph of the Loos–Hulluch sector (July 1917), clearly showing British lines (left), cratered No Man’s Land (centre), and parallel frontline, support, and reserve trenches cut into right-angled zig-zag bays (“traverses”) linked by communication trenches.',
       provenance:
-        'Belgian State Archives / Aviation Militaire Belge Aerial Reconnaissance Plate Z 2842 (3 January 1918).',
+        'Royal Flying Corps Vertical Aerial Reconnaissance Photograph, Loos–Hulluch Sector (July 1917), Imperial War Museums.',
     },
     secondarySource: {
       badge: 'SOURCE B',
@@ -147,15 +147,15 @@ const wfConfigs = [
     examStem:
       'Study Sources A and B. How useful are Sources A and B for an enquiry into the challenges of trench terrain and medical evacuation on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
     provenanceClue:
-      'Compare an overhead military aerial reconnaissance photo (Source A, Jan 1918) with a frontline RAMC Field Ambulance war diary (Source B, Oct 1917): what does each reveal about trench layout vs ground-level mud, and how typical were Ypres conditions of the wider British sector?',
+      'Compare an overhead military aerial reconnaissance photo of the Loos–Hulluch trench network (Source A, July 1917) with a frontline RAMC Field Ambulance war diary from the Ypres Salient (Source B, Oct 1917): what does each reveal about trench layout vs ground-level mud, and how typical were Ypres conditions of the wider British sector?',
     structureStrip: [
       {
         col: '1. CONTENT & UTILITY',
-        text: 'Explain how the aerial photograph clearly shows the zig-zag traverse design, communication lines, and water-filled craters.',
+        text: 'Explain how the aerial photograph clearly shows the zig-zag traverse bays, three parallel trench lines, No Man’s Land craters, and winding communication trenches.',
       },
       {
         col: '2. PROVENANCE & MOTIVE',
-        text: 'Evaluate military aerial reconnaissance: highly accurate for tactical mapping, but taken from 1,500m altitude above ground level.',
+        text: 'Evaluate Royal Flying Corps aerial reconnaissance: highly accurate for tactical mapping, but taken from high altitude so it cannot show ground-level mud depth or human strain.',
       },
       {
         col: '3. CONTEXT & LIMITATIONS',
@@ -1374,14 +1374,14 @@ function renderWfExamQuestionPage(cfg, pageNum, primarySource, b64Img) {
         ${
           cfg.secondarySource
             ? `
-        <div style="display: grid; grid-template-columns: 0.96fr 1.04fr; gap: 6px; margin-bottom: 4px;">
-          <!-- Source A (Visual — Edexcel Exam Paper Layout: Bold Source A + top provenance header + clean image) -->
+        <div style="display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 6px; margin-bottom: 4px;">
+          <!-- Source A (Visual — Edexcel Exam Paper Layout: Bold Source A + top provenance header + clean large image) -->
           <div style="border: 1.3px solid #000000; padding: 5px 7px; background: #ffffff; display: flex; flex-direction: column; gap: 4px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.7pt; line-height: 1.28; color: #000000;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.25; color: #000000;">
               <strong>Source A:</strong> ${primarySource.caption || `${cfg.sourceSubtitle} (${cfg.sourceDate}).`}
             </div>
-            <div style="flex: 1; min-height: 31mm; max-height: 36mm; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #ffffff;">
-              <img src="${b64Img}" alt="Source A" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%); display: block;">
+            <div style="flex: 1; min-height: 54mm; max-height: 62mm; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #ffffff;">
+              <img src="${b64Img}" alt="Source A" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12); display: block;">
             </div>
           </div>
 
@@ -1530,8 +1530,8 @@ function renderWfExamSynthesisAndFeaturesPage(cfg, pageNum) {
       const imgB64 = getBase64Image(src.src) || '';
       return `
           <div style="border: 1.3px solid #000000; padding: 5px 8px; background: #ffffff; margin-bottom: 5px; flex-shrink: 0; display: flex; gap: 9px; align-items: center;">
-            <div style="width: 40mm; height: 27mm; overflow: hidden; flex-shrink: 0; background: #ffffff; display: flex; align-items: center; justify-content: center;">
-              <img src="${imgB64}" alt="${esc(src.caption)}" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%); display: block;">
+            <div style="width: 54mm; height: 36mm; overflow: hidden; flex-shrink: 0; background: #ffffff; display: flex; align-items: center; justify-content: center;">
+              <img src="${imgB64}" alt="${esc(src.caption)}" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12); display: block;">
             </div>
             <div style="flex: 1; font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.32; color: #000000;">
               <strong>${labelClean}:</strong> ${src.caption}

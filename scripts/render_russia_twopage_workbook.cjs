@@ -879,7 +879,7 @@ function renderModulePage3(cfg, ktNum, pageNum, footerText, imgMap) {
   const srcLetter = srcMatch ? srcMatch[1].toUpperCase() : 'A';
   const q1Lines = Array.from({ length: 4 }, () => `<div class="task-line"></div>`).join('');
   const srcImgHtml = fm.sourceImage && imgMap[fm.sourceImage]
-    ? `<div style="text-align: center; margin: 2px 0;"><img src="${imgMap[fm.sourceImage]}" alt="Source ${srcLetter}" style="max-height: 24mm; max-width: 100%; width: auto; height: auto; object-fit: contain; border: 1px solid #000000; display: block; margin: 0 auto;" /></div>`
+    ? `<div style="text-align: center; margin: 2px 0;"><img src="${imgMap[fm.sourceImage]}" alt="Source ${srcLetter}" style="max-height: 42mm; max-width: 100%; width: auto; height: auto; object-fit: contain; filter: grayscale(100%) contrast(1.12); border: 1px solid #000000; display: block; margin: 0 auto;" /></div>`
     : '';
 
   return `
@@ -944,7 +944,7 @@ function renderSectionBSourceCard(src, imgMap) {
   const imgHtml =
     src.image && imgMap[src.image]
       ? `<div style="text-align: center; margin: 3px 0; background: #ffffff;">
-           <img src="${imgMap[src.image]}" alt="${esc(src.heading)}" style="max-height: 27mm; max-width: 100%; width: auto; height: auto; object-fit: contain; border: 1px solid #000000; border-radius: 2px; display: block; margin: 0 auto;" />
+           <img src="${imgMap[src.image]}" alt="${esc(src.heading)}" style="max-height: 42mm; max-width: 100%; width: auto; height: auto; object-fit: contain; filter: grayscale(100%) contrast(1.12); border: 1px solid #000000; border-radius: 2px; display: block; margin: 0 auto;" />
          </div>`
       : '';
   return `

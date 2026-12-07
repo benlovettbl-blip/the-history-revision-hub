@@ -2286,89 +2286,10 @@ export default {
               "question": "This woman and child survived Bergen-Belsen. Why did survivors like them put Britain under pressure over Palestine in 1945?"
             }
           ],
-          "stage_hook_map": {
-            "id": "cme-l1-partition-map",
-            "title": "UN Partition Plan for Palestine (Resolution 181)",
-            "subtitle": "29 November 1947 · Tap numbered pins or enlarge for Whiteboard Mode",
-            "image": "/images/cme_gcse_map_1947_partition.svg",
-            "hotspots": [
-              {
-                "id": "spot-1",
-                "x": 53,
-                "y": 21,
-                "align": "left",
-                "color": "#0284c7",
-                "label": "Haifa Port",
-                "badge": "Mandate Flashpoint",
-                "date": "1945–1947",
-                "title": "Haifa Port & The British Naval Blockade",
-                "details": "Britain enforced the 1939 White Paper quota of 1,500 Jewish arrivals per month by intercepting refugee ships off Haifa. Turning away 4,500 Holocaust survivors aboard the SS Exodus in July 1947 sparked international outrage and helped convince Britain to hand Palestine to the UN.",
-                "hinge": "Why did British interception of Holocaust survivor ships at Haifa turn American and international opinion sharply against the Mandate?"
-              },
-              {
-                "id": "spot-2",
-                "x": 51.6,
-                "y": 31.8,
-                "align": "left",
-                "color": "#d97706",
-                "label": "Jewish State (56%)",
-                "badge": "56% · Proposed Jewish State",
-                "date": "29 Nov 1947",
-                "title": "Coastal Plain & Tel Aviv: Proposed Jewish State (56%)",
-                "details": "UN Resolution 181 allocated 56% of Mandatory Palestine—centred on the Mediterranean coastal plain around Tel Aviv, eastern Galilee, and the Negev—to the Jewish state, even though Jewish residents formed roughly one-third of the population and owned around 7% of the land.",
-                "hinge": "Why did the Jewish Agency accept the UN Partition Plan despite its narrow, vulnerable borders and disconnected zones?"
-              },
-              {
-                "id": "spot-3",
-                "x": 57.2,
-                "y": 38.2,
-                "color": "#059669",
-                "label": "Arab State (43%)",
-                "badge": "43% · Proposed Arab State",
-                "date": "29 Nov 1947",
-                "title": "Central Hill Country & Gaza: Proposed Arab State (43%)",
-                "details": "Palestinian Arabs, who made up two-thirds of the population, were allocated 43% of the land split across three disconnected regions: western Galilee, the central hills around Nablus and Hebron, and the Gaza coast, plus an Arab coastal pocket at Jaffa.",
-                "hinge": "Why did the Arab Higher Committee and the Arab League reject Resolution 181 as a violation of majority self-determination?"
-              },
-              {
-                "id": "spot-4",
-                "x": 58,
-                "y": 44,
-                "color": "#7c3aed",
-                "label": "Jerusalem (UN Zone)",
-                "badge": "Corpus Separatum",
-                "date": "29 Nov 1947",
-                "title": "Jerusalem & Bethlehem: UN International Zone (Corpus Separatum)",
-                "details": "Because Jerusalem and Bethlehem held sacred sites for Muslims, Jews, and Christians, the UN placed them under an international trusteeship (Corpus Separatum) surrounded entirely by the proposed Arab state. Civil war fighting immediately besieged West Jerusalem’s 100,000 Jewish residents.",
-                "hinge": "Why did Jerusalem’s isolated position inside Arab-allocated hill country make it the fiercest battleground of the 1947–48 civil war?"
-              },
-              {
-                "id": "spot-5",
-                "x": 52.1,
-                "y": 66.1,
-                "color": "#b45309",
-                "label": "Negev Desert",
-                "badge": "Strategic Allocation",
-                "date": "29 Nov 1947",
-                "title": "The Negev Desert & Red Sea Outlet",
-                "details": "UNSCOP included the vast, arid Negev triangle in the proposed Jewish state to provide space to absorb hundreds of thousands of Jewish refugees from European Displaced Persons camps and give maritime access to the Gulf of Aqaba at Eilat.",
-                "hinge": "Why did including the vast Negev desert raise the Jewish state’s land share to 56% while cutting Arab Palestine off from Egypt?"
-              }
-            ]
-          },
-          "slide_compare": {
-            "title": "1922–47 Mandate ↔ Nov 1947 UN Partition",
-            "before": {
-              "image": "/images/cme_gcse_map_1922_british_mandate.svg",
-              "label": "British Mandate (1922–47)"
-            },
-            "after": {
-              "image": "/images/cme_gcse_map_1947_partition.svg",
-              "label": "UN Partition Plan (Resolution 181, Nov 1947)"
-            },
-            "caption": "Drag the divider to compare the single British-ruled Mandate with the UN plan to divide it into a Jewish state, an Arab state and an international zone around Jerusalem. The plan gave about 55% of the land to the Jewish state, when Jews were about a third of the population."
-          },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the Second World War ended in 1945, approximately 250,000 Jewish Holocaust survivors remained stranded in European **Displaced Persons camps**. Refusing to return to ruined towns, survivors demanded passage to Palestine. US President **Harry S. Truman** urged Britain to admit 100,000 Jewish refugees immediately. Backed by the **Jewish Agency**, Zionists campaigned for open immigration and an independent Jewish state.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian Arabs led by the **Arab Higher Committee** demanded an immediate halt to Jewish immigration and majority-rule Arab independence instead. Caught between these rival demands of Jews and Arabs across the **British Mandate**, Foreign Secretary **Ernest Bevin** kept the 1939 White Paper limit of 1,500 arrivals a month. Bevin feared an Arab revolt would threaten British oil supplies and Suez bases.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the Second World War ended in 1945, approximately 250,000 Jewish Holocaust survivors remained stranded in European **Displaced Persons camps**. Refusing to return to ruined towns, survivors demanded passage to Palestine. US President **Harry S. Truman** urged Britain to admit 100,000 Jewish refugees immediately. Backed by the **Jewish Agency**, Zionists campaigned for open immigration and an independent Jewish state.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian Arabs led by the **Arab Higher Committee** demanded an immediate halt to Jewish immigration and majority-rule Arab independence instead. Caught between these rival demands of Jews and Arabs across the **British Mandate**, Foreign Secretary **Ernest Bevin** kept the 1939 White Paper limit of 1,500 arrivals a month. Bevin feared an Arab revolt would threaten British oil supplies and Suez bases.</p>",
+          "image": "/images/cme_new/kt1/cme_l1_iconic_ernest_bevin.jpg",
+          "image_alt": "British Foreign Secretary Ernest Bevin seated at his desk in 1945–46",
+          "caption": "British Foreign Secretary Ernest Bevin at his desk (1945–46). Seeking to protect British oil supplies and strategic bases in the Arab world, Bevin rejected President Truman’s plea to admit 100,000 Holocaust survivors and upheld the 1,500 monthly immigration cap."
         },
         {
           "title": "The Zionist Paramilitary Insurgency",
@@ -2570,7 +2491,89 @@ export default {
           "image_alt": "The eleven international delegates of the United Nations Special Committee on Palestine (UNSCOP) seated behind country placards during formal hearings at the Jerusalem YMCA, 8 July 1947",
           "caption": "The eleven international delegates of the United Nations Special Committee on Palestine (UNSCOP)—representing states including Sweden, Canada, India, Guatemala, Czechoslovakia, Yugoslavia, Uruguay, and Iran—in session at the Jerusalem YMCA on 8 July 1947 before recommending the partition plan adopted as UN Resolution 181.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> That same July 1947, Royal Navy warships boarded the **SS Exodus 1947**, a steamer carrying 4,500 Holocaust survivors toward Palestine without visas. Foreign Secretary **Ernest Bevin** ordered the refugees shipped all the way back to displaced persons camps in British-occupied Germany. Watching reporters filmed their forced removal at Hamburg. Overnight, the spectacle wrecked Britain’s moral authority around the globe.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Unable to reconcile rival claims, London had handed Palestine to the United Nations in **February 1947**, where its special committee (**UNSCOP**) recommended partition. On 29 November 1947, the General Assembly passed **UN Resolution 181**, partitioning Palestine into separate Arab and Jewish states with Jerusalem under international control. The Jewish Agency accepted partition, whereas the Arab Higher Committee rejected it completely, sparking civil war.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> That same July 1947, Royal Navy warships boarded the **SS Exodus 1947**, a steamer carrying 4,500 Holocaust survivors toward Palestine without visas. Foreign Secretary **Ernest Bevin** ordered the refugees shipped all the way back to displaced persons camps in British-occupied Germany. Watching reporters filmed their forced removal at Hamburg. Overnight, the spectacle wrecked Britain’s moral authority around the globe.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Unable to reconcile rival claims, London had handed Palestine to the United Nations in **February 1947**, where its special committee (**UNSCOP**) recommended partition. On 29 November 1947, the General Assembly passed **UN Resolution 181**, partitioning Palestine into separate Arab and Jewish states with Jerusalem under international control. The Jewish Agency accepted partition, whereas the Arab Higher Committee rejected it completely, sparking civil war.</p>",
+          "stage_hook_map": {
+            "id": "cme-l1-partition-map",
+            "title": "UN Partition Plan for Palestine (Resolution 181)",
+            "subtitle": "29 November 1947 · Tap numbered pins or enlarge for Whiteboard Mode",
+            "image": "/images/cme_gcse_map_1947_partition.svg",
+            "hotspots": [
+              {
+                "id": "spot-1",
+                "x": 53,
+                "y": 21,
+                "align": "left",
+                "color": "#0284c7",
+                "label": "Haifa Port",
+                "badge": "Mandate Flashpoint",
+                "date": "1945–1947",
+                "title": "Haifa Port & The British Naval Blockade",
+                "details": "Britain enforced the 1939 White Paper quota of 1,500 Jewish arrivals per month by intercepting refugee ships off Haifa. Turning away 4,500 Holocaust survivors aboard the SS Exodus in July 1947 sparked international outrage and helped convince Britain to hand Palestine to the UN.",
+                "hinge": "Why did British interception of Holocaust survivor ships at Haifa turn American and international opinion sharply against the Mandate?"
+              },
+              {
+                "id": "spot-2",
+                "x": 51.6,
+                "y": 31.8,
+                "align": "left",
+                "color": "#d97706",
+                "label": "Jewish State (56%)",
+                "badge": "56% · Proposed Jewish State",
+                "date": "29 Nov 1947",
+                "title": "Coastal Plain & Tel Aviv: Proposed Jewish State (56%)",
+                "details": "UN Resolution 181 allocated 56% of Mandatory Palestine—centred on the Mediterranean coastal plain around Tel Aviv, eastern Galilee, and the Negev—to the Jewish state, even though Jewish residents formed roughly one-third of the population and owned around 7% of the land.",
+                "hinge": "Why did the Jewish Agency accept the UN Partition Plan despite its narrow, vulnerable borders and disconnected zones?"
+              },
+              {
+                "id": "spot-3",
+                "x": 57.2,
+                "y": 38.2,
+                "color": "#059669",
+                "label": "Arab State (43%)",
+                "badge": "43% · Proposed Arab State",
+                "date": "29 Nov 1947",
+                "title": "Central Hill Country & Gaza: Proposed Arab State (43%)",
+                "details": "Palestinian Arabs, who made up two-thirds of the population, were allocated 43% of the land split across three disconnected regions: western Galilee, the central hills around Nablus and Hebron, and the Gaza coast, plus an Arab coastal pocket at Jaffa.",
+                "hinge": "Why did the Arab Higher Committee and the Arab League reject Resolution 181 as a violation of majority self-determination?"
+              },
+              {
+                "id": "spot-4",
+                "x": 58,
+                "y": 44,
+                "color": "#7c3aed",
+                "label": "Jerusalem (UN Zone)",
+                "badge": "Corpus Separatum",
+                "date": "29 Nov 1947",
+                "title": "Jerusalem & Bethlehem: UN International Zone (Corpus Separatum)",
+                "details": "Because Jerusalem and Bethlehem held sacred sites for Muslims, Jews, and Christians, the UN placed them under an international trusteeship (Corpus Separatum) surrounded entirely by the proposed Arab state. Civil war fighting immediately besieged West Jerusalem’s 100,000 Jewish residents.",
+                "hinge": "Why did Jerusalem’s isolated position inside Arab-allocated hill country make it the fiercest battleground of the 1947–48 civil war?"
+              },
+              {
+                "id": "spot-5",
+                "x": 52.1,
+                "y": 66.1,
+                "color": "#b45309",
+                "label": "Negev Desert",
+                "badge": "Strategic Allocation",
+                "date": "29 Nov 1947",
+                "title": "The Negev Desert & Red Sea Outlet",
+                "details": "UNSCOP included the vast, arid Negev triangle in the proposed Jewish state to provide space to absorb hundreds of thousands of Jewish refugees from European Displaced Persons camps and give maritime access to the Gulf of Aqaba at Eilat.",
+                "hinge": "Why did including the vast Negev desert raise the Jewish state’s land share to 56% while cutting Arab Palestine off from Egypt?"
+              }
+            ]
+          },
+          "slide_compare": {
+            "title": "1922–47 Mandate ↔ Nov 1947 UN Partition",
+            "before": {
+              "image": "/images/cme_gcse_map_1922_british_mandate.svg",
+              "label": "British Mandate (1922–47)"
+            },
+            "after": {
+              "image": "/images/cme_gcse_map_1947_partition.svg",
+              "label": "UN Partition Plan (Resolution 181, Nov 1947)"
+            },
+            "caption": "Drag the divider to compare the single British-ruled Mandate with the UN plan to divide it into a Jewish state, an Arab state and an international zone around Jerusalem. The plan gave about 55% of the land to the Jewish state, when Jews were about a third of the population."
+          }
         }
       ],
       "quiz": [
@@ -6393,62 +6396,6 @@ export default {
               "question": "Israel called the Gaza Raid a reprisal; Nasser called it aggression. Why did the same raid push Egypt to rearm?"
             }
           ],
-          "stage_hook_map": {
-            "id": "cme-l3-suez-map",
-            "title": "The 1956 Suez Crisis & Sinai Campaign",
-            "subtitle": "October–November 1956 · Tap numbered pins or enlarge for Whiteboard Mode",
-            "image": "/images/cme_gcse_map_1956_suez_crisis.svg",
-            "hotspots": [
-              {
-                "id": "spot-1",
-                "x": 68.9,
-                "y": 22.7,
-                "color": "#dc2626",
-                "label": "Gaza Raid (1955)",
-                "badge": "Border Flashpoint",
-                "date": "28 Feb 1955",
-                "title": "Gaza Strip: The 1955 Gaza Raid & Fedayeen Strikes",
-                "details": "Palestinian fedayeen guerrillas launched cross-border raids into Israel from Egyptian-administered Gaza. On 28 February 1955, Israeli paratroopers struck an Egyptian army garrison in Gaza, killing 38 Egyptian soldiers and convincing President Nasser to buy modern Soviet-bloc arms via the September 1955 Czech Arms Deal.",
-                "hinge": "Why was Israel’s February 1955 Gaza raid a decisive turning point in pushing Nasser toward Soviet-bloc weapons?"
-              },
-              {
-                "id": "spot-2",
-                "x": 42.2,
-                "y": 49.7,
-                "color": "#2563eb",
-                "label": "Mitla Pass",
-                "badge": "Paratroop Drop",
-                "date": "29 Oct 1956",
-                "title": "Mitla Pass: Israeli Paratroop Drop Deep in Sinai",
-                "details": "Carrying out the secret Sèvres plan agreed with Britain and France, Israel dropped paratroopers near the strategic Mitla Pass 40 miles east of the Suez Canal on 29 October 1956. Fighting near the canal gave London and Paris their pre-arranged excuse to issue an ultimatum to both sides.",
-                "hinge": "Why did Israel drop paratroopers deep inside Sinai near the Mitla Pass rather than attacking only border bases in Gaza?"
-              },
-              {
-                "id": "spot-3",
-                "x": 30.5,
-                "y": 25.1,
-                "color": "#7c3aed",
-                "label": "Port Said & Canal",
-                "badge": "Nationalised Canal",
-                "date": "July–Nov 1956",
-                "title": "Port Said & The Nationalised Suez Canal",
-                "details": "After Nasser nationalised the Suez Canal Company in July 1956 to fund the Aswan High Dam, British and French troops landed at Port Said on 5–6 November while Egypt sank ships to block the waterway. Furious at the secret invasion, US President Eisenhower used financial pressure on the pound sterling to force an Anglo-French withdrawal.",
-                "hinge": "Why did President Eisenhower force Britain and France to withdraw from Port Said despite Cold War rivalry with Nasser’s Soviet backers?"
-              },
-              {
-                "id": "spot-4",
-                "x": 67.7,
-                "y": 92,
-                "color": "#0284c7",
-                "label": "Sharm el-Sheikh",
-                "badge": "Straits of Tiran",
-                "date": "5 Nov 1956",
-                "title": "Sharm el-Sheikh: Reopening the Straits of Tiran & UNEF",
-                "details": "Israeli columns swept south down the Sinai coast to capture Sharm el-Sheikh on 5 November 1956, breaking Egypt’s naval blockade of the Straits of Tiran. Israel withdrew from Sinai in March 1957 only after UN Emergency Force (UNEF) peacekeepers deployed to guarantee free shipping to Eilat.",
-                "hinge": "Why could Israel claim a major trade and security gain at the Straits of Tiran even as Nasser emerged as the political hero of the Arab world?"
-              }
-            ]
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In 1954, ambitious colonel **Gamal Abdel Nasser** took power in Cairo and asserted Egypt’s leadership of the Arab world through bold **Pan-Arabism**. He championed Arab political, cultural, and economic unity free from Western colonial control. Pressing Britain to quit its Suez bases, Nasser also allowed Palestinian <em>fedayeen</em> guerrillas in Egyptian-held Gaza to raid southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft.</p>",
           "image": "/images/cme_nasser_1956.jpg",
           "image_alt": "Portrait photograph of Egyptian President Gamal Abdel Nasser in 1956 during his rise as champion of Pan-Arabism.",
@@ -6534,9 +6481,9 @@ export default {
               "question": "Al-Ahram says 'our money and our rights have been returned to us'. Why did Egyptians cheer what London and Paris called theft?"
             }
           ],
-          "image": "/images/cme_suez_1956_campaign_map.jpg",
-          "image_alt": "Operational campaign map of the October–November 1956 Sinai invasion and Anglo-French landings at Port Said along the Suez Canal",
-          "caption": "Reference Map: Operational map of the October–November 1956 Sinai Campaign and the Anglo-French airborne and amphibious landings at Port Said along the Suez Canal.",
+          "image": "/images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg",
+          "image_alt": "Egyptian President Gamal Abdel Nasser waving from an open car to jubilant crowds in Cairo after nationalising the Suez Canal Company in July 1956",
+          "caption": "President Gamal Abdel Nasser waves to ecstatic crowds in Cairo after announcing the nationalisation of the Suez Canal Company on 26 July 1956—using canal tolls to fund the Aswan High Dam after the USA and Britain cancelled their loans.",
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At home, Nasser staked his prestige on building the **Aswan High Dam** across the River Nile to control floods and industrialise Egypt with hydroelectric power. Initially, Washington and London offered a $56 million World Bank loan to keep Cairo friendly. However, Nasser bought Soviet arms and officially recognised **Communist China** in May 1956. US Secretary of State **John Foster Dulles** angrily cancelled the loan.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nasser struck back before a roaring crowd in Alexandria on **26 July 1956**. He nationalised the British- and French-owned **Suez Canal** Company on the spot. Canal transit tolls, he announced, would fund the Aswan High Dam instead. Outraged ministers in London and Paris compared Nasser to Mussolini and began plotting military force to retake the waterway.</p>"
         },
@@ -6600,6 +6547,62 @@ export default {
                 "heading": "Anglo-French “Peacekeeping” Ultimatum",
                 "body": "London and Paris ordered both sides back from the canal, knowing Nasser would refuse on Egyptian soil so British and French troops could land at Port Said.",
                 "so_what": "Triggered global outrage and US financial pressure that ended British and French dominance in the Middle East."
+              }
+            ]
+          },
+          "stage_hook_map": {
+            "id": "cme-l3-suez-map",
+            "title": "The 1956 Suez Crisis & Sinai Campaign",
+            "subtitle": "October–November 1956 · Tap numbered pins or enlarge for Whiteboard Mode",
+            "image": "/images/cme_gcse_map_1956_suez_crisis.svg",
+            "hotspots": [
+              {
+                "id": "spot-1",
+                "x": 68.9,
+                "y": 22.7,
+                "color": "#dc2626",
+                "label": "Gaza Raid (1955)",
+                "badge": "Border Flashpoint",
+                "date": "28 Feb 1955",
+                "title": "Gaza Strip: The 1955 Gaza Raid & Fedayeen Strikes",
+                "details": "Palestinian fedayeen guerrillas launched cross-border raids into Israel from Egyptian-administered Gaza. On 28 February 1955, Israeli paratroopers struck an Egyptian army garrison in Gaza, killing 38 Egyptian soldiers and convincing President Nasser to buy modern Soviet-bloc arms via the September 1955 Czech Arms Deal.",
+                "hinge": "Why was Israel’s February 1955 Gaza raid a decisive turning point in pushing Nasser toward Soviet-bloc weapons?"
+              },
+              {
+                "id": "spot-2",
+                "x": 42.2,
+                "y": 49.7,
+                "color": "#2563eb",
+                "label": "Mitla Pass",
+                "badge": "Paratroop Drop",
+                "date": "29 Oct 1956",
+                "title": "Mitla Pass: Israeli Paratroop Drop Deep in Sinai",
+                "details": "Carrying out the secret Sèvres plan agreed with Britain and France, Israel dropped paratroopers near the strategic Mitla Pass 40 miles east of the Suez Canal on 29 October 1956. Fighting near the canal gave London and Paris their pre-arranged excuse to issue an ultimatum to both sides.",
+                "hinge": "Why did Israel drop paratroopers deep inside Sinai near the Mitla Pass rather than attacking only border bases in Gaza?"
+              },
+              {
+                "id": "spot-3",
+                "x": 30.5,
+                "y": 25.1,
+                "color": "#7c3aed",
+                "label": "Port Said & Canal",
+                "badge": "Nationalised Canal",
+                "date": "July–Nov 1956",
+                "title": "Port Said & The Nationalised Suez Canal",
+                "details": "After Nasser nationalised the Suez Canal Company in July 1956 to fund the Aswan High Dam, British and French troops landed at Port Said on 5–6 November while Egypt sank ships to block the waterway. Furious at the secret invasion, US President Eisenhower used financial pressure on the pound sterling to force an Anglo-French withdrawal.",
+                "hinge": "Why did President Eisenhower force Britain and France to withdraw from Port Said despite Cold War rivalry with Nasser’s Soviet backers?"
+              },
+              {
+                "id": "spot-4",
+                "x": 67.7,
+                "y": 92,
+                "color": "#0284c7",
+                "label": "Sharm el-Sheikh",
+                "badge": "Straits of Tiran",
+                "date": "5 Nov 1956",
+                "title": "Sharm el-Sheikh: Reopening the Straits of Tiran & UNEF",
+                "details": "Israeli columns swept south down the Sinai coast to capture Sharm el-Sheikh on 5 November 1956, breaking Egypt’s naval blockade of the Straits of Tiran. Israel withdrew from Sinai in March 1957 only after UN Emergency Force (UNEF) peacekeepers deployed to guarantee free shipping to Eilat.",
+                "hinge": "Why could Israel claim a major trade and security gain at the Straits of Tiran even as Nasser emerged as the political hero of the Arab world?"
               }
             ]
           }
@@ -15095,62 +15098,6 @@ export default {
               "question": "Nasser wanted to wear Israel down; Israel wanted to prove its canal line could hold. Who gained most from this war?"
             }
           ],
-          "stage_hook_map": {
-            "id": "cme-l8-yomkippur-map",
-            "title": "The October 1973 Yom Kippur War: Two-Front Assault & Counter-Crossing",
-            "subtitle": "6–25 October 1973 · Tap numbered pins or enlarge for Whiteboard Mode",
-            "image": "/images/cme_gcse_map_1973_yom_kippur_war.svg",
-            "hotspots": [
-              {
-                "id": "spot-1",
-                "x": 14.6,
-                "y": 71.5,
-                "color": "#dc2626",
-                "label": "Suez Crossing (6 Oct)",
-                "badge": "6 Oct Crossing",
-                "date": "6 Oct 1973",
-                "title": "Suez Canal Crossing & The 20 km Soviet SAM Shield",
-                "details": "At 14:00 on 6 October 1973 (Yom Kippur and Ramadan), Egyptian forces crossed the Suez Canal, using high-pressure water cannons to blast 81 gaps through Israel’s Bar-Lev sand rampart. Sheltered under a dense 20 km belt of Soviet surface-to-air missiles (SAMs) and Sagger anti-tank missiles, Egypt shattered initial Israeli counter-attacks.",
-                "hinge": "Why did Egypt’s Soviet SAM umbrella and anti-tank missiles neutralise the air-and-armour tactics that had won Israel the 1967 Six-Day War?"
-              },
-              {
-                "id": "spot-2",
-                "x": 79.7,
-                "y": 22.4,
-                "color": "#d97706",
-                "label": "Golan Heights",
-                "badge": "Syrian Front",
-                "date": "6–14 Oct 1973",
-                "title": "Golan Heights: Coordinated Syrian Armoured Assault",
-                "details": "Simultaneously on 6 October, roughly 1,400 Syrian tanks stormed the Golan Heights against fewer than 180 Israeli tanks, threatening northern Israel while IDF reservists rushed from synagogues to the front. After fierce tank battles, reinforced Israeli divisions pushed Syrian troops back within 40 km of Damascus.",
-                "hinge": "Why did fighting simultaneous surprise offensives in Sinai and the Golan Heights stretch Israel’s reservist army to breaking point?"
-              },
-              {
-                "id": "spot-3",
-                "x": 11.8,
-                "y": 86.2,
-                "color": "#2563eb",
-                "label": "Deversoir Crossing",
-                "badge": "Counter-Crossing",
-                "date": "15–22 Oct 1973",
-                "title": "Deversoir Counter-Crossing & Encirclement of Egypt’s Third Army",
-                "details": "When Sadat ordered Egyptian tanks east beyond their SAM umbrella on 14 October, Israeli forces exploited the seam at Deversoir by the Great Bitter Lake. Crossing onto Egypt’s west bank under General Ariel Sharon on 15–16 October, IDF troops knocked out SAM sites from behind and encircled 30,000 men of Egypt’s Third Army near Suez.",
-                "hinge": "How did crossing onto the west bank at Deversoir turn an early Egyptian triumph into a perilous encirclement of the Third Army?"
-              },
-              {
-                "id": "spot-4",
-                "x": 62.6,
-                "y": 45.5,
-                "color": "#7c3aed",
-                "label": "Airlifts & Res. 338",
-                "badge": "Superpower Crisis",
-                "date": "14–25 Oct 1973",
-                "title": "Superpower Airlifts, OPEC Oil Embargo & UN Resolution 338",
-                "details": "Massive Soviet airlifts to Cairo and Damascus were matched by Nixon’s Operation Nickel Grass airlift to Israel (14 October), triggering OPEC’s 17 October Arab oil embargo against the US. When Moscow threatened intervention to rescue Egypt’s Third Army and Washington raised its nuclear alert, both superpowers enforced a ceasefire under UN Resolution 338.",
-                "hinge": "Why did heavy casualties, near-superpower confrontation, and the OPEC oil crisis convince Washington, Sadat, and Israel to enter diplomatic talks?"
-              }
-            ]
-          },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Refusing to accept defeat in Sinai, Egyptian President Nasser waged the static **War of Attrition** along the Suez Canal across **1969–1970**. Egyptian heavy artillery shelled Israeli bunkers daily to prevent the 1967 ceasefire line becoming permanent. Cairo calculated that steady casualties would exhaust Israel’s citizen reserves and compel Washington or Moscow to press Israel into pulling back.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Israeli Phantom jets bombed radar sites and bases deep near Cairo, financial subsidies from other Arab states kept Egypt fighting. Desperate to shield Egyptian skies, Nasser appealed urgently to Moscow. Soviet leader Leonid Brezhnev deepened **USSR** involvement by deploying **surface-to-air missiles** and combat pilots, prompting the **USA** to broker an **August 1970** ceasefire.</p>",
           "image": "/images/cme_bar_lev_line_fortifications_1970.jpg",
           "image_alt": "Israeli military vehicles and fortified sandbank positions along the Bar-Lev Line on the east bank of the Suez Canal in 1970.",
@@ -15279,7 +15226,63 @@ export default {
           "image_alt": "President Anwar Sadat and War Minister Ahmad Ismail Ali standing over tactical maps in the Egyptian Centre 10 Operations Room on 6 October 1973",
           "caption": "Egyptian President Anwar Sadat (centre-left) alongside War Minister General Ahmad Ismail Ali and Chief of Staff Saad el-Shazly inside the underground \"Center 10\" Operations Room on 6 October 1973 as Egyptian forces launched the surprise crossing of the Suez Canal on Yom Kippur.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At 2:00 pm on **6 October 1973**, Egypt and Syria launched a coordinated surprise offensive across two fronts. The assault struck on **Yom Kippur**, Judaism’s holiest fast day, during the Islamic holy month of **Ramadan**. Blinded by post-1967 overconfidence, Israeli military intelligence misread massed Arab border deployments as routine autumn training exercises until hours before the attack.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Beneath a thunderous 2,000-gun artillery barrage, 80,000 Egyptian soldiers paddled across the Suez Canal in rubber assault boats. Combat engineers used high-pressure water turbines pumping canal water to wash wide breaches through the towering sand ramparts of the **Bar-Lev Line** within hours. Simultaneously in the north, 1,400 Syrian tanks surged across the **Golan Heights**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At 2:00 pm on **6 October 1973**, Egypt and Syria launched a coordinated surprise offensive across two fronts. The assault struck on **Yom Kippur**, Judaism’s holiest fast day, during the Islamic holy month of **Ramadan**. Blinded by post-1967 overconfidence, Israeli military intelligence misread massed Arab border deployments as routine autumn training exercises until hours before the attack.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Beneath a thunderous 2,000-gun artillery barrage, 80,000 Egyptian soldiers paddled across the Suez Canal in rubber assault boats. Combat engineers used high-pressure water turbines pumping canal water to wash wide breaches through the towering sand ramparts of the **Bar-Lev Line** within hours. Simultaneously in the north, 1,400 Syrian tanks surged across the **Golan Heights**.</p>",
+          "stage_hook_map": {
+            "id": "cme-l8-yomkippur-map",
+            "title": "The October 1973 Yom Kippur War: Two-Front Assault & Counter-Crossing",
+            "subtitle": "6–25 October 1973 · Tap numbered pins or enlarge for Whiteboard Mode",
+            "image": "/images/cme_gcse_map_1973_yom_kippur_war.svg",
+            "hotspots": [
+              {
+                "id": "spot-1",
+                "x": 14.6,
+                "y": 71.5,
+                "color": "#dc2626",
+                "label": "Suez Crossing (6 Oct)",
+                "badge": "6 Oct Crossing",
+                "date": "6 Oct 1973",
+                "title": "Suez Canal Crossing & The 20 km Soviet SAM Shield",
+                "details": "At 14:00 on 6 October 1973 (Yom Kippur and Ramadan), Egyptian forces crossed the Suez Canal, using high-pressure water cannons to blast 81 gaps through Israel’s Bar-Lev sand rampart. Sheltered under a dense 20 km belt of Soviet surface-to-air missiles (SAMs) and Sagger anti-tank missiles, Egypt shattered initial Israeli counter-attacks.",
+                "hinge": "Why did Egypt’s Soviet SAM umbrella and anti-tank missiles neutralise the air-and-armour tactics that had won Israel the 1967 Six-Day War?"
+              },
+              {
+                "id": "spot-2",
+                "x": 79.7,
+                "y": 22.4,
+                "color": "#d97706",
+                "label": "Golan Heights",
+                "badge": "Syrian Front",
+                "date": "6–14 Oct 1973",
+                "title": "Golan Heights: Coordinated Syrian Armoured Assault",
+                "details": "Simultaneously on 6 October, roughly 1,400 Syrian tanks stormed the Golan Heights against fewer than 180 Israeli tanks, threatening northern Israel while IDF reservists rushed from synagogues to the front. After fierce tank battles, reinforced Israeli divisions pushed Syrian troops back within 40 km of Damascus.",
+                "hinge": "Why did fighting simultaneous surprise offensives in Sinai and the Golan Heights stretch Israel’s reservist army to breaking point?"
+              },
+              {
+                "id": "spot-3",
+                "x": 11.8,
+                "y": 86.2,
+                "color": "#2563eb",
+                "label": "Deversoir Crossing",
+                "badge": "Counter-Crossing",
+                "date": "15–22 Oct 1973",
+                "title": "Deversoir Counter-Crossing & Encirclement of Egypt’s Third Army",
+                "details": "When Sadat ordered Egyptian tanks east beyond their SAM umbrella on 14 October, Israeli forces exploited the seam at Deversoir by the Great Bitter Lake. Crossing onto Egypt’s west bank under General Ariel Sharon on 15–16 October, IDF troops knocked out SAM sites from behind and encircled 30,000 men of Egypt’s Third Army near Suez.",
+                "hinge": "How did crossing onto the west bank at Deversoir turn an early Egyptian triumph into a perilous encirclement of the Third Army?"
+              },
+              {
+                "id": "spot-4",
+                "x": 62.6,
+                "y": 45.5,
+                "color": "#7c3aed",
+                "label": "Airlifts & Res. 338",
+                "badge": "Superpower Crisis",
+                "date": "14–25 Oct 1973",
+                "title": "Superpower Airlifts, OPEC Oil Embargo & UN Resolution 338",
+                "details": "Massive Soviet airlifts to Cairo and Damascus were matched by Nixon’s Operation Nickel Grass airlift to Israel (14 October), triggering OPEC’s 17 October Arab oil embargo against the US. When Moscow threatened intervention to rescue Egypt’s Third Army and Washington raised its nuclear alert, both superpowers enforced a ceasefire under UN Resolution 338.",
+                "hinge": "Why did heavy casualties, near-superpower confrontation, and the OPEC oil crisis convince Washington, Sadat, and Israel to enter diplomatic talks?"
+              }
+            ]
+          }
         },
         {
           "title": "The US Emergency Airlift & Israeli Counter-Attack",
@@ -21969,58 +21972,58 @@ export default {
             }
           ],
           "stage_hook_map": {
-            "id": "cme-l11-oslo-areas-map",
-            "title": "The 1993–1995 Oslo Accords: Gaza & West Bank Areas A, B & C",
-            "subtitle": "1993–1995 · Tap numbered pins or enlarge for Whiteboard Mode",
-            "image": "/images/cme_gcse_map_1995_oslo_accords.svg",
+            "title": "Baseline Before Madrid & Oslo: Israel and the Occupied Territories (1989–1991)",
+            "subtitle": "The territorial status quo entering the 1991 Madrid Peace Conference — Israel held the West Bank, Gaza Strip, East Jerusalem, and the Golan Heights",
+            "image": "/images/cme_1967_occupied_territories_cia_map.png",
+            "shelfmark": "CIA Reference Map (Public Domain)",
             "hotspots": [
               {
-                "id": "spot-1",
-                "x": 29.7,
-                "y": 65.8,
+                "id": "west-bank-pre-oslo",
+                "label": "West Bank",
+                "badge": "Occupied Territory",
+                "date": "1967–1993",
+                "x": 64,
+                "y": 42,
                 "color": "#0284c7",
-                "label": "Gaza–Jericho (1994)",
-                "badge": "Gaza–Jericho First",
-                "date": "May 1994",
-                "title": "Gaza Strip & Jericho: \"Gaza–Jericho First\" & Return of Arafat (1994)",
-                "details": "Implementing the 1993 Oslo I Accord, the May 1994 Cairo (\"Gaza–Jericho First\") Agreement saw Israeli troops withdraw from Jericho and most of the Gaza Strip. Yasser Arafat returned from Tunis in July 1994 to head the new Palestinian National Authority (PNA), followed in October 1994 by the Israel–Jordan Peace Treaty.",
-                "hinge": "Why did Israeli and PLO negotiators test interim Palestinian self-rule first in Gaza and Jericho before dividing the wider West Bank?"
+                "title": "The West Bank: Under Israeli Military Occupation",
+                "details": "Captured from Jordan in June 1967 and home to over a million Palestinians alongside expanding Israeli settlements. At Madrid in 1991, Likud Prime Minister Yitzhak Shamir refused to trade any part of the West Bank for peace.",
+                "hinge": "Why was the fate of the West Bank the central obstacle blocking agreement at the 1991 Madrid Conference?"
               },
               {
-                "id": "spot-2",
-                "x": 69.3,
-                "y": 28.7,
-                "color": "#15803d",
-                "label": "Area A (18% · PA Cities)",
-                "badge": "18% · Full PA Control",
-                "date": "Sept 1995",
-                "title": "Area A: Palestinian Urban Centres (18% of West Bank)",
-                "details": "Signed in September 1995, Oslo II transferred full civil administration and Palestinian police security across Area A (18% of the West Bank), comprising major Palestinian towns including Jenin, Nablus, Tulkarm, Qalqilya, Ramallah, Jericho, Bethlehem, and most of Hebron.",
-                "hinge": "Why did Area A bring most West Bank Palestinians under PNA administration while leaving their cities physically separated from one another?"
-              },
-              {
-                "id": "spot-3",
-                "x": 76.1,
-                "y": 36.5,
+                "id": "gaza-pre-oslo",
+                "label": "Gaza Strip",
+                "badge": "Occupied Territory",
+                "date": "1967–1993",
+                "x": 37,
+                "y": 54,
                 "color": "#dc2626",
-                "label": "Areas B (24%) & C (73%)",
-                "badge": "Joint & Israeli Control",
-                "date": "Sept 1995",
-                "title": "Areas B (24%) & C (73%): Settlements, Bypass Roads & Jordan Valley",
-                "details": "Around the Area A cities, Area B (24%) combined Palestinian civil administration with Israeli security control, while Area C (73%) stayed under full Israeli civil and military rule—covering all Israeli settlements, military zones, bypass roads, and the strategic Jordan Valley.",
-                "hinge": "How did Israeli checkpoints, bypass roads, and rapid settlement growth across Area C erode Palestinian support for the Oslo peace process?"
+                "title": "The Gaza Strip: Epicentre of the First Intifada",
+                "details": "Densely populated coastal strip under Israeli military administration since 1967 and the flashpoint of the First Intifada (1987–93). Both Israel and the PLO looked to Gaza as the first test zone for any interim handover.",
+                "hinge": "Why did five years of unrest in Gaza and the West Bank increase pressure on both Israel and the PLO to talk?"
               },
               {
-                "id": "spot-4",
-                "x": 67.3,
-                "y": 49.9,
-                "color": "#4f46e5",
-                "label": "Jerusalem (Deferred)",
-                "badge": "Final-Status Issue",
-                "date": "Deferred 5 Years (Oslo I)",
-                "title": "Jerusalem: Deferred to Permanent Final-Status Talks",
-                "details": "Both Oslo I and Oslo II excluded Jerusalem from PNA jurisdiction, postponing its status—alongside Palestinian refugees, permanent borders, settlements, and water—to final-status talks due within five years. Weeks after Oslo II, an Israeli extremist assassinated Prime Minister Yitzhak Rabin on 4 November 1995.",
-                "hinge": "Why was deferring Jerusalem essential to reaching an interim deal in 1993–95 yet vulnerable once extremists on both sides attacked the peace process?"
+                "id": "jerusalem-pre-oslo",
+                "label": "Jerusalem",
+                "badge": "Disputed Capital",
+                "date": "Unresolved",
+                "x": 59,
+                "y": 46,
+                "color": "#d97706",
+                "title": "Jerusalem: East & West Under Israeli Control",
+                "details": "Israel annexed East Jerusalem after 1967 and declared the unified city its capital, while Palestinians claimed East Jerusalem for a future state. Because neither side could compromise in 1991–93, Oslo postponed Jerusalem to final-status talks.",
+                "hinge": "Why did negotiators later decide to defer Jerusalem rather than solve it before signing Oslo I?"
+              },
+              {
+                "id": "golan-pre-oslo",
+                "label": "Golan Heights",
+                "badge": "Syrian Front",
+                "date": "1967–1991",
+                "x": 82,
+                "y": 12,
+                "color": "#7c3aed",
+                "title": "The Golan Heights & Regional Delegations at Madrid",
+                "details": "Captured from Syria in 1967. Because the USA used its post-Cold War leverage to invite Syria, Lebanon, Jordan, and Israel to Madrid, the conference opened regional diplomacy even though no territorial deal was signed there.",
+                "hinge": "How did the collapse of the USSR change Syria and the PLO’s bargaining position at Madrid?"
               }
             ]
           },
@@ -22130,7 +22133,7 @@ export default {
           ],
           "image": "/images/cme_plate_oslo_south_lawn_ceremony_1993.jpg",
           "image_alt": "Mahmoud Abbas signing the Oslo I Declaration of Principles at the White House desk as Rabin, Clinton, and Arafat applaud on 13 September 1993",
-          "caption": "PLO negotiator Mahmoud Abbas signs the Oslo I Declaration of Principles on the White House South Lawn on 13 September 1993 as Yitzhak Rabin, US Secretary of State Warren Christopher, President Bill Clinton, and Yasser Arafat look on—establishing the interim framework for the Palestinian National Authority.",
+          "caption": "PLO negotiator Mahmoud Abbas signs the Oslo I Declaration of Principles on the White House South Lawn on 13 September 1993 as Israeli Prime Minister Yitzhak Rabin (left), US President Bill Clinton (centre), and PLO Chairman Yasser Arafat (right) look on.",
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Days after Israel and the PLO exchanged formal letters of mutual recognition, US President **Bill Clinton** hosted Yitzhak Rabin, Shimon Peres, and Yasser Arafat on **13 September 1993**. After signing the **Oslo Accords** (Oslo I) on the White House lawn, a hesitant Rabin shook Arafat’s hand. Their groundbreaking work won Rabin, Peres, and Arafat the 1994 Nobel Peace Prize.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Oslo I set a **five-year** interim timetable under which Israeli troops withdrew from Gaza and Jericho in May 1994. That pullback established the **Palestinian National Authority** (PNA) to run schools, taxes, and local police as Arafat returned from exile. Crucially, negotiators postponed the hardest final-status issues—Jerusalem, refugees, settlements, and borders—for five years.</p>"
         },
@@ -22195,8 +22198,64 @@ export default {
           "isReversed": true,
           "image": "/images/cme_plate_israel_jordan_treaty_1994.jpg",
           "image_alt": "King Hussein of Jordan, US President Bill Clinton, and Israeli Prime Minister Yitzhak Rabin at the signing of the Israel–Jordan Peace Treaty in October 1994",
-          "caption": "Jordan’s King Hussein (left), US President Bill Clinton, and Israeli Prime Minister Yitzhak Rabin wave at the Arava border crossing on 26 October 1994 after signing the formal Israel–Jordan Peace Treaty—making Jordan the second Arab state after Egypt to normalise relations with Israel.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>"
+          "caption": "Israeli Prime Minister Yitzhak Rabin (left), US President Bill Clinton (centre), and Jordan’s King Hussein (right) wave at the Arava border crossing on 26 October 1994 after signing the Israel–Jordan Peace Treaty—making Jordan the second Arab state after Egypt to normalise relations with Israel.",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
+          "stage_hook_map": {
+            "id": "cme-l11-oslo-areas-map",
+            "title": "The 1993–1995 Oslo Accords: Gaza & West Bank Areas A, B & C",
+            "subtitle": "1993–1995 · Tap numbered pins or enlarge for Whiteboard Mode",
+            "image": "/images/cme_gcse_map_1995_oslo_accords.svg",
+            "hotspots": [
+              {
+                "id": "spot-1",
+                "x": 29.7,
+                "y": 65.8,
+                "color": "#0284c7",
+                "label": "Gaza–Jericho (1994)",
+                "badge": "Gaza–Jericho First",
+                "date": "May 1994",
+                "title": "Gaza Strip & Jericho: \"Gaza–Jericho First\" & Return of Arafat (1994)",
+                "details": "Implementing the 1993 Oslo I Accord, the May 1994 Cairo (\"Gaza–Jericho First\") Agreement saw Israeli troops withdraw from Jericho and most of the Gaza Strip. Yasser Arafat returned from Tunis in July 1994 to head the new Palestinian National Authority (PNA), followed in October 1994 by the Israel–Jordan Peace Treaty.",
+                "hinge": "Why did Israeli and PLO negotiators test interim Palestinian self-rule first in Gaza and Jericho before dividing the wider West Bank?"
+              },
+              {
+                "id": "spot-2",
+                "x": 69.3,
+                "y": 28.7,
+                "color": "#15803d",
+                "label": "Area A (18% · PA Cities)",
+                "badge": "18% · Full PA Control",
+                "date": "Sept 1995",
+                "title": "Area A: Palestinian Urban Centres (18% of West Bank)",
+                "details": "Signed in September 1995, Oslo II transferred full civil administration and Palestinian police security across Area A (18% of the West Bank), comprising major Palestinian towns including Jenin, Nablus, Tulkarm, Qalqilya, Ramallah, Jericho, Bethlehem, and most of Hebron.",
+                "hinge": "Why did Area A bring most West Bank Palestinians under PNA administration while leaving their cities physically separated from one another?"
+              },
+              {
+                "id": "spot-3",
+                "x": 76.1,
+                "y": 36.5,
+                "color": "#dc2626",
+                "label": "Areas B (24%) & C (73%)",
+                "badge": "Joint & Israeli Control",
+                "date": "Sept 1995",
+                "title": "Areas B (24%) & C (73%): Settlements, Bypass Roads & Jordan Valley",
+                "details": "Around the Area A cities, Area B (24%) combined Palestinian civil administration with Israeli security control, while Area C (73%) stayed under full Israeli civil and military rule—covering all Israeli settlements, military zones, bypass roads, and the strategic Jordan Valley.",
+                "hinge": "How did Israeli checkpoints, bypass roads, and rapid settlement growth across Area C erode Palestinian support for the Oslo peace process?"
+              },
+              {
+                "id": "spot-4",
+                "x": 67.3,
+                "y": 49.9,
+                "color": "#4f46e5",
+                "label": "Jerusalem (Deferred)",
+                "badge": "Final-Status Issue",
+                "date": "Deferred 5 Years (Oslo I)",
+                "title": "Jerusalem: Deferred to Permanent Final-Status Talks",
+                "details": "Both Oslo I and Oslo II excluded Jerusalem from PNA jurisdiction, postponing its status—alongside Palestinian refugees, permanent borders, settlements, and water—to final-status talks due within five years. Weeks after Oslo II, an Israeli extremist assassinated Prime Minister Yitzhak Rabin on 4 November 1995.",
+                "hinge": "Why was deferring Jerusalem essential to reaching an interim deal in 1993–95 yet vulnerable once extremists on both sides attacked the peace process?"
+              }
+            ]
+          }
         },
         {
           "title": "Extremist Violence & The Assassination of Rabin",

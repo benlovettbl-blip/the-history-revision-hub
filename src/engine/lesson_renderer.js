@@ -6098,15 +6098,80 @@ export function renderLesson(lesson) {
         const hookMapHtml = renderInteractiveHotspotMapHTML(block.stage_hook_map, index, {
           isStageHook: true,
         });
-        topNarrativeHtml = `
-          ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row${isReversed ? ' row-reversed' : ''}">
-            ${narrativeChunkHtml}
-            <div class="stage-hook-map-col">
-              ${hookMapHtml}
+        const hookMapImg = block.stage_hook_map.image || block.stage_hook_map.src || '';
+        const hasDistinctPlate = Boolean(effectiveImage && effectiveImage !== hookMapImg);
+        if (hasDistinctPlate) {
+          const isSvgPlate = /\.svg(?:[?#]|$)/i.test(effectiveImage);
+          const plateMaxImgHeight = isSvgPlate ? '360px' : '265px';
+          const dualHookId = `dual-map-plate-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
+          const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
+          const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
+          const defaultToPlate = block.default_visual_mode === 'plate';
+          const visualPlatePaneHtml = `
+            <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
+              <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${defaultToPlate ? '' : 'loading="lazy" fetchpriority="low" '}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+              ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
+              ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
             </div>
-          </div>
-        `;
+          `;
+
+          window.postRenderHooks.push(() => {
+            const wrap = document.getElementById(dualHookId);
+            if (!wrap || wrap.dataset.modeBound === '1') return;
+            wrap.dataset.modeBound = '1';
+            const btns = wrap.querySelectorAll('[data-hook-mode-btn]');
+            const panes = wrap.querySelectorAll('[data-hook-mode-pane]');
+            btns.forEach((btn) => {
+              btn.addEventListener('click', () => {
+                const targetMode = btn.getAttribute('data-hook-mode-btn');
+                btns.forEach((b) => {
+                  const active = b.getAttribute('data-hook-mode-btn') === targetMode;
+                  b.classList.toggle('is-active', active);
+                  b.setAttribute('aria-pressed', active ? 'true' : 'false');
+                });
+                panes.forEach((p) => {
+                  const show = p.getAttribute('data-hook-mode-pane') === targetMode;
+                  p.classList.toggle('is-hidden', !show);
+                  if (show) {
+                    p.removeAttribute('hidden');
+                  } else {
+                    p.setAttribute('hidden', 'hidden');
+                  }
+                });
+              });
+            });
+          });
+
+          topNarrativeHtml = `
+            ${isHeaderUnified ? headerBlockHtml : ''}
+            <div class="stage-hook-map-row has-dual-hook-modes${isReversed ? ' row-reversed' : ''}"${isHeaderUnified ? '' : ` style="${isReversed ? 'flex-direction: row-reverse;' : ''}"`}>
+              ${narrativeChunkHtml}
+              <div class="stage-hook-map-col" id="${dualHookId}">
+                <div class="stage-hook-mode-bar no-print" role="group" aria-label="Stage visual mode">
+                  <button type="button" class="stage-hook-mode-btn${defaultToPlate ? '' : ' is-active'}" data-hook-mode-btn="pins" aria-pressed="${defaultToPlate ? 'false' : 'true'}">Interactive map</button>
+                  <span class="stage-hook-mode-sep" aria-hidden="true">|</span>
+                  <button type="button" class="stage-hook-mode-btn${defaultToPlate ? ' is-active' : ''}" data-hook-mode-btn="plate" aria-pressed="${defaultToPlate ? 'true' : 'false'}">Archival photo</button>
+                </div>
+                <div class="stage-hook-mode-pane${defaultToPlate ? ' is-hidden' : ''}" data-hook-mode-pane="pins"${defaultToPlate ? ' hidden="hidden"' : ''}>
+                  ${hookMapHtml}
+                </div>
+                <div class="stage-hook-mode-pane${defaultToPlate ? '' : ' is-hidden'}" data-hook-mode-pane="plate"${defaultToPlate ? '' : ' hidden="hidden"'}>
+                  ${visualPlatePaneHtml}
+                </div>
+              </div>
+            </div>
+          `;
+        } else {
+          topNarrativeHtml = `
+            ${isHeaderUnified ? headerBlockHtml : ''}
+            <div class="stage-hook-map-row${isReversed ? ' row-reversed' : ''}">
+              ${narrativeChunkHtml}
+              <div class="stage-hook-map-col">
+                ${hookMapHtml}
+              </div>
+            </div>
+          `;
+        }
       } else if (hasSlideCompare) {
         const slideCompareHtml = renderSlideCompareHTML(block.slide_compare, index);
         topNarrativeHtml = `
@@ -6125,9 +6190,10 @@ export function renderLesson(lesson) {
         const dualHookId = `dual-widget-plate-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
         const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
         const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
+        const defaultToPlate = block.default_visual_mode === 'plate';
         const visualPlatePaneHtml = `
           <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
-            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" loading="lazy" fetchpriority="low" decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${defaultToPlate ? '' : 'loading="lazy" fetchpriority="low" '}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
             ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
             ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
           </div>
@@ -6166,14 +6232,14 @@ export function renderLesson(lesson) {
             ${narrativeChunkHtml}
             <div class="stage-hook-map-col concept-widget-col" id="${dualHookId}">
               <div class="stage-hook-mode-bar no-print" role="group" aria-label="Stage visual mode">
-                <button type="button" class="stage-hook-mode-btn is-active" data-hook-mode-btn="widget" aria-pressed="true">Interactive diagram</button>
+                <button type="button" class="stage-hook-mode-btn is-active" data-hook-mode-btn="${defaultToPlate ? 'plate' : 'widget'}" aria-pressed="true">${defaultToPlate ? 'Archival photo' : 'Interactive diagram'}</button>
                 <span class="stage-hook-mode-sep" aria-hidden="true">|</span>
-                <button type="button" class="stage-hook-mode-btn" data-hook-mode-btn="plate" aria-pressed="false">Archival photo</button>
+                <button type="button" class="stage-hook-mode-btn" data-hook-mode-btn="${defaultToPlate ? 'widget' : 'plate'}" aria-pressed="false">${defaultToPlate ? 'Interactive diagram' : 'Archival photo'}</button>
               </div>
-              <div class="stage-hook-mode-pane" data-hook-mode-pane="widget">
+              <div class="stage-hook-mode-pane${defaultToPlate ? ' is-hidden' : ''}" data-hook-mode-pane="widget"${defaultToPlate ? ' hidden="hidden"' : ''}>
                 ${conceptWidgetHtml}
               </div>
-              <div class="stage-hook-mode-pane is-hidden" data-hook-mode-pane="plate" hidden="hidden">
+              <div class="stage-hook-mode-pane${defaultToPlate ? '' : ' is-hidden'}" data-hook-mode-pane="plate"${defaultToPlate ? '' : ' hidden="hidden"'}>
                 ${visualPlatePaneHtml}
               </div>
             </div>

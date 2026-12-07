@@ -8838,7 +8838,7 @@
       "key_stage": "GCSE (Edexcel Paper 1)",
       "unit_title": "Medicine in Britain, c.1250–present & The Western Front",
       "total_lessons": 26,
-      "total_sources": 399,
+      "total_sources": 400,
       "sources": [
         {
           "lesson_num": 19,
@@ -14139,6 +14139,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.iwm.org.uk/collections/item/object/205193135",
           "asset_path": "/images/cheshire_regiment_trench_opt.jpg"
+        },
+        {
+          "lesson_num": 21,
+          "lesson_title": "KT5.1: The Theatre of War: The British Sector, Trench Geography & Battles (1914–1918)",
+          "source_id": "Plate 21.2 / Workbook Source A",
+          "artifact_title": "Vertical Aerial Reconnaissance Photograph of Opposing British and German Multi-Tier Trench Systems at Loos–Hulluch",
+          "date": "22 July 1917",
+          "creator": "Royal Flying Corps (Official Aerial Reconnaissance)",
+          "repository": "Imperial War Museums / Wikimedia Commons",
+          "accession_id": "File:Aerial_view_Loos-Hulluch_trench_system_July_1917.jpg",
+          "rights_status": "Public Domain (1917 UK Crown Copyright Expired Pre-1976)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_Loos-Hulluch_trench_system_July_1917.jpg",
+          "asset_path": "/images/great_war_part2/gw2_l2_b1_aerial_trench_system_loos_1917.jpg"
         }
       ],
       "exam_board": "Pearson Edexcel GCSE (9–1) Option 11",
@@ -23438,9 +23452,23 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:P-3A_VP-44_over_USS_Barry_(DD-933)_and_Metallurg_Anosov_during_Cuban_Missile_Crisis_1962.jpg",
           "asset_path": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg"
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "Nuclear Brinkmanship: The Cuban Missile Crisis (1962)",
+          "source_id": "Plate 4.1",
+          "artifact_title": "Fidel Castro in Havana Following the 1959 Cuban Revolution",
+          "date": "1959",
+          "creator": "Contemporary Press Photograph",
+          "repository": "Wikimedia Commons / Cuban Historical Archive",
+          "accession_id": "cw_l6_b0_castro_havana_1959.jpg",
+          "rights_status": "Public Domain (Pre-1976 Cuban Government / Historical Press Archive)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/",
+          "asset_path": "/images/gcse_cold_war/kt2/cw_l6_b0_castro_havana_1959.jpg"
         }
       ],
-      "total_sources": 113
+      "total_sources": 114
     },
     "great_war": {
       "unit_id": "great_war",

@@ -916,9 +916,9 @@ function renderWorkoutSpread() {
           <strong style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase;">Q1 Visual Drill ${idx + 1} &bull; ${esc(dr.sourceTitle)} (5 mins)</strong>
           <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap; flex-shrink: 0;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
         </div>
-        <div style="display: grid; grid-template-columns: 44mm 1fr; gap: 6px; align-items: start;">
+        <div style="display: grid; grid-template-columns: 58mm 1fr; gap: 6px; align-items: start;">
           <div style="border: 1px solid #000000; padding: 2px; background: #f4f4f5;">
-            <div style="height: 29mm; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <div style="height: 36mm; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden;">
               <img src="${b64}" alt="${esc(dr.sourceTitle)}" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12);">
             </div>
             <div style="font-family: 'Inter', sans-serif; font-size: 5.0pt; font-style: italic; line-height: 1.12; margin-top: 1.5px;">${esc(dr.provenance)}</div>
@@ -1025,10 +1025,10 @@ function renderColdMiniMockSpread() {
           <strong style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">Q1 &bull; Visual Source Analysis (5 mins &bull; Unscaffolded)</strong>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
         </div>
-        <div style="display: grid; grid-template-columns: 58mm 1fr; gap: 7px; align-items: start;">
+        <div style="display: grid; grid-template-columns: 72mm 1fr; gap: 7px; align-items: start;">
           <div style="border: 1.1px solid #000000; padding: 2.5px 4px; background: #f4f4f5;">
             <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.8px solid #000000; padding-bottom: 1px; margin-bottom: 2px;">${esc(mm.sourceA.label)} &bull; ${esc(mm.sourceA.title)}</div>
-            <div style="height: 36mm; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <div style="height: 46mm; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden;">
               <img src="${srcAB64}" alt="${esc(mm.sourceA.title)}" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12);">
             </div>
             <div style="font-family: 'Inter', sans-serif; font-size: 5.2pt; font-style: italic; line-height: 1.12; margin-top: 1.5px;">${esc(mm.sourceA.provenance)}</div>
