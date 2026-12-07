@@ -286,7 +286,7 @@
           },
           {
             "hint": "Zig-zag blast walls",
-            "bullet": "Zig-zag bays with sandbagged traverses → blocked straight enemy fire and contained shell blasts"
+            "bullet": "Zig-zag bays with sandbagged corners → blocked straight enemy fire and contained shell blasts"
           },
           {
             "hint": "Wire and deep dugouts",
@@ -310,7 +310,7 @@
           },
           {
             "badge": "ZIG-ZAG DESIGN",
-            "stem": "Engineers dug ____________ trenches with sandbagged traverses to stop straight enemy fire and trap ____________."
+            "stem": "Engineers dug ____________ trenches with sandbagged corners to stop straight enemy fire and trap ____________."
           },
           {
             "badge": "WIRE AND SHELTERS",
@@ -351,11 +351,11 @@
         "stems": [
           {
             "badge": "TRENCH FOOT",
-            "stem": "Standing for days in flooded clay caused ____________, a fungal rot that blackened toes and forced ____________."
+            "stem": "Standing for days in flooded clay caused ____________, a painful infection that blackened toes and forced ____________."
           },
           {
             "badge": "MUD AND VERMIN",
-            "stem": "Heavy howitzer shelling churned the ground into liquid ____________ while bloated ____________ ran along timber duckboards."
+            "stem": "Heavy shelling churned the ground into liquid ____________ while bloated ____________ ran along timber duckboards."
           },
           {
             "badge": "MENTAL TRAUMA",
@@ -380,7 +380,7 @@
           },
           {
             "hint": "Bloodiest British day",
-            "bullet": "Heavily laden British soldiers crossed No Man's Land → suffered 57,470 casualties, including 19,240 dead, in one day"
+            "bullet": "British soldiers carrying heavy packs crossed No Man's Land → suffered 57,470 casualties, including 19,240 dead, in one day"
           }
         ],
         "context": [
@@ -441,11 +441,11 @@
         "stems": [
           {
             "badge": "NEW TANK WEAPON",
-            "stem": "At Flers-Courcelette in September 1916, Britain deployed ____________ tanks to crush uncut ____________."
+            "stem": "At Flers-Courcelette in September 1916, Britain used ____________ tanks to crush uncut ____________."
           },
           {
             "badge": "BETTER ARTILLERY",
-            "stem": "Using flash-spotting, ____________, and timed ____________ barrages helped British guns shield advancing infantry."
+            "stem": "Using spotter planes, sound-tracking, and timed ____________ barrages helped British artillery shield advancing ____________."
           },
           {
             "badge": "1918 BREAKTHROUGH",
