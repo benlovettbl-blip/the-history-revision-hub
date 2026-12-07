@@ -15,9 +15,9 @@ const DOSSIERS_PATH = path.join(ROOT, 'public', 'data', 'callsign_dossiers.json'
 const WORKER_FACTS_PATH = path.join(ROOT, 'functions', 'api', '_callsign_facts_compact.js');
 
 const csSrc = fs.readFileSync(CS_PATH, 'utf8');
-const arrMatch = csSrc.match(/MASTER_HISTORICAL_CALLSIGNS\s*=\s*\[([\s\S]*?)\]\.map/);
+const arrMatch = csSrc.match(/MASTER_HISTORICAL_CALLSIGNS\s*=\s*(\[[\s\S]*?\])\.map/);
 if (!arrMatch) throw new Error('Could not parse MASTER_HISTORICAL_CALLSIGNS');
-const MASTER_CALLSIGNS = [...arrMatch[1].matchAll(/'([^']+)'/g)].map((m) => m[1].trim());
+const MASTER_CALLSIGNS = JSON.parse(arrMatch[1]).map((s) => String(s).trim());
 
 const unitSrc = fs.readFileSync(UNIT_TITLES_PATH, 'utf8');
 const validUnits = new Set([...unitSrc.matchAll(/^\s{2}([a-z0-9_]+):\s*\{/gm)].map((m) => m[1]));
@@ -46,7 +46,7 @@ for (const dk of dossierKeys) {
 const EMOJI_RE = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u;
 const HASH_RE = /#\d|\s#/;
 const BANNED_SCHOOL_RE = new RegExp(['meon', 'cross'].join(''), 'i');
-const VALID_KINDS = new Set(['person', 'role', 'movement', 'unit', 'breakthrough', 'event', 'myth']);
+const VALID_KINDS = new Set(['person', 'role', 'movement', 'unit', 'breakthrough', 'event', 'myth', 'place', 'artefact']);
 const DIRTY_DATE_SUFFIX_RE = /\bHistorical\s+(?:Role|Event|Concept|Initiative|Campaign|Survey)\b/i;
 
 function slugifyCallsign(name) {

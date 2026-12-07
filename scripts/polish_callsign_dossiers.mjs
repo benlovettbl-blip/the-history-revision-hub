@@ -28,7 +28,7 @@ const OUT_WORKER_JS_PATH = path.join(ROOT, 'functions', 'api', '_callsign_facts_
 const VALID_UNIT_IDS = new Set(Object.keys(UNIT_TITLE_REGISTRY));
 const EMOJI_RE = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu;
 
-export const ALLOWED_KINDS = ['person', 'role', 'movement', 'unit', 'breakthrough', 'event', 'myth'];
+export const ALLOWED_KINDS = ['person', 'role', 'movement', 'unit', 'breakthrough', 'event', 'myth', 'place', 'artefact'];
 export const KIND_LABEL_MAP = {
   person: 'Historical Figure',
   role: 'Historical Role',
@@ -37,6 +37,8 @@ export const KIND_LABEL_MAP = {
   breakthrough: 'Historical Breakthrough',
   event: 'Historical Event',
   myth: 'Ancient Myth & Religion',
+  place: 'Historical Place',
+  artefact: 'Historical Artefact',
 };
 
 export function slugifyCallsign(name) {

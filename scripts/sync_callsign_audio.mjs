@@ -289,6 +289,7 @@ function buildFullStorySpokenText(d) {
 
 async function main() {
   const force = process.argv.includes('--force');
+  const r2Cached = process.argv.includes('--r2-cached');
   const modeArg = process.argv.find((a) => a.startsWith('--mode='));
   const mode = modeArg ? modeArg.slice('--mode='.length).trim().toLowerCase() : 'all';
   if (!['all', 'intro', 'full'].includes(mode)) {
@@ -296,6 +297,15 @@ async function main() {
   }
   const apiKey = resolveGeminiApiKey();
   if (!apiKey) throw new Error('Missing GEMINI_API_KEY');
+
+  const r2ManifestPath = path.join(ROOT, 'data', 'r2_audio_sync_manifest.json');
+  let r2ManifestFiles = {};
+  if (r2Cached && fs.existsSync(r2ManifestPath)) {
+    try {
+      const m = JSON.parse(fs.readFileSync(r2ManifestPath, 'utf8'));
+      r2ManifestFiles = m.files || m || {};
+    } catch (_) {}
+  }
 
   const dossiers = JSON.parse(fs.readFileSync(DOSSIERS_PATH, 'utf8'));
   const entries = Object.entries(dossiers);
@@ -340,7 +350,9 @@ async function main() {
       const hash = sha256(`${voiceKey}|${HASH_MODEL_TAG}|${spokenText}`);
 
       const existsValid = fs.existsSync(outMp3) && fs.statSync(outMp3).size > minBytes;
-      if (!force && existsValid && hashes[hashKey]?.hash === hash) {
+      const relR2Key = `audio/callsigns/${isFull ? `${slug}_full.mp3` : `${slug}.mp3`}`;
+      const existsOnR2 = Boolean(r2Cached && r2ManifestFiles[relR2Key]);
+      if (!force && (existsValid || existsOnR2) && hashes[hashKey]?.hash === hash) {
         reused++;
         continue;
       }
@@ -405,16 +417,29 @@ async function main() {
   }
 
   let missingOrTiny = 0;
+  let clearedPending = false;
   for (const [cs, d] of entries) {
+    let allOk = true;
     for (const kindMode of targets) {
       const isFull = kindMode === 'full';
+      const relR2Key = `audio/callsigns/${isFull ? `${d.slug}_full.mp3` : `${d.slug}.mp3`}`;
       const p = path.join(OUT_DIR, isFull ? `${d.slug}_full.mp3` : `${d.slug}.mp3`);
       const minBytes = isFull ? 8000 : 4000;
-      if (!fs.existsSync(p) || fs.statSync(p).size <= minBytes) {
+      const localOk = fs.existsSync(p) && fs.statSync(p).size > minBytes;
+      const r2Ok = Boolean(r2Cached && r2ManifestFiles[relR2Key] && hashes[isFull ? `${d.slug}_full` : d.slug]?.hash);
+      if (!localOk && !r2Ok) {
+        allOk = false;
         missingOrTiny++;
         console.error(`Missing/tiny MP3 for ${cs} (${kindMode}): ${p}`);
       }
     }
+    if (allOk && d.audioPending && mode === 'all') {
+      delete d.audioPending;
+      clearedPending = true;
+    }
+  }
+  if (clearedPending) {
+    fs.writeFileSync(DOSSIERS_PATH, JSON.stringify(dossiers, null, 2) + '\n', 'utf8');
   }
   if (missingOrTiny > 0) {
     throw new Error(`${missingOrTiny} callsign MP3 files failed verification.`);

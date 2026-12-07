@@ -26,18 +26,11 @@ export const ALL_VALID_YEAR_GROUPS = ['Y3', 'Y4', 'Y5', 'Y6', 'Y7', 'Y8', 'Y9', 
 
 const FOUNDING_RESERVED_CHESS_LOWER = new Set([
   'the ramc field medic',
-  'the golden stresemann',
   'the shuttle diplomat',
   'the tudor spymaster',
-  'andreas vesalius',
-  'sir francis drake',
   'the thomas splint',
-  'william harvey',
-  'alexander fleming',
-  'joseph lister',
   'the white rose',
   'the armada fireship',
-  'the bar lev defender',
 ]);
 
 export function getReservedChessLowerSet() {
@@ -183,7 +176,10 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
     const rawLegacy = JSON.parse(localStorage.getItem(LEGACY_SIEGE_PROFILE_KEY) || 'null');
     const src = rawPassport || rawLegacy || {};
 
-    const callsign = MASTER_HISTORICAL_CALLSIGNS.includes(src.callsign) ? src.callsign : '';
+    const rawCs = String(src.callsign || '').trim();
+    const isPurged = rawCs.toLowerCase() === 'sophie scholl';
+    const callsign = !isPurged && MASTER_HISTORICAL_CALLSIGNS.includes(rawCs) ? rawCs : '';
+    const legacyCallsign = !isPurged && !callsign && rawCs ? rawCs : '';
     const house = SIEGE_HOUSES[src.house] ? src.house : 'victory';
     const yearGroup = ALL_VALID_YEAR_GROUPS.includes(src.yearGroup) ? src.yearGroup : defaultYear;
     const claimPin = /^\d{4}$/.test(String(src.claimPin || '')) ? String(src.claimPin) : generateFourDigitPin();
@@ -191,6 +187,7 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
 
     return {
       callsign,
+      legacyCallsign,
       yearGroup,
       house,
       claimPin,
@@ -199,6 +196,7 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
   } catch (_) {
     return {
       callsign: '',
+      legacyCallsign: '',
       yearGroup: defaultYear,
       house: 'victory',
       claimPin: generateFourDigitPin(),
@@ -529,6 +527,104 @@ export async function togglePupilStealthOnCloud(passport, nextStealth) {
     return { ok: true, stealth: Boolean(data.stealth), board: data, passport: saved };
   } catch (_) {
     return { ok: false, error: 'Could not reach the Rankings server to update Stealth Mode.' };
+  }
+}
+
+export async function migratePupilPassportOnCloud({ oldCallsign = '', newCallsign = '', claimPin = '', isKs2 = false } = {}) {
+  const prevName = String(oldCallsign || '').trim();
+  const cleanNew = MASTER_HISTORICAL_CALLSIGNS.includes(newCallsign) ? newCallsign : '';
+  const cleanPin = String(claimPin || '').replace(/\D/g, '');
+  const currentPassport = loadUnifiedPupilPassport(isKs2);
+
+  if (!prevName) {
+    return { ok: false, error: 'Missing your previous Callsign handle.' };
+  }
+  if (!cleanNew) {
+    return { ok: false, error: 'Please choose a new Historical Role, Artefact, or Place from the list.' };
+  }
+  if (!/^\d{4}$/.test(cleanPin)) {
+    return { ok: false, error: 'Enter your 4-digit Claim PIN to confirm the swap.' };
+  }
+
+  if (isLocalDevWithoutFunctions()) {
+    const board = readLocalSchoolBoard();
+    const entries = Array.isArray(board.entries) ? [...board.entries] : [];
+    const oldLower = prevName.toLowerCase();
+    const newLower = cleanNew.toLowerCase();
+    const idx = entries.findIndex((e) => e && e.callsign && e.callsign.toLowerCase() === oldLower);
+    const conflict = entries.find((e, i) => i !== idx && e && e.callsign && e.callsign.toLowerCase() === newLower && e.pinLocked);
+    if (conflict) {
+      return { ok: false, alreadyTaken: true, error: `"${cleanNew}" is already taken! Please choose another title.` };
+    }
+    let nextYear = currentPassport.yearGroup;
+    let nextHouse = currentPassport.house;
+    let nextStealth = currentPassport.stealth;
+    if (idx >= 0) {
+      const prev = entries[idx];
+      nextYear = prev.yearGroup || nextYear;
+      nextHouse = prev.house || nextHouse;
+      nextStealth = Boolean(prev.stealth);
+      entries[idx] = {
+        ...prev,
+        callsign: cleanNew,
+        slotKey: `cs:${newLower}::${nextYear}`,
+        pinLocked: true,
+        updatedAt: Date.now(),
+      };
+      board.entries = entries;
+      board.updatedAt = Date.now();
+      writeLocalSchoolBoard(board);
+    }
+    const saved = saveUnifiedPupilPassport({
+      callsign: cleanNew,
+      yearGroup: nextYear,
+      house: nextHouse,
+      claimPin: cleanPin,
+      stealth: nextStealth,
+    });
+    return { ok: true, migratedFrom: prevName, migratedTo: cleanNew, board, passport: saved };
+  }
+
+  try {
+    const res = await fetch(getScopedChessEndpoint('/api/chess_sync', 'action=passport_migrate'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        action: 'passport_migrate',
+        oldCallsign: prevName,
+        newCallsign: cleanNew,
+        claimPin: cleanPin,
+      }),
+    });
+    const data = await res.json().catch(() => null);
+    if (!res.ok || !data?.ok) {
+      const refreshedBoard = await fetchWholeSchoolRankings().catch(() => null);
+      return {
+        ok: false,
+        alreadyTaken: Boolean(data?.alreadyTaken),
+        board: refreshedBoard,
+        error: data?.error || 'Could not swap your Callsign right now. Please try again.',
+      };
+    }
+    if (Array.isArray(data.entries)) {
+      writeLocalSchoolBoard(data);
+    }
+    const matched = Array.isArray(data.entries)
+      ? data.entries.find((e) => e && e.callsign && e.callsign.toLowerCase() === cleanNew.toLowerCase())
+      : null;
+    const saved = saveUnifiedPupilPassport({
+      callsign: cleanNew,
+      yearGroup: matched?.yearGroup || data?.passport?.yearGroup || currentPassport.yearGroup,
+      house: matched?.house || data?.passport?.house || currentPassport.house,
+      claimPin: cleanPin,
+      stealth: Boolean(matched ? matched.stealth : data?.passport?.stealth),
+    });
+    return { ok: true, migratedFrom: prevName, migratedTo: cleanNew, board: data, passport: saved };
+  } catch (_) {
+    return {
+      ok: false,
+      error: 'Could not reach the live Rankings server to swap your Callsign. Please check your connection and try again.',
+    };
   }
 }
 
@@ -1170,6 +1266,19 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
         <div id="wsr-callsign-taken-hint" class="wsr-taken-hint"></div>
         <div id="wsr-signup-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml(formCallsign)}</div>
       </div>
+      <div class="wsr-field wsr-span-full" id="wsr-login-migrate-box" style="${isLoginMode && formCallsign && !MASTER_HISTORICAL_CALLSIGNS.includes(formCallsign) ? '' : 'display:none;'}">
+        <label for="wsr-login-new-callsign">
+          Choose Your New Historical Title (all points &amp; PIN carry straight across)
+          <button type="button" class="wsr-random-btn" onclick="window.wsrRollRandomCallsign('wsr-login-new-callsign');">🎲 Random</button>
+        </label>
+        <div class="wsr-callsign-row">
+          <input type="search" placeholder="🔍 Filter new Roles, Artefacts &amp; Places…" oninput="window.wsrFilterCallsignSelect(this.value, 'wsr-login-new-callsign');" />
+          <select id="wsr-login-new-callsign" onchange="window.wsrUpdateTeaserFor('wsr-login-new-teaser', this.value);">
+            ${renderCallsignSelectOptionsHTML('', '', '', { mode: 'new' })}
+          </select>
+        </div>
+        <div id="wsr-login-new-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml('')}</div>
+      </div>
       <div class="wsr-field">
         <label for="wsr-inp-year">Year Group</label>
         <select id="wsr-inp-year">
@@ -1727,7 +1836,12 @@ function buildResultsRegionHtml(
 
             const staffStealthBadge =
               fullStaff && e.stealth
-                ? '<span class="wsr-stealth-staff-badge" title="Stealth Mode ON — do not announce this Callsign aloud in class">🕵️ Stealth</span>'
+                ? '<span class="wsr-stealth-staff-badge" title="Stealth Mode ON">🕵️ Stealth</span>'
+                : '';
+            const isLegacyRow = Boolean(e.callsign && !MASTER_HISTORICAL_CALLSIGNS.includes(rawHandle) && rankingsState.pillar !== 'alumni');
+            const staffLegacyBadge =
+              fullStaff && isLegacyRow
+                ? '<span class="wsr-legacy-pill" title="Retired Callsign — click Swap Title to upgrade to a Role, Artefact or Place">Legacy</span>'
                 : '';
             const multiDeviceBadge =
               fullStaff &&
@@ -1799,7 +1913,7 @@ function buildResultsRegionHtml(
                     ${
                       masked
                         ? `<span class="wsr-stealth-name">Mystery Scholar</span>${isMe ? '<span class="wsr-me-tag">You (Stealth)</span>' : ''}`
-                        : `<button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}`
+                        : `<button type="button" class="wsr-callsign-link" title="Read historical bio for ${displayHandle}" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${trophyBadge}${speakBtn}${staffLegacyBadge}${staffStealthBadge}${multiDeviceBadge}${staffLastActiveBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}`
                     }
                   </div>
                   <div class="wsr-rank-meta-line">
@@ -1810,6 +1924,11 @@ function buildResultsRegionHtml(
                   ${
                     fullStaff && rankingsState.pillar !== 'alumni'
                       ? `<div class="wsr-staff-row-actions">
+                          ${
+                            isLegacyRow
+                              ? `<button type="button" class="wsr-staff-mini-btn is-success" title="Swap this retired handle to a Historical Role, Artefact or Place" onclick="window.wsrStaffRenameEntry('${escapeHtml(e.id)}', '${safeHandleAttr}');">Swap Title</button>`
+                              : ''
+                          }
                           <button type="button" class="wsr-staff-mini-btn" title="Unlock PIN so genuine pupil can claim a new 4-digit PIN" onclick="window.wsrStaffResetPin('${escapeHtml(e.id)}');">Unlock PIN</button>
                           <button type="button" class="wsr-staff-mini-btn danger" title="Remove entry" onclick="window.wsrStaffDeleteEntry('${escapeHtml(e.id)}');">Delete</button>
                         </div>`
@@ -2074,8 +2193,8 @@ function buildStaffStripHtml(board, staffOn) {
               previewingPupil
                 ? '<strong>Previewing Pupil Top-10 View</strong> (Stealth scholars appear as Mystery Scholar).'
                 : chessWindowMinsLeft > 0
-                  ? `<strong class="wsr-chess-window-title">Chess Club Claim Window OPEN (${chessWindowMinsLeft}m left)</strong> — Full board shown; 🕵️ marks Stealth pupils (never announce aloud).`
-                  : 'Full board shown; 🕵️ marks Stealth pupils (never announce aloud in class).'
+                  ? `<strong class="wsr-chess-window-title">Chess Club Claim Window OPEN (${chessWindowMinsLeft}m left)</strong> — Full board shown.`
+                  : 'Full board shown.'
             }
           </span>
         </div>
@@ -2182,6 +2301,65 @@ function buildMilestoneStripHtml(eligibleEntries) {
   `;
 }
 
+function buildLegacyMigrationBannerHtml(board, passport) {
+  const legacyName = String(passport?.legacyCallsign || '').trim();
+  if (!legacyName) return '';
+  const matched = (Array.isArray(board?.entries) ? board.entries : []).find(
+    (e) => e && e.callsign && e.callsign.toLowerCase() === legacyName.toLowerCase(),
+  );
+  const savedPts = matched ? getAcademicSeasonTotal(matched) : 0;
+  const myHouse = SIEGE_HOUSES[matched?.house || passport?.house] || SIEGE_HOUSES.victory;
+
+  return `
+    <section class="wsr-migrate-banner" id="wsr-migrate-banner" aria-label="Choose your new Historical Title">
+      <div class="wsr-migrate-head">
+        <div class="wsr-migrate-badge">✨ New Historical Titles</div>
+        <div class="wsr-migrate-pts-pill">
+          <strong>${escapeHtml(legacyName)}</strong>
+          ${savedPts > 0 ? `<span>&bull; ${savedPts.toLocaleString()} pts safe</span>` : ''}
+          <span>&bull; ${myHouse.icon} ${myHouse.name}</span>
+        </div>
+      </div>
+      <h2 class="wsr-migrate-title">Pick Your New Historical Title!</h2>
+      <p class="wsr-migrate-copy">
+        We’ve refreshed the Callsign list with new Historical Roles, Artefacts &amp; Places linked to your courses.
+        Pick a new title below — all of your points, House total, and 4-digit PIN carry straight across.
+      </p>
+      <form class="wsr-migrate-form" onsubmit="event.preventDefault(); window.wsrSubmitLegacyMigration();">
+        <div class="wsr-field wsr-span-full">
+          <label for="wsr-mig-callsign">
+            Choose Your New Historical Title
+            <button type="button" class="wsr-random-btn" onclick="window.wsrRollRandomCallsign('wsr-mig-callsign');">🎲 Random</button>
+          </label>
+          <div class="wsr-callsign-row">
+            <input type="search" placeholder="🔍 Filter Roles, Artefacts &amp; Places…" oninput="window.wsrFilterCallsignSelect(this.value, 'wsr-mig-callsign');" />
+            <select id="wsr-mig-callsign" onchange="window.wsrUpdateTeaserFor('wsr-mig-teaser', this.value);" required>
+              ${renderCallsignSelectOptionsHTML('', '', '', { mode: 'new' })}
+            </select>
+          </div>
+          <div id="wsr-mig-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml('')}</div>
+        </div>
+        <div class="wsr-field">
+          <label for="wsr-mig-pin">Confirm Your 4-Digit PIN</label>
+          <input id="wsr-mig-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" value="${escapeHtml(passport.claimPin || '')}" required />
+        </div>
+        <div class="wsr-migrate-submit-wrap">
+          <button type="submit" class="wsr-save-btn" id="wsr-mig-submit-btn">
+            ✨ Swap Title &amp; Keep All Points
+          </button>
+        </div>
+      </form>
+      ${
+        rankingsState.statusMsg
+          ? `<div class="wsr-status-msg ${rankingsState.statusMsg.ok ? 'is-ok' : 'is-err'}">
+              <span>${escapeHtml(rankingsState.statusMsg.text)}</span>
+            </div>`
+          : ''
+      }
+    </section>
+  `;
+}
+
 function renderSchoolRankingsPageDOM() {
   if (typeof document === 'undefined') return;
   const container = document.getElementById('main-content');
@@ -2205,11 +2383,13 @@ function renderSchoolRankingsPageDOM() {
 
       ${buildStaffStripHtml(board, staffOn)}
 
+      ${buildLegacyMigrationBannerHtml(board, passport)}
+
+      ${buildMilestoneStripHtml(eligibleEntries)}
+
       ${buildHouseCupHtml(board)}
 
       ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: true, precomputedMatches: allMatches })}
-
-      ${buildMilestoneStripHtml(eligibleEntries)}
 
       <details class="wsr-guide-box">
         <summary class="wsr-guide-summary">
@@ -2319,6 +2499,8 @@ function renderWholeSchoolModalDOM() {
 
       <div class="wsr-body">
         ${buildStaffStripHtml(board, staffOn)}
+
+        ${buildLegacyMigrationBannerHtml(board, passport)}
 
         ${buildHouseCupHtml(board)}
 
@@ -2474,6 +2656,8 @@ function buildCallsignThumbHtml(callsign, size = 'row', { interactive = true } =
 function buildCallsignQuickSpeakBtnHtml(callsign) {
   const cleanName = String(callsign || '').trim();
   if (!cleanName) return '';
+  const dossier = getCallsignDossierSync(cleanName);
+  if (!dossier || dossier.audioPending) return '';
   const safeAttr = escapeHtml(cleanName).replace(/'/g, "\\'");
   const isPlaying = Boolean(inlineIntroActiveCallsign && inlineIntroActiveCallsign === cleanName && inlineIntroAudioEl && !inlineIntroAudioEl.paused);
   return `<button type="button" class="wsr-speak-btn${isPlaying ? ' is-playing' : ''}" data-callsign="${escapeHtml(cleanName)}" onclick="event.stopPropagation(); window.wsrToggleInlineIntro(this, '${safeAttr}');" title="${isPlaying ? 'Stop quick intro' : `Hear quick intro for ${escapeHtml(cleanName)}`}" aria-label="${isPlaying ? `Stop quick intro for ${escapeHtml(cleanName)}` : `Hear quick intro for ${escapeHtml(cleanName)}`}" aria-pressed="${isPlaying ? 'true' : 'false'}"><i class="fa-solid ${isPlaying ? 'fa-stop' : 'fa-volume-high'}" aria-hidden="true"></i></button>`;
@@ -2615,8 +2799,8 @@ async function closeProfileTopLayer(dlg) {
   }
 }
 
-function updateSignupTeaserDom(callsign) {
-  const box = document.getElementById('wsr-signup-teaser');
+function updateSignupTeaserDom(callsign, targetDomId = 'wsr-signup-teaser') {
+  const box = document.getElementById(targetDomId);
   if (!box) return;
   box.innerHTML = buildSignupTeaserInnerHtml(callsign);
 }
@@ -2795,8 +2979,9 @@ async function openCallsignProfileDialog(callsign) {
   const unitId = String(d.unitId || '').trim();
   const allowCourseLink = Boolean(unitId) && (!isKs2 || unitId.startsWith('ks2_'));
   const safeUnitAttr = escapeHtml(unitId).replace(/'/g, "\\'");
-  const fullAudioRelPath = d.fullAudioPath || (d.slug ? `/audio/callsigns/${d.slug}_full.mp3` : '');
-  const introAudioRelPath = d.audioPath || (d.slug ? `/audio/callsigns/${d.slug}.mp3` : '');
+  const audioAvailable = !d.audioPending;
+  const fullAudioRelPath = audioAvailable ? (d.fullAudioPath || (d.slug ? `/audio/callsigns/${d.slug}_full.mp3` : '')) : '';
+  const introAudioRelPath = audioAvailable ? (d.audioPath || (d.slug ? `/audio/callsigns/${d.slug}.mp3` : '')) : '';
   const fullAudioSrc = fullAudioRelPath ? resolveAudioUrl(fullAudioRelPath) : '';
   const introAudioSrc = introAudioRelPath ? resolveAudioUrl(introAudioRelPath) : '';
   const activeMode = fullAudioSrc ? 'full' : 'intro';
@@ -3108,7 +3293,7 @@ if (typeof window !== 'undefined') {
       await loadCallsignDossiers();
       d = getCallsignDossierSync(cleanName);
     }
-    const relPath = d?.audioPath || (d?.slug ? `/audio/callsigns/${d.slug}.mp3` : '');
+    const relPath = !d || d.audioPending ? '' : (d.audioPath || (d.slug ? `/audio/callsigns/${d.slug}.mp3` : ''));
     const src = relPath ? resolveAudioUrl(relPath) : '';
     if (!src) return;
 
@@ -3340,6 +3525,10 @@ if (typeof window !== 'undefined') {
     }
   };
 
+  window.wsrUpdateTeaserFor = function (targetDomId, callsign) {
+    updateSignupTeaserDom(callsign, targetDomId);
+  };
+
   window.wsrRollRandomCallsign = function (targetSelectId = 'wsr-inp-callsign') {
     const sel = document.getElementById(targetSelectId);
     if (!sel) return;
@@ -3350,11 +3539,22 @@ if (typeof window !== 'undefined') {
     sel.value = pick;
     const hint = document.getElementById('wsr-callsign-taken-hint');
     if (hint) hint.style.display = 'none';
-    if (targetSelectId === 'wsr-inp-callsign') updateSignupTeaserDom(pick);
+    if (targetSelectId === 'wsr-inp-callsign') updateSignupTeaserDom(pick, 'wsr-signup-teaser');
+    else if (targetSelectId === 'wsr-mig-callsign') updateSignupTeaserDom(pick, 'wsr-mig-teaser');
+    else if (targetSelectId === 'wsr-login-new-callsign') updateSignupTeaserDom(pick, 'wsr-login-new-teaser');
   };
 
   window.wsrHandleCallsignChange = function (selectedVal) {
     updateSignupTeaserDom(selectedVal);
+    const migBox = document.getElementById('wsr-login-migrate-box');
+    const isLegacySelected = Boolean(
+      rankingsState.passportMode === 'login' &&
+      selectedVal &&
+      !MASTER_HISTORICAL_CALLSIGNS.includes(selectedVal),
+    );
+    if (migBox) {
+      migBox.style.display = isLegacySelected ? '' : 'none';
+    }
     if (rankingsState.passportMode !== 'login' || !selectedVal) return;
     const claimedMap = getClaimedCallsignsMap();
     const info = claimedMap.get(String(selectedVal).trim().toLowerCase());
@@ -3393,7 +3593,11 @@ if (typeof window !== 'undefined') {
       }
     }
     if (targetSelectId === 'wsr-inp-callsign') {
-      updateSignupTeaserDom(sel.value || '');
+      updateSignupTeaserDom(sel.value || '', 'wsr-signup-teaser');
+    } else if (targetSelectId === 'wsr-mig-callsign') {
+      updateSignupTeaserDom(sel.value || '', 'wsr-mig-teaser');
+    } else if (targetSelectId === 'wsr-login-new-callsign') {
+      updateSignupTeaserDom(sel.value || '', 'wsr-login-new-teaser');
     }
 
     // If a New Player searches for an already-taken Callsign, tell them clearly instead of showing a blank dead end!
@@ -3526,6 +3730,35 @@ if (typeof window !== 'undefined') {
     rerenderResultsOnly();
   };
 
+  window.wsrSubmitLegacyMigration = async function () {
+    const isKs2 = isKs2Context();
+    const passport = loadUnifiedPupilPassport(isKs2);
+    const oldCallsign = passport.legacyCallsign || '';
+    const newCallsign = document.getElementById('wsr-mig-callsign')?.value || '';
+    const claimPin = (document.getElementById('wsr-mig-pin')?.value || '').replace(/\D/g, '');
+    const btn = document.getElementById('wsr-mig-submit-btn');
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = 'Swapping Title…';
+    }
+    const res = await migratePupilPassportOnCloud({ oldCallsign, newCallsign, claimPin, isKs2 });
+    if (res.ok) {
+      rankingsState.board = res.board || rankingsState.board;
+      if (typeof window.hhFlushPendingStudyXp === 'function') {
+        await window.hhFlushPendingStudyXp();
+        rankingsState.board = await fetchWholeSchoolRankings();
+      }
+      rankingsState.statusMsg = {
+        ok: true,
+        text: `✅ Welcome, ${res.migratedTo}! All of your points, House total & PIN carried straight across.`,
+      };
+    } else {
+      if (res.board) rankingsState.board = res.board;
+      rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+    }
+    rerenderActiveRankingsSurface();
+  };
+
   window.wsrSaveAndLockPassport = async function () {
     const callsign = document.getElementById('wsr-inp-callsign')?.value || '';
     const yearGroup = document.getElementById('wsr-inp-year')?.value || 'Y10';
@@ -3533,6 +3766,47 @@ if (typeof window !== 'undefined') {
     const claimPin = (document.getElementById('wsr-inp-pin')?.value || '').replace(/\D/g, '');
     const wasLoginMode = rankingsState.passportMode === 'login';
     const startStealth = Boolean(document.getElementById('wsr-inp-stealth')?.checked);
+
+    // If logging in with a retired legacy handle, seamlessly migrate them to their chosen new Role/Artefact/Place
+    if (wasLoginMode && callsign && !MASTER_HISTORICAL_CALLSIGNS.includes(callsign)) {
+      const newTitle = document.getElementById('wsr-login-new-callsign')?.value || '';
+      if (!newTitle) {
+        rankingsState.statusMsg = {
+          ok: false,
+          text: '⚠️ Please pick your new Historical Title in the box above — all of your points & PIN carry straight across!',
+        };
+        rerenderActiveRankingsSurface();
+        return;
+      }
+      const btn = document.getElementById('wsr-btn-lock');
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Swapping Title…';
+      }
+      const migRes = await migratePupilPassportOnCloud({
+        oldCallsign: callsign,
+        newCallsign: newTitle,
+        claimPin,
+        isKs2: isKs2Context(),
+      });
+      if (migRes.ok) {
+        rankingsState.loginPrefill = null;
+        rankingsState.board = migRes.board || rankingsState.board;
+        if (typeof window.hhFlushPendingStudyXp === 'function') {
+          await window.hhFlushPendingStudyXp();
+          rankingsState.board = await fetchWholeSchoolRankings();
+        }
+        rankingsState.statusMsg = {
+          ok: true,
+          text: `✅ Logged in & upgraded to ${migRes.migratedTo}! All of your points & PIN carried straight across.`,
+        };
+      } else {
+        if (migRes.board) rankingsState.board = migRes.board;
+        rankingsState.statusMsg = { ok: false, text: `⚠️ ${migRes.error}` };
+      }
+      rerenderActiveRankingsSurface();
+      return;
+    }
 
     // In Returning Player login mode, automatically inherit their existing House from the board if present
     if (wasLoginMode && rankingsState.board && Array.isArray(rankingsState.board.entries)) {
@@ -3596,6 +3870,27 @@ if (typeof window !== 'undefined') {
     const res = await runStaffModerationAction('school_reset_pin', { entryId });
     rankingsState.statusMsg = res.ok
       ? { ok: true, text: '🔓 PIN unlocked — the pupil can now claim a new 4-digit PIN!' }
+      : { ok: false, text: `⚠️ ${res.error}` };
+    if (res.board) rankingsState.board = res.board;
+    rerenderActiveRankingsSurface();
+  };
+
+  window.wsrStaffRenameEntry = async function (entryId, oldCallsign) {
+    const { free } = getSelectableCallsigns('', '', { mode: 'new' });
+    const suggestion = free[0] || MASTER_HISTORICAL_CALLSIGNS[0] || '';
+    const entered = prompt(
+      `Swap retired handle "${oldCallsign}" to a new Historical Role, Artefact or Place (100% of points, House, Year & PIN stay intact).\n\nSuggested available title:`,
+      suggestion,
+    );
+    if (!entered) return;
+    const match = MASTER_HISTORICAL_CALLSIGNS.find((c) => c.toLowerCase() === entered.trim().toLowerCase());
+    if (!match) {
+      alert(`"${entered.trim()}" is not in the current Historical Roles, Artefacts & Places list.`);
+      return;
+    }
+    const res = await runStaffModerationAction('school_rename_entry', { entryId, newCallsign: match });
+    rankingsState.statusMsg = res.ok
+      ? { ok: true, text: `✅ Swapped "${oldCallsign}" → "${match}" with all points & PIN preserved.` }
       : { ok: false, text: `⚠️ ${res.error}` };
     if (res.board) rankingsState.board = res.board;
     rerenderActiveRankingsSurface();

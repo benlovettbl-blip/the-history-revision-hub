@@ -20,126 +20,208 @@ const DEFAULT_STAFF_DIGESTS = [
 ];
 
 const MASTER_CALLSIGN_POOL = [
-  "The RAMC Field Medic", "The Golden Stresemann", "The Shuttle Diplomat", "Andreas Vesalius",
-  "The Tudor Spymaster", "Alexander Fleming", "Sir Francis Drake", "The White Rose",
-  "The Thomas Splint", "William Harvey", "Joseph Lister", "The Armada Fireship",
-  "The Bar Lev Defender", "Florence Nightingale", "John Snow", "Robert Koch",
-  "Louis Pasteur", "Edward Jenner", "Mary Seacole", "James Simpson",
-  "Aneurin Bevan", "Francis Walsingham", "Sir Walter Raleigh", "Lord Burghley",
-  "Robert Dudley", "The Enigma Codebreaker", "The Berlin Airlift", "The Iron Curtain",
-  "The Marshall Planner", "The Prague Spring", "Rosa Parks",
-  "The Little Rock Nine", "The Freedom Rider", "Admiral Nelson", "The Duke of Wellington",
-  "William Marshal", "Eleanor of Aquitaine", "The Domesday Commissioner", "The Silk Road Envoy",
-  "The House of Wisdom", "The Bletchley Park Analyst", "The Western Front Sapper", "The Archival Detective",
-  "The Maritime Cartographer", "The Courtroom Chronicler", "The Abolitionist Envoy", "The Mughal Envoy",
-  "The Maroon Strategist", "The Boston Printer", "The Parliamentary Clerk", "The Treaty Negotiator",
-  "The Pamphlet Publisher", "The Hansard Reporter", "The Port Ledger Clerk", "The Blue Mountain Scout",
-  "The Petition Organiser", "The Admiralty Surveyor", "The Chancery Scribe", "Olaudah Equiano",
-  "Queen Nanny", "Toussaint Louverture", "Granville Sharp", "The Royal Castellan",
-  "The Witan Elder", "The Saxon Housecarl", "The Bayeux Chronicler", "The Domesday Scribe",
-  "The Shield-Wall Captain", "The Papal Envoy", "The Norman Archer", "The Fyrd Watchman",
-  "The Exchequer Clerk", "The Shire Reeve", "The Tower Mason", "The Abbey Illuminator",
-  "The Senlac Standard-Bearer", "The Stamford Scout", "The Feudal Baron", "The Manor Reeve",
-  "The Portchester Garrison", "The Pevensey Pilot", "The Westminster Monk", "The Reliquary Keeper",
-  "The Royal Marshal", "The Border Warden", "The Longboat Navigator", "Rosalind Franklin",
-  "Edwin Chadwick", "Howard Florey", "Ernst Chain", "The Broad Street Mapper",
-  "The Scutari Matron", "The Tilbury Standard-Bearer", "The Checkpoint Charlie Scout", "The Helsinki Accord Envoy",
-  "The Camp David Mediator", "The Sinai Peacekeeper", "The Pony Express Rider", "The Oregon Trail Scout",
-  "The Transcontinental Surveyor", "The Weimar Envoy", "The Suffragette Printer", "The Bow Street Runner",
-  "The Newgate Reformer", "The H Division Detective", "Edith Cavell", "Noel Chavasse",
-  "Walter Tull", "Harold Gillies", "Vera Brittain", "Wilfred Owen",
-  "Siegfried Sassoon", "Flora Sandes", "Elsie Inglis", "Mairi Chisholm",
-  "Khudadad Khan", "Mir Dast", "Hardit Singh Malik", "Henry Johnson",
-  "The Somme Stretcher-Bearer", "The Ypres Tunneller", "The Passchendaele Runner", "The Vimy Ridge Mapper",
-  "The Arras Quarry Sapper", "The Jutland Signaller", "The Atlantic Convoy Escort", "The Munitionette Inspector",
-  "The Land Army Ploughwoman", "The Sopwith Camel Pilot", "The Cambrai Tank Pioneer", "The Casualty Clearing Nurse",
-  "Alan Turing", "Joan Clarke", "Mavis Batey", "Bill Tutte",
-  "Tommy Flowers", "Odette Hallowes",
-  "Nancy Wake", "Irena Sendler", "Sir Nicholas Winton",
-  "Chiune Sugihara", "Raoul Wallenberg", "The Spitfire Ferry Pilot",
-  "The Blitz Air-Raid Warden", "The Mulberry Harbour Engineer", "The Dunkirk Little Ship", "The Dowding System Plotter",
-  "The Navajo Code Talker", "The Normandy Pathfinder", "The Billeting Officer", "Hippocrates of Cos",
-  "Claudius Galen", "Ibn Sina", "Al-Razi", "Ibn al-Nafis",
-  "Lady Grace Mildmay", "Thomas Sydenham", "Nicholas Culpeper", "Ambroise Pare",
-  "John Hunter", "Elizabeth Garrett Anderson", "Sophia Jex-Blake", "Ignaz Semmelweis",
-  "Paul Ehrlich", "Sahachiro Hata", "Gerhard Domagk", "Archibald McIndoe",
-  "Marie Curie", "Irene Joliot-Curie", "Francis Crick",
-  "Maurice Wilkins", "Dorothy Hodgkin", "Tu Youyou", "Charles Drew",
-  "Dame Cicely Saunders", "Willem Kolff", "Christiaan Barnard", "Patrick Steptoe",
-  "Jean Purdy", "The Monastery Herbalist", "The Guild Barber-Surgeon", "The Tudor Apothecary",
-  "The Royal Society Fellow", "The Public Health Inspector", "The FANY Ambulance Driver", "The Penicillin Lab Chemist",
-  "The NHS District Midwife", "The Clean Air Campaigner", "The Genome Researcher", "King Alfred the Great",
-  "Aethelflaed Lady of Mercia", "King Aethelstan", "The Venerable Bede", "Alcuin of York",
-  "Hild of Whitby", "Queen Emma of Normandy", "Earl Harold Godwinson", "Edgar the Aetheling",
-  "Hereward the Wake", "Archbishop Lanfranc", "Saint Anselm", "Orderic Vitalis",
-  "William of Malmesbury", "Empress Matilda", "Henry FitzEmpress", "Archbishop Thomas Becket",
-  "Stephen Langton", "Hubert Walter", "Simon de Montfort", "Roger Bacon",
-  "Robert Grosseteste", "Geoffrey Chaucer", "Julian of Norwich", "Margery Kempe",
-  "Christine de Pizan", "William Caxton", "Dick Whittington", "Owain Glyndwr",
-  "Robert the Bruce", "The Lindisfarne Illuminator", "The Sutton Hoo Master", "The Wessex Burh Captain",
-  "The Motte-and-Bailey Builder", "The Runnymede Witness", "The Model Parliament Burgess", "The Calais Wool Stapler",
-  "The Master Guild Weaver", "The Agincourt Longbowman", "The Cinque Ports Pilot", "The Cistercian Chronicler",
-  "The Guildhall Alderman", "The Exchequer Tally-Clerk", "The Canterbury Pilgrim", "Queen Elizabeth I",
-  "Catherine of Aragon", "Anne Boleyn", "Jane Seymour", "Catherine Parr", "Lady Margaret Beaufort",
-  "Thomas More", "William Tyndale", "Thomas Cranmer", "John Blanke",
-  "Jacques Francis", "Diego the Circumnavigator", "Catalina of Motril", "Bess of Hardwick",
-  "William Shakespeare", "Christopher Marlowe", "Ben Jonson", "Nicholas Hilliard",
-  "John Dee", "Martin Frobisher", "Richard Hakluyt",
-  "Ralph Lane", "Thomas Harriot", "Manteo of Croatoan", "John Hampden",
-  "John Pym", "Sir Thomas Fairfax", "Lucy Hutchinson", "Brilliana Harley",
-  "Aphra Behn", "John Lilburne", "Richard Overton", "Gerrard Winstanley",
-  "Samuel Pepys", "John Evelyn", "Sir Christopher Wren", "Robert Hooke",
-  "Robert Boyle", "Sir Isaac Newton", "Edmond Halley", "The Hampton Court Steward",
-  "The Globe Stage Manager", "The Cipher Secretary", "The Golden Hind Navigator", "The Roanoke Naturalist",
-  "The New Model Ironside", "The Putney Debater", "The Greenwich Astronomer", "Elizabeth Fry",
-  "John Howard", "Sir Robert Peel", "Henry Fielding", "John Fielding",
-  "George Loveless", "The Tolpuddle Martyr", "William Cuffay", "Feargus O Connor",
-  "Millicent Fawcett", "Emmeline Pankhurst", "Sylvia Pankhurst", "Emily Wilding Davison",
-  "Sophia Duleep Singh", "Annie Kenney", "Hannah Mitchell", "Constance Lytton",
-  "Lilian Lenton", "Ada Lovelace", "Mary Anning", "Mary Somerville",
-  "Isambard Kingdom Brunel", "George Stephenson", "Robert Stephenson", "Michael Faraday",
-  "James Watt", "Matthew Boulton", "Josiah Wedgwood", "Titus Salt",
-  "Robert Owen", "Lord Shaftesbury", "Joseph Bazalgette", "Octavia Hill",
-  "Josephine Butler", "Seebohm Rowntree", "Charles Booth", "William Beveridge",
-  "Ellen Wilkinson", "Barbara Castle", "Claudia Jones", "Sam King",
-  "Alford Gardner", "Learie Constantine", "Paul Stephenson", "Roy Hackett",
-  "Guy Bailey", "Jayaben Desai", "Olive Morris", "Darcus Howe",
-  "Altheia Jones-LeCointe", "The Jarrow Marcher", "The Bryant and May Striker", "The Clydeside Rent Striker",
-  "The Empire Windrush Pioneer", "The Huguenot Master Silk-Weaver", "The Flemish Clothier", "The Lascars Maritime Steward",
-  "Harriet Tubman", "Frederick Douglass", "Sojourner Truth", "Ida B. Wells",
-  "W.E.B. Du Bois", "Booker T. Washington", "A. Philip Randolph", "Thurgood Marshall",
-  "Constance Baker Motley", "Ella Baker", "Fannie Lou Hamer", "Diane Nash",
-  "John Lewis", "Ruby Bridges", "Elizabeth Eckford", "Minnijean Brown",
-  "Septima Clark", "Jo Ann Robinson", "Claudette Colvin", "Bayard Rustin",
-  "Coretta Scott King", "Dorothy Height", "Shirley Chisholm",
-  "Cesar Chavez", "Dolores Huerta", "Chief Joseph", "Red Cloud",
-  "Sitting Bull", "Crazy Horse", "Black Kettle", "Little Crow",
-  "Sacagawea", "Sarah Winnemucca", "Suzette La Flesche", "Susan La Flesche Picotte",
-  "Bass Reeves", "Mary Fields", "Nat Love", "Exoduster Pioneer",
-  "Homestead Sodbuster", "Ignatius Sancho", "Mary Prince", "Ottobah Cugoano",
-  "Phillis Wheatley", "William Wilberforce", "Thomas Clarkson", "Elizabeth Heyrick",
-  "Hannah More", "Josiah Henson", "Raja Ram Mohan Roy", "Dadabhai Naoroji",
-  "Cornelia Sorabji", "Sarojini Naidu", "B.R. Ambedkar", "Yaa Asantewaa",
-  "Mansa Musa", "Sundiata Keita", "Ibn Battuta", "Zheng He",
-  "Wangari Maathai", "Funmilayo Ransome-Kuti", "Eleanor Roosevelt", "Ralph Bunche",
-  "Dag Hammarskjold", "U Thant", "Vijaya Lakshmi Pandit", "Willy Brandt",
-  "Alexander Dubcek", "Vaclav Havel", "Lech Walesa", "Anna Walentynowicz",
-  "Andrei Sakharov", "Yelena Bonner", "Katherine Johnson", "Dorothy Vaughan",
-  "Mary Jackson", "Margaret Hamilton", "Yuri Gagarin", "Valentina Tereshkova",
-  "Alexei Leonov", "Neil Armstrong", "Buzz Aldrin", "Michael Collins",
-  "Sally Ride", "Helen Sharman", "Cyrus the Great", "Darius the Great",
-  "Queen Atossa", "Herodotus of Halicarnassus", "Thucydides of Athens", "Xenophon of Athens",
-  "Solon of Athens", "Cleisthenes of Athens", "Pericles of Athens", "Themistocles of Athens",
-  "Leonidas of Sparta", "Gorgo of Sparta", "Socrates of Athens", "Aphrodite", "Aristotle of Stagira",
-  "Archimedes of Syracuse", "Eratosthenes of Cyrene", "Hypatia of Alexandria", "Alexander of Macedon",
-  "Cleopatra Philopator", "Lucius Quinctius Cincinnatus", "Scipio Africanus", "Cornelia Africana",
-  "Marcus Tullius Cicero", "Boudicca of the Iceni", "Cartimandua of the Brigantes", "Septimius Severus",
-  "Ivory Bangle Lady", "Beachy Head Lady", "Hatshepsut of Thebes", "Imhotep of Memphis",
-  "Al-Khwarizmi", "Fatima al-Fihri", "Mariam al-Asturlabi", "Al-Jazari",
-  "Oba Ewuare of Benin", "Queen Idia of Benin", "Pakal the Great", "Lady Six Sky",
-  "The Vindolanda Scribe", "The Hadrians Wall Centurion", "The Athenian Trireme Trierarch", "The Persepolis Royal Envoy",
-  "The Rosetta Hieroglyphist", "The Apollo Flight Director", "The Geneva Summit Envoy", "The Ostpolitik Diplomat",
-  "The Gdansk Shipyard Delegate", "The Velvet Revolution Chronicler",
+  "The RAMC Field Medic",
+  "The Shuttle Diplomat",
+  "The Tudor Spymaster",
+  "The White Rose",
+  "The Thomas Splint",
+  "The Armada Fireship",
+  "The Enigma Codebreaker",
+  "The Berlin Airlift",
+  "The Iron Curtain",
+  "The Marshall Planner",
+  "The Prague Spring",
+  "The Freedom Rider",
+  "The Domesday Commissioner",
+  "The Silk Road Envoy",
+  "The House of Wisdom",
+  "The Bletchley Park Analyst",
+  "The Western Front Sapper",
+  "The Archival Detective",
+  "The Maritime Cartographer",
+  "The Courtroom Chronicler",
+  "The Abolitionist Envoy",
+  "The Mughal Envoy",
+  "The Maroon Strategist",
+  "The Boston Printer",
+  "The Parliamentary Clerk",
+  "The Treaty Negotiator",
+  "The Pamphlet Publisher",
+  "The Hansard Reporter",
+  "The Port Ledger Clerk",
+  "The Blue Mountain Scout",
+  "The Petition Organiser",
+  "The Admiralty Surveyor",
+  "The Chancery Scribe",
+  "The Royal Castellan",
+  "The Witan Elder",
+  "The Saxon Housecarl",
+  "The Bayeux Chronicler",
+  "The Domesday Scribe",
+  "The Shield-Wall Captain",
+  "The Papal Envoy",
+  "The Norman Archer",
+  "The Fyrd Watchman",
+  "The Exchequer Clerk",
+  "The Shire Reeve",
+  "The Tower Mason",
+  "The Abbey Illuminator",
+  "The Senlac Standard-Bearer",
+  "The Stamford Scout",
+  "The Feudal Baron",
+  "The Manor Reeve",
+  "The Portchester Garrison",
+  "The Pevensey Pilot",
+  "The Westminster Monk",
+  "The Reliquary Keeper",
+  "The Royal Marshal",
+  "The Border Warden",
+  "The Longboat Navigator",
+  "The Broad Street Mapper",
+  "The Scutari Matron",
+  "The Tilbury Standard-Bearer",
+  "The Checkpoint Charlie Scout",
+  "The Helsinki Accord Envoy",
+  "The Camp David Mediator",
+  "The Sinai Peacekeeper",
+  "The Pony Express Rider",
+  "The Oregon Trail Scout",
+  "The Transcontinental Surveyor",
+  "The Weimar Envoy",
+  "The Suffragette Printer",
+  "The Bow Street Runner",
+  "The H Division Detective",
+  "The Somme Stretcher-Bearer",
+  "The Ypres Tunneller",
+  "The Passchendaele Runner",
+  "The Vimy Ridge Mapper",
+  "The Arras Quarry Sapper",
+  "The Jutland Signaller",
+  "The Atlantic Convoy Escort",
+  "The Munitionette Inspector",
+  "The Land Army Ploughwoman",
+  "The Sopwith Camel Pilot",
+  "The Cambrai Tank Pioneer",
+  "The Casualty Clearing Nurse",
+  "The Spitfire Ferry Pilot",
+  "The Blitz Air-Raid Warden",
+  "The Mulberry Harbour Engineer",
+  "The Dunkirk Little Ship",
+  "The Dowding System Plotter",
+  "The Navajo Code Talker",
+  "The Normandy Pathfinder",
+  "The Billeting Officer",
+  "The Monastery Herbalist",
+  "The Guild Barber-Surgeon",
+  "The Tudor Apothecary",
+  "The Royal Society Fellow",
+  "The Public Health Inspector",
+  "The FANY Ambulance Driver",
+  "The Penicillin Lab Chemist",
+  "The NHS District Midwife",
+  "The Clean Air Campaigner",
+  "The Genome Researcher",
+  "The Lindisfarne Illuminator",
+  "The Wessex Burh Captain",
+  "The Motte-and-Bailey Builder",
+  "The Runnymede Witness",
+  "The Model Parliament Burgess",
+  "The Calais Wool Stapler",
+  "The Master Guild Weaver",
+  "The Agincourt Longbowman",
+  "The Cinque Ports Pilot",
+  "The Cistercian Chronicler",
+  "The Guildhall Alderman",
+  "The Exchequer Tally-Clerk",
+  "The Canterbury Pilgrim",
+  "The Hampton Court Steward",
+  "The Globe Stage Manager",
+  "The Cipher Secretary",
+  "The Golden Hind Navigator",
+  "The Roanoke Naturalist",
+  "The New Model Ironside",
+  "The Putney Debater",
+  "The Greenwich Astronomer",
+  "The Tolpuddle Martyr",
+  "The Jarrow Marcher",
+  "The Bryant and May Striker",
+  "The Clydeside Rent Striker",
+  "The Empire Windrush Pioneer",
+  "The Huguenot Master Silk-Weaver",
+  "The Flemish Clothier",
+  "The Lascars Maritime Steward",
+  "Exoduster Pioneer",
+  "Homestead Sodbuster",
+  "The Vindolanda Scribe",
+  "The Hadrians Wall Centurion",
+  "The Athenian Trireme Trierarch",
+  "The Persepolis Royal Envoy",
+  "The Rosetta Hieroglyphist",
+  "The Apollo Flight Director",
+  "The Geneva Summit Envoy",
+  "The Ostpolitik Diplomat",
+  "The Gdansk Shipyard Delegate",
+  "The Velvet Revolution Chronicler",
+  "The Four Humours Apothecary",
+  "The St Bartholomew's Almoner",
+  "The Padua Anatomy Theatre",
+  "The Micrographia Engraver",
+  "The Great Plague Bill-Clerk",
+  "The Vaccination Lancet",
+  "The Chloroform Inhaler",
+  "The Carbolic Antiseptic Spray",
+  "The Nightingale Pavilion Ward",
+  "The London Main Drainage Engineer",
+  "The Swan-Neck Flask",
+  "The Roentgen X-Ray Tube",
+  "The Oxford Fermentation Vessel",
+  "The Regimental Aid Post",
+  "The Etaples Ambulance Train",
+  "The Privy Council Seal",
+  "The Whitehall Palace Steward",
+  "The Act of Uniformity Scribe",
+  "The King's College Chorister",
+  "The Lochleven Ferryman",
+  "The Antwerp Bourse Factor",
+  "The Nonsuch Palace Herald",
+  "The Plymouth Beacon Watcher",
+  "The Gravelines Helmsman",
+  "The Hardwick Hall Master Mason",
+  "The Southwark Playhouse Carpenter",
+  "The Tudor Grammar Schoolmaster",
+  "The Parish Poor-Law Overseer",
+  "The Saxton County Surveyor",
+  "The Mercator Atlas Navigator",
+  "The Damascus Gate Archivist",
+  "The UNSCOP Commission Scribe",
+  "The Suez Canal Pilot",
+  "The Port Said Maritime Envoy",
+  "The Galilee Valley Surveyor",
+  "The Gulf of Aqaba Navigator",
+  "The Resolution 242 Drafter",
+  "The Allenby Bridge Observer",
+  "The Camp David Accord",
+  "The South Lawn Treaty Scribe",
+  "The Raouche Coast Chronicler",
+  "The Geneva Assembly Envoy",
+  "The Oslo Back-Channel Diplomat",
+  "The Oslo Peace Accord",
+  "The Judean Hills Cartographer",
+  "The Weimar Constitution Scribe",
+  "The Compiegne Armistice Envoy",
+  "The Berlin General Strike Printer",
+  "The Rentenmark Currency Clerk",
+  "The Dawes Plan Negotiator",
+  "The League of Nations Delegate",
+  "The Kellogg-Briand Peace Envoy",
+  "The Weimar Parliamentary Deputy",
+  "The Bauhaus Dessau Architect",
+  "The Weimar Expressionist Filmmaker",
+  "The Potsdamer Platz Chronicler",
+  "The Berlin Modernist Planner",
+  "The Weimar Polling Clerk",
+  "The Confessing Church Pastor",
+  "The Edelweiss Trail Walker"
 ];
 
 const ALLOWED_JOIN_CALLSIGNS = new Set(MASTER_CALLSIGN_POOL);
@@ -147,18 +229,11 @@ const ALLOWED_JOIN_CALLSIGNS = new Set(MASTER_CALLSIGN_POOL);
 // Founding Chess Club Roster Callsigns (protected against non-club squatting until Teacher opens 10-Min Claim Window)
 const RESERVED_FOUNDING_CHESS_LOWER = new Set([
   'the ramc field medic',
-  'the golden stresemann',
   'the shuttle diplomat',
   'the tudor spymaster',
-  'andreas vesalius',
-  'sir francis drake',
   'the thomas splint',
-  'william harvey',
-  'alexander fleming',
-  'joseph lister',
   'the white rose',
   'the armada fireship',
-  'the bar lev defender',
 ]);
 
 const ALLOWED_HOUSES = new Set(['victory', 'warrior', 'dreadnought', 'invincible']);
@@ -1078,7 +1153,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     return {
       academicYear: targetAcademicYear,
       weekKey: currentWeekKey,
-      rebalanceVersion: 4,
+      rebalanceVersion: 5,
       entries: promotedEntries,
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       studyDailyLedger: {},
@@ -1128,7 +1203,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     let board = await readStoreOrMemory(kv, schoolBoardKey, {
       academicYear: currentAcadYear,
       weekKey: currentWeekKey,
-      rebalanceVersion: 4,
+      rebalanceVersion: 5,
       entries: [],
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       alumniHall: [],
@@ -1345,6 +1420,41 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         ...board,
         rebalanceVersion: 4,
         entries: v4Entries,
+        updatedAt: Date.now(),
+      };
+      dirty = true;
+    }
+
+    if ((Number(board.rebalanceVersion) || 0) < 5) {
+      const isPurgedHandle = (val) => String(val || '').trim().toLowerCase() === 'sophie scholl';
+      const v5Entries = (Array.isArray(board.entries) ? board.entries : []).filter(
+        (e) => e && !isPurgedHandle(e.callsign),
+      );
+      const v5Alumni = (Array.isArray(board.alumniHall) ? board.alumniHall : []).filter(
+        (a) => a && !isPurgedHandle(a.callsign),
+      );
+
+      try {
+        const liveChess = await readStoreOrMemory(kv, blobKey, null);
+        if (liveChess && Array.isArray(liveChess.players)) {
+          const filteredPlayers = liveChess.players.filter(
+            (p) => p && !isPurgedHandle(p.name) && !isPurgedHandle(p.callsign),
+          );
+          if (filteredPlayers.length !== liveChess.players.length) {
+            await writeStoreAndMemory(kv, blobKey, {
+              ...liveChess,
+              players: filteredPlayers,
+              updatedAt: Date.now(),
+            });
+          }
+        }
+      } catch (_) {}
+
+      board = {
+        ...board,
+        rebalanceVersion: 5,
+        entries: v5Entries,
+        alumniHall: v5Alumni,
         updatedAt: Date.now(),
       };
       dirty = true;
@@ -4246,6 +4356,162 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       );
     }
 
+    // Public PIN-Verified Callsign Migration (retains 100% of points, House, Year & PIN when swapping a retired handle)
+    if (effectiveAction === 'passport_migrate') {
+      const oldCallsign = String(parsedPayload.oldCallsign || '').trim();
+      const rawNew = String(parsedPayload.newCallsign || '').trim();
+      const newCallsign = ALLOWED_JOIN_CALLSIGNS.has(rawNew) ? rawNew : '';
+      const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
+
+      if (!oldCallsign || ALLOWED_JOIN_CALLSIGNS.has(oldCallsign)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Your previous handle does not require migration.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!newCallsign) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose a new Historical Role, Artefact, or Place from the list.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (!/^\d{4}$/.test(rawPin)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Enter your 4-digit Claim PIN to confirm the title swap.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const pinLockKey = scopedKey(`pin_lockout_${oldCallsign.toLowerCase()}`, roomParam);
+      const pinLockRec = await readStoreOrMemory(kv, pinLockKey, { fails: 0, lockedUntil: 0 });
+      if (Number(pinLockRec?.lockedUntil || 0) > Date.now()) {
+        const minsLeft = Math.max(1, Math.ceil((Number(pinLockRec.lockedUntil) - Date.now()) / 60000));
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            pinLocked: true,
+            error: `Too many wrong PIN attempts for "${oldCallsign}". Please wait ${minsLeft} minute${minsLeft === 1 ? '' : 's'} — or ask your teacher to unlock it in Staff Mode.`,
+          }),
+          { status: 429, headers: secHeaders },
+        );
+      }
+
+      const board = await readAndNormalizeSchoolBoard();
+      const entries = Array.isArray(board.entries) ? [...board.entries] : [];
+      const oldLower = oldCallsign.toLowerCase();
+      const newLower = newCallsign.toLowerCase();
+
+      const idx = entries.findIndex((e) => e && e.callsign && e.callsign.toLowerCase() === oldLower);
+      if (idx < 0) {
+        return new Response(
+          JSON.stringify({ ok: false, notFound: true, error: `Could not find "${oldCallsign}" on the Rankings board.` }),
+          { status: 404, headers: secHeaders },
+        );
+      }
+
+      const conflict = entries.find((e, i) => i !== idx && e && e.callsign && e.callsign.toLowerCase() === newLower && e.pinHash);
+      if (conflict) {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            alreadyTaken: true,
+            error: `"${newCallsign}" has already been claimed by another scholar! Please pick another Historical Title.`,
+          }),
+          { status: 409, headers: secHeaders },
+        );
+      }
+
+      if (await isReservedChessClubHandle(newCallsign)) {
+        const windowUntil = Number(board.chessClaimWindowUntil || 0);
+        if (Date.now() > windowUntil) {
+          return new Response(
+            JSON.stringify({
+              ok: false,
+              reservedChess: true,
+              error: `🛡️ "${newCallsign}" is a Reserved Chess Club Handle! Ask your teacher to open the 10-Minute Chess Claim Window or pick another Historical Title.`,
+            }),
+            { status: 409, headers: secHeaders },
+          );
+        }
+      }
+
+      const target = entries[idx];
+      const pinHash = await computeDigest(`school_pin_v1:${rawPin}`);
+      if (target.pinHash && target.pinHash !== pinHash) {
+        const nextFails = (Number(pinLockRec?.fails) || 0) + 1;
+        const lockedUntil = nextFails >= 5 ? Date.now() + 5 * 60 * 1000 : 0;
+        await writeStoreAndMemory(kv, pinLockKey, { fails: nextFails, lockedUntil }, 600);
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            wrongPin: true,
+            error: `Wrong 4-digit PIN for "${oldCallsign}". Double-check your PIN, or ask your teacher to unlock it in Staff Mode.`,
+          }),
+          { status: 409, headers: secHeaders },
+        );
+      }
+      if ((Number(pinLockRec?.fails) || 0) > 0 || Number(pinLockRec?.lockedUntil || 0) > 0) {
+        await writeStoreAndMemory(kv, pinLockKey, { fails: 0, lockedUntil: 0 }, 60);
+      }
+
+      const resolvedYear = ALLOWED_SIEGE_YEARS.has(target.yearGroup) ? target.yearGroup : 'Y10';
+      const resolvedHouse = ALLOWED_HOUSES.has(target.house) ? target.house : 'victory';
+      entries[idx] = {
+        ...target,
+        callsign: newCallsign,
+        slotKey: computePassportSlotKey(newCallsign, resolvedYear),
+        pinHash: target.pinHash || pinHash,
+        updatedAt: Date.now(),
+      };
+      const nextBoard = { ...board, entries, updatedAt: Date.now() };
+      await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+
+      // Sync Chess Club player name in live_session if matched
+      try {
+        const liveChess = await readStoreOrMemory(kv, blobKey, null);
+        if (liveChess && Array.isArray(liveChess.players)) {
+          let chessDirty = false;
+          const nextPlayers = liveChess.players.map((p) => {
+            if (!p) return p;
+            const pName = String(p.name || p.callsign || '').trim().toLowerCase();
+            if (pName === oldLower) {
+              chessDirty = true;
+              return { ...p, name: newCallsign, ...(p.callsign ? { callsign: newCallsign } : {}) };
+            }
+            return p;
+          });
+          if (chessDirty) {
+            await writeStoreAndMemory(kv, blobKey, { ...liveChess, players: nextPlayers, updatedAt: Date.now() });
+          }
+        }
+      } catch (_) {}
+
+      const reservedChessCallsigns = await getReservedChessCallsignsList();
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          migratedFrom: oldCallsign,
+          migratedTo: newCallsign,
+          passport: {
+            callsign: newCallsign,
+            yearGroup: resolvedYear,
+            house: resolvedHouse,
+            stealth: Boolean(target.stealth),
+          },
+          academicYear: nextBoard.academicYear,
+          weekKey: nextBoard.weekKey,
+          chessClaimWindowUntil: Number(nextBoard.chessClaimWindowUntil || 0),
+          reservedChessCallsigns,
+          podiumAudio: sanitizePodiumAudioForPublic(nextBoard.podiumAudio),
+          entries: sanitizeSchoolEntriesForPublic(entries),
+          houseTotals: nextBoard.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+          alumniHall: Array.isArray(nextBoard.alumniHall) ? nextBoard.alumniHall : [],
+          updatedAt: nextBoard.updatedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
     // Public Anti-Spam Daily Login Check-In & Active Browsing XP Submission
     // (+5 pts daily login check-in + +15 pts per unique lesson/view explored, max 8 unique pages/day)
     if (effectiveAction === 'study_submit') {
@@ -5229,6 +5495,76 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           ok: true,
           academicYear: nextBoard.academicYear,
           entries: sanitizeSchoolEntriesForPublic(nextEntries),
+          houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    if (effectiveAction === 'school_rename_entry') {
+      const entryId = String(parsedPayload.entryId || '');
+      const rawNew = String(parsedPayload.newCallsign || '').trim();
+      const newCallsign = ALLOWED_JOIN_CALLSIGNS.has(rawNew) ? rawNew : '';
+      if (!entryId || !newCallsign) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Choose a valid new Historical Role, Artefact, or Place.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      const board = await readAndNormalizeSchoolBoard();
+      const entries = Array.isArray(board.entries) ? [...board.entries] : [];
+      const idx = entries.findIndex((e) => e && e.id === entryId);
+      if (idx < 0) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Could not find that scholar entry.' }),
+          { status: 404, headers: secHeaders },
+        );
+      }
+      const newLower = newCallsign.toLowerCase();
+      const conflict = entries.find((e, i) => i !== idx && e && e.callsign && e.callsign.toLowerCase() === newLower && e.pinHash);
+      if (conflict) {
+        return new Response(
+          JSON.stringify({ ok: false, error: `"${newCallsign}" is already claimed by another scholar.` }),
+          { status: 409, headers: secHeaders },
+        );
+      }
+      const prev = entries[idx];
+      const oldLower = String(prev.callsign || '').trim().toLowerCase();
+      entries[idx] = {
+        ...prev,
+        callsign: newCallsign,
+        slotKey: computePassportSlotKey(newCallsign, prev.yearGroup || 'Y10'),
+        updatedAt: Date.now(),
+      };
+      const nextBoard = { ...board, entries, updatedAt: Date.now() };
+      await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+
+      if (oldLower) {
+        try {
+          const liveChess = await readStoreOrMemory(kv, blobKey, null);
+          if (liveChess && Array.isArray(liveChess.players)) {
+            let chessDirty = false;
+            const nextPlayers = liveChess.players.map((p) => {
+              if (!p) return p;
+              const pName = String(p.name || p.callsign || '').trim().toLowerCase();
+              if (pName === oldLower) {
+                chessDirty = true;
+                return { ...p, name: newCallsign, ...(p.callsign ? { callsign: newCallsign } : {}) };
+              }
+              return p;
+            });
+            if (chessDirty) {
+              await writeStoreAndMemory(kv, blobKey, { ...liveChess, players: nextPlayers, updatedAt: Date.now() });
+            }
+          }
+        } catch (_) {}
+      }
+
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: nextBoard.academicYear,
+          entries: sanitizeSchoolEntriesForPublic(entries),
           houseTotals: nextBoard.houseTotals,
         }),
         { status: 200, headers: secHeaders },

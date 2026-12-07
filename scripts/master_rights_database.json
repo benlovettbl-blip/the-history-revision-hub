@@ -87438,5 +87438,77 @@
     "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "asset_path": "/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg",
     "unit_id": "russia_soviet_union"
+  },
+  "/images/callsigns/the-sopwith-camel-pilot.jpg": {
+    "asset_path": "/images/callsigns/the-sopwith-camel-pilot.jpg",
+    "artifact_title": "RAF Sopwith F.1 Camel biplane on airfield, c. 1918.",
+    "date": "between 1914 and 1916date QS:P,+1914-00-00T00:00:00Z/8,P1319,+1914-00-00T00:00:00Z/9,P1326,+1916-00-00T00:00:00Z/9",
+    "creator": "unknown RAF photographer",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:RAF Sopwith Camel.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "source_url": "https://commons.wikimedia.org/wiki/File:RAF_Sopwith_Camel.jpg",
+    "unit_id": "callsign_archive"
+  },
+  "/images/callsigns/the-pony-express-rider.jpg": {
+    "asset_path": "/images/callsigns/the-pony-express-rider.jpg",
+    "artifact_title": "Pony Express rider carrying frontier mail across the American West, c. 1860.",
+    "date": "Archival",
+    "creator": "Wikimedia Commons / Official Archive",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:Pony express crop.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pony_express_crop.jpg",
+    "unit_id": "callsign_archive"
+  },
+  "/images/callsigns/the-hansard-reporter.jpg": {
+    "asset_path": "/images/callsigns/the-hansard-reporter.jpg",
+    "artifact_title": "Interior of the House of Commons Chamber during the 1897 parliamentary session.",
+    "date": "1897date QS:P571,+1897-00-00T00:00:00Z/9",
+    "creator": "William James Topley",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:Interior of the House of Commons, Session 1897 Photo C (HS85-10-9268).jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_House_of_Commons,_Session_1897_Photo_C_(HS85-10-9268).jpg",
+    "unit_id": "callsign_archive"
+  },
+  "/images/callsigns/the-clydeside-rent-striker.jpg": {
+    "asset_path": "/images/callsigns/the-clydeside-rent-striker.jpg",
+    "artifact_title": "Historic red-sandstone Glasgow tenements on Clydeside.",
+    "date": "2011-04-23 14:28:47",
+    "creator": "gillfoto",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:Glasgow Tenement 541.jpg",
+    "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Glasgow_Tenement_541.jpg",
+    "unit_id": "callsign_archive"
+  },
+  "/images/callsigns/the-shuttle-diplomat.jpg": {
+    "asset_path": "/images/callsigns/the-shuttle-diplomat.jpg",
+    "artifact_title": "US-Egyptian diplomatic talks in August 1975 during Middle East shuttle diplomacy.",
+    "date": "1975-08-25",
+    "creator": "United States Information Agency",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:Henry Kissinger with Anwar Sadat cph.3b13868.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Kissinger_with_Anwar_Sadat_cph.3b13868.jpg",
+    "unit_id": "callsign_archive"
+  },
+  "/images/callsigns/the-ostpolitik-diplomat.jpg": {
+    "asset_path": "/images/callsigns/the-ostpolitik-diplomat.jpg",
+    "artifact_title": "1970 Erfurt summit between West and East German delegations during Ostpolitik.",
+    "date": "19 March 1970date QS:P571,+1970-03-19T00:00:00Z/11",
+    "creator": "Unknown authorUnknown author",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:Bundesarchiv B 145 Bild-F031406-0017, Erfurt, Treffen Willy Brandt mit Willi Stoph.jpg",
+    "rights_status": "CC BY-SA 3.0 de (Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F031406-0017,_Erfurt,_Treffen_Willy_Brandt_mit_Willi_Stoph.jpg",
+    "unit_id": "callsign_archive"
   }
 }
