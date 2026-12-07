@@ -187,8 +187,456 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
   padding: 6px 16px 104px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 11px;
   box-sizing: border-box;
+}
+
+/* --------------------------------------------------------------------------
+   1B. CELEBRATORY HERO BANNER, COLLAPSIBLE STAFF DRAWER & QUEST BAR
+   -------------------------------------------------------------------------- */
+.wsr-hero {
+  position: relative;
+  border-radius: 20px;
+  padding: 15px 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  color: #f8fafc;
+  background:
+    radial-gradient(circle at 86% 14%, rgba(251, 191, 36, 0.22) 0%, rgba(251, 191, 36, 0) 46%),
+    radial-gradient(circle at 12% 92%, rgba(56, 189, 248, 0.16) 0%, rgba(56, 189, 248, 0) 44%),
+    linear-gradient(135deg, #0b1b36 0%, #132a52 54%, #1a3766 100%);
+  border: 1.5px solid rgba(251, 191, 36, 0.36);
+  box-shadow: 0 14px 32px rgba(11, 27, 54, 0.22);
+  overflow: hidden;
+}
+
+[data-theme='space'] .wsr-hero {
+  background:
+    radial-gradient(circle at 86% 14%, rgba(251, 191, 36, 0.24) 0%, rgba(251, 191, 36, 0) 48%),
+    linear-gradient(135deg, #091326 0%, #0f1d38 56%, #172a4f 100%);
+  border-color: rgba(251, 191, 36, 0.45);
+  box-shadow: 0 16px 36px rgba(2, 6, 23, 0.56);
+}
+
+[data-theme='desert'] .wsr-hero {
+  background:
+    radial-gradient(circle at 86% 14%, rgba(251, 191, 36, 0.22) 0%, rgba(251, 191, 36, 0) 48%),
+    linear-gradient(135deg, #242f1e 0%, #2f3c26 56%, #3a472b 100%);
+  border-color: rgba(212, 163, 115, 0.55);
+}
+
+[data-theme='coral'] .wsr-hero {
+  background:
+    radial-gradient(circle at 86% 14%, rgba(251, 191, 36, 0.22) 0%, rgba(251, 191, 36, 0) 48%),
+    linear-gradient(135deg, #4a0b20 0%, #5f0f29 56%, #731433 100%);
+  border-color: rgba(253, 164, 175, 0.45);
+}
+
+body.sen-mode .wsr-hero,
+html[data-theme='space'] body.sen-mode .wsr-hero {
+  background: #162640;
+  border-color: #d4a34a;
+  box-shadow: var(--wsr-shadow-sm);
+}
+
+.wsr-hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.wsr-hero-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.wsr-hero-crest {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  color: #1e1b0e;
+  background: linear-gradient(135deg, #fde68a 0%, #f59e0b 65%, #d97706 100%);
+  border: 1.5px solid rgba(254, 243, 199, 0.85);
+  box-shadow: 0 6px 16px rgba(245, 158, 11, 0.35);
+}
+
+.wsr-hero-heading-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.wsr-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.wsr-hero h1 {
+  margin: 0;
+  font-family: 'Outfit', 'Playfair Display', sans-serif;
+  font-size: clamp(1.22rem, 2.5vw, 1.65rem);
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.wsr-hero-amp {
+  color: #fbbf24;
+}
+
+.wsr-hero .wsr-race-pill {
+  background: rgba(251, 191, 36, 0.18);
+  border-color: rgba(251, 191, 36, 0.5);
+  color: #fde68a;
+  font-size: 0.68rem;
+  padding: 2px 8px;
+}
+
+.wsr-hero .wsr-topbar-yr {
+  color: #cbd5e1;
+  font-size: 0.72rem;
+}
+
+.wsr-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.wsr-hero-staff-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 181, 253, 0.45);
+  background: rgba(109, 40, 217, 0.28);
+  color: #ede9fe;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.wsr-hero-staff-btn:hover,
+.wsr-hero-staff-btn.is-open {
+  background: rgba(109, 40, 217, 0.48);
+  border-color: #c4b5fd;
+  color: #ffffff;
+}
+
+.wsr-hero-uptake-chip {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.22);
+  border: 1px solid rgba(52, 211, 153, 0.5);
+  color: #a7f3d0;
+  font-size: 0.68rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.wsr-hero-staff-alert {
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 800;
+}
+
+.wsr-hero-staff-alert.is-warn {
+  background: rgba(245, 158, 11, 0.25);
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  color: #fde68a;
+}
+
+.wsr-hero-staff-alert.is-live {
+  background: rgba(16, 185, 129, 0.25);
+  border: 1px solid rgba(52, 211, 153, 0.55);
+  color: #a7f3d0;
+}
+
+.wsr-hero-chevron {
+  font-size: 0.65rem;
+  transition: transform 0.15s ease;
+}
+
+.wsr-hero-staff-btn.is-open .wsr-hero-chevron {
+  transform: rotate(180deg);
+}
+
+.wsr-hero .wsr-hero-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-color: rgba(148, 163, 184, 0.36);
+  background: rgba(15, 23, 42, 0.45);
+  color: #e2e8f0;
+}
+
+.wsr-hero .wsr-hero-icon-btn:hover {
+  background: rgba(30, 41, 59, 0.85);
+  border-color: #fbbf24;
+  color: #fde68a;
+}
+
+.wsr-hero-staff-drawer {
+  border-radius: 13px;
+  padding: 10px 12px;
+  background: rgba(15, 23, 42, 0.62);
+  border: 1px solid rgba(196, 181, 253, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.wsr-hero-staff-drawer.is-pupil-preview {
+  border-color: rgba(251, 191, 36, 0.55);
+  background: rgba(120, 53, 15, 0.42);
+}
+
+.wsr-hero-staff-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.77rem;
+  color: #e2e8f0;
+}
+
+.wsr-hero-staff-drawer .wsr-staff-title {
+  color: #ddd6fe;
+}
+
+.wsr-hero-staff-drawer.is-pupil-preview .wsr-staff-title {
+  color: #fde68a;
+}
+
+.wsr-hero-staff-drawer .wsr-staff-hint {
+  color: #cbd5e1;
+  margin-left: 2px;
+}
+
+.wsr-hero-staff-drawer .wsr-staff-uptake-pill {
+  margin-left: 2px;
+  background: rgba(16, 185, 129, 0.2);
+  border-color: rgba(52, 211, 153, 0.45);
+  color: #a7f3d0;
+}
+
+/* Whole-School Revision Quest Bar inside Hero */
+.wsr-hero-quest {
+  border-radius: 13px;
+  padding: 10px 12px 11px;
+  background: rgba(8, 17, 34, 0.46);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.wsr-quest-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.wsr-quest-heading {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.wsr-quest-heading > i {
+  color: #fbbf24;
+}
+
+.wsr-hero-quest .wsr-milestone-unlocked {
+  background: rgba(16, 185, 129, 0.22);
+  border-color: rgba(52, 211, 153, 0.5);
+  color: #a7f3d0;
+}
+
+.wsr-quest-counter {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.76rem;
+  color: #cbd5e1;
+  font-variant-numeric: tabular-nums;
+}
+
+.wsr-quest-counter strong {
+  font-size: 0.94rem;
+  font-weight: 900;
+  color: #fde68a;
+}
+
+.wsr-quest-remaining {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.2);
+  border: 1px solid rgba(251, 191, 36, 0.5);
+  color: #fde68a;
+  font-size: 0.69rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.wsr-quest-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wsr-quest-track {
+  position: relative;
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.13);
+  overflow: hidden;
+}
+
+.wsr-quest-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8 0%, #34d399 52%, #fbbf24 100%);
+  box-shadow: 0 0 12px rgba(251, 191, 36, 0.45);
+  transition: width 0.5s ease;
+}
+
+.wsr-quest-tick {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(11, 27, 54, 0.65);
+  transform: translateX(-50%);
+}
+
+.wsr-quest-milestones {
+  position: relative;
+  height: 15px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: #94a3b8;
+  font-variant-numeric: tabular-nums;
+}
+
+.wsr-quest-mark {
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+}
+
+.wsr-quest-mark.is-reached {
+  color: #6ee7b7;
+}
+
+.wsr-quest-mark.is-target {
+  color: #fde68a;
+  font-weight: 800;
+}
+
+/* Celebratory Impact Stat Strip */
+.wsr-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.wsr-hero-stat {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 11px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  min-width: 0;
+}
+
+.wsr-hero-stat-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+}
+
+.wsr-hero-stat-icon.is-gold {
+  background: rgba(251, 191, 36, 0.18);
+  color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.4);
+}
+
+.wsr-hero-stat-icon.is-sky {
+  background: rgba(56, 189, 248, 0.18);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.wsr-hero-stat-icon.is-emerald {
+  background: rgba(52, 211, 153, 0.18);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.4);
+}
+
+.wsr-hero-stat-icon.is-purple {
+  background: rgba(192, 132, 252, 0.2);
+  color: #d8b4fe;
+  border: 1px solid rgba(192, 132, 252, 0.4);
+}
+
+.wsr-hero-stat-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.18;
+}
+
+.wsr-hero-stat-body strong {
+  font-size: 1rem;
+  font-weight: 900;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.wsr-hero-stat-body span {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .wsr-topbar {
@@ -468,6 +916,47 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
    -------------------------------------------------------------------------- */
 .wsr-houses-bar {
   width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.wsr-houses-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 2px;
+  flex-wrap: wrap;
+}
+
+.wsr-houses-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--wsr-muted);
+}
+
+.wsr-houses-title > i {
+  color: var(--wsr-gold);
+}
+
+.wsr-houses-lead-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--wsr-gold-soft);
+  border: 1px solid var(--wsr-gold-border);
+  color: var(--wsr-gold-ink);
+  font-size: 0.7rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
 }
 
 .wsr-houses-grid {
@@ -493,6 +982,11 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
   color: var(--wsr-ink);
   box-shadow: var(--wsr-shadow-sm);
   transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+.wsr-house-tile.is-leading {
+  border-width: 2px;
+  box-shadow: 0 6px 16px rgba(217, 119, 6, 0.15);
 }
 
 .wsr-house-tile[data-house='victory'] {
@@ -599,15 +1093,21 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
 
 .wsr-house-pts {
   margin-top: 2px;
-  font-size: 1.02rem;
+  font-size: 1.05rem;
   font-weight: 900;
   color: var(--wsr-ink);
   line-height: 1.1;
   font-variant-numeric: tabular-nums;
 }
 
+.wsr-house-pts-unit {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--wsr-muted);
+}
+
 .wsr-house-track {
-  height: 4px;
+  height: 6px;
   border-radius: 999px;
   background: var(--wsr-track-bg);
   overflow: hidden;
@@ -709,6 +1209,10 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
   background: var(--wsr-surface-subtle);
   border-bottom: 1px solid var(--wsr-border);
   flex-wrap: nowrap;
+}
+
+#wsr-podium-slot:not(:empty) ~ .wsr-filter-bar {
+  border-top: 1px solid var(--wsr-border);
 }
 
 .wsr-seg-group {
@@ -839,15 +1343,116 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
    5. TRUE 3-COLUMN STEPPED PODIUM WITH LARGE CIRCULAR PORTRAITS
    -------------------------------------------------------------------------- */
 .wsr-podium-wrap {
-  padding: 16px 14px 12px;
+  position: relative;
+  overflow: hidden;
+  padding: 14px 14px 12px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  background: linear-gradient(180deg, var(--wsr-surface-subtle) 0%, var(--wsr-surface) 100%);
+  gap: 11px;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(251, 191, 36, 0.16) 0%, rgba(251, 191, 36, 0) 56%),
+    linear-gradient(180deg, var(--wsr-surface-subtle) 0%, var(--wsr-surface) 100%);
   border-bottom: 1px solid var(--wsr-border);
 }
 
+[data-theme='space'] .wsr-podium-wrap {
+  background:
+    radial-gradient(circle at 50% 18%, rgba(251, 191, 36, 0.22) 0%, rgba(251, 191, 36, 0) 58%),
+    linear-gradient(180deg, var(--wsr-surface-subtle) 0%, var(--wsr-surface) 100%);
+}
+
+body.sen-mode .wsr-podium-wrap {
+  background: linear-gradient(180deg, var(--wsr-surface-subtle) 0%, var(--wsr-surface) 100%);
+}
+
+.wsr-podium-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.wsr-podium-stage-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--wsr-gold-ink);
+}
+
+.wsr-podium-stage-label > i {
+  color: var(--wsr-gold);
+}
+
+.wsr-celebrate-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--wsr-gold-border);
+  background: var(--wsr-gold-soft);
+  color: var(--wsr-gold-ink);
+  font-size: 0.7rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.14s ease;
+}
+
+.wsr-celebrate-btn:hover {
+  filter: brightness(0.96);
+  transform: translateY(-1px);
+}
+
+body.sen-mode .wsr-celebrate-btn {
+  display: none;
+}
+
+.wsr-confetti-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 3;
+}
+
+.wsr-confetti-piece {
+  position: absolute;
+  top: 6%;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wsr-confetti-piece {
+    animation: wsrConfettiPop 1.25s cubic-bezier(0.18, 0.85, 0.32, 1) forwards;
+  }
+}
+
+@keyframes wsrConfettiPop {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) rotate(0deg) scale(0.7);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--cx, 20px), var(--cy, 90px), 0) rotate(var(--cr, 220deg)) scale(1);
+  }
+}
+
 .wsr-podium-stage {
+  position: relative;
+  z-index: 2;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr) minmax(0, 1fr);
   gap: 10px;
@@ -864,7 +1469,8 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
 .wsr-podium-col {
   position: relative;
   border-radius: 16px;
-  padding: 14px 10px 12px;
+  padding: 14px 10px 0;
+  overflow: hidden;
   border: 1.5px solid var(--wsr-border-strong);
   background: var(--wsr-surface);
   display: flex;
@@ -888,11 +1494,10 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
 
 .wsr-podium-col.place-1 {
   order: 2;
-  padding-top: 18px;
-  padding-bottom: 16px;
+  padding-top: 16px;
   border-color: var(--wsr-gold-border);
   background: linear-gradient(180deg, var(--wsr-gold-soft) 0%, var(--wsr-surface) 78%);
-  box-shadow: var(--wsr-shadow-md);
+  box-shadow: 0 10px 26px rgba(217, 119, 6, 0.18);
 }
 
 .wsr-podium-col.place-2 {
@@ -905,6 +1510,38 @@ html[data-theme='space'] body.sen-mode dialog.wsr-passport-dialog {
   order: 3;
   border-color: var(--wsr-bronze-border);
   background: linear-gradient(180deg, var(--wsr-bronze-soft) 0%, var(--wsr-surface) 78%);
+}
+
+.wsr-podium-pedestal {
+  width: calc(100% + 20px);
+  margin: 4px -10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.66rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+}
+
+.wsr-podium-pedestal.place-1 {
+  height: 26px;
+  background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+  color: #fffbeb;
+  border-top: 1px solid #fde68a;
+}
+
+.wsr-podium-pedestal.place-2 {
+  height: 18px;
+  background: linear-gradient(180deg, #94a3b8 0%, #64748b 100%);
+  color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.wsr-podium-pedestal.place-3 {
+  height: 13px;
+  background: linear-gradient(180deg, #ea580c 0%, #9a3412 100%);
+  color: #ffedd5;
+  border-top: 1px solid #fdba74;
 }
 
 .wsr-podium-col.is-me {
@@ -1072,7 +1709,7 @@ button.wsr-avatar-btn:hover {
   height: 112px;
   border-width: 3px;
   border-color: var(--wsr-gold);
-  box-shadow: 0 6px 18px rgba(217, 119, 6, 0.28);
+  box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.24), 0 8px 22px rgba(217, 119, 6, 0.34);
 }
 
 .wsr-avatar-podium-side,
@@ -2774,6 +3411,56 @@ dialog.wsr-passport-dialog::backdrop {
     gap: 9px;
   }
 
+  .wsr-hero {
+    padding: 12px 12px 11px;
+    border-radius: 16px;
+    gap: 9px;
+  }
+
+  .wsr-hero-crest {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    font-size: 1rem;
+  }
+
+  .wsr-hero h1 {
+    font-size: 1.15rem;
+  }
+
+  .wsr-hero .wsr-topbar-claim {
+    display: none;
+  }
+
+  .wsr-hero-quest {
+    padding: 8px 10px 9px;
+    gap: 5px;
+  }
+
+  .wsr-hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .wsr-hero-stat {
+    padding: 7px 9px;
+    gap: 7px;
+  }
+
+  .wsr-hero-stat-body strong {
+    font-size: 0.92rem;
+  }
+
+  .wsr-hero-stat-body span {
+    font-size: 0.64rem;
+    white-space: normal;
+    line-height: 1.2;
+  }
+
+  .wsr-house-pts-unit {
+    display: none;
+  }
+
   body.hh-has-bottom-nav .wsr-page {
     padding-bottom: calc(134px + env(safe-area-inset-bottom, 0px));
   }
@@ -2855,15 +3542,25 @@ dialog.wsr-passport-dialog::backdrop {
   }
 
   .wsr-podium-col {
-    padding: 11px 6px 10px;
+    padding: 11px 6px 0;
     border-radius: 13px;
     gap: 4px;
   }
 
   .wsr-podium-col.place-1 {
     padding-top: 14px;
-    padding-bottom: 12px;
+    padding-bottom: 0;
   }
+
+  .wsr-podium-pedestal {
+    width: calc(100% + 12px);
+    margin: 3px -6px 0;
+    font-size: 0.6rem;
+  }
+
+  .wsr-podium-pedestal.place-1 { height: 22px; }
+  .wsr-podium-pedestal.place-2 { height: 15px; }
+  .wsr-podium-pedestal.place-3 { height: 11px; }
 
   .wsr-avatar-podium-1,
   .wsr-avatar-stealth.is-podium-1 {
@@ -2974,6 +3671,28 @@ dialog.wsr-passport-dialog::backdrop {
     width: calc(100vw - 14px);
     max-height: 88dvh;
     border-radius: 18px;
+  }
+}
+
+@media (max-width: 430px) {
+  .wsr-quest-mark:not(.is-target) {
+    display: none;
+  }
+
+  .wsr-hero h1 {
+    font-size: 1.04rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .wsr-filter-bar {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .wsr-filter-selects {
+    flex: 1 1 100%;
+    justify-content: flex-start;
   }
 }
 

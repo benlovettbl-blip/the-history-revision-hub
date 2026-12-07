@@ -791,6 +791,8 @@ let rankingsState = {
   transcriptOpen: false,
   audioPlaying: false,
   staffPreviewPupilView: false,
+  staffToolsOpen: false,
+  celebrationFired: false,
 };
 
 function isStaffActive() {
@@ -1360,9 +1362,27 @@ function buildHouseCupHtml(board) {
     (a, b) => (totals[b] || 0) - (totals[a] || 0),
   );
   const topPts = Math.max(1, Number(totals[houseOrder[0]]) || 0);
+  const leadPts = Number(totals[houseOrder[0]]) || 0;
+  const secondPts = Number(totals[houseOrder[1]]) || 0;
+  const leadDelta = Math.max(0, leadPts - secondPts);
+  const leadHouse = SIEGE_HOUSES[houseOrder[0]];
+
+  const leadBadgeHtml =
+    leadPts > 0 && leadDelta > 0 && leadHouse
+      ? `<span class="wsr-houses-lead-pill">👑 ${escapeHtml(leadHouse.name)} leads by +${leadDelta.toLocaleString()} pts</span>`
+      : leadPts > 0 && leadDelta === 0
+        ? `<span class="wsr-houses-lead-pill">🔥 Tied at ${leadPts.toLocaleString()} pts</span>`
+        : '';
 
   return `
     <section class="wsr-houses-bar" aria-label="House Cup Standings">
+      <div class="wsr-houses-head">
+        <span class="wsr-houses-title">
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          <span>House Cup Championship</span>
+        </span>
+        ${leadBadgeHtml}
+      </div>
       <div class="wsr-houses-grid" role="group" aria-label="Filter leaderboard by House">
         ${houseOrder
           .map((hId, idx) => {
@@ -1384,7 +1404,7 @@ function buildHouseCupHtml(board) {
                   <span class="wsr-house-rank">${idx === 0 && pts > 0 ? '👑 1st' : pts > 0 ? formatOrdinalRank(idx + 1) : '—'}</span>
                 </div>
                 <div class="wsr-house-name">${h.name}</div>
-                <div class="wsr-house-pts">${pts.toLocaleString()}</div>
+                <div class="wsr-house-pts">${pts.toLocaleString()} <span class="wsr-house-pts-unit">pts</span></div>
                 <div class="wsr-house-track" aria-hidden="true">
                   <div class="wsr-house-fill" style="width:${pct}%;"></div>
                 </div>
@@ -1397,7 +1417,7 @@ function buildHouseCupHtml(board) {
   `;
 }
 
-function buildTopbarHtml(board, passport, isKs2) {
+function buildHeroHeaderHtml(board, passport, isKs2, staffOn, eligibleEntries) {
   const hasPassport = Boolean(passport?.callsign);
   const passportBtnHtml = hasPassport
     ? ''
@@ -1406,25 +1426,198 @@ function buildTopbarHtml(board, passport, isKs2) {
         <span>Claim / Log In</span>
       </button>`;
 
+  const allEntries = Array.isArray(board?.entries) ? board.entries.filter((e) => e && e.callsign) : [];
+  const activeHalfTermCount = allEntries.filter((e) => getAcademicSeasonTotal(e) > 0).length;
+  const activePct = allEntries.length > 0 ? Math.round((activeHalfTermCount / allEntries.length) * 100) : 0;
+  const previewingPupil = Boolean(rankingsState.staffPreviewPupilView);
+  const chessWindowUntil = Number(board?.chessClaimWindowUntil || 0);
+  const chessWindowMinsLeft =
+    chessWindowUntil > Date.now() ? Math.max(1, Math.ceil((chessWindowUntil - Date.now()) / 60000)) : 0;
+
+  let staffToggleBtnHtml = '';
+  let staffDrawerHtml = '';
+  if (staffOn) {
+    const alertBadge = previewingPupil
+      ? `<span class="wsr-hero-staff-alert is-warn">Pupil View</span>`
+      : chessWindowMinsLeft > 0
+        ? `<span class="wsr-hero-staff-alert is-live">Chess ${chessWindowMinsLeft}m</span>`
+        : '';
+    staffToggleBtnHtml = `
+      <button
+        type="button"
+        class="wsr-hero-staff-btn ${rankingsState.staffToolsOpen ? 'is-open' : ''}"
+        aria-expanded="${rankingsState.staffToolsOpen ? 'true' : 'false'}"
+        aria-controls="wsr-hero-staff-drawer"
+        onclick="window.wsrToggleStaffTools();"
+      >
+        <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+        <span>Staff Tools</span>
+        <span class="wsr-hero-uptake-chip">${activeHalfTermCount}/${allEntries.length}</span>
+        ${alertBadge}
+        <i class="fa-solid fa-chevron-down wsr-hero-chevron" aria-hidden="true"></i>
+      </button>
+    `;
+
+    if (rankingsState.staffToolsOpen) {
+      staffDrawerHtml = `
+        <div class="wsr-hero-staff-drawer ${previewingPupil ? 'is-pupil-preview' : ''}" id="wsr-hero-staff-drawer">
+          <div class="wsr-hero-staff-meta">
+            <strong class="wsr-staff-title">Staff Controls:</strong>
+            <span class="wsr-staff-uptake-pill" title="Scholars who have earned at least 1 Academic point since the last Half-Term Reset">
+              Active this half-term: <strong>${activeHalfTermCount} / ${allEntries.length}</strong> (${activePct}%)
+            </span>
+            <span class="wsr-staff-hint">
+              ${
+                previewingPupil
+                  ? '<strong>Previewing Pupil Top-10 View</strong> (Stealth scholars appear as Mystery Scholar).'
+                  : chessWindowMinsLeft > 0
+                    ? `<strong class="wsr-chess-window-title">Chess Club Claim Window OPEN (${chessWindowMinsLeft}m left)</strong> — Full board shown.`
+                    : 'Full board shown.'
+              }
+            </span>
+          </div>
+          <div class="wsr-staff-actions">
+            <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrToggleStaffPupilPreview();">
+              ${previewingPupil ? '🔓 Back to Full Staff View' : '👁️ Preview Pupil Top-10'}
+            </button>
+            ${
+              chessWindowMinsLeft > 0
+                ? `<button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffToggleChessWindow(0);">Close Chess Window</button>`
+                : `<button type="button" class="wsr-staff-mini-btn is-success" onclick="window.wsrStaffToggleChessWindow(10);">Open 10-Min Chess Window</button>`
+            }
+            <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffRefreshPodiumAudio();">
+              Refresh Podium Audio
+            </button>
+            <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffNewTermReset();">
+              Start New Half-Term Reset
+            </button>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  const totalAcademicPts = eligibleEntries.reduce((acc, e) => acc + getAcademicYearTotal(e), 0);
+  const { target, lastUnlocked, pct, remaining, checkpoints } = computeSchoolMilestoneProgress(totalAcademicPts);
+  const estHours = formatEstimatedStudyHours(totalAcademicPts);
+  const estLessons = totalAcademicPts > 0 ? Math.max(1, Math.round((totalAcademicPts / 250) * (60 / 50))) : 0;
+  const totalSessions = eligibleEntries.reduce(
+    (acc, e) => acc + (Number(e.bankedYearQuizzes) || 0) + getQuizzesCompletedCount(e),
+    0,
+  );
+  const totalStories = eligibleEntries.reduce(
+    (acc, e) => acc + (Number(e.bankedYearStories) || 0) + (Number(e.storiesCompleted) || 0),
+    0,
+  );
+  const activeScholars = eligibleEntries.filter((e) => getAcademicYearTotal(e) > 0).length;
+
   return `
-    <header class="wsr-topbar">
-      <div class="wsr-topbar-left">
-        <h1>School Rankings</h1>
-        <span class="wsr-race-pill" title="Hold 1st place on the last day of half-term to win the Large Chocolate Bar!">🍫 Half-Term</span>
-        <span class="wsr-topbar-yr">${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Y3–6' : 'Y6–11'}</span>
+    <header class="wsr-hero" aria-label="Hall of Fame and Whole-School Revision Celebration">
+      <div class="wsr-hero-top">
+        <div class="wsr-hero-title-group">
+          <div class="wsr-hero-crest" aria-hidden="true">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <div class="wsr-hero-heading-text">
+            <div class="wsr-hero-eyebrow">
+              <span class="wsr-race-pill" title="Hold 1st place on the last day of half-term to win the Large Chocolate Bar!">🍫 Half-Term Race</span>
+              <span class="wsr-topbar-yr">${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Y3–6' : 'Y6–11'}</span>
+            </div>
+            <h1>Hall of Fame <span class="wsr-hero-amp">&amp;</span> House Cup</h1>
+          </div>
+        </div>
+        <div class="wsr-hero-actions">
+          ${staffToggleBtnHtml}
+          <button
+            type="button"
+            class="wsr-icon-btn wsr-hero-icon-btn"
+            onclick="window.wsrRefreshLiveBoard();"
+            ${rankingsState.isRefreshing ? 'disabled' : ''}
+            title="Refresh live rankings"
+            aria-label="Refresh live rankings"
+          >
+            <i class="fa-solid fa-rotate ${rankingsState.isRefreshing ? 'fa-spin' : ''}" aria-hidden="true"></i>
+          </button>
+          ${passportBtnHtml}
+        </div>
       </div>
-      <div class="wsr-topbar-right">
-        <button
-          type="button"
-          class="wsr-icon-btn"
-          onclick="window.wsrRefreshLiveBoard();"
-          ${rankingsState.isRefreshing ? 'disabled' : ''}
-          title="Refresh live rankings"
-          aria-label="Refresh live rankings"
-        >
-          <i class="fa-solid fa-rotate ${rankingsState.isRefreshing ? 'fa-spin' : ''}" aria-hidden="true"></i>
-        </button>
-        ${passportBtnHtml}
+
+      ${staffDrawerHtml}
+
+      <div class="wsr-hero-quest" aria-label="Whole-School Academic Year Revision Milestone">
+        <div class="wsr-quest-top">
+          <div class="wsr-quest-heading">
+            <i class="fa-solid fa-award" aria-hidden="true"></i>
+            <span>Whole-School Revision Target</span>
+            ${
+              lastUnlocked > 0
+                ? `<span class="wsr-milestone-unlocked">🎉 ${lastUnlocked.toLocaleString()}+ Unlocked</span>`
+                : ''
+            }
+          </div>
+          <div class="wsr-quest-counter">
+            <strong>${totalAcademicPts.toLocaleString()}</strong>
+            <span>/ ${target.toLocaleString()} Year Pts (${pct}%)</span>
+            ${
+              remaining > 0
+                ? `<span class="wsr-quest-remaining">${remaining.toLocaleString()} to ${formatShortMilestone(target)}!</span>`
+                : ''
+            }
+          </div>
+        </div>
+
+        <div class="wsr-quest-bar-wrap">
+          <div class="wsr-quest-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Whole-school revision milestone progress">
+            <div class="wsr-quest-fill" style="width:${pct}%;"></div>
+            ${checkpoints
+              .filter((cp) => !cp.isTarget)
+              .map((cp) => `<span class="wsr-quest-tick" style="left:${cp.pct}%;" aria-hidden="true"></span>`)
+              .join('')}
+          </div>
+          <div class="wsr-quest-milestones" aria-hidden="true">
+            ${checkpoints
+              .map((cp) => {
+                const posStyle = cp.isTarget ? 'right:0;' : `left:${cp.pct}%; transform:translateX(-50%);`;
+                return `<span class="wsr-quest-mark ${cp.reached ? 'is-reached' : ''} ${cp.isTarget ? 'is-target' : ''}" style="${posStyle}">${formatShortMilestone(cp.value)} ${cp.isTarget ? '🎯' : cp.reached ? '✓' : ''}</span>`;
+              })
+              .join('')}
+          </div>
+        </div>
+      </div>
+
+      <div class="wsr-hero-stats" aria-label="Whole-school impact counters">
+        <div class="wsr-hero-stat" title="Honest estimate at ~250 pts/hr across quizzes, reading, and active study">
+          <span class="wsr-hero-stat-icon is-gold" aria-hidden="true"><i class="fa-solid fa-fire"></i></span>
+          <div class="wsr-hero-stat-body">
+            <strong>${estLessons > 0 ? `~${estLessons.toLocaleString()}` : '0'}</strong>
+            <span>Extra Lessons &bull; ~${estHours}h</span>
+          </div>
+        </div>
+        <div class="wsr-hero-stat">
+          <span class="wsr-hero-stat-icon is-sky" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span>
+          <div class="wsr-hero-stat-body">
+            <strong>${totalSessions.toLocaleString()}</strong>
+            <span>Retrieval ${totalSessions === 1 ? 'Session' : 'Sessions'}</span>
+          </div>
+        </div>
+        <div class="wsr-hero-stat">
+          <span class="wsr-hero-stat-icon is-emerald" aria-hidden="true"><i class="fa-solid fa-users"></i></span>
+          <div class="wsr-hero-stat-body">
+            <strong>${activeScholars.toLocaleString()}</strong>
+            <span>Active ${activeScholars === 1 ? 'Scholar' : 'Scholars'}</span>
+          </div>
+        </div>
+        ${
+          totalStories > 0
+            ? `<div class="wsr-hero-stat">
+                <span class="wsr-hero-stat-icon is-purple" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
+                <div class="wsr-hero-stat-body">
+                  <strong>${totalStories.toLocaleString()}</strong>
+                  <span>Read-Aloud ${totalStories === 1 ? 'Story' : 'Stories'}</span>
+                </div>
+              </div>`
+            : ''
+        }
       </div>
     </header>
   `;
@@ -1614,14 +1807,65 @@ function shouldShowPodium(allMatches, showPodium, staffOn) {
   return scoredMatches.length >= 2;
 }
 
+function triggerPodiumCelebrationBurst() {
+  if (typeof document === 'undefined' || typeof window === 'undefined') return;
+  if (document.body?.classList.contains('sen-mode')) return;
+  if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+  const wrap = document.querySelector('#wsr-podium-slot .wsr-podium-wrap');
+  if (!wrap) return;
+  wrap.querySelectorAll('.wsr-confetti-layer').forEach((el) => el.remove());
+
+  const layer = document.createElement('div');
+  layer.className = 'wsr-confetti-layer';
+  layer.setAttribute('aria-hidden', 'true');
+  const colors = ['#fbbf24', '#f59e0b', '#38bdf8', '#34d399', '#fb7185', '#fde68a'];
+
+  for (let i = 0; i < 22; i++) {
+    const piece = document.createElement('span');
+    piece.className = 'wsr-confetti-piece';
+    const leftPct = 10 + ((i * 37) % 80);
+    const dx = ((i % 2 === 0 ? 1 : -1) * (18 + ((i * 13) % 44))).toFixed(0);
+    const dy = (55 + ((i * 19) % 75)).toFixed(0);
+    const rot = ((i % 2 === 0 ? 1 : -1) * (140 + ((i * 29) % 200))).toFixed(0);
+    const delay = ((i % 7) * 0.045).toFixed(3);
+    piece.style.left = `${leftPct}%`;
+    piece.style.backgroundColor = colors[i % colors.length];
+    piece.style.setProperty('--cx', `${dx}px`);
+    piece.style.setProperty('--cy', `${dy}px`);
+    piece.style.setProperty('--cr', `${rot}deg`);
+    piece.style.animationDelay = `${delay}s`;
+    layer.appendChild(piece);
+  }
+  wrap.appendChild(layer);
+  setTimeout(() => {
+    if (layer.parentNode) layer.remove();
+  }, 1550);
+}
+
 function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = true, staffOn = false, passport = null } = {}) {
   if (!shouldShowPodium(allMatches, showPodium, staffOn)) return '';
   const scoredMatches = allMatches.filter((e) => rankingsState.pillar === 'alumni' || e.displayPts > 0);
   const topThree = scoredMatches.slice(0, 3);
   const fullStaff = isFullStaffBoardVisible(staffOn);
+  const stageTitle =
+    rankingsState.pillar === 'weekly'
+      ? 'This Week’s Podium'
+      : rankingsState.pillar === 'academic'
+        ? 'Half-Term Awards Podium'
+        : `${activeMeta.label} Podium`;
 
   return `
     <div class="wsr-podium-wrap">
+      <div class="wsr-podium-header">
+        <span class="wsr-podium-stage-label">
+          <i class="fa-solid fa-crown" aria-hidden="true"></i>
+          <span>${escapeHtml(stageTitle)}</span>
+        </span>
+        <button type="button" class="wsr-celebrate-btn" onclick="window.wsrTriggerCelebration();" title="Replay podium celebration">
+          <i class="fa-solid fa-star" aria-hidden="true"></i>
+          <span>Celebrate</span>
+        </button>
+      </div>
       <div class="wsr-podium-stage ${topThree.length === 2 ? 'is-two-only' : ''}" aria-label="Top ranked scholars">
         ${topThree
           .map((e, idx) => {
@@ -1707,6 +1951,9 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
                     ? `<div class="wsr-podium-yr-total">${getAcademicYearTotal(e).toLocaleString()} yr</div>`
                     : ''
                 }
+                <div class="wsr-podium-pedestal place-${place}" aria-hidden="true">
+                  <span>${place === 1 ? '1ST' : place === 2 ? '2ND' : '3RD'}</span>
+                </div>
               </article>
             `;
           })
@@ -2053,6 +2300,12 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
 
   return `
     <section class="wsr-board-card" aria-label="School Rankings Leaderboards">
+      <div id="wsr-podium-slot">
+        ${buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium, staffOn, passport })}
+      </div>
+
+      ${showPodium ? buildYearGroupLeadersStripHtml(board, isKs2, staffOn, passport) : ''}
+
       <div class="wsr-filter-bar">
         <div class="wsr-seg-group" role="tablist" aria-label="Primary timeframe">
           <button
@@ -2158,12 +2411,6 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
           : ''
       }
 
-      <div id="wsr-podium-slot">
-        ${buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium, staffOn, passport })}
-      </div>
-
-      ${showPodium ? buildYearGroupLeadersStripHtml(board, isKs2, staffOn, passport) : ''}
-
       <div id="wsr-results-region" role="tabpanel" aria-labelledby="wsr-tab-${rankingsState.pillar}">
         ${buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMatches: allMatches, podiumShown })}
       </div>
@@ -2236,6 +2483,15 @@ function buildStaffStripHtml(board, staffOn) {
    FULL-PAGE RENDERER (PRIMARY DESTINATION FROM SIDEBAR & HEADER)
    ========================================================================== */
 
+function formatShortMilestone(n) {
+  const num = Number(n) || 0;
+  if (num >= 1000) {
+    const k = num / 1000;
+    return Number.isInteger(k) ? `${k}k` : `${k.toFixed(1).replace(/\.0$/, '')}k`;
+  }
+  return String(num);
+}
+
 function computeSchoolMilestoneProgress(totalPts) {
   const pts = Math.max(0, Number(totalPts) || 0);
   let target = SCHOOL_MILESTONE_LADDER.find((m) => m > pts);
@@ -2245,7 +2501,23 @@ function computeSchoolMilestoneProgress(totalPts) {
   const prevMilestones = SCHOOL_MILESTONE_LADDER.filter((m) => m <= pts);
   const lastUnlocked = prevMilestones.length > 0 ? prevMilestones[prevMilestones.length - 1] : 0;
   const pct = Math.min(100, Math.max(pts > 0 ? 3 : 0, Math.round((pts / target) * 100)));
-  return { target, lastUnlocked, pct };
+  const remaining = Math.max(0, target - pts);
+
+  const candidates = SCHOOL_MILESTONE_LADDER.filter((m) => m < target)
+    .map((m) => ({ value: m, pct: Math.round((m / target) * 100), reached: pts >= m, isTarget: false }))
+    .filter((cp) => cp.pct >= 16 && cp.pct <= 86);
+
+  const spaced = [];
+  for (let i = candidates.length - 1; i >= 0; i--) {
+    const cp = candidates[i];
+    if (spaced.length >= 3) break;
+    if (spaced.every((kept) => Math.abs(kept.pct - cp.pct) >= 16)) {
+      spaced.unshift(cp);
+    }
+  }
+  const checkpoints = [...spaced, { value: target, pct: 100, reached: pts >= target, isTarget: true }];
+
+  return { target, lastUnlocked, pct, remaining, checkpoints };
 }
 
 function buildMilestoneStripHtml(eligibleEntries) {
@@ -2379,13 +2651,11 @@ function renderSchoolRankingsPageDOM() {
 
   container.innerHTML = `
     <div class="wsr-page" id="wsr-page-root">
-      ${buildTopbarHtml(board, passport, isKs2)}
+      ${buildHeroHeaderHtml(board, passport, isKs2, staffOn, eligibleEntries)}
 
-      ${buildStaffStripHtml(board, staffOn)}
+      ${!staffOn ? buildStaffStripHtml(board, false) : ''}
 
       ${buildLegacyMigrationBannerHtml(board, passport)}
-
-      ${buildMilestoneStripHtml(eligibleEntries)}
 
       ${buildHouseCupHtml(board)}
 
@@ -2421,6 +2691,11 @@ function renderSchoolRankingsPageDOM() {
       ${buildStickyMeBarHtml(board, isKs2, staffOn, passport, allMatches, activeMeta)}
     </div>
   `;
+
+  if (!rankingsState.celebrationFired && shouldShowPodium(allMatches, true, staffOn)) {
+    rankingsState.celebrationFired = true;
+    requestAnimationFrame(() => triggerPodiumCelebrationBurst());
+  }
 }
 
 export async function renderSchoolRankingsPage(options = {}) {
@@ -3196,6 +3471,15 @@ if (typeof window !== 'undefined') {
   window.wsrToggleStaffPupilPreview = function () {
     rankingsState.staffPreviewPupilView = !rankingsState.staffPreviewPupilView;
     rerenderActiveRankingsSurface();
+  };
+
+  window.wsrToggleStaffTools = function () {
+    rankingsState.staffToolsOpen = !rankingsState.staffToolsOpen;
+    rerenderActiveRankingsSurface();
+  };
+
+  window.wsrTriggerCelebration = function () {
+    triggerPodiumCelebrationBurst();
   };
 
   window.wsrToggleStealthMode = async function () {
