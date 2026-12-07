@@ -43,25 +43,93 @@ body.hh-lesson-route-active.hh-wave2-workspace-ready #btn-laptop-export-jump {
    1. Sticky Header Status Pill & Inline Write/Edit Trigger Pills
    -------------------------------------------------------------------------- */
 #hh-bar-typing-pill {
-  align-items: center;
-  gap: 6px;
+  align-items: stretch;
+  gap: 0;
   background: #312e81;
   color: #ffffff;
   border: 1px solid #4338ca;
   border-radius: 999px;
-  padding: 4px 10px;
+  padding: 0;
   min-height: 30px;
   font-family: 'Inter', system-ui, sans-serif;
   font-size: 0.74rem;
   font-weight: 800;
-  cursor: pointer;
   white-space: nowrap;
+  overflow: hidden;
+  flex-shrink: 0;
   box-shadow: 0 2px 6px rgba(49, 46, 129, 0.22);
-  transition: background-color 0.15s ease, transform 0.15s ease;
 }
 
-#hh-bar-typing-pill:hover {
-  background: #4338ca;
+.hh-bar-typing-open-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: inherit;
+  border: none;
+  padding: 4px 8px 4px 10px;
+  min-height: 30px;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.hh-bar-typing-open-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.hh-bar-typing-off-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.22);
+  color: #e0e7ff;
+  border: none;
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 0 9px;
+  min-width: 28px;
+  min-height: 30px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.hh-bar-typing-off-btn:hover {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.hh-bar-typing-open-btn:focus-visible,
+.hh-bar-typing-off-btn:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: -2px;
+}
+
+.hh-typing-short-prefix {
+  display: none;
+}
+
+@media (max-width: 540px) {
+  .hh-typing-on-prefix {
+    display: none;
+  }
+
+  .hh-typing-short-prefix {
+    display: inline;
+  }
+
+  .hh-bar-typing-open-btn {
+    padding: 4px 7px 4px 8px;
+    gap: 5px;
+    font-size: 0.72rem;
+  }
+
+  .hh-bar-typing-off-btn {
+    padding: 0 8px;
+    min-width: 28px;
+  }
 }
 
 #hh-bar-typing-pill .hh-bar-typing-dot {
@@ -234,8 +302,11 @@ body.hh-lesson-route-active.hh-wave2-workspace-ready #btn-laptop-export-jump {
   }
 
   body.hh-writing-dock-open #hh-bar-typing-pill {
-    padding: 3px 8px;
     font-size: 0.71rem;
+  }
+
+  body.hh-writing-dock-open .hh-bar-typing-open-btn {
+    padding: 3px 7px 3px 8px;
   }
 
   body.hh-writing-dock-open .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-btn {
@@ -1052,6 +1123,67 @@ body.dark-mode .hh-selfcheck-panel {
 [data-theme='coral'] .hh-writing-dock {
   background: #fff1f2;
   border-color: #fda4af;
+}
+
+.hh-dock-mode-footer {
+  margin-top: 2px;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hh-dock-export-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.hh-dock-disable-typing-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  min-height: 34px;
+  border-radius: 8px;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-dock-disable-typing-btn:hover {
+  background: #fee2e2;
+  border-color: #f87171;
+}
+
+.hh-dock-disable-typing-btn:focus-visible {
+  outline: 2px solid #ef4444;
+  outline-offset: 2px;
+}
+
+[data-theme='space'] .hh-dock-mode-footer,
+body.dark-mode .hh-dock-mode-footer {
+  border-top-color: #334155;
+}
+
+[data-theme='space'] .hh-dock-disable-typing-btn,
+body.dark-mode .hh-dock-disable-typing-btn {
+  background: rgba(185, 28, 28, 0.2);
+  border-color: rgba(248, 113, 113, 0.45);
+  color: #fecaca;
+}
+
+[data-theme='space'] .hh-dock-disable-typing-btn:hover,
+body.dark-mode .hh-dock-disable-typing-btn:hover {
+  background: rgba(185, 28, 28, 0.34);
 }
 
 @media print {

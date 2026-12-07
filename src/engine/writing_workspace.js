@@ -712,6 +712,7 @@ export function createWritingWorkspaceController({
   onWordExport,
   onBackupJson,
   onSyncSummary,
+  onDisableTypingMode,
 } = {}) {
   let dockEl = null;
   let activeQId = null;
@@ -843,6 +844,12 @@ export function createWritingWorkspaceController({
 
         <div class="hh-selfcheck-panel" id="hh-selfcheck-panel" hidden></div>
         <div class="hh-laptop-coach-panel" id="hh-dock-ai-panel" hidden></div>
+        <div class="hh-dock-mode-footer">
+          <button type="button" class="hh-dock-disable-typing-btn" id="hh-dock-disable-typing-btn">
+            <i class="fa-solid fa-power-off" aria-hidden="true"></i>
+            <span>Turn Off Typing Mode</span>
+          </button>
+        </div>
       </div>
 
       <div class="hh-dock-scroll-body" id="hh-dock-export-view" hidden>
@@ -868,9 +875,15 @@ export function createWritingWorkspaceController({
             <i class="fa-solid fa-file-word"></i> Word (.doc)
           </button>
         </div>
-        <button type="button" class="hh-dock-secondary-btn" id="hh-dock-btn-backup" style="align-self:flex-start;">
-          <i class="fa-solid fa-download"></i> Save Portable Backup (.json)
-        </button>
+        <div class="hh-dock-export-footer-row">
+          <button type="button" class="hh-dock-secondary-btn" id="hh-dock-btn-backup">
+            <i class="fa-solid fa-download"></i> Save Portable Backup (.json)
+          </button>
+          <button type="button" class="hh-dock-disable-typing-btn" id="hh-dock-export-disable-btn">
+            <i class="fa-solid fa-power-off" aria-hidden="true"></i>
+            <span>Turn Off Typing Mode</span>
+          </button>
+        </div>
       </div>
     `;
 
@@ -958,7 +971,9 @@ export function createWritingWorkspaceController({
     const topPill = document.getElementById('hh-bar-typing-pill');
     if (topPill) {
       const textEl = topPill.querySelector('#hh-bar-typing-pill-text');
-      if (textEl) textEl.textContent = `Typing: ON (${answeredCount}/${totalReq})`;
+      if (textEl) {
+        textEl.innerHTML = `<span class="hh-typing-on-prefix">Typing: ON</span><span class="hh-typing-short-prefix">Typing</span> (${answeredCount}/${totalReq})`;
+      }
     }
     const dockTabLbl = dockEl?.querySelector('#hh-dock-export-lbl');
     if (dockTabLbl) {
@@ -1369,6 +1384,12 @@ export function createWritingWorkspaceController({
     dockEl.querySelector('#hh-dock-btn-copy')?.addEventListener('click', () => onCopyExport?.('lesson'));
     dockEl.querySelector('#hh-dock-btn-word')?.addEventListener('click', () => onWordExport?.('lesson'));
     dockEl.querySelector('#hh-dock-btn-backup')?.addEventListener('click', () => onBackupJson?.());
+    dockEl.querySelector('#hh-dock-disable-typing-btn')?.addEventListener('click', () => {
+      onDisableTypingMode?.();
+    });
+    dockEl.querySelector('#hh-dock-export-disable-btn')?.addEventListener('click', () => {
+      onDisableTypingMode?.();
+    });
 
     // Wire dictation button using a live proxy meta getter so it always tracks active question
     const dictBtn = dockEl.querySelector('#hh-dock-dictate-btn');

@@ -1318,9 +1318,9 @@ function ensureLaptopModeStyles() {
       display: flex !important;
     }
 
-    /* Hide Laptop Mode header buttons on small phones (< 933px) */
+    /* Hide legacy floating Export jump pill on small phones (< 933px);
+       keep #btn-laptop-mode visible inside the Display & Access ("Aa") popover on all viewports */
     @media (max-width: 932px) {
-      #btn-laptop-mode,
       #btn-laptop-export-jump {
         display: none !important;
       }
@@ -1883,6 +1883,7 @@ function ensureWritingWorkspace() {
       onWordExport: handleWordExport,
       onBackupJson: exportBackupJson,
       onSyncSummary: updateExportDrawerSummary,
+      onDisableTypingMode: () => setLaptopModeEnabled(false),
     });
   }
   return workspaceCtrl;
@@ -2436,14 +2437,27 @@ function injectStickyBarTypingPill(container) {
     container.querySelector('.ocr-sticky-dock > div');
   if (!utilsHost) return;
 
-  const pill = document.createElement('button');
-  pill.type = 'button';
+  const pill = document.createElement('div');
   pill.id = 'hh-bar-typing-pill';
   pill.className = 'hh-laptop-only-flex no-print';
-  pill.title = 'Open Writing Workspace & Export Checklist';
-  pill.innerHTML = `<span class="hh-bar-typing-dot" aria-hidden="true"></span><span id="hh-bar-typing-pill-text">Typing: ON (0/0)</span>`;
-  pill.addEventListener('click', () => {
+  pill.setAttribute('role', 'group');
+  pill.setAttribute('aria-label', 'Typing Mode controls');
+  pill.innerHTML = `
+    <button type="button" id="hh-bar-typing-open-btn" class="hh-bar-typing-open-btn" title="Open Writing Workspace &amp; Export Checklist">
+      <span class="hh-bar-typing-dot" aria-hidden="true"></span>
+      <span id="hh-bar-typing-pill-text"><span class="hh-typing-on-prefix">Typing: ON</span><span class="hh-typing-short-prefix">Typing</span> (0/0)</span>
+    </button>
+    <button type="button" id="hh-bar-typing-off-btn" class="hh-bar-typing-off-btn" title="Turn off Typing Mode" aria-label="Turn off Typing Mode">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+  `;
+  pill.querySelector('#hh-bar-typing-open-btn')?.addEventListener('click', () => {
     ensureWritingWorkspace().toggleOrOpen();
+  });
+  pill.querySelector('#hh-bar-typing-off-btn')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setLaptopModeEnabled(false);
   });
   utilsHost.prepend(pill);
 }

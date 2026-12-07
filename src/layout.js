@@ -351,8 +351,7 @@ export function bindEvents() {
     const dotEl = document.getElementById('hh-da-active-dot');
     const lblEl = document.getElementById('display-access-label');
     const isSen = document.body.classList.contains('sen-mode');
-    const isDesktopViewport = typeof window === 'undefined' || window.innerWidth >= 933;
-    const isTyping = isDesktopViewport && document.body.classList.contains('hh-laptop-mode-active');
+    const isTyping = document.body.classList.contains('hh-laptop-mode-active');
     const hasOverlay =
       document.body.classList.contains('overlay-blue') ||
       document.body.classList.contains('overlay-yellow') ||

@@ -718,6 +718,7 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     padding: 4px 8px;
     font-size: 0.74rem;
     min-height: 32px;
+    flex-shrink: 0;
   }
 
   .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-btn {
@@ -819,6 +820,30 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     margin-left: 0 !important;
     margin-right: 0 !important;
     margin-top: 0 !important;
+  }
+}
+
+/* Prevent "← Unit" clipping to "← U" on narrow phones when Typing Mode pill is active */
+@media (max-width: 540px) {
+  body.hh-laptop-mode-active .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-left {
+    flex: 0 0 auto;
+  }
+
+  body.hh-laptop-mode-active .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-unit-back {
+    padding: 4px 7px;
+    min-width: 30px;
+  }
+
+  body.hh-laptop-mode-active .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-unit-back span {
+    display: none;
+  }
+
+  body.hh-laptop-mode-active .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-left .sticky-lesson-title {
+    display: none;
+  }
+
+  body.hh-laptop-mode-active .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-btn {
+    padding: 4px 6px;
   }
 }
 
