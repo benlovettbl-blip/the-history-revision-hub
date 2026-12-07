@@ -47326,6 +47326,88 @@ export default {
             "<p><span class=\"para-ref\">[1.1]</span> Severe arterial bleeding killed thousands of Western Front casualties through haemorrhagic shock before surgery could even begin. Early **blood transfusions** were rare and impractical inside shelled frontline posts in **1914**. Blood clotted rapidly outside the body, requiring direct person-to-person tube connection with donor and patient lying side by side while clots quickly blocked syringes.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> Lifesaving developments in the **storage of blood** began in 1915, after Belgian doctor Albert Hustin and American physician **Richard Lewisohn** tested anticoagulants. Lewisohn proved **0.2% sodium citrate** safely stopped clotting outside human veins without poisoning recipients. Because blood collected in sterile glass flasks could be administered hours later, indirect flask transfusions transformed frontline resuscitation.</p>"
           ],
+          "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b4_transfusion_bottle_l0058184.jpg",
+          "image_alt": "First World War portable wooden British military blood transfusion set case stencilled TRANSFUSION SET, held by the Wellcome Collection",
+          "caption": "Portable Military Blood Transfusion Set Case (First World War, Wellcome Collection L0058184): Before sodium citrate solved clotting in 1915, emergency transfusions required cumbersome direct donor-to-patient equipment that could rarely keep pace with frontline blood loss."
+        },
+        {
+          "act": 2,
+          "title": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
+          "theme_heading": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Also in **1915**, New York physician **Richard Weil** proved citrated blood could be stored refrigerated for up to **two days** before breaking down. While that 48-hour shelf life helped nearby operations, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives. In **1916**, researchers Peyton Rous and J. R. Turner cracked cellular starvation.</p><p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose mixture nourished red blood cells outside the body inside chilled insulated iceboxes. Refrigerated citrated-glucose blood remained safe for emergency transfusion for **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>",
+          "isReversed": false,
+          "sources": [
+            {
+              "id": "med_l26_source_rous_turner",
+              "letter": "B",
+              "title": "Source B: Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916)",
+              "type": "written",
+              "caption": "Pioneering laboratory paper by Rous and Turner establishing that combining citrate with glucose and refrigeration kept blood viable for weeks in 1916.",
+              "desc": "Pioneering laboratory paper by Rous and Turner establishing that combining citrate with glucose and refrigeration kept blood viable for weeks in 1916.",
+              "provenance": "Journal of Experimental Medicine, Vol. 23, Rockefeller Institute, New York, 1916.",
+              "citation": "Journal of Experimental Medicine, Vol. 23, Rockefeller Institute, New York, 1916.",
+              "intro": "From Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916).",
+              "source_context": "Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916). In 1916, Rous and Turner proved that adding glucose to citrated blood and chilling it allowed red blood cells to survive for up to 4 weeks, laying the scientific foundation for blood banks. **Hinge Question:** Why was the addition of glucose crucial for extending the viable storage life of donated blood?",
+              "context": "In 1916, Rous and Turner proved that adding glucose to citrated blood and chilling it allowed red blood cells to survive for up to 4 weeks, laying the scientific foundation for blood banks.",
+              "question_badge": "Western Front Evidence Analysis",
+              "question_type": "Evidence Analysis",
+              "model_answer": "Citrated red blood cells still burst and decayed within 48 hours unless nourished. Mixing **sodium citrate with dextrose sugar** and chilling bottles on ice kept red blood cells alive for **up to four weeks (28 days)**—meaning blood could finally be collected *in advance* of a battle!",
+              "teacher_notes": {
+                "source_context": "In 1916, Rous and Turner proved that adding glucose to citrated blood and chilling it allowed red blood cells to survive for up to 4 weeks, laying the scientific foundation for blood banks.",
+                "hinge_question": "Why was the addition of glucose crucial for extending the viable storage life of donated blood?"
+              },
+              "text": "While sodium citrate prevents immediate clotting, erythrocytes deteriorate rapidly unless provided with chemical nutrition. By combining sodium citrate with a dextrose (glucose) solution and maintaining the mixture in chilled containers, human red blood cells can be preserved in vitro for upwards of four weeks without haemolysis. Cells preserved in this citrate-dextrose medium remain viable and retain their full oxygen-carrying capacity when re-infused into an animal model.",
+              "question": "Why was Peyton Rous and Joseph Turner’s 1916 citrate-dextrose (glucose) solution (Source B) the decisive breakthrough that turned indirect transfusion into true blood banking?",
+              "content": "While sodium citrate prevents immediate clotting, erythrocytes deteriorate rapidly unless provided with chemical nutrition. By combining sodium citrate with a dextrose (glucose) solution and maintaining the mixture in chilled containers, human red blood cells can be preserved in vitro for upwards of four weeks without haemolysis. Cells preserved in this citrate-dextrose medium remain viable and retain their full oxygen-carrying capacity when re-infused into an animal model.",
+              "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sB.mp3",
+              "studio_voice_label": "Dr. Francis Peyton Rous and Dr.…",
+              "hinge_question": "Why was the addition of glucose crucial for extending the viable storage life of donated blood?"
+            }
+          ],
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Also in **1915**, New York physician **Richard Weil** proved citrated blood could be stored refrigerated for up to **two days** before breaking down. While that 48-hour shelf life helped nearby operations, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives. In **1916**, researchers Peyton Rous and J. R. Turner cracked cellular starvation.</p><p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose mixture nourished red blood cells outside the body inside chilled insulated iceboxes. Refrigerated citrated-glucose blood remained safe for emergency transfusion for **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>",
+          "theme": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
+          "paragraphs": [
+            "<p><span class=\"para-ref\">[2.1]</span> Even with sodium citrate preventing clots, bottled blood still deteriorated **within forty-eight hours** as red blood cells starved and broke down. That two-day shelf life stopped Casualty Clearing Stations stockpiling blood ahead of major attacks. In **1916**, American researchers **Peyton Rous** and J. R. Turner solved cellular starvation at the Rockefeller Institute in New York.</p>",
+            "<p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose solution nourished red blood cells outside human veins when glass bottles were chilled inside insulated iceboxes. Refrigerated citrated-glucose blood stayed fresh and safe for emergency transfusion **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>"
+          ],
+          "image": "/images/med_stage_peyton_rous_blood_storage.jpg",
+          "caption": "RAMC Western Front Blood-Citrate Transfusion Set (United Kingdom, 1917, Wellcome Collection): Building on Lewisohn's sodium citrate and Rous and Turner's citrate-dextrose (glucose) refrigeration research, graduated 900 cc glass bottles ('500 c.c. Blood / 160 c.c. Citrate') enabled stored donor blood to be stockpiled ahead of battle.",
+          "image_alt": "Museum photograph of a 1917 British Western Front blood transfusion kit showing a graduated 900 cc citrate-blood glass bottle, cannulae, needles, and wooden field case"
+        },
+        {
+          "act": 3,
+          "title": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
+          "theme_heading": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> In autumn **1917**, Canadian-American RAMC medical officer **Captain Oswald Robertson** combined Lewisohn's citrate and Rous-Turner glucose for the creation of a **blood bank** for the Battle of Cambrai. Preparing ahead of November's surprise tank offensive, Robertson bled healthy universal Type O donors behind British lines.</p><p><span class=\"para-ref\">[3.2]</span> Robertson stockpiled twenty-two citrated-glucose glass bottles packed inside **iced ammunition boxes** insulated with sawdust at a forward resuscitation station. During the November battle, he transfused twenty critically shocked casualties suffering catastrophic blood loss who had been deemed beyond surgical help. Remarkably, **eleven of the twenty** severely wounded casualties survived, proving pre-stored battlefield blood banks saved hopeless cases.</p>",
+          "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b2_robertson_transfusion_kit_l0058180.jpg",
+          "sources": [
+            {
+              "id": "med_l26_source_b",
+              "letter": "C",
+              "type": "written",
+              "title": "Source C: From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917)",
+              "citation": "British Medical Journal (June 1918) / Wellcome Collection (Public Domain).",
+              "content": "During the Battle of Cambrai in November 1917, we established an experimental 'blood depot' at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose (glucose) to nourish the red blood cells. The bottles were packed in wooden chests insulated with sawdust and ice.\nOver the next fortnight, twenty patients suffering from severe shock, pallor, and imperceptible pulses due to massive haemorrhage were transfused with blood stored for up to twenty-six days. In eleven cases, the transfusions produced an immediate resurrection: blood pressure rose steadily, colour returned to the lips, and the men survived extensive emergency operations who would otherwise have perished of collapse on the table.",
+              "teacher_notes": {
+                "source_context": "Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army."
+              },
+              "text": "During the Battle of Cambrai in November 1917, we established an experimental 'blood depot' at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose (glucose) to nourish the red blood cells. The bottles were packed in wooden chests insulated with sawdust and ice.\nOver the next fortnight, twenty patients suffering from severe shock, pallor, and imperceptible pulses due to massive haemorrhage were transfused with blood stored for up to twenty-six days. In eleven cases, the transfusions produced an immediate resurrection: blood pressure rose steadily, colour returned to the lips, and the men survived extensive emergency operations who would otherwise have perished of collapse on the table.",
+              "source_context": "From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917). Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army. **Hinge Question:** Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?",
+              "question": "Study Source C. How useful is Source C for an enquiry into the development of blood transfusions on the Western Front by 1917?",
+              "model_answer": "Source C is highly useful clinical evidence from US Army doctor Captain Oswald Robertson recording the world’s first battlefield blood depot at Cambrai in November 1917, where 22 ice-packed bottles of citrate-dextrose Group O blood stored up to 26 days saved 11 of 20 shock-stricken casualties. However, it documents one experimental trial at Casualty Clearing Station No. 48 and does not by itself show how widely blood banks spread across the Western Front in 1918.",
+              "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sC.mp3",
+              "studio_voice_label": "From a Report by Captain Oswald…",
+              "hinge_question": "Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?"
+            }
+          ],
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In autumn **1917**, Canadian-American RAMC medical officer **Captain Oswald Robertson** combined Lewisohn's citrate and Rous-Turner glucose for the creation of a **blood bank** for the Battle of Cambrai. Preparing ahead of November's surprise tank offensive, Robertson bled healthy universal Type O donors behind British lines.</p><p><span class=\"para-ref\">[3.2]</span> Robertson stockpiled twenty-two citrated-glucose glass bottles packed inside **iced ammunition boxes** insulated with sawdust at a forward resuscitation station. During the November battle, he transfused twenty critically shocked casualties suffering catastrophic blood loss who had been deemed beyond surgical help. Remarkably, **eleven of the twenty** severely wounded casualties survived, proving pre-stored battlefield blood banks saved hopeless cases.</p>",
+          "theme": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
+          "paragraphs": [
+            "<p><span class=\"para-ref\">[3.1]</span> In autumn **1917**, Canadian-American RAMC medical officer **Captain Oswald Robertson** combined Lewisohn's citrate and Rous-Turner glucose for the creation of a **blood bank** for the Battle of Cambrai. Preparing ahead of November's surprise tank offensive, Robertson bled healthy universal Type O donors behind British lines.</p>",
+            "<p><span class=\"para-ref\">[3.2]</span> Robertson stockpiled twenty-two citrated-glucose glass bottles packed inside **iced ammunition boxes** insulated with sawdust at a forward resuscitation station. During the November battle, he transfused twenty critically shocked casualties suffering catastrophic blood loss who had been deemed beyond surgical help. Remarkably, **eleven of the twenty** severely wounded casualties survived, proving pre-stored battlefield blood banks saved hopeless cases.</p>"
+          ],
+          "image_alt": "Open wooden British military blood transfusion case (1917) displaying War Office DIRECTIONS FOR USE inside the lid, a strapped graduated 900 cc glass citrate-blood bottle, curved glass cannulae, and transfusion needles",
+          "caption": "Captain Oswald Robertson’s Portable Blood Transfusion Case (1917, Science Museum / Wellcome Collection L0058180): Fitted with War Office \"DIRECTIONS FOR USE\" inside the lid, a graduated 900 cc glass bottle for citrated universal Group O blood, rubber stoppers, and sterile needles used at the Battle of Cambrai.",
           "concept_widget": {
             "type": "profile_deck",
             "eyebrow": "Interactive Transfusion Breakthroughs",
@@ -47426,90 +47508,7 @@ export default {
                 "takeaway": "Ahead of the November 1917 Cambrai tank offensive, US/RAMC Captain Oswald Robertson pre-collected universal Group O blood up to 26 days in advance—resuscitating casualties in shock before surgery."
               }
             ]
-          },
-          "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b4_transfusion_bottle_l0058184.jpg",
-          "image_alt": "First World War portable wooden British military blood transfusion set case stencilled TRANSFUSION SET, held by the Wellcome Collection",
-          "caption": "Portable Military Blood Transfusion Set Case (First World War, Wellcome Collection L0058184): Before sodium citrate solved clotting in 1915, emergency transfusions required cumbersome direct donor-to-patient equipment that could rarely keep pace with frontline blood loss.",
-          "default_visual_mode": "plate"
-        },
-        {
-          "act": 2,
-          "title": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
-          "theme_heading": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Also in **1915**, New York physician **Richard Weil** proved citrated blood could be stored refrigerated for up to **two days** before breaking down. While that 48-hour shelf life helped nearby operations, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives. In **1916**, researchers Peyton Rous and J. R. Turner cracked cellular starvation.</p><p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose mixture nourished red blood cells outside the body inside chilled insulated iceboxes. Refrigerated citrated-glucose blood remained safe for emergency transfusion for **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>",
-          "isReversed": false,
-          "sources": [
-            {
-              "id": "med_l26_source_rous_turner",
-              "letter": "B",
-              "title": "Source B: Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916)",
-              "type": "written",
-              "caption": "Pioneering laboratory paper by Rous and Turner establishing that combining citrate with glucose and refrigeration kept blood viable for weeks in 1916.",
-              "desc": "Pioneering laboratory paper by Rous and Turner establishing that combining citrate with glucose and refrigeration kept blood viable for weeks in 1916.",
-              "provenance": "Journal of Experimental Medicine, Vol. 23, Rockefeller Institute, New York, 1916.",
-              "citation": "Journal of Experimental Medicine, Vol. 23, Rockefeller Institute, New York, 1916.",
-              "intro": "From Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916).",
-              "source_context": "Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916). In 1916, Rous and Turner proved that adding glucose to citrated blood and chilling it allowed red blood cells to survive for up to 4 weeks, laying the scientific foundation for blood banks. **Hinge Question:** Why was the addition of glucose crucial for extending the viable storage life of donated blood?",
-              "context": "In 1916, Rous and Turner proved that adding glucose to citrated blood and chilling it allowed red blood cells to survive for up to 4 weeks, laying the scientific foundation for blood banks.",
-              "question_badge": "Western Front Evidence Analysis",
-              "question_type": "Evidence Analysis",
-              "model_answer": "Citrated red blood cells still burst and decayed within 48 hours unless nourished. Mixing **sodium citrate with dextrose sugar** and chilling bottles on ice kept red blood cells alive for **up to four weeks (28 days)**—meaning blood could finally be collected *in advance* of a battle!",
-              "teacher_notes": {
-                "source_context": "In 1916, Rous and Turner proved that adding glucose to citrated blood and chilling it allowed red blood cells to survive for up to 4 weeks, laying the scientific foundation for blood banks.",
-                "hinge_question": "Why was the addition of glucose crucial for extending the viable storage life of donated blood?"
-              },
-              "text": "While sodium citrate prevents immediate clotting, erythrocytes deteriorate rapidly unless provided with chemical nutrition. By combining sodium citrate with a dextrose (glucose) solution and maintaining the mixture in chilled containers, human red blood cells can be preserved in vitro for upwards of four weeks without haemolysis. Cells preserved in this citrate-dextrose medium remain viable and retain their full oxygen-carrying capacity when re-infused into an animal model.",
-              "question": "Why was Peyton Rous and Joseph Turner’s 1916 citrate-dextrose (glucose) solution (Source B) the decisive breakthrough that turned indirect transfusion into true blood banking?",
-              "content": "While sodium citrate prevents immediate clotting, erythrocytes deteriorate rapidly unless provided with chemical nutrition. By combining sodium citrate with a dextrose (glucose) solution and maintaining the mixture in chilled containers, human red blood cells can be preserved in vitro for upwards of four weeks without haemolysis. Cells preserved in this citrate-dextrose medium remain viable and retain their full oxygen-carrying capacity when re-infused into an animal model.",
-              "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sB.mp3",
-              "studio_voice_label": "Dr. Francis Peyton Rous and Dr.…",
-              "hinge_question": "Why was the addition of glucose crucial for extending the viable storage life of donated blood?"
-            }
-          ],
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Also in **1915**, New York physician **Richard Weil** proved citrated blood could be stored refrigerated for up to **two days** before breaking down. While that 48-hour shelf life helped nearby operations, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives. In **1916**, researchers Peyton Rous and J. R. Turner cracked cellular starvation.</p><p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose mixture nourished red blood cells outside the body inside chilled insulated iceboxes. Refrigerated citrated-glucose blood remained safe for emergency transfusion for **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>",
-          "theme": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
-          "paragraphs": [
-            "<p><span class=\"para-ref\">[2.1]</span> Even with sodium citrate preventing clots, bottled blood still deteriorated **within forty-eight hours** as red blood cells starved and broke down. That two-day shelf life stopped Casualty Clearing Stations stockpiling blood ahead of major attacks. In **1916**, American researchers **Peyton Rous** and J. R. Turner solved cellular starvation at the Rockefeller Institute in New York.</p>",
-            "<p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose solution nourished red blood cells outside human veins when glass bottles were chilled inside insulated iceboxes. Refrigerated citrated-glucose blood stayed fresh and safe for emergency transfusion **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>"
-          ],
-          "image": "/images/med_stage_peyton_rous_blood_storage.jpg",
-          "caption": "RAMC Western Front Blood-Citrate Transfusion Set (United Kingdom, 1917, Wellcome Collection): Building on Lewisohn's sodium citrate and Rous and Turner's citrate-dextrose (glucose) refrigeration research, graduated 900 cc glass bottles ('500 c.c. Blood / 160 c.c. Citrate') enabled stored donor blood to be stockpiled ahead of battle.",
-          "image_alt": "Museum photograph of a 1917 British Western Front blood transfusion kit showing a graduated 900 cc citrate-blood glass bottle, cannulae, needles, and wooden field case"
-        },
-        {
-          "act": 3,
-          "title": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
-          "theme_heading": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> In autumn **1917**, Canadian-American RAMC medical officer **Captain Oswald Robertson** combined Lewisohn's citrate and Rous-Turner glucose for the creation of a **blood bank** for the Battle of Cambrai. Preparing ahead of November's surprise tank offensive, Robertson bled healthy universal Type O donors behind British lines.</p><p><span class=\"para-ref\">[3.2]</span> Robertson stockpiled twenty-two citrated-glucose glass bottles packed inside **iced ammunition boxes** insulated with sawdust at a forward resuscitation station. During the November battle, he transfused twenty critically shocked casualties suffering catastrophic blood loss who had been deemed beyond surgical help. Remarkably, **eleven of the twenty** severely wounded casualties survived, proving pre-stored battlefield blood banks saved hopeless cases.</p>",
-          "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b2_robertson_transfusion_kit_l0058180.jpg",
-          "sources": [
-            {
-              "id": "med_l26_source_b",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917)",
-              "citation": "British Medical Journal (June 1918) / Wellcome Collection (Public Domain).",
-              "content": "During the Battle of Cambrai in November 1917, we established an experimental 'blood depot' at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose (glucose) to nourish the red blood cells. The bottles were packed in wooden chests insulated with sawdust and ice.\nOver the next fortnight, twenty patients suffering from severe shock, pallor, and imperceptible pulses due to massive haemorrhage were transfused with blood stored for up to twenty-six days. In eleven cases, the transfusions produced an immediate resurrection: blood pressure rose steadily, colour returned to the lips, and the men survived extensive emergency operations who would otherwise have perished of collapse on the table.",
-              "teacher_notes": {
-                "source_context": "Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army."
-              },
-              "text": "During the Battle of Cambrai in November 1917, we established an experimental 'blood depot' at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose (glucose) to nourish the red blood cells. The bottles were packed in wooden chests insulated with sawdust and ice.\nOver the next fortnight, twenty patients suffering from severe shock, pallor, and imperceptible pulses due to massive haemorrhage were transfused with blood stored for up to twenty-six days. In eleven cases, the transfusions produced an immediate resurrection: blood pressure rose steadily, colour returned to the lips, and the men survived extensive emergency operations who would otherwise have perished of collapse on the table.",
-              "source_context": "From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917). Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army. **Hinge Question:** Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?",
-              "question": "Study Source C. How useful is Source C for an enquiry into the development of blood transfusions on the Western Front by 1917?",
-              "model_answer": "Source C is highly useful clinical evidence from US Army doctor Captain Oswald Robertson recording the world’s first battlefield blood depot at Cambrai in November 1917, where 22 ice-packed bottles of citrate-dextrose Group O blood stored up to 26 days saved 11 of 20 shock-stricken casualties. However, it documents one experimental trial at Casualty Clearing Station No. 48 and does not by itself show how widely blood banks spread across the Western Front in 1918.",
-              "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sC.mp3",
-              "studio_voice_label": "From a Report by Captain Oswald…",
-              "hinge_question": "Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?"
-            }
-          ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> In autumn **1917**, Canadian-American RAMC medical officer **Captain Oswald Robertson** combined Lewisohn's citrate and Rous-Turner glucose for the creation of a **blood bank** for the Battle of Cambrai. Preparing ahead of November's surprise tank offensive, Robertson bled healthy universal Type O donors behind British lines.</p><p><span class=\"para-ref\">[3.2]</span> Robertson stockpiled twenty-two citrated-glucose glass bottles packed inside **iced ammunition boxes** insulated with sawdust at a forward resuscitation station. During the November battle, he transfused twenty critically shocked casualties suffering catastrophic blood loss who had been deemed beyond surgical help. Remarkably, **eleven of the twenty** severely wounded casualties survived, proving pre-stored battlefield blood banks saved hopeless cases.</p>",
-          "theme": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
-          "paragraphs": [
-            "<p><span class=\"para-ref\">[3.1]</span> In autumn **1917**, Canadian-American RAMC medical officer **Captain Oswald Robertson** combined Lewisohn's citrate and Rous-Turner glucose for the creation of a **blood bank** for the Battle of Cambrai. Preparing ahead of November's surprise tank offensive, Robertson bled healthy universal Type O donors behind British lines.</p>",
-            "<p><span class=\"para-ref\">[3.2]</span> Robertson stockpiled twenty-two citrated-glucose glass bottles packed inside **iced ammunition boxes** insulated with sawdust at a forward resuscitation station. During the November battle, he transfused twenty critically shocked casualties suffering catastrophic blood loss who had been deemed beyond surgical help. Remarkably, **eleven of the twenty** severely wounded casualties survived, proving pre-stored battlefield blood banks saved hopeless cases.</p>"
-          ],
-          "image_alt": "Open wooden British military blood transfusion case (1917) displaying War Office DIRECTIONS FOR USE inside the lid, a strapped graduated 900 cc glass citrate-blood bottle, curved glass cannulae, and transfusion needles",
-          "caption": "Captain Oswald Robertson’s Portable Blood Transfusion Case (1917, Science Museum / Wellcome Collection L0058180): Fitted with War Office \"DIRECTIONS FOR USE\" inside the lid, a graduated 900 cc glass bottle for citrated universal Group O blood, rubber stoppers, and sterile needles used at the Battle of Cambrai."
+          }
         },
         {
           "act": 4,

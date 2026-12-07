@@ -2335,102 +2335,9 @@
           "act_title": "Stage 2: The Polish Question and Liberated Europe — Why did rival Polish governments fracture Allied trust after Yalta?",
           "date_badge": "Feb–Mar 1945",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Behind Yalta’s warm photographs, sharp arguments over Poland soon cracked Allied trust. Britain had entered the war in 1939 to protect Polish sovereignty and supported the exiled democratic leaders known as the London Poles. Stalin, however, noted that Russia had suffered twenty-seven million wartime casualties and demanded a friendly Polish buffer zone against future invasions.</p><p class=\"prose-p\">At Yalta, Stalin signed the Declaration on Liberated Europe, promising free elections across Eastern Europe. Within weeks, however, Soviet secret police arrested sixteen non-communist Polish leaders invited for talks. Moscow shifted Poland’s borders west and backed the Lublin Polish Communist Government, alarming London and Washington.</p>",
-          "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 9 Historical Interpretations",
-            "title": "Who Broke the Grand Alliance (1945)? \"The Traditional View\" ↔ Mutual Fear ↔ \"The Modern View\"",
-            "default_index": 1,
-            "caption": "Slide or click across the three interpretations to weigh why historians disagree over who caused the 1945 breakdown between Yalta and Potsdam.",
-            "stops": [
-              {
-                "short_label": "1. The Traditional View",
-                "label": "The Traditional View: Stalin’s Expansion & Broken Promises",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Early Western historians blamed Joseph Stalin for tearing up Yalta’s Declaration on Liberated Europe, arresting democratic Poles, and forcing communist rule on Eastern Europe.",
-                "traits": [
-                  {
-                    "category": "Key Evidence",
-                    "glyph": "law",
-                    "value": "Yalta Free-Election Pledge Broken"
-                  },
-                  {
-                    "category": "Polish Action",
-                    "glyph": "leader",
-                    "value": "Pro-Soviet Lublin Regime Imposed"
-                  },
-                  {
-                    "category": "Core Motive",
-                    "glyph": "people",
-                    "value": "Aggressive Communist Empire-Building"
-                  },
-                  {
-                    "category": "US Role",
-                    "glyph": "language",
-                    "value": "Defensive Reaction to Soviet Takeovers"
-                  }
-                ]
-              },
-              {
-                "short_label": "2. Mutual Fear",
-                "label": "Balanced Synthesis: A Tragic Spiral of Mutual Fear",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Later historians argue neither side wanted a new war in 1945, but Soviet security fears after 27 million dead collided with Western democratic principles.",
-                "traits": [
-                  {
-                    "category": "Soviet Trauma",
-                    "glyph": "people",
-                    "value": "27m War Dead → Demand for Buffer Zone"
-                  },
-                  {
-                    "category": "Western Principle",
-                    "glyph": "law",
-                    "value": "1939 War Fought for Polish Freedom"
-                  },
-                  {
-                    "category": "Leadership Shift",
-                    "glyph": "leader",
-                    "value": "FDR’s Death Brought Tougher Truman"
-                  },
-                  {
-                    "category": "Key Historian",
-                    "glyph": "language",
-                    "value": "John Lewis Gaddis (Post-Revisionist)"
-                  }
-                ]
-              },
-              {
-                "short_label": "3. The Modern View",
-                "label": "The Modern View (Revisionist): US Dollar & Atomic Diplomacy",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "summary": "Revisionist historians since the 1960s argue Washington’s push for open capitalist markets and Truman’s atomic intimidation at Potsdam backed Moscow into a corner.",
-                "traits": [
-                  {
-                    "category": "Atomic Leverage",
-                    "glyph": "leader",
-                    "value": "16 July Trinity Test Used at Potsdam"
-                  },
-                  {
-                    "category": "Economic Push",
-                    "glyph": "law",
-                    "value": "US Demand for Open Capitalist Trade"
-                  },
-                  {
-                    "category": "Soviet Aim",
-                    "glyph": "people",
-                    "value": "Defensive Border Shield, Not World War"
-                  },
-                  {
-                    "category": "Key Historian",
-                    "glyph": "language",
-                    "value": "William Appleman Williams (1959)"
-                  }
-                ]
-              }
-            ]
-          }
+          "image": "/images/aqa_cold_war/l01_b2_yalta_big_three_1945.jpg",
+          "image_alt": "Winston Churchill, Franklin D. Roosevelt, and Joseph Stalin seated in the courtyard of Livadia Palace at the Yalta Conference in February 1945",
+          "caption": "Churchill, Roosevelt, and Stalin at Yalta (February 1945): despite warm courtyard photographs, sharp disputes over Poland’s borders and “free elections” under the Declaration on Liberated Europe exposed deep cracks in the Grand Alliance."
         },
         {
           "act": 3,
@@ -2535,7 +2442,103 @@
           "caption": "Allied Commanders Before the Ruined Brandenburg Gate in Four-Sector Berlin (12 July 1945, Official War Office Photograph, IWM): Clashes at Potsdam over Stalin’s $20 billion reparations demand left Germany carved into separate economic zones and ended the wartime Grand Alliance.",
           "act_title": "Stage 5: German Reparations and Division — How did disputes over German reparations fracture the Grand Alliance?",
           "date_badge": "Aug 1945",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across eastern Germany in summer 1945, Soviet troops dismantled factories and railway lines to ship home as war damages, or reparations. Because Nazi invasion had ruined western Russia, Stalin demanded $20 billion in German reparations, with $10 billion going straight to the USSR. Truman and Attlee refused, remembering how crushing reparations had wrecked the Weimar Republic after 1919.</p><p class=\"prose-p\">Supervised by the Allied Control Council, each power took reparations mainly from its own share of the four occupation zones. Moscow also traded eastern food for limited western factory machines. Splitting Germany’s economy by zone ended the wartime Grand Alliance and hardened Europe into two rival camps.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across eastern Germany in summer 1945, Soviet troops dismantled factories and railway lines to ship home as war damages, or reparations. Because Nazi invasion had ruined western Russia, Stalin demanded $20 billion in German reparations, with $10 billion going straight to the USSR. Truman and Attlee refused, remembering how crushing reparations had wrecked the Weimar Republic after 1919.</p><p class=\"prose-p\">Supervised by the Allied Control Council, each power took reparations mainly from its own share of the four occupation zones. Moscow also traded eastern food for limited western factory machines. Splitting Germany’s economy by zone ended the wartime Grand Alliance and hardened Europe into two rival camps.</p>",
+          "concept_widget": {
+            "type": "spectrum_slider",
+            "eyebrow": "Year 9 Historical Interpretations",
+            "title": "Who Broke the Grand Alliance (1945)? \"The Traditional View\" ↔ Mutual Fear ↔ \"The Modern View\"",
+            "default_index": 1,
+            "caption": "Slide or click across the three interpretations to weigh why historians disagree over who caused the 1945 breakdown between Yalta and Potsdam.",
+            "stops": [
+              {
+                "short_label": "1. The Traditional View",
+                "label": "The Traditional View: Stalin’s Expansion & Broken Promises",
+                "color": "#ef4444",
+                "bg_color": "rgba(239, 68, 68, 0.2)",
+                "summary": "Early Western historians blamed Joseph Stalin for tearing up Yalta’s Declaration on Liberated Europe, arresting democratic Poles, and forcing communist rule on Eastern Europe.",
+                "traits": [
+                  {
+                    "category": "Key Evidence",
+                    "glyph": "law",
+                    "value": "Yalta Free-Election Pledge Broken"
+                  },
+                  {
+                    "category": "Polish Action",
+                    "glyph": "leader",
+                    "value": "Pro-Soviet Lublin Regime Imposed"
+                  },
+                  {
+                    "category": "Core Motive",
+                    "glyph": "people",
+                    "value": "Aggressive Communist Empire-Building"
+                  },
+                  {
+                    "category": "US Role",
+                    "glyph": "language",
+                    "value": "Defensive Reaction to Soviet Takeovers"
+                  }
+                ]
+              },
+              {
+                "short_label": "2. Mutual Fear",
+                "label": "Balanced Synthesis: A Tragic Spiral of Mutual Fear",
+                "color": "#f59e0b",
+                "bg_color": "rgba(245, 158, 11, 0.2)",
+                "summary": "Later historians argue neither side wanted a new war in 1945, but Soviet security fears after 27 million dead collided with Western democratic principles.",
+                "traits": [
+                  {
+                    "category": "Soviet Trauma",
+                    "glyph": "people",
+                    "value": "27m War Dead → Demand for Buffer Zone"
+                  },
+                  {
+                    "category": "Western Principle",
+                    "glyph": "law",
+                    "value": "1939 War Fought for Polish Freedom"
+                  },
+                  {
+                    "category": "Leadership Shift",
+                    "glyph": "leader",
+                    "value": "FDR’s Death Brought Tougher Truman"
+                  },
+                  {
+                    "category": "Key Historian",
+                    "glyph": "language",
+                    "value": "John Lewis Gaddis (Post-Revisionist)"
+                  }
+                ]
+              },
+              {
+                "short_label": "3. The Modern View",
+                "label": "The Modern View (Revisionist): US Dollar & Atomic Diplomacy",
+                "color": "#38bdf8",
+                "bg_color": "rgba(56, 189, 248, 0.2)",
+                "summary": "Revisionist historians since the 1960s argue Washington’s push for open capitalist markets and Truman’s atomic intimidation at Potsdam backed Moscow into a corner.",
+                "traits": [
+                  {
+                    "category": "Atomic Leverage",
+                    "glyph": "leader",
+                    "value": "16 July Trinity Test Used at Potsdam"
+                  },
+                  {
+                    "category": "Economic Push",
+                    "glyph": "law",
+                    "value": "US Demand for Open Capitalist Trade"
+                  },
+                  {
+                    "category": "Soviet Aim",
+                    "glyph": "people",
+                    "value": "Defensive Border Shield, Not World War"
+                  },
+                  {
+                    "category": "Key Historian",
+                    "glyph": "language",
+                    "value": "William Appleman Williams (1959)"
+                  }
+                ]
+              }
+            ]
+          }
         }
       ],
       "video": [

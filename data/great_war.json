@@ -2300,102 +2300,9 @@
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In March 1890, Germany’s impatient twenty-nine-year-old emperor, Kaiser Wilhelm II, forced veteran Chancellor Otto von Bismarck to resign. Tired of cautious European diplomacy, Wilhelm wanted bold overseas prestige instead. He launched an aggressive foreign course called <em>Weltpolitik</em>, or \"World Policy\", to turn industrial Germany into a global power.</p><p class=\"prose-p\">Wilhelm envied older empires and wanted Germany to have a global empire like Britain and France. His ministers loudly demanded Germany’s rightful \"place in the sun\" across Africa and the Pacific. Winning distant colonies, however, required building an ocean battlefleet strong enough to challenge Great Britain.</p>",
-          "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Foreign Policy Shift",
-            "title": "Bismarck’s Cautious Diplomacy (1871–90) ↔ Wilhelm II’s \"Weltpolitik\" (1890–1911)",
-            "default_index": 0,
-            "caption": "Slide or click across the three stages to compare how Germany’s foreign policy changed dramatically after 1890.",
-            "stops": [
-              {
-                "short_label": "1. Bismarck (1871–90)",
-                "label": "Bismarck’s Cautious Balance (\"Satiated Power\")",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Bismarck declared Germany a satisfied European power, avoiding overseas naval clashes with Britain and keeping Russia friendly so France stayed isolated.",
-                "traits": [
-                  {
-                    "category": "Main Priority",
-                    "glyph": "law",
-                    "value": "European Stability & Peace"
-                  },
-                  {
-                    "category": "Russian Tie",
-                    "glyph": "leader",
-                    "value": "1887 Reinsurance Treaty Kept"
-                  },
-                  {
-                    "category": "Colonial View",
-                    "glyph": "language",
-                    "value": "Wary of Expensive Colonies"
-                  },
-                  {
-                    "category": "Impact on Britain",
-                    "glyph": "people",
-                    "value": "No Naval Threat to Royal Navy"
-                  }
-                ]
-              },
-              {
-                "short_label": "2. 1890 Dismissal",
-                "label": "1890 Turning Point: \"Dropping the Pilot\"",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Ambitious 29-year-old Kaiser Wilhelm II forced Bismarck to resign in March 1890 and refused to renew the secret Reinsurance Treaty with Russia.",
-                "traits": [
-                  {
-                    "category": "Decision Maker",
-                    "glyph": "leader",
-                    "value": "Kaiser Wilhelm II Takes Control"
-                  },
-                  {
-                    "category": "Fatal Blunder",
-                    "glyph": "law",
-                    "value": "Russian Treaty Dropped (1890)"
-                  },
-                  {
-                    "category": "1894 Result",
-                    "glyph": "people",
-                    "value": "France & Russia Sign Alliance"
-                  },
-                  {
-                    "category": "Strategic Cost",
-                    "glyph": "language",
-                    "value": "Two-Front Nightmare Created"
-                  }
-                ]
-              },
-              {
-                "short_label": "3. Weltpolitik (1897–1911)",
-                "label": "Wilhelm II’s Aggressive \"Weltpolitik\" (\"World Policy\")",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Demanding \"a place in the sun\", Wilhelm built a battle fleet and staged gunboat crises in Morocco (1905, 1911) that drove Britain, France, and Russia together.",
-                "traits": [
-                  {
-                    "category": "Global Ambition",
-                    "glyph": "leader",
-                    "value": "\"A Place in the Sun\" (1897)"
-                  },
-                  {
-                    "category": "Naval Challenge",
-                    "glyph": "law",
-                    "value": "Tirpitz’s High Seas Fleet"
-                  },
-                  {
-                    "category": "Moroccan Tests",
-                    "glyph": "language",
-                    "value": "Tangier (1905) & Agadir (1911)"
-                  },
-                  {
-                    "category": "Backfire",
-                    "glyph": "people",
-                    "value": "Cemented Anglo-French Entente"
-                  }
-                ]
-              }
-            ]
-          }
+          "image": "/images/great_war/gw1_l2_cameo_kaiser_wilhelm_ii.jpg",
+          "image_alt": "Formal studio portrait of German Kaiser Wilhelm II in military uniform with the Pour le Mérite",
+          "caption": "Kaiser Wilhelm II: dismissing Bismarck in 1890, Wilhelm pursued Weltpolitik (“world policy”) and demanded Germany’s “place in the sun” through an expanding empire and battlefleet."
         },
         {
           "act": 3,
@@ -2556,7 +2463,103 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> In spring 1911, French troops marched into the Moroccan city of Fez to put down a rebellion. That July, Germany sent the gunboat <em>SMS Panther</em> to the Moroccan port of Agadir, sparking the Second Moroccan Crisis. British leaders feared Germany sought an Atlantic naval base threatening British sea routes.</p><p class=\"prose-p\">At London’s Mansion House, Britain’s finance minister, Chancellor of the Exchequer David Lloyd George, warned that Britain would fight before being pushed aside. Germany backed down in exchange for small strips of French Congo swamp. Twice humiliated in Morocco, Berlin grew convinced that hostile powers were encircling Germany.</p>",
           "image": "/units/great_war/assets/sms_panther_agadir_1911.jpg",
           "image_alt": "Archival naval photograph of the Imperial German Navy gunboat SMS Panther anchored on calm harbour water with twin funnels and white hull",
-          "caption": "The Second Moroccan Crisis — Gunboat SMS Panther (July 1911): Dispatched by Berlin to the Atlantic port of Agadir to intimidate France, provoking Chancellor David Lloyd George’s Mansion House warning that Britain would fight rather than accept humiliation."
+          "caption": "The Second Moroccan Crisis — Gunboat SMS Panther (July 1911): Dispatched by Berlin to the Atlantic port of Agadir to intimidate France, provoking Chancellor David Lloyd George’s Mansion House warning that Britain would fight rather than accept humiliation.",
+          "concept_widget": {
+            "type": "spectrum_slider",
+            "eyebrow": "Interactive Foreign Policy Shift",
+            "title": "Bismarck’s Cautious Diplomacy (1871–90) ↔ Wilhelm II’s \"Weltpolitik\" (1890–1911)",
+            "default_index": 0,
+            "caption": "Slide or click across the three stages to compare how Germany’s foreign policy changed dramatically after 1890.",
+            "stops": [
+              {
+                "short_label": "1. Bismarck (1871–90)",
+                "label": "Bismarck’s Cautious Balance (\"Satiated Power\")",
+                "color": "#10b981",
+                "bg_color": "rgba(16, 185, 129, 0.2)",
+                "summary": "Bismarck declared Germany a satisfied European power, avoiding overseas naval clashes with Britain and keeping Russia friendly so France stayed isolated.",
+                "traits": [
+                  {
+                    "category": "Main Priority",
+                    "glyph": "law",
+                    "value": "European Stability & Peace"
+                  },
+                  {
+                    "category": "Russian Tie",
+                    "glyph": "leader",
+                    "value": "1887 Reinsurance Treaty Kept"
+                  },
+                  {
+                    "category": "Colonial View",
+                    "glyph": "language",
+                    "value": "Wary of Expensive Colonies"
+                  },
+                  {
+                    "category": "Impact on Britain",
+                    "glyph": "people",
+                    "value": "No Naval Threat to Royal Navy"
+                  }
+                ]
+              },
+              {
+                "short_label": "2. 1890 Dismissal",
+                "label": "1890 Turning Point: \"Dropping the Pilot\"",
+                "color": "#f59e0b",
+                "bg_color": "rgba(245, 158, 11, 0.2)",
+                "summary": "Ambitious 29-year-old Kaiser Wilhelm II forced Bismarck to resign in March 1890 and refused to renew the secret Reinsurance Treaty with Russia.",
+                "traits": [
+                  {
+                    "category": "Decision Maker",
+                    "glyph": "leader",
+                    "value": "Kaiser Wilhelm II Takes Control"
+                  },
+                  {
+                    "category": "Fatal Blunder",
+                    "glyph": "law",
+                    "value": "Russian Treaty Dropped (1890)"
+                  },
+                  {
+                    "category": "1894 Result",
+                    "glyph": "people",
+                    "value": "France & Russia Sign Alliance"
+                  },
+                  {
+                    "category": "Strategic Cost",
+                    "glyph": "language",
+                    "value": "Two-Front Nightmare Created"
+                  }
+                ]
+              },
+              {
+                "short_label": "3. Weltpolitik (1897–1911)",
+                "label": "Wilhelm II’s Aggressive \"Weltpolitik\" (\"World Policy\")",
+                "color": "#ef4444",
+                "bg_color": "rgba(239, 68, 68, 0.2)",
+                "summary": "Demanding \"a place in the sun\", Wilhelm built a battle fleet and staged gunboat crises in Morocco (1905, 1911) that drove Britain, France, and Russia together.",
+                "traits": [
+                  {
+                    "category": "Global Ambition",
+                    "glyph": "leader",
+                    "value": "\"A Place in the Sun\" (1897)"
+                  },
+                  {
+                    "category": "Naval Challenge",
+                    "glyph": "law",
+                    "value": "Tirpitz’s High Seas Fleet"
+                  },
+                  {
+                    "category": "Moroccan Tests",
+                    "glyph": "language",
+                    "value": "Tangier (1905) & Agadir (1911)"
+                  },
+                  {
+                    "category": "Backfire",
+                    "glyph": "people",
+                    "value": "Cemented Anglo-French Entente"
+                  }
+                ]
+              }
+            ]
+          }
         }
       ],
       "pair_share": {

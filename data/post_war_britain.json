@@ -2304,130 +2304,9 @@
             "studio_voice_label": "Sylvia Diggory"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On a freezing morning in December 1942, Londoners queued outside the government bookshop on Kingsway to buy an official civil service paper. Economist Sir William Beveridge had published <em>Social Insurance and Allied Services</em>. Known as the Beveridge Report, it quickly sold over 630,000 copies to hopeful wartime families.</p><p class=\"prose-p\">Beveridge urged Britain to slay five giants blocking reconstruction: Want (poverty), Disease, Ignorance, Squalor (slum housing), and Idleness (unemployment). Funded by shared national insurance, his blueprint promised \"cradle to grave\" security for every citizen. Sickness, old age, or unemployment would no longer push families into destitution.</p>",
-          "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Welfare Blueprint",
-            "title": "Beveridge’s 'Five Giants' & Labour’s Welfare State (1942–1948)",
-            "default_index": 0,
-            "caption": "Click each of Sir William Beveridge’s 'Five Giant Evils' (Cmd. 6404, Dec 1942) to see how post-war reforms tackled it 'from the cradle to the grave'.",
-            "items": [
-              {
-                "tab_label": "1. Want (Poverty)",
-                "title": "Slaying 'Want' — Universal Social Security",
-                "dates": "Family Allowances (1945) • National Insurance (1946) • National Assistance (1948)",
-                "badge": "End of Destitution",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pre-War Problem",
-                    "value": "Hated 1930s Means Test & Victorian Workhouses"
-                  },
-                  {
-                    "label": "1946 Insurance",
-                    "value": "Compulsory Weekly Stamp for Sickness & Pensions"
-                  },
-                  {
-                    "label": "1948 Safety Net",
-                    "value": "National Assistance Act Abolished the Poor Law"
-                  }
-                ],
-                "takeaway": "Workers, employers, and the state paid into one national fund so sickness, old age, widowhood, or job loss never again plunged families into the workhouse."
-              },
-              {
-                "tab_label": "2. Disease (Illness)",
-                "title": "Slaying 'Disease' — The National Health Service",
-                "dates": "NHS Act (Nov 1946) • 'Appointed Day' Launch (5 July 1948)",
-                "badge": "Free at Point of Need",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pre-War Problem",
-                    "value": "Women & Children Charged Fees for GP Visits"
-                  },
-                  {
-                    "label": "Architect",
-                    "value": "Health Minister Aneurin 'Nye' Bevan"
-                  },
-                  {
-                    "label": "Core Principle",
-                    "value": "Funded by General Taxation — Free for All"
-                  }
-                ],
-                "takeaway": "Overcoming BMA doctors’ resistance by allowing consultants private pay-beds, Bevan nationalised 2,688 hospitals and made GP, hospital, dental, and optical care free."
-              },
-              {
-                "tab_label": "3. Ignorance",
-                "title": "Slaying 'Ignorance' — Free Secondary Education",
-                "dates": "Butler Education Act (1944) • School Leaving Age Raised to 15 (1947)",
-                "badge": "Secondary School for All",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pre-War Problem",
-                    "value": "80% Left Elementary School at Age 14 Due to Fees"
-                  },
-                  {
-                    "label": "1944 Reform",
-                    "value": "Abolished Fees at All State Secondary Schools"
-                  },
-                  {
-                    "label": "Tripartite System",
-                    "value": "11-Plus Exam: Grammar, Technical & Secondary Modern"
-                  }
-                ],
-                "takeaway": "Every child gained free secondary schooling to age 15 (implemented by Labour in 1947), opening university pathways to working-class grammar-school pupils."
-              },
-              {
-                "tab_label": "4. Squalor (Slums)",
-                "title": "Slaying 'Squalor' — Council Homes & New Towns",
-                "dates": "New Towns Act (1946) • Town & Country Planning Act (1947)",
-                "badge": "1M+ Post-War Homes",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "1945 Crisis",
-                    "value": "4M Homes Damaged or Destroyed in the Blitz"
-                  },
-                  {
-                    "label": "Council Build",
-                    "value": "Over 1 Million New Homes Built by 1951 (80% Council)"
-                  },
-                  {
-                    "label": "New Towns",
-                    "value": "Stevenage, Crawley, Harlow & Milton Keynes Planned"
-                  }
-                ],
-                "takeaway": "Emergency prefabs, spacious council estates with indoor bathrooms, and green-belt New Towns replaced bombed-out Victorian back-to-back slums."
-              },
-              {
-                "tab_label": "5. Idleness (Jobs)",
-                "title": "Slaying 'Idleness' — Full Employment & Nationalisation",
-                "dates": "1944 White Paper • 1946–49 Public Ownership Acts",
-                "badge": "Full Employment",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pre-War Trauma",
-                    "value": "nearly 3 Million Unemployed in 1932 & Jarrow March"
-                  },
-                  {
-                    "label": "State Ownership",
-                    "value": "Coal (1947), Railways, Electricity, Gas & Bank of England"
-                  },
-                  {
-                    "label": "1948 Jobless Rate",
-                    "value": "Held Below 2% Through Keynesian Investment"
-                  }
-                ],
-                "takeaway": "By managing demand and taking 20% of vital industries into public ownership, Attlee’s government kept post-war workers in steady wages able to fund National Insurance."
-              }
-            ]
-          }
+          "image": "/images/aqa_health_people/l15_b5_beveridge_report_1942.jpg",
+          "image_alt": "Original November 1942 HMSO title page of Social Insurance and Allied Services, Report by Sir William Beveridge (Cmd. 6404)",
+          "caption": "Original cover of the Beveridge Report (November 1942, Cmd. 6404): selling over 600,000 copies, Sir William Beveridge’s wartime bestseller urged Britain to slay the “Five Giants” of Want, Disease, Ignorance, Squalor, and Idleness."
         },
         {
           "act": 3,
@@ -2596,7 +2475,131 @@
             "image_alt": "Pair of 1948 standard-issue translucent pink cellulose-acetate NHS spectacles with round lenses and curved wire earpieces photographed on a dark background (Wellcome Collection L0059061)",
             "question": "Why did the provision of free spectacles and dental care generate an unprecedented rush of patients in the summer of 1948?"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> On 5 July 1948, Welsh Health Minister Aneurin Bevan launched the National Health Service (NHS) at Park Hospital near Manchester. Thirteen-year-old patient Sylvia Diggory shook his hand on the ward. Months earlier, doctors in the British Medical Association (BMA) had threatened a boycott, fearing lower pay as state employees.</p><p class=\"prose-p\">Bevan won senior consultants over with private-bed pay, joking that he had \"stuffed their mouths with gold\". Opening on schedule, the NHS guaranteed universal medical care free at the point of delivery. Across Britain, mothers no longer had to count coins before calling a doctor.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> On 5 July 1948, Welsh Health Minister Aneurin Bevan launched the National Health Service (NHS) at Park Hospital near Manchester. Thirteen-year-old patient Sylvia Diggory shook his hand on the ward. Months earlier, doctors in the British Medical Association (BMA) had threatened a boycott, fearing lower pay as state employees.</p><p class=\"prose-p\">Bevan won senior consultants over with private-bed pay, joking that he had \"stuffed their mouths with gold\". Opening on schedule, the NHS guaranteed universal medical care free at the point of delivery. Across Britain, mothers no longer had to count coins before calling a doctor.</p>",
+          "concept_widget": {
+            "type": "profile_deck",
+            "eyebrow": "Year 9 Welfare Blueprint",
+            "title": "Beveridge’s 'Five Giants' & Labour’s Welfare State (1942–1948)",
+            "default_index": 0,
+            "caption": "Click each of Sir William Beveridge’s 'Five Giant Evils' (Cmd. 6404, Dec 1942) to see how post-war reforms tackled it 'from the cradle to the grave'.",
+            "items": [
+              {
+                "tab_label": "1. Want (Poverty)",
+                "title": "Slaying 'Want' — Universal Social Security",
+                "dates": "Family Allowances (1945) • National Insurance (1946) • National Assistance (1948)",
+                "badge": "End of Destitution",
+                "color": "#2563eb",
+                "bg_color": "rgba(37, 99, 235, 0.2)",
+                "metrics": [
+                  {
+                    "label": "Pre-War Problem",
+                    "value": "Hated 1930s Means Test & Victorian Workhouses"
+                  },
+                  {
+                    "label": "1946 Insurance",
+                    "value": "Compulsory Weekly Stamp for Sickness & Pensions"
+                  },
+                  {
+                    "label": "1948 Safety Net",
+                    "value": "National Assistance Act Abolished the Poor Law"
+                  }
+                ],
+                "takeaway": "Workers, employers, and the state paid into one national fund so sickness, old age, widowhood, or job loss never again plunged families into the workhouse."
+              },
+              {
+                "tab_label": "2. Disease (Illness)",
+                "title": "Slaying 'Disease' — The National Health Service",
+                "dates": "NHS Act (Nov 1946) • 'Appointed Day' Launch (5 July 1948)",
+                "badge": "Free at Point of Need",
+                "color": "#10b981",
+                "bg_color": "rgba(16, 185, 129, 0.2)",
+                "metrics": [
+                  {
+                    "label": "Pre-War Problem",
+                    "value": "Women & Children Charged Fees for GP Visits"
+                  },
+                  {
+                    "label": "Architect",
+                    "value": "Health Minister Aneurin 'Nye' Bevan"
+                  },
+                  {
+                    "label": "Core Principle",
+                    "value": "Funded by General Taxation — Free for All"
+                  }
+                ],
+                "takeaway": "Overcoming BMA doctors’ resistance by allowing consultants private pay-beds, Bevan nationalised 2,688 hospitals and made GP, hospital, dental, and optical care free."
+              },
+              {
+                "tab_label": "3. Ignorance",
+                "title": "Slaying 'Ignorance' — Free Secondary Education",
+                "dates": "Butler Education Act (1944) • School Leaving Age Raised to 15 (1947)",
+                "badge": "Secondary School for All",
+                "color": "#f59e0b",
+                "bg_color": "rgba(245, 158, 11, 0.2)",
+                "metrics": [
+                  {
+                    "label": "Pre-War Problem",
+                    "value": "80% Left Elementary School at Age 14 Due to Fees"
+                  },
+                  {
+                    "label": "1944 Reform",
+                    "value": "Abolished Fees at All State Secondary Schools"
+                  },
+                  {
+                    "label": "Tripartite System",
+                    "value": "11-Plus Exam: Grammar, Technical & Secondary Modern"
+                  }
+                ],
+                "takeaway": "Every child gained free secondary schooling to age 15 (implemented by Labour in 1947), opening university pathways to working-class grammar-school pupils."
+              },
+              {
+                "tab_label": "4. Squalor (Slums)",
+                "title": "Slaying 'Squalor' — Council Homes & New Towns",
+                "dates": "New Towns Act (1946) • Town & Country Planning Act (1947)",
+                "badge": "1M+ Post-War Homes",
+                "color": "#a855f7",
+                "bg_color": "rgba(168, 85, 247, 0.22)",
+                "metrics": [
+                  {
+                    "label": "1945 Crisis",
+                    "value": "4M Homes Damaged or Destroyed in the Blitz"
+                  },
+                  {
+                    "label": "Council Build",
+                    "value": "Over 1 Million New Homes Built by 1951 (80% Council)"
+                  },
+                  {
+                    "label": "New Towns",
+                    "value": "Stevenage, Crawley, Harlow & Milton Keynes Planned"
+                  }
+                ],
+                "takeaway": "Emergency prefabs, spacious council estates with indoor bathrooms, and green-belt New Towns replaced bombed-out Victorian back-to-back slums."
+              },
+              {
+                "tab_label": "5. Idleness (Jobs)",
+                "title": "Slaying 'Idleness' — Full Employment & Nationalisation",
+                "dates": "1944 White Paper • 1946–49 Public Ownership Acts",
+                "badge": "Full Employment",
+                "color": "#ef4444",
+                "bg_color": "rgba(239, 68, 68, 0.2)",
+                "metrics": [
+                  {
+                    "label": "Pre-War Trauma",
+                    "value": "nearly 3 Million Unemployed in 1932 & Jarrow March"
+                  },
+                  {
+                    "label": "State Ownership",
+                    "value": "Coal (1947), Railways, Electricity, Gas & Bank of England"
+                  },
+                  {
+                    "label": "1948 Jobless Rate",
+                    "value": "Held Below 2% Through Keynesian Investment"
+                  }
+                ],
+                "takeaway": "By managing demand and taking 20% of vital industries into public ownership, Attlee’s government kept post-war workers in steady wages able to fund National Insurance."
+              }
+            ]
+          }
         }
       ],
       "sources": [
@@ -4247,107 +4250,9 @@
             "question": "What does the official passenger manifest in Source B reveal about the skills and backgrounds of the Caribbean passengers on the Empire Windrush?"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Young people growing up in Jamaica, Trinidad, or Barbados learned British history at school and carried British passports. In July 1948, Clement Attlee’s government passed the British Nationality Act 1948. This law created one shared legal status called Citizens of UK and colonies (CUKC).</p><p class=\"prose-p\">Under the Act, all 800 million subjects across the British Empire and Commonwealth held unrestricted entry rights to live and work in Britain. They arrived not as foreign visitors, but as equal British citizens. Once settled, newcomers also held the immediate right to vote in British general elections.</p>",
-          "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Citizenship & Experience",
-            "title": "Invitation vs Reality (1948–1958): Why Windrush Pioneers Came & What They Faced",
-            "default_index": 0,
-            "caption": "Click each stage to compare Britain’s legal invitation to Commonwealth citizens with the everyday reality of life in 1950s Britain.",
-            "items": [
-              {
-                "tab_label": "1. Labour Shortage",
-                "title": "Post-War Reconstruction & Direct Recruitment",
-                "dates": "1945 – late 1950s",
-                "badge": "Rebuilding Britain",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Labour Deficit",
-                    "value": "Over 1 Million Workers Needed After WWII Losses"
-                  },
-                  {
-                    "label": "Key Employers",
-                    "value": "NHS Hospitals, British Rail & London Transport"
-                  },
-                  {
-                    "label": "Caribbean Drive",
-                    "value": "Direct Recruiting Offices Opened in Barbados & Jamaica"
-                  }
-                ],
-                "takeaway": "Many Caribbean arrivals—including returning RAF wartime servicemen—answered urgent British government appeals to staff hospitals, buses, railways, and factories."
-              },
-              {
-                "tab_label": "2. 1948 Act",
-                "title": "The British Nationality Act 1948 (Legal Equality)",
-                "dates": "Passed July 1948 (11 & 12 Geo. 6, c. 56)",
-                "badge": "Full Citizens (CUKC)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Legal Status",
-                    "value": "Citizen of the United Kingdom and Colonies (CUKC)"
-                  },
-                  {
-                    "label": "Scope",
-                    "value": "~800 Million Empire & Commonwealth Subjects"
-                  },
-                  {
-                    "label": "Statutory Rights",
-                    "value": "Unrestricted Entry, Work & Parliamentary Vote"
-                  }
-                ],
-                "takeaway": "Windrush passengers did not arrive as foreign immigrants: under British law they were equal British citizens holding British passports and full voting rights."
-              },
-              {
-                "tab_label": "3. The 'Colour Bar'",
-                "title": "Everyday Racism: The Informal 'Colour Bar'",
-                "dates": "1948 – 1965 (No Anti-Discrimination Laws)",
-                "badge": "Legal Vacuum",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Private Housing",
-                    "value": "'No Blacks, No Irish, No Dogs' Window Signs"
-                  },
-                  {
-                    "label": "Employment",
-                    "value": "Skilled Workers Pushed Into Low-Paid Shifts"
-                  },
-                  {
-                    "label": "Aug 1958 Crisis",
-                    "value": "White 'Teddy Boy' Mob Attacks in Notting Hill"
-                  }
-                ],
-                "takeaway": "Because British law contained zero bans on racial discrimination before 1965, landlords, banks, pubs, and employers openly excluded Black and Asian citizens."
-              },
-              {
-                "tab_label": "4. Self-Help",
-                "title": "Community Resilience: 'Pardner' Savings & Carnival",
-                "dates": "1950s – January 1959",
-                "badge": "Agency & Pride",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Housing Solution",
-                    "value": "'Pardner' / Susu Rotating Savings Bought Homes"
-                  },
-                  {
-                    "label": "Black Press",
-                    "value": "Claudia Jones Founded West Indian Gazette (1958)"
-                  },
-                  {
-                    "label": "Cultural Reply",
-                    "value": "Jan 1959 St Pancras Carnival → Notting Hill Carnival"
-                  }
-                ],
-                "takeaway": "Refused bank mortgages, Caribbean families pooled weekly 'pardner' funds to buy freehold houses and answered racist violence with political organisation and cultural pride."
-              }
-            ]
-          }
+          "image": "/images/migrants_britain/l13_b4_empire_windrush_arrival_june_1948.jpg",
+          "image_alt": "HMT Empire Windrush photographed in 1948 as she carried Caribbean Commonwealth citizens to Britain under the 1948 British Nationality Act",
+          "caption": "HMT Empire Windrush (1948): under the British Nationality Act 1948, all citizens of the UK and Colonies held equal legal right to live and work in Britain to help rebuild the post-war economy."
         },
         {
           "act": 3,
@@ -4666,7 +4571,108 @@
             "studio_audio": "/audio/sources/post_war_britain/lesson_3_sE.mp3",
             "studio_voice_label": "Claudia Jones Launches the Carib…"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> In late August 1958, white Teddy Boy gangs armed with iron bars and petrol bombs attacked Black residents in Notting Hill, London. Instead of protecting Black families, police officers frequently arrested residents who tried to defend their own homes.</p><p class=\"prose-p\">Trinidad-born activist Claudia Jones had recently founded the <em>West Indian Gazette</em> newspaper in Brixton. Refusing to let street terror silence her community, she answered hatred with public joy. In January 1959, she staged an indoor Caribbean Carnival at St Pancras Town Hall, planting the seed of London’s annual Notting Hill Carnival.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> In late August 1958, white Teddy Boy gangs armed with iron bars and petrol bombs attacked Black residents in Notting Hill, London. Instead of protecting Black families, police officers frequently arrested residents who tried to defend their own homes.</p><p class=\"prose-p\">Trinidad-born activist Claudia Jones had recently founded the <em>West Indian Gazette</em> newspaper in Brixton. Refusing to let street terror silence her community, she answered hatred with public joy. In January 1959, she staged an indoor Caribbean Carnival at St Pancras Town Hall, planting the seed of London’s annual Notting Hill Carnival.</p>",
+          "concept_widget": {
+            "type": "profile_deck",
+            "eyebrow": "Year 9 Citizenship & Experience",
+            "title": "Invitation vs Reality (1948–1958): Why Windrush Pioneers Came & What They Faced",
+            "default_index": 0,
+            "caption": "Click each stage to compare Britain’s legal invitation to Commonwealth citizens with the everyday reality of life in 1950s Britain.",
+            "items": [
+              {
+                "tab_label": "1. Labour Shortage",
+                "title": "Post-War Reconstruction & Direct Recruitment",
+                "dates": "1945 – late 1950s",
+                "badge": "Rebuilding Britain",
+                "color": "#2563eb",
+                "bg_color": "rgba(37, 99, 235, 0.2)",
+                "metrics": [
+                  {
+                    "label": "Labour Deficit",
+                    "value": "Over 1 Million Workers Needed After WWII Losses"
+                  },
+                  {
+                    "label": "Key Employers",
+                    "value": "NHS Hospitals, British Rail & London Transport"
+                  },
+                  {
+                    "label": "Caribbean Drive",
+                    "value": "Direct Recruiting Offices Opened in Barbados & Jamaica"
+                  }
+                ],
+                "takeaway": "Many Caribbean arrivals—including returning RAF wartime servicemen—answered urgent British government appeals to staff hospitals, buses, railways, and factories."
+              },
+              {
+                "tab_label": "2. 1948 Act",
+                "title": "The British Nationality Act 1948 (Legal Equality)",
+                "dates": "Passed July 1948 (11 & 12 Geo. 6, c. 56)",
+                "badge": "Full Citizens (CUKC)",
+                "color": "#10b981",
+                "bg_color": "rgba(16, 185, 129, 0.2)",
+                "metrics": [
+                  {
+                    "label": "Legal Status",
+                    "value": "Citizen of the United Kingdom and Colonies (CUKC)"
+                  },
+                  {
+                    "label": "Scope",
+                    "value": "~800 Million Empire & Commonwealth Subjects"
+                  },
+                  {
+                    "label": "Statutory Rights",
+                    "value": "Unrestricted Entry, Work & Parliamentary Vote"
+                  }
+                ],
+                "takeaway": "Windrush passengers did not arrive as foreign immigrants: under British law they were equal British citizens holding British passports and full voting rights."
+              },
+              {
+                "tab_label": "3. The 'Colour Bar'",
+                "title": "Everyday Racism: The Informal 'Colour Bar'",
+                "dates": "1948 – 1965 (No Anti-Discrimination Laws)",
+                "badge": "Legal Vacuum",
+                "color": "#ef4444",
+                "bg_color": "rgba(239, 68, 68, 0.2)",
+                "metrics": [
+                  {
+                    "label": "Private Housing",
+                    "value": "'No Blacks, No Irish, No Dogs' Window Signs"
+                  },
+                  {
+                    "label": "Employment",
+                    "value": "Skilled Workers Pushed Into Low-Paid Shifts"
+                  },
+                  {
+                    "label": "Aug 1958 Crisis",
+                    "value": "White 'Teddy Boy' Mob Attacks in Notting Hill"
+                  }
+                ],
+                "takeaway": "Because British law contained zero bans on racial discrimination before 1965, landlords, banks, pubs, and employers openly excluded Black and Asian citizens."
+              },
+              {
+                "tab_label": "4. Self-Help",
+                "title": "Community Resilience: 'Pardner' Savings & Carnival",
+                "dates": "1950s – January 1959",
+                "badge": "Agency & Pride",
+                "color": "#f59e0b",
+                "bg_color": "rgba(245, 158, 11, 0.2)",
+                "metrics": [
+                  {
+                    "label": "Housing Solution",
+                    "value": "'Pardner' / Susu Rotating Savings Bought Homes"
+                  },
+                  {
+                    "label": "Black Press",
+                    "value": "Claudia Jones Founded West Indian Gazette (1958)"
+                  },
+                  {
+                    "label": "Cultural Reply",
+                    "value": "Jan 1959 St Pancras Carnival → Notting Hill Carnival"
+                  }
+                ],
+                "takeaway": "Refused bank mortgages, Caribbean families pooled weekly 'pardner' funds to buy freehold houses and answered racist violence with political organisation and cultural pride."
+              }
+            ]
+          }
         }
       ],
       "sources": [

@@ -11421,47 +11421,9 @@
           "content": "<p><span class=\"para-ref\">[2.1]</span> In 1933, Germany’s army was still tiny, so Hitler moved cautiously while posing as a man of peace. In October 1933, he walked out of the <strong>Disarmament Conference (1933)</strong> and the League of Nations, claiming France had denied Germany equal rights. Behind closed doors, he immediately began expanding the army to 300,000 men and training Luftwaffe pilots in secret flying clubs.</p>\n<p><span class=\"para-ref\">[2.2]</span> Hitler’s first territorial gamble failed sharply during the <strong>Dollfuss Affair (1934)</strong>. In July 1934, Austrian Nazis—encouraged by Berlin—murdered Austrian Chancellor Engelbert Dollfuss in an attempted coup to force union with Germany. Furious at Nazi meddling on his northern border, Italian dictator Benito Mussolini rushed Italian divisions to the Brenner Pass. Too weak to fight, Hitler denied involvement and backed down—a clear lesson that united force could still stop him.</p>",
           "level_4": "Hitler quit the Disarmament Conference and League in October 1933 to rearm secretly, yet suffered a sharp setback in the July 1934 Dollfuss Affair when Mussolini moved Italian troops to the Austrian border to block an Austrian Nazi coup.",
           "prose_hash": "c36f02ceeb",
-          "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Testing the Waters (1933–36)",
-            "title": "How Hitler Escalated Step by Step Without Triggering Allied War",
-            "default_index": 0,
-            "caption": "Track Hitler’s careful escalation from cautious 1934 retreat to bold March 1936 gamble.",
-            "steps": [
-              {
-                "tab_label": "1. Exit (Oct 33)",
-                "date": "Geneva Walkout",
-                "badge": "Secret Rearm",
-                "color": "#0284c7",
-                "title": "Quitting Disarmament Conference & League (1933)",
-                "prose": "Hitler blamed French refusal to disarm and walked out of Geneva, beginning secret expansion of the German army and air force."
-              },
-              {
-                "tab_label": "2. Dollfuss (Jul 34)",
-                "date": "Setback ❌",
-                "badge": "Italy Blocks",
-                "color": "#047857",
-                "title": "Mussolini Halts Hitler in Austria (1934)",
-                "prose": "When Austrian Nazis murdered Chancellor Dollfuss, Mussolini rushed Italian troops to the Brenner Pass—proving firm deterrence still forced Hitler to retreat."
-              },
-              {
-                "tab_label": "3. 1935 Triumphs",
-                "date": "Saar & Naval Pact",
-                "badge": "Open Rearmament",
-                "color": "#b45309",
-                "title": "Saar Vote, Conscription & British Naval Deal",
-                "prose": "90% of Saarlanders voted German (Jan 1935); Hitler announced conscription and the Luftwaffe (Mar); Britain undermined Versailles via the Naval Agreement (Jun)."
-              },
-              {
-                "tab_label": "4. Rhineland (Mar 36)",
-                "date": "The Big Gamble",
-                "badge": "Allied Inaction",
-                "color": "#b91c1c",
-                "title": "22,000 Troops March In Unopposed (March 1936)",
-                "prose": "Exploiting the Abyssinian distraction, Hitler remilitarised the Rhineland with orders to retreat if France fought—yet Britain and France did nothing."
-              }
-            ]
-          }
+          "image": "/images/aqa_conflict_interwar/cinema/l09_dollfuss_funeral_vienna_1934.png",
+          "image_alt": "State funeral of assassinated Austrian Chancellor Engelbert Dollfuss in Vienna, July 1934, guarded by Austrian troops",
+          "caption": "State funeral of Austrian Chancellor Engelbert Dollfuss in Vienna (July 1934) after Austrian Nazis murdered him during a failed coup—showing Hitler’s early drive for Anschluss before Mussolini moved troops to the Brenner Pass."
         },
         {
           "id": "aqa_conflict_interwar_l9_s3",
@@ -11518,7 +11480,48 @@
           "image": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
           "image_alt": "Reference map showing Hitler’s step-by-step expansion starting with the Saar (1935) and Rhineland (March 1936)",
           "caption": "Reference Map: Hitler’s expansion steps from the Saar (1935) and Rhineland (March 1936) through Austria, Munich, and Poland (Hub GIS Studio).",
-          "image_align": "right"
+          "image_align": "right",
+          "concept_widget": {
+            "type": "causal_stepper",
+            "eyebrow": "Testing the Waters (1933–36)",
+            "title": "How Hitler Escalated Step by Step Without Triggering Allied War",
+            "default_index": 0,
+            "caption": "Track Hitler’s careful escalation from cautious 1934 retreat to bold March 1936 gamble.",
+            "steps": [
+              {
+                "tab_label": "1. Exit (Oct 33)",
+                "date": "Geneva Walkout",
+                "badge": "Secret Rearm",
+                "color": "#0284c7",
+                "title": "Quitting Disarmament Conference & League (1933)",
+                "prose": "Hitler blamed French refusal to disarm and walked out of Geneva, beginning secret expansion of the German army and air force."
+              },
+              {
+                "tab_label": "2. Dollfuss (Jul 34)",
+                "date": "Setback ❌",
+                "badge": "Italy Blocks",
+                "color": "#047857",
+                "title": "Mussolini Halts Hitler in Austria (1934)",
+                "prose": "When Austrian Nazis murdered Chancellor Dollfuss, Mussolini rushed Italian troops to the Brenner Pass—proving firm deterrence still forced Hitler to retreat."
+              },
+              {
+                "tab_label": "3. 1935 Triumphs",
+                "date": "Saar & Naval Pact",
+                "badge": "Open Rearmament",
+                "color": "#b45309",
+                "title": "Saar Vote, Conscription & British Naval Deal",
+                "prose": "90% of Saarlanders voted German (Jan 1935); Hitler announced conscription and the Luftwaffe (Mar); Britain undermined Versailles via the Naval Agreement (Jun)."
+              },
+              {
+                "tab_label": "4. Rhineland (Mar 36)",
+                "date": "The Big Gamble",
+                "badge": "Allied Inaction",
+                "color": "#b91c1c",
+                "title": "22,000 Troops March In Unopposed (March 1936)",
+                "prose": "Exploiting the Abyssinian distraction, Hitler remilitarised the Rhineland with orders to retreat if France fought—yet Britain and France did nothing."
+              }
+            ]
+          }
         }
       ],
       "workbook_stages": [
