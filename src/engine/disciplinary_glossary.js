@@ -1934,6 +1934,126 @@ export const MASTER_DISCIPLINARY_GLOSSARY = [
     ks2: true,
     variants: ['longships'],
   },
+  {
+    term: 'Consecrate',
+    definition: 'To formally declare a person or place sacred in a religious ceremony, such as anointing a new archbishop with holy oil.',
+    syllables: 'con-se-crate',
+    phonetic: 'KON-sih-krayt',
+    tier: '3',
+    variants: ['consecrated', 'consecrating', 'consecration'],
+  },
+  {
+    term: 'Vestments',
+    definition: 'Special ceremonial robes worn by priests and bishops during church services.',
+    syllables: 'vest-ments',
+    phonetic: 'VEST-muhnts',
+    tier: '3',
+    variants: ['vestment'],
+  },
+  {
+    term: 'Cloister',
+    definition: 'A covered stone walkway running around an open courtyard inside a cathedral or monastery.',
+    syllables: 'cloi-ster',
+    phonetic: 'KLOY-stuh',
+    tier: '3',
+    variants: ['cloisters'],
+  },
+  {
+    term: 'Pauper',
+    definition: 'A very poor person who relied on charity or begging to survive.',
+    syllables: 'pau-per',
+    phonetic: 'PAW-puh',
+    tier: '2',
+    variants: ['paupers'],
+  },
+  {
+    term: 'Hairshirt',
+    definition: 'A rough, itchy shirt woven from coarse animal hair, worn next to the skin to show religious humility and self-punishment.',
+    syllables: 'hair-shirt',
+    phonetic: 'HAIR-shurt',
+    tier: '3',
+    variants: ['hairshirts', 'goat hairshirt'],
+  },
+  {
+    term: 'Defrock',
+    definition: 'To officially strip a priest or churchman of his religious office and status as punishment.',
+    syllables: 'de-frock',
+    phonetic: 'dee-FROK',
+    tier: '3',
+    variants: ['defrocked', 'defrocking', 'unfrocking'],
+  },
+  {
+    term: 'Psalm',
+    definition: 'A sacred song or prayer from the Book of Psalms in the Bible; in medieval England, reading one in Latin could prove a person was a churchman.',
+    syllables: 'psalm',
+    phonetic: 'SAHM',
+    tier: '3',
+    variants: ['psalms', 'Latin psalm'],
+  },
+  {
+    term: 'Pilgrimage',
+    definition: "A religious journey to a holy place or saint's shrine to pray, give thanks, or seek healing.",
+    syllables: 'pil-grim-age',
+    phonetic: 'PIL-grim-ij',
+    tier: '3',
+    variants: ['pilgrimages', 'pilgrim', 'pilgrims'],
+  },
+  {
+    term: 'Canonise',
+    definition: 'To officially declare a dead person to be a saint of the Catholic Church.',
+    syllables: 'can-on-ise',
+    phonetic: 'KAN-uh-nyz',
+    tier: '3',
+    variants: ['canonised', 'canonising', 'canonisation'],
+  },
+  {
+    term: 'Shrine',
+    definition: 'A holy monument or decorated tomb built to honour a saint and visited by pilgrims.',
+    syllables: 'shrine',
+    phonetic: 'SHRYN',
+    tier: '3',
+    variants: ['shrines'],
+  },
+  {
+    term: 'Scourge',
+    definition: 'To whip someone severely, especially as an act of religious punishment or penance.',
+    syllables: 'scourge',
+    phonetic: 'SKURJ',
+    tier: '3',
+    variants: ['scourged', 'scourging'],
+  },
+  {
+    term: 'Penance',
+    definition: "A voluntary act of sorrow, prayer, or punishment performed to seek God's forgiveness for a sin.",
+    syllables: 'pen-ance',
+    phonetic: 'PEN-uhns',
+    tier: '3',
+    variants: ['penances'],
+  },
+  {
+    term: 'Relic',
+    definition: 'The preserved bones or belongings of a saint, treated as sacred objects in medieval Europe.',
+    syllables: 'rel-ic',
+    phonetic: 'REL-ik',
+    tier: '3',
+    variants: ['relics', 'holy relics'],
+  },
+  {
+    term: 'Lord Chancellor',
+    definition: "The king's chief minister and senior legal officer, responsible for running royal administration and sealing official documents.",
+    syllables: 'lord chan-cel-lor',
+    phonetic: 'lawd CHAN-suh-luh',
+    tier: '3',
+    variants: ['chancellor', 'chancellorship'],
+  },
+  {
+    term: 'Annul',
+    definition: 'To officially cancel a law, agreement, or marriage so it is treated as having no legal force.',
+    syllables: 'an-nul',
+    phonetic: 'uh-NUL',
+    tier: '2',
+    variants: ['annulled', 'annulling', 'annulment'],
+  },
 ];
 
 /**
@@ -2023,9 +2143,21 @@ export function buildComprehensiveVocabDict(lesson, unitData) {
     candidateKeys.forEach((termKey) => {
       setKey(termKey, meta);
 
-      // Auto-register regular plurals for single words
+      // Auto-register regular plurals for single words and multi-word noun phrases
       if (!termKey.endsWith('s') && !termKey.includes(' ') && termKey.length >= 4) {
         setKey(termKey + 's', meta);
+      } else if (termKey.includes(' ')) {
+        const lastSpace = termKey.lastIndexOf(' ');
+        const lastWord = termKey.slice(lastSpace + 1);
+        if (lastWord.length >= 4 && /^[a-z]+$/.test(lastWord) && !lastWord.endsWith('s')) {
+          if (/[^aeiou]y$/.test(lastWord)) {
+            setKey(termKey.slice(0, -1) + 'ies', meta);
+          } else if (/(?:ch|sh|x)$/.test(lastWord)) {
+            setKey(termKey + 'es', meta);
+          } else {
+            setKey(termKey + 's', meta);
+          }
+        }
       }
 
       // Auto-register common historical adjective/stem derivatives
@@ -2069,16 +2201,27 @@ export function buildComprehensiveVocabDict(lesson, unitData) {
     );
   });
 
-  // 2. Unit-wide vocabulary pool from all lessons in the active unit (priority 2)
-  if (unitData && Array.isArray(unitData.lessons)) {
-    unitData.lessons.forEach((l) => {
-      const vArr = (l.vocab || l.vocabulary || []).concat(
-        !l.vocab && !l.vocabulary && l.flashcards ? l.flashcards : [],
+  // 2a. Unit-wide glossary & vocab arrays/maps (priority 2)
+  if (unitData && Array.isArray(unitData.glossary)) {
+    unitData.glossary.forEach((g) => {
+      if (!g || typeof g !== 'object') return;
+      registerItem(
+        g.term || g.word,
+        g.definition || g.def || g.desc,
+        g.syllables,
+        g.phonetic,
+        g.tier,
+        g.variants,
+        2,
       );
-      vArr.forEach((v) => {
-        if (!v) return;
+    });
+  } else if (unitData && unitData.glossary && typeof unitData.glossary === 'object') {
+    Object.entries(unitData.glossary).forEach(([k, v]) => {
+      if (typeof v === 'string') {
+        registerItem(k, v, '', '', '2', [], 2);
+      } else if (v && typeof v === 'object') {
         registerItem(
-          v.term,
+          v.term || v.word || k,
           v.definition || v.def || v.desc,
           v.syllables,
           v.phonetic,
@@ -2086,9 +2229,49 @@ export function buildComprehensiveVocabDict(lesson, unitData) {
           v.variants,
           2,
         );
-      });
+      }
     });
   }
+
+  if (unitData && Array.isArray(unitData.vocab)) {
+    unitData.vocab.forEach((v) => {
+      if (!v || typeof v !== 'object') return;
+      registerItem(
+        v.term || v.word,
+        v.definition || v.def || v.desc,
+        v.syllables,
+        v.phonetic,
+        v.tier,
+        v.variants,
+        2,
+      );
+    });
+  }
+
+  // 2b. Unit-wide vocabulary pool from all lessons in the active unit (priority 2)
+  const unitLessons =
+    unitData && Array.isArray(unitData.lessons)
+      ? unitData.lessons
+      : unitData && Array.isArray(unitData.topics)
+        ? unitData.topics.flatMap((t) => (Array.isArray(t?.lessons) ? t.lessons : []))
+        : [];
+  unitLessons.forEach((l) => {
+    const vArr = (l.vocab || l.vocabulary || []).concat(
+      !l.vocab && !l.vocabulary && l.flashcards ? l.flashcards : [],
+    );
+    vArr.forEach((v) => {
+      if (!v) return;
+      registerItem(
+        v.term || v.word,
+        v.definition || v.def || v.desc,
+        v.syllables,
+        v.phonetic,
+        v.tier,
+        v.variants,
+        2,
+      );
+    });
+  });
 
   // 3. Current lesson vocabulary (priority 3 — highest priority & overrides)
   const currentVocab = (lesson && (lesson.vocab || lesson.vocabulary || [])) || [];
@@ -2130,7 +2313,7 @@ export function highlightGlossaryInProse(text, vocabDict, maxPerBlockOrOptions =
   const maxPerBlock = typeof opts.maxPerBlock === 'number' ? opts.maxPerBlock : 4;
   const lessonSeenRoots = opts.seenRoots instanceof Set ? opts.seenRoots : null;
   const excludedTerms = opts.excludedTerms instanceof Set ? opts.excludedTerms : null;
-  const skipInsideBoldForBaseline = opts.skipInsideBold !== false;
+  const skipInsideBoldForBaseline = opts.skipInsideBold === true;
 
   let processedText = text;
   let blockCount = 0;

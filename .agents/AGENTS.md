@@ -54,7 +54,8 @@ Read the matching `SKILL.md` in `.agents/skills/` before running specialized wor
    - **KS2 (7–11):** `50–85w`/block; avg `11–15` w/s (cap `<= 22w`); concrete nouns, short sensory sentences.
    - **KS3 (11–14):** `80–110w`/block (cap `120w`), 2 `<p>`/block; avg `14–18` w/s (cap `<= 25w`); accessible framing (*"The Traditional View"* vs *"The Modern View"*).
    - **GCSE (14–16, All Boards):** `110–140w`/block (cap `150w`), 2 `<p>`/block; avg `16–20` w/s (cap `<= 30w`; zero semicolon/em-dash marathons).
-   - **First-Mention & Jargon Ban:** Introduce every new person, place, title, and time-jump in plain English on first mention (zero cold *in media res* name-drops). Teach Tier-3 terms in context; ban decorative adult Tier-2 bloat (*syndicate, bullion, enclaves, bastions, pamphleteers, clamour, outsourcing, fiscal, austerity, titulary, supine, corvée, grandees, remission*) and US `-ize` spellings.
+   - **First-Mention & Jargon Ban:** Introduce new people, places, titles & time-jumps on first mention (no cold name-drops). Teach Tier-3 terms in context; ban decorative Tier-2 bloat (*syndicate, bullion, enclaves, bastions, pamphleteers, clamour, outsourcing, fiscal, austerity, titulary, supine, corvée, grandees, remission*) & US `-ize`.
+   - **Oral Read-Aloud Rhythm:** Never splice mid-sentence `—dictionary gloss—` speed bumps (`—poor beggars—`, `, or whip,`); keep authentic period nouns/verbs (*psalm, consecrated, ignited*), smooth cold sentence openers, and let `disciplinary_glossary.js` carry definitions.
    - **Key-Term Bolding Cap:** `1–3` bold spans/paragraph (hard cap `<= 4`; `<= 5w`/span unless a proper-noun title/act; never bold prose clauses).
 4. **Christine Counsell Storytelling & Zero AI/Edutainment Jargon:**
    - Ban corporate AI phrases (*"Specification Mastery & Synthesis"*, *"Holistic Framework"*) and never display **"Hinge"** in visible UI/print labels (use **`"Class Discussion"`** or **`"Quick Check"`**).

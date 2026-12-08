@@ -3928,12 +3928,13 @@ img::after {
 .vocab-word,
 .vocab-lens-term {
   position: relative;
-  border-bottom: 1.5px dotted #94a3b8;
+  border-bottom: 2px dotted #0284c7;
+  background-color: rgba(224, 242, 254, 0.24);
   cursor: pointer;
   color: inherit;
   font-weight: inherit;
-  padding: 0 1px;
-  border-radius: 2px;
+  padding: 0 2px;
+  border-radius: 3px;
   transition: all 0.2s ease;
 }
 
@@ -3941,8 +3942,8 @@ img::after {
 .vocab-word.active,
 .vocab-lens-term:hover,
 .vocab-lens-term.active {
-  border-bottom-color: #0284c7;
-  background-color: rgba(224, 242, 254, 0.55);
+  border-bottom-color: #0369a1;
+  background-color: rgba(186, 230, 253, 0.65);
   color: #0369a1;
 }
 

@@ -1042,6 +1042,7 @@ function auditUnit(unitId, auditOpts = {}) {
   const lessons = (data.lessons || []).filter((l) => !/assessment|masterclass/i.test(l.title || ''));
 
   const violations = [];
+  const oralWarnings = [];
   let unitWords = 0;
   let unitSents = 0;
   let unitSylls = 0;
@@ -1086,6 +1087,14 @@ function auditUnit(unitId, auditOpts = {}) {
       }
 
       const txt = stripHtml(raw);
+      const emGlossMatches = txt.match(/\u2014[^.\u2014]{3,50}\u2014/g) || [];
+      emGlossMatches.forEach((m) => {
+        oralWarnings.push(`${ref}: Mid-sentence em-dash aside/gloss "${m}" (check oral read-aloud rhythm)`);
+      });
+      const orGlossMatches = txt.match(/,\s+or\s+[a-z][a-z\s]{1,22},/g) || [];
+      orGlossMatches.forEach((m) => {
+        oralWarnings.push(`${ref}: Mid-sentence ", or ..." gloss "${m.trim()}" (check oral read-aloud rhythm)`);
+      });
       checkLexicalAndSpelling(raw, cohort, `${ref}:`, violations, {
         banMarian: cohort !== 'GCSE',
       });
@@ -1146,6 +1155,7 @@ function auditUnit(unitId, auditOpts = {}) {
     maxSent: unitMaxSent,
     readingAge: Number(readingAge.toFixed(1)),
     violations,
+    oralWarnings,
     lessonSummaries,
   };
 }
@@ -1175,6 +1185,10 @@ function main() {
         console.log(`⚠️  ${res.violations.length} violation(s) in ${res.unitId}:`);
         res.violations.forEach((v) => console.log(`   - ${v}`));
         totalViolations += res.violations.length;
+      }
+      if (res.oralWarnings.length > 0) {
+        console.log(`💡 ${res.oralWarnings.length} oral-rhythm warning(s) in ${res.unitId}:`);
+        res.oralWarnings.forEach((w) => console.log(`   - ${w}`));
       }
     }
     if (strict && totalViolations > 0) {
