@@ -992,6 +992,193 @@ function ensureTourStyles() {
       border-top: 1px solid rgba(148, 163, 184, 0.12);
       padding-top: 7px;
     }
+    .hrh-tour-question-btn {
+      background: rgba(245, 158, 11, 0.18);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.44);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+    .hrh-tour-question-btn:hover {
+      background: rgba(245, 158, 11, 0.28);
+      border-color: rgba(251, 191, 36, 0.75);
+      color: #ffffff;
+    }
+    .hrh-tour-question-btn.is-off {
+      background: rgba(15, 23, 42, 0.72);
+      color: #94a3b8;
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-question-btn {
+      background: rgba(148, 163, 184, 0.2);
+      color: #e2e8f0;
+      border-color: rgba(203, 213, 225, 0.42);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-question-btn.is-off {
+      background: rgba(15, 23, 42, 0.72);
+      color: #94a3b8;
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+    .hrh-tour-watch-strip {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 9px 22px;
+      background: linear-gradient(90deg, rgba(15, 23, 42, 0.98) 0%, rgba(30, 41, 59, 0.98) 50%, rgba(15, 23, 42, 0.98) 100%);
+      border-bottom: 1px solid rgba(251, 191, 36, 0.34);
+      z-index: 15;
+      box-sizing: border-box;
+      transition: opacity 0.25s ease;
+    }
+    .hrh-tour-watch-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      border-radius: 999px;
+      padding: 3px 10px;
+      white-space: nowrap;
+    }
+    .hrh-tour-watch-text {
+      font-size: clamp(0.95rem, 1.35vw, 1.15rem);
+      font-weight: 600;
+      line-height: 1.35;
+      color: #f8fafc;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .hrh-tour-dialog.is-visual-only .hrh-tour-watch-strip {
+      position: absolute;
+      top: 72px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: max-content;
+      max-width: min(940px, calc(100% - 32px));
+      border-radius: 12px;
+      border: 1px solid rgba(251, 191, 36, 0.38);
+      background: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      transition: top 0.3s ease, opacity 0.25s ease;
+    }
+    .hrh-tour-dialog.is-visual-only.is-chrome-idle .hrh-tour-watch-strip {
+      top: 14px;
+    }
+    .hrh-tour-dialog.is-question-hidden .hrh-tour-watch-strip {
+      display: none;
+    }
+    .hrh-tour-dialog.is-watch-hold-open .hrh-tour-watch-strip {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-watch-strip {
+      border-bottom-color: rgba(148, 163, 184, 0.34);
+    }
+    .hrh-tour-dialog.is-visual-only.is-solemn .hrh-tour-watch-strip {
+      border-color: rgba(148, 163, 184, 0.38);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-watch-badge {
+      color: #e2e8f0;
+      background: rgba(148, 163, 184, 0.24);
+      border-color: rgba(203, 213, 225, 0.4);
+    }
+    .hrh-tour-hold-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 12;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 20px 24px 24px;
+      background: linear-gradient(180deg, rgba(2, 6, 23, 0.04) 0%, rgba(2, 6, 23, 0.32) 48%, rgba(2, 6, 23, 0.86) 100%);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+      box-sizing: border-box;
+    }
+    .hrh-tour-hold-overlay.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .hrh-tour-hold-card {
+      max-width: 780px;
+      width: 100%;
+      background: linear-gradient(155deg, rgba(15, 23, 42, 0.94) 0%, rgba(30, 41, 59, 0.94) 100%);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(251, 191, 36, 0.44);
+      border-radius: 16px;
+      padding: 18px 24px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.6);
+      text-align: center;
+      color: #f8fafc;
+      box-sizing: border-box;
+      transform: translateY(10px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hrh-tour-hold-overlay.is-visible .hrh-tour-hold-card {
+      transform: translateY(0);
+    }
+    .hrh-tour-hold-eyebrow {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.36);
+      border-radius: 999px;
+      padding: 3px 11px;
+      margin-bottom: 9px;
+    }
+    .hrh-tour-hold-q {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.1rem, 2vw, 1.42rem);
+      line-height: 1.32;
+      color: #ffffff;
+      margin: 0 0 8px 0;
+      text-wrap: balance;
+    }
+    .hrh-tour-hold-tip {
+      font-size: 0.85rem;
+      line-height: 1.45;
+      color: #cbd5e1;
+      margin: 0 auto 14px auto;
+      max-width: 640px;
+    }
+    .hrh-tour-hold-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-hold-card {
+      border-color: rgba(148, 163, 184, 0.42);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-hold-eyebrow {
+      color: #e2e8f0;
+      background: rgba(148, 163, 184, 0.18);
+      border-color: rgba(203, 213, 225, 0.36);
+    }
     .hrh-mobile-cameo-pill {
       display: none !important;
     }
@@ -1003,15 +1190,44 @@ function ensureTourStyles() {
         padding: 10px 12px;
         gap: 8px;
       }
+      .hrh-tour-question-btn span,
       .hrh-tour-mode-btn span {
         display: none;
       }
+      .hrh-tour-question-btn,
       .hrh-tour-mode-btn {
         padding: 6px 9px;
+      }
+      .hrh-tour-dialog.is-visual-only .hrh-tour-watch-strip {
+        top: 64px;
+        width: calc(100% - 24px);
+        max-width: none;
+      }
+      .hrh-tour-dialog.is-visual-only.is-chrome-idle .hrh-tour-watch-strip {
+        top: 12px;
       }
     }
     @media (max-width: 640px) {
       .hrh-tour-title { font-size: 0.9rem; }
+      .hrh-tour-watch-strip {
+        padding: 7px 12px;
+        gap: 6px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+      }
+      .hrh-tour-watch-badge {
+        font-size: 0.62rem;
+        padding: 2px 8px;
+      }
+      .hrh-tour-watch-text {
+        font-size: 0.85rem;
+        line-height: 1.32;
+      }
+      .hrh-tour-hold-overlay { padding: 12px; }
+      .hrh-tour-hold-card { padding: 14px; border-radius: 12px; }
+      .hrh-tour-hold-eyebrow { font-size: 0.62rem; padding: 2px 8px; margin-bottom: 6px; }
+      .hrh-tour-hold-q { font-size: 1rem; line-height: 1.28; margin-bottom: 6px; }
+      .hrh-tour-hold-tip { font-size: 0.78rem; line-height: 1.38; margin-bottom: 10px; }
       .hrh-tour-subtitle-bar { font-size: 0.88rem; padding: 8px 12px; min-height: 76px; max-height: 112px; }
       .hrh-tour-music-btn span { display: none; }
       .hrh-overture-dilemma-overlay { padding: 10px 12px; }
@@ -1057,6 +1273,14 @@ function getSavedTourViewMode() {
   }
 }
 
+function escTourHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 export function openSourceTour(tourId) {
   const tour = SOURCE_TOUR_REGISTRY[tourId];
   if (!tour) return;
@@ -1071,6 +1295,33 @@ export function openSourceTour(tourId) {
   );
   const hasScore = Boolean(tour.scoreAudio);
   let viewMode = getSavedTourViewMode(); // 'full' (Words & Controls) | 'visual' (Visual Only)
+
+  let watchPrompt = null;
+  if (!isOverture && tour.watchQuestion) {
+    const rawQ =
+      typeof tour.watchQuestion === 'string'
+        ? { question: tour.watchQuestion }
+        : tour.watchQuestion;
+    const qText = String(rawQ?.question || '').trim();
+    if (qText) {
+      watchPrompt = {
+        eyebrow:
+          String(rawQ.eyebrow || '').trim() ||
+          (solemn ? 'LISTEN & REFLECT' : 'WATCH & LISTEN'),
+        question: qText,
+        holdEyebrow:
+          String(rawQ.holdEyebrow || '').trim() ||
+          (solemn
+            ? 'QUIET REFLECTION • BEFORE WE READ'
+            : '60-SECOND TURN & TALK • BEFORE WE READ'),
+        holdTip:
+          String(rawQ.holdTip || '').trim() ||
+          (solemn
+            ? 'Take a quiet moment to hold this question in mind before we begin reading.'
+            : 'Share one clue you heard and your best theory with your partner — or jot a quick note on your whiteboard.'),
+      };
+    }
+  }
 
   const modal = document.createElement('dialog');
   modal.className = 'hrh-tour-modal';
@@ -1181,6 +1432,39 @@ export function openSourceTour(tourId) {
       </div>`
       : '';
 
+  const watchStripHtml = watchPrompt
+    ? `
+      <div class="hrh-tour-watch-strip" data-tour-watch-strip role="region" aria-label="Watch and listen question">
+        <span class="hrh-tour-watch-badge"><i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${escTourHtml(watchPrompt.eyebrow)}</span>
+        <p class="hrh-tour-watch-text">${escTourHtml(watchPrompt.question)}</p>
+      </div>`
+    : '';
+
+  const watchHoldHtml = watchPrompt
+    ? `
+      <div class="hrh-tour-hold-overlay" data-tour-watch-hold aria-hidden="true">
+        <div class="hrh-tour-hold-card">
+          <div class="hrh-tour-hold-eyebrow">${escTourHtml(watchPrompt.holdEyebrow)}</div>
+          <h2 class="hrh-tour-hold-q">${escTourHtml(watchPrompt.question)}</h2>
+          <p class="hrh-tour-hold-tip">${escTourHtml(watchPrompt.holdTip)}</p>
+          <div class="hrh-tour-hold-actions">
+            <button type="button" class="hrh-overture-start-btn" data-tour-hold-close>
+              <span>Start Reading Lesson</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-hold-replay>
+              <i class="fa-solid fa-rotate-left"></i>
+              <span>Replay Scene</span>
+            </button>
+            <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-hold-dismiss title="Hide card and view full image">
+              <i class="fa-solid fa-image"></i>
+              <span>View Image</span>
+            </button>
+          </div>
+        </div>
+      </div>`
+    : '';
+
   modal.innerHTML = `
     <div class="hrh-tour-dialog ${isOverture ? 'is-overture' : ''} ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
       <div class="hrh-tour-header">
@@ -1200,6 +1484,13 @@ export function openSourceTour(tourId) {
                 </button>`
               : ''
           }
+          ${
+            watchPrompt
+              ? `<button type="button" class="hrh-tour-question-btn" data-tour-question-toggle aria-pressed="true" title="Show / hide Watch &amp; Listen board question (Key: Q)">
+                  <i class="fa-solid fa-circle-question"></i><span>Question</span>
+                </button>`
+              : ''
+          }
           <div class="hrh-tour-mode-switch" role="group" aria-label="Presentation view">
             <button type="button" class="hrh-tour-mode-btn ${viewMode === 'visual' ? 'is-active' : ''}" data-tour-mode="visual" aria-pressed="${viewMode === 'visual'}" title="Full screen visual source + audio only, no subtitles or bottom bar (Key: V)">
               <i class="fa-solid fa-image"></i><span>Visual Only</span>
@@ -1212,6 +1503,7 @@ export function openSourceTour(tourId) {
           <button type="button" class="hrh-tour-close" aria-label="Close Guided Tour" title="Close (Esc)">&times;</button>
         </div>
       </div>
+      ${watchStripHtml}
       <div class="hrh-tour-stage">
         ${
           isOverture
@@ -1223,6 +1515,7 @@ export function openSourceTour(tourId) {
         ${openingTitleHtml}
         ${closingTitleHtml}
         ${dilemmaHtml}
+        ${watchHoldHtml}
       </div>
       <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">${isOverture ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to launch the Unit Trailer&hellip;') : 'Press Play or Space to begin the Guided Source Tour&hellip;'}</div>
       <div class="hrh-tour-controls">
@@ -1251,7 +1544,7 @@ export function openSourceTour(tourId) {
           <input type="range" class="hrh-tour-progress" min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
           <div class="hrh-tour-time">0:00 / ${fmtTime(tour.durationSec)}</div>
         </div>
-        <div class="hrh-tour-credit">${tour.credit} • Keys: Space (Play/Pause), ←/→ (Chapters), V (Visual Only / Words), F (Fullscreen), Esc (Close)</div>
+        <div class="hrh-tour-credit">${tour.credit} • Keys: Space (Play/Pause), ←/→ (Chapters), V (Visual Only / Words)${watchPrompt ? ', Q (Question)' : ''}, F (Fullscreen), Esc (Close)</div>
       </div>
     </div>
   `;
@@ -1274,6 +1567,8 @@ export function openSourceTour(tourId) {
   const openingTitleEl = modal.querySelector('[data-overture-opening-title]');
   const closingTitleEl = modal.querySelector('[data-overture-closing-title]');
   const dilemmaEl = modal.querySelector('[data-overture-dilemma]');
+  const watchHoldEl = modal.querySelector('[data-tour-watch-hold]');
+  const questionToggleBtn = modal.querySelector('[data-tour-question-toggle]');
   const musicToggleBtn = modal.querySelector('[data-tour-music-toggle]');
   const subtitleEl = modal.querySelector('.hrh-tour-subtitle-bar');
   const playBtn = modal.querySelector('[data-tour-play]');
@@ -1459,6 +1754,71 @@ export function openSourceTour(tourId) {
       endDilemmaTimer = null;
     }
   };
+
+  let watchHoldTimer = null;
+  let showWatchQuestion = true;
+  const cancelWatchHoldTimer = () => {
+    if (watchHoldTimer) {
+      clearTimeout(watchHoldTimer);
+      watchHoldTimer = null;
+    }
+  };
+
+  const setWatchHoldVisible = (show) => {
+    if (!watchHoldEl) return;
+    const vis = Boolean(show);
+    watchHoldEl.classList.toggle('is-visible', vis);
+    watchHoldEl.setAttribute('aria-hidden', String(!vis));
+    if (dialogEl) dialogEl.classList.toggle('is-watch-hold-open', vis);
+  };
+
+  const toggleWatchQuestion = () => {
+    if (!watchPrompt) return;
+    showWatchQuestion = !showWatchQuestion;
+    if (dialogEl) dialogEl.classList.toggle('is-question-hidden', !showWatchQuestion);
+    if (questionToggleBtn) {
+      questionToggleBtn.setAttribute('aria-pressed', String(showWatchQuestion));
+      questionToggleBtn.classList.toggle('is-off', !showWatchQuestion);
+    }
+    if (!showWatchQuestion) {
+      cancelWatchHoldTimer();
+      setWatchHoldVisible(false);
+    } else if (audio.ended && watchHoldEl) {
+      setWatchHoldVisible(true);
+    }
+  };
+
+  if (questionToggleBtn) {
+    questionToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleWatchQuestion();
+    });
+  }
+
+  if (watchHoldEl) {
+    watchHoldEl.addEventListener('click', (e) => e.stopPropagation());
+    const holdCloseBtn = watchHoldEl.querySelector('[data-tour-hold-close]');
+    if (holdCloseBtn) {
+      holdCloseBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeSourceTour();
+      });
+    }
+    const holdReplayBtn = watchHoldEl.querySelector('[data-tour-hold-replay]');
+    if (holdReplayBtn) {
+      holdReplayBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        replayBtn.click();
+      });
+    }
+    const holdDismissBtn = watchHoldEl.querySelector('[data-tour-hold-dismiss]');
+    if (holdDismissBtn) {
+      holdDismissBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setWatchHoldVisible(false);
+      });
+    }
+  }
 
   const setDilemmaVisible = (show) => {
     if (!dilemmaEl) return;
@@ -1884,7 +2244,9 @@ export function openSourceTour(tourId) {
     const beat = tour.beats[idx] || tour.beats[0];
     if (!beat) return;
     cancelIntroHold();
+    cancelWatchHoldTimer();
     setDilemmaVisible(false);
+    setWatchHoldVisible(false);
     const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
     currentBeatIdx = idx;
     const didSwap = swapCanvasIfNeeded(beat.image, beat, { instant });
@@ -1908,7 +2270,9 @@ export function openSourceTour(tourId) {
     if (!beat0) return;
     cancelIntroHold();
     cancelEndDilemmaTimer();
+    cancelWatchHoldTimer();
     setDilemmaVisible(false);
+    setWatchHoldVisible(false);
     currentBeatIdx = 0;
     if (isOverture && beat0.image && beat0.image !== activeImgRelSrc) {
       swapCanvasIfNeeded(beat0.image, { ...beat0, scale: beat0.startScale || 1.03 }, { instant: true });
@@ -2055,7 +2419,9 @@ export function openSourceTour(tourId) {
   const playBothStems = () => {
     const myToken = ++playAttemptToken;
     pauseAllOtherPageAudio(audio, scoreAudio);
+    cancelWatchHoldTimer();
     setDilemmaVisible(false);
+    setWatchHoldVisible(false);
     if (scoreAudio && musicEnabled) {
       initScoreWebAudio();
     }
@@ -2112,6 +2478,8 @@ export function openSourceTour(tourId) {
     const beat = tour.beats[clamped];
     if (!beat) return;
     cancelEndDilemmaTimer();
+    cancelWatchHoldTimer();
+    setWatchHoldVisible(false);
     revealTourNarration();
     const targetTime =
       isOverture && clamped === 0 && typeof beat.speechStartSec === 'number'
@@ -2185,6 +2553,14 @@ export function openSourceTour(tourId) {
       }, 1300);
     } else if (dilemmaEl) {
       setDilemmaVisible(true);
+    } else if (watchHoldEl && showWatchQuestion) {
+      cancelWatchHoldTimer();
+      watchHoldTimer = setTimeout(() => {
+        watchHoldTimer = null;
+        if (!isCleanedUp && audio.ended && showWatchQuestion) {
+          setWatchHoldVisible(true);
+        }
+      }, 450);
     }
   });
 
@@ -2197,7 +2573,11 @@ export function openSourceTour(tourId) {
   }
   if (stageEl) {
     stageEl.addEventListener('click', () => {
-      if (viewMode === 'visual' && (!dilemmaEl || !dilemmaEl.classList.contains('is-visible'))) {
+      if (
+        viewMode === 'visual' &&
+        (!dilemmaEl || !dilemmaEl.classList.contains('is-visible')) &&
+        (!watchHoldEl || !watchHoldEl.classList.contains('is-visible'))
+      ) {
         togglePlayPause();
       }
     });
@@ -2213,6 +2593,8 @@ export function openSourceTour(tourId) {
 
   progressEl.addEventListener('input', () => {
     cancelEndDilemmaTimer();
+    cancelWatchHoldTimer();
+    setWatchHoldVisible(false);
     const t = Number(progressEl.value);
     audio.currentTime = t;
     if (scoreAudio) {
@@ -2229,7 +2611,7 @@ export function openSourceTour(tourId) {
     });
   });
 
-  // Teacher Whiteboard Clicker & Keyboard Navigation (Space, Left/Right, V, F; Esc handled natively by <dialog>)
+  // Teacher Whiteboard Clicker & Keyboard Navigation (Space, Left/Right, V, Q, F; Esc handled natively by <dialog>)
   const onKeyDown = (e) => {
     if (e.target && e.target.tagName === 'INPUT') return;
     if (e.key === ' ' || e.code === 'Space') {
@@ -2244,6 +2626,9 @@ export function openSourceTour(tourId) {
     } else if (e.key === 'v' || e.key === 'V') {
       e.preventDefault();
       setViewMode(viewMode === 'visual' ? 'full' : 'visual');
+    } else if ((e.key === 'q' || e.key === 'Q') && watchPrompt) {
+      e.preventDefault();
+      toggleWatchQuestion();
     } else if (e.key === 'f' || e.key === 'F') {
       e.preventDefault();
       toggleBrowserFullscreen();
@@ -2261,6 +2646,7 @@ export function openSourceTour(tourId) {
     playAttemptToken++;
     cancelIntroHold();
     cancelEndDilemmaTimer();
+    cancelWatchHoldTimer();
     stopDuckLoop();
     clearChromeIdleTimer();
     if (stageResizeObserver) {

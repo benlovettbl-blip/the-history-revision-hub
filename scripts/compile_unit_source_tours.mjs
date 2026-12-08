@@ -17,6 +17,7 @@
  *       "voiceKey": "male_historian" | "female_historian",
  *       "tone": "standard" | "solemn", // optional
  *       "ctaLabel": "Enter the Scene", // optional (duration appended automatically for banner_intro / ocr)
+ *       "watchQuestion": "As you listen: ...", // optional string or { eyebrow?, question, holdEyebrow?, holdTip? }
  *       "matchSourceIds": ["..."],
  *       "matchImageSubstrings": ["..."], // optional
  *       "title": "...",
@@ -323,11 +324,10 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId) {
 
   // Build final public/data/source_tours/<unit_id>.json with exact ffprobe durations & beat timings
   const existingOutPath = path.join(ROOT, 'public', 'data', 'source_tours', `${unitId}.json`);
-  const existingDoc =
-    spec.preserveExisting && fs.existsSync(existingOutPath)
-      ? JSON.parse(fs.readFileSync(existingOutPath, 'utf8')).tours || {}
-      : {};
-  const outTours = { ...existingDoc };
+  const prevExistingTours = fs.existsSync(existingOutPath)
+    ? JSON.parse(fs.readFileSync(existingOutPath, 'utf8')).tours || {}
+    : {};
+  const outTours = spec.preserveExisting ? { ...prevExistingTours } : {};
 
   for (const tour of toursList) {
     const outMp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
@@ -370,11 +370,14 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId) {
       ctaLabel = ctaLabel.replace(/\(\d+:\d+\)/, `(${durFmt})`);
     }
 
+    const watchQuestion = tour.watchQuestion || prevExistingTours[tour.id]?.watchQuestion;
+
     outTours[tour.id] = {
       mode: tour.mode,
       voice: voiceLabel,
       ...(isSolemn ? { tone: 'solemn' } : {}),
       ...(ctaLabel ? { ctaLabel } : {}),
+      ...(watchQuestion ? { watchQuestion } : {}),
       ...(tour.matchSourceIds?.length ? { matchSourceIds: tour.matchSourceIds } : {}),
       ...(tour.matchImageSubstrings?.length ? { matchImageSubstrings: tour.matchImageSubstrings } : {}),
       title: tour.title,
