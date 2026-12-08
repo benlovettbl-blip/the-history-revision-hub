@@ -4929,6 +4929,7 @@ export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
   const isMultiBooklet = [
     'american_west',
     'anglo_saxon_norman',
+    'aqa_health_people',
     'richard_and_john',
     'henry_viii_ministers',
     'cme_new',

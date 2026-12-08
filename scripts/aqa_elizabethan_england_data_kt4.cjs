@@ -24,7 +24,7 @@ const KT4_LESSONS = [
       'Master AQA Paper 2B Question 4 (16 marks) by analysing location, function, structure, people connected with the site, and how the 2027 Spanish Armada, 2028 Kenilworth Castle, and 2029 Burghley’s Almshouses reflect wider Elizabethan society.',
     banner_image: '/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg',
     banner_caption:
-      'Aerial view of Kenilworth Castle in Warwickshire, showing Robert Dudley’s Elizabethan gatehouse, gardens, and red-sandstone Leicester’s Building built to host royal progresses (CC BY-SA 4.0).',
+      'Thomas Jeavons’s 1832 engraving after J. M. W. Turner showing Kenilworth Castle’s red-sandstone towers rising above the mere valley where Robert Dudley adapted the fortress for Queen Elizabeth’s 1575 progress (CC0).',
     bridges: ['5 Exam Lenses', '2027 Spanish Armada', '2028 Kenilworth Castle', '2029 Burghley Almshouses', 'Mastery Q4 Essays'],
     aqa_historic_environment: {
       unitId: 'aqa_elizabethan_england',
@@ -251,20 +251,20 @@ const KT4_LESSONS = [
       },
       {
         letter: 'B',
-        title: '17th-Century Engraved Plan of Kenilworth Castle’s Fortress and Mere',
+        title: 'Modern Oblique Aerial Photograph of Kenilworth Castle, Grounds & Perimeter (2018)',
         type: 'image',
         image: '/images/aqa_elizabethan_england/he_2028_kenilworth_castle_plan.jpg',
         image_alt:
-          '1656 Dugdale ground plan engraving showing Kenilworth Castle’s Norman keep, Leicester’s Building, formal gardens, tiltyard causeway, and protective flooded Mere',
+          '2018 colour aerial photograph looking across Kenilworth Castle’s stone keep, curtain walls, ruined red-sandstone Leicester’s Building, formal garden enclosure, and the grassed valley where the medieval mere once lay',
         caption:
-          'William Dugdale’s 1656 plan of Kenilworth Castle, revealing how medieval water defences and the tiltyard were seamlessly adapted into Dudley’s Elizabethan entertainment palace (Public Domain).',
-        provenance: 'Engraved plan in Sir William Dugdale’s Antiquities of Warwickshire (1656).',
+          'Modern aerial view of Kenilworth Castle (2018), revealing how medieval outer curtain walls, keep, and grassed mere valley surrounded Robert Dudley’s Elizabethan entertainment palace (CC BY-SA 2.0).',
+        provenance: 'Aerial photograph of Kenilworth Castle and surrounding earthworks, Warwickshire (2018).',
         question_badge: 'Architectural Continuity',
         question: 'What does Source B reveal about how medieval castle structures changed function under Elizabeth I?',
         model_answer:
-          'Source B shows how Dudley retained medieval perimeter ditches, causeway, and lake primarily as grand ceremonial entrances and tournament grounds around new peaceful gardens and glazed chambers rather than defensive war.',
+          'Source B shows how Dudley kept the towering Norman keep and outer curtain perimeter as an impressive monumental backdrop while inserting large Elizabethan residential blocks and landscaped pleasure grounds beside the once-flooded mere valley.',
         context:
-          'The long causeway doubled cleanly as an open tiltyard for chivalric jousting watched by Elizabeth from garden balconies.',
+          'In Elizabethan times the long artificial lake (the Mere) filled the green low-lying basin around the southern walls, turning the fortress into a dramatic water-palace approach.',
         discussion_prompt:
           'Compare Kenilworth’s adapted Norman castle with Bess of Hardwick’s brand-new Hardwick Hall: how did both express the Great Rebuilding?',
       },

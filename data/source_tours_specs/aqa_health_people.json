@@ -1,0 +1,1322 @@
+{
+  "unitId": "aqa_health_people",
+  "tours": [
+    {
+      "id": "aqahp_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_1_banner"
+      ],
+      "title": "Claudius Galen Enthroned (1500 Illuminated Headpiece)",
+      "eyebrow": "LESSON SCENE SETTER • MEDIEVAL AUTHORITY, 1500",
+      "image": "/images/aqa_health_people/l01_banner_galen_illuminated.jpg",
+      "credit": "Nikolaos Vlastos Greek Edition of Galen, Venice (1500) • Wellcome M0011642 (CC BY 4.0)",
+      "styleSuffix": "speaking with scholarly narrative gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Roman Sage Enthroned",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 44,
+          "text": "Look at the central golden panel: ancient Roman doctor Claudius Galen sits like an academic king, raising one teaching finger."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clasp Book & Greek Ink",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 66,
+          "text": "Printed over a thousand years after his death, this richly inked book elevates Galen’s Four Humours beside crimson foliage as unchallenged Christian orthodoxy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why No One Questioned Him",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "When every European university bowed to classical manuscripts, why did medieval medicine stand virtually still for centuries?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l01_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l1_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l01_s2_vein_man_ketham.jpg"
+      ],
+      "title": "Vein Man Chart, Fasciculo di Medicina (1494)",
+      "eyebrow": "GUIDED SOURCE TOUR • HUMOURAL BLOODLETTING, 1494",
+      "image": "/images/aqa_health_people/l01_s2_vein_man_ketham.jpg",
+      "credit": "Johannes de Ketham, Fasciculo di medicina (Venice, 1494) • Metropolitan Museum of Art (CC0)",
+      "styleSuffix": "speaking with crisp analytical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Vein Lines Everywhere",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 32,
+          "text": "Follow straight ruled lines radiating from forehead, tongue, and elbows out toward neatly framed Italian instructions for opening individual veins."
+        },
+        {
+          "id": "b2",
+          "label": "2. Foot & Ankle Boxes",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 82,
+          "text": "Bottom text panels even match thigh and heel veins to kidney pain or childbirth ailments—every symptom explained solely by excess blood."
+        },
+        {
+          "id": "b3",
+          "label": "3. Harm Built Into Logic",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Physicians treated Vein Man charts as scientific precision tools—proving medieval healers worked rationally from mistaken foundations rather than random superstition."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_2_banner"
+      ],
+      "title": "Anglo-Norman Surgical Folio (Roger Frugardi, c. 1300)",
+      "eyebrow": "LESSON SCENE SETTER • MEDIEVAL SURGERY, c1300",
+      "image": "/images/aqa_health_people/l02_banner_medieval_surgery.jpg",
+      "credit": "Roger Frugardi Chirurgia Manuscript, BL Sloane 1977 (c1300) • Wellcome M0006984 (CC BY 4.0)",
+      "styleSuffix": "speaking with intimate manuscript curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sacred Scenes Above",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 22,
+          "text": "Top arched compartments place the Virgin Mary and Christ child directly above the operating ward, tying physical healing to Christian prayer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Step-by-Step Skull Care",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 56,
+          "text": "Across six lower comic-strip squares, the hood-capped barber-surgeon lifts bone fragments, wipes pus with linen, and wraps bandages round a boy’s shaved scalp."
+        },
+        {
+          "id": "b3",
+          "label": "3. How Far Could Craft Go?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Without germs understood or clean wards, what miracles could medieval practitioners achieve outside a body—and why could they rarely cut deep inside?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l02_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l2_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l02_s2_wound_man_1491.jpg"
+      ],
+      "title": "Medieval Battlefield Wound Man Woodcut (c. 1491)",
+      "eyebrow": "GUIDED SOURCE TOUR • TRAUMA REFERENCE CHART",
+      "image": "/images/aqa_health_people/l02_s2_wound_man_1491.jpg",
+      "credit": "Wound Man Surgical Guide (c1491–1517) • Wellcome Collection (Public Domain)",
+      "styleSuffix": "speaking with stark surgical focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel in Skull & Chest",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 26,
+          "text": "Look up at the poor diagram figure’s head and ribcage—skewered simultaneously by a curved sabre, broad dagger, hammer, and iron spearhead."
+        },
+        {
+          "id": "b2",
+          "label": "2. Plagues & Broken Limbs",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 72,
+          "text": "Around his waist and spotted thighs jut crossbow bolts and plague boils—a grim visual contents page linking each wound to salve recipes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Experience Taught Pragmatism",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Constant feudal wars turned field barber-surgeons into clever practical extractors of steel and set bones—even before hospitals existed to nurse victims safely."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_3_banner"
+      ],
+      "title": "Sisters Tending Patients Inside Hôtel-Dieu, Paris (c. 1500)",
+      "eyebrow": "LESSON SCENE SETTER • MONASTIC CARE, c1500",
+      "image": "/images/aqa_health_people/l03_banner_monastic_hospital.jpg",
+      "credit": "Interior of the Hôtel-Dieu, Paris (c1500) • Wellcome V0014307 (CC BY 4.0)",
+      "styleSuffix": "speaking with quiet medieval realism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Altar Inside the Ward",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 32,
+          "text": "Right between narrow stone pillars stands a crucifix altar—proving medieval hospitals prioritised comforting the dying soul beside physical rest."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shared Beds & Shrouds",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 70,
+          "text": "While hooded nuns feed spoonfuls to two patients sharing one curtained bed, two sisters in the bottom-left corner stitch linen burial shrouds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Abbey Oasis vs Foul Towns",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Outside wealthy monasteries lay overflowing cesspits and narrow butcher lanes. Why were medieval abbeys cleaner than thriving medieval towns?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l03_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l3_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l03_s2_canterbury_water_tower.jpg"
+      ],
+      "title": "Prior Wibert’s Monastic Water Tower, Canterbury (c. 1160)",
+      "eyebrow": "GUIDED SOURCE TOUR • MEDIEVAL HYDRAULICS, c1160",
+      "image": "/images/aqa_health_people/l03_s2_canterbury_water_tower.jpg",
+      "credit": "Prior Wibert’s Norman Lavatorium, Canterbury Cathedral • Wikimedia Commons (CC0)",
+      "styleSuffix": "speaking with architectural admiration",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Upper Lead Cistern House",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 38,
+          "text": "Look up to that flint-and-stone octagonal upper chamber—once holding clean spring water piped inside lead conduits from springs a mile north."
+        },
+        {
+          "id": "b2",
+          "label": "2. Under-Croft Cloister Base",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 76,
+          "text": "Below carved Norman arches, monks washed hands daily in bronze troughs before descending to flush latrine drains beside clean running streams."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wealth Plus Benedictine Rule",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Monasteries achieved clean water engineering because their charitable Rule demanded purity and vast estates funded copper pipes—unlike strapped medieval town councils."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_4_banner"
+      ],
+      "title": "The Plague of Florence in 1348 (After Boccaccio)",
+      "eyebrow": "ARCHIVAL CONTEXT • BLACK DEATH CRISIS, 1348",
+      "image": "/images/aqa_health_people/l04_banner_black_death_1348.jpg",
+      "credit": "Nineteenth-Century Engraving of Boccaccio’s 1348 Florence Plague • Wellcome V0010585 (CC BY 4.0)",
+      "styleSuffix": "speaking with quiet memorial dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Skull Banner & Clergy",
+          "scale": 2.0,
+          "originX": 40,
+          "originY": 36,
+          "text": "Beneath heavy swirling plague clouds rises a solemn black skull-and-cross banner as priests lift holy water toward dying streets below."
+        },
+        {
+          "id": "b2",
+          "label": "2. Scholars & Silent Streets",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 72,
+          "text": "Lower left beside city walls, robed chroniclers exchange fearful words while bereaved families carry bodies swiftly toward mass burial trenches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Faith, Stars or Foul Air?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Sweeping away over a third of Europe in 1348, the Black Death defeated kings and doctors alike. How did shocked survivors explain and survive it?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l04_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_s1_merchant_cog_ship.jpg"
+      ],
+      "title": "Northern Medieval Merchant Cog Ships (c. 1350)",
+      "eyebrow": "GUIDED SOURCE TOUR • TRADE ROUTES OF PESTILENCE",
+      "image": "/images/aqa_health_people/l04_s1_merchant_cog_ship.jpg",
+      "credit": "Medieval Merchant Cog Ships Illumination (c1350) • British Library Royal MS 18 E.V (Public Domain)",
+      "styleSuffix": "speaking with vivid maritime clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. High Timber Sterns",
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 72,
+          "text": "Look closely inside the rounded wooden cargo hull and crow’s-nest rigging—compact spaces carrying wool bales, grain sacks, spices, and hidden black rats."
+        },
+        {
+          "id": "b2",
+          "label": "2. Coastal Harbour Arrivals",
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 44,
+          "text": "Steering smoothly alongside chalk cliffs and river mouths, fleets linked Black Sea Silk Road trading ports directly into English Melcombe Regis by June 1348."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fleas Beyond Any Cure",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "No one suspected rat fleas inside cargo cloths—making busy ports lethal vectors while later cities enforced forty-day coastal ship quarantines."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_5_banner"
+      ],
+      "title": "Andreas Vesalius Dissecting Beside His Open Volume",
+      "eyebrow": "LESSON SCENE SETTER • RENAISSANCE ANATOMY, c1543",
+      "image": "/images/aqa_health_people/l05_banner_vesalius_dissection.jpg",
+      "credit": "Ernest Board Painting of Andreas Vesalius Dissecting (c1912 depicting c1543) • Wellcome M0001828 (CC BY 4.0)",
+      "styleSuffix": "speaking with intimate dramatic intensity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Knife in Surgeon’s Hand",
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 50,
+          "text": "Forget sitting high on a distant chair: Flemish anatomist Andreas Vesalius leans personally over the candlelit corpse, resting iron surgical tools directly beside him."
+        },
+        {
+          "id": "b2",
+          "label": "2. Large Open Book Behind",
+          "scale": 2.0,
+          "originX": 14,
+          "originY": 44,
+          "text": "Against shadows to the left sits his giant illustrated anatomical ledger—testing antique Roman descriptions brutally against fresh human muscle and bone."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sight Over Centuries",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Wait until doctors checked Galen’s text inside real bodies: what over three hundred errors did Vesalius uncover—and why did medicine still change slowly?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l05_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l5_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l05_s1_vesalius_fabrica_frontispiece.jpg"
+      ],
+      "title": "Title Page of De Humani Corporis Fabrica (1543)",
+      "eyebrow": "GUIDED SOURCE TOUR • PADUA DISSECTION THEATRE, 1543",
+      "image": "/images/aqa_health_people/l05_s1_vesalius_fabrica_frontispiece.jpg",
+      "credit": "Woodcut Frontispiece to Andreas Vesalius’s De Humani Corporis Fabrica (Basel, 1543) • British Library (Public Domain)",
+      "styleSuffix": "speaking with bold intellectual clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Vesalius at the Slab",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 56,
+          "text": "Push right into the crowded centre beneath a raised articulated skeleton: Vesalius himself cuts the woman’s abdomen while dozens of students strain inward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shaved Ape & Hound",
+          "scale": 2.0,
+          "originX": 84,
+          "originY": 78,
+          "text": "Down at opposite bottom corners wait a monkey on the left and a dog on the right—clever visual mockery of Galen’s animal-only dissections."
+        },
+        {
+          "id": "b3",
+          "label": "3. Printed Proof Spreads West",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Printed in Basel and protected by Venetian decree, Vesalius’s Fabrica let scholars everywhere inspect accurate human structure for the very first time."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_6_banner"
+      ],
+      "title": "The Great Plague in London 1665 (Engraving)",
+      "eyebrow": "ARCHIVAL CONTEXT • LONDON EPIDEMIC, 1665",
+      "image": "/images/aqa_health_people/l06_banner_great_plague_1665.jpg",
+      "credit": "Historical Engraving of the Great Plague in London, 1665 • Wellcome V0010608 (CC BY 4.0)",
+      "styleSuffix": "speaking with sombre historical gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fallen in Timber Streets",
+          "scale": 2.0,
+          "originX": 74,
+          "originY": 68,
+          "text": "Outside shuttered wooden shopfronts in the right foreground lie stricken Londoners—capturing panic when parishes shut whole infected families inside homes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Passing Dead-Cart",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 44,
+          "text": "Down the cobbled street beneath gabled eaves trundles a horse-drawn dead-cart piled high toward parish churchyard burial trenches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Three Centuries Changed?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "More than three hundred years separated London 1665 from 1348—so had British medicine discovered new cures or simply stricter parish lockdowns?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l06_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "aqa_health_people_l6_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l06_s1_great_plague_broadside.jpg"
+      ],
+      "title": "John Dunstall Nine-Panel Broadside of the Great Plague (1665)",
+      "eyebrow": "GUIDED SOURCE TOUR • EYEWITNESS BROADSHEET, 1665",
+      "image": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
+      "credit": "John Dunstall, Nine Scenes of the Great Plague in London (1665) • Wellcome M0010582 (PDM 1.0)",
+      "styleSuffix": "speaking with sober documentary precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Guards & Boats Flee",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 20,
+          "text": "Along the top strip, halberd watchmen stand outside boarded houses before crowded rowing boats choke the Thames in panicked upper-class flight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Coffins & Open Pits",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 76,
+          "text": "Lower panels move relentlessly from street coffin-bearers to wide open parish trenches dug rapidly beside suburban steeples as funerals stopped."
+        },
+        {
+          "id": "b3",
+          "label": "3. Organised Yet Helpless",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Civic councils enforced dogs culled, watchmen stationed, and weekly Bills of Mortality compiled—yet still lacked real cures against fleas and infection."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_7_banner"
+      ],
+      "title": "Hans Holbein the Younger, Henry VIII and the Barber-Surgeons (c. 1541–43)",
+      "eyebrow": "LESSON SCENE SETTER • ROYAL CHARTER PAINTING, c1541",
+      "image": "/images/aqa_health_people/l07_banner_barber_surgeons.jpg",
+      "credit": "Hans Holbein the Younger, Henry VIII and the Barber-Surgeons (c1541–43) • Public Domain",
+      "styleSuffix": "speaking with sharp institutional weight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. King Holding Sword",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 38,
+          "text": "Towering stiffly in ermine and cloth of gold, King Henry VIII raises an upright Sword of State while extending the royal scroll left."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kneeling Guild Masters",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 62,
+          "text": "Below diamond-leaded casements kneel dark-gowned master surgeons led by Thomas Vicary—recognised by Act of Parliament as licensed London guildsmen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Cut Safely in Georgian Wards?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "From Tudor guilds to John Hunter’s anatomical teaching collection, how did surgery climb toward scientific respectability despite shock, agony, and dirt?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l07_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l7_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l07_s3_resurrection_men.jpg"
+      ],
+      "title": "Engraving of Georgian Body-Snatchers (“The Resurrectionists”)",
+      "eyebrow": "GUIDED SOURCE TOUR • ANATOMY UNDERWORLD",
+      "image": "/images/aqa_health_people/l07_s3_resurrection_men.jpg",
+      "credit": "The Resurrectionists Nineteenth-Century Engraving • Wellcome L0001670 (CC BY 4.0)",
+      "styleSuffix": "speaking with atmospheric historical grit",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tricorn & Shovel Stick",
+          "scale": 2.0,
+          "originX": 34,
+          "originY": 52,
+          "text": "Look into the scowling buttoned coat and tricorn hat of the seated man resting his hands tightly round a rough churchyard digger’s staff."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watchful Accomplice",
+          "scale": 2.0,
+          "originX": 78,
+          "originY": 46,
+          "text": "Beside the stone doorway leans a smirking younger partner in plaid scarf, hands buried deep inside pockets waiting for midnight darkness."
+        },
+        {
+          "id": "b3",
+          "label": "3. Demand Outran Gallows Supply",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Because hanging felons supplied far too few cadavers for rising private medical schools like John Hunter’s, body-snatching thrived until the 1832 Anatomy Act."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_8_banner"
+      ],
+      "title": "Edward Jenner Vaccinating James Phipps (14 May 1796)",
+      "eyebrow": "LESSON SCENE SETTER • GLOUCESTERSHIRE, MAY 1796",
+      "image": "/images/aqa_health_people/l08_banner_jenner_vaccination.jpg",
+      "credit": "Ernest Board, Dr Edward Jenner Performing the First Smallpox Vaccination (c1910 depicting 1796) • Wellcome (CC BY 4.0)",
+      "styleSuffix": "speaking with quiet human clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lancet Over Boy’s Arm",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 54,
+          "text": "Notice country doctor Edward Jenner holding eight-year-old James Phipps’s bare upper arm steadily as he scratches cowpox matter from Sarah Nelmes beneath the skin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Glass Jar & Milkmaid Context",
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 62,
+          "text": "On the side cloth beside glass phials waits simple country instruments—no grand London hospital, merely quiet Gloucestershire observation testing rural folklore."
+        },
+        {
+          "id": "b3",
+          "label": "3. Genius Method, Blind Mechanism",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Jenner wiped out smallpox without ever knowing what microbes or antibodies were—so why did medical elites and panicked citizens resist vaccination bitterly?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l08_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l8_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l08_s3_antivax_satire.jpg"
+      ],
+      "title": "Isaac Cruikshank Cartoon, “Mercenary Spreaders Driven Out” (1808)",
+      "eyebrow": "GUIDED SOURCE TOUR • VARIOLATORS VS JENNER, 1808",
+      "image": "/images/aqa_health_people/l08_s3_antivax_satire.jpg",
+      "credit": "Isaac Cruikshank, Vaccination Against Small Pox (London, 20 June 1808) • Wellcome V0011075 (Public Domain)",
+      "styleSuffix": "speaking with sharp satirical wit",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blood-Stained Lancet Men",
+          "scale": 2.0,
+          "originX": 20,
+          "originY": 44,
+          "text": "Look left as furious smallpox inoculators flee holding giant dripping knives crying “We shall all be starved” because Jenner’s method threatened their fees."
+        },
+        {
+          "id": "b2",
+          "label": "2. Jenner Crowned With Laurel",
+          "scale": 2.0,
+          "originX": 74,
+          "originY": 38,
+          "text": "To the right stands dignified Dr Jenner holding a tiny cowpox lancet beneath an angel’s laurel wreath while blistered victims lie tragically across the grass."
+        },
+        {
+          "id": "b3",
+          "label": "3. Money, Fear & Progress",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Caricatures reveal opposition was not only ignorance—lucrative inoculation doctors fought bitterly against free safer vaccination until government laws stepped in."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_9_banner"
+      ],
+      "title": "Antiseptic Surgery With Joseph Lister’s Carbolic Spray (1882)",
+      "eyebrow": "LESSON SCENE SETTER • GLASGOW & EDINBURGH REVOLUTION, 1882",
+      "image": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
+      "credit": "William Watson Cheyne Antiseptic Surgery Illustration (1882) • Wellcome M0003436 (CC BY 4.0)",
+      "styleSuffix": "speaking with crisp clinical awe",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brass Carbolic Donkey-Engine",
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 56,
+          "text": "Look at the brass carbolic-acid steam pump perched on the left stool—fanning a fine antiseptic mist steadily over both patient and open incision."
+        },
+        {
+          "id": "b2",
+          "label": "2. Frock Coats Into Mist",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 46,
+          "text": "Even here in 1882, surgeons operate bare-handed in ordinary dark jackets without masks or gowns—yet carefully soak instruments inside chemical carbolic trays."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pain Solves Half—Cleanliness Finishes",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Chloroform conquered pain in 1847 only to trigger an agonising Black Period of infection—so how did Lister slash ward death rates using Pasteur’s germs?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l09_src_d",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l9_source_d"
+      ],
+      "matchImageSubstrings": [
+        "ki_elizabeth_garrett_anderson.jpg"
+      ],
+      "title": "Dr Elizabeth Garrett Anderson (First British Female Doctor)",
+      "eyebrow": "GUIDED SOURCE TOUR • BREAKING MEDICAL BARRIERS",
+      "image": "/images/aqa_health_people/ki_elizabeth_garrett_anderson.jpg",
+      "credit": "Portrait Photograph of Dr Elizabeth Garrett Anderson (c1889) • Wellcome / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quietly determined admiration",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand to Forehead",
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 30,
+          "text": "Focus on her serene concentration—right fingertips braced thoughtfully against her brow while hair is pulled back tightly from her brow."
+        },
+        {
+          "id": "b2",
+          "label": "2. Open Casebook",
+          "scale": 2.0,
+          "originX": 28,
+          "originY": 72,
+          "text": "Between crisp white cuffed sleeves rests an open bound notebook on a carved wooden table—emblem of disciplined scientific training."
+        },
+        {
+          "id": "b3",
+          "label": "3. Finding Loopholes to Qualify",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Barred by male universities and medical boards in 1860s Britain, Elizabeth Garrett Anderson qualified via the Apothecaries’ loophole before opening London’s New Hospital for Women."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_10_banner"
+      ],
+      "title": "Monsieur Pasteur in His Laboratory (Swan-Neck Flask)",
+      "eyebrow": "LESSON SCENE SETTER • PARIS GERM LABORATORY, c1880s",
+      "image": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
+      "credit": "Late Nineteenth-Century Engraving of Louis Pasteur in His Laboratory • Wellcome M0010355 (CC BY 4.0)",
+      "styleSuffix": "speaking with electric scientific wonder",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Curved Swan-Neck Flask",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 68,
+          "text": "Notice that strange curved glass spout resting beside heavy reference books on the left bench—trapping airborne microbes inside its S-bend neck."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eye at Brass Microscope",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 54,
+          "text": "Bearded and skullcapped on the right, chemist Louis Pasteur peers calmly down brass lenses beneath belts, pulleys, and sterile culture jars."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Rivals Hunt Specific Killers",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pasteur proved microbes caused souring and anthrax—yet how did German rival Robert Koch actually stain, photograph, and convict individual deadly bacteria?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l10_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l10_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l10_s1_pasteur_rabies_lab.jpg"
+      ],
+      "title": "Albert Edelfelt, Louis Pasteur in His Laboratory (1885)",
+      "eyebrow": "GUIDED SOURCE TOUR • RABIES ATTENUATION, 1885",
+      "image": "/images/aqa_health_people/l10_s1_pasteur_rabies_lab.jpg",
+      "credit": "Albert Edelfelt, Louis Pasteur in His Laboratory (1885) • Musée d’Orsay RF 386 (Public Domain)",
+      "styleSuffix": "speaking with vivid human suspense",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dried Spinal Jar",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 40,
+          "text": "Zero in on his raised right hand cradling a cotton-stoppered bottle where a dried white rabbit spinal cord weakens deadly rabies."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bench of Clean Flasks",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 68,
+          "text": "Across his sun-warmed desk gleam neatly corked test broths, microscope tubes, and red leather notes—experimental precision transforming vaccine science."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Chance Discovery to Method",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Painted the exact summer Pasteur risked treating nine-year-old Joseph Meister, this work captures germ theory shifting from lab dispute into life-saving vaccines."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_11_banner"
+      ],
+      "title": "William Heath Cartoon, “Monster Soup” Thames Water (1828)",
+      "eyebrow": "LESSON SCENE SETTER • POLLUTED LONDON, 1828",
+      "image": "/images/aqa_health_people/l11_banner_monster_soup_thames.jpg",
+      "credit": "William Heath, Monster Soup Commonly Called Thames Water (London, 1828) • Wellcome V0011218 (Public Domain)",
+      "styleSuffix": "speaking with punchy Victorian satire",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dropping the Porcelain Cup",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 52,
+          "text": "Look left at the fashionable Georgian lady recoiling in horror—spilling her hot tea from a shattered china saucer beside her brass lens."
+        },
+        {
+          "id": "b2",
+          "label": "2. Monsters Swallowed Daily",
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 50,
+          "text": "Inside that circular magnified drop wriggle spiky rats, horned beasts, and gnashing eels beneath a bitter banner rebuking London’s private water firms."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Filthy Stench to Water Pump",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Edwin Chadwick blamed deadly foul smells in 1842—so how did Dr John Snow finally prove the Broad Street water handle was killing Soho in 1854?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l11_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l11_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l11_s3_broad_street_microscope.jpg"
+      ],
+      "title": "Dr Arthur Hill Hassall Microscopic Plate: Broad Street Water (1854)",
+      "eyebrow": "GUIDED SOURCE TOUR • SOHO SCIENTIFIC SURVEY, 1854",
+      "image": "/images/aqa_health_people/l11_s3_broad_street_microscope.jpg",
+      "credit": "Dr Arthur Hill Hassall, Microscopic Examination of Broad Street Pump Water (1854) • Wellcome 38495i (Public Domain)",
+      "styleSuffix": "speaking with clinical forensic clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Title & 220x Lens",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 16,
+          "text": "Examine the plain Victorian headline: “FROM WATER FROM PUMP IN BROAD ST GOLDEN SQUARE”, drawn carefully at two-hundred-and-twenty-times magnification."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sewage Organisms & Clusters",
+          "scale": 2.0,
+          "originX": 44,
+          "originY": 44,
+          "text": "Inside the clear circular sample drift swimming ciliates marked a, tiny darting monads b, and dark clustered organic brown oval clumps labelled c."
+        },
+        {
+          "id": "b3",
+          "label": "3. Proof Miasma Could Not Explain",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Even before Robert Koch spotted comma-shaped cholera bacteria three decades later, Hassall’s 1854 plate backed Snow’s case that sewage seeped straight into drinking wells."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_12_banner"
+      ],
+      "title": "Cross-Section of the Thames Embankment & Interceptor Sewer (1867)",
+      "eyebrow": "LESSON SCENE SETTER • ENGINEERING SANITARY LONDON, 1867",
+      "image": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
+      "credit": "Illustrated London News Cross-Section of the Thames Embankment (22 June 1867) • Wellcome M0010346 (Public Domain)",
+      "styleSuffix": "speaking with engineering scale and momentum",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stacked Pipe & Sewer Tunnels",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 62,
+          "text": "Slice clean through Victorian stone masonry: numbered duct 1 carries fresh water and gas pipes directly above Bazalgette’s giant brick interceptor sewer marked 2."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rail Beside the River Wall",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 62,
+          "text": "Left of those sewers rumbles a steam District Underground train inside box 3 while paddle steamers churn the pushed-back Thames riverbed below 4."
+        },
+        {
+          "id": "b3",
+          "label": "3. Laissez-Faire Surrenders to State Action",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "What shockingly foul summer forced reluctant MPs to grant Joseph Bazalgette three million pounds—turning clean cities into compulsory national law by 1875?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l12_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l12_s1_faraday_thames_1855.jpg"
+      ],
+      "title": "Punch Cartoon: “Faraday Giving His Card to Father Thames” (21 July 1855)",
+      "eyebrow": "GUIDED SOURCE TOUR • THE THAMES CRISIS, 1855",
+      "image": "/images/aqa_health_people/l12_s1_faraday_thames_1855.jpg",
+      "credit": "John Leech, Punch (21 July 1855) • Wellcome M0012507 (Public Domain)",
+      "styleSuffix": "speaking with dry Victorian irony",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pinching Nose From Boat",
+          "scale": 2.0,
+          "originX": 66,
+          "originY": 38,
+          "text": "Top-hatted chemist Michael Faraday leans over a Thames ferry pinching his nose with one hand while handing across his white visiting card."
+        },
+        {
+          "id": "b2",
+          "label": "2. Filthy Father Thames",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 64,
+          "text": "Slime-covered Father Thames clutches a dripping basket staff amidst swollen animal carcasses floating past smoking riverfront gasworks and factory stacks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Science Ridiculed Civic Inertia",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "After Faraday dropped white paper cards into the thick brown river and watched them vanish inches below the surface, Punch shamed lazy politicians before the Great Stink."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l13_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_13_banner"
+      ],
+      "title": "Wartime Development & Purification of Penicillin (1944)",
+      "eyebrow": "LESSON SCENE SETTER • WARTIME LAB EXTRACTION, 1944",
+      "image": "/images/aqa_health_people/l13_banner_penicillin_production.jpg",
+      "credit": "Ministry of Information Photograph of Penicillin Purification (1944) • IWM D 17816 (Public Domain)",
+      "styleSuffix": "speaking with urgent wartime precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Funnel Tap Over Beaker",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 44,
+          "text": "Notice the lab chemist carefully gripping a glass separating-funnel tap—extracting pure golden antibacterial penicillin away from crude dark mould broth drop by drop."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shelves of Wartime Reagent",
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 52,
+          "text": "Along tight brick-walled laboratory shelves stand rows of labelled solvents, filter funnels, and drying flasks under glaring overhead electric bulbs."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Forgotten Dish to D-Day",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Fleming noticed accidental mould in 1928 yet packed it into a drawer—so why did it take Oxford grit and wartime funds to turn mould into medicine?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l13_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l13_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l13_s1_fleming_petri_dish.jpg"
+      ],
+      "title": "Alexander Fleming’s Original Penicillium Notatum Plate (1928)",
+      "eyebrow": "GUIDED SOURCE TOUR • ST MARY’S ACCIDENT, SEPT 1928",
+      "image": "/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg",
+      "credit": "Alexander Fleming’s Penicillium Culture Dish (September 1928) • Science Museum Object 1982-1329 (Public Domain)",
+      "styleSuffix": "speaking with sharp forensic awe",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Stray Grey Mould",
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 34,
+          "text": "Zoom right onto the dusty blue-grey fluffy island near the top-right glass rim—Penicillium notatum blown inside St Mary’s lab while Fleming took summer holiday."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clear Ring of Death",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 62,
+          "text": "Across the lower golden agar, thriving yellow staphylococcus bacteria dots stop abruptly outside a gleaming clear halo—killed clean by mould juice."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seeing What Others Ignored",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Chance handed Fleming an unwashed dish—yet trained bacteriologist curiosity led him to save it before Florey and Chain solved chemical mass purification."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l14_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_14_banner"
+      ],
+      "title": "RAMC Operating Hut on the Western Front (c. 1915–1918)",
+      "eyebrow": "ARCHIVAL CONTEXT • FIELD SURGERY HUT, 1915–18",
+      "image": "/images/aqa_health_people/l14_banner_ww1_operating_theatre.jpg",
+      "credit": "34th Casualty Clearing Hospital Operating Theatre, Western Front (c1915–18) • Wellcome L0030464 (CC BY 4.0)",
+      "styleSuffix": "speaking with quiet wartime respect",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Veiled Nurse & Team",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 54,
+          "text": "Under one harsh dangling conical lamp inside a wooden hut, white-veiled sisters and surgeons bend rapidly over a stretcher table."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rough Wooden Crates",
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 62,
+          "text": "Around rough plank walls sit tin chloroform bottles and heavy wooden supply boxes—emergency trauma stations inches away from deafening artillery lines."
+        },
+        {
+          "id": "b3",
+          "label": "3. How Modern Wars Force Invention",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "World Wars slaughtered millions—yet desperate shell-torn bodies also drove leaps in blood banks, skin grafts, shell-shock care, and post-war tech. How far did war help?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l14_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l14_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l14_s3_mcindoe_east_grinstead.jpg"
+      ],
+      "title": "Anna Zinkeisen, Sir Archibald McIndoe Operating at East Grinstead (1944)",
+      "eyebrow": "GUIDED SOURCE TOUR • QUEEN VICTORIA HOSPITAL, 1944",
+      "image": "/images/aqa_health_people/l14_s3_mcindoe_east_grinstead.jpg",
+      "credit": "Anna Zinkeisen, Sir Archibald McIndoe Operating at East Grinstead (1944) • IWM ART LD 6001 (Public Domain)",
+      "styleSuffix": "speaking with warm surgical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Masked Precision Under Lamp",
+          "scale": 2.0,
+          "originX": 62,
+          "originY": 44,
+          "text": "Under bright circular reflectors, green-capped Sir Archibald McIndoe operates steadily with masked surgical nurses while observers watch cleanly behind plate glass."
+        },
+        {
+          "id": "b2",
+          "label": "2. Safe Gas Trolley Left",
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 62,
+          "text": "Beside the green-draped table, an anaesthetist tracks oxygen cylinders and dial gauges—protecting burned pilots through agonising multi-stage skin-graft operations."
+        },
+        {
+          "id": "b3",
+          "label": "3. Healing Faces & Minds",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Building upon Harold Gillies’s First World War pedicle flaps, McIndoe used saline baths and community welcome around his Guinea Pig Club to rebuild crushed confidence."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l15_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_15_banner"
+      ],
+      "title": "Citizens Queuing Outside St Marylebone Workhouse Relief Gate (c. 1900)",
+      "eyebrow": "ARCHIVAL CONTEXT • VICTORIAN WORKHOUSE GATE, c1900",
+      "image": "/images/aqa_health_people/l15_banner_workhouse_queue.jpg",
+      "credit": "Queue Outside St Marylebone Workhouse Dispensary & Relief Office (c1900) • Wellcome L0027183 (CC BY 4.0)",
+      "styleSuffix": "speaking with measured social empathy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sign at the Brick Gate",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 46,
+          "text": "Read the stark iron letters bolted across soot-stained brick: “TO THE DISPENSARY & RELIEF OFFICE”—guarded inside by St Marylebone’s uniform official."
+        },
+        {
+          "id": "b2",
+          "label": "2. Families Pressed Along Walls",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 66,
+          "text": "Wrapped tight in shabby wool shawls and bowler hats, hollow-cheeked men, women, and young children line wet stone flags waiting for soup or infirmary shelter."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Poverty Became a Political Duty",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Around 1900, surveys by Booth and Rowntree exposed poverty inside rich industrial Britain—forcing politicians toward school meals, pensions, and later Beveridge’s 1942 report."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l15_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l15_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l15_s2_boer_war_recruits.jpg"
+      ],
+      "title": "Lance Calkin, British Soldiers Awaiting Aid in the Boer War (c. 1900)",
+      "eyebrow": "GUIDED SOURCE TOUR • IMPERIAL SHOCK, 1899–1902",
+      "image": "/images/aqa_health_people/l15_s2_boer_war_recruits.jpg",
+      "credit": "Lance Calkin, Wounded British Soldiers Awaiting Medical Help in South Africa (c1900) • Wellcome V0015543 (CC BY 4.0)",
+      "styleSuffix": "speaking with unflinching historical focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Exhausted Comrades at Water",
+          "scale": 2.0,
+          "originX": 34,
+          "originY": 46,
+          "text": "Under khaki tropical pith helmets, a strained British soldier props his bandaged, exhausted companion upright among tall reeds beside a dark river."
+        },
+        {
+          "id": "b2",
+          "label": "2. Circling Vultures Overhead",
+          "scale": 2.05,
+          "originX": 82,
+          "originY": 22,
+          "text": "Against bleak overcast horizons above the rocky kopje, waiting scavengers signal deadly isolation far away from stretched field ambulance units."
+        },
+        {
+          "id": "b3",
+          "label": "3. Alarm Bell Over Army Fitness",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "South Africa revealed Britain’s vulnerability in startling figures too—nearly forty percent of young British city volunteers failed basic Boer War medical checks, triggering Liberal reforms."
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l16_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_health_people_lesson_16_banner"
+      ],
+      "title": "St Bartholomew’s Charitable Hospital Ward Before the NHS (c. 1908)",
+      "eyebrow": "LESSON SCENE SETTER • PRE-NHS HOSPITAL WARD, c1908",
+      "image": "/images/aqa_health_people/l16_banner_nhs_hospital_ward.jpg",
+      "credit": "Nurses in a Ward at St Bartholomew’s Hospital, London (c1908) • Wellcome V0028973 (CC BY 4.0)",
+      "styleSuffix": "speaking with warm reflective clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Open Coal Fire & Boards",
+          "scale": 2.0,
+          "originX": 38,
+          "originY": 68,
+          "text": "Spot that ornate cast-iron stove glowing beside polished floorboards—spotless voluntary-hospital cleanliness long before modern state antibiotics or central heating."
+        },
+        {
+          "id": "b2",
+          "label": "2. Aproned Ward Nurses",
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 50,
+          "text": "Crisp white aprons and tall starched caps line rows of high narrow windows—yet before 1948 access depended heavily on charities or workplace stamps."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Opposed Free Care for All?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Even after Labour’s 1945 landslide, why did Britain’s own doctors fight Aneurin Bevan fiercely right up to July 1948—and what new post-war threats followed?"
+        }
+      ]
+    },
+    {
+      "id": "aqahp_l16_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_health_people_l16_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l16_s3_cigarette_ad_1948.jpg"
+      ],
+      "title": "1948 Magazine Advertisement: “More Doctors Smoke Camels”",
+      "eyebrow": "GUIDED SOURCE TOUR • COMMERCIAL LIFESTYLE PRESSURE, 1948",
+      "image": "/images/aqa_health_people/l16_s3_cigarette_ad_1948.jpg",
+      "credit": "R. J. Reynolds Camel Advertisement, Ladies’ Home Journal (January 1948) • Public Domain",
+      "styleSuffix": "speaking with sharp critical perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. T for Taste & Throat",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 50,
+          "text": "Look inside the emerald green medallion where a grinning model holds his cigarette beside glowing chalk slogans praising mildness in your T-Zone."
+        },
+        {
+          "id": "b2",
+          "label": "2. Weaponising Medical Authority",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 90,
+          "text": "Across the bold foot banner blares “MORE DOCTORS SMOKE CAMELS THAN ANY OTHER CIGARETTE”—backed by clever small print from skewed promotional mail surveys."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Years Before Richard Doll",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Printed the exact year the NHS opened in 1948—and barely two years before Bradford Hill and Richard Doll exposed tobacco lung cancer—showing why lifestyle hazards rivalled germs."
+        }
+      ]
+    }
+  ]
+}

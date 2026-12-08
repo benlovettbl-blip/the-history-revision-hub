@@ -1290,7 +1290,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
+            "workbook_badge": "In Printed Workbook • Page 3 (Part 1)",
             "question": "Q4. Describe two problems faced by Kaiser Wilhelm II’s governments in ruling Germany between 1890 and 1914. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -1353,7 +1353,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
+            "workbook_badge": "In Printed Workbook • Page 3 (Part 1)",
             "question": "Q5. In what ways were the lives of people in Germany affected by rapid industrialisation between 1890 and 1914? [8 marks]",
             "prompt": "Explain two or more developed impacts across different social groups or changing time periods using precise factual evidence.",
             "examiner_tip": "AQA Paper 1A Q5 (8m) rewards showing COMPLEXITY: explain how different social groups (e.g. workers vs middle class) or different phases (early vs late) experienced contrasting impacts.",
@@ -1415,8 +1415,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following was the more important reason why Kaiser Wilhelm II struggled to govern Germany peacefully between 1890 and 1914: • the growth of socialism and the SPD • the impact of the Navy Laws and Weltpolitik? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "the growth of socialism and the SPD",
@@ -2719,7 +2719,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
+            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
             "question": "Q1. How does Interpretation B differ from Interpretation A about why Imperial Germany collapsed in 1918? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
             "interpretations": [
               {
@@ -2797,8 +2797,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q2. Why might the authors of Interpretations A and B have a different interpretation about why Imperial Germany collapsed in 1918? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]",
             "interpretations": [
               {
@@ -2877,7 +2877,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
+            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
             "question": "Q3. Which interpretation gives the more convincing opinion about why Imperial Germany collapsed in 1918? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
             "interpretations": [
               {
@@ -2956,8 +2956,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q4. Describe two economic or social problems faced by Germany at the end of the First World War in 1918. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -3019,8 +3019,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following was the more important reason why Kaiser Wilhelm II was forced to abdicate in November 1918: • the British naval blockade and war weariness • the Kiel Mutiny and revolution? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "the British naval blockade and war weariness",
@@ -4266,7 +4266,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)",
+            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
             "question": "Q4. Describe two weaknesses of the Weimar Constitution of 1919. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -4328,8 +4328,8 @@ window.UNIT_DATA = {
             "marks": 8,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q5. In what ways were the lives of German people affected by the hyperinflation crisis of 1923? [8 marks]",
             "prompt": "Explain two or more developed impacts across different social groups or changing time periods using precise factual evidence.",
             "examiner_tip": "AQA Paper 1A Q5 (8m) rewards showing COMPLEXITY: explain how different social groups (e.g. workers vs middle class) or different phases (early vs late) experienced contrasting impacts.",
@@ -4392,7 +4392,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)",
+            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
             "question": "Q6. Which of the following was the more important reason why the Weimar Republic faced severe crisis between 1919 and 1923: • the Treaty of Versailles • political uprisings from left and right? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "the Treaty of Versailles",
@@ -5699,8 +5699,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q1. How does Interpretation B differ from Interpretation A about the Weimar Republic between 1924 and 1929? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
             "interpretations": [
               {
@@ -5779,7 +5779,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 1)",
+            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)",
             "question": "Q2. Why might the authors of Interpretations A and B have a different interpretation about the Weimar Republic between 1924 and 1929? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]",
             "interpretations": [
               {
@@ -5858,7 +5858,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 1)",
+            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)",
             "question": "Q3. Which interpretation gives the more convincing opinion about the Weimar Republic between 1924 and 1929? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
             "interpretations": [
               {
@@ -5937,8 +5937,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q4. Describe two ways in which Gustav Stresemann improved Germany’s international relations between 1924 and 1929. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -6000,8 +6000,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following was the more important achievement of the Stresemann era (1924–1929): • economic recovery • international rehabilitation? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "economic recovery",
@@ -7313,7 +7313,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 2)",
+            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
             "question": "Q4. Describe two ways in which the Great Depression affected German people between 1929 and 1932. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -7376,7 +7376,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 2)",
+            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
             "question": "Q5. In what ways was German politics affected by the Great Depression between 1929 and 1932? [8 marks]",
             "prompt": "Explain two or more developed impacts across different social groups or changing time periods using precise factual evidence.",
             "examiner_tip": "AQA Paper 1A Q5 (8m) rewards showing COMPLEXITY: explain how different social groups (e.g. workers vs middle class) or different phases (early vs late) experienced contrasting impacts.",
@@ -7438,8 +7438,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following was the more important reason why Weimar democracy lost public support between 1929 and 1932: • economic hardship and mass unemployment • the failure of Weimar governments and reliance on Article 48? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "economic hardship and mass unemployment",
@@ -8728,7 +8728,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 2)",
+            "workbook_badge": "In Printed Workbook • Page 13 (Part 2)",
             "question": "Q1. How does Interpretation B differ from Interpretation A about why Nazi support grew between 1929 and 1932? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
             "interpretations": [
               {
@@ -8806,8 +8806,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q2. Why might the authors of Interpretations A and B have a different interpretation about why Nazi support grew between 1929 and 1932? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]",
             "interpretations": [
               {
@@ -8886,7 +8886,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 2)",
+            "workbook_badge": "In Printed Workbook • Page 13 (Part 2)",
             "question": "Q3. Which interpretation gives the more convincing opinion about why Nazi support grew between 1929 and 1932? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
             "interpretations": [
               {
@@ -8965,8 +8965,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q4. Describe two ways in which the SA helped the Nazi Party gain support between 1929 and 1932. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -9028,8 +9028,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following was the more important reason why support for the Nazi Party grew between 1929 and 1932: • Nazi propaganda under Goebbels • fear of Communism and the KPD? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "Nazi propaganda under Goebbels",
@@ -10306,7 +10306,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 2)",
+            "workbook_badge": "In Printed Workbook • Page 15 (Part 2)",
             "question": "Q4. Describe two ways in which Franz von Papen helped Adolf Hitler become Chancellor in January 1933. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -10368,8 +10368,8 @@ window.UNIT_DATA = {
             "marks": 8,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q5. In what ways did political events in 1932 weaken Weimar democracy and open the door for Adolf Hitler? [8 marks]",
             "prompt": "Explain two or more developed impacts across different social groups or changing time periods using precise factual evidence.",
             "examiner_tip": "AQA Paper 1A Q5 (8m) rewards showing COMPLEXITY: explain how different social groups (e.g. workers vs middle class) or different phases (early vs late) experienced contrasting impacts.",
@@ -10432,7 +10432,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 2)",
+            "workbook_badge": "In Printed Workbook • Page 15 (Part 2)",
             "question": "Q6. Which of the following was the more important reason why Adolf Hitler became Chancellor in January 1933: • the electoral breakthroughs of 1930 and 1932 • backstairs intrigue by Hindenburg, Papen, and Schleicher? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "the electoral breakthroughs of 1930 and 1932",
@@ -11720,8 +11720,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q1. How does Interpretation B differ from Interpretation A about how Hitler established his dictatorship in 1933–1934? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
             "interpretations": [
               {
@@ -11800,7 +11800,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
+            "workbook_badge": "In Printed Workbook • Page 17 (Part 2)",
             "question": "Q2. Why might the authors of Interpretations A and B have a different interpretation about how Hitler established his dictatorship in 1933–1934? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]",
             "interpretations": [
               {
@@ -11879,7 +11879,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
+            "workbook_badge": "In Printed Workbook • Page 17 (Part 2)",
             "question": "Q3. Which interpretation gives the more convincing opinion about how Hitler established his dictatorship in 1933–1934? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
             "interpretations": [
               {
@@ -11958,8 +11958,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q4. Describe two ways in which Hitler eliminated political opposition between March and July 1933. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -12021,8 +12021,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following was the more important step in establishing Hitler’s dictatorship between 1933 and 1934: • the Enabling Act (March 1933) • the Night of the Long Knives (June 1934)? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "the Enabling Act (March 1933)",
@@ -13296,7 +13296,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 3)",
+            "workbook_badge": "In Printed Workbook • Page 19 (Part 3)",
             "question": "Q4. Describe two ways in which Nazi economic policies reduced unemployment between 1933 and 1939. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -13359,7 +13359,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 3)",
+            "workbook_badge": "In Printed Workbook • Page 19 (Part 3)",
             "question": "Q5. In what ways were the lives of German civilians affected by the Second World War between 1939 and 1945? [8 marks]",
             "prompt": "Explain two or more developed impacts across different social groups or changing time periods using precise factual evidence.",
             "examiner_tip": "AQA Paper 1A Q5 (8m) rewards showing COMPLEXITY: explain how different social groups (e.g. workers vs middle class) or different phases (early vs late) experienced contrasting impacts.",
@@ -13421,8 +13421,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following had the greater impact on the lives of German workers between 1933 and 1939: • Nazi job creation and rearmament • the German Labour Front (DAF), Strength Through Joy (KdF), and Beauty of Labour? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "Nazi job creation and rearmament",
@@ -14706,7 +14706,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 3)",
+            "workbook_badge": "In Printed Workbook • Page 21 (Part 3)",
             "question": "Q1. How does Interpretation B differ from Interpretation A about German young people’s attitudes to the Hitler Youth? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
             "interpretations": [
               {
@@ -14784,8 +14784,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q2. Why might the authors of Interpretations A and B have a different interpretation about German young people’s attitudes to the Hitler Youth? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]",
             "interpretations": [
               {
@@ -14864,7 +14864,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 3)",
+            "workbook_badge": "In Printed Workbook • Page 21 (Part 3)",
             "question": "Q3. Which interpretation gives the more convincing opinion about German young people’s attitudes to the Hitler Youth? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
             "interpretations": [
               {
@@ -14943,8 +14943,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q4. Describe two ways in which Nazi policies toward German women changed between 1933 and 1945. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -15006,8 +15006,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following was more successfully controlled by the Nazi regime between 1933 and 1945: • German youth and education • the Catholic and Protestant churches and religion? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "German youth and education",
@@ -16280,7 +16280,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 3)",
+            "workbook_badge": "In Printed Workbook • Page 23 (Part 3)",
             "question": "Q4. Describe two ways in which Nazi racial persecution affected disabled people, Roma and Sinti, and gay men between 1933 and 1945. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -16342,8 +16342,8 @@ window.UNIT_DATA = {
             "marks": 8,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q5. In what ways were the lives of Jews under Nazi rule affected between 1933 and 1945? [8 marks]",
             "prompt": "Explain two or more developed impacts across different social groups or changing time periods using precise factual evidence.",
             "examiner_tip": "AQA Paper 1A Q5 (8m) rewards showing COMPLEXITY: explain how different social groups (e.g. workers vs middle class) or different phases (early vs late) experienced contrasting impacts.",
@@ -16406,7 +16406,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 3)",
+            "workbook_badge": "In Printed Workbook • Page 23 (Part 3)",
             "question": "Q6. Which of the following was the more important turning point in Nazi persecution of Jews between 1933 and 1945: • Kristallnacht (November 1938) • the outbreak and expansion of the Second World War (1939–1942)? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "Kristallnacht (November 1938)",
@@ -17665,8 +17665,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q1. How does Interpretation B differ from Interpretation A about how the Nazis kept control of Germany between 1933 and 1945? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
             "interpretations": [
               {
@@ -17745,7 +17745,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 3)",
+            "workbook_badge": "In Printed Workbook • Page 25 (Part 3)",
             "question": "Q2. Why might the authors of Interpretations A and B have a different interpretation about how the Nazis kept control of Germany? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]",
             "interpretations": [
               {
@@ -17824,7 +17824,7 @@ window.UNIT_DATA = {
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 3)",
+            "workbook_badge": "In Printed Workbook • Page 25 (Part 3)",
             "question": "Q3. Which interpretation gives the more convincing opinion about how the Nazis kept control of Germany between 1933 and 1945? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
             "interpretations": [
               {
@@ -17903,8 +17903,8 @@ window.UNIT_DATA = {
             "marks": 4,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q4. Describe two ways in which German young people or students opposed the Nazi regime. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
@@ -17966,8 +17966,8 @@ window.UNIT_DATA = {
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/B)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "question": "Q6. Which of the following was the more important reason why opposition failed to overthrow Hitler between 1933 and 1945: • the Nazi police state (SS, Gestapo, camps, and courts) • the weaknesses and divisions within German opposition groups? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "the Nazi police state (SS, Gestapo, camps, and courts)",
@@ -18037,7 +18037,7 @@ window.UNIT_DATA = {
             "qCode": "Mini-Mock Q1",
             "type": "aqa_interp_diff_4",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 89)",
+            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 30)",
             "workbook_source": "capstone",
             "question": "How does Interpretation B differ from Interpretation A about why Hitler became Chancellor in January 1933? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
             "interpretations": [
@@ -18088,7 +18088,7 @@ window.UNIT_DATA = {
             "qCode": "Mini-Mock Q2",
             "type": "aqa_interp_why_4",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 90)",
+            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 30)",
             "workbook_source": "capstone",
             "question": "Why might the authors of Interpretations A and B have a different interpretation about why Hitler became Chancellor in January 1933? Explain your answer using Interpretations A and B and your contextual knowledge. [4 marks]",
             "interpretations": [
@@ -18139,7 +18139,7 @@ window.UNIT_DATA = {
             "qCode": "Mini-Mock Q6",
             "type": "aqa_two_bullets_12",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Mini-Mock (pp. 91–92)",
+            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 31)",
             "workbook_source": "capstone",
             "question": "Which of the following was the more important reason why Adolf Hitler became Chancellor in January 1933: • the impact of the Great Depression (1929–32) • backstairs intrigue and the weaknesses of Weimar politicians (1932–33)? [12 marks]",
             "stimulus": [

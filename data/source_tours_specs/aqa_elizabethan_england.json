@@ -1,0 +1,1365 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "tours": [
+    {
+      "id": "aqaeliz_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_1_banner"
+      ],
+      "title": "Hampton Court Palace West Front (Tudor Royal Court)",
+      "eyebrow": "LESSON SCENE SETTER • MIDDLESEX PALACE, 1558–1603",
+      "image": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
+      "credit": "Tudor West Front & Gatehouse, Hampton Court Palace • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brick Chimneys & Turrets",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 44,
+          "text": "Step across the open courtyard toward spiralling brick chimneys and octagonal corner turrets designed to announce unstoppable Tudor wealth and majesty."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Great Gatehouse",
+          "scale": 2.0,
+          "originX": 76,
+          "originY": 52,
+          "text": "Pass beneath the central stone-carved Gatehouse archway where nobles waited hours for one nod, land grant, or monopoly licence."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Reached the Queen?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Without an all-powerful standing army, how did a young unmarried queen use palaces, patronage, and rival ministers to command England?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l01_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l1_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l01_s_whitehall_hollar.jpg"
+      ],
+      "title": "Wenceslaus Hollar’s View of Whitehall Palace from the Thames",
+      "eyebrow": "GUIDED SOURCE TOUR • WESTMINSTER WATERFRONT",
+      "image": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
+      "credit": "Wenceslaus Hollar, Whitehall Palace from the Thames (c1647) • Metropolitan Museum of Art (CC0)",
+      "styleSuffix": "speaking with observant documentary precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sprawling Apartments",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 50,
+          "text": "Trace Hollar’s riverside elevation showing two thousand sprawling Tudor rooms, gabled rooftops, and chimney stacks beside later Stuart stonework."
+        },
+        {
+          "id": "b2",
+          "label": "2. Privy Stairs & Barges",
+          "scale": 2.0,
+          "originX": 74,
+          "originY": 72,
+          "text": "At the right water-gate wooden landing pier, foreign ambassadors and bishops stepped straight off Thames wherries toward the Queen’s inner Privy Chamber."
+        },
+        {
+          "id": "b3",
+          "label": "3. Theatre of Access",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Controlling who crossed those guarded corridors made Whitehall’s Presence Chamber the true marketplace of Elizabethan politics and ambition."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_2_banner"
+      ],
+      "title": "Queen Elizabeth I Enthroned in Parliament",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER PALACE",
+      "image": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
+      "credit": "Engraving of Queen Elizabeth I Presiding in the House of Lords • British Museum (Public Domain)",
+      "styleSuffix": "speaking with crisp analytical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Canopy of State",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 26,
+          "text": "Look at the far wall beneath the embroidered royal arms: Elizabeth sits raised alone on her throne holding orb and sceptre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lords & Crowded Commons",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 76,
+          "text": "While bishops and lords sit along padded benches on each side, black-gowned Commons members stand crowded humbly behind the wooden bar below."
+        },
+        {
+          "id": "b3",
+          "label": "3. Consensus or Clash?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Only MPs could vote extraordinary taxes—yet Elizabeth summoned Parliament just thirteen times in forty-four years. When did cooperation snap?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l02_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l2_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l02_saxton_map_1579.jpg"
+      ],
+      "title": "Christopher Saxton’s Atlas Map of Tudor Counties (1579)",
+      "eyebrow": "GUIDED SOURCE TOUR • ENGLAND & WALES, 1579",
+      "image": "/images/aqa_elizabethan_england/l02_saxton_map_1579.jpg",
+      "credit": "Christopher Saxton, Atlas of the Counties of England and Wales (1579) • Public Domain",
+      "styleSuffix": "speaking with geographical strategic precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Royal Praise Cartouche",
+          "scale": 2.0,
+          "originX": 86,
+          "originY": 28,
+          "text": "In the top-right Latin panel, Saxton’s engraved shield hails Elizabeth’s twenty years of peaceful rule above Tudor lions and dragons."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mapped Shires & Index",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 32,
+          "text": "Down the far left scroll sits an exact numbered county directory pairing regional surveys with every shire boundary across Wales and England."
+        },
+        {
+          "id": "b3",
+          "label": "3. Governing by Map",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Lord Burghley ordered this pioneering survey so Westminster councillors could picture coasts, beacons, and Justice of the Peace jurisdictions at a glance."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_3_banner"
+      ],
+      "title": "Coronation Portrait of Young Queen Elizabeth I",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER ABBEY ICON, 1559",
+      "image": "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg",
+      "credit": "The Coronation Portrait of Elizabeth I (c1600 copy of lost 1559 original) • NPG 5175 (Public Domain)",
+      "styleSuffix": "speaking with intimate biographical drama",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Imperial Crown & Face",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 28,
+          "text": "Examine the young twenty-five-year-old Queen staring firmly ahead beneath an arched jewelled imperial crown with loose maiden golden hair framing pale skin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cloth of Gold & Ermine",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 74,
+          "text": "Heavy spotted ermine fur and giant cabochon rubies cloak rich gold brocade—projection of sacred anointed authority from head to toe."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Unanswered Question",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Yet courtiers whispered that a woman without a husband or son courted disaster. Why did Elizabeth refuse every royal match?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l03_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l3_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l03_ditchley_portrait_elizabeth.jpg"
+      ],
+      "title": "Marcus Gheeraerts, The Ditchley Portrait (c. 1592)",
+      "eyebrow": "GUIDED SOURCE TOUR • ROYAL IMAGE CONTROL",
+      "image": "/images/aqa_elizabethan_england/l03_ditchley_portrait_elizabeth.jpg",
+      "credit": "Marcus Gheeraerts the Younger, The Ditchley Portrait (c1592) • National Portrait Gallery (Public Domain)",
+      "styleSuffix": "speaking with sharp visual discernment",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing on England",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 86,
+          "text": "Look down at the Queen’s delicate white shoes planted squarely over Oxfordshire on a painted globe-map of Saxton’s southern English shires."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sunshine & Storm Clouds",
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 28,
+          "text": "Behind her left shoulder dark storm lightning breaks away as bright golden sunlight bathes the sky—matching the Latin verse tablet on the right."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Mask of Youth",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Commissioned by disgraced courtier Sir Henry Lee when Elizabeth was nearly sixty, this timeless ivory icon turned royal ageing into ageless majesty."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_4_banner"
+      ],
+      "title": "Whitehall Court Facades: Arena of Faction (1590s)",
+      "eyebrow": "LESSON SCENE SETTER • LATE ELIZABETHAN WHITEHALL",
+      "image": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
+      "credit": "Wenceslaus Hollar, Palace of Whitehall (c1647) • Metropolitan Museum of Art (CC0)",
+      "styleSuffix": "speaking with quiet political tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inner Privy Windows",
+          "scale": 2.0,
+          "originX": 62,
+          "originY": 56,
+          "text": "Peer along the battlemented white stone wing facing the river—corridors where Sir Robert Cecil guarded secretaries, clerks, and royal correspondence."
+        },
+        {
+          "id": "b2",
+          "label": "2. Locked Gates & Rivalling Courts",
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 46,
+          "text": "Beyond the older brick chimneys stood tilting yards where swaggering Earl of Essex rallied hungry soldiers cut off from sweet wine monopolies."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crown in Twilight?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "As old councillors died in the 1590s, did fierce faction fighting paralyse Elizabeth’s closing years—or prove her throne’s enduring resilience?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l04_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "elizabeth_procession_1601.jpg"
+      ],
+      "title": "The Procession Picture of Queen Elizabeth I (c. 1601)",
+      "eyebrow": "GUIDED SOURCE TOUR • COURT LOYALTY, c1601",
+      "image": "/images/aqa_elizabethan_england/elizabeth_procession_1601.jpg",
+      "credit": "Circle of Robert Peake, Queen Elizabeth I Going in Procession to Blackfriars (c1601) • Public Domain",
+      "styleSuffix": "speaking with sharp historical scrutiny",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Borne Above Nobles",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 38,
+          "text": "Seated in jewels beneath a flower-stitched canopy carried shoulder-high by six peers, nearly seventy-year-old Elizabeth dominates every inch of court space."
+        },
+        {
+          "id": "b2",
+          "label": "2. Knights & Sword Bearers",
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 64,
+          "text": "Out in front march Knights of the Garter in heavy gold chains—led by white-bearded figures showcasing devoted loyalty after forty years of rule."
+        },
+        {
+          "id": "b3",
+          "label": "3. Staging Unity",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Painted right around Essex’s desperate 1601 London revolt, this triumphant wedding cortege projected serene aristocratic harmony—hiding bitter monopolies and succession anxiety."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_5_banner"
+      ],
+      "title": "Hardwick Hall: Prodigy Mansion of the Great Rebuilding",
+      "eyebrow": "LESSON SCENE SETTER • DERBYSHIRE GENTRY HOUSE, 1590s",
+      "image": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
+      "credit": "Hardwick Hall, Derbyshire (built 1590–1597 by Bess of Hardwick) • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with warm architectural appreciation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. More Glass Than Wall",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 66,
+          "text": "Count the towering grids of expensive clear leaded glass windows—replacing cramped medieval arrow slits with dazzling sunlight across three lofty floors."
+        },
+        {
+          "id": "b2",
+          "label": "2. Letters Carved in Sky",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 38,
+          "text": "Look up to the roofline stone openwork spelling proud initials E S under a countess’s coronet for Elizabeth Shrewsbury—Bess of Hardwick."
+        },
+        {
+          "id": "b3",
+          "label": "3. Whose Golden Age?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "If gentry women built glass palaces across peaceful shires, did cottagers and labourers truly share England’s Elizabethan Golden Age?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l05_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l5_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l05_tudor_schoolroom_woodcut.jpg"
+      ],
+      "title": "Woodcut of an Elizabethan Tudor Grammar Schoolroom",
+      "eyebrow": "GUIDED SOURCE TOUR • TUDOR EDUCATION",
+      "image": "/images/aqa_elizabethan_england/l05_tudor_schoolroom_woodcut.jpg",
+      "credit": "Sixteenth-Century English Woodcut of a Tudor Schoolroom • Public Domain",
+      "styleSuffix": "speaking with vivid classroom realism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Master & Birch Rod",
+          "scale": 2.0,
+          "originX": 14,
+          "originY": 60,
+          "text": "Seated in a broad black hat and pleated gown on the left, the schoolmaster grips an open volume beside his slender birch cane."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gentry Boys & Windows",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 40,
+          "text": "Around the oak table sit neatly dressed boys copying Latin texts beneath leaded diamond-pane windows and two crowded bookshelves."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rising Social Mobility",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Over seventy new grammar schools opened under Elizabeth, lifting middling merchants’ sons toward law and court office—while leaving poor girls completely excluded."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l05_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l5_src_d"
+      ],
+      "matchImageSubstrings": [
+        "elizabeth_ermine_portrait.jpg"
+      ],
+      "title": "William Segar (attrib.), The Ermine Portrait (1585)",
+      "eyebrow": "GUIDED SOURCE TOUR • PEACE & JUSTICE PROPAGANDA",
+      "image": "/images/aqa_elizabethan_england/elizabeth_ermine_portrait.jpg",
+      "credit": "Attributed to William Segar, The Ermine Portrait of Queen Elizabeth I (1585) • Hatfield House / Public Domain",
+      "styleSuffix": "speaking with poised symbolic insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned White Ermine",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 68,
+          "text": "Spot the tiny snowy ermine wearing a miniature gold collar resting calmly upon Elizabeth’s embroidered velvet sleeve—fabled emblem of pure royal honour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sword & Olive Twig",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 74,
+          "text": "While an olive twig of peace nests in her right fingers, a heavy gilded Sword of State lies ready within reach beside her left hand."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fashion & Prosperity",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Painted in 1585 on the brink of Spanish war, this dazzling black-and-gold image proclaimed domestic stability and burgeoning merchant luxury at court."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_6_banner"
+      ],
+      "title": "Elizabethan Bankside Playhouse & Timbered Suburbs",
+      "eyebrow": "LESSON SCENE SETTER • SOUTHWARK LIBERTIES, c1600",
+      "image": "/images/aqa_elizabethan_england/l06_banner_visscher_southwark.jpg",
+      "credit": "Detail of Wenceslaus Hollar’s Long View of London Showing the Bankside Theatre District • Public Domain",
+      "styleSuffix": "speaking with bustling theatre energy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Walls of Wood & Lime",
+          "scale": 2.0,
+          "originX": 36,
+          "originY": 44,
+          "text": "Focus on that round limewashed drum of timber framing pierced by neat bands of tiny horizontal tier windows along open Bankside fields."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gabled Rooflines & Hut",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 22,
+          "text": "Above twin pitched thatch roofs rises a compact timber tower topped by an onion cupola where playhouse flags summoned afternoon crowds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Flourishing Against Fury",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Puritans damned plays as dens of sin and London’s Lord Mayor barred them inside city walls—so how did Bankside theatres become wildly popular?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l06_plate_3",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_6_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "l06_swan_theatre_drawing.jpg"
+      ],
+      "title": "Johannes de Witt & Arend van Buchell, Swan Theatre Sketch (c. 1596)",
+      "eyebrow": "GUIDED SOURCE TOUR • ONLY EYEWITNESS INTERIOR, c1596",
+      "image": "/images/aqa_elizabethan_england/l06_swan_theatre_drawing.jpg",
+      "credit": "Arend van Buchell after Johannes de Witt, Swan Theatre Drawing (c1596) • Utrecht MS Var. 355 (Public Domain)",
+      "styleSuffix": "speaking with vivid architectural curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Trumpeter & Tiring House",
+          "scale": 2.0,
+          "originX": 54,
+          "originY": 32,
+          "text": "At the top hut beside a floating swan banner, a trumpeter blasts to open the show over two double doors labelled mimorum aedes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Thrust Stage & Arena",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 72,
+          "text": "Three actors perform bare-scenery out in broad daylight upon the proscaenium stage while penny groundlings packed the open planities pit below."
+        },
+        {
+          "id": "b3",
+          "label": "3. Every Class Together",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Notice how three curved tiers of bench galleries rose above the standing yard—making Tudor drama affordable mass entertainment for apprentices and nobles alike."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_7_banner"
+      ],
+      "title": "Pieter Bruegel, The Harvesters (Rural Harvest Labour)",
+      "eyebrow": "LESSON SCENE SETTER • HARVEST COUNTRYSIDE, 1565",
+      "image": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
+      "credit": "Pieter Bruegel the Elder, The Harvesters (1565) • Metropolitan Museum of Art (Public Domain)",
+      "styleSuffix": "speaking with grounded earthy empathy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sweeping the Wheat",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 74,
+          "text": "On the lower left ridge, bent field workers swing curved hand scythes against dense walls of ripe summer grain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Midday Bread Under Pear Tree",
+          "scale": 2.0,
+          "originX": 76,
+          "originY": 74,
+          "text": "Under a single shady pear tree sit tired harvesters slicing bread and drinking thin cider beside neatly stacked golden stooks."
+        },
+        {
+          "id": "b3",
+          "label": "3. What When Rains Broke Crops?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "When four catastrophic 1590s harvests rotted in endless rain while populations surged, why did Tudor fear of homeless wanderers rewrite charity law?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l07_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l7_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l07_harman_vagabonds_1567.jpg"
+      ],
+      "title": "Thomas Harman, A Caveat or Warning for Common Cursitors (1567)",
+      "eyebrow": "GUIDED SOURCE TOUR • VAGRANT PANIC PRINT, 1567",
+      "image": "/images/aqa_elizabethan_england/l07_harman_vagabonds_1567.jpg",
+      "credit": "Thomas Harman, A Caueat or Warening for Commen Cursetors (London, 1567) • Public Domain",
+      "styleSuffix": "speaking with investigative historical crispness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sensational Blackletter Title",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 22,
+          "text": "Read the bold printed warning across the top banner: “A Caueat or Warening for Commen Cursetors Vulgarely Called Vagabones”, cleared by Queen’s Injunctions."
+        },
+        {
+          "id": "b2",
+          "label": "2. Parish Constables & Carts",
+          "scale": 2.0,
+          "originX": 62,
+          "originY": 62,
+          "text": "Look below the farm wagon at armed parish officers carrying pitched staves behind shirtless ragged figures forced down country lanes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Moral Panic Before 1601",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Sold in London’s Fleet Street bookshops, sensational pamphlets like Harman’s convinced alarmed magistrates that workless wanderers were organised tricksters rather than starving labourers."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l07_src_d",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l7_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l07_spenser_shepherds_1579.jpg"
+      ],
+      "title": "Woodcut from Edmund Spenser’s Shepheardes Calender (1579)",
+      "eyebrow": "GUIDED SOURCE TOUR • TUDOR ENCLOSURE DEBATE, 1579",
+      "image": "/images/aqa_elizabethan_england/l07_spenser_shepherds_1579.jpg",
+      "credit": "Edmund Spenser, The Shepheardes Calender, September Eclogue (1579) • Public Domain",
+      "styleSuffix": "speaking with sympathetic social clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ragged Travelling Shepherd",
+          "scale": 2.0,
+          "originX": 34,
+          "originY": 62,
+          "text": "Notice the standing figure on the left clutching his tall wooden crook—ragged cloak torn at both knees beside a small flock near hedged fields."
+        },
+        {
+          "id": "b2",
+          "label": "2. Warning Over Greed",
+          "scale": 2.0,
+          "originX": 74,
+          "originY": 68,
+          "text": "Facing him sits an exhausted companion leaning back against woven wattle fencing while autumn Libra weighing-scales float among dark upper clouds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Enclosure & Sheep Farming",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Spenser’s verses satirised greedy landlords enclosing open grain fields for profitable sheep pasture—capturing genuine Tudor anger over rural evictions."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_8_banner"
+      ],
+      "title": "Tall Three-Masted Ocean Ships Off Coastal Waters",
+      "eyebrow": "LESSON SCENE SETTER • MARITIME TRADE & PLUNDER",
+      "image": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
+      "credit": "Hendrick Cornelisz Vroom, Return of the Second Dutch Expedition to the East Indies (c1599) • Rijksmuseum (Public Domain)",
+      "styleSuffix": "speaking with salt-wind maritime vigour",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. High Sterns & Canvas",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 48,
+          "text": "Scan that central ocean vessel tilting forward under taut cream squaresails—carrying broadside cannon ports built for both spice freight and sea battle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowds on the Shore",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 82,
+          "text": "Down along the sandy foreshore gather townsfolk, sailors in caps, and merchants pointing eagerly toward incoming wealth from distant seas."
+        },
+        {
+          "id": "b3",
+          "label": "3. Heroism, Gold or Tragedy?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "What actually pulled Hawkins, Drake, and Raleigh into uncharted waters—patriotic exploration, Spanish silver coins, or human trafficking?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l08_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l8_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l08_drake_nova_albion.jpg"
+      ],
+      "title": "De Bry Engraving: Francis Drake Meeting Coast Miwok People (1579)",
+      "eyebrow": "GUIDED SOURCE TOUR • NOVA ALBION, 1579 / PUB. 1599",
+      "image": "/images/aqa_elizabethan_england/l08_drake_nova_albion.jpg",
+      "credit": "Theodor de Bry, Americae Part VIII (1599, depicting June 1579) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with sharp critical perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Procession & Necklaces",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 20,
+          "text": "At the top shoreline, Miwok elders advance holding ceremonial shell strings and woven gifts as steel-helmeted English musketeers stand ready."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hearth & Village Life",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 68,
+          "text": "Inside the conical woven shelter sit Coast Miwok families warming beside a hearth—depicted with Europeanised classical bodies by Flemish engravers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reading Colonial Misreadings",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Drake mistook hospitality for native submission claiming New Albion for Elizabeth—making this 1599 European engraving vital evidence of cultural misunderstanding."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l08_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l8_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l08_east_india_company_charter.jpg"
+      ],
+      "title": "Heraldic Coat of Arms of the East India Company (Chartered 1600)",
+      "eyebrow": "GUIDED SOURCE TOUR • CHARTERED MONOPOLY, 1600",
+      "image": "/images/aqa_elizabethan_england/l08_east_india_company_charter.jpg",
+      "credit": "Coat of Arms of the English East India Company (Granted c1600) • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with sharp institutional analysis",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ships & Royal Roses",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 62,
+          "text": "At the heart of the shield sail three square-rigged ships directly underneath Tudor roses and the quartered English royal lions and fleurs-de-lis."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sea-Lions & Bold Motto",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 86,
+          "text": "Crowned sea-lions hoist the escutcheon above a swirling ribbon reading Deo Ducente Nil Nocet—With God as Guide, Nothing Harms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Plunder to Permanent Monopoly",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Granted royal sanction on 31 December 1600, this corporate emblem signals England shifting from lone sea-dog piracy toward organised joint-stock Asian commerce."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_9_banner"
+      ],
+      "title": "Coronation Procession of Queen Elizabeth I (14 January 1559)",
+      "eyebrow": "LESSON SCENE SETTER • LONDON CORONATION, 1559",
+      "image": "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg",
+      "credit": "Coronation Procession Manuscript Drawing (1559) • British Library MS Egerton 3320 (Public Domain)",
+      "styleSuffix": "speaking with ceremonious narrative intrigue",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Enthroned Litter Under Canopy",
+          "scale": 2.0,
+          "originX": 54,
+          "originY": 64,
+          "text": "Look at Queen Elizabeth riding London’s streets in a carved golden litter held high beneath an embroidered silk canopy and bareheaded footmen."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dudley & Royal Palfrey",
+          "scale": 1.95,
+          "originX": 14,
+          "originY": 72,
+          "text": "Right behind the rear litter-horse rides handsome Master of the Horse Lord Robert Dudley leading the Queen’s empty state palfrey."
+        },
+        {
+          "id": "b3",
+          "label": "3. Forging a Divided Settlement",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Crowds cheered Elizabeth into Westminster—yet nearly every Catholic bishop voted against her new Church. Could her Middle Way silence Catholic resistance?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l09_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l9_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l09_pope_pius_v.jpg"
+      ],
+      "title": "Portrait of Pope Pius V (Issuer of Regnans in Excelsis, 1570)",
+      "eyebrow": "GUIDED SOURCE TOUR • ROME, c1570",
+      "image": "/images/aqa_elizabethan_england/l09_pope_pius_v.jpg",
+      "credit": "Contemporary Italian School, Portrait of Pope Pius V (c1570) • Walters Art Museum (CC0)",
+      "styleSuffix": "speaking with solemn ecclesiastical authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blessing Hand & Gaze",
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 34,
+          "text": "Against dark emerald velvet drapes, pale-faced Pope Pius V raises two long fingers while leaning calmly inside a crimson velvet throne."
+        },
+        {
+          "id": "b2",
+          "label": "2. Papal Keys & Tiara",
+          "scale": 2.0,
+          "originX": 82,
+          "originY": 34,
+          "text": "Over the chair post gleaming crossed silver-and-gold keys beneath a three-tiered papal tiara claim supreme spiritual authority over Christian monarchs."
+        },
+        {
+          "id": "b3",
+          "label": "3. The 1570 Turning Point",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "When Pius V issued Regnans in Excelsis excommunicating Elizabeth in 1570, every loyal English Catholic suddenly faced an agonising choice between faith and treason."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l09_src_d",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l9_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l09_cardinal_william_allen.jpg"
+      ],
+      "title": "Engraving of Cardinal William Allen (Founder of Douai Seminary)",
+      "eyebrow": "GUIDED SOURCE TOUR • DOUAI SEMINARY NETWORK",
+      "image": "/images/aqa_elizabethan_england/l09_cardinal_william_allen.jpg",
+      "credit": "J. Jenkins after Original Portrait, Cardinal William Allen (c1830 engraving) • National Library of Wales (Public Domain)",
+      "styleSuffix": "speaking with balanced historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scholar & Biretta",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 34,
+          "text": "Look into the sunken eyes and neat silver beard beneath a cloth three-cornered cardinal’s biretta—face of an exiled Lancashire Catholic don."
+        },
+        {
+          "id": "b2",
+          "label": "2. Robes of Rome",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 64,
+          "text": "Beneath his high hooded cassock runs an English engraving inscription remembering William Allen—created Cardinal as Spanish invasion plans matured in 1587."
+        },
+        {
+          "id": "b3",
+          "label": "3. Training Priests Abroad",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Allen’s seminary at Douai trained over four hundred young English missionaries after 1568, keeping Catholic devotion alive while terrifying Walsingham’s spies."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_10_banner"
+      ],
+      "title": "Frans Hogenberg, Antwerp Iconoclastic Fury (20 August 1566)",
+      "eyebrow": "LESSON SCENE SETTER • REFORMATION ICONOCLASM, 1566",
+      "image": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
+      "credit": "Frans Hogenberg, De Beeldenstorm te Antwerpen, 20 August 1566 (c1566–70) • Rijksmuseum (Public Domain)",
+      "styleSuffix": "speaking with tense dramatic immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Smashing Stone Saints",
+          "scale": 2.0,
+          "originX": 60,
+          "originY": 44,
+          "text": "Follow the long timber ladders inside that vaulted Catholic nave as men swing clubs and haul down carved saints with straining ropes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dated Verse Warning",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 78,
+          "text": "Below splintered chests and shattered masonry, German verse explicitly stamps the chaos 20 August 1566—when Antwerp Calvinists purged church ornament overnight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Elizabeth Said Never",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Horrified by European religious riots like Antwerp, Elizabeth drew an iron line against Puritan demands to strip bishops and robes. Could Puritans ever win?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l10_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l10_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l10_latimer_preaching_woodcut.jpg"
+      ],
+      "title": "John Foxe Woodcut: Bishop Hugh Latimer Preaching (1563)",
+      "eyebrow": "GUIDED SOURCE TOUR • FOXE’S ACTES & MONUMENTS, 1563",
+      "image": "/images/aqa_elizabethan_england/l10_latimer_preaching_woodcut.jpg",
+      "credit": "John Foxe, Actes and Monuments (1563 edition) • British Library STC 11222 (Public Domain)",
+      "styleSuffix": "speaking with clear religious-history insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Preacher in Plain Gown",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 42,
+          "text": "Dressed simply without ornate Catholic vestments or gilded incense, white-bearded Hugh Latimer raises an earnest finger above his timber pulpit rail."
+        },
+        {
+          "id": "b2",
+          "label": "2. Young King Watching",
+          "scale": 2.0,
+          "originX": 14,
+          "originY": 38,
+          "text": "Look up into the labelled palace balcony window where young King Edward VI listens attentively over tightly packed crowds and courtiers."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Pure Preaching Ideal",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Printed just four years into Elizabeth’s reign, this bestselling Protestant woodcut showed Puritans what preaching-centred worship looked like—explaining why prophesyings mattered so fiercely."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_11_banner"
+      ],
+      "title": "Lochleven Castle Island, Scotland (Mary’s Escape, 1568)",
+      "eyebrow": "LESSON SCENE SETTER • KINROSS-SHIRE ISLAND, MAY 1568",
+      "image": "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
+      "credit": "Aerial View of Lochleven Castle Island, Scotland • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with atmospheric storytelling poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Grey Keep in Woods",
+          "scale": 2.1,
+          "originX": 25,
+          "originY": 38,
+          "text": "Zero in on that stark pale tower house peering through thick green woods on Castle Island—prison where rebellious Scots lords forced Mary to abdicate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cold Water Escape",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 74,
+          "text": "Across dark open loch waters just past the narrow stone jetty, a young servant rowed Mary ashore in May 1568 straight toward English captivity."
+        },
+        {
+          "id": "b3",
+          "label": "3. Nineteen Years of Dread",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did welcoming her dangerous Catholic cousin trap Elizabeth in nineteen agonising years of plots before ordering the executioner’s axe at Fotheringhay?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l11_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l11_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l11_anthony_babington.jpg"
+      ],
+      "title": "Portrait of Young Gentleman Conspirator Anthony Babington",
+      "eyebrow": "GUIDED SOURCE TOUR • CATHOLIC GENTRY CONSPIRACY",
+      "image": "/images/aqa_elizabethan_england/l11_anthony_babington.jpg",
+      "credit": "Portrait of Anthony Babington (c1580s) • Wikimedia Commons / Historical Archive (Public Domain)",
+      "styleSuffix": "speaking with understated spy-thriller clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Youth & Falling Collar",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 28,
+          "text": "Notice Babington’s smooth young face and faint moustache rising from an immaculate plain falling white collar—barely twenty-four when drawn into treason."
+        },
+        {
+          "id": "b2",
+          "label": "2. Silk, Hat & Rapier",
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 64,
+          "text": "Tight-buttoned white satin silk, velvet cap tucked casually under his arm, and gilded sword-belt proclaim wealthy Derbyshire gentleman pedigree."
+        },
+        {
+          "id": "b3",
+          "label": "3. Romantic Plotter vs Spymaster",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Chivalric fantasies led elite Catholic youths like Babington into fatal traps—feeding directly into Walsingham’s 1586 beer-barrel sting that sealed Mary’s doom."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l11_src_e",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l11_src_e"
+      ],
+      "matchImageSubstrings": [
+        "ki_walsingham.jpg"
+      ],
+      "title": "John de Critz (attrib.), Sir Francis Walsingham (c. 1585)",
+      "eyebrow": "GUIDED SOURCE TOUR • THE QUEEN’S SPYMASTER",
+      "image": "/images/aqa_elizabethan_england/ki_walsingham.jpg",
+      "credit": "Attributed to John de Critz the Elder, Sir Francis Walsingham (c1585) • NPG 1807 (Public Domain)",
+      "styleSuffix": "speaking with measured intelligence-history tone",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dark Cap & Watchful Eyes",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 34,
+          "text": "Clothed head-to-foot in sober Puritan black fur above a crisp white ruff, Walsingham meets our gaze with tired, unblinking concentration."
+        },
+        {
+          "id": "b2",
+          "label": "2. Folded Paper in Hand",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 76,
+          "text": "Glance down at his right fingers gripping a folded white dispatch sheet—daily bread of Europe’s most efficient Elizabethan intelligence desk."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breaking Every Conspiracy",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Paying spies and codebreakers like Thomas Phelippes often from his own pocket, Walsingham uncovered both Throckmorton and Babington before assassins ever reached Whitehall."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_12_banner"
+      ],
+      "title": "Hendrick Vroom, Tall Galleons in Rough Channel Seas",
+      "eyebrow": "LESSON SCENE SETTER • ANGLO-SPANISH SEA WAR, 1588",
+      "image": "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
+      "credit": "Hendrick Cornelisz Vroom, Naval Battle Off the Coast (c1620–25) • Rijksmuseum SK-A-1629 (CC0)",
+      "styleSuffix": "speaking with sweeping maritime drama",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towering Oak Castles",
+          "scale": 2.0,
+          "originX": 58,
+          "originY": 56,
+          "text": "Steadying against deep swells sits a high-sided oak warship bristling with cannon tiers beneath cream canvas and fluttering crimson pennants."
+        },
+        {
+          "id": "b2",
+          "label": "2. Swells & Storm Horizon",
+          "scale": 1.9,
+          "originX": 18,
+          "originY": 48,
+          "text": "Dark wind-driven clouds loom above chasing sails and tiny oared longboats tossing across churning green Channel water."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ships, Strategy or Gales?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Philip II launched one hundred and thirty warships in July 1588—so why did superior English cannon, midnight fireships, or furious northern winds break his enterprise?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l12_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l12_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l12_elizabeth_tilbury_speech.jpg"
+      ],
+      "title": "Queen Elizabeth I Reviewing Land Forces at Tilbury (August 1588)",
+      "eyebrow": "GUIDED SOURCE TOUR • ESSEX CAMP ROMANCE",
+      "image": "/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg",
+      "credit": "Nineteenth-Century Historical Print of Elizabeth I at Tilbury Camp (1588) • British Museum (Public Domain)",
+      "styleSuffix": "speaking with heroic critical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mounted Queen in Armour",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 46,
+          "text": "Clad in polished steel breastplate upon a rearing white stallion, Elizabeth grips her reins high above pages and cheering soldiers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Banners & Civic Gown",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 62,
+          "text": "Behind ranks of raised pikes wave Royal standards and St George’s Cross above a black-gowned civic elder holding his staff of office."
+        },
+        {
+          "id": "b3",
+          "label": "3. Legend vs 1588 Reality",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Though Elizabeth actually arrived at Tilbury after the Battle of Gravelines, this famous patriotic memory captures how vital national morale felt before storm news returned."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l12_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l12_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l12_pine_armada_crescent.jpg"
+      ],
+      "title": "John Pine Engraving, The Spanish Armada Crescent (1739)",
+      "eyebrow": "GUIDED SOURCE TOUR • ENGLISH CHANNEL TACTICS, 1588",
+      "image": "/images/aqa_elizabethan_england/l12_pine_armada_crescent.jpg",
+      "credit": "John Pine, Armada Tapestry Series Plate II (1739 after 1590s cartoons) • Metropolitan Museum of Art (CC0)",
+      "styleSuffix": "speaking with tactical naval clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wall of Mutual Protection",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 52,
+          "text": "Look right to the disciplined seven-mile Spanish crescent—heavy armed galleons guarding slow bulky supply hulks tightly nestled inside the wings."
+        },
+        {
+          "id": "b2",
+          "label": "2. Weather Gauge Attack",
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 68,
+          "text": "To their left race nimble low-built English ships, staying upwind out of grappling range—framed all round by portrait medallions of English sea captains."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Only Calais Broke It",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Because Spain’s crescent held unbroken across a whole Channel week, England could only shatter that steel shield once eight blazing fireships struck off Calais."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l13_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_lesson_13_banner"
+      ],
+      "title": "Thomas Jeavons after Turner, Kenilworth Castle (1832)",
+      "eyebrow": "LESSON SCENE SETTER • HISTORIC ENVIRONMENT HUB",
+      "image": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg",
+      "credit": "Thomas Jeavons after J. M. W. Turner, Kenilworth Castle, Warwickshire (1832) • Yale Center for British Art (CC0)",
+      "styleSuffix": "speaking with atmospheric site reflection",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Keep & Towering Windows",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 40,
+          "text": "Look up along the broken skyline—Norman stone keep blending cleanly into tall arched Great Hall casements and Dudley’s shattered four-storey apartment tower."
+        },
+        {
+          "id": "b2",
+          "label": "2. Where the Mere Flooded",
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 68,
+          "text": "Down where grazing cows wade shallow stream pools once shimmered Kenilworth’s mile-wide artificial lake—stage for Dudley’s floating 1575 royal water pageants."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reading Stone & Landscape",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "How do physical sites—from Channel sandbanks to Kenilworth ruins and Stamford almshouses—expose Elizabethan power, faith, and fashion for Question 4?"
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l13_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l13_src_b"
+      ],
+      "matchImageSubstrings": [
+        "he_2028_kenilworth_castle_plan.jpg"
+      ],
+      "title": "Aerial View of Kenilworth Castle & Drained Mere Valley (2018)",
+      "eyebrow": "GUIDED SOURCE TOUR • 2028 SPECIFIED SITE LAYOUT",
+      "image": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_plan.jpg",
+      "credit": "Aerial View of Kenilworth Castle, Warwickshire (2018) • Wikimedia Commons (CC BY-SA 2.0)",
+      "styleSuffix": "speaking with sharp spatial site analysis",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inner Bailey & Keep",
+          "scale": 2.05,
+          "originX": 55,
+          "originY": 56,
+          "text": "Spot the heavy square Norman keep towering beside delicate ruined red-sandstone walls of Leicester’s Building inside the tight red curtain perimeter."
+        },
+        {
+          "id": "b2",
+          "label": "2. Green Basin Below Walls",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 80,
+          "text": "Follow the broad grassy valley dipping immediately south of those stone walls—draining what formed a deep defensive and decorative Great Mere until 1650."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fortress Turned Pleasure Palace",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "From the air you trace Question 4’s core theme instantly: Dudley wrapped fragile glass Renaissance display around medieval military strength to court Queen Elizabeth."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_l13_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_elizabethan_england_l13_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l11_medina_sidonia_armada.jpg"
+      ],
+      "title": "Portrait of the Duke of Medina Sidonia (Armada Commander)",
+      "eyebrow": "GUIDED SOURCE TOUR • 2027 COMMAND LENS",
+      "image": "/images/aqa_elizabethan_england/l11_medina_sidonia_armada.jpg",
+      "credit": "Portrait of Alonso Pérez de Guzmán, 7th Duke of Medina Sidonia (c1612) • Public Domain",
+      "styleSuffix": "speaking with fair-minded historical reassessment",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Golden Fleece & Dispatch",
+          "scale": 2.0,
+          "originX": 54,
+          "originY": 66,
+          "text": "Look below his black nobleman’s robe at the heavy Golden Fleece collar chain and crisp folded white paper clutched firmly in his left hand."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ships Outside the Window",
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 34,
+          "text": "Past a drawn crimson velvet drape opens a sunlit coastal bay dotted with distant tall sails beneath Latin honours praising Spain’s high admiral."
+        },
+        {
+          "id": "b3",
+          "label": "3. Re-Evaluating Spanish Leadership",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Modern 2027 study stresses Medina Sidonia begged Philip II for a fitter admiral, yet held Spain’s crescent intact until shallow Calais waters trapped Parma ashore."
+        }
+      ]
+    }
+  ]
+}

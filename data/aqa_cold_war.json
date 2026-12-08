@@ -1438,8 +1438,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"The main reason superpower trust broke down in 1945 was the dropping of the atomic bomb.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -2708,88 +2708,6 @@
         "tariff_summary": "Q1 Source Inference (4m) • Q2 Utility of Sources B & C (12m) • Q3 Write an Account (8m) • Q4 Statement Essay (16m + 4 SPaG)",
         "questions": [
           {
-            "id": "aqa_cold_war_l2_q1",
-            "tariff": "4 marks",
-            "type": "aqa_source_know_4",
-            "question_type": "AQA Paper 1B Q1: Source Inference + Knowledge (4m)",
-            "marks": 4,
-            "spag_marks": 0,
-            "time_minutes": 5,
-            "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
-            "provenance_pill": "★ High-Yield Forecast",
-            "question": "Q1. Source A supports Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
-            "prompt": "Pick 1–2 concrete visual or written details from Source A and connect them directly to accurate Cold War knowledge.",
-            "examiner_tip": "Aim for ~85–115 words in 5 minutes—never just describe the photograph without explaining its historical meaning!",
-            "source_stimuli": [
-              {
-                "label": "Source A",
-                "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
-                "provenance": "Documentary photograph taken by Otto Donath in Mödlareuth on the Soviet–US zonal border, July 1949 (Bundesarchiv, Bild 183-N0415-363, CC BY-SA 3.0 DE).",
-                "type": "image",
-                "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
-                "caption": "The divided village of Mödlareuth (“Little Berlin”), July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).",
-                "quote": null
-              }
-            ],
-            "tips": [
-              "Combine 1–2 concrete visual or written details directly from the source with precise contextual knowledge (or provenance).",
-              "Aim for ~85–115 words in 5 minutes—never just describe the photograph without explaining what it means historically!"
-            ],
-            "model": "<p>Source A supports Churchill’s warning by showing a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” dividing villagers across a narrow stream in Mödlareuth in July 1949, watched by a border guard. From contextual knowledge, after Churchill’s March 1946 Fulton speech, Stalin used salami tactics, rigged Polish elections in 1947, and the 1948 Prague coup to seal an Iron Curtain across Europe.</p>",
-            "scaffolding": {
-              "acronym": "Detail + Knowledge • 1–2 Source Clues + Contextual Proof • 5 mins",
-              "button_label": "Starters & Connectives",
-              "sentence_starters": [
-                "Source A clearly supports/opposes ... by showing/stating ...",
-                "From contextual knowledge, this reflects ..."
-              ],
-              "connectives_label": "Inference Connectives",
-              "connectives_bank": [
-                "This clearly illustrates",
-                "Combined with",
-                "From historical context",
-                "Which meant that"
-              ],
-              "vocab_bank": [
-                "Iron Curtain",
-                "Satellite states",
-                "Salami tactics",
-                "Buffer zone",
-                "Prague coup",
-                "Titoism",
-                "Coalition",
-                "Purges"
-              ]
-            },
-            "model_tiers": {
-              "tier_1m": {
-                "title": "1–2/4 Basic Detail",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 (Simple Content Observation)",
-                "text": "<p>Source A shows a wooden sign reading “BORDER US ZONE” beside a small stream with a uniformed policeman watching people on the other side. This shows Europe was divided into different zones.</p>",
-                "verdict": "Level 1 (2/4) — Identifies a simple detail from the source without developed contextual knowledge."
-              },
-              "tier_3m": {
-                "title": "3/4 Clear Source + Context",
-                "score": "3 / 4 Marks",
-                "level": "Level 2 (Developed Analysis)",
-                "text": "<p>Source A supports Churchill’s warning because it shows a border sign (“BORDER US ZONE”) and a guard separating villagers in Mödlareuth in July 1949. From contextual knowledge, Churchill warned in March 1946 that an Iron Curtain was falling as Stalin set up communist police states across Eastern Europe.</p>",
-                "verdict": "Level 2 (3/4) — Connects specific source clues cleanly to relevant Cold War knowledge."
-              },
-              "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top (AQA 4/4 Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>Source A supports Churchill’s warning by showing a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” dividing villagers across a narrow stream in Mödlareuth in July 1949, watched by a border guard. From contextual knowledge, after Churchill’s March 1946 Fulton speech, Stalin used salami tactics, rigged Polish elections in 1947, and the 1948 Prague coup to seal an Iron Curtain across Europe.</p>",
-                "verdict": "Level 2 Top (4/4) — Concise integration of source content/provenance and precise contextual knowledge (50–70w)."
-              }
-            },
-            "model_answer": "<p>Source A supports Churchill’s warning by showing a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” dividing villagers across a narrow stream in Mödlareuth in July 1949, watched by a border guard. From contextual knowledge, after Churchill’s March 1946 Fulton speech, Stalin used salami tactics, rigged Polish elections in 1947, and the 1948 Prague coup to seal an Iron Curtain across Europe.</p>"
-          },
-          {
             "id": "aqa_cold_war_l2_q2",
             "tariff": "12 marks",
             "type": "aqa_utility_12",
@@ -2883,6 +2801,88 @@
             "model_answer": "<p>Source B is highly useful for capturing how Stalin publicly justified Soviet expansion right as Cold War lines hardened in March 1946. Speaking to <em>Pravda</em> eight days after Churchill’s Fulton speech, Stalin stresses the USSR’s catastrophic wartime death toll—27 million citizens—to argue Moscow naturally required \"loyal\" neighbours. Contextual knowledge confirms genuine Soviet fear of invasion through Poland. Yet because Stalin was answering Churchill publicly, he conceals the \"salami tactics\" dismantling free coalitions, executing rivals in Romania and Bulgaria, and jailing Polish Peasant Party campaigners.</p><p>Source C adds vital visual evidence from February 1946 of the propaganda driving Soviet rule. Depicting a calm, uniformed Stalin beneath bold slogans hailing him as \"our teacher, our father, our leader\", this official Supreme Soviet election poster proves Moscow promoted total loyalty to one leader as true democracy—a one-party model exported across Eastern Europe before the 1948 Prague coup, even though it hides police terror and Tito’s 1948 rebellion.</p><p>Together, Sources B and C are especially valuable because they expose the twin forces behind Soviet expansion between 1945 and 1948: defensive security fear and ruthless one-party ideological control.</p>"
           },
           {
+            "id": "aqa_cold_war_l2_q1",
+            "tariff": "4 marks",
+            "type": "aqa_source_know_4",
+            "question_type": "AQA Paper 1B Q1: Source Inference + Knowledge (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "AQA Paper 1B (8145/1B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Exam Workout (p. 29)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. Source A supports Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+            "prompt": "Pick 1–2 concrete visual or written details from Source A and connect them directly to accurate Cold War knowledge.",
+            "examiner_tip": "Aim for ~85–115 words in 5 minutes—never just describe the photograph without explaining its historical meaning!",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
+                "provenance": "Documentary photograph taken by Otto Donath in Mödlareuth on the Soviet–US zonal border, July 1949 (Bundesarchiv, Bild 183-N0415-363, CC BY-SA 3.0 DE).",
+                "type": "image",
+                "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+                "caption": "The divided village of Mödlareuth (“Little Berlin”), July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).",
+                "quote": null
+              }
+            ],
+            "tips": [
+              "Combine 1–2 concrete visual or written details directly from the source with precise contextual knowledge (or provenance).",
+              "Aim for ~85–115 words in 5 minutes—never just describe the photograph without explaining what it means historically!"
+            ],
+            "model": "<p>Source A supports Churchill’s warning by showing a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” dividing villagers across a narrow stream in Mödlareuth in July 1949, watched by a border guard. From contextual knowledge, after Churchill’s March 1946 Fulton speech, Stalin used salami tactics, rigged Polish elections in 1947, and the 1948 Prague coup to seal an Iron Curtain across Europe.</p>",
+            "scaffolding": {
+              "acronym": "Detail + Knowledge • 1–2 Source Clues + Contextual Proof • 5 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "Source A clearly supports/opposes ... by showing/stating ...",
+                "From contextual knowledge, this reflects ..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly illustrates",
+                "Combined with",
+                "From historical context",
+                "Which meant that"
+              ],
+              "vocab_bank": [
+                "Iron Curtain",
+                "Satellite states",
+                "Salami tactics",
+                "Buffer zone",
+                "Prague coup",
+                "Titoism",
+                "Coalition",
+                "Purges"
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1–2/4 Basic Detail",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Content Observation)",
+                "text": "<p>Source A shows a wooden sign reading “BORDER US ZONE” beside a small stream with a uniformed policeman watching people on the other side. This shows Europe was divided into different zones.</p>",
+                "verdict": "Level 1 (2/4) — Identifies a simple detail from the source without developed contextual knowledge."
+              },
+              "tier_3m": {
+                "title": "3/4 Clear Source + Context",
+                "score": "3 / 4 Marks",
+                "level": "Level 2 (Developed Analysis)",
+                "text": "<p>Source A supports Churchill’s warning because it shows a border sign (“BORDER US ZONE”) and a guard separating villagers in Mödlareuth in July 1949. From contextual knowledge, Churchill warned in March 1946 that an Iron Curtain was falling as Stalin set up communist police states across Eastern Europe.</p>",
+                "verdict": "Level 2 (3/4) — Connects specific source clues cleanly to relevant Cold War knowledge."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (AQA 4/4 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source A supports Churchill’s warning by showing a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” dividing villagers across a narrow stream in Mödlareuth in July 1949, watched by a border guard. From contextual knowledge, after Churchill’s March 1946 Fulton speech, Stalin used salami tactics, rigged Polish elections in 1947, and the 1948 Prague coup to seal an Iron Curtain across Europe.</p>",
+                "verdict": "Level 2 Top (4/4) — Concise integration of source content/provenance and precise contextual knowledge (50–70w)."
+              }
+            },
+            "model_answer": "<p>Source A supports Churchill’s warning by showing a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” dividing villagers across a narrow stream in Mödlareuth in July 1949, watched by a border guard. From contextual knowledge, after Churchill’s March 1946 Fulton speech, Stalin used salami tactics, rigged Polish elections in 1947, and the 1948 Prague coup to seal an Iron Curtain across Europe.</p>"
+          },
+          {
             "id": "aqa_cold_war_l2_q4",
             "tariff": "16 marks + 4 SPaG",
             "type": "aqa_essay_16_spag",
@@ -2892,8 +2892,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"Stalin expanded Soviet control in Eastern Europe between 1945 and 1948 mainly to protect the Soviet Union from future invasion.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -4325,8 +4325,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"The Marshall Plan did more than the Truman Doctrine to divide Europe between 1947 and 1949.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -5692,8 +5692,8 @@
             "spag_marks": 0,
             "time_minutes": 10,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q3. Write an account of how the Berlin Blockade in June 1948 led to an international crisis and the division of Germany. [8 marks]",
             "prompt": "Trace 2–3 linked chronological phases showing clearly HOW and WHY each event escalated international Cold War tension.",
@@ -5765,8 +5765,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"The Berlin Blockade and Airlift was the most important turning point in the origins of the Cold War between 1945 and 1949.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -7001,78 +7001,6 @@
         "tariff_summary": "Q1 Source Inference (4m) • Q2 Utility of Sources B & C (12m) • Q3 Write an Account (8m) • Q4 Statement Essay (16m + 4 SPaG)",
         "questions": [
           {
-            "id": "aqa_cold_war_l5_q3",
-            "tariff": "8 marks",
-            "type": "aqa_account_8",
-            "question_type": "AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m)",
-            "marks": 8,
-            "spag_marks": 0,
-            "time_minutes": 10,
-            "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
-            "provenance_pill": "★ High-Yield Forecast",
-            "question": "Q3. Write an account of how events in Korea between 1950 and 1953 became a major international Cold War crisis. [8 marks]",
-            "prompt": "Trace 2–3 linked chronological phases showing clearly HOW and WHY each event escalated international Cold War tension.",
-            "examiner_tip": "Do NOT write a bare story! Explain cause-and-effect links between phases and show why wider superpower crisis deepened (~250–310 words).",
-            "tips": [
-              "Write an analytical narrative—NOT bare story-telling—across 2–3 linked chronological phases.",
-              "Explicitly explain HOW and WHY each phase increased wider international crisis or tension (~250–310 words)."
-            ],
-            "model": "<p>Events in Korea escalated from a divided peninsula into a global Cold War conflict across two decisive stages. After Mao Zedong’s 1949 victory in China and the February 1950 Sino-Soviet Treaty, Stalin armed North Korean ruler Kim Il-sung to invade across the 38th Parallel on 25 June 1950. Exploiting a Soviet boycott of the UN Security Council over China’s seat, President Truman won UN intervention under General MacArthur, whose September 1950 Inchon landings liberated Seoul.</p><p>Consequently, victory tempted Washington from containment into rollback, widening the crisis dramatically. Crossing the 38th Parallel toward China’s Yalu River in October 1950 triggered massive intervention by 300,000 Chinese troops, forcing UN forces into winter retreat. Truman sacked MacArthur in April 1951 to avoid a Third World War, before Stalin’s death and Eisenhower’s nuclear pressure yielded the July 1953 Panmunjom armistice—tripling US military budgets under NSC-68.</p>",
-            "scaffolding": {
-              "acronym": "3 Linked Causal Phases (Cause -> Consequence -> Escalation) • 10 mins",
-              "button_label": "Starters & Connectives",
-              "sentence_starters": [
-                "This situation escalated across three linked phases. First...",
-                "This directly provoked the next turning point when...",
-                "Finally, superpower tension deepened internationally because..."
-              ],
-              "connectives_label": "Causal Connectives",
-              "connectives_bank": [
-                "Consequently",
-                "This directly triggered",
-                "In immediate retaliation",
-                "Broadening the crisis into"
-              ],
-              "vocab_bank": [
-                "People’s Republic of China",
-                "Sino-Soviet Treaty",
-                "38th Parallel",
-                "UN intervention",
-                "Inchon landings",
-                "Yalu River",
-                "Armistice",
-                "NSC-68"
-              ]
-            },
-            "model_tiers": {
-              "tier_2m": {
-                "title": "2/8 Bare Narrative",
-                "score": "2 / 8 Marks",
-                "level": "Level 1 (Simple Chronology)",
-                "text": "<p>After 1945 Korea was divided along the 38th Parallel into communist North Korea and US-backed South Korea. In June 1950 North Korea invaded the South, so America and the UN sent troops under General MacArthur and pushed them back at Inchon. Then China joined the war until an armistice in 1953.</p>",
-                "verdict": "Level 1 (2/8) — Lists basic events in order without causal links or explanation of international escalation."
-              },
-              "tier_5m": {
-                "title": "5/8 Linked Cause & Effect",
-                "score": "5 / 8 Marks",
-                "level": "Level 3 (Developed Analytical Narrative)",
-                "text": "<p>Events in Korea escalated into a major Cold War crisis across clear stages between 1950 and 1953. First, boosted by Mao’s 1949 revolution in China and Stalin’s weapon supplies, North Korean leader Kim Il-sung invaded South Korea on 25 June 1950. Because the USSR was boycotting the UN Security Council, President Truman won UN military intervention and General MacArthur’s September 1950 Inchon landings drove North Koreans back.</p><p>Next, MacArthur pushed across the 38th Parallel toward China’s Yalu River border, prompting Mao to send 300,000 Chinese soldiers into direct battle against UN forces. Finally, after Truman sacked MacArthur in 1951 to avoid wider war, a July 1953 armistice restored the 38th Parallel after three million deaths.</p>",
-                "verdict": "Level 3 (5/8) — Traces clear cause-and-effect stages showing how tension grew."
-              },
-              "tier_8m": {
-                "title": "8/8 Grade 9 Exam ★",
-                "score": "8 / 8 Marks",
-                "level": "Level 4 Top (AQA 8/8 Benchmark)",
-                "badge": "Printed Workbook WAGOLL",
-                "text": "<p>Events in Korea escalated from a divided peninsula into a global Cold War conflict across two decisive stages. After Mao Zedong’s 1949 victory in China and the February 1950 Sino-Soviet Treaty, Stalin armed North Korean ruler Kim Il-sung to invade across the 38th Parallel on 25 June 1950. Exploiting a Soviet boycott of the UN Security Council over China’s seat, President Truman won UN intervention under General MacArthur, whose September 1950 Inchon landings liberated Seoul.</p><p>Consequently, victory tempted Washington from containment into rollback, widening the crisis dramatically. Crossing the 38th Parallel toward China’s Yalu River in October 1950 triggered massive intervention by 300,000 Chinese troops, forcing UN forces into winter retreat. Truman sacked MacArthur in April 1951 to avoid a Third World War, before Stalin’s death and Eisenhower’s nuclear pressure yielded the July 1953 Panmunjom armistice—tripling US military budgets under NSC-68.</p>",
-                "verdict": "Level 4 (8/8) — Two chronologically linked causal escalation paragraphs across 2+ stages (120–150w)."
-              }
-            },
-            "model_answer": "<p>Events in Korea escalated from a divided peninsula into a global Cold War conflict across two decisive stages. After Mao Zedong’s 1949 victory in China and the February 1950 Sino-Soviet Treaty, Stalin armed North Korean ruler Kim Il-sung to invade across the 38th Parallel on 25 June 1950. Exploiting a Soviet boycott of the UN Security Council over China’s seat, President Truman won UN intervention under General MacArthur, whose September 1950 Inchon landings liberated Seoul.</p><p>Consequently, victory tempted Washington from containment into rollback, widening the crisis dramatically. Crossing the 38th Parallel toward China’s Yalu River in October 1950 triggered massive intervention by 300,000 Chinese troops, forcing UN forces into winter retreat. Truman sacked MacArthur in April 1951 to avoid a Third World War, before Stalin’s death and Eisenhower’s nuclear pressure yielded the July 1953 Panmunjom armistice—tripling US military budgets under NSC-68.</p>"
-          },
-          {
             "id": "aqa_cold_war_l5_q4",
             "tariff": "16 marks + 4 SPaG",
             "type": "aqa_essay_16_spag",
@@ -7147,6 +7075,78 @@
               }
             },
             "model_answer": "<p>Mao Zedong’s October 1949 Communist Revolution in China was undeniably a seismic driver spreading Cold War tension into Asia. By driving Chiang Kai-shek’s US-backed Nationalists onto Taiwan, Mao brought a quarter of humanity into the communist camp weeks after the USSR’s first atomic bomb test. When Mao and Stalin signed the February 1950 Sino-Soviet Treaty of mutual defence and Soviet loans, Washington feared a united communist bloc stretching to the Pacific. Fiercely criticised at home for \"losing China\", Truman grew determined to block any further Asian losses—and when UN troops approached China’s Yalu River frontier in October 1950, Mao ordered 300,000 Chinese soldiers into direct battle.</p><p>Nevertheless, Mao’s victory did not automatically cause war in 1950; Korean ambitions and Soviet backing pulled the trigger. Split along the 38th Parallel since 1945, both North Korea’s Kim Il-sung and South Korea’s Syngman Rhee vowed to reunite the peninsula by force. Encouraged after US Secretary of State Dean Acheson left Korea outside America’s Pacific defence perimeter, Kim pressed Stalin until Moscow supplied tanks for the massive 25 June 1950 invasion, while Moscow’s UN boycott over Taiwan holding China’s seat handed Truman a legal path to intervene.</p><p>Equally decisive was Washington’s shift toward armed global containment. Even before June 1950, Truman’s advisers drafted NSC-68 urging massive rearmament. By turning Korea into a test of UN credibility and approving General MacArthur’s advance north of the 38th Parallel after September’s Inchon landings, Washington transformed containment into rollback—locking armies into attrition until Stalin’s death and Eisenhower’s pressure produced the July 1953 Panmunjom armistice after three million deaths.</p><p>Crucially, these forces interacted: Mao’s 1949 triumph emboldened Kim Il-sung and Stalin to gamble in Korea while persuading Washington it could not afford another Asian defeat. Overall, while Korean ambitions and US containment ignited and widened the fighting between 1950 and 1953, Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty were the deeper turning points that globalised Cold War confrontation permanently into East Asia.</p>"
+          },
+          {
+            "id": "aqa_cold_war_l5_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 1B (8145/1B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Exam Workout (p. 29)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q3. Write an account of how events in Korea between 1950 and 1953 became a major international Cold War crisis. [8 marks]",
+            "prompt": "Trace 2–3 linked chronological phases showing clearly HOW and WHY each event escalated international Cold War tension.",
+            "examiner_tip": "Do NOT write a bare story! Explain cause-and-effect links between phases and show why wider superpower crisis deepened (~250–310 words).",
+            "tips": [
+              "Write an analytical narrative—NOT bare story-telling—across 2–3 linked chronological phases.",
+              "Explicitly explain HOW and WHY each phase increased wider international crisis or tension (~250–310 words)."
+            ],
+            "model": "<p>Events in Korea escalated from a divided peninsula into a global Cold War conflict across two decisive stages. After Mao Zedong’s 1949 victory in China and the February 1950 Sino-Soviet Treaty, Stalin armed North Korean ruler Kim Il-sung to invade across the 38th Parallel on 25 June 1950. Exploiting a Soviet boycott of the UN Security Council over China’s seat, President Truman won UN intervention under General MacArthur, whose September 1950 Inchon landings liberated Seoul.</p><p>Consequently, victory tempted Washington from containment into rollback, widening the crisis dramatically. Crossing the 38th Parallel toward China’s Yalu River in October 1950 triggered massive intervention by 300,000 Chinese troops, forcing UN forces into winter retreat. Truman sacked MacArthur in April 1951 to avoid a Third World War, before Stalin’s death and Eisenhower’s nuclear pressure yielded the July 1953 Panmunjom armistice—tripling US military budgets under NSC-68.</p>",
+            "scaffolding": {
+              "acronym": "3 Linked Causal Phases (Cause -> Consequence -> Escalation) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This situation escalated across three linked phases. First...",
+                "This directly provoked the next turning point when...",
+                "Finally, superpower tension deepened internationally because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Consequently",
+                "This directly triggered",
+                "In immediate retaliation",
+                "Broadening the crisis into"
+              ],
+              "vocab_bank": [
+                "People’s Republic of China",
+                "Sino-Soviet Treaty",
+                "38th Parallel",
+                "UN intervention",
+                "Inchon landings",
+                "Yalu River",
+                "Armistice",
+                "NSC-68"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Bare Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Chronology)",
+                "text": "<p>After 1945 Korea was divided along the 38th Parallel into communist North Korea and US-backed South Korea. In June 1950 North Korea invaded the South, so America and the UN sent troops under General MacArthur and pushed them back at Inchon. Then China joined the war until an armistice in 1953.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic events in order without causal links or explanation of international escalation."
+              },
+              "tier_5m": {
+                "title": "5/8 Linked Cause & Effect",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analytical Narrative)",
+                "text": "<p>Events in Korea escalated into a major Cold War crisis across clear stages between 1950 and 1953. First, boosted by Mao’s 1949 revolution in China and Stalin’s weapon supplies, North Korean leader Kim Il-sung invaded South Korea on 25 June 1950. Because the USSR was boycotting the UN Security Council, President Truman won UN military intervention and General MacArthur’s September 1950 Inchon landings drove North Koreans back.</p><p>Next, MacArthur pushed across the 38th Parallel toward China’s Yalu River border, prompting Mao to send 300,000 Chinese soldiers into direct battle against UN forces. Finally, after Truman sacked MacArthur in 1951 to avoid wider war, a July 1953 armistice restored the 38th Parallel after three million deaths.</p>",
+                "verdict": "Level 3 (5/8) — Traces clear cause-and-effect stages showing how tension grew."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 Top (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Events in Korea escalated from a divided peninsula into a global Cold War conflict across two decisive stages. After Mao Zedong’s 1949 victory in China and the February 1950 Sino-Soviet Treaty, Stalin armed North Korean ruler Kim Il-sung to invade across the 38th Parallel on 25 June 1950. Exploiting a Soviet boycott of the UN Security Council over China’s seat, President Truman won UN intervention under General MacArthur, whose September 1950 Inchon landings liberated Seoul.</p><p>Consequently, victory tempted Washington from containment into rollback, widening the crisis dramatically. Crossing the 38th Parallel toward China’s Yalu River in October 1950 triggered massive intervention by 300,000 Chinese troops, forcing UN forces into winter retreat. Truman sacked MacArthur in April 1951 to avoid a Third World War, before Stalin’s death and Eisenhower’s nuclear pressure yielded the July 1953 Panmunjom armistice—tripling US military budgets under NSC-68.</p>",
+                "verdict": "Level 4 (8/8) — Two chronologically linked causal escalation paragraphs across 2+ stages (120–150w)."
+              }
+            },
+            "model_answer": "<p>Events in Korea escalated from a divided peninsula into a global Cold War conflict across two decisive stages. After Mao Zedong’s 1949 victory in China and the February 1950 Sino-Soviet Treaty, Stalin armed North Korean ruler Kim Il-sung to invade across the 38th Parallel on 25 June 1950. Exploiting a Soviet boycott of the UN Security Council over China’s seat, President Truman won UN intervention under General MacArthur, whose September 1950 Inchon landings liberated Seoul.</p><p>Consequently, victory tempted Washington from containment into rollback, widening the crisis dramatically. Crossing the 38th Parallel toward China’s Yalu River in October 1950 triggered massive intervention by 300,000 Chinese troops, forcing UN forces into winter retreat. Truman sacked MacArthur in April 1951 to avoid a Third World War, before Stalin’s death and Eisenhower’s nuclear pressure yielded the July 1953 Panmunjom armistice—tripling US military budgets under NSC-68.</p>"
           }
         ]
       },
@@ -8375,8 +8375,8 @@
             "spag_marks": 0,
             "time_minutes": 10,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 13 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q3. Write an account of how French defeat at Dien Bien Phu in 1954 led to growing US involvement in Vietnam by 1963. [8 marks]",
             "prompt": "Trace 2–3 linked chronological phases showing clearly HOW and WHY each event escalated international Cold War tension.",
@@ -9813,8 +9813,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 15 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"The main consequence of the nuclear Arms Race and Space Race between 1949 and 1969 was an increase in Cold War tension.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -11190,8 +11190,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 17 (Part 2)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"Khrushchev’s policy of peaceful coexistence failed mainly because of the 1960 U-2 Crisis.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -12595,8 +12595,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 19 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"The main consequence of the construction of the Berlin Wall in 1961 was increased tension between the superpowers.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -13909,8 +13909,8 @@
             "spag_marks": 0,
             "time_minutes": 10,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 21 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q3. Write an account of how the discovery of Soviet missiles in Cuba became a thirteen-day international crisis in October 1962. [8 marks]",
             "prompt": "Trace 2–3 linked chronological phases showing clearly HOW and WHY each event escalated international Cold War tension.",
@@ -13982,8 +13982,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 21 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"The most important consequence of the Cuban Missile Crisis was an improvement in superpower relations.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -15363,8 +15363,8 @@
             "total_marks": 20,
             "time_minutes": 24,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 23 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q4. \"The main reason Brezhnev ordered the Warsaw Pact invasion of Czechoslovakia in August 1968 was Dubček’s abolition of censorship.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
             "prompt": "Evaluate the named factor first, then test 2 other distinct factors, show how they interacted, and reach a sustained Level 4 verdict.",
@@ -16611,8 +16611,8 @@
             "spag_marks": 0,
             "time_minutes": 15,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 25 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q2. Study Sources B and E. How useful are Sources B and E to a historian studying Cold War East–West relations between 1968 and 1972? Explain your answer using Sources B and E and your contextual knowledge. [12 marks]",
             "prompt": "Evaluate BOTH sources across Content + Provenance + Own Knowledge, respecting exact source dates and reaching a comparative verdict.",
@@ -16704,8 +16704,8 @@
             "spag_marks": 0,
             "time_minutes": 10,
             "paperCode": "AQA Paper 1B (8145/1B/C)",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 25 (Part 3)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q3. Write an account of how Cold War tension after 1968 shifted toward Détente and the SALT I Treaty in May 1972. [8 marks]",
             "prompt": "Trace 2–3 linked chronological phases showing clearly HOW and WHY each event escalated international Cold War tension.",

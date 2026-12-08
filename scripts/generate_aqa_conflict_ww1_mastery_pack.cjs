@@ -65,10 +65,10 @@ const MOCK_PAPERS = [
     subtitle: 'Alliance Rivalry (1894–1914), Moroccan & Balkan Crises, Schlieffen Plan Failure & Causes of WWI',
     sourceA: {
       label: 'Source A',
-      title: 'Albert Bettannier, “La Tache Noire” (The Black Spot, 1887)',
-      provenance: 'Oil painting exhibited in Paris by French artist Albert Bettannier in 1887, sixteen years after Germany annexed Alsace-Lorraine following the Franco-Prussian War.',
+      title: 'Jean-Jacques Henner, “L’Alsace. Elle attend” (“Alsace: She Waits”, 1871)',
+      provenance: 'Oil painting by Alsatian-born French artist Jean-Jacques Henner in 1871, immediately after Germany annexed Alsace-Lorraine following the Franco-Prussian War.',
       image: '/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg',
-      caption: 'A French schoolteacher points to Alsace-Lorraine painted in mourning black on a classroom map as uniformed boys prepare.',
+      caption: 'An Alsatian woman dressed in black mourning wears a traditional Alsatian bow pinned with a tiny French tricolour cockade under the words “1871 — ELLE ATTEND”.',
     },
     sourceB: {
       label: 'Source B',
@@ -85,9 +85,9 @@ const MOCK_PAPERS = [
         'If, in a crisis like this, we run away from obligations of honour and interest as regards the Belgian Treaty, I doubt whether whatever material force we might have at the end would be of much value in the face of the respect we should have lost. We have great interests in Belgium’s independence along the Channel coast, and we cannot stand idly by while Europe falls under one military power.',
     },
     q1: {
-      stem: 'Study Source A. Source A shows bitter French hostility toward Germany before 1914. How do you know? Explain your answer using Source A and your contextual knowledge.',
+      stem: 'Study Source A. Source A shows bitter French grief and hostility toward Germany over Alsace-Lorraine. How do you know? Explain your answer using Source A and your contextual knowledge.',
       model:
-        '<p>Source A vividly demonstrates French hostility toward Germany and bitterness over losing Alsace-Lorraine because the classroom schoolmaster points solemnly at a black mourning stain marking Alsace-Lorraine on the map of France while young boys sit wearing military cadet caps beside a rack of rifles, raising the next generation for revenge. From contextual knowledge, France lost iron-rich Alsace-Lorraine after defeat by Prussia in 1871; Bismarck then forged the 1882 Triple Alliance to isolate France, pushing Paris to escape encirclement through the 1894 Franco-Russian Alliance and 1904 Entente Cordiale with Britain.</p>',
+        '<p>Source A vividly demonstrates lasting French grief and hostility toward Germany over Alsace-Lorraine because Alsatian artist Jean-Jacques Henner dresses a young Alsatian woman in stark black mourning clothes while pinning a small French tricolour cockade inside her traditional black Alsatian bow beneath the inscription “1871 — ELLE ATTEND” (“She Waits”). From contextual knowledge, France lost iron-rich Alsace-Lorraine after defeat by Prussia in 1871; Bismarck then forged the 1882 Triple Alliance to isolate France, pushing Paris to escape encirclement through the 1894 Franco-Russian Alliance and 1904 Entente Cordiale with Britain.</p>',
     },
     q2: {
       stem: 'Study Sources B and C. How useful are Sources B and C to a historian studying why European crises led to war in August 1914? Explain your answer using Sources B and C and your contextual knowledge.',

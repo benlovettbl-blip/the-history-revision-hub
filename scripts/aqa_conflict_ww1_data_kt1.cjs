@@ -285,21 +285,21 @@ const KT1_LESSONS = [
       },
       {
         letter: 'C',
-        title: 'Albert Bettannier, "La Tache Noire" (The Black Spot, 1887)',
+        title: 'Jean-Jacques Henner, "L’Alsace. Elle attend" ("Alsace: She Waits", 1871)',
         type: 'image',
         image: '/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg',
-        image_alt: '1887 French painting showing a schoolteacher pointing to Alsace-Lorraine shaded black on a classroom map of France',
+        image_alt: '1871 oil painting by Jean-Jacques Henner depicting an Alsatian woman dressed in black mourning garments wearing a traditional black Alsatian bow headdress with a tiny French tricolour cockade, inscribed 1871 and ELLE ATTEND',
         caption:
-          'Albert Bettannier, "La Tache Noire" (1887), showing a French schoolmaster pointing to Alsace-Lorraine coloured black on the classroom map (Public Domain).',
-        provenance: 'Oil painting exhibited in Paris by French artist Albert Bettannier, 1887.',
+          'Jean-Jacques Henner, "L’Alsace. Elle attend" ("Alsace: She Waits", 1871), depicting Alsace in black mourning with a tiny French tricolour cockade under the words "Elle attend" (Public Domain).',
+        provenance: 'Oil painting by Alsatian-born French artist Jean-Jacques Henner, 1871 (Musée national Jean-Jacques Henner, Paris).',
         question_badge: 'AQA Source Utility',
         question: 'How is Source C useful to a historian studying why France sought allies against Germany before 1914?',
         model_answer:
-          'Source C is useful because it shows how French schools kept bitterness alive over the 1871 loss of Alsace-Lorraine, helping explain why France eagerly backed Russia in 1894 and Britain in 1904.',
+          'Source C is useful because Henner depicts France’s lost province of Alsace as a mourning woman in black wearing a traditional Alsatian bow pinned with a tiny French tricolour cockade beneath the inscription "1871 — ELLE ATTEND", showing how public longing for revanche helped motivate France’s 1894 alliance with Russia.',
         context:
-          'After losing Alsace-Lorraine to the new German Empire in 1871, French schoolchildren were taught never to forget the lost eastern provinces.',
+          'After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces.',
         discussion_prompt:
-          'How does looking at a classroom painting add something different from reading a diplomatic treaty?',
+          'How does looking at a symbolic mourning painting add something different from reading a diplomatic treaty?',
       },
       {
         letter: 'D',

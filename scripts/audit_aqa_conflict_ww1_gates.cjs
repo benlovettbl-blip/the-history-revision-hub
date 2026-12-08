@@ -148,7 +148,7 @@ async function main() {
     ['public/pdfs/aqa_conflict_ww1_textbook_KT2.pdf', 12],
     ['public/pdfs/aqa_conflict_ww1_textbook_KT3.pdf', 12],
     ['public/pdfs/aqa_conflict_ww1_pupil_workbook.pdf', 32],
-    ['public/pdfs/aqa_conflict_ww1_pupil_workbook_markscheme.pdf', 21],
+    ['public/pdfs/aqa_conflict_ww1_pupil_workbook_markscheme.pdf', 28],
     ['public/pdfs/aqa_conflict_ww1_retrieval_companion.pdf', 16],
     ['public/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_Guided_Quick_Story_Pack.pdf', 16],
     ['public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf', 12],

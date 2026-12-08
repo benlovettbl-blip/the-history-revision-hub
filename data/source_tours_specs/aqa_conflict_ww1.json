@@ -1,0 +1,1494 @@
+{
+  "unitId": "aqa_conflict_ww1",
+  "tours": [
+    {
+      "id": "aqaww1_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_1_banner"
+      ],
+      "title": "Russian Chromolithograph “Concord” (Triple Entente, 1914)",
+      "eyebrow": "LESSON SCENE SETTER • RUSSIAN PROPAGANDA POSTER, 1914",
+      "image": "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
+      "credit": "Russian Lithograph Soglasie (Triple Entente Concord, Moscow, 1914) • Russian State Library (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. France, Russia & Britain",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 44,
+          "text": "Examine the three robed national symbols locked arm in moral alliance: France in red cap clutching a heart, crowned Russia raising a cross, and helm-topped Britain with naval anchor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Airships & Silhouetted Ranks",
+          "scale": 2.0,
+          "originX": 70,
+          "originY": 28,
+          "text": "Behind burning orange clouds glide sleek rigid airships and tiny scout aircraft above dark silhouettes of marching bayonet armies."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shield of Peace or Trap?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Before 1914 every European alliance called itself purely defensive—so why did six great powers end up bound inside two bristling rival camps?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l01_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_1_cameo"
+      ],
+      "title": "Kaiser Wilhelm II (German Emperor, 1902)",
+      "eyebrow": "KEY INDIVIDUAL • BERLIN COURT, 1902",
+      "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      "credit": "Reichard & Lindner, Kaiser Wilhelm II (1902) • Library of Congress LC-USZ62-42590 (Public Domain)",
+      "styleSuffix": "speaking with sharp psychological intrigue",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sharp Gaze & Tunic",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 38,
+          "text": "Look at the fierce upturned moustache, high military collar, and Prussian Pour le Mérite cross beneath a restless gaze."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bismarck Dropped, Entente Forged",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 68,
+          "text": "When Wilhelm II sacked cautious Chancellor Bismarck in 1890 and dropped Russia’s treaty, he accidentally drove isolated France straight into Russia’s arms."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l01_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l1_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_c_alsace_1871.jpg"
+      ],
+      "title": "Jean-Jacques Henner, “L’Alsace. Elle attend” (1871)",
+      "eyebrow": "GUIDED SOURCE TOUR • PARIS MOURNING FOR ALSACE, 1871",
+      "image": "/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg",
+      "credit": "Jean-Jacques Henner, L’Alsace. Elle attend (1871) • Musée national Jean-Jacques Henner (Public Domain)",
+      "styleSuffix": "speaking with quiet poignant empathy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 1871 — She Waits",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 10,
+          "text": "Read the faded words inscribed directly across the top canvas corner—1871 on the left, ELLE ATTEND meaning She Waits on the right."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tricolour Pin on Black",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 24,
+          "text": "Amidst stark black widow’s wool and a sweeping traditional Alsatian black silk bow glints one tiny defiant French red-white-and-blue cockade."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fuel for Revanche",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Painted right after Germany annexed Alsace-Lorraine in 1871, Henner’s solemn allegory captures the quiet national hunger that made Paris crave Russia’s 1894 backing."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_2_banner"
+      ],
+      "title": "First Battle Squadron of British Dreadnoughts (1910)",
+      "eyebrow": "LESSON SCENE SETTER • NORTH SEA FLEET, 1910",
+      "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
+      "credit": "Charles Dixon / Maritime Painting of First Battle Squadron (1910) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sweeping North Sea atmosphere",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Grey Iron Giants",
+          "scale": 2.0,
+          "originX": 28,
+          "originY": 44,
+          "text": "Steaming line-ahead through smoky golden North Sea mist march towering tripod masts and twelve-inch gun turrets of Britain’s revolutionary all-big-gun Dreadnoughts."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Sailboat Below",
+          "scale": 2.0,
+          "originX": 78,
+          "originY": 72,
+          "text": "In the sunlit foreground a tiny brown-sailed fishing boat bobs beneath smoke plumes—dwarfed instantly by industrial steel warships."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Britain Took Fright",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "With an army minuscule beside Germany’s, Britain guarded food lanes solely by sea supremacy—so why did Wilhelm II’s North Sea fleet spark total alarm?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l02_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_2_cameo"
+      ],
+      "title": "Admiral Sir John “Jackie” Fisher (First Sea Lord)",
+      "eyebrow": "KEY INDIVIDUAL • ADMIRALTY ARCHITECT, c1914",
+      "image": "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
+      "credit": "Bain News Service, Admiral Sir John Fisher (c1914–15) • Library of Congress LC-DIG-ggbain-18977 (Public Domain)",
+      "styleSuffix": "speaking with blunt naval energy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel Eyes & Braids",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 44,
+          "text": "Meet First Sea Lord Jackie Fisher—unflinching eyes above gold Admiralty braid and campaigns stretching from Victorian gunboats to the North Sea."
+        },
+        {
+          "id": "b2",
+          "label": "2. Resetting the Zero Line",
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 76,
+          "text": "By launching steam-turbine HMS Dreadnought in 1906, Fisher made every old battleship obsolete overnight—opening a furious naval building race with Tirpitz."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l02_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l2_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_b_berlin_colonial.jpg"
+      ],
+      "title": "Otto von Bismarck Presiding Over the Berlin Conference (1884)",
+      "eyebrow": "GUIDED SOURCE TOUR • SCRAMBLE FOR AFRICA, 1884",
+      "image": "/images/aqa_conflict_ww1/l02_src_b_berlin_colonial.jpg",
+      "credit": "Adalbert von Rößler Engraving, Berlin West Africa Conference (1884) • Public Domain",
+      "styleSuffix": "speaking with critical imperial perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Map Behind Closed Doors",
+          "scale": 2.0,
+          "originX": 36,
+          "originY": 24,
+          "text": "Look up behind frock-coated European diplomats at the towering wall map of Africa—sliced neatly into spheres without a single African delegate invited inside."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bismarck at Centre",
+          "scale": 2.0,
+          "originX": 68,
+          "originY": 54,
+          "text": "Uniformed Chancellor Otto von Bismarck taps conference documents firmly, brokering colonial claims calmly before Wilhelm II later tore up cautious diplomacy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Place in the Sun",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Soon Germany craved a far bigger empire under Weltpolitik—clashing loudly against British and French colonies just as Tirpitz began building heavy warships."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l02_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l2_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_c_naval_race_cartoon_1909.jpg"
+      ],
+      "title": "Louis M. Glackens, “No Limit” (Puck Magazine, 22 Sept 1909)",
+      "eyebrow": "GUIDED SOURCE TOUR • NAVAL ARMS POKER, 1909",
+      "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
+      "credit": "Louis M. Glackens, No Limit, Puck (22 September 1909) • Library of Congress LC-DIG-ppmsca-26327 (Public Domain)",
+      "styleSuffix": "speaking with lively satirical sharpness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raising the Stakes",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 44,
+          "text": "Around the green card table under Puck’s orange masthead, Japan lifts a black Dreadnought model declaring: I see your Cruisers and raise you a Dreadnought."
+        },
+        {
+          "id": "b2",
+          "label": "2. Weapons Stacked Underneath",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 72,
+          "text": "Beneath white-coated Kaiser Wilhelm II’s spiky eagle helmet and Uncle Sam’s feet pile toy battleships, U-boats, and airships—bankrupting taxpayers in endless naval bluffs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Global Panic in 1909",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Published right during Britain’s 1909 Dreadnought Panic—when crowds chanted We want eight and we won’t wait—this American cartoon catches the runaway cost."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_3_banner"
+      ],
+      "title": "Diplomatic Session of the Algeciras Conference (Feb 1906)",
+      "eyebrow": "LESSON SCENE SETTER • MOROCCAN CRISIS TABLE, 1906",
+      "image": "/images/aqa_conflict_ww1/l03_banner_algeciras_1906.jpg",
+      "credit": "Algeciras Conference Photograph, Le Petit Parisien (18 February 1906) • BnF (Public Domain)",
+      "styleSuffix": "speaking with tense diplomatic realism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Isolated Across the Table",
+          "scale": 2.0,
+          "originX": 38,
+          "originY": 44,
+          "text": "Look along the packed European table beneath electric lamps where German diplomats waited expecting Britain, Italy, and Russia to side against French claims."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hooded Moroccan Envoys",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 68,
+          "text": "In the foreground sit white-robed Moroccan delegates beside European negotiators carving up North African banking and police control."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Germany Walked Out Furious",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Only Austria-Hungary stood reliably beside Berlin at Algeciras—backfiring badly on Germany while driving crises next in Morocco and the explosive Balkans."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l03_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_3_cameo"
+      ],
+      "title": "Grand Admiral Alfred von Tirpitz (German Navy Chief)",
+      "eyebrow": "KEY INDIVIDUAL • IMPERIAL NAVAL OFFICE",
+      "image": "/images/aqa_conflict_ww1/ki_alfred_von_tirpitz.jpg",
+      "credit": "Formal Portrait Photograph of Grand Admiral Alfred von Tirpitz (c1910) • Public Domain",
+      "styleSuffix": "speaking with sharp strategic perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forked Beard & Star Medals",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 38,
+          "text": "Notice Tirpitz’s famous twin-forked silver beard, crisp dark navy sash, and glittering imperial stars pinned high on his uniform."
+        },
+        {
+          "id": "b2",
+          "label": "2. Risk Fleet Gamble",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 68,
+          "text": "Author of Germany’s 1898 and 1900 Naval Laws, Tirpitz gambled Britain dared not oppose Berlin—never foreseeing his ships would forge the Triple Entente instead."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l03_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l3_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_b_punch_boiling_point_1912.jpg"
+      ],
+      "title": "Leonard Raven-Hill, “The Boiling Point” (Punch, 2 Oct 1912)",
+      "eyebrow": "GUIDED SOURCE TOUR • BALKAN POWDER KEG, OCT 1912",
+      "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
+      "credit": "Leonard Raven-Hill, Punch (2 October 1912) • Punch Archive (Public Domain)",
+      "styleSuffix": "speaking with electric pre-war urgency",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five Powers On the Lid",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 32,
+          "text": "Straining desperately together atop a rattling iron lid sit Russia, Britain in top hat, spiky-helmeted Germany, France, and Austria-Hungary."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steam Under “Balkan Troubles”",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 68,
+          "text": "Read the stark scratched chalk lettering along that bulging dark cauldron: BALKAN TROUBLES—already hissing scalding white steam from every seam."
+        },
+        {
+          "id": "b3",
+          "label": "3. Days Before Balkan War",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Printed literally six days before the First Balkan War erupted in October 1912, this British warning nailed how Slav ambition terrified crumbling Austria-Hungary."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_4_banner"
+      ],
+      "title": "Street Arrest Outside Latin Bridge, Sarajevo (28 June 1914)",
+      "eyebrow": "LESSON SCENE SETTER • SARAJEVO ARREST, 28 JUNE 1914",
+      "image": "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
+      "credit": "Arrest After Assassination in Sarajevo, 28 June 1914 • Nationaal Archief SFA022822425 (Public Domain)",
+      "styleSuffix": "speaking with urgent breaking-news tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Drawn Swords & Suspect",
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 44,
+          "text": "Look mid-action down that sunlit Sarajevo pavement: Austro-Hungarian policemen draw bare sabres while wrestling a stunned young prisoner toward prison gates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowd & Fez Caps",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 46,
+          "text": "Blurred Bosnian onlookers in red fez hats surge right alongside uniforms seconds after shots killed Archduke Franz Ferdinand and Duchess Sophie."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Local Gunshots to World War",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Thirty-seven days separated Sarajevo’s fatal shots from Europe’s armies clashing—so which single step across July 1914 pulled the trigger?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l04_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_4_cameo"
+      ],
+      "title": "Gavrilo Princip (Police Identification, July 1914)",
+      "eyebrow": "KEY INDIVIDUAL • BLACK HAND ASSASSIN, 1914",
+      "image": "/images/aqa_conflict_ww1/ki_gavrilo_princip.jpg",
+      "credit": "Austrian Police Photograph of Nineteen-Year-Old Gavrilo Princip (July 1914) • Austrian State Archives (Public Domain)",
+      "styleSuffix": "speaking with quiet cold intensity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Nineteen Years Old",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 42,
+          "text": "Stare into the gaunt, bruised eyes of nineteen-year-old Bosnian Serb student Gavrilo Princip—scrawny, tuberculosis-weakened, and already too young for Austrian execution."
+        },
+        {
+          "id": "b2",
+          "label": "2. Two Chance Bullets",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 72,
+          "text": "Stepping out of Schiller’s delicatessen with Black Hand browning pistols, Princip caught the Archduke’s stalled open car—giving Vienna its longed-for excuse to crush Serbia."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l04_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l4_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_b_punch_bravo_belgium_1914.jpg"
+      ],
+      "title": "F. H. Townsend, “Bravo, Belgium!” (Punch, 12 Aug 1914)",
+      "eyebrow": "GUIDED SOURCE TOUR • INVASION OF BELGIUM, AUG 1914",
+      "image": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
+      "credit": "F. H. Townsend, Bravo, Belgium!, Punch (12 August 1914) • Public Domain",
+      "styleSuffix": "speaking with moral wartime clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Small Defender at Gate",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 46,
+          "text": "Standing defiantly beside wooden field rails marked NO THOROUGHFARE stands a small boy labelled BELGIUM gripping a light wooden stick."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed Giant Bullying",
+          "scale": 2.0,
+          "originX": 66,
+          "originY": 44,
+          "text": "Looming over him with club raised and sausages bulging behind his cap tagged GERMANY is a hulking aggressor pushing straight past neutral borders."
+        },
+        {
+          "id": "b3",
+          "label": "3. How Schlieffen Forced Britain In",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Published days after 4 August 1914, this Punch icon rallied hesitant British voters behind the 1839 Belgian Treaty Germany mocked as a scrap of paper."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_5_banner"
+      ],
+      "title": "Campaign Map of the Battle of the Marne (September 1914)",
+      "eyebrow": "LESSON SCENE SETTER • BATTLE OF THE MARNE, SEPT 1914",
+      "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
+      "credit": "French Campaign Map: Position des Armées, 6 Septembre 1914 • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with battlefield map precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Paris Edge Under Threat",
+          "scale": 2.0,
+          "originX": 18,
+          "originY": 54,
+          "text": "Trace the far left corner right beside PARIS—showing French Sixth Army (VI) and British troops (A) halting General von Kluck’s sweeping First Army wheel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bold Retreat Dashed Arrow",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 40,
+          "text": "Follow heavy broken retreat lines pushing northward across Epernay and Reims by 10 Septembre—forcing exhausted German divisions back onto high Aisne ridges."
+        },
+        {
+          "id": "b3",
+          "label": "3. Six-Week Mirage Ends",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Germany planned to crush France inside six weeks before racing east—so how did failures from Liège to the Marne lock armies into four muddy years of trenches?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l05_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_5_cameo"
+      ],
+      "title": "Sepoy Khudadad Khan VC (Daily Mirror Front Page, 1915)",
+      "eyebrow": "KEY INDIVIDUAL • FIRST YPRES HERO, OCT 1914",
+      "image": "/images/aqa_conflict_ww1/ki_khudadad_khan.jpg",
+      "credit": "The Daily Mirror Front Page (26 January 1915) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with deep human respect",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Newspaper Banner & Uniform",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 24,
+          "text": "Read The Daily Mirror’s bold 26 January 1915 headline: THE FIRST INDIAN TO WIN THE VICTORIA CROSS above Sepoy Khudadad Khan’s solemn turbaned portrait."
+        },
+        {
+          "id": "b2",
+          "label": "2. Holding First Ypres Alone",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 86,
+          "text": "Wounded in Flanders while all five crewmates fell round their gun, Khudadad Khan kept firing to shield Ypres before creeping safely back after dark."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l05_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l5_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_b_louvain_ruins_1914.jpg"
+      ],
+      "title": "Gutted University Library of Louvain Ruins (August 1914)",
+      "eyebrow": "ARCHIVAL CONTEXT • BELGIUM INVASION SHOCK, AUG 1914",
+      "image": "/images/aqa_conflict_ww1/l05_src_b_louvain_ruins_1914.jpg",
+      "credit": "Interior Ruins of the University Library of Louvain (1914) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with solemn quiet witness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scorched Arches & Rubble",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 44,
+          "text": "Peer inside soot-blackened stone arches stripped bare to open sky—warped metal roof beams sagging awkwardly over jagged hills of ash and masonry."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Hundred Thousand Ashes",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 70,
+          "text": "Somewhere beneath fallen stone pillars vanished priceless medieval books and manuscripts torched during German reprisals in August 1914."
+        },
+        {
+          "id": "b3",
+          "label": "3. Timetable Panic Turns Brutal",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Furious over Belgian delays to Schlieffen’s fragile schedule, German troops burned Louvain—handing Allied newspapers powerful proof of brutality across neutral America."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l05_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l5_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_d_recruits_1914.jpg"
+      ],
+      "title": "Lincolnshire Regiment Recruits at Lincoln Racecourse (Sept 1914)",
+      "eyebrow": "GUIDED SOURCE TOUR • VOLUNTEER SURGE, SEPT 1914",
+      "image": "/images/aqa_conflict_ww1/l05_src_d_recruits_1914.jpg",
+      "credit": "Lincolnshire Regiment Recruits Parading at Lincoln Racecourse (Sept 1914) • IWM Q 53285 (Public Domain)",
+      "styleSuffix": "speaking with poignant period realism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flat Caps & Tweeds",
+          "scale": 2.0,
+          "originX": 54,
+          "originY": 62,
+          "text": "Zoom right along the uneven front ranks—most volunteers still stand in working tweed coats, wool flat caps, and cloth kitbags awaiting khaki uniforms."
+        },
+        {
+          "id": "b2",
+          "label": "2. Empty Racing Grandstands",
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 38,
+          "text": "Behind them tower empty Lincoln Racecourse grandstands—turned overnight from civilian leisure grounds into Kitchener’s sprawling recruit depots."
+        },
+        {
+          "id": "b3",
+          "label": "3. Old Contemptibles to Mass Armies",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Because Britain began 1914 with only a tiny professional expeditionary force that fought bravely at Mons and First Ypres, millions like these lined up next."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_6_banner"
+      ],
+      "title": "Aerial Reconnaissance of Opposing Trenches at Loos–Hulluch (1917)",
+      "eyebrow": "ARCHIVAL CONTEXT • WESTERN FRONT ZIGZAGS, 1917",
+      "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
+      "credit": "Royal Flying Corps Reconnaissance Photo, Loos–Hulluch (22 July 1917) • IWM (Public Domain)",
+      "styleSuffix": "speaking with cool aerial precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scarred Chalk Trenches",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 54,
+          "text": "Look vertically straight down on pale chalk zigzag lines: crisp square-cut German firebays on the right facing shell-pocked no man’s land across the centre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Multi-Row Depth Lines",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 38,
+          "text": "To the left criss-cross British communication veins threading rear support trenches toward front sap craters smeared white by constant mortar fire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Breakthrough Looked Impossible",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Every line you see backed another barbed-wire belt behind it—so why did machine guns, poison gas, and mud turn heroism into industrial attrition?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l06_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_6_cameo"
+      ],
+      "title": "Dr Elsie Inglis (Founder, Scottish Women’s Hospitals)",
+      "eyebrow": "KEY INDIVIDUAL • MEDICAL PIONEER, 1914–1917",
+      "image": "/images/aqa_conflict_ww1/ki_elsie_inglis.jpg",
+      "credit": "Portrait of Dr Elsie Inglis (c1918) • Wikimedia Commons (CC BY 4.0)",
+      "styleSuffix": "speaking with respectful conviction",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tartan Ribbon & Khaki",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 38,
+          "text": "Meet Edinburgh surgeon Dr Elsie Inglis in her crisp tailored field uniform and tartan-banded slouch hat—calm after the War Office scoffed: Go home and sit still."
+        },
+        {
+          "id": "b2",
+          "label": "2. Saving Lives Across Fronts",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 66,
+          "text": "Refusing dismissal, Inglis raised funds through suffragists to deploy all-female hospital units straight behind French, Serbian, and Russian frontlines."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l06_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l6_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_c_vickers_machine_gun_1916.jpg"
+      ],
+      "title": "British Vickers Machine-Gun Crew Wearing PH Gas Hoods (July 1916)",
+      "eyebrow": "ARCHIVAL CONTEXT • OVILLERS, JULY 1916",
+      "image": "/images/aqa_conflict_ww1/l06_src_c_vickers_machine_gun_1916.jpg",
+      "credit": "Vickers Machine-Gun Crew in PH Gas Helmets, Somme (July 1916) • IWM (Public Domain)",
+      "styleSuffix": "speaking with quiet clinical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Water-Cooled Fluted Barrel",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 62,
+          "text": "Notice the thick fluted water jacket cooling the Vickers barrel and the vertical brass-studded canvas ammunition belt feeding five hundred rounds every minute."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chemical Cloth Hoods",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 44,
+          "text": "Both crouched gunners stare blankly through foggy eyepieces in soaked grey PH cloth flannel hoods—breathing out through rubber valves against choking phosgene clouds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defence Beats Speed",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Captured near Ovillers on the Somme, this eerie frame unites trench defence’s two deadliest realities: rapid defensive firepower paired with industrial chemical warfare."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_7_banner"
+      ],
+      "title": "British Infantry Advancing at Ginchy, Somme (9 September 1916)",
+      "eyebrow": "ARCHIVAL CONTEXT • BATTLE OF GINCHY, 9 SEPT 1916",
+      "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+      "credit": "Battle of Ginchy Advancing Troops, 9 September 1916 • IWM Q 1302 (Public Domain)",
+      "styleSuffix": "speaking with quiet memorial precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Distant Tiny Silhouettes",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 38,
+          "text": "Along the bare ridge horizon moves a thin broken line of tiny soldier silhouettes stepping straight toward drifting white German shell smoke."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sheltering Inside Craters",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 80,
+          "text": "Wait down inside the mud-rimmed crater in the foreground: one helmeted soldier in heavy pack crouches ready to climb up behind the next wave."
+        },
+        {
+          "id": "b3",
+          "label": "3. Butchers or Grim Necessity?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "From Verdun’s meat-grinder to the Somme’s 57,470 first-day casualties and Passchendaele’s swamp—were generals callous butchers or grinding Germany down fatally?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l07_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_7_cameo"
+      ],
+      "title": "Second Lieutenant Walter Tull (Middlesex Regiment, 1917)",
+      "eyebrow": "KEY INDIVIDUAL • PIONEERING OFFICER, 1917",
+      "image": "/images/aqa_conflict_ww1/ki_walter_tull.jpg",
+      "credit": "Portrait of Second Lieutenant Walter Tull (1917) • Walter Tull Collection (Public Domain)",
+      "styleSuffix": "speaking with quiet dignified respect",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Officer Tunic & Tie",
+          "scale": 2.0,
+          "originX": 44,
+          "originY": 44,
+          "text": "Look closely at Walter Tull’s officer’s pips on sleeve and shoulder—first Black British infantry officer to lead white troops into battle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Somme to Spring Offensive",
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 70,
+          "text": "Former Spurs and Northampton footballer, Tull survived the 1916 Somme and Passchendaele mud before falling during Germany’s March 1918 Spring Offensive."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l07_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l7_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_b_passchendaele_chateau_wood_1917.jpg"
+      ],
+      "title": "Manhandling an 18-Pounder Gun Through Mud, Third Ypres (16 Oct 1917)",
+      "eyebrow": "ARCHIVAL CONTEXT • PASSCHENDAELE MUD, OCT 1917",
+      "image": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
+      "credit": "18-Pounder Field Gun in Mud near Langemarck (16 October 1917) • IWM (Public Domain)",
+      "styleSuffix": "speaking with heavy solemn realism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wheel Sunk Past Axle",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 52,
+          "text": "Watch over twenty straining mud-caked gunners pushing wooden wheels and rope traces trying to drag one sunken eighteen-pounder inch by inch through liquid clay."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shattered Duckboards Below",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 82,
+          "text": "Across the bottom ditch tilt splintered wooden duckboard slats—one misstep off timber planks could swallow pack mules and exhausted men whole."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shelling Broke Flanders Drains",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Months of preparatory British bombardment shattered Belgian drainage pipes before autumn downpours arrived—turning Third Ypres into infantry warfare’s bitterest bog."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l07_src_d",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l7_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_d_thiepval_somme.jpg"
+      ],
+      "title": "Sir Edwin Lutyens’s Thiepval Memorial to the Missing of the Somme",
+      "eyebrow": "ARCHIVAL CONTEXT • SOMME MEMORIAL, PICARDY",
+      "image": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
+      "credit": "Thiepval Memorial to the Missing of the Somme • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with quiet reflective awe",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brick Tower & Flags",
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 32,
+          "text": "Rising above green summer woodland stands Lutyens’s stepped red-brick arch crowned with twin flags—chiseled silently across sixteen stone piers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Silent White Cross & Stones",
+          "scale": 2.0,
+          "originX": 82,
+          "originY": 54,
+          "text": "Far down the right meadow stand white rows of headstones beside one tall Cross of Sacrifice overlooking gentle golden Picardy farmland."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seventy-Two Thousand Lost Bodies",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Carved inside Thiepval’s arches rest over seventy-two thousand British and South African soldiers who fell in the Somme mud with no known grave."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_8_banner"
+      ],
+      "title": "Landing of Australian & New Zealand Troops at ANZAC Cove (25 April 1915)",
+      "eyebrow": "ARCHIVAL CONTEXT • GALLIPOLI BEACH, 25 APRIL 1915",
+      "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+      "credit": "ANZAC Cove Landing Photograph, 25 April 1915 • State Library of New South Wales PXB 592 (Public Domain)",
+      "styleSuffix": "speaking with tense eyewitness clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Open Boats Into Shallow Surf",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 44,
+          "text": "Down in the bright surf scramble packed rowboats unloading khaki soldiers waist-deep toward a narrow sandy strip beneath steep scrub cliffs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steep Ridge Viewpoint",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 72,
+          "text": "Notice this camera looks downward through thick coastal bushes—revealing how Ottoman defenders on high rocky ridges peered straight down on every landing boat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Failed Gamble vs Tight Blockade",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Winston Churchill dreamed Gallipoli would knock Turkey out fast—so why did troops stall on beaches while the silent North Sea blockade slowly decided the wider war?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l08_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l8_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l08_src_b_indian_mg_crew.jpg"
+      ],
+      "title": "Indian Expeditionary Force Machine-Gun Crew in Flanders (1914–15)",
+      "eyebrow": "GUIDED SOURCE TOUR • GLOBAL EMPIRE TROOPS, 1914–15",
+      "image": "/images/aqa_conflict_ww1/l08_src_b_indian_mg_crew.jpg",
+      "credit": "Indian Expeditionary Force Machine-Gun Crew in Flanders (Winter 1914–15) • IWM (Public Domain)",
+      "styleSuffix": "speaking with steady documentary clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sandbag Parapet & Turban Crew",
+          "scale": 2.0,
+          "originX": 38,
+          "originY": 58,
+          "text": "Pressed behind earth-filled sandbags in heavy wool winter tunics, three Indian soldiers steady a tripod machine gun facing frozen Flanders mud."
+        },
+        {
+          "id": "b2",
+          "label": "2. Brass Strip & Ribbed Barrel",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 54,
+          "text": "Look closely at the rigid brass ammunition feed-strip sliding straight into the breech while barbed-wire timber posts stretch across flat fields behind."
+        },
+        {
+          "id": "b3",
+          "label": "3. Worldwide Manpower Behind Britain",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Over one million Indian volunteers—alongside ANZAC, Canadian, and African forces—held vital Western Front, Middle East, and Gallipoli trenches while Britain rebuilt its armies."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l08_src_d",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l8_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l08_src_d_uboat_convoy_1917.jpg"
+      ],
+      "title": "Wartime Cutaway of a German U-Boat Periscope Attack",
+      "eyebrow": "GUIDED SOURCE TOUR • WAR AT SEA, 1915–1917",
+      "image": "/images/aqa_conflict_ww1/l08_src_d_uboat_convoy_1917.jpg",
+      "credit": "WWI Cutaway Illustration of German U-Boat Periscope (c1917) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with crisp naval-war tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Peering Through Brass Lens",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 84,
+          "text": "Inside the sliced steel hull at bottom, the peaked U-boat commander grips steering brass handwheels pressed tight against twin eye lenses."
+        },
+        {
+          "id": "b2",
+          "label": "2. Conning Pipe & Steamers",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 16,
+          "text": "Follow dashed optical mirror lines straight up the thin periscope pole slicing frothy Atlantic waves toward smoking Allied steamships on the surface."
+        },
+        {
+          "id": "b3",
+          "label": "3. Starving Britain—Then Backfiring",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "In spring 1917 German U-boats nearly starved Britain of wheat until escorted destroyer convoys cut losses—while unrestricted sinking pushed the United States into war."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_9_banner"
+      ],
+      "title": "US 30th Infantry Division Officers at Montbrehain (20 Oct 1918)",
+      "eyebrow": "LESSON SCENE SETTER • AMERICAN DOUGHBOYS, 1918",
+      "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
+      "credit": "U.S. Army Signal Corps, Major General E. M. Lewis and Staff, France (Oct 1918) • Public Domain",
+      "styleSuffix": "speaking with clean historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fresh Leather & Uniforms",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 44,
+          "text": "Standing tall along brick steps in crisp Sam Browne leather belts and overseas caps pose American 30th Division officers just weeks before the Armistice."
+        },
+        {
+          "id": "b2",
+          "label": "2. Signal Corps Stamp Left",
+          "scale": 2.0,
+          "originX": 18,
+          "originY": 80,
+          "text": "Note the U.S. Signal Corps crossed-flags stamp and neatly printed roster naming Montbrehain—showing fresh American divisions punching straight into broken Hindenburg defences."
+        },
+        {
+          "id": "b3",
+          "label": "3. Russia Out, America In",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "When Lenin pulled shattered Russia out of the war in March 1918, how did fresh US dollars, steel, and two million Doughboys tip victory decisively West?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l09_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_9_cameo"
+      ],
+      "title": "US President Woodrow Wilson (1919 Studio Portrait)",
+      "eyebrow": "KEY INDIVIDUAL • WHITE HOUSE, 1917–19",
+      "image": "/images/aqa_conflict_ww1/ki_woodrow_wilson.jpg",
+      "credit": "Harris & Ewing, President Woodrow Wilson (1919) • Library of Congress LC-DIG-hec-16236 (Public Domain)",
+      "styleSuffix": "speaking with poised diplomatic restraint",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pince-Nez Academic Statesman",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 36,
+          "text": "Look past the thin rimless glasses and stiff wing collar of former professor Woodrow Wilson—elected promising Americans He kept us out of war."
+        },
+        {
+          "id": "b2",
+          "label": "2. Zimmermann Note Breaks Restraint",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 70,
+          "text": "Germany’s return to U-boat slaughter and the intercepted Zimmermann Telegram plotting with Mexico finally pushed Wilson to ask Congress for war in April 1917."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l09_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l9_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_c_wilson_congress_war_1917.jpg"
+      ],
+      "title": "Woodrow Wilson Addressing Congress for War (2 April 1917)",
+      "eyebrow": "GUIDED SOURCE TOUR • CAPITOL HALL, 2 APRIL 1917",
+      "image": "/images/aqa_conflict_ww1/l09_src_c_wilson_congress_war_1917.jpg",
+      "credit": "President Woodrow Wilson Asking Congress to Declare War (2 April 1917) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with constitutional historic gravity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. At the Marble Rostrum",
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 54,
+          "text": "Beneath a huge draped American flag and gilded balcony clock stands lone President Wilson at the dark timber lectern reading quietly from typed pages."
+        },
+        {
+          "id": "b2",
+          "label": "2. Packed Tiers Standing Room",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 38,
+          "text": "Every upper balcony tier and red leather desk sits packed shoulder to shoulder as lawmakers absorb his call to make the world safe for democracy."
+        },
+        {
+          "id": "b3",
+          "label": "3. Moral Lift Plus Industrial Giant",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Four days later Congress voted for war—instantly rescuing near-bankrupt British credit while launching massive Atlantic troop shipments just when Russia collapsed."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_10_banner"
+      ],
+      "title": "German Assault Stormtroopers in Trench Kit (1917–18)",
+      "eyebrow": "LESSON SCENE SETTER • STURMTRUPPEN KIT, 1918",
+      "image": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
+      "credit": "German Stormtrooper Uniform & Kit Inspection (1917–18) • NARA RG 165-WW (Public Domain)",
+      "styleSuffix": "speaking with clinical tactical scrutiny",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twin Canvas Grenade Bags",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 54,
+          "text": "Look down the left soldier’s wool greatcoat chest—slung tightly with twin heavy canvas pouches stuffed with stick grenades ready for rapid trench assaults."
+        },
+        {
+          "id": "b2",
+          "label": "2. Short Carbine & Steel Helm",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 54,
+          "text": "Seen from behind under flared steel Stahlhelm rims, his teammate carries short Mauser rifle, spare stick grenades, water canteen, and canvas breadbag."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Fast Surprise Nearly Worked",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Dropping stiff linear waves for fast stormtrooper infiltration under fog on 21 March 1918, how did General Ludendorff smash forty miles deep—then stall?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l10_plate_2",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_10_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "l10_b2_operation_michael_1918.jpg"
+      ],
+      "title": "Map of the German Advance in Operation Michael (March–April 1918)",
+      "eyebrow": "GUIDED SOURCE TOUR • SPRING OFFENSIVE BULGE, 1918",
+      "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
+      "credit": "Western Limit of Operation Michael Advance, March–April 1918 • Public Domain",
+      "styleSuffix": "speaking with strategic map clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shattered Old Frontline",
+          "scale": 2.0,
+          "originX": 68,
+          "originY": 24,
+          "text": "Trace the thick dashed eastern line south from Arras past Bapaume and Péronne—the quiet Allied trenches overrun during the opening fog of 21 March."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stalled Miles From Amiens",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 54,
+          "text": "Follow the bulging solid advance line halting abruptly just east of vital rail junction AMIENS at Villers-Bretonneux and Montdidier without taking the city."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outrunning Guns & Bread",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "That jagged salient stretched Germany’s supply lines across old Somme craters while bleeding away her fittest stormtroopers—setting up Foch’s allied counterstroke."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_11_banner"
+      ],
+      "title": "Messenger Pigeon Released From a Mark V Tank, Battle of Amiens (Aug 1918)",
+      "eyebrow": "LESSON SCENE SETTER • AMIENS BREAKTHROUGH, 9 AUG 1918",
+      "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+      "credit": "Carrier Pigeon Released From Mark V Tank near Amiens (9 August 1918) • IWM Q 9247 (Public Domain)",
+      "styleSuffix": "speaking with electric mechanical momentum",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand Through Riveted Hull",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 38,
+          "text": "Freeze on that extraordinary junction of centuries: one gloved human wrist pushes out a sliding steel porthole releasing a fragile white carrier pigeon into battle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Machine-Gun Sponson Beyond",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 32,
+          "text": "Thick bolted armour plates and an angled sponson barrel announce Britain’s improved Mark V fighting tank advancing across dry August Picardy farmland."
+        },
+        {
+          "id": "b3",
+          "label": "3. How Combined Arms Broke Deadlock",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "On 8 August 1918—Ludendorff’s Black Day—over five hundred tanks teamed cleanly with spotter aircraft and rolling artillery. How did Allies shatter Germany inside three months?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l11_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l11_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_b_sopwith_camel_1918.jpg"
+      ],
+      "title": "Sydney Carline Sketch, Sopwith Camel Scouting Ridges (1918)",
+      "eyebrow": "GUIDED SOURCE TOUR • RAF AIR SUPPORT, 1918",
+      "image": "/images/aqa_conflict_ww1/l11_src_b_sopwith_camel_1918.jpg",
+      "credit": "Sydney Carline, Sopwith Camel Flying Above Mountains (1918) • IWM ART 4495 (Public Domain)",
+      "styleSuffix": "speaking with crisp airborne perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Open Biplane Underside",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 26,
+          "text": "Look up from below at twin taut cloth wings, fixed axle wheels, and dark cockade roundels banking steeply high above jagged valleys."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mountain Spotting Horizon",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 80,
+          "text": "Drawn briskly in pencil by an official Royal Air Force war artist, rising ridges below highlight airpower’s new reach across distant fronts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Skies Won the Blind Battle",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "By 1918 RAF fighters controlled the skies above Amiens and the Hindenburg Line—blinding German gunners while mapping targets accurately for advancing infantry and tanks."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_12_banner"
+      ],
+      "title": "Mutinous German Sailors at Kiel Holding Revolutionary Signs (Nov 1918)",
+      "eyebrow": "LESSON SCENE SETTER • KIEL NAVAL MUTINY, NOV 1918",
+      "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
+      "credit": "German Sailors Mutiny at Kiel, November 1918 • Bundesarchiv Bild 183-J0908-0600-002 (Public Domain)",
+      "styleSuffix": "speaking with revolutionary immediacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chalk Revolution Slates",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 76,
+          "text": "Read the bold white chalk boards gripped proudly at deck level: Soldaten Rat—Soldiers’ Council—and Long live the Socialist Republic."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armbands Over Naval Guns",
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 44,
+          "text": "Notice white armbands tied cleanly round dark sailor sleeves beneath an empty battleship cannon turret—sailors who mutinied rather than fight a suicidal final sortie."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Truly Forced Surrender?",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Within days revolt swept Berlin, the Kaiser fled into Dutch exile, and guns stopped on 11 November 1918—did battlefield defeat, hunger, or revolution decide surrender?"
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_12_cameo"
+      ],
+      "title": "Rosa Luxemburg (German Anti-War Dissident)",
+      "eyebrow": "KEY INDIVIDUAL • BERLIN DISSIDENT, 1914–18",
+      "image": "/images/aqa_conflict_ww1/ki_rosa_luxemburg.jpg",
+      "credit": "Studio Portrait of Rosa Luxemburg (1910s) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet uncompromising firmness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fearless Direct Gaze",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 38,
+          "text": "Look at Rosa Luxemburg in simple white blouse—jailed for years in wartime Berlin while co-founding the underground Spartacist League against militarism."
+        },
+        {
+          "id": "b2",
+          "label": "2. Out of Jail Into 1918",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 70,
+          "text": "Freed only in November 1918 as Kiel sailors revolted, her anti-war defiance embodied working-class fury shattering Germany’s empire from within."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l12_src_b",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l12_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_b_abdication_decree_1918.jpg"
+      ],
+      "title": "Deutscher Reichsanzeiger Notice Announcing Kaiser’s Abdication (9 Nov 1918)",
+      "eyebrow": "GUIDED SOURCE TOUR • IMPERIAL GAZETTE, 9 NOV 1918",
+      "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
+      "credit": "Deutscher Reichsanzeiger Evening Edition (Berlin, 9 November 1918) • Bundesarchiv R 43-I/1381 (Public Domain)",
+      "styleSuffix": "speaking with crisp archival urgency",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Evening Emergency Masthead",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 16,
+          "text": "Read the urgent Gothic black-letter dateline under Germany’s imperial eagle seal: Berlin, Saturday Evening, 9 November 1918—No. 267."
+        },
+        {
+          "id": "b2",
+          "label": "2. Renouncing the Crown",
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 62,
+          "text": "Inside the left official column “Amtliches”, Chancellor Prince Max of Baden rushes ahead of Wilhelm II himself to announce the Emperor has renounced his throne."
+        },
+        {
+          "id": "b3",
+          "label": "3. Handover Before Red Revolt",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Notice how quickly Max transfers power onward to moderate Social Democrat Friedrich Ebert—heading off complete Bolshevik revolution just two days before Compiègne’s 11 November ceasefire."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l12_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_l12_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_c_food_queue_1918.jpg"
+      ],
+      "title": "C. R. W. Nevinson, “The Food Queue” (London Ration Line, 1918)",
+      "eyebrow": "GUIDED SOURCE TOUR • BRITISH HOME FRONT, 1918",
+      "image": "/images/aqa_conflict_ww1/l12_src_c_food_queue_1918.jpg",
+      "credit": "C. R. W. Nevinson, The Food Queue (1918) • Imperial War Museum ART 840 (Public Domain)",
+      "styleSuffix": "speaking with vivid home-front insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hollow Faces Under Shop Signs",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 44,
+          "text": "Below muted tea and grocery shopfronts press packed London mothers in shawls and white aprons—pale, stone-faced after hours queuing in winter drizzle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Child Clutching Basket",
+          "scale": 2.0,
+          "originX": 38,
+          "originY": 72,
+          "text": "Lower left beside heavy wool skirts waits a small flat-capped boy nursing an empty basket—reminder that food fear touched British streets too."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Britain Coped—Germany Starved",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Unlike Germany’s deadly Turnip Winter famine, Britain conquered queues with mandatory 1918 ration cards and escorted Atlantic food convoys—proving home-front stamina held decisive."
+        }
+      ]
+    }
+  ]
+}

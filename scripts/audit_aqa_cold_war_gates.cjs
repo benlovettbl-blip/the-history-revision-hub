@@ -176,7 +176,7 @@ async function auditUnit() {
     { rel: 'public/pdfs/aqa_cold_war_textbook_KT2.pdf', pages: 12 },
     { rel: 'public/pdfs/aqa_cold_war_textbook_KT3.pdf', pages: 12 },
     { rel: 'public/pdfs/aqa_cold_war_pupil_workbook.pdf', pages: 32 },
-    { rel: 'public/pdfs/aqa_cold_war_pupil_workbook_markscheme.pdf', pages: 32 },
+    { rel: 'public/pdfs/aqa_cold_war_pupil_workbook_markscheme.pdf', pages: 28 },
     { rel: 'public/pdfs/aqa_cold_war_retrieval_companion.pdf', pages: 16 },
     { rel: 'public/pdfs/aqa_cold_war_scheme_of_work.pdf', pages: 13 },
     { rel: 'public/pdfs/aqa_cold_war/aqa_cold_war_source_bibliography.pdf', minPages: 8 },
