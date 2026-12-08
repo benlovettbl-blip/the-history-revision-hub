@@ -28,6 +28,13 @@ body.hh-lesson-route-active #ocr-exam-practice-station {
     height: 52px;
     padding: 0 20px;
   }
+
+  /* Avoid duplicating Display & Access (Aa) and Share from .app-header in the sticky bar below it
+     (both remain available in Focus/Present mode when .app-header is hidden, and on mobile) */
+  body.hh-lesson-route-active:not(.lesson-full-width) .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-da-btn,
+  body.hh-lesson-route-active:not(.lesson-full-width) .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-share-btn {
+    display: none;
+  }
 }
 
 /* ==========================================================================
@@ -407,15 +414,15 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
   color: #0c4a6e;
 }
 
-/* Inline Desk-Locator inside Hero */
+/* Inline Quiet Desk-Locator inside Hero (full PDFs live in Resources menu) */
 .classroom-desk-locator-strip.is-hero-inline {
   pointer-events: auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-start !important;
-  gap: 5px 10px;
-  margin: 7px 0 0 0;
+  gap: 4px 8px;
+  margin: 8px 0 0 0;
   padding: 0;
   background: transparent;
   border: none;
@@ -424,61 +431,55 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
 }
 
 .classroom-desk-locator-strip.is-hero-inline .cdl-kicker {
-  color: #cbd5e1;
-  font-size: 0.67rem;
+  color: rgba(203, 213, 225, 0.84);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   flex-shrink: 0;
 }
 
-.classroom-desk-locator-strip.is-hero-inline .cdl-pills-row {
+.classroom-desk-locator-strip.is-hero-inline .cdl-kicker i {
+  color: #94a3b8;
+  font-size: 0.72rem;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-hero-quiet-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
 }
 
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group {
-  display: inline-flex;
-  align-items: stretch;
-  gap: 0;
-  background: rgba(15, 23, 42, 0.68) !important;
-  border: 1px solid rgba(148, 163, 184, 0.38) !important;
-  border-radius: 6px;
-  overflow: hidden;
-}
-
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-btn,
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-tb-pdf,
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-wb-full {
-  background: rgba(15, 23, 42, 0.68);
-  color: #e2e8f0;
-  border: 1px solid rgba(148, 163, 184, 0.38);
-  border-radius: 6px;
-  padding: 2px 7px;
-  font-size: 0.71rem;
-  font-weight: 700;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  cursor: pointer;
-}
-
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-btn,
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-tb-pdf,
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-wb-full {
+.classroom-desk-locator-strip.is-hero-inline .cdl-hero-quiet-link {
   background: transparent;
   border: none;
-  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(203, 213, 225, 0.42);
+  text-underline-offset: 3px;
+  cursor: pointer;
+  transition: color 0.14s ease, text-decoration-color 0.14s ease;
 }
 
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-tb-main,
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-group .cdl-pill-wb-main {
-  border-right: 1px solid rgba(148, 163, 184, 0.28);
-}
-
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-btn:hover,
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-tb-pdf:hover,
-.classroom-desk-locator-strip.is-hero-inline .cdl-pill-wb-full:hover {
-  background: rgba(30, 41, 59, 0.92);
-  border-color: rgba(186, 230, 253, 0.6);
+.classroom-desk-locator-strip.is-hero-inline .cdl-hero-quiet-link:hover {
   color: #ffffff;
+  text-decoration-color: #38bdf8;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-hero-sep {
+  color: rgba(148, 163, 184, 0.7);
+  font-size: 0.78rem;
+  font-weight: 700;
+  user-select: none;
 }
 
 /* Scope hero artwork caption tooltip to hovering the right-hand artwork only */
@@ -496,15 +497,15 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
   }
 }
 
-/* Compact Single-Row Launchpad Strip */
+/* Full-Width Balanced Single-Row Launchpad Strip */
 body.hh-lesson-route-active .lesson-launchpad-container {
   margin-bottom: 10px;
 }
 
 body.hh-lesson-route-active .lesson-launchpad-container .launchpad-bar {
-  padding: 4px 8px;
-  min-height: 40px;
-  gap: 6px;
+  padding: 5px 10px;
+  min-height: 42px;
+  gap: 8px;
   flex-wrap: nowrap;
 }
 
@@ -521,8 +522,26 @@ body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group::-
   display: none;
 }
 
+body.hh-lesson-route-active .lesson-launchpad-container .hh-lp-overview-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  margin-left: auto;
+  padding-left: 10px;
+  border-left: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+body.hh-lesson-route-active .lesson-launchpad-container .hh-lp-more-trigger {
+  display: none;
+}
+
+body.hh-lesson-route-active .lesson-launchpad-container .launchpad-actions-group:has(.launchpad-close-btn[style*='display: none']) {
+  display: none !important;
+}
+
 body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tab-btn {
-  padding: 5px 10px;
+  padding: 5px 11px;
   font-size: 0.79rem;
   min-height: 32px;
   white-space: nowrap;
@@ -692,10 +711,18 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     display: none !important;
   }
 
-  /* Fit all 4 Launchpad pills cleanly on 390px without clipping Visuals */
+  /* Mobile Launchpad: keep Do Now, Vocab, Video, Quick Story visible and fold Mind Map + Timeline into More */
   body.hh-lesson-route-active .lesson-launchpad-container .launchpad-bar {
     padding: 4px 6px;
     gap: 4px;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .hh-lp-overview-group {
+    display: none !important;
+  }
+
+  body.hh-lesson-route-active .lesson-launchpad-container .hh-lp-more-trigger {
+    display: inline-flex;
   }
 
   body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {
@@ -707,10 +734,6 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     padding: 4px 8px;
     font-size: 0.74rem;
     gap: 4px;
-  }
-
-  body.hh-lesson-route-active .lesson-launchpad-container .launchpad-actions-group:has(.launchpad-close-btn[style*='display: none']) {
-    display: none;
   }
 
   .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-unit-back {

@@ -575,6 +575,61 @@ function resolveWorkbookPdfForLesson(unitId, tbLoc) {
   return wb.htmlUrl || '';
 }
 
+export function renderClassroomDeskResourcesMenuItemsHTML({
+  unitId,
+  lesson,
+  currentIndex,
+  isKs2 = false,
+  isTrip = false,
+}) {
+  if (isTrip || !unitId || unitId === 'trip_ypres') return { items: [], hasLessonWorkbookPdf: false, hasFullWorkbookPdf: false };
+
+  const safeIdx = Math.max(0, Number(currentIndex) || 0);
+  const tbLoc = getLessonTextbookLocator(unitId, safeIdx, lesson);
+  const wbAnchor = getWorkbookPageAnchor(unitId, lesson, safeIdx);
+  const wbTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, safeIdx);
+  const wbUrl = resolveWorkbookPdfForLesson(unitId, tbLoc);
+
+  const items = [];
+  let hasLessonWorkbookPdf = false;
+  let hasFullWorkbookPdf = false;
+
+  if (tbLoc) {
+    items.push(
+      `<button type="button" class="hh-menu-item" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${tbLoc.unitId}', '${tbLoc.ktId}', ${tbLoc.spreadIndex}, ${tbLoc.page});}else if(window.switchView){window.switchView('reader', '${tbLoc.unitId}:${tbLoc.ktId}:${tbLoc.spreadIndex}:${tbLoc.page}');}" title="Open Interactive 2-Page Flipbook Textbook directly at ${escHtml(tbLoc.pageLabel)}"><i class="fa-solid fa-book-open" style="color: #0284c7;"></i> <span>Textbook Flipbook (${escHtml(tbLoc.pageLabel)})</span></button>`,
+    );
+    if (tbLoc.pdfUrl) {
+      items.push(
+        `<a href="${tbLoc.pdfUrl}#page=${tbLoc.page}" target="_blank" rel="noopener" class="hh-menu-item" title="Open Printable Textbook PDF at ${escHtml(tbLoc.pageLabel)}"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Textbook PDF (${escHtml(tbLoc.pageLabel)})</span></a>`,
+      );
+    }
+  }
+
+  const wbHref =
+    wbUrl && wbAnchor
+      ? wbUrl.endsWith('.pdf')
+        ? `${wbUrl}#page=${wbAnchor.page}`
+        : wbUrl
+      : wbUrl;
+
+  if (wbAnchor && wbTaskAnchor?.lessonPdf) {
+    hasLessonWorkbookPdf = true;
+    const pgLabel = `${wbTaskAnchor.lessonPageCount || 4}p PDF`;
+    items.push(
+      `<a href="${escHtml(wbTaskAnchor.lessonPdf)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open printable ${wbTaskAnchor.lessonPageCount || 4}-page Lesson Workbook (${escHtml(wbAnchor.shortLabel)})"><i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i> <span>Workbook: ${escHtml(wbAnchor.shortLabel)} (${pgLabel})</span></a>`,
+    );
+  }
+
+  if (wbAnchor && wbHref) {
+    hasFullWorkbookPdf = true;
+    items.push(
+      `<a href="${escHtml(wbHref)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open full unit Pupil Workbook PDF at ${escHtml(wbAnchor.label)}"><i class="fa-solid fa-book-bookmark" style="color: #92400e;"></i> <span>Full Unit Workbook (PDF)</span></a>`,
+    );
+  }
+
+  return { items, hasLessonWorkbookPdf, hasFullWorkbookPdf };
+}
+
 export function renderClassroomDeskLocatorHTML({
   unitId,
   lesson,
@@ -593,25 +648,6 @@ export function renderClassroomDeskLocatorHTML({
   const wbUrl = resolveWorkbookPdfForLesson(unitId, tbLoc);
 
   if (!tbLoc && !wbAnchor) return '';
-
-  const tbHtml = tbLoc
-    ? `
-      <span class="cdl-pill-group">
-        <button type="button" class="cdl-pill-btn cdl-pill-tb-main" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${tbLoc.unitId}', '${tbLoc.ktId}', ${tbLoc.spreadIndex}, ${tbLoc.page});}else if(window.switchView){window.switchView('reader', '${tbLoc.unitId}:${tbLoc.ktId}:${tbLoc.spreadIndex}:${tbLoc.page}');}" title="Open Interactive 2-Page Flipbook Textbook directly at ${escHtml(tbLoc.pageLabel)}">
-          <i class="fa-solid fa-book-open" style="color: #0284c7;"></i>
-          <span>${escHtml(tbLoc.fullLabel)}</span>
-          <span style="font-size: 0.66rem; font-weight: 800; background: #0284c7; color: #ffffff; padding: 1px 5px; border-radius: 4px; margin-left: 2px;">Flipbook</span>
-        </button>
-        ${
-          tbLoc.pdfUrl
-            ? `<a href="${tbLoc.pdfUrl}#page=${tbLoc.page}" target="_blank" rel="noopener" class="cdl-pill-tb-pdf" title="Open Printable Textbook PDF at ${escHtml(tbLoc.pageLabel)}">
-                <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> PDF
-              </a>`
-            : ''
-        }
-      </span>
-    `
-    : '';
 
   let wbDisplayLabel = '';
   if (wbAnchor) {
@@ -632,6 +668,62 @@ export function renderClassroomDeskLocatorHTML({
         ? `${wbUrl}#page=${wbAnchor.page}`
         : wbUrl
       : wbUrl;
+
+  if (inlineHero) {
+    const quietLinks = [];
+    if (tbLoc) {
+      const compactTbLabel = String(tbLoc.fullLabel || `Textbook ${tbLoc.pageLabel}`)
+        .replace(/:\s*Page\s+/i, ' p. ')
+        .replace(/:\s*pp\.\s*/i, ' pp. ')
+        .replace(/:\s*/, ' ');
+      quietLinks.push(
+        `<button type="button" class="cdl-hero-quiet-link" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${tbLoc.unitId}', '${tbLoc.ktId}', ${tbLoc.spreadIndex}, ${tbLoc.page});}else if(window.switchView){window.switchView('reader', '${tbLoc.unitId}:${tbLoc.ktId}:${tbLoc.spreadIndex}:${tbLoc.page}');}" title="Open Interactive Textbook Flipbook at ${escHtml(tbLoc.pageLabel)} (PDFs in Resources menu)">${escHtml(compactTbLabel)}</button>`,
+      );
+    }
+    const quietWbHref = wbAnchor && (wbTaskAnchor?.lessonPdf || wbHref);
+    if (wbAnchor && quietWbHref) {
+      const compactWbLabel = String(wbDisplayLabel || `Workbook ${wbAnchor.shortLabel}`).replace(/:\s*/, ' ');
+      quietLinks.push(
+        `<a href="${escHtml(quietWbHref)}" target="_blank" rel="noopener" class="cdl-hero-quiet-link" title="Open Pupil Workbook (${escHtml(wbAnchor.label)}) — all PDFs in Resources menu">${escHtml(compactWbLabel)}</a>`,
+      );
+    }
+    if (isKs2 && lesson && lesson.id) {
+      quietLinks.push(
+        `<button type="button" class="cdl-hero-quiet-link" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${escHtml(lesson.id)}', ${safeIdx}, '${escHtml(unitId)}')" title="Open Printable A4 Companion Worksheet for Lesson ${safeIdx + 1}">Worksheet L${safeIdx + 1}</button>`,
+      );
+    }
+    if (!quietLinks.length) return '';
+    return `
+      <div class="classroom-desk-locator-strip is-hero-inline no-print" role="region" aria-label="Classroom Desk Page Locator">
+        <span class="cdl-kicker">
+          <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+          <span>Desk copies:</span>
+        </span>
+        <div class="cdl-hero-quiet-links">
+          ${quietLinks.join('<span class="cdl-hero-sep" aria-hidden="true">&middot;</span>')}
+        </div>
+      </div>
+    `;
+  }
+
+  const tbHtml = tbLoc
+    ? `
+      <span class="cdl-pill-group">
+        <button type="button" class="cdl-pill-btn cdl-pill-tb-main" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${tbLoc.unitId}', '${tbLoc.ktId}', ${tbLoc.spreadIndex}, ${tbLoc.page});}else if(window.switchView){window.switchView('reader', '${tbLoc.unitId}:${tbLoc.ktId}:${tbLoc.spreadIndex}:${tbLoc.page}');}" title="Open Interactive 2-Page Flipbook Textbook directly at ${escHtml(tbLoc.pageLabel)}">
+          <i class="fa-solid fa-book-open" style="color: #0284c7;"></i>
+          <span>${escHtml(tbLoc.fullLabel)}</span>
+          <span style="font-size: 0.66rem; font-weight: 800; background: #0284c7; color: #ffffff; padding: 1px 5px; border-radius: 4px; margin-left: 2px;">Flipbook</span>
+        </button>
+        ${
+          tbLoc.pdfUrl
+            ? `<a href="${tbLoc.pdfUrl}#page=${tbLoc.page}" target="_blank" rel="noopener" class="cdl-pill-tb-pdf" title="Open Printable Textbook PDF at ${escHtml(tbLoc.pageLabel)}">
+                <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> PDF
+              </a>`
+            : ''
+        }
+      </span>
+    `
+    : '';
 
   const wbHtml =
     wbAnchor && wbTaskAnchor?.lessonPdf
@@ -671,10 +763,10 @@ export function renderClassroomDeskLocatorHTML({
       : '';
 
   return `
-    <div class="classroom-desk-locator-strip${inlineHero ? ' is-hero-inline' : ''} no-print" role="region" aria-label="Classroom Desk Page Locator">
+    <div class="classroom-desk-locator-strip no-print" role="region" aria-label="Classroom Desk Page Locator">
       <span class="cdl-kicker">
-        <i class="fa-solid fa-compass" style="color: ${inlineHero ? '#38bdf8' : '#0284c7'};"></i>
-        <span>${inlineHero ? 'Desk Copies:' : 'Open Desk Copies To:'}</span>
+        <i class="fa-solid fa-compass" style="color: #0284c7;"></i>
+        <span>Open Desk Copies To:</span>
       </span>
       <div class="cdl-pills-row">
         ${tbHtml}

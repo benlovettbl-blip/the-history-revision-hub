@@ -4064,9 +4064,9 @@ export function renderLessonLaunchpad({
     ? renderVocabLaunchpadPanelHTML(lesson, effectiveUnitId, htmlVocabInner)
     : '';
 
-  const primaryKeys = new Set(['donow', 'vocab', 'infographic']);
+  const primaryKeys = new Set(['donow', 'vocab', 'video', 'infographic']);
   const primaryTabs = tabs.filter((t) => primaryKeys.has(t.key));
-  const visualTabs = tabs.filter((t) => !primaryKeys.has(t.key));
+  const overviewTabs = tabs.filter((t) => !primaryKeys.has(t.key));
   const safeLpKey = String(lesson.id || 'current').replace(/[^a-zA-Z0-9_-]/g, '-');
   const visualsPopId = `hh-lp-visuals-${safeLpKey}`;
 
@@ -4103,31 +4103,43 @@ export function renderLessonLaunchpad({
     `;
   };
 
-  const visualsGroupHtml =
-    visualTabs.length > 1
+  const desktopOverviewGroupHtml =
+    overviewTabs.length > 0
+      ? `
+        <div class="hh-lp-overview-group" aria-label="Unit overview maps">
+          ${overviewTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
+        </div>
+      `
+      : '';
+
+  const mobileMoreGroupHtml =
+    overviewTabs.length > 1
       ? `
         <button type="button"
-          class="launchpad-tab-btn hh-lp-visuals-trigger"
+          class="launchpad-tab-btn hh-lp-more-trigger"
           popovertarget="${visualsPopId}"
-          title="Video, Mind Map &amp; Timeline">
-          <i class="fa-solid fa-layer-group" style="color: #0284c7;"></i>
-          <span>Visuals</span>
+          title="Mind Map &amp; Timeline">
+          <i class="fa-solid fa-layer-group" style="color: #38bdf8;"></i>
+          <span>More</span>
           <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
         </button>
         <div id="${visualsPopId}" popover="auto" class="header-native-popover hh-lesson-menu-popover hh-lp-visuals-popover no-print">
-          <div class="hh-menu-group-label">Visuals &amp; Video</div>
-          ${visualTabs.map((t) => renderLaunchpadTabItem(t, true)).join('')}
+          <div class="hh-menu-group-label">Study Maps</div>
+          ${overviewTabs.map((t) => renderLaunchpadTabItem(t, true)).join('')}
         </div>
       `
-      : visualTabs.map((t) => renderLaunchpadTabItem(t, false)).join('');
+      : overviewTabs.length === 1
+        ? `<span class="hh-lp-more-trigger">${renderLaunchpadTabItem(overviewTabs[0], false)}</span>`
+        : '';
 
   return `
     <div class="lesson-launchpad-container" id="lesson-launchpad-${lesson.id || 'current'}">
       <div class="launchpad-bar">
         <div class="launchpad-tabs-group" role="tablist">
           ${primaryTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
-          ${visualsGroupHtml}
+          ${mobileMoreGroupHtml}
         </div>
+        ${desktopOverviewGroupHtml}
         <div class="launchpad-actions-group">
           <button type="button"
             class="launchpad-close-btn"

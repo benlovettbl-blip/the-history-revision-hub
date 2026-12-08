@@ -14,6 +14,7 @@ import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor, getWorkbookTaskAnchor } from 
 import { resolveLessonPdfSliceInfo, openSlicedLessonPdf } from './lesson_pdf_slicer.js';
 import {
   renderClassroomDeskLocatorHTML,
+  renderClassroomDeskResourcesMenuItemsHTML,
   renderStageSpotlightBtnHTML,
   registerActiveLessonStages,
 } from './classroom_spotlight_and_locator.js';
@@ -875,7 +876,17 @@ export function renderLesson(lesson) {
       </div>`
     : (() => {
         const printItems = [];
-        if (sliceInfo && (!isKs2 || staffNow)) {
+        const deskRes = renderClassroomDeskResourcesMenuItemsHTML({
+          unitId,
+          lesson,
+          currentIndex,
+          isKs2,
+          isTrip,
+        });
+        if (deskRes.items.length) {
+          printItems.push(...deskRes.items);
+        }
+        if (sliceInfo && !deskRes.hasLessonWorkbookPdf && (!isKs2 || staffNow)) {
           const pgCount = sliceInfo.pageCount || topWbAnchor?.lessonPageCount || 2;
           printItems.push(
             `<button type="button" class="hh-menu-item btn-lesson-workbook-pdf" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${safeLessonIdJs}', ${currentIndex}, this)" title="Download printable ${pgCount}-page Lesson Worksheet (${sliceInfo.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></button>`,
@@ -884,8 +895,12 @@ export function renderLesson(lesson) {
         if (isKs2) {
           printItems.push(
             `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open A4 Companion Worksheet (PDF & Print)"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>Enquiry Worksheet</span></button>`,
-            `<a href="/pdfs/${unitId || 'ks2_ww2'}_pupil_workbook.pdf" target="_blank" rel="noopener" class="hh-menu-item btn-ks2-workbook-launcher" title="Open complete Pupil Workbook (PDF)"><i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i> <span>Pupil Workbook (PDF)</span></a>`,
           );
+          if (!deskRes.hasFullWorkbookPdf) {
+            printItems.push(
+              `<a href="/pdfs/${unitId || 'ks2_ww2'}_pupil_workbook.pdf" target="_blank" rel="noopener" class="hh-menu-item btn-ks2-workbook-launcher" title="Open complete Pupil Workbook (PDF)"><i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i> <span>Pupil Workbook (PDF)</span></a>`,
+            );
+          }
         }
 
         const studyItems = [];
@@ -1173,7 +1188,7 @@ export function renderLesson(lesson) {
             const isParallel = lessonMasterpiece.kind === 'parallel_witness';
             const mpLabel = isParallel
               ? `Parallel Witness: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`
-              : `Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
+              : `Masterpiece: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
             const mpIcon = isParallel ? 'fas fa-scale-balanced' : 'fas fa-palette';
             mpBtnHtml = `
               <button type="button" class="lesson-hero-inline-pill${isParallel ? ' is-parallel-witness' : ''}" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" title="Open ${mpLabel}">
@@ -1210,7 +1225,7 @@ export function renderLesson(lesson) {
                 const isParallel = lessonMasterpiece.kind === 'parallel_witness';
                 const mpLabel = isParallel
                   ? `Parallel Witness: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`
-                  : `Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
+                  : `Masterpiece: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
                 const mpIcon = isParallel ? 'fas fa-scale-balanced' : 'fas fa-palette';
                 return `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" style="background: rgba(15, 23, 42, 0.9); color: ${isParallel ? '#e2e8f0' : '#fef3c7'}; border: 1px solid ${isParallel ? 'rgba(148,163,184,0.55)' : 'rgba(251,191,36,0.55)'}; border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
                 <i class="${mpIcon}" style="color: ${isParallel ? '#cbd5e1' : '#fbbf24'};"></i>
