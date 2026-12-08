@@ -10,7 +10,7 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 2. **Approved Branding:** Use **"The History Revision Hub"** (`historyrevisionhub.co.uk`) or generic labels (`"The History Department"`, `"The History Portal"`, `"Fieldwork Primary Record"`, `"Fieldwork Archive"`).
 3. **Zero School Identifiers:** Never include `@meoncross.co.uk`, school phone numbers, seals, teacher surname nameplates (use `<span class="line"></span>`), family links, or the retired legacy Netlify domain.
 4. **White-Label Cover & Grading Customizer:** Wrap `<span class="school-brand-target">The History Department</span>` inside `data-department-name="The History Department"` (`?school=` / `SCHOOL_NAME`) and tag KS3 back-cover band columns with `data-ks3-scale` (`?grading=5-band|9-1|mastery|blank`).
-5. **Sanitization Gate:** Run `node scripts/verify_sanitization.cjs` before finishing or committing.
+5. **Sanitization & Staff Security Gate:** Run `npm run audit:security` and `node scripts/verify_sanitization.cjs` before finishing/committing. Never gate destructive controls (Rankings/Chess reset, delete, PIN unlock, config) on `staff-mode-active` or accept client `digest:` headers—require `hasVerifiedStaffSession()` (`sessionStorage`) + server-hashed passkey.
 6. **Production Hosting (Cloudflare Only):** Hosted on **Cloudflare** (Pages/Workers), NOT Netlify—never propose Netlify Functions or Netlify deploys.
 
 ---

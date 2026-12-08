@@ -26,6 +26,11 @@ jobs:
       - name: Institutional Neutrality & Sanitization Gate
         run: node scripts/verify_sanitization.cjs
 
+      - name: Staff Auth & Rankings Security Gate
+        run: |
+          node scripts/audit_staff_security_gate.mjs
+          node scripts/test_school_config_api.mjs
+
       - name: Visual Integrity, Provenance & Zero-AI Gate
         run: |
           node scripts/verify_images.cjs

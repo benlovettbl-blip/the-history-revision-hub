@@ -60,6 +60,7 @@
     "check:budget": "node scripts/check_overflows.cjs public/units/great_war/pupil_workbook.html --strict && node scripts/check_overflows.cjs public/units/monarchy_religion_power/pupil_workbook.html --strict && node scripts/check_overflows.cjs public/units/medieval_england/pupil_workbook.html --strict && node scripts/check_overflows.cjs public/units/industrialisation_and_empire/pupil_workbook.html --strict",
     "audit:roadmap": "node scripts/audit_curriculum_roadmap.cjs",
     "verify:sanitization": "node scripts/verify_sanitization.cjs",
+    "audit:security": "node scripts/audit_staff_security_gate.mjs && node scripts/test_school_config_api.mjs",
     "audit:pedagogy": "node scripts/audit_pedagogy_standards.cjs",
     "verify:sources": "node scripts/verify_source_sync.cjs",
     "verify:lettering": "node scripts/verify_source_lettering.cjs",

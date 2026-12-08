@@ -1,6 +1,6 @@
 ---
 name: Production Release Gate
-description: Pre-deployment security, bundle weight, static asset hygiene, provenance register, and classroom-freeze checklist before pushing to production (Netlify / origin main).
+description: Pre-deployment security, bundle weight, static asset hygiene, provenance register, and classroom-freeze checklist before pushing to production (Cloudflare Pages / origin main).
 ---
 
 # Production Release & Deployment Hygiene Gate
@@ -11,10 +11,11 @@ Activate this skill before executing production deployments, large multi-unit me
 ---
 
 ## 1. Security, Secrets & GDPR Gate (P0)
-1. **Zero Plaintext Passkeys or Credentials:**
-   - Verify `0` plaintext passkeys exist across `src/`, `netlify/functions/`, `public/`, or HTML attributes (`placeholder`, `title`).
-   - All staff/teacher checks must route through `src/engine/staff_auth.js` (salted SHA-256 digests) and `process.env.CHESS_TEACHER_PASSKEY` in `netlify/functions/chess_sync.js`.
-   - Ensure only ONE function file per endpoint exists in `netlify/functions/` (never both `.js` and `.mjs`).
+1. **Zero Plaintext Passkeys, Forged Digest Tokens, or Desktop Pupil Exposure:**
+   - Verify `0` plaintext passkeys exist across `src/`, `functions/`, `public/`, or HTML attributes (`placeholder`, `title`).
+   - Never gate destructive cloud/moderation controls (Rankings Reset, Delete, Unlock PIN, School Config, Chess Club Reset) on screen width or `body.staff-mode-active`. Require `hasVerifiedStaffSession()` (`sessionStorage` tab-only session verified against `/api/chess_sync?action=verify_staff_passkey`).
+   - Server APIs (`functions/api/chess_sync.js`, `functions/api/school_config.js`) MUST reject pre-computed `digest:` bearer headers and always hash the secret passkey server-side over HTTPS.
+   - Run `npm run audit:security` (`node scripts/audit_staff_security_gate.mjs && node scripts/test_school_config_api.mjs`) before every push.
 2. **Strict Institutional Neutrality (`0` Leaks):**
    - Run `node scripts/verify_sanitization.cjs` and confirm `0` prohibited school or personal identifiers across the repository.
 3. **GDPR Student Data Protection:**
@@ -44,6 +45,7 @@ Before overwriting any `pupil_workbook.html` or `public/pdfs/*.pdf` on `main`:
 
 ## 4. Turnkey Pre-Push Verification Sequence
 ```bash
+npm run audit:security
 node scripts/verify_sanitization.cjs
 node scripts/verify_images.cjs
 npm run audit:stages
