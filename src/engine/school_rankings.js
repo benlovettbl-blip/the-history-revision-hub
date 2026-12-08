@@ -145,6 +145,9 @@ export function getSelectableCallsigns(selectedCallsign = '', unitId = '', { mod
       const l = cs.toLowerCase();
       return !reservedSet.has(l) && !isTakenByOther(l);
     });
+    const recommendedFree = freeAll.filter((cs) => recommendedSet.has(cs.toLowerCase()));
+    const widerFree = freeAll.filter((cs) => !recommendedSet.has(cs.toLowerCase()));
+    const visibleFree = recommendedFree.length > 0 ? recommendedFree : freeAll;
     return {
       mode: 'new',
       windowOpen: true,
@@ -153,9 +156,9 @@ export function getSelectableCallsigns(selectedCallsign = '', unitId = '', { mod
         const l = cs.toLowerCase();
         return reservedSet.has(l) && !isTakenByOther(l);
       }),
-      free: freeAll,
-      recommendedFree: freeAll.filter((cs) => recommendedSet.has(cs.toLowerCase())),
-      widerFree: freeAll.filter((cs) => !recommendedSet.has(cs.toLowerCase())),
+      free: visibleFree,
+      recommendedFree,
+      widerFree,
       takenCount,
       claimedMap,
     };
@@ -166,15 +169,23 @@ export function getSelectableCallsigns(selectedCallsign = '', unitId = '', { mod
     if (isTakenByOther(l)) return false;
     return !reservedSet.has(l) || (l === mySavedLower && l === selLower);
   });
+  const recommendedFree = freeAll.filter((cs) => recommendedSet.has(cs.toLowerCase()));
+  const widerFree = freeAll.filter((cs) => !recommendedSet.has(cs.toLowerCase()));
+  const ownSavedExtra =
+    recommendedFree.length > 0 && mySavedLower && mySavedLower === selLower
+      ? widerFree.filter((cs) => cs.toLowerCase() === mySavedLower)
+      : [];
+  const visibleFree =
+    recommendedFree.length > 0 ? [...ownSavedExtra, ...recommendedFree] : freeAll;
 
   return {
     mode: 'new',
     windowOpen: false,
     claimed: [],
     reserved: [],
-    free: freeAll,
-    recommendedFree: freeAll.filter((cs) => recommendedSet.has(cs.toLowerCase())),
-    widerFree: freeAll.filter((cs) => !recommendedSet.has(cs.toLowerCase())),
+    free: visibleFree,
+    recommendedFree,
+    widerFree,
     takenCount,
     claimedMap,
   };
@@ -941,16 +952,10 @@ export function renderCallsignSelectOptionsHTML(
   const takenNote = takenCount > 0 ? ` • ${takenCount} already taken` : '';
 
   const buildFreeGroupsHtml = () => {
-    if (filteredRecommended.length > 0) {
-      const groups = [
-        `<optgroup label="⭐ Recommended for Your GCSE Courses (${filteredRecommended.length})">${filteredRecommended.map(optionHtml).join('')}</optgroup>`,
+    if (recommendedFree.length > 0) {
+      return [
+        `<optgroup label="⭐ Your GCSE Course Callsigns (${filteredFree.length})">${filteredFree.map(optionHtml).join('')}</optgroup>`,
       ];
-      if (filteredWider.length > 0) {
-        groups.push(
-          `<optgroup label="📜 Wider History Bank (${filteredWider.length})">${filteredWider.map(optionHtml).join('')}</optgroup>`,
-        );
-      }
-      return groups;
     }
     return [
       `<optgroup label="📜 Available Historical Callsigns">${filteredFree.map(optionHtml).join('')}</optgroup>`,
@@ -969,9 +974,9 @@ export function renderCallsignSelectOptionsHTML(
     return `<option value="" selected>— No available Callsigns match "${escapeHtml(filterQuery.trim())}" —</option>`;
   }
 
-  if (filteredRecommended.length > 0) {
+  if (recommendedFree.length > 0) {
     return [
-      `<option value="" ${!selectedCallsign ? 'selected' : ''}>— Choose from ${filteredFree.length} Available Callsigns (${filteredRecommended.length} GCSE matched${takenNote}) —</option>`,
+      `<option value="" ${!selectedCallsign ? 'selected' : ''}>— Choose from ${filteredFree.length} GCSE Course Callsigns${takenNote} —</option>`,
       ...buildFreeGroupsHtml(),
     ].join('');
   }

@@ -324,7 +324,7 @@ export async function openSchoolControlsModal() {
               </div>
             </div>
             <div style="font-size:0.74rem;color:#6b21a8;margin-bottom:8px;line-height:1.4;">
-              Pushes callsigns from your taught GCSE courses to the top of the pupil picker and Random Roll (wider bank stays available below so large schools never run out). Existing pupils keep their claimed callsigns.
+              Shows only callsigns from your taught GCSE courses in the pupil picker and Random Roll (automatically unlocks the wider reserve bank if all are claimed). Existing pupils keep their claimed callsigns.
             </div>
             <details>
               <summary style="cursor:pointer;font-size:0.76rem;font-weight:700;color:#4c1d95;user-select:none;">Choose GCSE courses for callsigns…</summary>
