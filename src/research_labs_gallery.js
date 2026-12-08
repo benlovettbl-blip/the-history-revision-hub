@@ -979,7 +979,7 @@ export async function renderResearchLabsGallery(options = {}) {
           >
             <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
             <span>Evidence Audit</span>
-            <span class="hh-rlab-lab-badge is-live-beta">Live Beta · ${allCases.length}</span>
+            <span class="hh-rlab-lab-badge is-live-beta">Live · ${allCases.length}</span>
           </button>
           <button
             type="button"

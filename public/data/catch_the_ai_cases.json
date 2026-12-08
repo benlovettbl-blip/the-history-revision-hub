@@ -399,7 +399,7 @@
         },
         {
           "id": "s4",
-          "text": "Because Sources C, D, and E come from press cameras, the Reichstag, and the Reichsbank, they give us the complete picture of how ordinary German workers and families experienced the 1919–23 crises.",
+          "text": "Press photographs, Reichstag speeches, and Reichsbank banknotes give us the complete picture of how ordinary German workers and families experienced the 1919–23 crises.",
           "isFlawed": true,
           "expectedTag": "missing_voice",
           "validSourceUids": [
@@ -408,7 +408,7 @@
             "weimar_nazi_germany::1::E"
           ],
           "historianNote": "Beyond the Archive! Source C shows armed Freikorps soldiers, Source D is Chancellor Wirth's Reichstag speech, and Source E is a Reichsbank banknote — none of them record the first-hand voices of ordinary workers, pensioners, or families living through the putsch and hyperinflation.",
-          "correctedSentence": "Sources C, D, and E preserve military photographs, parliamentary speeches, and state currency, so historians need diaries, letters, or testimonies to hear how ordinary workers and families experienced the 1919–23 crises.",
+          "correctedSentence": "Military photographs, parliamentary speeches, and state currency preserve official views of the 1919–23 crises, so historians need diaries, letters, or testimonies to hear how ordinary workers and families experienced them.",
           "acceptedTags": [
             "missing_voice"
           ]
@@ -5675,13 +5675,13 @@
       "sentences": [
         {
           "id": "s1",
-          "text": "In 1919, French Prime Minister Georges Clemenceau argued that France needed strict security because Germany had invaded in 1870 and 1914, and the Treaty of Versailles later capped the German army at 100,000 men with no air force or submarines.",
+          "text": "In 1919, French Prime Minister Georges Clemenceau highlighted France’s exposed position across the Rhine after German invasions in 1870 and 1914, and the Treaty of Versailles capped the German army at 100,000 men with no air force or submarines.",
           "isFlawed": false,
           "validSourceUids": [
             "aqa_conflict_interwar::0::B",
             "aqa_conflict_interwar::1::D"
           ],
-          "historianNote": "Supported! Lesson 1 · Source B records Clemenceau warning of the 1870 and 1914 invasions, and Lesson 2 · Source D confirms Articles 159–198 capped Germany’s army at 100,000 and banned air forces and submarines."
+          "historianNote": "Supported! Lesson 1 · Source B pairs Clemenceau’s warning about France’s exposed border across the Rhine with context on the 1870 and 1914 invasions, and Lesson 2 · Source D confirms Articles 159–198 capped Germany’s army at 100,000 and banned air forces and submarines."
         },
         {
           "id": "s2",
@@ -5949,8 +5949,8 @@
             "aqa_conflict_ww1::1::E",
             "aqa_conflict_ww1::3::D"
           ],
-          "historianNote": "Overstated! Lesson 2 · Source E notes Tirpitz’s fleet failed to intimidate Britain and pushed London into the 1904 and 1907 Ententes, and Lesson 4 · Source D shows Britain going to war over Belgian neutrality in August 1914.",
-          "correctedSentence": "Admiral Tirpitz’s fleet failed to intimidate Britain and instead drove London into the 1904 and 1907 Ententes, before Britain went to war over Belgian neutrality in August 1914."
+          "historianNote": "Overstated! Lesson 2 · Source E notes Tirpitz’s fleet failed to intimidate Britain and pushed London into the 1904 and 1907 Ententes, and Lesson 4 · Source D shows Britain going to war over neutrality—dismissed as a \"scrap of paper\"—in August 1914.",
+          "correctedSentence": "Admiral Tirpitz’s fleet failed to intimidate Britain and instead drove London into the 1904 and 1907 Ententes, before Britain went to war over neutrality in August 1914."
         }
       ]
     },
@@ -7634,7 +7634,7 @@
             "ocr_persian_empire::5::A"
           ],
           "historianNote": "Overstated! Lesson 5 · Sources B and C show pharaonic Apis burial (524 BC) and Egyptian-Persian collaboration, and Lesson 6 · Source A contrasts two death accounts.",
-          "correctedSentence": "While Herodotus accused Cambyses of stabbing the Apis Bull, contemporary Egyptian monuments show pharaonic burial honours and collaboration, and Darius’ Bisitun text differs on Cambyses’ death."
+          "correctedSentence": "While Herodotus accused Cambyses of striking the Egyptian god Apis, contemporary Egyptian monuments show pharaonic burial honours and collaboration, and Darius’ Bisitun text differs on Cambyses’ death."
         },
         {
           "id": "s2",
@@ -7875,8 +7875,8 @@
             "richard_and_john::4::D",
             "richard_and_john::6::C"
           ],
-          "historianNote": "Beyond the Archive! The 1188 Saladin Tithe ordinance (Lesson 5 · Source D) and former royal clerk Roger of Howden’s 1193 account (Lesson 7 · Source C) record Crown taxes from above—leaving ordinary parishioners’ own reactions unrecorded.",
-          "correctedSentence": "Royal ordinances from 1188 and clerkly chronicles from 1193 detail what the Crown demanded, while ordinary taxpayers’ and villagers’ firsthand voices are absent from those records."
+          "historianNote": "Beyond the Archive! The 1188 Saladin Tithe ordinance (Lesson 5 · Source D) and former royal clerk Roger of Howden’s c1194–1201 account of the 1193 ransom (Lesson 7 · Source C) record Crown taxes from above—leaving ordinary parishioners’ own reactions unrecorded.",
+          "correctedSentence": "Royal ordinances from 1188 and clerkly chronicles covering the 1193 ransom detail what the Crown demanded, while ordinary taxpayers’ and villagers’ firsthand voices are absent from those records."
         },
         {
           "id": "s3",

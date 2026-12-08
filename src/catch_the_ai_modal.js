@@ -123,7 +123,7 @@ async function resolveCaseSources(caseObj) {
     const shortCue = buildShortCue(cleanTitle, `Source ${ltr}`);
     const originRef = spansMultipleLessons ? `Lesson ${li + 1} · Source ${ltr}` : `Source ${ltr}`;
     const shortTag = `Evidence ${dossierNum}`;
-    const pillLabel = `${dossierNum} · ${shortCue}`;
+    const pillLabel = `${originRef} · ${shortCue}`;
     return {
       uid,
       unitId: uId,
@@ -180,23 +180,23 @@ function getCitePromptForVerdict(verdict) {
   switch (verdict) {
     case 'accurate':
       return {
-        heading: "Step 2 · Prove it's supported:",
-        hint: 'Which source(s) back this claim up? (Pick 1–2)',
+        heading: 'Step 2 · Prove your verdict (Supported):',
+        hint: 'Pick the source(s) that back this claim up (1+).',
       };
     case 'fact_slip':
       return {
-        heading: "Step 2 · Prove it's contradicted:",
-        hint: 'Which source(s) directly clash with this claim? (Pick 1–2)',
+        heading: 'Step 2 · Prove your verdict (Contradicted):',
+        hint: 'Pick the source(s) that directly clash with this claim (1+).',
       };
     case 'too_sweeping':
       return {
-        heading: "Step 2 · Prove it's overstated:",
-        hint: 'Which source(s) show the exception or the other side? (Pick 1–2)',
+        heading: 'Step 2 · Prove your verdict (Overstated):',
+        hint: 'Pick the source(s) showing the exception or other side (1+).',
       };
     case 'missing_voice':
       return {
-        heading: 'Step 2 · Spot the archival gap:',
-        hint: 'Which source(s) reveal a one-sided official view OR the missing voices left out? (Pick 1–2)',
+        heading: "Step 2 · Prove why it's Beyond the Archive:",
+        hint: 'Pick the official or one-sided source(s) here that leave ordinary voices out (1+).',
       };
     default:
       return null;
@@ -293,13 +293,20 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
   const dlg = getOrCreateDialog();
   const prevClaimsScroll = dlg.querySelector('.hh-cai-claims-pane')?.scrollTop ?? 0;
   const prevSourcesScroll = dlg.querySelector('.hh-cai-sources-pane')?.scrollTop ?? 0;
+  const prevGuideDetails = dlg.querySelector('.hh-cai-guide-details');
+  if (prevGuideDetails) state.guideOpen = prevGuideDetails.open;
   const isSolemn = Boolean(caseObj.isSolemn);
   dlg.classList.toggle('is-solemn', isSolemn);
 
   const errorTags = db?.meta?.error_tags || {};
   const sentences = Array.isArray(caseObj.sentences) ? caseObj.sentences : [];
-  const answeredCount = sentences.filter((s) => Boolean(state.verdicts[s.id])).length;
-  const allAnswered = answeredCount === sentences.length && sentences.length > 0;
+  const isSentenceReady = (s) => {
+    if (!state.verdicts[s.id]) return false;
+    const needsCite = Array.isArray(s.validSourceUids) && s.validSourceUids.length > 0;
+    return !needsCite || (state.citations[s.id] || []).length > 0;
+  };
+  const readyCount = sentences.filter((s) => isSentenceReady(s)).length;
+  const allReady = readyCount === sentences.length && sentences.length > 0;
   const allChecked =
     sentences.length > 0 && sentences.every((s) => Boolean(state.checked || state.checkedIds?.[s.id]));
   if (allChecked && !state.checked) {
@@ -332,6 +339,10 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       let cardStateClass = state.activeSentenceId === s.id && !isSentenceChecked ? 'is-active' : '';
       let feedbackHtml = '';
 
+      const hasValidCite = chosenCites.some((u) => validUids.includes(u));
+      const hasExtraWrongCite = chosenCites.some((u) => !validUids.includes(u));
+      const cleanCiteMatch = hasValidCite && !hasExtraWrongCite;
+
       if (isSentenceChecked) {
         if (exactMatch) {
           verdictScore++;
@@ -341,9 +352,6 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
           adjacentFlawCount++;
         }
 
-        const hasValidCite = chosenCites.some((u) => validUids.includes(u));
-        const hasExtraWrongCite = chosenCites.some((u) => !validUids.includes(u));
-        const cleanCiteMatch = hasValidCite && !hasExtraWrongCite;
         if (cleanCiteMatch) citationMatches++;
 
         cardStateClass = exactMatch ? 'is-correct' : spottedFlawWrongTag ? 'is-partial' : 'is-wrong';
@@ -368,7 +376,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
                 ? '<span style="color:#b45309;">~ Right source included, plus an unrelated one</span>'
                 : chosenCites.length > 0
                   ? '<span style="color:#b45309;">Check best supporting evidence below</span>'
-                  : '<span style="color:#64748b;">Tip: Pick 1–2 sources next time to back up your verdict</span>';
+                  : '<span style="color:#64748b;">Tip: Pick 1+ source next time to back up your verdict</span>';
 
         const jumpBtns = validUids
           .map((uid) => {
@@ -448,6 +456,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
         })
         .join('');
 
+      const unusedValidLabel = cleanCiteMatch ? 'Also valid' : 'Key source';
       const citePills = resolvedSources
         .map((src) => {
           const isCited = chosenCites.includes(src.uid);
@@ -467,15 +476,18 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
               statusTagHtml = '<span class="hh-cai-cite-status-tag is-bad">Wrong</span>';
             } else if (!isCited && isValid) {
               pillCls = 'is-cite-missed';
-              statusTagHtml = '<span class="hh-cai-cite-status-tag is-missed">Key source</span>';
+              statusTagHtml = `<span class="hh-cai-cite-status-tag is-missed">${unusedValidLabel}</span>`;
             }
             return `
               <button type="button"
                 class="hh-cai-cite-pill ${pillCls}"
                 data-cai-jump-source="${escHtml(src.uid)}"
-                title="Jump to ${escHtml(src.shortTag)}: ${escHtml(src.title)}">
+                title="Jump to ${escHtml(src.shortTag)} (${escHtml(src.originRef)}): ${escHtml(src.title)}">
                 <span class="hh-cai-cite-pill-num" aria-hidden="true">${badgeHtml}</span>
-                <span class="hh-cai-cite-pill-text">${escHtml(src.shortCue || src.title)}</span>
+                <span class="hh-cai-cite-pill-body">
+                  <span class="hh-cai-cite-pill-ref">${escHtml(src.originRef)}</span>
+                  <span class="hh-cai-cite-pill-text">${escHtml(src.shortCue || src.title)}</span>
+                </span>
                 ${statusTagHtml}
               </button>
             `;
@@ -487,9 +499,12 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
               data-cai-cite="${escHtml(src.uid)}"
               data-sentence-id="${escHtml(s.id)}"
               aria-pressed="${isCited ? 'true' : 'false'}"
-              title="Toggle ${escHtml(src.shortTag)}: ${escHtml(src.title)}">
+              title="Toggle ${escHtml(src.shortTag)} (${escHtml(src.originRef)}): ${escHtml(src.title)}">
               <span class="hh-cai-cite-pill-num" aria-hidden="true">${isCited ? '<i class="fa-solid fa-check"></i>' : src.dossierNum}</span>
-              <span class="hh-cai-cite-pill-text">${escHtml(src.shortCue || src.title)}</span>
+              <span class="hh-cai-cite-pill-body">
+                <span class="hh-cai-cite-pill-ref">${escHtml(src.originRef)}</span>
+                <span class="hh-cai-cite-pill-text">${escHtml(src.shortCue || src.title)}</span>
+              </span>
             </button>
           `;
         })
@@ -503,7 +518,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
             <span class="hh-cai-cite-key">
               <span class="hh-cai-cite-status-tag is-ok">✓ Right</span>
               <span class="hh-cai-cite-status-tag is-bad">✗ Wrong</span>
-              <span class="hh-cai-cite-status-tag is-missed">Key source</span>
+              <span class="hh-cai-cite-status-tag is-missed">${unusedValidLabel}</span>
             </span>
           </div>
         `
@@ -522,10 +537,10 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
             <div class="hh-cai-card-check-row">
               <span class="hh-cai-card-check-hint">${
                 needsEvidenceFirst
-                  ? 'Select 1–2 sources above to unlock checking'
+                  ? 'Select 1+ source above to prove your verdict'
                   : `${chosenCites.length} source${chosenCites.length === 1 ? '' : 's'} selected · locks this claim when checked`
               }</span>
-              <button type="button" class="hh-cai-card-check-btn" data-cai-check-sentence="${escHtml(s.id)}" ${needsEvidenceFirst ? 'disabled' : ''} title="${needsEvidenceFirst ? 'Pick at least 1 source above first' : `Check and lock Claim ${idx + 1}`}">
+              <button type="button" class="hh-cai-card-check-btn" data-cai-check-sentence="${escHtml(s.id)}" ${needsEvidenceFirst ? 'disabled' : ''} title="${needsEvidenceFirst ? 'Pick at least 1 source above to prove your verdict' : `Check and lock Claim ${idx + 1}`}">
                 <i class="fa-solid fa-check-double" aria-hidden="true"></i> Check Claim ${idx + 1}
               </button>
             </div>
@@ -545,7 +560,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
           : `
             <div class="hh-cai-cite-placeholder">
               <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
-              Step 1: Choose a verdict above first — then pick the evidence that backs it up.
+              Step 1: Choose a verdict above first — then pick the source(s) that prove your verdict.
             </div>
           `;
 
@@ -639,7 +654,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
                data-sentence-id="${escHtml(activeSentence.id)}"
                aria-pressed="${isCitedForActive ? 'true' : 'false'}">
                <i class="fa-solid ${isCitedForActive ? 'fa-check' : 'fa-plus'}" aria-hidden="true"></i>
-               ${isCitedForActive ? `Cited for Claim ${activeSentenceNum}` : `Use for Claim ${activeSentenceNum}`}
+               ${isCitedForActive ? `Proves Claim ${activeSentenceNum} Verdict` : `Prove Verdict (Claim ${activeSentenceNum})`}
              </button>`
           : '';
       return `
@@ -682,18 +697,55 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
          </select>`
       : '';
 
-  const legendHtml = [
-    `<span class="hh-cai-legend-chip" style="background:#dcfce7;color:#15803d;" title="Backed up cleanly by the primary sources.">
-       <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Supported
-     </span>`,
-    ...tagKeys.map((k) => {
-      const t = errorTags[k];
-      if (!t) return '';
-      return `<span class="hh-cai-legend-chip" style="background:${escHtml(t.bg)};color:${escHtml(t.color)};" title="${escHtml(t.desc)}">
-                <i class="fa-solid ${escHtml(t.icon)}" aria-hidden="true"></i> ${escHtml(t.label)}
-              </span>`;
-    }),
-  ].join('');
+  const legendItems = [
+    {
+      key: 'accurate',
+      label: 'Supported',
+      icon: 'fa-circle-check',
+      bg: '#dcfce7',
+      color: '#15803d',
+      desc: 'Backed up cleanly by the primary sources.',
+    },
+    ...tagKeys
+      .map((k) => {
+        const t = errorTags[k];
+        if (!t) return null;
+        return {
+          key: k,
+          label: t.label,
+          icon: t.icon,
+          bg: t.bg,
+          color: t.color,
+          desc: t.desc,
+        };
+      })
+      .filter(Boolean),
+  ];
+
+  const legendHtml = legendItems
+    .map(
+      (item) => `<button type="button" class="hh-cai-legend-chip" data-cai-legend-key="${escHtml(item.key)}" aria-pressed="${state.activeLegendKey === item.key ? 'true' : 'false'}" style="background:${escHtml(item.bg)};color:${escHtml(item.color)};" title="${escHtml(item.desc)}">
+                   <i class="fa-solid ${escHtml(item.icon)}" aria-hidden="true"></i> ${escHtml(item.label)}
+                 </button>`,
+    )
+    .join('');
+
+  const activeLegendItem = state.activeLegendKey
+    ? legendItems.find((item) => item.key === state.activeLegendKey) || null
+    : null;
+  const legendExplainHtml = activeLegendItem
+    ? `<div class="hh-cai-legend-explain" role="status">
+         <div class="hh-cai-legend-explain-text">
+           <span class="hh-cai-legend-chip is-static" style="background:${escHtml(activeLegendItem.bg)};color:${escHtml(activeLegendItem.color)};">
+             <i class="fa-solid ${escHtml(activeLegendItem.icon)}" aria-hidden="true"></i> ${escHtml(activeLegendItem.label)}
+           </span>
+           <span>${escHtml(activeLegendItem.desc)}</span>
+         </div>
+         <button type="button" class="hh-cai-legend-explain-close" data-cai-legend-close aria-label="Hide verdict explanation">
+           <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+         </button>
+       </div>`
+    : '';
 
   dlg.innerHTML = `
     <header class="hh-cai-header">
@@ -723,7 +775,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
     <div class="hh-cai-toolbar">
       <div class="hh-cai-legend">${legendHtml}</div>
       <div class="hh-cai-toolbar-right">
-        <span class="hh-cai-progress-pill">${answeredCount} / ${sentences.length} Audited</span>
+        <span class="hh-cai-progress-pill">${readyCount} / ${sentences.length} Audited</span>
         <button type="button" class="hh-cai-btn hh-cai-btn-ghost" data-cai-reset>
           <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset
         </button>
@@ -732,16 +784,17 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
             ? `<button type="button" class="hh-cai-btn hh-cai-btn-primary" data-cai-reset>
                  <i class="fa-solid fa-play" aria-hidden="true"></i> Audit Again
                </button>`
-            : `<button type="button" class="hh-cai-btn hh-cai-btn-primary" data-cai-check ${allAnswered ? '' : 'disabled'} title="${allAnswered ? 'Check your audit against the historian mark scheme' : 'Select a verdict for all 4 sentences first'}">
+            : `<button type="button" class="hh-cai-btn hh-cai-btn-primary" data-cai-check ${allReady ? '' : 'disabled'} title="${allReady ? 'Check your audit against the historian mark scheme' : 'Choose a verdict and at least 1 source for all 4 claims first'}">
                  <i class="fa-solid fa-clipboard-check" aria-hidden="true"></i> Check My Audit
                </button>`
         }
       </div>
     </div>
+    ${legendExplainHtml}
 
     <div class="hh-cai-mobile-tabs" role="tablist" aria-label="Research Lab panels">
       <button type="button" role="tab" class="hh-cai-mobile-tab ${state.mobilePane === 'claims' ? 'active' : ''}" aria-selected="${state.mobilePane === 'claims'}" data-cai-mobile-tab="claims">
-        1. AI Claim (${answeredCount}/${sentences.length})
+        1. AI Claim (${readyCount}/${sentences.length})
       </button>
       <button type="button" role="tab" class="hh-cai-mobile-tab ${state.mobilePane === 'sources' ? 'active' : ''}" aria-selected="${state.mobilePane === 'sources'}" data-cai-mobile-tab="sources">
         2. Primary Sources (${resolvedSources.length})
@@ -757,9 +810,9 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
         </div>
         <div class="hh-cai-intro-note">
           <p style="margin:0;">
-            <strong>How to audit:</strong> <strong>1.</strong> Check each claim against the Evidence Dossier and pick a verdict. <strong>2.</strong> Select 1–2 sources that back up your decision. <strong>Tip:</strong> The same source can back up more than one claim, and some sources are distractors.
+            <strong>How to audit:</strong> <strong>1.</strong> Check each claim against the Evidence Dossier and pick a verdict. <strong>2.</strong> Select 1+ source that proves your verdict. <strong>Tip:</strong> The same source can back up more than one claim, and some sources are distractors.
           </p>
-          <details class="hh-cai-guide-details">
+          <details class="hh-cai-guide-details" ${state.guideOpen ? 'open' : ''}>
             <summary>What do the 4 verdicts mean?</summary>
             <ul class="hh-cai-guide-list">
               <li><strong>Supported:</strong> Backed up cleanly by the primary sources.</li>
@@ -809,6 +862,21 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
     const closeBtn = e.target.closest('[data-cai-close]');
     if (closeBtn) {
       dlg.close();
+      return;
+    }
+
+    const legendBtn = e.target.closest('[data-cai-legend-key]');
+    if (legendBtn) {
+      const key = legendBtn.dataset.caiLegendKey || '';
+      state.activeLegendKey = state.activeLegendKey === key ? '' : key;
+      renderModal({ db, caseObj, unitCases, resolvedSources, state });
+      return;
+    }
+
+    const legendCloseBtn = e.target.closest('[data-cai-legend-close]');
+    if (legendCloseBtn) {
+      state.activeLegendKey = '';
+      renderModal({ db, caseObj, unitCases, resolvedSources, state });
       return;
     }
 
@@ -896,6 +964,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
       state.checkedIds = {};
       state.activeSentenceId = sentences[0]?.id || '';
       state.highlightedSourceUid = '';
+      state.activeLegendKey = '';
       renderModal({ db, caseObj, unitCases, resolvedSources, state });
       const claimsPane = dlg.querySelector('.hh-cai-claims-pane');
       if (claimsPane) claimsPane.scrollTop = 0;
@@ -1027,6 +1096,8 @@ export async function openCatchTheAiCase(
       activeSentenceId: caseObj.sentences?.[0]?.id || '',
       highlightedSourceUid: '',
       mobilePane: 'claims',
+      activeLegendKey: '',
+      guideOpen: false,
     };
 
     renderModal({ db, caseObj, unitCases, resolvedSources, state });
