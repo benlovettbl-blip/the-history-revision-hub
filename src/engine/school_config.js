@@ -425,6 +425,7 @@ export function applySchoolBrandingAndNavGuards() {
   toggleEl('hh-bnav-arcade', gamesOn);
   toggleEl('nav-global-escape-rooms', escapeOn);
   toggleEl('nav-unit-escape-rooms', escapeOn);
+  toggleEl('nav-unit-research-labs', escapeOn);
   toggleEl('nav-school-rankings', rankingsOn);
   toggleEl('nav-unit-school-rankings', rankingsOn);
   toggleEl('btn-header-pupil-pill', rankingsOn);
