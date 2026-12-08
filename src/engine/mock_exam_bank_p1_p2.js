@@ -10,10 +10,10 @@ export const MOCK_BANK_P1_P2 = {
         "type": "4-Mark Consequence",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Explain one consequence of the SS Exodus affair (July 1947).",
+        "questionText": "Explain one consequence of conflicting demands over immigration within the British Mandate (1945–47).",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "One consequence of the SS Exodus affair in July 1947 was an international outcry that swung UN investigators behind partitioning Palestine. When the Royal Navy forcibly boarded the ship at Haifa—watched first-hand by UNSCOP delegates—and returned 4,500 Holocaust survivors to camps in Germany, British moral authority collapsed, directly influencing UNSCOP’s recommendation for UN Resolution 181 partition.",
+        "modelAnswer": "One consequence of conflicting demands over immigration within the British Mandate (1945–47)—most famously in the July 1947 SS Exodus crisis—was an international outcry that swung UN investigators behind partitioning Palestine. When the Royal Navy forcibly boarded the ship at Haifa—watched first-hand by UNSCOP delegates—and returned 4,500 Holocaust survivors to camps in Germany, British moral authority collapsed, directly influencing UNSCOP’s recommendation for UN Resolution 181 partition.",
         "pdfUrl": "",
         "mockUrl": "/units/cme_new/",
         "model_tiers": {
@@ -21,14 +21,14 @@ export const MOCK_BANK_P1_P2 = {
             "title": "1/4 Assertion",
             "score": "1 / 4 Marks",
             "level": "Level 1 Bottom (Assertion)",
-            "text": "One consequence of the SS Exodus affair was that people around the world felt sorry for the Jewish refugees and criticised Britain.",
-            "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). General statement about public sympathy without naming 4,500 survivors, return to Germany, or UNSCOP."
+            "text": "One consequence of conflicting demands over immigration within the British Mandate was that people around the world felt sorry for Jewish refugees and criticised Britain.",
+            "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). General statement about public sympathy without naming the SS Exodus affair, 4,500 survivors, return to Germany, or UNSCOP."
           },
           "tier_2m": {
             "title": "2/4 Basic Knowledge",
             "score": "2 / 4 Marks",
             "level": "Level 1 Top (Supported Statement)",
-            "text": "One consequence of the SS Exodus affair in July 1947 was worldwide outrage after the Royal Navy forced 4,500 Holocaust survivors back to camps in British-occupied Germany.",
+            "text": "One consequence of conflicting demands over immigration within the British Mandate was worldwide outrage in July 1947 after the Royal Navy forced 4,500 Holocaust survivors aboard the SS Exodus back to camps in British-occupied Germany.",
             "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, needing causal link to UNSCOP’s partition report and British withdrawal."
           },
           "tier_4m": {
@@ -36,16 +36,16 @@ export const MOCK_BANK_P1_P2 = {
             "score": "4 / 4 Marks",
             "level": "Level 2 Top (Pearson Exam Standard)",
             "badge": "Edexcel Benchmark",
-            "text": "One consequence of the SS Exodus affair in July 1947 was an international outcry that swung UN investigators behind partitioning Palestine. When the Royal Navy forcibly boarded the ship at Haifa—watched first-hand by UNSCOP delegates—and returned 4,500 Holocaust survivors to camps in Germany, British moral authority collapsed, directly influencing UNSCOP’s recommendation for UN Resolution 181 partition.",
+            "text": "One consequence of conflicting demands over immigration within the British Mandate (1945–47)—most famously in the July 1947 SS Exodus crisis—was an international outcry that swung UN investigators behind partitioning Palestine. When the Royal Navy forcibly boarded the ship at Haifa—watched first-hand by UNSCOP delegates—and returned 4,500 Holocaust survivors to camps in Germany, British moral authority collapsed, directly influencing UNSCOP’s recommendation for UN Resolution 181 partition.",
             "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m. Develops ONE focused consequence in two crisp sentences with precise historical evidence and an explicit causal outcome.",
             "options": [
               {
-                "label": "Option A (4/4): Haifa Boarding → UNSCOP Support for Partition (Res 181)",
-                "text": "One consequence of the SS Exodus affair in July 1947 was an international outcry that swung UN investigators behind partitioning Palestine. When the Royal Navy forcibly boarded the ship at Haifa—watched first-hand by UNSCOP delegates—and returned 4,500 Holocaust survivors to camps in Germany, British moral authority collapsed, directly influencing UNSCOP’s recommendation for UN Resolution 181 partition."
+                "label": "Option A (4/4): SS Exodus at Haifa → UNSCOP Support for Partition (Res 181)",
+                "text": "One consequence of conflicting demands over immigration within the British Mandate (1945–47)—most famously in the July 1947 SS Exodus crisis—was an international outcry that swung UN investigators behind partitioning Palestine. When the Royal Navy forcibly boarded the ship at Haifa—watched first-hand by UNSCOP delegates—and returned 4,500 Holocaust survivors to camps in Germany, British moral authority collapsed, directly influencing UNSCOP’s recommendation for UN Resolution 181 partition."
               },
               {
                 "label": "Option B (4/4): Collapse of British Public Support for the Mandate",
-                "text": "One consequence of the July 1947 SS Exodus crisis was a humiliating propaganda defeat that accelerated Britain’s desire to leave Palestine. Condemned across American and European newspapers for locking Holocaust survivors behind barbed wire in Hamburg while Zionist insurgents retaliated in Palestine, Clement Attlee’s cabinet resolved to end British rule by May 1948."
+                "text": "One consequence of conflicting demands over immigration within the British Mandate—crystallised in the July 1947 SS Exodus crisis—was a humiliating propaganda defeat that accelerated Britain’s desire to leave Palestine. Condemned across American and European newspapers for locking Holocaust survivors behind barbed wire in Hamburg while Zionist insurgents retaliated in Palestine, Clement Attlee’s cabinet resolved to end British rule by May 1948."
               }
             ]
           }
@@ -60,7 +60,7 @@ export const MOCK_BANK_P1_P2 = {
         "type": "8-Mark Importance",
         "marks": 8,
         "targetMins": 12,
-        "questionText": "Explain the importance of the bombing of the King David Hotel (July 1946) for the British decision to withdraw from Palestine.",
+        "questionText": "Explain the importance of the bombing of the King David Hotel (1946) for the British decision to withdraw from Palestine.",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One reason the bombing of the King David Hotel was important for Britain's decision to withdraw was that it completely destroyed the operational infrastructure of British governance in Palestine. The explosion destroyed the Secretariat and military headquarters, killing 91 key British, Arab, and Jewish staff while destroying vital intelligence registries. This demonstrated that Britain's 100,000-man military garrison could no longer guarantee law and order against Zionist paramilitaries, directly convincing British leaders that the Mandate was militarily ungovernable and pushing them towards withdrawal.<br><br>Furthermore, the bombing was decisive because it destroyed domestic British political support for staying in Palestine. Coming directly after the trauma of the Second World War, the British public and press were outraged by soldiers and civil servants being killed abroad while Britain suffered severe post-war rationing and economic debt. Facing an unsustainable £40 million annual deployment cost, Prime Minister Clement Attlee’s government concluded that remaining in Palestine was untenable, directly accelerating the cabinet's February 1947 decision to surrender the Mandate to the United Nations.",
@@ -303,7 +303,7 @@ export const MOCK_BANK_P1_P2 = {
         "type": "8-Mark Narrative Account",
         "marks": 8,
         "targetMins": 12,
-        "questionText": "Write a narrative account analysing the aftermath of the 1967 war in the period from June to November 1967.",
+        "questionText": "Write a narrative account analysing the aftermath of the 1967 war.",
         "stimulus": [
           "The occupied territories",
           "UN Resolution 242"
@@ -516,10 +516,10 @@ export const MOCK_BANK_P1_P2 = {
         "type": "4-Mark Consequence",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Explain one consequence of the 1973 OPEC oil embargo for American foreign policy in the Middle East.",
+        "questionText": "Explain one consequence of the oil crisis (1973) for the involvement of the USA in the Middle East.",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "One consequence of the 1973 OPEC oil embargo for US foreign policy was forcing Washington to mediate Arab-Israeli disengagement actively to protect Western economies. Because Arab oil cuts and quadrupled crude prices ($3 to $12 a barrel) caused severe American fuel shortages, Secretary of State Henry Kissinger launched intensive 1974–75 \"shuttle diplomacy\" between Cairo, Tel Aviv, and Damascus.",
+        "modelAnswer": "One consequence of the 1973 oil crisis (the OPEC oil embargo) for US involvement in the Middle East was forcing Washington to mediate Arab-Israeli disengagement actively to protect Western economies. Because Arab oil cuts and quadrupled crude prices ($3 to $12 a barrel) caused severe American fuel shortages, Secretary of State Henry Kissinger launched intensive 1974–75 \"shuttle diplomacy\" between Cairo, Tel Aviv, and Damascus.",
         "pdfUrl": "",
         "mockUrl": "/units/cme_new/",
         "model_tiers": {
@@ -534,7 +534,7 @@ export const MOCK_BANK_P1_P2 = {
             "title": "2/4 Basic Knowledge",
             "score": "2 / 4 Marks",
             "level": "Level 1 Top (Supported Statement)",
-            "text": "One consequence of the October 1973 OPEC oil embargo was that Arab states banned oil sales to the USA, quadrupling oil prices and prompting Henry Kissinger to begin shuttle diplomacy.",
+            "text": "One consequence of the 1973 oil crisis (the October 1973 OPEC oil embargo) was that Arab states banned oil sales to the USA, quadrupling oil prices and prompting Henry Kissinger to begin shuttle diplomacy.",
             "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, needing explicit explanation of why economic shock shifted US policy toward pressuring Israel for disengagement."
           },
           "tier_4m": {
@@ -542,16 +542,16 @@ export const MOCK_BANK_P1_P2 = {
             "score": "4 / 4 Marks",
             "level": "Level 2 Top (Pearson Exam Standard)",
             "badge": "Edexcel Benchmark",
-            "text": "One consequence of the 1973 OPEC oil embargo for US foreign policy was forcing Washington to mediate Arab-Israeli disengagement actively to protect Western economies. Because Arab oil cuts and quadrupled crude prices ($3 to $12 a barrel) caused severe American fuel shortages, Secretary of State Henry Kissinger launched intensive 1974–75 \"shuttle diplomacy\" between Cairo, Tel Aviv, and Damascus.",
+            "text": "One consequence of the 1973 oil crisis (the OPEC oil embargo) for US involvement in the Middle East was forcing Washington to mediate Arab-Israeli disengagement actively to protect Western economies. Because Arab oil cuts and quadrupled crude prices ($3 to $12 a barrel) caused severe American fuel shortages, Secretary of State Henry Kissinger launched intensive 1974–75 \"shuttle diplomacy\" between Cairo, Tel Aviv, and Damascus.",
             "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m. Develops ONE focused consequence in two crisp sentences with precise historical evidence and an explicit causal outcome.",
             "options": [
               {
                 "label": "Option A (4/4): Quadrupled Oil Prices → Kissinger’s 1974–75 Shuttle Diplomacy",
-                "text": "One consequence of the 1973 OPEC oil embargo for US foreign policy was forcing Washington to mediate Arab-Israeli disengagement actively to protect Western economies. Because Arab oil cuts and quadrupled crude prices ($3 to $12 a barrel) caused severe American fuel shortages, Secretary of State Henry Kissinger launched intensive 1974–75 \"shuttle diplomacy\" between Cairo, Tel Aviv, and Damascus."
+                "text": "One consequence of the 1973 oil crisis (the OPEC oil embargo) for US involvement in the Middle East was forcing Washington to mediate Arab-Israeli disengagement actively to protect Western economies. Because Arab oil cuts and quadrupled crude prices ($3 to $12 a barrel) caused severe American fuel shortages, Secretary of State Henry Kissinger launched intensive 1974–75 \"shuttle diplomacy\" between Cairo, Tel Aviv, and Damascus."
               },
               {
                 "label": "Option B (4/4): US Pressure on Israel & Courting Sadat Away From Moscow",
-                "text": "One consequence of the 1973 oil embargo was Washington pressuring Israel into Sinai territorial pullbacks to win Egypt over from Soviet influence and lift the embargo. By brokering Sinai I (1974) and Sinai II (1975) backed by billions in US aid, Kissinger persuaded OPEC to end the embargo in March 1974 and drew Sadat into America’s diplomatic orbit."
+                "text": "One consequence of the 1973 oil crisis was Washington pressuring Israel into Sinai territorial pullbacks to win Egypt over from Soviet influence and lift the OPEC embargo. By brokering Sinai I (1974) and Sinai II (1975) backed by billions in US aid, Kissinger persuaded oil producers to end the embargo in March 1974 and drew Sadat into America’s diplomatic orbit."
               }
             ]
           }
@@ -566,10 +566,10 @@ export const MOCK_BANK_P1_P2 = {
         "type": "4-Mark Consequence",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Explain one consequence of Anwar Sadat’s visit to Jerusalem in November 1977.",
+        "questionText": "Explain one consequence of Sadat’s visit to Israel (1977).",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "One consequence of Anwar Sadat’s visit to Jerusalem in November 1977 was breaking thirty years of psychological hostility to open direct peace talks culminating at Camp David. By addressing the Israeli Knesset in person and declaring \"no more war\", Sadat prompted Menachem Begin’s return visit to Ismailia and enabled President Carter’s September 1978 Camp David summit.",
+        "modelAnswer": "One consequence of Sadat’s visit to Israel (Jerusalem) in November 1977 was breaking thirty years of psychological hostility to open direct peace talks culminating at Camp David. By addressing the Israeli Knesset in person and declaring \"no more war\", Sadat prompted Menachem Begin’s return visit to Ismailia and enabled President Carter’s September 1978 Camp David summit.",
         "pdfUrl": "",
         "mockUrl": "/units/cme_new/",
         "model_tiers": {
@@ -577,14 +577,14 @@ export const MOCK_BANK_P1_P2 = {
             "title": "1/4 Assertion",
             "score": "1 / 4 Marks",
             "level": "Level 1 Bottom (Assertion)",
-            "text": "One consequence of Sadat visiting Jerusalem in 1977 was that Israel and Egypt started talking directly to each other about peace.",
-            "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple statement lacking Knesset speech details, Begin’s Ismailia visit, Camp David, or Arab backlash."
+            "text": "One consequence of Sadat visiting Israel in 1977 was that Israel and Egypt started talking directly to each other about peace.",
+            "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple statement lacking Jerusalem Knesset speech details, Begin’s Ismailia visit, Camp David, or Arab backlash."
           },
           "tier_2m": {
             "title": "2/4 Basic Knowledge",
             "score": "2 / 4 Marks",
             "level": "Level 1 Top (Supported Statement)",
-            "text": "One consequence of Sadat’s November 1977 visit to Jerusalem was that he spoke to the Israeli Knesset offering peace, which led Menachem Begin to visit Egypt in December 1977.",
+            "text": "One consequence of Sadat’s November 1977 visit to Israel (Jerusalem) was that he spoke to the Israeli Knesset offering peace, which led Menachem Begin to visit Egypt in December 1977.",
             "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, needing causal link to unlocking Carter’s 1978 Camp David summit."
           },
           "tier_4m": {
@@ -592,16 +592,16 @@ export const MOCK_BANK_P1_P2 = {
             "score": "4 / 4 Marks",
             "level": "Level 2 Top (Pearson Exam Standard)",
             "badge": "Edexcel Benchmark",
-            "text": "One consequence of Anwar Sadat’s visit to Jerusalem in November 1977 was breaking thirty years of psychological hostility to open direct peace talks culminating at Camp David. By addressing the Israeli Knesset in person and declaring \"no more war\", Sadat prompted Menachem Begin’s return visit to Ismailia and enabled President Carter’s September 1978 Camp David summit.",
+            "text": "One consequence of Sadat’s visit to Israel (Jerusalem) in November 1977 was breaking thirty years of psychological hostility to open direct peace talks culminating at Camp David. By addressing the Israeli Knesset in person and declaring \"no more war\", Sadat prompted Menachem Begin’s return visit to Ismailia and enabled President Carter’s September 1978 Camp David summit.",
             "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m. Develops ONE focused consequence in two crisp sentences with precise historical evidence and an explicit causal outcome.",
             "options": [
               {
                 "label": "Option A (4/4): Knesset Speech → Ismailia Talks & Sept 1978 Camp David Summit",
-                "text": "One consequence of Anwar Sadat’s visit to Jerusalem in November 1977 was breaking thirty years of psychological hostility to open direct peace talks culminating at Camp David. By addressing the Israeli Knesset in person and declaring \"no more war\", Sadat prompted Menachem Begin’s return visit to Ismailia and enabled President Carter’s September 1978 Camp David summit."
+                "text": "One consequence of Sadat’s visit to Israel (Jerusalem) in November 1977 was breaking thirty years of psychological hostility to open direct peace talks culminating at Camp David. By addressing the Israeli Knesset in person and declaring \"no more war\", Sadat prompted Menachem Begin’s return visit to Ismailia and enabled President Carter’s September 1978 Camp David summit."
               },
               {
                 "label": "Option B (4/4): Outrage Across Hardline Arab States",
-                "text": "One consequence of Sadat’s November 1977 trip to Jerusalem was immediate diplomatic fury across the Arab world before any treaty was even signed. Accusing Sadat of breaking Arab unity and abandoning the PLO, Syria, Libya, Iraq, and Arafat formed the December 1977 Tripoli \"Steadfastness Front\" to freeze relations with Cairo."
+                "text": "One consequence of Sadat’s November 1977 trip to Israel was immediate diplomatic fury across the Arab world before any treaty was even signed. Accusing Sadat of breaking Arab unity and abandoning the PLO, Syria, Libya, Iraq, and Arafat formed the December 1977 Tripoli \"Steadfastness Front\" to freeze relations with Cairo."
               }
             ]
           }
@@ -616,7 +616,7 @@ export const MOCK_BANK_P1_P2 = {
         "type": "8-Mark Narrative Account",
         "marks": 8,
         "targetMins": 12,
-        "questionText": "Write a narrative account analysing the key events in diplomatic negotiations between Israel and Egypt from 1974 to November 1977.",
+        "questionText": "Write a narrative account analysing the key events in diplomatic negotiations between Israel and Egypt in the years 1974–77.",
         "stimulus": [
           "Kissinger’s shuttle diplomacy",
           "Sadat’s visit to Jerusalem (1977)"
@@ -669,10 +669,10 @@ export const MOCK_BANK_P1_P2 = {
         "type": "4-Mark Consequence",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Explain one consequence of Operation Litani in March 1978.",
+        "questionText": "Explain one consequence of Israeli reprisals against PLO activities in Lebanon before 1982.",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "One consequence of Operation Litani in March 1978 was the creation of a UNIFIL buffer zone that failed to stop cross-border rocket fire, paving the way for Israel’s June 1982 invasion of Lebanon. Although 25,000 IDF troops pushed to the Litani River and UN Resolution 425 deployed peacekeepers, PLO fighters retreated north intact and resumed shelling Galilee.",
+        "modelAnswer": "One consequence of Israeli reprisals against PLO activities in Lebanon before 1982—specifically Operation Litani in March 1978—was the creation of a UNIFIL buffer zone that failed to stop cross-border rocket fire, paving the way for Israel’s June 1982 invasion of Lebanon. Although 25,000 IDF troops pushed to the Litani River and UN Resolution 425 deployed peacekeepers, PLO fighters retreated north intact and resumed shelling Galilee.",
         "pdfUrl": "",
         "mockUrl": "/units/cme_new/",
         "model_tiers": {
@@ -680,14 +680,14 @@ export const MOCK_BANK_P1_P2 = {
             "title": "1/4 Assertion",
             "score": "1 / 4 Marks",
             "level": "Level 1 Bottom (Assertion)",
-            "text": "One consequence of Operation Litani in 1978 was that the UN sent peacekeepers into southern Lebanon, but fighting carried on later.",
-            "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). General statement without 25,000 IDF troops, the Litani River, UNIFIL/Resolution 425, or the 1982 invasion."
+            "text": "One consequence of Israeli reprisals in southern Lebanon in 1978 was that the UN sent peacekeepers there, but fighting carried on later.",
+            "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). General statement without naming Operation Litani, 25,000 IDF troops, the Litani River, UNIFIL/Resolution 425, or the 1982 invasion."
           },
           "tier_2m": {
             "title": "2/4 Basic Knowledge",
             "score": "2 / 4 Marks",
             "level": "Level 1 Top (Supported Statement)",
-            "text": "One consequence of Operation Litani in March 1978 was UN Security Council Resolution 425, which set up UNIFIL peacekeepers in southern Lebanon as Israeli troops withdrew.",
+            "text": "One consequence of Israeli reprisals in Lebanon—Operation Litani in March 1978—was UN Security Council Resolution 425, which set up UNIFIL peacekeepers in southern Lebanon as Israeli troops withdrew.",
             "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual knowledge, needing causal link to why PLO survival north of the Litani led to Israel’s 1982 invasion."
           },
           "tier_4m": {
@@ -695,16 +695,16 @@ export const MOCK_BANK_P1_P2 = {
             "score": "4 / 4 Marks",
             "level": "Level 2 Top (Pearson Exam Standard)",
             "badge": "Edexcel Benchmark",
-            "text": "One consequence of Operation Litani in March 1978 was the creation of a UNIFIL buffer zone that failed to stop cross-border rocket fire, paving the way for Israel’s June 1982 invasion of Lebanon. Although 25,000 IDF troops pushed to the Litani River and UN Resolution 425 deployed peacekeepers, PLO fighters retreated north intact and resumed shelling Galilee.",
+            "text": "One consequence of Israeli reprisals against PLO activities in Lebanon before 1982—specifically Operation Litani in March 1978—was the creation of a UNIFIL buffer zone that failed to stop cross-border rocket fire, paving the way for Israel’s June 1982 invasion of Lebanon. Although 25,000 IDF troops pushed to the Litani River and UN Resolution 425 deployed peacekeepers, PLO fighters retreated north intact and resumed shelling Galilee.",
             "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m. Develops ONE focused consequence in two crisp sentences with precise historical evidence and an explicit causal outcome.",
             "options": [
               {
-                "label": "Option A (4/4): Incomplete UNIFIL Buffer → June 1982 Invasion of Lebanon",
-                "text": "One consequence of Operation Litani in March 1978 was the creation of a UNIFIL buffer zone that failed to stop cross-border rocket fire, paving the way for Israel’s June 1982 invasion of Lebanon. Although 25,000 IDF troops pushed to the Litani River and UN Resolution 425 deployed peacekeepers, PLO fighters retreated north intact and resumed shelling Galilee."
+                "label": "Option A (4/4): Operation Litani & UNIFIL Buffer → June 1982 Invasion of Lebanon",
+                "text": "One consequence of Israeli reprisals against PLO activities in Lebanon before 1982—specifically Operation Litani in March 1978—was the creation of a UNIFIL buffer zone that failed to stop cross-border rocket fire, paving the way for Israel’s June 1982 invasion of Lebanon. Although 25,000 IDF troops pushed to the Litani River and UN Resolution 425 deployed peacekeepers, PLO fighters retreated north intact and resumed shelling Galilee."
               },
               {
                 "label": "Option B (4/4): Heavy Displacement & Southern Militia Buffer",
-                "text": "One consequence of Operation Litani in March 1978 was severe civilian displacement in southern Lebanon and Israeli backing for allied Lebanese Christian militias along the border. Seven days of artillery and air strikes killed over 1,100 people and displaced 200,000 Lebanese and Palestinian residents, deepening resentment along Israel’s northern frontier."
+                "text": "One consequence of Israeli reprisals in southern Lebanon—most notably Operation Litani in March 1978—was severe civilian displacement and Israeli backing for allied Lebanese Christian militias along the border. Seven days of artillery and air strikes killed over 1,100 people and displaced 200,000 Lebanese and Palestinian residents, deepening resentment along Israel’s northern frontier."
               }
             ]
           }
@@ -740,7 +740,7 @@ export const MOCK_BANK_P1_P2 = {
         "type": "4-Mark Consequence",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Explain one consequence of expanding Jewish settlements in the occupied territories before 1987.",
+        "questionText": "Explain one consequence of expanding Israeli settlements in the occupied territories before 1987.",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One consequence of expanding Jewish settlements in Gaza and the West Bank before 1987 was deepening Palestinian anger over land confiscations, which helped spark the First Intifada in December 1987. Watching government-subsidised settler towns receive superior housing, roads, and water while Arab families faced daily army checkpoints convinced young Palestinians that occupation would never end peacefully.",

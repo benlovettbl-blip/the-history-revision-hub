@@ -31,6 +31,11 @@ const { execSync } = require('child_process');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { renderVersoLessonQr, generateQrSvg } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
@@ -248,7 +253,7 @@ const ERA_WORKBOOKS = [
       { factor: 'Communication', prompt: 'How did Chadwick’s Report, The Lancet (1867), and Punch cartoons accelerate Victorian reform?' },
       { factor: 'Government', prompt: 'Why did Parliament move from 1848 voluntary laissez-faire to the compulsory 1875 Public Health Act?' },
     ],
-    q4Question: 'Has Science and Technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to Science and Technology and other factors.',
+    q4Question: 'Has science and technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to science and technology and other factors.',
     q4NamedFactor: 'Science & Technology',
     q4Other1: 'Role of the Individual',
     q4Other2: 'Government / War',
@@ -416,6 +421,7 @@ const WORKBOOK_CSS = `
       object-fit: contain;
       display: block;
     }
+    ${getGcseBackCoverCss()}
   </style>
 `;
 
@@ -1112,176 +1118,33 @@ function renderPage15CloseCheck(era) {
 // PAGE 16 (VERSO): DEC 2026 EDITORIAL BACK COVER (CLONED FROM WESTERN FRONT P28)
 // ============================================================================
 function renderPage16BackCover(era) {
-  const unitHubQr = generateQrSvg(`${HUB_BASE}/?view=lessons&unit=aqa_health_people`);
+  const mappedLessons = era.lessonIndices.map((li, i) => {
+    const l = UNIT_DATA.lessons[li];
+    const spreadStart = 4 + i * 2;
+    return {
+      code: l.prefix,
+      subTitle: l.title,
+      startPage: spreadStart,
+      endPage: spreadStart + 1,
+      id: l.id,
+      enquiryQuestion: l.inquiry_question || l.enquiry_question || '',
+    };
+  });
 
-  const lessonCardsHtml = era.lessonIndices
-    .map((li, i) => {
-      const l = UNIT_DATA.lessons[li];
-      const cleanTitle = l.title.replace(/^KT\s*\d+\.\d+:\s*/i, '');
-      const spreadStart = 4 + i * 2;
-      const qrSvg = generateQrSvg(`${HUB_BASE}/?unit=aqa_health_people&lesson=${l.id}&quiz=true&count=10`);
-      const qLabel = era.rectoPick[i] === 'q1' ? 'Q1 Utility' : era.rectoPick[i] === 'q2' ? 'Q2 Signif.' : 'Q3 Compare';
-
-      return `
-      <div style="display: flex; align-items: center; gap: 9px; border: 1.2px solid #cbd5e1; border-left: 3.5px solid #0f284e; border-radius: 3.5px; padding: 5px 8px; background: #ffffff;">
-        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px;">
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px;">
-            <div style="display: flex; align-items: center; gap: 5px; min-width: 0;">
-              <span style="background: #0f284e; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1px 6px; border-radius: 2px; flex-shrink: 0;">${esc(l.prefix)}</span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${esc(cleanTitle)}</span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 700; color: #475569; background: #f1f5f9; padding: 1px 5px; border-radius: 2px; flex-shrink: 0;">pp. ${spreadStart}&ndash;${spreadStart + 1}</span>
-            </div>
-            <div style="display: flex; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 700; color: #334155; flex-shrink: 0;">
-              <span>Set: <span style="display: inline-block; width: 12mm; border-bottom: 0.9px solid #64748b; height: 8px;"></span></span>
-              <span>Due: <span style="display: inline-block; width: 12mm; border-bottom: 0.9px solid #64748b; height: 8px;"></span></span>
-            </div>
-          </div>
-          <div style="display: flex; align-items: center; justify-content: space-between; background: #f8fafc; border-top: 0.9px solid #cbd5e1; border-bottom: 0.9px solid #cbd5e1; padding: 3.5px 8px; font-family: 'Inter', sans-serif;">
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">Do Now</span><span style="font-weight: 800; color: #0f172a; min-width: 9mm; text-align: right;">/ 10</span></div>
-            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">${qLabel}</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 8</span></div>
-            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.5pt;">Vocab</span><span style="font-weight: 800; color: #0f172a; min-width: 9mm; text-align: right;">/ 10</span></div>
-            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 4px; font-size: 7.1pt;"><span style="font-weight: 800; text-transform: uppercase; color: #b91c1c; font-size: 6.5pt;">10-Q Quiz</span><span style="font-weight: 800; color: #0f172a; min-width: 9mm; text-align: right;">/ 10</span></div>
-          </div>
-        </div>
-        <div style="width: 15.5mm; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border-left: 1px dashed #cbd5e1; padding-left: 6px;">
-          <div style="width: 12.5mm; height: 12.5mm; padding: 1px; border: 1px solid #0f284e; background: #ffffff;">${qrSvg}</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 5.2pt; font-weight: 900; letter-spacing: 0.3px; color: #0f284e; margin-top: 1.5px; text-align: center;">10-Q QUIZ</div>
-        </div>
-      </div>`;
-    })
-    .join('\n');
-
-  const anchorDatesHtml = era.anchorDates
-    .map(
-      (d) => `
-      <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.22;">
-        <span style="background: #f1f5f9; border: 0.9px solid #0f284e; color: #0f284e; font-weight: 900; font-size: 6.7pt; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${esc(d.date)}</span>
-        <span style="color: #1e293b; font-weight: 600;">${esc(d.event)}</span>
-      </div>`,
-    )
-    .join('\n');
-
-  const openLines = (n) =>
-    Array.from({ length: n })
-      .map(() => `<div style="height: 8.0mm; border-bottom: 0.85px solid #475569;"></div>`)
-      .join('');
-
-  return `
-  <div class="page page-container verso-page" id="page-16" data-department-name="The History Department">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; font-family: 'Inter', sans-serif; color: #0f172a;">
-      <div>
-        <!-- Editorial Header Masthead -->
-        <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid #0f284e; padding-bottom: 4px; margin-bottom: 6px;">
-          <div>
-            <div style="font-size: 7.5pt; font-weight: 800; letter-spacing: 0.9px; text-transform: uppercase; color: #b91c1c; margin-bottom: 1.5px;">
-              Part ${era.partNum} (${esc(era.period)}) &bull; Progress, Homework &amp; Home Revision
-            </div>
-            <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 15.5pt; font-weight: 900; color: #0f284e; margin: 0; line-height: 1.06;">
-              ${esc(era.title)}
-            </h1>
-          </div>
-          <div style="text-align: right;">
-            <div style="font-size: 9.8pt; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; color: #0f284e;">
-              <span class="school-brand-target">The History Department</span>
-            </div>
-            <div style="font-size: 7.5pt; font-weight: 600; color: #475569;">
-              The History Revision Hub &bull; AQA GCSE (8145/2A/A)
-            </div>
-          </div>
-        </div>
-
-        <!-- Pupil Identity Strip (Clean Open Layout — Zero Outer Box) -->
-        <div style="display: grid; grid-template-columns: 2.2fr 1fr 0.9fr 0.9fr; gap: 12px; padding: 4px 0 6px 0; margin-bottom: 6px;">
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Name:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Class:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Target:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>CWA:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
-        </div>
-
-        <!-- Section 1: 4 Lesson Progress Cards -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px;">
-          <h2 style="font-size: 8.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.55px; color: #0f284e; margin: 0;">
-            Lesson Progress &amp; Home Quiz Tracker
-          </h2>
-          <span style="font-size: 7.5pt; font-weight: 600; color: #475569;">
-            Scan any QR on a phone for a 2-minute 10-question quiz &amp; Quick Story
-          </span>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px;">
-          ${lessonCardsHtml}
-        </div>
-      </div>
-
-      <!-- Section 2: Whole-Topic Teacher Feedback & Green-Pen Action (DIRT) -->
-      <div style="border: 1.3px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 8px; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #0f284e; color: #ffffff; padding: 4.5px 10px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
-          <span style="font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase;">
-            Whole-Topic Teacher Feedback &amp; Green-Pen Action (DIRT)
-          </span>
-          <div style="display: flex; gap: 14px; font-size: 7.5pt; font-weight: 800;">
-            <span>Q4 Essay: <span style="display: inline-block; width: 10mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span> / 20</span>
-            <span>Q3 Check: <span style="display: inline-block; width: 8mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span> / 8</span>
-            <span>Grade: <span style="display: inline-block; width: 10mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span></span>
-          </div>
-        </div>
-        <div style="padding: 6px 10px; display: flex; flex-direction: column; justify-content: flex-start; gap: 6px; flex: 1; min-height: 0;">
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
-            <div>
-              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">What Went Well (WWW)</div>
-              ${openLines(3)}
-            </div>
-            <div>
-              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">Priority Next Step (EBI)</div>
-              ${openLines(3)}
-            </div>
-          </div>
-          <div>
-            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">Pupil Green-Pen Response (How I will sharpen my next AQA Paper 2A answer)</div>
-            ${openLines(4)}
-          </div>
-          <div style="display: grid; grid-template-columns: 1.2fr 1.2fr 0.7fr; gap: 12px; margin-top: auto; padding-top: 4px; border-top: 1px dashed #cbd5e1; font-size: 7.5pt; font-weight: 800; color: #334155; text-transform: uppercase;">
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Teacher:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Parent / Carer Sign:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Date:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <!-- Section 3: Six Anchor Dates to Know Cold -->
-        <div style="border-top: 1.8px solid #0f284e; padding: 5px 0 4px 0; margin-bottom: 6px;">
-          <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e; margin-bottom: 4.5px; display: flex; justify-content: space-between; align-items: baseline;">
-            <span>Part ${era.partNum} (${esc(era.period)}) &bull; Six Anchor Dates to Know Cold</span>
-            <span style="font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b; font-size: 7.5pt;">Cover the events and test yourself from the dates</span>
-          </div>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
-            ${anchorDatesHtml}
-          </div>
-        </div>
-
-        <!-- Section 4: Calm Parent & Home Revision Banner + AQA Non-Endorsement Notice -->
-        <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #f8fafc; border: 1.2px solid #0f284e; border-left: 4px solid #b91c1c; border-radius: 3.5px; padding: 5.5px 10px; margin-bottom: 4px;">
-          <div style="flex: 1;">
-            <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1.5px;">How Parents &amp; Carers Can Help in 5 Minutes a Week</div>
-            <p style="font-size: 7.5pt; line-height: 1.26; color: #334155; margin: 0;">Point any phone camera at a lesson QR above to open a <strong>10-question retrieval quiz</strong>, <strong>Quick Story sheet</strong>, and <strong>key-term flashcards</strong> &mdash; no login needed. Independent resource aligned to AQA 8145/2A/A &bull; <strong>Not endorsed by AQA</strong>.</p>
-          </div>
-          <div style="display: flex; align-items: center; gap: 7px; flex-shrink: 0; padding-left: 10px; border-left: 1px solid #cbd5e1;">
-            <div style="text-align: right; font-size: 7.5pt; line-height: 1.2; color: #0f284e;">
-              <strong style="display: block; font-size: 7.5pt; text-transform: uppercase;">Full Course Hub</strong>
-              Stories &bull; Sources &bull; Quizzes<br/>
-              historyrevisionhub.co.uk
-            </div>
-            <div style="width: 14.5mm; height: 14.5mm; border: 1px solid #0f284e; padding: 1.5px; background: #ffffff;">${unitHubQr}</div>
-          </div>
-        </div>
-
-        ${renderFooterStrip(16, `${era.quipFooter} • Not endorsed by AQA`, true)}
-      </div>
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: 'aqa_health_people',
+    examCode: 'AQA 8145/2A/A',
+    keyTopicNum: era.partNum,
+    kicker: `Part ${era.partNum} (${era.period}) &bull; Progress, Feedback &amp; Revision Record`,
+    datesTitle: `Part ${era.partNum} (${era.period}) &bull; Six Anchor Dates to Know Cold`,
+    hubLabel: `Full Part ${era.partNum} Hub`,
+    title: era.title,
+    lessons: mappedLessons,
+    anchorDates: era.anchorDates,
+    examGuideKey: 'aqa_p2a',
+    totalPages: TOTAL_PAGES,
+    footerHtml: renderFooterStrip(16, `${era.quipFooter} • Not endorsed by AQA`, true),
+  });
 }
 
 function buildEraWorkbookHtml(era) {
@@ -1300,7 +1163,7 @@ function buildEraWorkbookHtml(era) {
   <title>Britain: Health &amp; the People — Part ${era.partNum}: ${esc(era.title)} | Pupil Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
   ${WORKBOOK_CSS}
 </head>
 <body>
@@ -1345,6 +1208,7 @@ function buildEraWorkbookHtml(era) {
     }
     window.addEventListener('DOMContentLoaded', autoFillWritingLines);
     if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;
@@ -1390,6 +1254,7 @@ async function main() {
       await page.evaluateHandle('document.fonts.ready');
       await page.evaluate(() => {
         if (typeof autoFillWritingLines === 'function') autoFillWritingLines();
+        if (typeof window.fillGcseBackCoverLines === 'function') window.fillGcseBackCoverLines();
       });
       await new Promise((r) => setTimeout(r, 400));
 

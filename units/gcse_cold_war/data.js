@@ -10820,7 +10820,7 @@ export default {
             "tariff": "8 marks",
             "type": "8-mark-narrative",
             "marks": 8,
-            "question": "2. Write a narrative account analysing the key events of the Prague Spring in the months January–July 1968. [8 marks]",
+            "question": "2. Write a narrative account analysing the key events of the Prague Spring (1968). [8 marks]",
             "stimulus": [
               "Alexander Dubček becoming leader (January 1968)",
               "the Warsaw Letter (July 1968)"

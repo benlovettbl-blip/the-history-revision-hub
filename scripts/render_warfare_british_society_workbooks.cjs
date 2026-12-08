@@ -29,6 +29,12 @@ const {
   generateQrSvg,
   getCoverAutoFitScript,
 } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso } = require('./components/render_gcse_open_verso.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
@@ -73,6 +79,7 @@ const WB_EXTRA_STYLE = `
         break-after: avoid !important;
       }
     }
+    ${getGcseBackCoverCss()}
   </style>
 `;
 
@@ -1142,7 +1149,7 @@ function renderKt5TimelineSpread(booklet) {
 
       <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed #000000; padding-top: 2px; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #000000; flex-shrink: 0; margin-bottom: 1px;">
         <span>&#9666; Branch targets, raids &amp; daily grit to the left</span>
-        <span>${isFirst ? 'Continues on Page 3 (Daily Life &amp; Sources) &rarr;' : 'Use Consolidate Station to grow branches &#9656;'}</span>
+        <span>${isFirst ? 'Continues on Page 3 (Daily Life &amp; Sources) &rarr;' : 'Add key facts &amp; turning-point branches &#9656;'}</span>
       </div>
 
       ${renderClassicFooter(pageNum, booklet, 28)}
@@ -1157,96 +1164,24 @@ function renderEnquirySpinePage(cfg, pageNum, booklet, totalPages = 16) {
   const pageParityClass = pageNum % 2 === 0 ? 'verso-page' : 'recto-page';
   const lessonUrl = `${HUB_BASE}/?view=lessons&unit=warfare_british_society&lesson=${cfg.lessonId}`;
   const isWorkedPage2 = booklet.keyTopicNum === 1 && pageNum === 2;
-  const isThematic = cfg.spineMode === 'thematic';
-
-  const roadmapRowsHtml = cfg.stages
-    .map((st, sIdx) => {
-      const stageDate = isThematic ? st.theme || st.date || '' : st.date || st.theme || '';
-      return `
-            <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.9pt; line-height: 1.24; border-bottom: ${sIdx < cfg.stages.length - 1 ? '0.65px dotted #71717a' : 'none'}; padding-bottom: ${sIdx < cfg.stages.length - 1 ? '1.8px' : '0'};">
-              <span style="background: #000000; color: #ffffff; padding: 1px 5px; border-radius: 2px; font-size: 6.9pt; font-weight: 900; min-width: 14px; text-align: center; flex-shrink: 0;">${st.step}</span>
-              ${stageDate ? `<span style="font-size: 7.0pt; font-weight: 800; color: #000000; white-space: nowrap; flex-shrink: 0;">[${esc(stageDate)}]</span>` : ''}
-              <span style="font-weight: 700; color: #000000; flex: 1;">${esc(st.question)}</span>
-            </div>`;
-    })
-    .join('\n');
-
-  const cueCellStyle = `width: 16mm; flex-shrink: 0; border-right: 1.5px solid #000000; background: #ffffff; padding: 2px 3.5px 2px 0; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end; text-align: right; box-sizing: border-box;`;
-  const rightCellStyle = `flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 2px 0 0 0;`;
-
-  const renderStandardStageBand = (st, sIdx) => {
-    const isWorked = isWorkedPage2 && sIdx === 0;
-    const workedCue = isWorked ? 'knights' : '';
-    const workedNote = isWorked ? 'Feudal elite led; longbow &rarr; knights dismounted' : '';
-    const stageDate = isThematic ? st.theme || st.date || '' : st.date || st.theme || '';
-    const extraMargin = st.step === 5 ? 'margin-bottom: 0;' : 'margin-bottom: 1.5px;';
-
-    return `
-      <div style="flex: 1; min-height: 0; display: flex; ${sIdx < 4 ? 'border-bottom: 1.3px solid #000000;' : ''} ${extraMargin}">
-        <div style="${cueCellStyle}">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; text-transform: uppercase; color: #000000; line-height: 1.15;">Stage ${st.step}</div>
-          ${stageDate ? `<div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #000000; line-height: 1.1;">${esc(stageDate)}</div>` : ''}
-        </div>
-        <div style="${rightCellStyle}">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #000000; line-height: 1.15; padding: 0 0 1px 6px; border-bottom: 0.7px dashed #71717a; flex-shrink: 0;">
-            ${esc(st.question)}
-          </div>
-          <div data-auto-lines data-line-height="8.5" ${isWorked ? `data-worked-cue="${esc(workedCue)}" data-worked-note="${esc(workedNote)}"` : ''} style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start;"></div>
-        </div>
-      </div>`;
-  };
-
-  return `
-  <div class="page page-container ${pageParityClass} interior-monochrome" id="page-${pageNum}">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3.5px; margin-bottom: 3px; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 6px;">
-          <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-              ${cfg.code} &bull; Enquiry Overview
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 800; color: #000000;">
-              📖 Textbook ${cfg.textbookPages}
-            </span>
-          </div>
-          <div style="display: flex; align-items: center; gap: 6px; flex-shrink: 0;">
-            ${renderVersoLessonQr(lessonUrl, '10.5mm')}
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; border: 1.2px solid #000000; padding: 1.5px 6px; border-radius: 2px;">
-              DO NOW: ____ / 10
-            </span>
-          </div>
-        </div>
-
-        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.6pt; font-weight: 900; color: #000000; margin: 1px 0 2px 0; line-height: 1.15;">
-          ${esc(cfg.subTitle)}
-        </h1>
-        <div style="font-family: 'Lora', Georgia, serif; font-size: 8.6pt; color: #000000; line-height: 1.24; margin-bottom: 3px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; text-transform: uppercase;">Enquiry Question:</strong>
-          <em>${esc(cfg.inquiryQuestion)}</em>
-        </div>
-
-        <div style="display: flex; flex-direction: column; gap: 2px; border-top: 1px dashed #000000; padding-top: 3px;">
-          ${roadmapRowsHtml}
-        </div>
-      </div>
-
-      <div style="display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1.5px solid #000000; padding-bottom: 2px; margin-bottom: 1px; flex-shrink: 0;">
-        <div style="display: flex; align-items: baseline; gap: 6px; flex: 1;">
-          <span style="width: 16mm; text-align: right; padding-right: 4px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 900; text-transform: uppercase; color: #000000; flex-shrink: 0;">Cue / Key</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; text-transform: uppercase; color: #000000;">Guided Notes &amp; Enquiry Evidence (Stages 1–5)</span>
-        </div>
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 800; color: #000000;">
-          ${isWorkedPage2 ? 'Stage 1 worked model shown below' : 'Write precise facts, dates &amp; verdicts'}
-        </span>
-      </div>
-
-      <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 1px;">
-        ${cfg.stages.map((st, sIdx) => renderStandardStageBand(st, sIdx)).join('\n')}
-      </div>
-
-      ${renderClassicFooter(pageNum, booklet, totalPages)}
-    </div>
-  </div>`;
+  return renderGcseOpenVerso({
+    unitId: 'warfare_british_society',
+    lessonId: cfg.lessonId,
+    pageNum,
+    totalPages,
+    code: cfg.code,
+    inquiryQuestion: cfg.inquiryQuestion,
+    subTitle: cfg.subTitle,
+    textbookPages: cfg.textbookPages,
+    hubUrl: lessonUrl,
+    stages: cfg.stages,
+    spineMode: cfg.spineMode,
+    vocabBank: cfg.vocabBank,
+    workedCue: isWorkedPage2 ? 'knights' : '',
+    workedNote: isWorkedPage2 ? 'Feudal elite led; longbow &rarr; knights dismounted' : '',
+    pageClass: `page page-container ${pageParityClass} interior-monochrome`,
+    footerHtml: renderClassicFooter(pageNum, booklet, totalPages),
+  });
 }
 
 function renderThematicRectoPage(cfg, rightPageNum, booklet, totalPages = 16) {
@@ -1559,7 +1494,7 @@ function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, to
           ${esc(cf.titleLeft)}
         </h2>
         <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.7pt; color: #000000; line-height: 1.2;">
-          <strong>REVISION MIND-MAP CANVAS (pp. 8–9):</strong> At the end of each lesson, use the app&rsquo;s <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Causes, Actors &amp; Weapons left &bull; Direct Consequences right).
+          <strong>REVISION MIND-MAP CANVAS (pp. 8–9):</strong> At the end of each lesson, add 3&ndash;4 key terms from your notes and branch out your mind-map across the open page (Causes, Actors &amp; Weapons left &bull; Direct Consequences right).
         </div>
       </div>
       <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
@@ -1778,368 +1713,40 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
 // ============================================================================
 function renderKt5LondonBackCover(booklet) {
   const totalPages = booklet.totalPages;
-  const lessons = booklet.lessons;
-
-  const assessmentRows = [
-    {
-      enquiry: 'KT 5.1',
-      q1: '<strong>Q2(a):</strong> Source Utility (1939 Evacuation &amp; Poplar Shelters) [8m]',
-      p1: 'p. 5–6',
-      max1: 8,
-      q2: '<strong>Q1 &amp; Q2(b):</strong> Two Features (Pied Piper / ARP) + 2&times; Follow-Up [14m]',
-      p2: 'p. 6–7',
-      max2: 14,
-    },
-    {
-      enquiry: 'KT 5.2',
-      q1: '<strong>Q2(a):</strong> Source Utility (V2 Damage Photo &amp; Gaida Memoir) [8m]',
-      p1: 'p. 9–10',
-      max1: 8,
-      q2: '<strong>Q1 &amp; Q2(b):</strong> Two Features (Black Saturday / Deptford) + Follow-Up [14m]',
-      p2: 'p. 10–11',
-      max2: 14,
-    },
-    {
-      enquiry: 'KT 5.3a',
-      q1: '<strong>Q2(a):</strong> Source Utility (East End Shelters &amp; Bethnal Green) [8m]',
-      p1: 'p. 13–14',
-      max1: 8,
-      q2: '<strong>Q1 &amp; Q2(b):</strong> Two Features (Tubes / Mickey’s) + 2&times; Follow-Up [14m]',
-      p2: 'p. 14–15',
-      max2: 14,
-    },
-    {
-      enquiry: 'KT 5.3b',
-      q1: '<strong>Q2(a):</strong> Source Utility (Holland House &amp; Morale Intelligence) [8m]',
-      p1: 'p. 17–18',
-      max1: 8,
-      q2: '<strong>Q1 &amp; Q2(b):</strong> Two Features (Blackout / Leisure) + Follow-Up [14m]',
-      p2: 'p. 18–19',
-      max2: 14,
-    },
-    {
-      enquiry: 'KT 5.4',
-      q1: '<strong>Q2(a):</strong> Source Utility (Dig for Victory &amp; Hyde Park Plots) [8m]',
-      p1: 'p. 21–22',
-      max1: 8,
-      q2: '<strong>Q1 &amp; Q2(b):</strong> Two Features (Palace / War Rooms) + Follow-Up [14m]',
-      p2: 'p. 22–23',
-      max2: 14,
-    },
-    {
-      enquiry: 'KT 5.5',
-      q1: '<strong>Q2(a):</strong> Source Utility (Mass Observation Reels &amp; Censor Notes) [8m]',
-      p1: 'p. 25–26',
-      max1: 8,
-      q2: '<strong>Q1 &amp; Q2(b):</strong> Two Features (MOI / Censorship) + 2&times; Follow-Up [14m]',
-      p2: 'p. 26–27',
-      max2: 14,
-    },
-  ];
-
-  const tableBodyHtml = assessmentRows
-    .map(
-      (item) => `
-      <tr style="border-bottom: 1px dashed #cbd5e1;">
-        <td rowspan="2" style="padding: 6px 4px; text-align: center; font-weight: 900; font-size: 8.6pt; border-right: 1.2px solid #cbd5e1; background: #f0f4f9; color: #0f284e; vertical-align: middle;">
-          ${item.enquiry}
-        </td>
-        <td style="padding: 6.5px 8px; font-weight: 600; line-height: 1.3; border-right: 1.2px solid #cbd5e1; font-size: 7.7pt; color: #0f284e;">
-          ${item.q1}
-        </td>
-        <td style="padding: 6.5px 4px; text-align: center; font-weight: 800; font-size: 7.8pt; border-right: 1.2px solid #cbd5e1; white-space: nowrap; color: #0f284e;">
-          ${item.p1}
-        </td>
-        <td style="padding: 6.5px 4px; text-align: center; font-size: 8.6pt; font-weight: 900; border-right: 1.2px solid #cbd5e1; white-space: nowrap; color: #0f284e;">
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / ${item.max1}
-        </td>
-        <td rowspan="2" style="padding: 5px 8px; vertical-align: top; font-size: 7.5pt; background: #ffffff;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #475569; font-weight: 700; text-transform: uppercase; margin-bottom: 2px;">
-            Feedback &bull; Next Steps:
-          </div>
-          <div style="display: flex; flex-direction: column; justify-content: space-around; height: 15.5mm;">
-            <div style="border-bottom: 1px dotted #94a3b8; height: 4.5mm;"></div>
-            <div style="border-bottom: 1px dotted #94a3b8; height: 4.5mm;"></div>
-            <div style="border-bottom: 1px dotted #94a3b8; height: 4.5mm;"></div>
-          </div>
-        </td>
-      </tr>
-      <tr style="border-bottom: 1.5px solid #0f284e;">
-        <td style="padding: 6.5px 8px; font-weight: 600; line-height: 1.3; border-right: 1.2px solid #cbd5e1; font-size: 7.7pt; color: #0f284e;">
-          ${item.q2}
-        </td>
-        <td style="padding: 6.5px 4px; text-align: center; font-weight: 800; font-size: 7.8pt; border-right: 1.2px solid #cbd5e1; white-space: nowrap; color: #0f284e;">
-          ${item.p2}
-        </td>
-        <td style="padding: 6.5px 4px; text-align: center; font-size: 8.6pt; font-weight: 900; border-right: 1.2px solid #cbd5e1; white-space: nowrap; color: #0f284e;">
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / ${item.max2}
-        </td>
-      </tr>`,
-    )
-    .join('\n');
-
-  const shortLabels = [
-    'Target & ARP',
-    'Blitz & V1/V2',
-    'Tubes & Crashes',
-    'Daily Life',
-    'Royals & Bunker',
-    'Spin & Sources',
-  ];
-
-  const dualQrsHtml = lessons
-    .map((cfg, idx) => {
-      const lessonUrl = `${HUB_BASE}/?unit=warfare_british_society&lesson=${cfg.lessonId}&view=lessons`;
-      const quizUrl = `${HUB_BASE}/?unit=warfare_british_society&lesson=${cfg.lessonId}&quiz=true`;
-      const lessonQrSvg = generateQrSvg(lessonUrl);
-      const quizQrSvg = generateQrSvg(quizUrl);
-      return `
-        <div style="border: 1.2px solid #0f284e; border-radius: 3px; padding: 3px 2px; background: #ffffff; display: flex; flex-direction: column; align-items: center; justify-content: space-between;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; margin-bottom: 1px; color: #0f284e;">
-            ${cfg.code}
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #475569; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">
-            ${shortLabels[idx]}
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: center; margin-bottom: 3px; width: 100%;">
-            <div style="width: 15mm; height: 15mm; margin: 0 auto 1px auto;">${lessonQrSvg}</div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; text-transform: uppercase; background: #0f284e; color: #ffffff; padding: 1px 3px; border-radius: 2px; white-space: nowrap;">
-              Lesson Hub
-            </span>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
-            <div style="width: 15mm; height: 15mm; margin: 0 auto 1px auto;">${quizQrSvg}</div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; text-transform: uppercase; background: #0f284e; color: #ffffff; padding: 1px 3px; border-radius: 2px; white-space: nowrap;">
-              Practice Quiz
-            </span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #0f284e; margin-top: 2px; white-space: nowrap; border: 1px solid #0f284e; border-radius: 2px; padding: 1px 3px; background: #f0f4f9;">
-            Score: [&nbsp;&nbsp;&nbsp; <strong>/ 10</strong>]
-          </div>
-        </div>`;
-    })
-    .join('\n');
-
-  return `
-  <div class="page page-container verso-page" id="page-${totalPages}" data-backcover-page data-department-name="The History Department">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
-      <div>
-        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px;">
-          <div data-department-name="The History Department">
-            <span style="font-family: 'Inter', sans-serif; font-size: 9.5pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.7px;">
-              <span class="school-brand-target">The History Department</span>
-            </span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f284e;">
-            KEY TOPIC 5 ASSESSMENT RECORD &bull; 6 ENQUIRIES &bull; 1939–1945
-          </div>
-        </div>
-
-        <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 6px 12px; background: #ffffff; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; align-items: center; margin-bottom: 4px;">
-          <div style="display: flex; align-items: baseline;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Pupil Name:</strong>
-            <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 13px;"></div>
-          </div>
-          <div style="display: flex; align-items: baseline;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Target:</strong>
-            <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 13px;"></div>
-          </div>
-          <div style="display: flex; align-items: baseline;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Current Grade:</strong>
-            <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 13px;"></div>
-          </div>
-        </div>
-
-        <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 4px;">
-          <table style="width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
-            <thead>
-              <tr style="background: #0f284e; color: #ffffff; text-transform: uppercase; letter-spacing: 0.4px;">
-                <th style="padding: 5px 4px; text-align: center; width: 8.5%; font-size: 7.5pt; font-weight: 800;">Enquiry</th>
-                <th style="padding: 5px 8px; text-align: left; width: 41.5%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Assessment Component Focus</th>
-                <th style="padding: 5px 4px; text-align: center; width: 8.5%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Page</th>
-                <th style="padding: 5px 4px; text-align: center; width: 10.5%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Score</th>
-                <th style="padding: 5px 8px; text-align: left; width: 31%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Teacher Comment &amp; Next Steps</th>
-              </tr>
-            </thead>
-            <tbody>${tableBodyHtml}</tbody>
-          </table>
-        </div>
-      </div>
-
-      <div>
-        <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 4px 6px; background: #f0f4f9; margin-bottom: 4px;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.4px; color: #0f284e;">
-              &bull; Digital Learning &amp; Retrieval Hub &bull; Interactive Lessons &amp; Quizzes
-            </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #475569;">
-              The History Revision Hub &bull; 1HI0/12 Section A
-            </span>
-          </div>
-          <div style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px;">
-            ${dualQrsHtml}
-          </div>
-        </div>
-        ${renderClassicFooter(totalPages, booklet, totalPages)}
-      </div>
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: 'warfare_british_society',
+    examCode: 'Edexcel GCSE (1HI0/12)',
+    keyTopicNum: booklet.keyTopicNum,
+    title: booklet.title,
+    examGuideKey: 'edexcel_p1_secA',
+    lessons: (booklet.lessons || []).map((l, idx) => ({
+      ...l,
+      id: l.lessonId || l.id || `lesson_${idx + 17}`,
+      enquiryQuestion: l.inquiryQuestion || l.enquiryQuestion || '',
+    })),
+    anchorDates: booklet.anchorDates,
+    totalPages,
+    footerHtml: renderClassicFooter(totalPages, booklet, totalPages),
+  });
 }
 
 function renderThematicBackCover(booklet) {
   const totalPages = booklet.totalPages;
-  const unitHubUrl = `${HUB_BASE}/?view=lessons&unit=warfare_british_society&lesson=${booklet.lessons[0].lessonId}`;
-  const unitHubQrSvg = generateQrSvg(unitHubUrl);
-
-  const assessmentRowsHtml = booklet.lessons
-    .map((l) => {
-      const qrUrl = `${HUB_BASE}/?view=quiz&unit=warfare_british_society&lesson=${l.lessonId}`;
-      const qrSvg = generateQrSvg(qrUrl);
-      const qExtLbl = l.extended.extLabel;
-      const qExtMax = l.extended.marks;
-      return `
-      <tr style="border-bottom: 1.2px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 5px 4px; text-align: center; font-weight: 900; font-size: 8.2pt; color: #0f284e; border-right: 1px solid #cbd5e1; background: #f8fafc;">${esc(l.code)}</td>
-        <td style="padding: 5px 7px; font-size: 7.6pt; color: #0f172a; border-right: 1px solid #cbd5e1; line-height: 1.25;">
-          <div style="font-weight: 800; color: #0f284e;">${esc(l.subTitle)}</div>
-          <div style="font-size: 7.5pt; color: #334155;">Do Now (/10) &bull; Q3 Comp (/4) &bull; ${esc(qExtLbl)} (/${qExtMax})</div>
-        </td>
-        <td style="padding: 5px 4px; text-align: center; font-weight: 800; font-size: 7.7pt; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap;">${esc(l.pages)}</td>
-        <td style="padding: 5px 4px; text-align: center; font-weight: 900; font-size: 8.0pt; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / ${4 + qExtMax}</td>
-        <td style="padding: 4px 7px; vertical-align: top; border-right: 1px solid #cbd5e1;">
-          <div style="height: 4.8mm; border-bottom: 1px dotted #94a3b8;"></div>
-          <div style="height: 4.8mm; border-bottom: 1px dotted #94a3b8;"></div>
-        </td>
-        <td style="padding: 3px; text-align: center; vertical-align: middle; width: 14mm;">
-          <div style="width: 11.5mm; height: 11.5mm; border: 1px solid #0f284e; padding: 1px; margin: 0 auto; background: #ffffff;">${qrSvg}</div>
-        </td>
-      </tr>`;
-    })
-    .join('\n');
-
-  const anchorDatesHtml = booklet.anchorDates
-    .map(
-      (d) => `
-      <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.9pt; line-height: 1.24;">
-        <span style="background: #f1f5f9; border: 0.9px solid #0f284e; color: #0f284e; font-weight: 900; font-size: 7.5pt; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${d.date}</span>
-        <span style="color: #1e293b; font-weight: 600;">${d.event}</span>
-      </div>`,
-    )
-    .join('\n');
-
-  const linesBlock = (n) =>
-    Array.from({ length: n })
-      .map(() => `<div data-dirt-line style="height: 7.2mm; border-bottom: 0.85px solid #475569;"></div>`)
-      .join('');
-
-  return `
-  <div class="page page-container verso-page" id="page-${totalPages}" data-backcover-page data-department-name="The History Department">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; font-family: 'Inter', sans-serif; color: #0f172a;">
-      <div>
-        <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid #0f284e; padding-bottom: 4px; margin-bottom: 5px;">
-          <div>
-            <div style="font-size: 7.8pt; font-weight: 800; letter-spacing: 0.9px; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">
-              Key Topic ${booklet.keyTopicNum} &bull; Expanded Assessment Record &amp; Revision Tracker
-            </div>
-            <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 14.6pt; font-weight: 900; color: #0f284e; margin: 0; line-height: 1.06;">
-              ${esc(booklet.title)}
-            </h1>
-          </div>
-          <div style="text-align: right; flex-shrink: 0;">
-            <div style="font-size: 9.6pt; font-weight: 900; letter-spacing: 0.6px; text-transform: uppercase; color: #0f284e;">
-              <span class="school-brand-target">The History Department</span>
-            </div>
-            <div style="font-size: 7.6pt; font-weight: 600; color: #475569;">
-              The History Revision Hub &bull; Edexcel GCSE (1HI0/12)
-            </div>
-          </div>
-        </div>
-
-        <div style="border: 1.4px solid #0f284e; border-radius: 3.5px; padding: 5px 10px; background: #ffffff; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; align-items: center; margin-bottom: 5px;">
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.1pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Pupil Name:</span><span style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></span></div>
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.1pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Target:</span><span style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></span></div>
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.1pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Current Grade:</span><span style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></span></div>
-        </div>
-
-        <div style="border: 1.4px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 5px;">
-          <table style="width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
-            <thead>
-              <tr style="background: #0f284e; color: #ffffff; text-transform: uppercase;">
-                <th style="padding: 4.5px 4px; text-align: center; width: 9%; font-size: 7.5pt; font-weight: 800;">Enquiry</th>
-                <th style="padding: 4.5px 7px; text-align: left; width: 39%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Assessment Component Focus</th>
-                <th style="padding: 4.5px 4px; text-align: center; width: 10%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Page</th>
-                <th style="padding: 4.5px 4px; text-align: center; width: 10%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Score</th>
-                <th style="padding: 4.5px 7px; text-align: left; width: 22%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Teacher Comment &amp; Next Steps</th>
-                <th style="padding: 4.5px 4px; text-align: center; width: 10%; font-size: 7.5pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Quiz QR</th>
-              </tr>
-            </thead>
-            <tbody>${assessmentRowsHtml}</tbody>
-          </table>
-        </div>
-      </div>
-
-      <div style="border: 1.3px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 5px; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #0f284e; color: #ffffff; padding: 4px 10px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
-          <span style="font-size: 8.2pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase;">
-            End-of-Topic Mini-Mock &amp; Green-Pen Feedback (DIRT)
-          </span>
-          <div style="display: flex; gap: 14px; font-size: 7.8pt; font-weight: 800;">
-            <span>Mini-Mock (pp. 14–15): <span style="display: inline-block; width: 10mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span> / 16</span>
-            <span>Topic Grade: <span style="display: inline-block; width: 12mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span></span>
-          </div>
-        </div>
-        <div style="padding: 5px 10px; display: flex; flex-direction: column; justify-content: space-between; gap: 4px; flex: 1; min-height: 0;">
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
-            <div>
-              <div style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">What Went Well (WWW)</div>
-              ${linesBlock(3)}
-            </div>
-            <div>
-              <div style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">Priority Next Step (EBI)</div>
-              ${linesBlock(3)}
-            </div>
-          </div>
-          <div>
-            <div style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">Pupil Green-Pen Response (Improvement Action)</div>
-            ${linesBlock(3)}
-          </div>
-          <div style="display: grid; grid-template-columns: 1.2fr 1.2fr 0.7fr; gap: 12px; margin-top: auto; padding-top: 3px; border-top: 1px dashed #cbd5e1; font-size: 7.7pt; font-weight: 800; color: #334155; text-transform: uppercase;">
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Teacher:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Parent / Carer Sign:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Date:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <div style="border: 1.2px solid #cbd5e1; border-top: 2px solid #0f284e; border-radius: 3.5px; padding: 4.5px 9px; background: #ffffff; margin-bottom: 4.5px;">
-          <div style="font-size: 8.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; color: #0f284e; margin-bottom: 3px; display: flex; justify-content: space-between; align-items: baseline;">
-            <span>Key Topic ${booklet.keyTopicNum} &bull; Six Anchor Dates to Know Cold</span>
-            <span style="font-weight: 600; text-transform: none; color: #64748b; font-size: 7.6pt;">Cover events and test yourself from dates</span>
-          </div>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3px 12px;">
-            ${anchorDatesHtml}
-          </div>
-        </div>
-
-        <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #f8fafc; border: 1.2px solid #0f284e; border-left: 4px solid #b91c1c; border-radius: 3.5px; padding: 4.5px 10px; margin-bottom: 4px;">
-          <div style="flex: 1;">
-            <div style="font-size: 8.1pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1.5px;">5-Minute Home Revision Check</div>
-            <p style="font-size: 7.8pt; line-height: 1.28; color: #334155; margin: 0;">Scan any QR code above for a 10-question audio quiz &amp; key-term flashcards. Practise talking through your centrefold timeline (pp. 8–9) before assessments.</p>
-          </div>
-          <div style="display: flex; align-items: center; gap: 7px; flex-shrink: 0; padding-left: 10px; border-left: 1px solid #cbd5e1;">
-            <div style="text-align: right; font-size: 7.5pt; line-height: 1.2; color: #0f284e;">
-              <strong style="display: block; font-size: 7.6pt; text-transform: uppercase;">Full KT${booklet.keyTopicNum} Hub</strong>
-              Audio &bull; Maps &bull; Quiz<br/>
-              historyrevisionhub.co.uk
-            </div>
-            <div style="width: 14mm; height: 14mm; border: 1px solid #0f284e; padding: 1.5px; background: #ffffff;">${unitHubQrSvg}</div>
-          </div>
-        </div>
-        ${renderClassicFooter(totalPages, booklet, totalPages)}
-      </div>
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: 'warfare_british_society',
+    examCode: 'Edexcel GCSE (1HI0/12)',
+    keyTopicNum: booklet.keyTopicNum,
+    title: booklet.title,
+    examGuideKey: 'edexcel_p1_secB',
+    lessons: (booklet.lessons || []).map((l, idx) => ({
+      ...l,
+      id: l.lessonId || l.id || `lesson_${idx + 1}`,
+      enquiryQuestion: l.inquiryQuestion || l.enquiryQuestion || '',
+    })),
+    anchorDates: booklet.anchorDates,
+    totalPages,
+    footerHtml: renderClassicFooter(totalPages, booklet, totalPages),
+  });
 }
 
 function buildBookletConfig(eraKey) {
@@ -2239,6 +1846,7 @@ function buildBookletHtml(booklet, imgMap) {
       });
     }
     ${getCoverAutoFitScript()}
+    ${getGcseBackCoverCustomizerScript()}
     function runWorkbookLayoutPass() {
       autoFitCoverTypography();
       autoFillWritingLines();

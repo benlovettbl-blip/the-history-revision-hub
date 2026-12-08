@@ -222,18 +222,18 @@ function calculateSpecTypography({ colCount, maxItems, maxChars, totalChars }) {
   if (colCount >= 4) {
     // 4 columns (Weimar, Elizabethan, USA)
     if (maxChars > 320 || maxItems >= 4) {
-      fontSize = '6.6pt';
-      lineHeight = '1.20';
-      titleSize = '7.2pt';
-      itemMargin = '2.5px';
-      titleMargin = '3.5px';
+      fontSize = '7.5pt';
+      lineHeight = '1.15';
+      titleSize = '7.55pt';
+      itemMargin = '1.8px';
+      titleMargin = '2.5px';
       bulletSize = '5.0px';
     } else if (maxChars > 220 || maxItems === 3) {
-      fontSize = '7.2pt';
-      lineHeight = '1.26';
+      fontSize = '7.55pt';
+      lineHeight = '1.18';
       titleSize = '7.8pt';
-      itemMargin = '3.5px';
-      titleMargin = '4.0px';
+      itemMargin = '2.2px';
+      titleMargin = '3.0px';
       bulletSize = '5.5px';
     } else {
       fontSize = '7.8pt';
@@ -246,11 +246,11 @@ function calculateSpecTypography({ colCount, maxItems, maxChars, totalChars }) {
   } else {
     // 3 columns (Middle East, Medicine)
     if (maxChars > 420 || maxItems >= 5) {
-      fontSize = '7.0pt';
-      lineHeight = '1.22';
+      fontSize = '7.5pt';
+      lineHeight = '1.16';
       titleSize = '7.6pt';
-      itemMargin = '2.5px';
-      titleMargin = '3.5px';
+      itemMargin = '2.0px';
+      titleMargin = '3.0px';
       bulletSize = '5.2px';
     } else if (maxChars > 270 || maxItems >= 4) {
       fontSize = '7.6pt';

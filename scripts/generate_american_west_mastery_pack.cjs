@@ -72,7 +72,7 @@ const MOCK_PAPERS = [
       },
       {
         letter: 'Option B',
-        stem: 'The importance of Joseph McCoy and Abilene for the development of the cattle industry (1867–72).',
+        stem: 'The importance of McCoy and Abilene for the development of the cattle industry (1867–72).',
         model:
           'First, Joseph McCoy’s establishment of Abilene, Kansas in 1867 solved the fatal quarantine deadlock blocking Texas ranchers from rich northern beef markets. Because Missouri and eastern Kansas farmers armed themselves to block tick-carrying Texas Longhorns that spread deadly "Texas fever", $4 steers were trapped in Texas until McCoy built 3,000-head pine stockyards, scales, and the Drovers Cottage beside the Kansas Pacific Railroad west of quarantine zones.<br><br>Second, McCoy’s marketing turned the Chisholm Trail Long Drive into a national "Beef Bonanza" while creating the classic frontier cow town. Advertising safe trails to Texas drovers and refrigerated rail links to Chicago meatpackers, Abilene shipped over 1.5 million cattle between 1867 and 1872 ($4 steers fetching $40 north), attracting eastern and British investors into Plains ranching while sparking rowdy cowboy lawlessness that forced gun bans under Thomas Smith and Wild Bill Hickok.',
       },
@@ -96,7 +96,7 @@ const MOCK_PAPERS = [
     },
     q1b: {
       tag: 'Key Topic 2: Cattle Trails (Goodnight-Loving Trail 1866)',
-      stem: 'Explain one consequence of the Goodnight-Loving Trail (1866) for the cattle industry.',
+      stem: 'Explain one consequence of Goodnight’s western cattle trail (1866) for the cattle industry.',
       model:
         'One consequence of Charles Goodnight and Oliver Loving blazing a 700-mile western trail up the Pecos River to Fort Sumner in 1866 was the opening of lucrative western government beef markets and northern open-range ranching. Selling 2,000 Longhorns for $12,000 to feed starving Navajo and Apache detainees proved Texas cattle could supply US Army posts and reservations, and Goodnight’s 1868 deal with Colorado rancher John Iliff directly launched year-round northern Plains ranching.',
     },
@@ -134,7 +134,7 @@ const MOCK_PAPERS = [
     subtitle: 'Mormon Migration, Red Cloud’s War & Johnson County (1892)',
     q1a: {
       tag: 'Key Topic 1: Mormon Migration (Winter Quarters 1846–47)',
-      stem: 'Explain one consequence of Brigham Young’s organisation at Winter Quarters (1846–47) for the Mormon migration.',
+      stem: 'Explain one consequence of Mormon organisation during the Mormon migration (1846–47).',
       model:
         'One consequence of Brigham Young halting the Mormon exodus at Winter Quarters along the Missouri River in 1846–47 was disciplined military-style preparation that ensured a safe, low-casualty 1847 trek to the Great Salt Lake. Dividing 16,000 Latter-day Saints into companies of hundreds, fifties, and tens under experienced captains—and sending an April 1847 Pioneer Band ahead to map waterholes, build ferries, and plant crops—enabled thousands of families to cross 1,300 miles safely.',
     },
@@ -146,7 +146,7 @@ const MOCK_PAPERS = [
     },
     q2: {
       tag: 'Key Topic 3: Law & Order — The Johnson County War (1886–92)',
-      stem: 'Write a narrative account analysing the key events of conflict between cattle ranchers and homesteaders in Wyoming in the years 1886–92.',
+      stem: 'Write a narrative account analysing the key events of conflict between cattle ranchers and homesteaders leading to the Johnson County War (1886–92).',
       stimulus: ['the lynching of Ella Watson and Jim Averell (1889)', 'the attack on the KC Ranch (April 1892)'],
       model:
         'Tension in Wyoming escalated sharply after the arctic winter of 1886–87 ("the Great Die-Up") bankrupted open-range cattle companies in the powerful Wyoming Stock Growers Association (WSGA). Furious that small homesteaders and independent ranchers were fencing scarce waterholes under the Homestead Act and branding unowned "maverick" calves, WSGA barons accused settlers of rustling—yet local Johnson County juries packed with sympathetic small farmers repeatedly acquitted suspects.<br><br>Taking the law into their own hands in July 1889, wealthy ranchers falsely accused homesteaders Ella Watson ("Cattle Kate") and Jim Averell of stealing cattle in exchange for sexual favours and hanged both from a tree without trial. Rather than intimidating small ranchers, the double lynching hardened local resistance: when the WSGA banned smallholders from state round-ups, Johnson County ranchers formed the Northern Wyoming Farmers and Stock Growers’ Association and scheduled a rival spring 1892 round-up.<br><br>Determined to crush the settlers with secret backing from Wyoming’s acting governor, WSGA barons hired 22 Texas gunmen ($5 a day plus $50 per kill) armed with a 70-name death list and invaded Johnson County in April 1892. Cutting telegraph wires, the 50-strong "Invaders" attacked the KC Ranch on 9 April, where Nate Champion held them off single-handedly all day before being burned out and shot—giving passing witnesses time to alert Sheriff Red Angus in Buffalo, who raised ~300 citizens to besiege the Invaders at the TA Ranch until US Cavalry rescued them and WSGA lawyers bankrupted the prosecution.',
@@ -166,7 +166,7 @@ const MOCK_PAPERS = [
       },
       {
         letter: 'Option C',
-        stem: 'The importance of the Oklahoma Land Rush (1893) for the end of the Indigenous frontier.',
+        stem: 'The importance of the Oklahoma Land Rush of 1893 for the closure of the ‘Indian Frontier’.',
         model:
           'First, the Cherokee Outlet Land Rush of 16 September 1893—following the opening of two million "Unassigned Lands" in April 1889—marked the final collapse of "Indian Territory" as a protected homeland for relocated Indigenous nations. Pressured by "Boomer" lobbyists and Dawes-era allotment policy forcing the Five Civilised Tribes to sell western grazing leases, the federal government opened over six million acres to 100,000 white settlers racing at noon for 42,000 160-acre plots.<br><br>Second, the scale of overnight town-building in Oklahoma confirmed the US Census Bureau’s 1890 declaration that a continuous American settlement frontier no longer existed. Tent cities such as Enid and Perry acquired banks, courthouses, and rail stations within hours, demonstrating that federal land laws, railroads, and mass homesteading had absorbed the last large Indigenous territory on the Plains.',
       },
@@ -210,7 +210,7 @@ const MOCK_PAPERS = [
       },
       {
         letter: 'Option C',
-        stem: 'The importance of the Dawes General Allotment Act (1887) for Indigenous landholding and way of life.',
+        stem: 'The importance of the Dawes Act (1887) for Indigenous peoples of the Plains.',
         model:
           'First, the February 1887 Dawes Act struck at the heart of communal Indigenous society by breaking tribal reservations into individual plots (160 acres per family head, 80 per single adult). Modelled on the white Homestead Act, Congress intended allotment and US citizenship to turn nomadic hunters into self-supporting Christian family farmers while ending tribal chiefs’ collective authority over land.<br><br>Second, in practice the Dawes Act caused catastrophic Indigenous dispossession and poverty across the West. Because arid 160-acre plots could not support dry farming without capital—and all unassigned reservation land was declared "surplus" and sold off to white settlers and railroads—Indigenous peoples lost over half of their 138 million acres between 1887 and 1900, leaving families impoverished and dependent.',
       },

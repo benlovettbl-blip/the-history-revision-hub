@@ -155,15 +155,17 @@ function renderStandardFrontCover({
     const totalTableRows = allSubtopics.length + totalSpecRows;
     const isVeryDensePlc = (isGcseColdWar || isAmericanWest) && totalSpecChars >= 800;
     const isDensePlc = totalSpecRows >= 10 || totalTableRows >= 14;
-    const plcRowPad = isVeryDensePlc ? '1.5px 6px' : isEee && isDensePlc ? '1.8px 7px' : isDensePlc ? '2.2px 7px' : '3.5px 9px';
-    const plcFont = isVeryDensePlc ? '6.6pt' : isDensePlc ? '7.8pt' : '9.1pt';
-    const plcLh = isVeryDensePlc ? '1.12' : isDensePlc ? '1.18' : '1.26';
-    const plcSubHeaderFont = isVeryDensePlc ? '6.8pt' : isDensePlc ? '7.5pt' : '8.3pt';
-    const plcHeaderFont = isVeryDensePlc ? '7.1pt' : isDensePlc ? '7.8pt' : '8.5pt';
+    const plcRowPad = isVeryDensePlc ? '1.3px 6px' : isEee && isDensePlc ? '1.8px 7px' : isDensePlc ? '2.2px 7px' : '3.2px 9px';
+    const plcFont = isVeryDensePlc ? '7.55pt' : isDensePlc ? '7.85pt' : '9.0pt';
+    const plcLh = isVeryDensePlc ? '1.12' : isDensePlc ? '1.16' : '1.25';
+    const plcSubHeaderFont = isVeryDensePlc ? '7.5pt' : isDensePlc ? '7.65pt' : '8.2pt';
+    const plcHeaderFont = isVeryDensePlc ? '7.6pt' : isDensePlc ? '7.9pt' : '8.5pt';
     const plcCheckSize = isVeryDensePlc ? '10px' : isDensePlc ? '12px' : '14px';
     const heroHeightMm = isEee
-      ? Math.max(heroImage.cmeHeroHeightMm || 62, 74)
-      : heroImage.cmeHeroHeightMm || (isVeryDensePlc ? 60 : isDensePlc ? 64 : 70);
+      ? Math.max(heroImage.cmeHeroHeightMm || 62, 68)
+      : isVeryDensePlc
+        ? 60
+        : Math.min(heroImage.cmeHeroHeightMm || 62, 62);
 
     const plcRowsHtml = allSubtopics
       .map((sub, sIdx) => {
@@ -214,21 +216,21 @@ function renderStandardFrontCover({
 
     const questionGuideStripHtml = isEee
       ? `
-      <!-- 5. Paper 2 Option B4 (1HI0/B4) Exam Question Guide Strip -->
+      <!-- 5. Paper 2 British Depth Study Exam Question Guide Strip -->
       <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; flex-shrink: 0;">
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0284c7; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q1 &bull; Features</strong>
-            <span style="font-size: 6.8pt; font-weight: 900; background: #e0f2fe; color: #0369a1; padding: 0.5px 4px; border-radius: 2px;">4m (2&times;2m)</span>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q4(a) &bull; Features</strong>
+            <span style="font-size: 7.5pt; font-weight: 900; background: #e0f2fe; color: #0369a1; padding: 0.5px 4px; border-radius: 2px;">4m (2&times;2m)</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            Two 2-mark features (1a &amp; 1b): identify a valid feature (1m) + 1 sentence specific detail (1m) (5 mins).
+            Two 2-mark features (Feature 1 &amp; Feature 2): identify a feature (1m) + specific detail (1m) (5 mins).
           </div>
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0f766e; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q2 &bull; Explain Why</strong>
-            <span style="font-size: 6.8pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">12 Marks</span>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q4(b) &bull; Explain Why</strong>
+            <span style="font-size: 7.5pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">12 Marks</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
             3 PEEL causation paragraphs explaining <em>why</em>, adding own knowledge beyond the stimulus &mdash; no storytelling (18 mins).
@@ -236,11 +238,11 @@ function renderStandardFrontCover({
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #b91c1c; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q3/Q4 &bull; Agree?</strong>
-            <span style="font-size: 6.8pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">16 Marks</span>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q4(c) &bull; Agree?</strong>
+            <span style="font-size: 7.5pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">16 Marks</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            Choose Q3 or Q4 (zero SPaG). Write 3 balanced paragraphs (for &amp; against + own knowledge) and a clear judgement (27 mins).
+            Choose Q4(c)(i) or Q4(c)(ii) (0 SPaG). Write 3 balanced paragraphs (for &amp; against) and a clear verdict (27 mins).
           </div>
         </div>
       </div>`
@@ -249,29 +251,29 @@ function renderStandardFrontCover({
       <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; flex-shrink: 0;">
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0284c7; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.6pt; color: #0f172a; text-transform: uppercase;">Q1(a) &amp; 1(b) &bull; Consequences</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #e0f2fe; color: #0369a1; padding: 0.5px 4px; border-radius: 2px;">8m (2&times;4m)</span>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q1(a) &amp; 1(b) &bull; Outcomes</strong>
+            <span style="font-size: 7.5pt; font-weight: 900; background: #e0f2fe; color: #0369a1; padding: 0.5px 4px; border-radius: 2px;">8m (2&times;4m)</span>
           </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; color: #334155; line-height: 1.18;">
-            Two separate 4-mark questions on two different events. Explain one consequence for each using a date/fact and causal outcome (10 mins).
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
+            Explain two separate consequences, each with exact detail and a clear causal outcome (10 mins).
           </div>
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #0f766e; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.6pt; color: #0f172a; text-transform: uppercase;">Q2 &bull; Narrative Account</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">8 Marks</span>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q2 &bull; Narrative</strong>
+            <span style="font-size: 7.5pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">8 Marks</span>
           </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; color: #334155; line-height: 1.18;">
-            3 chronological paragraphs (Beginning &rarr; Key Developments &rarr; Outcome) linked by causal phrases + own knowledge (12 mins).
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
+            3 chronological paragraphs (Beginning &rarr; Middle &rarr; Outcome) linked by causal phrases (12 mins).
           </div>
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #b91c1c; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-            <strong style="font-size: 6.6pt; color: #0f172a; text-transform: uppercase;">Q3 &bull; Explain Importance</strong>
-            <span style="font-size: 6.0pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">16m (2&times;8m)</span>
+            <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">Q3 &bull; Importance</strong>
+            <span style="font-size: 7.5pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">16m (2&times;8m)</span>
           </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; color: #334155; line-height: 1.18;">
-            Answer 2 of 3 choices. For each 8-mark choice, write <strong>two</strong> paragraphs explaining why X was important <em>for Y</em> (25 mins).
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
+            Answer 2 of 3 choices. For each 8m choice, explain why X mattered <em>for Y</em> in 2 paragraphs (25 mins).
           </div>
         </div>
       </div>`;
@@ -295,28 +297,28 @@ function renderStandardFrontCover({
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 10.8pt; font-weight: 900; letter-spacing: 1.8px; text-transform: uppercase; color: #000000;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: ${isEee ? '7.6pt' : '7.2pt'}; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: #0f172a;">The History Revision Hub &bull; GCSE Pupil Workbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #0f172a;">The History Revision Hub &bull; GCSE Pupil Workbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000000; padding-top: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: ${isEee ? '7.5pt' : '6.7pt'}; font-weight: 800; letter-spacing: ${isEee ? '0.1px' : '0.4px'}; text-transform: uppercase; color: #1e293b;">${paperHeaderLeft}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: ${isEee ? '7.5pt' : '6.7pt'}; font-weight: 900; color: #000000;">${paperHeaderRight}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.1px; text-transform: uppercase; color: #1e293b;">${paperHeaderLeft}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #000000;">${paperHeaderRight}</span>
         </div>
       </div>
 
       <!-- 2. Pupil Identification Bar -->
-      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 4px 12px; background: #ffffff;">
+      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 3.5px 12px; background: #ffffff;">
         <div style="display: grid; grid-template-columns: 2.3fr 1fr 1.3fr; gap: 14px; font-family: 'Inter', sans-serif; font-size: 7.8pt;">
           <div style="display: flex; align-items: baseline; gap: 5px;">
-            <strong style="text-transform: uppercase; font-size: 7.4pt; color: #000000; font-weight: 900;">Name:</strong>
-            <div style="flex: 1; height: 14px;"></div>
+            <strong style="text-transform: uppercase; font-size: 7.5pt; color: #000000; font-weight: 900;">Name:</strong>
+            <div style="flex: 1; height: 13px;"></div>
           </div>
           <div style="display: flex; align-items: baseline; gap: 5px;">
-            <strong style="text-transform: uppercase; font-size: 7.4pt; color: #000000; font-weight: 900;">Class:</strong>
-            <div style="flex: 1; height: 14px;"></div>
+            <strong style="text-transform: uppercase; font-size: 7.5pt; color: #000000; font-weight: 900;">Class:</strong>
+            <div style="flex: 1; height: 13px;"></div>
           </div>
           <div style="display: flex; align-items: baseline; gap: 5px;">
-            <strong style="text-transform: uppercase; font-size: 7.4pt; color: #000000; font-weight: 900;">Teacher:</strong>
-            <div style="flex: 1; height: 14px;"></div>
+            <strong style="text-transform: uppercase; font-size: 7.5pt; color: #000000; font-weight: 900;">Teacher:</strong>
+            <div style="flex: 1; height: 13px;"></div>
           </div>
         </div>
       </div>
@@ -325,10 +327,10 @@ function renderStandardFrontCover({
       <div style="border: 1.6px solid #0f172a; border-radius: 4px; padding: 4px 9px; background: #0f172a; color: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 7px; margin-bottom: 1.5px;">
-            <span style="background: #b91c1c; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; padding: 1px 6px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.7px;">
+            <span style="background: #b91c1c; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; padding: 1px 6px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.6px;">
               Key Topic ${keyTopicNum} &bull; ${dateRange}
             </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: ${isEee ? '7.5pt' : '6.6pt'}; font-weight: 700; color: #cbd5e1; text-transform: uppercase; letter-spacing: ${isEee ? '0.2px' : '0.4px'};">
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase; letter-spacing: 0.2px;">
               ${totalPageCount}-Page Booklet &bull; ${hideMiniMock ? 'Notes, Timeline &amp; Exam Practice' : 'Notes, Timeline &amp; Mini-Mock'}
             </span>
           </div>
@@ -352,68 +354,68 @@ function renderStandardFrontCover({
           <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 3px; overflow: hidden;">
             <img src="${heroImage.src}" alt="${heroImage.alt}" class="archival-image" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;">
           </div>
-          <div style="background: #020617; color: #e2e8f0; padding: ${isEee ? '2px 6px' : '2px 7px'}; font-family: 'Inter', sans-serif; font-size: ${isEee ? '7.5pt' : '5.9pt'}; line-height: 1.15; display: flex; flex-wrap: ${isEee ? 'wrap' : 'nowrap'}; justify-content: space-between; align-items: center; gap: 3px; border-top: 1px solid #1e293b; flex-shrink: 0;">
+          <div style="background: #020617; color: #e2e8f0; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.15; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 3px; border-top: 1px solid #1e293b; flex-shrink: 0;">
             <span style="font-weight: 700;">${heroImage.photographer || heroImage.sourceTag || 'Archival Source'} (${heroImage.date})</span>
             <span style="font-weight: 800; color: #94a3b8;">${heroImage.repository || heroImage.shelfmark}</span>
           </div>
         </div>
 
         <!-- Right: Unit Overview Blurb OR Curatorial Investigation Panel -->
-        <div style="padding: ${Array.isArray(heroImage.overviewParagraphs) && heroImage.overviewParagraphs.length > 0 ? '7px 10px' : isEee ? '3.5px 6.5px' : '5px 8px'}; display: flex; flex-direction: column; justify-content: space-between; background: #f8fafc; height: 100%; box-sizing: border-box; overflow: hidden;">
+        <div style="padding: ${Array.isArray(heroImage.overviewParagraphs) && heroImage.overviewParagraphs.length > 0 ? '6px 9px' : '3.5px 6.5px'}; display: flex; flex-direction: column; justify-content: flex-start; gap: 2.5px; background: #f8fafc; height: 100%; box-sizing: border-box; overflow: hidden;">
           ${
             Array.isArray(heroImage.overviewParagraphs) && heroImage.overviewParagraphs.length > 0
               ? `
           <div>
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-              <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #1e3a8a;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #1e3a8a;">
                 ${heroImage.overviewBadge || 'Unit Overview'}
               </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; background: #e2e8f0; color: #0f172a; padding: 1px 5px; border-radius: 2px;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; background: #e2e8f0; color: #0f172a; padding: 1px 5px; border-radius: 2px;">
                 ${heroImage.overviewPeriod || dateRange}
               </span>
             </div>
-            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.8pt; font-weight: 900; color: #0f172a; line-height: 1.16; margin-bottom: 5px;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.6pt; font-weight: 900; color: #0f172a; line-height: 1.16; margin-bottom: 4px;">
               ${heroImage.overviewTitle || title}
             </div>
             ${heroImage.overviewParagraphs
               .map(
                 (p) => `
-            <p style="font-family: 'Georgia', serif; font-size: 8.1pt; color: #1e293b; line-height: 1.36; margin: 0 0 6px 0;">
+            <p style="font-family: 'Georgia', serif; font-size: 8.1pt; color: #1e293b; line-height: 1.34; margin: 0 0 5px 0;">
               ${p}
             </p>`,
               )
               .join('')}
           </div>
 
-          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 3.5px solid #1e3a8a; border-radius: 2px; padding: 4.5px 7px; margin-top: 2px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; line-height: 1.28; color: #0f172a;">
-              <strong style="text-transform: uppercase; color: #1e3a8a; font-size: 6.6pt;">Key Question:</strong> <em>${heroImage.overviewQuestion || hingeQuestion}</em>
+          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 3.5px solid #1e3a8a; border-radius: 2px; padding: 4px 7px; margin-top: auto;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.24; color: #0f172a;">
+              <strong style="text-transform: uppercase; color: #1e3a8a; font-size: 7.5pt;">Key Question:</strong> <em>${heroImage.overviewQuestion || hingeQuestion}</em>
             </div>
           </div>`
               : `
           <div>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-              <span style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #b91c1c;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; color: #b91c1c;">
                 Cover Source Study
               </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; background: #e2e8f0; color: #0f172a; padding: 0.5px 4px; border-radius: 2px;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; background: #e2e8f0; color: #0f172a; padding: 0.5px 4px; border-radius: 2px;">
                 ${heroImage.date}
               </span>
             </div>
-            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.6pt; font-weight: 900; color: #0f172a; line-height: 1.14; margin-bottom: 2px;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.3pt; font-weight: 900; color: #0f172a; line-height: 1.12; margin-bottom: 1px;">
               ${heroImage.title}
             </div>
-            <div style="font-family: 'Georgia', serif; font-size: ${isEee ? '7.5pt' : '6.7pt'}; color: #1e293b; line-height: ${isEee ? '1.15' : '1.22'}; margin-bottom: ${isEee ? '2px' : '3px'};">
+            <div style="font-family: 'Georgia', serif; font-size: 7.5pt; color: #1e293b; line-height: 1.12; margin-bottom: 1.5px;">
               ${heroImage.caption}
             </div>
-            <div style="border-top: 1px solid #cbd5e1; padding-top: 2px;">
-              <div style="font-family: 'Inter', sans-serif; font-size: ${isEee ? '7.5pt' : '5.9pt'}; font-weight: 900; text-transform: uppercase; color: #0f172a; margin-bottom: 1px;">
+            <div style="border-top: 1px solid #cbd5e1; padding-top: 1.5px;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f172a; margin-bottom: 0.5px;">
                 ${detailsHeading}
               </div>
               ${clues
                 .map(
                   (c, idx) => `
-              <div style="font-family: 'Inter', sans-serif; font-size: ${isEee ? '7.5pt' : '6.3pt'}; color: #1e293b; line-height: ${isEee ? '1.13' : '1.18'}; margin-bottom: 1px; display: flex; gap: 4px;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #1e293b; line-height: 1.12; margin-bottom: 0.5px; display: flex; gap: 4px;">
                 <strong style="color: #b91c1c; flex-shrink: 0;">${idx + 1}.</strong>
                 <span>${c}</span>
               </div>`,
@@ -422,9 +424,9 @@ function renderStandardFrontCover({
             </div>
           </div>
 
-          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 3px solid #b91c1c; border-radius: 2px; padding: 2px 5px; margin-top: 1.5px;">
-            <div style="font-family: 'Inter', sans-serif; font-size: ${isEee ? '7.5pt' : '6.2pt'}; line-height: ${isEee ? '1.13' : '1.18'}; color: #0f172a;">
-              <strong style="text-transform: uppercase; color: #b91c1c; font-size: ${isEee ? '7.5pt' : '5.8pt'};">Class Discussion:</strong> <em>${hingeQuestion}</em>
+          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 3px solid #b91c1c; border-radius: 2px; padding: 2px 5px; margin-top: auto;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.13; color: #0f172a;">
+              <strong style="text-transform: uppercase; color: #b91c1c; font-size: 7.5pt;">Class Discussion:</strong> <em>${hingeQuestion}</em>
             </div>
           </div>`
           }
@@ -441,10 +443,10 @@ function renderStandardFrontCover({
               <th style="padding: 4px 9px; text-align: left; font-family: 'Inter', sans-serif; font-size: ${plcHeaderFont}; font-weight: 900; text-transform: uppercase; letter-spacing: 0.45px; border-right: 1px solid #334155;">
                 Pearson Edexcel (1HI0) Topic Checklist &bull; Key Topic ${keyTopicNum}
               </th>
-              <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">
+              <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">
                 Learnt
               </th>
-              <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">
+              <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">
                 Revised
               </th>
             </tr>
@@ -775,11 +777,11 @@ function renderStandardFrontCover({
       specTitleMargin = '4.2px';
       bulletSize = '6.0px';
     } else {
-      specFontSize = '7.0pt';
-      specLineHeight = '1.22';
+      specFontSize = '7.5pt';
+      specLineHeight = '1.18';
       specTitleSize = '7.6pt';
-      specItemMargin = '2.5px';
-      specTitleMargin = '3.5px';
+      specItemMargin = '2.0px';
+      specTitleMargin = '3.0px';
       bulletSize = '5.2px';
     }
   } else {
@@ -792,18 +794,18 @@ function renderStandardFrontCover({
       specTitleMargin = '4.8px';
       bulletSize = '6.0px';
     } else if (maxItems === 4) {
-      specFontSize = '7.2pt';
-      specLineHeight = '1.26';
-      specTitleSize = '7.8pt';
-      specItemMargin = '3.5px';
-      specTitleMargin = '4.0px';
-      bulletSize = '5.5px';
-    } else {
-      specFontSize = '6.6pt';
+      specFontSize = '7.55pt';
       specLineHeight = '1.20';
-      specTitleSize = '7.2pt';
+      specTitleSize = '7.8pt';
       specItemMargin = '2.5px';
       specTitleMargin = '3.5px';
+      bulletSize = '5.5px';
+    } else {
+      specFontSize = '7.5pt';
+      specLineHeight = '1.16';
+      specTitleSize = '7.55pt';
+      specItemMargin = '2.0px';
+      specTitleMargin = '3.0px';
       bulletSize = '5.0px';
     }
   }
@@ -956,25 +958,25 @@ function renderStandardFrontCover({
         <!-- Archival Provenance Plate Underneath Photo -->
         <div style="border-top: 1.5px solid #000; padding: 3px 8px; background: #fff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #222;">
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; color: #222;">
               Historical Primary Record &bull; ${heroImage.date}
             </span>
             ${
               isWeimar
                 ? ''
-                : `<span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; background: #000; color: #fff; padding: 1px 5px; border-radius: 2px;">${heroImage.shelfmark}</span>`
+                : `<span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; background: #000; color: #fff; padding: 1px 5px; border-radius: 2px;">${heroImage.shelfmark}</span>`
             }
           </div>
           <div style="font-family: 'Playfair Display', serif; font-size: 9.0pt; font-weight: 800; line-height: 1.15; margin: 1px 0;">
             ${heroImage.title}
           </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.0pt; color: #111; line-height: 1.22;">
+          <div style="font-family: 'Georgia', serif; font-size: 7.5pt; color: #111; line-height: 1.22;">
             ${heroImage.caption}
           </div>
           ${
             isWeimar
               ? ''
-              : `<div style="margin-top: 2px; padding-top: 2px; border-top: 1px dashed #999; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800; text-transform: uppercase; color: #333;">
+              : `<div style="margin-top: 2px; padding-top: 2px; border-top: 1px dashed #999; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; color: #333;">
                   <span>${heroImage.sourceTag || 'Historical Primary Source'}</span>
                   <span>${heroImage.archiveTag || 'Edexcel Paper 2 Master Archive'}</span>
                 </div>`
@@ -1149,11 +1151,11 @@ function renderStandardFrontCover({
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 3px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Pupil Workbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;">GCSE History Revision Hub &bull; Pupil Workbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">${paperTitle}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800;">${specCode}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.3px; text-transform: uppercase; color: #222;">${paperTitle}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800;">${specCode}</span>
         </div>
       </div>
 
@@ -1163,10 +1165,10 @@ function renderStandardFrontCover({
       <!-- Key Topic Title & Inquiry Banner -->
       <div style="border: 1.8px solid #000; border-radius: 4px; padding: 4px 8px; background: #fff; margin-bottom: 3px;">
         <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 1px;">
-          <span style="background: #000; color: #fff; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.8px;">
+          <span style="background: #000; color: #fff; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.6px;">
             Key Topic ${keyTopicNum}
           </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #222;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; color: #222;">
             Chronological Enquiry Sequence &bull; ${dateRange}
           </span>
         </div>
@@ -1185,10 +1187,10 @@ function renderStandardFrontCover({
       <div style="border: 1.6px solid #0f172a; border-radius: 5px; overflow: hidden; background: #f1f5f9; flex: 1; display: flex; flex-direction: column; margin-bottom: 3px;">
         <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-top: 3px solid #0284c7; color: #ffffff; padding: 3.5px 10px; font-family: 'Inter', sans-serif; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
           <div style="display: flex; align-items: center; gap: 7px;">
-            <span style="background: #0284c7; color: #ffffff; padding: 1.5px 6px; border-radius: 2px; font-size: 6.8pt; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase;">Pearson Edexcel</span>
-            <span style="font-size: 7.4pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: #f8fafc;">${(specBox.title || '').replace(/^Pearson Edexcel GCSE \(9–1\) History Specification • /i, '')}</span>
+            <span style="background: #0284c7; color: #ffffff; padding: 1.5px 6px; border-radius: 2px; font-size: 7.5pt; font-weight: 900; letter-spacing: 0.6px; text-transform: uppercase;">Pearson Edexcel</span>
+            <span style="font-size: 7.5pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #f8fafc;">${(specBox.title || '').replace(/^Pearson Edexcel GCSE \(9–1\) History Specification • /i, '')}</span>
           </div>
-          <span style="background: rgba(2, 132, 199, 0.25); border: 1px solid #38bdf8; color: #e0f2fe; padding: 1.5px 7px; border-radius: 3px; font-size: 6.6pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;">Course Topic Checklist</span>
+          <span style="background: rgba(2, 132, 199, 0.25); border: 1px solid #38bdf8; color: #e0f2fe; padding: 1.5px 7px; border-radius: 3px; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase;">Course Topic Checklist</span>
         </div>
 
         <div style="padding: 5px 6px; display: grid; grid-template-columns: repeat(${specBox.subtopics.length || 3}, 1fr); gap: 6px; font-family: 'Inter', sans-serif; flex: 1; overflow: hidden;">

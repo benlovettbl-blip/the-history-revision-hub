@@ -30,6 +30,12 @@ const {
   renderStandardBackCover,
   renderVersoLessonQr,
 } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.cjs');
 const {
   USA_FOOTERS,
@@ -39,6 +45,27 @@ const { USA_ENQUIRY_CONFIGS } = require('./components/usa_enquiry_configs.cjs');
 const { USA_SECTION_B } = require('./components/usa_section_b_data.cjs');
 
 const ROOT_DIR = path.join(__dirname, '..');
+const USA_DATA_JSON = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', 'usa.json'), 'utf8'));
+function getUsaVocab10(lessonId) {
+  const lesson = (USA_DATA_JSON.lessons || []).find((l) => l.id === lessonId);
+  if (!lesson) return [];
+  const terms = [];
+  const seen = new Set();
+  const pushTerm = (raw) => {
+    const t = String(raw || '').replace(/<[^>]+>/g, '').replace(/[.,;:!?]+$/g, '').trim();
+    if (!t || t.length > 34) return;
+    const key = t.toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    terms.push(t);
+  };
+  (lesson.vocab || []).forEach((v) => pushTerm(v.term));
+  (lesson.narrative_blocks || []).forEach((b) => {
+    const matches = String(b.text || '').matchAll(/<strong>([\s\S]*?)<\/strong>/gi);
+    for (const m of matches) pushTerm(m[1]);
+  });
+  return terms.slice(0, 10);
+}
 
 function esc(s) {
   return String(s ?? '')
@@ -114,90 +141,39 @@ function renderFooterStrip(pageNum, text, totalPages = 20) {
  *   - 5 ruled note-taking lines per stage
  *   - ZERO adult "Key Specification Focus" box
  */
-function renderSpinePage(cfg, pageNum, quip) {
+function renderSpinePage(cfg, pageNum, quip, ktNum = 1) {
   const isEven = pageNum % 2 === 0;
   const pageClass = isEven ? 'verso-page' : 'recto-page';
-  const { keyTopicBadge, enquiryQuestion, stages, spineMode } = cfg;
-  const isThematic = spineMode === 'thematic';
-
-  const stagesHtml = stages
-    .map((stg, sIdx) => {
-      const stageNum = sIdx + 1;
-      const questionText = (stg.questionHeading || stg.focusClue || stg.title || '').trim();
-      const stageDate = isThematic
-        ? stg.theme || stg.dates || stg.date || ''
-        : stg.dates || stg.date || '';
-      const badgeHtml = stageDate
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
-        : '';
-
-      return `
-        <!-- STAGE ${stageNum} CONTAINER -->
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          
-          <!-- Full-Width Banner with Key Question Across Page (Strict Single-Line Fit & Photocopier-Proof High Contrast) -->
-          <div class="stage-banner" style="background: #ffffff; color: #000000; padding: 1.8px 6px; display: flex; align-items: center; border-bottom: 1.4px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                ${stageNum}
-              </span>
-              ${badgeHtml}
-              <span class="stage-question-text" style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
-              </span>
-            </div>
-          </div>
-
-          <!-- Full-Width Ruled Note-Taking Lines (Trigger-Free Golden Standard) -->
-          <div style="display: flex; flex: 1; min-height: 0; align-items: stretch;">
-            <div class="stage-writing-col">
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-            </div>
-          </div>
-        </div>`;
-    })
-    .join('');
-
-  return `
-  <!-- LESSON ENQUIRY NOTEBOOK WITH CHRONOLOGICAL SPINE (PAGE ${pageNum}) -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title -->
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ${keyTopicBadge} &bull; ${isThematic ? `${stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              EDEXCEL GCSE (9–1) HISTORY &bull; PAPER 3 (1HI0/33)
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 12.2pt; color: #000000; margin: 1px 0 1px 0; font-weight: 900; line-height: 1.2;">
-            ${enquiryQuestion}
-          </h2>
-        </div>
-        ${renderVersoLessonQr({ unitId: 'usa', lessonId: cfg.id })}
-      </div>
-
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 2px;">
-        <!-- 5 Chronological Stages with Spine on Left and Ruled Lines on Right -->
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, quip, 20)}
-    </div>
-  </div>`;
+  const isWorked = ktNum === 1 && pageNum === 4;
+  const liveLesson = (USA_DATA_JSON.lessons || []).find((l) => l.id === cfg.id);
+  const liveStages = liveLesson && Array.isArray(liveLesson.workbook_stages) ? liveLesson.workbook_stages : [];
+  const resolvedStages = (cfg.stages || []).map((st, idx) => ({
+    ...st,
+    questionHeading:
+      (liveStages[idx] && (liveStages[idx].question || liveStages[idx].questionHeading)) ||
+      st.questionHeading ||
+      st.question ||
+      st.focusClue ||
+      '',
+  }));
+  return renderGcseOpenVerso({
+    unitId: 'usa',
+    lessonId: cfg.id,
+    pageNum,
+    totalPages: 20,
+    code: String(cfg.keyTopicBadge || '').replace(/^KEY TOPIC\s+/i, 'KT'),
+    inquiryQuestion: cfg.enquiryQuestion,
+    subTitle: cfg.title || '',
+    textbookPages: '',
+    stages: resolvedStages,
+    spineMode: cfg.spineMode,
+    vocabBank: getUsaVocab10(cfg.id),
+    workedCue: isWorked ? '1896 Plessy' : '',
+    workedNote: isWorked ? '1896 Plessy v. Ferguson allowed &ldquo;separate but equal&rdquo; &rarr; 17 Southern states enforced Jim Crow' : '',
+    pageClass: `page page-container ${pageClass} interior-monochrome`,
+    pageStyle: 'padding: 4mm 6mm;',
+    footerHtml: renderFooterStrip(pageNum, quip, 20),
+  });
 }
 
 function renderModulePage2(cfg, pageNum, quip) {
@@ -810,7 +786,7 @@ function buildUsaKeyTopicWorkbook(ktId) {
   <title>Key Topic ${ktNum}: ${ktMeta.title} Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
   <style>
     *, *:before, *:after { box-sizing: border-box; }
     @page {
@@ -919,6 +895,7 @@ function buildUsaKeyTopicWorkbook(ktId) {
     .ruled-line:last-child {
       border-bottom: none;
     }
+    ${getGcseBackCoverCss()}
   </style>
 </head>
 <body>
@@ -1267,7 +1244,7 @@ function buildUsaKeyTopicWorkbook(ktId) {
           ${spineCfg.part1Heading}
         </h2>
         <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (${spineCfg.part1Cue}).
+          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, add 3&ndash;4 key terms from your notes and branch out your mind-map across the open page (${spineCfg.part1Cue}).
         </div>
       </div>
 
@@ -1302,7 +1279,7 @@ function buildUsaKeyTopicWorkbook(ktId) {
           ${spineCfg.part2Heading}
         </h2>
         <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (${spineCfg.part2Cue}).
+          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, add 3&ndash;4 key terms from your notes and branch out your mind-map across the open page (${spineCfg.part2Cue}).
         </div>
       </div>
 
@@ -1334,7 +1311,7 @@ function buildUsaKeyTopicWorkbook(ktId) {
     const qPart2PageNum = spinePageNum + 2; // 6, 9, 12, 15
 
     // Module Page 1: 5-Stage Chronological Inquiry Spine & Note-Taking Canvas
-    html += renderSpinePage(cfg, spinePageNum, footers[spinePageNum - 1]);
+    html += renderSpinePage(cfg, spinePageNum, footers[spinePageNum - 1], ktNum);
 
     // Module Page 2: Question 2 Extended Writing Part 1
     html += renderModulePage2(cfg, qPart1PageNum, footers[qPart1PageNum - 1]);
@@ -1358,41 +1335,32 @@ function buildUsaKeyTopicWorkbook(ktId) {
   // ====================================================================
   // PAGE 20: MASTER OUTSIDE BACK COVER
   // ====================================================================
-  html += renderStandardBackCover({
+  html += renderGcseEditorialBackCover({
     unitId: 'usa',
-    paperTitle: 'EDEXCEL GCSE (9–1) HISTORY • PAPER 3: CONFLICT AT HOME AND ABROAD: THE USA, 1954–1975',
+    examCode: 'Edexcel GCSE (1HI0/33)',
     keyTopicNum: ktNum,
-    trackerTitle: `Student Assessment Record &bull; Key Topic ${ktNum} Tracker`,
-    trackerSubtitle: `Paper 3: Conflict at Home and Abroad: the USA, 1954–1975 (${ktMeta.title})`,
-    enquiries: enquiryConfigs.map((l) => ({
-      num: l.lessonNum,
+    title: ktMeta.title,
+    examGuideKey: 'edexcel_p3',
+    marginBox: true,
+    lessons: enquiryConfigs.map((l, idx) => ({
+      ...l,
       code: `KT${ktNum}.${l.lessonNum}`,
-      title: l.title.replace(/^KT\s*\d+\.\d+:\s*/, ''),
-      enquiryQuestion: l.enquiryQuestion,
-      doNowMarks: 10,
-      q1aMarks: 4,
-      q1bMarks: 12,
-      extType: 'Q2',
-      extMarks: 12,
-      totalMarks: 26,
+      startPage: 4 + idx * 3,
+      endPage: 6 + idx * 3,
     })),
-    feedback: {
-      effortGrade: '',
-      signature: '____________________________',
-      date: '____________________',
-    },
-    qrLessons: enquiryConfigs.map((l) => ({
-      label: `KT ${ktNum}.${l.lessonNum}`,
-      subLabel: `Enquiry ${ktNum}.${l.lessonNum}`,
-      title: l.enquiryQuestion,
-      url: `https://historyrevisionhub.co.uk/?unit=usa&lesson=${l.id}`,
+    anchorDates: (ktMeta.milestones || []).map((m) => ({
+      date: m.date,
+      event: m.title,
     })),
-    footerQuip: footers[19],
-    totalPageCount: 20,
-    renderFooterStrip,
+    totalPages: 20,
+    footerHtml: renderFooterStrip(20, footers[19], 20),
   });
 
   html += `
+  <script>
+    ${getGcseOpenVersoScript()}
+    ${getGcseBackCoverCustomizerScript()}
+  </script>
 </body>
 </html>`;
 
@@ -1414,6 +1382,11 @@ async function compilePdf(htmlPath, pdfPath, extraPaths = []) {
   const page = await browser.newPage();
   const fileUrl = 'file:///' + htmlPath.replace(/\\/g, '/').replace(/^\//, '');
   await page.goto(fileUrl, { waitUntil: 'networkidle0' });
+  await page.evaluateHandle('document.fonts.ready');
+  await page.evaluate(() => {
+    if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
+    if (typeof window.fillGcseBackCoverLines === 'function') window.fillGcseBackCoverLines();
+  });
 
   // Space audit before PDF compilation
   const audit = await auditPageBudget(page);

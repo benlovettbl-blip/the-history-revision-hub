@@ -887,7 +887,7 @@ const KT1_LESSONS = [
       },
       q4c: {
         question:
-          '‘Tostig’s harsh rule as Earl of Northumbria was the main reason for the rising against him in 1065.’ How far do you agree? Explain your answer. [16 marks]',
+          '‘Tostig’s harsh rule was the main reason for the rising against him in 1065.’ How far do you agree? Explain your answer. [16 marks]',
         stimulus: ['Taxation in Northumbria', 'Harold Godwinson’s ambitions'],
         tier_l1:
           'I agree that Tostig’s harsh rule caused the 1065 rising because he taxed northern people heavily and killed local leaders. However, Tostig also came from the south so northerners disliked his customs, and Harold refused to fight for him because Harold wanted a peaceful kingdom before Edward died.',
@@ -1846,9 +1846,9 @@ const KT1_LESSONS = [
     ],
     exam_practice: {
       q4a: {
-        question: 'Describe two features of the March on London between October and December 1066. [4 marks]',
+        question: 'Describe two features of William of Normandy’s campaign leading to the submission of the earls in 1066. [4 marks]',
         feature1_model:
-          'One feature of the March on London was seizing strategic southern ports and the royal treasury before approaching the capital. William secured Dover and the Cinque Ports to protect his Channel supply line and took control of the royal treasury at Winchester.',
+          'One feature of William’s campaign to force submission was seizing strategic southern ports and the royal treasury before approaching the capital. William secured Dover and the Cinque Ports to protect his Channel supply line and took control of the royal treasury at Winchester.',
         feature2_model:
           'A second feature was systematic scorched-earth encirclement to intimidate London without a costly direct assault. Burning Southwark and ravaging manors via Wallingford to Berkhamsted cut supplies until Edgar Aethling, Edwin, Morcar, and Ealdred submitted.',
       },

@@ -134,6 +134,52 @@ const GCSE_EXAM_GUIDES = {
       },
     ],
   },
+  aqa_p1a: {
+    label: 'AQA Paper 1 &bull; Section A: Period Study',
+    items: [
+      {
+        q: 'Q1&ndash;Q3',
+        tariff: '4+4+8m &bull; 20 mins',
+        title: 'Interpretations A &amp; B',
+        tip: 'Compare how and why interpretations differ, then evaluate which is more convincing.',
+      },
+      {
+        q: 'Q4 &amp; Q5',
+        tariff: '4+8m &bull; 15 mins',
+        title: 'Describe &amp; Change Over Time',
+        tip: 'Describe two features cleanly (Q4), then explain two ways groups/lives changed (Q5).',
+      },
+      {
+        q: 'Q6',
+        tariff: '12 marks &bull; 15 mins',
+        title: 'Which Factor Was More Important?',
+        tip: 'Analyse both bullet factors with own knowledge and reach a clear relative judgement.',
+      },
+    ],
+  },
+  aqa_p1b: {
+    label: 'AQA Paper 1 &bull; Section B: Wider World Depth',
+    items: [
+      {
+        q: 'Q1 &amp; Q2',
+        tariff: '4+12m &bull; 20 mins',
+        title: 'Source Supports/Opposes &amp; Utility',
+        tip: 'Prove source provenance/content for Q1, then weigh usefulness of both sources for Q2.',
+      },
+      {
+        q: 'Q3',
+        tariff: '8 marks &bull; 10 mins',
+        title: 'Write an Account',
+        tip: 'Write a structured causal narrative showing how events escalated step by step.',
+      },
+      {
+        q: 'Q4',
+        tariff: '16 + 4 SPaG &bull; 20 mins',
+        title: 'How Far Do You Agree?',
+        tip: 'Weigh the named factor against alternative causes and sustain a clear judgement.',
+      },
+    ],
+  },
   aqa_p2a: {
     label: 'AQA Paper 2 &bull; Section A: Thematic Study',
     items: [
@@ -235,9 +281,29 @@ function getGcseBackCoverCss() {
        SHARED GCSE EDITORIAL OUTSIDE BACK COVER (PUBLISHER STANDARD)
        ===================================================================== */
     .gbc-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      box-sizing: border-box;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       color: #0f172a;
       background: #ffffff;
+    }
+    .page.gbc-page.verso-page {
+      padding: 7mm 9mm 7mm 6mm !important;
+    }
+    .page.gbc-page.recto-page {
+      padding: 7mm 6mm 7mm 9mm !important;
+    }
+    .page.gbc-page.gbc-margin-box {
+      width: 100%;
+      height: 272mm;
+      max-height: 272mm;
+      padding: 4mm 6mm !important;
     }
     .gbc-inner {
       flex: 1;
@@ -506,6 +572,55 @@ function getGcseBackCoverCss() {
       height: 10.4mm;
     }
 
+    /* Dense modifier for 9-13 lesson single-volume booklets (e.g. AQA 32p) */
+    .gbc-page.gbc-dense .gbc-inner {
+      gap: 2.1mm;
+    }
+    .gbc-page.gbc-dense .gbc-masthead {
+      padding-bottom: 1.7mm;
+    }
+    .gbc-page.gbc-dense .gbc-identity-strip {
+      padding: 1.2mm 0 0.2mm 0;
+    }
+    .gbc-page.gbc-dense .gbc-sec-head {
+      margin-bottom: 0.9mm;
+    }
+    .gbc-page.gbc-dense .gbc-tracker-table thead th {
+      padding: 1.05mm 1.5mm;
+      font-size: 7.5pt;
+    }
+    .gbc-page.gbc-dense .gbc-tracker-table tbody td {
+      padding: 0.88mm 1.5mm;
+    }
+    .gbc-page.gbc-dense .gbc-tracker-table tbody td:first-child {
+      padding-left: 2.2mm;
+    }
+    .gbc-page.gbc-dense .gbc-dense-title {
+      font-size: 8.0pt;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.16;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 92mm;
+      display: block;
+    }
+    .gbc-page.gbc-dense .gbc-dense-pages {
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: #334155;
+      text-align: center;
+      white-space: nowrap;
+    }
+    .gbc-page.gbc-dense .gbc-score-cell {
+      font-size: 7.55pt;
+    }
+    .gbc-page.gbc-dense .gbc-score-line {
+      width: 6.5mm;
+      height: 2.4mm;
+    }
+
     /* Band 3: Policy-Agnostic Teacher Feedback & Next Step Checkpoint */
     .gbc-cp-card {
       flex: 1;
@@ -727,7 +842,32 @@ function getGcseBackCoverCss() {
 
 function getGcseBackCoverCustomizerScript() {
   return `
-    (function applyGcseCommercialCustomizers() {
+    (function applyGcseBackCoverRuntime() {
+      function fillGcseLines() {
+        document.querySelectorAll('[data-gbc-auto-lines]').forEach(function (el) {
+          el.innerHTML = '';
+          var availablePx = el.clientHeight;
+          var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
+          var lineHPx = lineHMm * (96 / 25.4);
+          var count = Math.max(2, Math.floor(availablePx / lineHPx));
+          var lineColor = el.dataset.lineColor || '#64748b';
+          var rows = [];
+          for (var i = 0; i < count; i++) {
+            rows.push(
+              '<div style="height: ' + lineHMm + 'mm; flex: none; border-bottom: 0.9px solid ' + lineColor + '; box-sizing: border-box;"></div>'
+            );
+          }
+          el.innerHTML = rows.join('');
+        });
+      }
+      window.fillGcseBackCoverLines = fillGcseLines;
+      fillGcseLines();
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', fillGcseLines);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(fillGcseLines);
+      }
       try {
         var params = new URLSearchParams(window.location.search || '');
         var schoolName = params.get('school');
@@ -752,8 +892,14 @@ function renderGcseEditorialBackCover(opts) {
   const {
     unitId,
     examCode = 'Edexcel GCSE (1HI0/11)',
-    keyTopicNum,
+    keyTopicNum = 1,
     title,
+    kicker,
+    datesTitle,
+    hubLabel,
+    hubUrl,
+    pageParityClass = 'verso-page',
+    marginBox = false,
     lessons = [],
     anchorDates = [],
     examGuideKey = 'edexcel_p1_secB',
@@ -762,28 +908,62 @@ function renderGcseEditorialBackCover(opts) {
     footerHtml = '',
   } = opts;
 
-  const isCompact = lessons.length >= 6;
-  const firstLessonId = lessons[0] ? lessons[0].id : 'lesson_1_1';
-  const unitHubQrSvg = generateNavyQrSvg(`${HUB_BASE}/?view=lessons&unit=${unitId}&lesson=${firstLessonId}`);
+  const isDense = lessons.length >= 9;
+  const isCompact = !isDense && lessons.length >= 6;
+  const firstLessonId = lessons[0] ? (lessons[0].id || lessons[0].appLessonId || '') : '';
+  const resolvedHubUrl =
+    hubUrl ||
+    `${HUB_BASE}/?view=lessons&unit=${unitId}${firstLessonId ? `&lesson=${firstLessonId}` : ''}`;
+  const unitHubQrSvg = generateNavyQrSvg(resolvedHubUrl);
   const schoolBrand = process.env.SCHOOL_NAME ? esc(process.env.SCHOOL_NAME) : 'The History Department';
   const resolvedGuide = examGuide || GCSE_EXAM_GUIDES[examGuideKey] || GCSE_EXAM_GUIDES.edexcel_p1_secB;
+  const resolvedKicker =
+    kicker || `Key Topic ${keyTopicNum} &bull; Progress, Feedback &amp; Revision Record`;
+  const resolvedDatesTitle =
+    datesTitle || `Key Topic ${keyTopicNum} &bull; Six Anchor Dates to Know Cold`;
+  const resolvedHubLabel = hubLabel || `Full KT${keyTopicNum} Hub`;
 
-  const rowsHtml = lessons
-    .map((cfg, idx) => {
-      const code = `KT${keyTopicNum}.${cfg.lessonNum}`;
-      const subTitle = String(cfg.title || '').replace(/^KT\d+\.\d+:\s*/i, '');
-      const pStart = cfg.startPage || 4 + idx * 3;
-      const pEnd = cfg.endPage || pStart + 2;
-      const qrSvg = generateNavyQrSvg(`${HUB_BASE}/?view=quiz&unit=${unitId}&lesson=${cfg.id}`);
-      return `
+  const rowsHtml = isDense
+    ? lessons
+        .map((cfg, idx) => {
+          const code = cfg.code || (cfg.lessonNum ? `L${cfg.lessonNum}` : `E${idx + 1}`);
+          const subTitle = String(cfg.subTitle || cfg.cleanTitle || cfg.title || '')
+            .replace(/^(?:KT\d+\.\d+|E\d+|Lesson\s*\d+|L\d+)[:\s]+/i, '');
+          const pStart = cfg.startPage || 4 + idx * 2;
+          const pEnd = cfg.endPage || pStart + 1;
+          const pageLabel = cfg.pages || `pp. ${pStart}&ndash;${pEnd}`;
+          return `
+        <tr>
+          <td style="text-align: center;"><span class="gbc-code-pill">${esc(code)}</span></td>
+          <td><span class="gbc-dense-title">${esc(subTitle)}</span></td>
+          <td class="gbc-dense-pages">${pageLabel}</td>
+          <td class="gbc-score-cell"><span class="gbc-score-line"></span>/ 10</td>
+          <td class="gbc-score-cell"><span class="gbc-score-line"></span>/ 10</td>
+          <td class="gbc-mark-cell"></td>
+        </tr>`;
+        })
+        .join('\n')
+    : lessons
+        .map((cfg, idx) => {
+          const code = cfg.code || `KT${keyTopicNum}.${cfg.lessonNum || idx + 1}`;
+          const subTitle = String(cfg.subTitle || cfg.cleanTitle || cfg.title || '')
+            .replace(/^KT\s*\d+\.\d+:\s*/i, '');
+          const pStart = cfg.startPage || 4 + idx * 3;
+          const pEnd = cfg.endPage || pStart + 2;
+          const pageLabel = cfg.pages || `pp. ${pStart}&ndash;${pEnd}`;
+          const lessonKey = cfg.id || cfg.appLessonId || cfg.lessonSlug || '';
+          const qrSvg = generateNavyQrSvg(
+            `${HUB_BASE}/?view=quiz&unit=${unitId}${lessonKey ? `&lesson=${lessonKey}` : ''}`,
+          );
+          return `
         <tr>
           <td>
             <div class="gbc-enq-top">
               <span class="gbc-code-pill">${esc(code)}</span>
               <span class="gbc-enq-title">${esc(subTitle)}</span>
-              <span class="gbc-page-pill">pp. ${pStart}&ndash;${pEnd}</span>
+              <span class="gbc-page-pill">${pageLabel}</span>
             </div>
-            <div class="gbc-enq-q">${esc(cfg.enquiryQuestion)}</div>
+            ${cfg.enquiryQuestion ? `<div class="gbc-enq-q">${esc(cfg.enquiryQuestion)}</div>` : ''}
           </td>
           <td class="gbc-score-cell"><span class="gbc-score-line"></span>/ 10</td>
           <td class="gbc-score-cell"><span class="gbc-score-line"></span>/ 10</td>
@@ -793,8 +973,8 @@ function renderGcseEditorialBackCover(opts) {
             <div class="gbc-qr-lbl" data-qr-caption>10-Q QUIZ</div>
           </td>
         </tr>`;
-    })
-    .join('\n');
+        })
+        .join('\n');
 
   const datesHtml = (anchorDates || [])
     .slice(0, 6)
@@ -822,18 +1002,38 @@ function renderGcseEditorialBackCover(opts) {
     )
     .join('\n');
 
+  const modClass =
+    (isDense ? ' gbc-dense' : isCompact ? ' gbc-compact' : '') +
+    (marginBox ? ' gbc-margin-box' : '');
+  const tableHeadHtml = isDense
+    ? `<tr>
+                <th style="width: 10%; text-align: center;">Code</th>
+                <th style="width: 48%;">Enquiry</th>
+                <th style="width: 11%;">Pages</th>
+                <th style="width: 11%;">Do Now</th>
+                <th style="width: 11%;">Home Quiz</th>
+                <th style="width: 9%;">Exam Mark</th>
+              </tr>`
+    : `<tr>
+                <th style="width: 55%;">Enquiry &amp; Pages</th>
+                <th style="width: 11%;">Do Now</th>
+                <th style="width: 12%;">Home Quiz</th>
+                <th style="width: 12%;">Exam Mark</th>
+                <th style="width: 10%;">10-Q Quiz</th>
+              </tr>`;
+
   return `
   <!-- ====================================================================
        PAGE ${totalPages} (OUTSIDE BACK COVER / VERSO): EDITORIAL GCSE REVISION RECORD
        ==================================================================== -->
-  <div class="page page-container verso-page gbc-page${isCompact ? ' gbc-compact' : ''}" id="page-${totalPages}" data-backcover-page data-department-name="The History Department">
+  <div class="page page-container ${pageParityClass} gbc-page${modClass}" id="page-${totalPages}" data-backcover-page data-department-name="The History Department">
     <div class="gbc-inner">
 
       <!-- Band 1: Double-Rule Editorial Masthead & Open Pupil Strip -->
       <div>
         <div class="gbc-masthead">
           <div>
-            <div class="gbc-kicker">Key Topic ${keyTopicNum} &bull; Progress, Feedback &amp; Revision Record</div>
+            <div class="gbc-kicker">${resolvedKicker}</div>
             <h1 class="gbc-title">${esc(title)}</h1>
           </div>
           <div class="gbc-dept-block" data-department-name="The History Department">
@@ -855,18 +1055,12 @@ function renderGcseEditorialBackCover(opts) {
       <div>
         <div class="gbc-sec-head">
           <h2 class="gbc-sec-title">Pupil Self-Check &amp; Home Revision Tracker</h2>
-          <span class="gbc-sec-hint">Log retrieval scores &bull; Optional teacher Exam Mark &bull; Scan QR for 10-Q Quiz</span>
+          <span class="gbc-sec-hint">${isDense ? 'Log Do Now &amp; Home Quiz scores &bull; Optional teacher Exam Mark &bull; Scan Hub QR below' : 'Log retrieval scores &bull; Optional teacher Exam Mark &bull; Scan QR for 10-Q Quiz'}</span>
         </div>
         <div class="gbc-tracker-wrap">
           <table class="gbc-tracker-table">
             <thead>
-              <tr>
-                <th style="width: 55%;">Enquiry &amp; Pages</th>
-                <th style="width: 11%;">Do Now</th>
-                <th style="width: 12%;">Home Quiz</th>
-                <th style="width: 12%;">Exam Mark</th>
-                <th style="width: 10%;">10-Q Quiz</th>
-              </tr>
+              ${tableHeadHtml}
             </thead>
             <tbody>
               ${rowsHtml}
@@ -884,11 +1078,11 @@ function renderGcseEditorialBackCover(opts) {
           <div class="gbc-fb-cols">
             <div class="gbc-fb-col gbc-fb-col-left">
               <div class="gbc-fb-hdr">Strengths / What Went Well</div>
-              <div data-auto-lines data-line-height="8.5" data-line-color="#64748b" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+              <div data-gbc-auto-lines data-line-height="8.5" data-line-color="#64748b" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
             </div>
             <div class="gbc-fb-col">
               <div class="gbc-fb-hdr target">Priority Target / Next Step</div>
-              <div data-auto-lines data-line-height="8.5" data-line-color="#64748b" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+              <div data-gbc-auto-lines data-line-height="8.5" data-line-color="#64748b" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
             </div>
           </div>
 
@@ -915,7 +1109,7 @@ function renderGcseEditorialBackCover(opts) {
         <div class="gbc-bottom-band" style="margin-bottom: 2.0mm;">
           <div class="gbc-dates-pane">
             <div class="gbc-sec-head" style="margin-bottom: 0;">
-              <span class="gbc-sec-title" style="font-size: 8.0pt;">Key Topic ${keyTopicNum} &bull; Six Anchor Dates to Know Cold</span>
+              <span class="gbc-sec-title" style="font-size: 8.0pt;">${resolvedDatesTitle}</span>
               <span class="gbc-sec-hint">Cover events to self-test</span>
             </div>
             <div class="gbc-dates-grid">
@@ -925,7 +1119,7 @@ function renderGcseEditorialBackCover(opts) {
           <div class="gbc-hub-pane">
             <div class="gbc-hub-qr">${unitHubQrSvg}</div>
             <div class="gbc-hub-copy">
-              <strong>Full KT${keyTopicNum} Hub</strong>
+              <strong>${resolvedHubLabel}</strong>
               Audio &bull; Maps &bull; Quiz
               <div class="gbc-hub-url" data-qr-caption>historyrevisionhub.co.uk</div>
             </div>

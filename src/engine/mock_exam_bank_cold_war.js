@@ -19,7 +19,7 @@ export const MOCK_BANK_COLD_WAR = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of the Yalta Conference (February 1945).',
+        questionText: 'Explain one consequence of the Yalta Conference (1945).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -168,24 +168,24 @@ export const MOCK_BANK_COLD_WAR = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of Nagy’s proposed reforms in Hungary (October–November 1956).',
+        questionText: 'Explain one consequence of the Hungarian Uprising (1956).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
-          'One consequence of Imre Nagy’s proposed reforms—especially his 1 November 1956 announcement that Hungary would leave the Warsaw Pact and hold free multi-party elections—was Khrushchev’s decision to crush the uprising by force. Fearing the collapse of the Eastern European buffer zone, Khrushchev sent 1,000 Soviet tanks into Budapest on 4 November 1956, overthrowing Nagy and installing János Kádár.',
+          'One consequence of the 1956 Hungarian Uprising—particularly Imre Nagy’s 1 November announcement that Hungary would leave the Warsaw Pact and hold free multi-party elections—was Khrushchev’s decision to crush the revolt by force. Fearing the collapse of the Eastern European buffer zone, Khrushchev sent 1,000 Soviet tanks into Budapest on 4 November 1956, overthrowing Nagy and installing János Kádár.',
         model_tiers: {
           tier_1m: {
             title: '1/4 Assertion',
             score: '1 / 4 Marks',
             level: 'Level 1 Bottom (Assertion)',
-            text: 'One consequence of Imre Nagy’s reforms was that the Soviet Union became angry and sent soldiers into Hungary to stop him.',
-            verdict: 'AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple statement without naming withdrawal from the Warsaw Pact, multi-party elections, or 4 November 1956.',
+            text: 'One consequence of the 1956 Hungarian Uprising was that the Soviet Union became angry and sent soldiers into Hungary to stop the reforms.',
+            verdict: 'AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple statement without naming Imre Nagy, withdrawal from the Warsaw Pact, multi-party elections, or 4 November 1956.',
           },
           tier_2m: {
             title: '2/4 Basic Knowledge',
             score: '2 / 4 Marks',
             level: 'Level 1 Top (Supported Statement)',
-            text: 'One consequence of Nagy’s reforms was that after he announced Hungary would leave the Warsaw Pact on 1 November 1956, Khrushchev ordered Soviet tanks into Budapest on 4 November.',
+            text: 'One consequence of the 1956 Hungarian Uprising was that after Imre Nagy announced Hungary would leave the Warsaw Pact on 1 November 1956, Khrushchev ordered Soviet tanks into Budapest on 4 November.',
             verdict: 'AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate factual detail, needing explicit explanation of why leaving the Warsaw Pact crossed Khrushchev’s red line for Eastern Bloc security.',
           },
           tier_4m: {
@@ -193,16 +193,16 @@ export const MOCK_BANK_COLD_WAR = {
             score: '4 / 4 Marks',
             level: 'Level 2 Top (Pearson Exam Standard)',
             badge: 'Edexcel Benchmark',
-            text: 'One consequence of Imre Nagy’s proposed reforms—especially his 1 November 1956 announcement that Hungary would leave the Warsaw Pact and hold free multi-party elections—was Khrushchev’s decision to crush the uprising by force. Fearing the collapse of the Eastern European buffer zone, Khrushchev sent 1,000 Soviet tanks into Budapest on 4 November 1956, overthrowing Nagy and installing János Kádár.',
-            verdict: 'AO2 Level 2: 2m • AO1 Level 2: 2m. Develops ONE focused consequence linking Nagy’s 1 November Warsaw Pact withdrawal directly to Khrushchev’s 4 November military intervention.',
+            text: 'One consequence of the 1956 Hungarian Uprising—particularly Imre Nagy’s 1 November announcement that Hungary would leave the Warsaw Pact and hold free multi-party elections—was Khrushchev’s decision to crush the revolt by force. Fearing the collapse of the Eastern European buffer zone, Khrushchev sent 1,000 Soviet tanks into Budapest on 4 November 1956, overthrowing Nagy and installing János Kádár.',
+            verdict: 'AO2 Level 2: 2m • AO1 Level 2: 2m. Develops ONE focused consequence linking the Hungarian Uprising and Nagy’s 1 November Warsaw Pact withdrawal directly to Khrushchev’s 4 November military intervention.',
             options: [
               {
                 label: 'Option A (4/4): 1 Nov Warsaw Pact Exit → 4 Nov Soviet Invasion',
-                text: 'One consequence of Imre Nagy’s proposed reforms—especially his 1 November 1956 announcement that Hungary would leave the Warsaw Pact and hold free multi-party elections—was Khrushchev’s decision to crush the uprising by force. Fearing the collapse of the Eastern European buffer zone, Khrushchev sent 1,000 Soviet tanks into Budapest on 4 November 1956, overthrowing Nagy and installing János Kádár.',
+                text: 'One consequence of the 1956 Hungarian Uprising—particularly Imre Nagy’s 1 November announcement that Hungary would leave the Warsaw Pact and hold free multi-party elections—was Khrushchev’s decision to crush the revolt by force. Fearing the collapse of the Eastern European buffer zone, Khrushchev sent 1,000 Soviet tanks into Budapest on 4 November 1956, overthrowing Nagy and installing János Kádár.',
               },
               {
                 label: 'Option B (4/4): Neutrality Pledge → Hardline Bloc Pressure on Khrushchev',
-                text: 'One consequence of Nagy’s proposed multi-party and neutrality reforms was intense pressure on Khrushchev from Communist leaders such as Mao Zedong and Eastern Bloc hardliners to restore control. Convinced that tolerating Hungarian neutrality would spark copycat rebellions in Poland and East Germany, Moscow reversed its earlier troop withdrawal and re-established one-party rule.',
+                text: 'One consequence of the 1956 Hungarian Uprising and Imre Nagy’s proposed multi-party and neutrality reforms was intense pressure on Khrushchev from Communist leaders such as Mao Zedong and Eastern Bloc hardliners to restore control. Convinced that tolerating Hungarian neutrality would spark copycat rebellions in Poland and East Germany, Moscow reversed its earlier troop withdrawal and re-established one-party rule.',
               },
             ],
           },

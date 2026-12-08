@@ -256,7 +256,7 @@ const PERSIA = bank('ocr_persian_empire', [
     code: 'Q3',
     type: 'ocr_passage_10',
     marks: 10,
-    text: 'Using Passage A and your own knowledge, explain how far revenge for the burning of Sardis led Darius to attack Greece. [10 marks]',
+    text: 'Using Passage A and your own knowledge, explain how far Persian relations with Athens and the Ionian Revolt led Darius to attack Greece. [10 marks]',
     passage: {
       title: 'Passage A: Herodotus, The Histories 5.105',
       prov: 'A Greek historian describes Darius’ reaction to the burning of Sardis in 498 BC (plain-English rendering).',
@@ -590,7 +590,7 @@ const ALEXANDER = bank('ocr_alexander', [
     code: 'Q17',
     type: 'ocr_source_learn_5',
     marks: 5,
-    text: 'What can we learn from Passage A about the stories told about Alexander at Gordium in 333 BC? [5 marks]',
+    text: 'What can we learn from Passage A about the stories told about Alexander and the Gordian Knot in 333 BC? [5 marks]',
     passage: {
       title: 'Passage A: Arrian, Anabasis of Alexander 2.3',
       prov: 'A Greek writer of the second century AD describes the Gordian Knot (plain-English rendering).',
@@ -816,7 +816,7 @@ const CLEOPATRA = bank('ocr_cleopatra', [
     code: 'Q13',
     type: 'ocr_source_accuracy_5',
     marks: 5,
-    text: 'How accurate is Passage A as evidence of how Romans viewed Cleopatra during her stay in Rome (46–44 BC)? [5 marks]',
+    text: 'How accurate is Passage A as evidence of Cleopatra’s reception during her visit to Rome (46–44 BC)? [5 marks]',
     passage: {
       title: 'Passage A: Cicero, Letter to Atticus XV.15',
       prov: 'A private letter written in June 44 BC by the Roman senator Cicero to his close friend Atticus, shortly after Caesar’s assassination (plain-English rendering).',
@@ -834,7 +834,7 @@ const CLEOPATRA = bank('ocr_cleopatra', [
     code: 'Q14',
     type: 'ocr_depth_explain_10',
     marks: 10,
-    text: 'Explain why Cleopatra’s visit to Rome (46–44 BC) caused concern among Romans. [10 marks]',
+    text: 'Explain why Cleopatra’s visit to Rome (46–44 BC) caused concern in Rome. [10 marks]',
     tiers: [
       `The Romans did not like Cleopatra because she was a foreign queen. She also lived in Caesar’s house. They thought Caesar wanted to be king.`,
       `Cleopatra lived in Caesar’s villa across the Tiber with her son Caesarion. Romans hated kings and did not trust foreign queens. Caesar also put a gold statue of her in the temple of Venus Genetrix, which upset people.`,
@@ -914,7 +914,7 @@ const CLEOPATRA = bank('ocr_cleopatra', [
     code: 'Q12',
     type: 'ocr_source_learn_5',
     marks: 5,
-    text: 'What can we learn from Passage A about how Romans viewed Cleopatra after Actium? [5 marks]',
+    text: 'What can we learn from Passage A about Roman views of Cleopatra after the Battle of Actium? [5 marks]',
     passage: {
       title: 'Passage A: Horace, Odes 1.37',
       prov: 'A Roman poet, writing soon after Actium, celebrates the news of Cleopatra’s defeat (plain-English rendering).',

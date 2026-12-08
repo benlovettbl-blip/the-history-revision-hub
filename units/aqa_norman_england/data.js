@@ -1,4 +1,5 @@
-export default {
+// Auto-generated from data/aqa_norman_england.json — DO NOT EDIT MANUALLY
+const unitData = {
   "id": "aqa_norman_england",
   "title": "Norman England, c1066–c1100",
   "subtitle": "AQA GCSE (9–1) Paper 2 Section B • British Depth Study (8145/2B/A)",
@@ -800,9 +801,7 @@ export default {
           "model_answer": "Source D explains that practical survival outweighed bloodline in January 1066, since a fourteen-year-old lacked the wealth and military strength needed to deter impending foreign invasions.",
           "context": "English women such as Queen Edith and Harold’s mother Gytha held vast lands and helped shape Wessex political alliances.",
           "discussion_prompt": "Would Edgar Ætheling have stood any chance if Tostig and William had delayed invading by five years?",
-          "id": "aqa_norman_england_l01_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_1_sD.mp3",
-          "studio_voice_label": "An Anglo-Saxon Noblewoman Rememb…"
+          "id": "aqa_norman_england_l01_source_d"
         },
         {
           "letter": "E",
@@ -815,9 +814,7 @@ export default {
           "model_answer": "Source E backs Source B by repeating the official Norman legal claim that Edward named William heir and Harold personally swore to uphold it in 1064, branding Harold’s crowning illegal.",
           "context": "William of Poitiers fought as a knight before becoming Duke William’s chaplain and trusted biographer.",
           "discussion_prompt": "What critical facts about Edward’s deathbed and the English Witan does William of Poitiers deliberately leave out?",
-          "id": "aqa_norman_england_l01_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_1_sE.mp3",
-          "studio_voice_label": "William of Poitiers Summarises N…"
+          "id": "aqa_norman_england_l01_source_e"
         }
       ],
       "vocab": [
@@ -1260,19 +1257,19 @@ export default {
             "author": "Adapted from a modern political study of eleventh-century England (2021)",
             "text": "Harold Godwinson’s claim to the English throne in 1066 was entirely weak and illegal. Because he possessed no royal Wessex blood, he seized the crown purely through force and a dubious deathbed rumour, leaving English nobles deeply reluctant to accept him."
           },
-          "question": "How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in January 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "question": "How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
           "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 1",
-          "model": "<p>Interpretation A is convincing about two genuine flaws in Harold Godwinson’s position in January 1066. Unlike Edward the Confessor’s great-nephew Edgar Ætheling, Harold possessed no Anglo-Saxon royal bloodline. Furthermore, his rapid coronation on 6 January beside controversial Archbishop Stigand gave Duke William powerful propaganda: claiming Edward promised Normandy the crown in 1051 and Harold swore a sacred 1064 relic oath, winning Pope Alexander II’s consecrated banner.</p><p>However, calling Harold’s accession illegal and unsupported by English nobles is unconvincing. Under English custom, the Witan legitimately chose an adult defender facing Norse and Norman threats, passing over landless fourteen-year-old Edgar. With witnesses confirming Edward’s deathbed commendation, vast Wessex wealth, and Welsh victories, Harold enjoyed strong English backing—meaning Interpretation A exaggerates his domestic weakness.</p>",
+          "model": "<p>Interpretation A is convincing in recognising two genuine flaws that weakened King Harold II’s position in January 1066. First, unlike young Edgar Ætheling—the great-nephew of Edward the Confessor and grandson of Edmund Ironside—Harold held no hereditary Anglo-Saxon royal bloodline. Second, Harold’s hasty coronation on 6 January, with controversial Archbishop Stigand officiating beside Westminster Abbey, exposed him to fierce Norman propaganda. Duke William insisted Edward had promised him the crown in 1051 and used Harold’s alleged 1064 oath over saintly relics to win Pope Alexander II’s consecrated papal banner.</p><p>However, Interpretation A’s conclusion that Harold seized power illegally without English noble backing is largely unconvincing. In Anglo-Saxon custom, the Witan held legitimate authority to elect an adult defender rather than follow strict primogeniture. Facing immediate invasion threats from Harald Hardrada and Duke William, England’s council rejected fourteen-year-old Edgar—raised in Hungary without estates or soldiers—specifically because Harold controlled more land in Wessex than the crown itself and had proved his generalship in Wales.</p><p>Moreover, eyewitnesses beside Edward’s deathbed confirmed the dying king commended England and Queen Edith to Harold’s protection—a traditional deathbed bequest carrying genuine legal force. Thus, while lacking royal blood left Harold vulnerable to papal and Norman attack, Interpretation A understates the strong legal, military, and Witan support behind his 1066 accession.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Harold had no royal Wessex blood, so his claim was weak. That is true because Edgar Ætheling had royal blood. However, the Witan chose Harold on 6 January 1066 because he was rich and an experienced warrior.</p>",
+              "text": "<p>Interpretation A says Harold had no royal blood so his claim was illegal. Actually Harold was rich and the Witan chose him to fight William and Hardrada.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -1280,7 +1277,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is partly convincing because Harold lacked royal Wessex blood unlike Edward the Confessor’s great-nephew Edgar Ætheling, and Normans attacked his hasty 6 January coronation beside controversial Archbishop Stigand over an alleged 1064 relic oath.</p><p>However, claiming Harold seized power illegally without noble backing exaggerates his weakness. England’s Witan genuinely elected an experienced adult soldier who controlled vast Wessex estates, had beaten Welsh raiders, and received Edward’s deathbed commendation when Norse and Norman fleets threatened.</p>",
+              "text": "<p>Interpretation A is partly convincing because Harold lacked Wessex royal blood unlike fourteen-year-old Edgar Ætheling, and Normans accused him of breaking a 1064 sacred oath. However, it exaggerates his weakness because the Witan genuinely elected him, Edward gave him a deathbed nod, and his wealth and military record made him England’s natural defender.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -1288,7 +1285,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about two genuine flaws in Harold Godwinson’s position in January 1066. Unlike Edward the Confessor’s great-nephew Edgar Ætheling, Harold possessed no Anglo-Saxon royal bloodline. Furthermore, his rapid coronation on 6 January beside controversial Archbishop Stigand gave Duke William powerful propaganda: claiming Edward promised Normandy the crown in 1051 and Harold swore a sacred 1064 relic oath, winning Pope Alexander II’s consecrated banner.</p><p>However, calling Harold’s accession illegal and unsupported by English nobles is unconvincing. Under English custom, the Witan legitimately chose an adult defender facing Norse and Norman threats, passing over landless fourteen-year-old Edgar. With witnesses confirming Edward’s deathbed commendation, vast Wessex wealth, and Welsh victories, Harold enjoyed strong English backing—meaning Interpretation A exaggerates his domestic weakness.</p>",
+              "text": "<p>Interpretation A is convincing in recognising two genuine flaws that weakened King Harold II’s position in January 1066. First, unlike young Edgar Ætheling—the great-nephew of Edward the Confessor and grandson of Edmund Ironside—Harold held no hereditary Anglo-Saxon royal bloodline. Second, Harold’s hasty coronation on 6 January, with controversial Archbishop Stigand officiating beside Westminster Abbey, exposed him to fierce Norman propaganda. Duke William insisted Edward had promised him the crown in 1051 and used Harold’s alleged 1064 oath over saintly relics to win Pope Alexander II’s consecrated papal banner.</p><p>However, Interpretation A’s conclusion that Harold seized power illegally without English noble backing is largely unconvincing. In Anglo-Saxon custom, the Witan held legitimate authority to elect an adult defender rather than follow strict primogeniture. Facing immediate invasion threats from Harald Hardrada and Duke William, England’s council rejected fourteen-year-old Edgar—raised in Hungary without estates or soldiers—specifically because Harold controlled more land in Wessex than the crown itself and had proved his generalship in Wales.</p><p>Moreover, eyewitnesses beside Edward’s deathbed confirmed the dying king commended England and Queen Edith to Harold’s protection—a traditional deathbed bequest carrying genuine legal force. Thus, while lacking royal blood left Harold vulnerable to papal and Norman attack, Interpretation A understates the strong legal, military, and Witan support behind his 1066 accession.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -1300,17 +1297,17 @@ export default {
           "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
           "marks": 8,
           "spag": 0,
-          "question": "Explain what was important about Pope Alexander II’s support for William of Normandy in 1066. [8 marks]",
+          "question": "Explain what was important about support from the Papacy for William of Normandy in 1066. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Pope Alexander II’s support was vital first because it gave Duke William unrivalled moral legitimacy across Christian Europe. Invading a fellow Christian kingdom looked reckless unless blessed by Rome. By promising Church reform and the removal of Archbishop Stigand, William secured a consecrated papal banner—turning a quarrel over Edward’s 1051 promise and Harold’s 1064 relic oath into a holy crusade that weakened Harold’s standing abroad.</p><p>Equally important, papal backing solved William’s severe manpower shortage. Normandy alone lacked enough knights, warhorses, and vessels to conquer a rich realm like England. Armed with Rome’s blessing and promises of English estates, William attracted fighters from Normandy, Brittany, and Flanders to build seven hundred transport ships and kept morale high beneath Halley’s Comet—making the 1066 invasion possible.</p>",
+          "model": "<p>Support from the Papacy—through Pope Alexander II’s endorsement—was hugely important first because it gave Duke William unmatched moral legitimacy across Christian Europe. In eleventh-century politics, invading a Christian kingdom appeared reckless and sinful unless sanctioned by Rome. By promising to reform the English Church and remove Archbishop Stigand—who held office uncanonically—William persuaded Alexander II to grant a consecrated papal banner and ring. This transformed a disputed inheritance quarrel over Edward’s 1051 promise and Harold’s 1064 oath into a holy crusade against an alleged oath-breaker.</p><p>Equally important, papal backing proved decisive in solving William’s practical recruitment crisis. Normandy alone lacked enough knights, horses, and ships to conquer a wealthy kingdom of two million people. Armed with Rome’s blessing and promises of English estates, William swiftly attracted ambitious warriors and mercenaries from Brittany, Flanders, and northern France, helping assemble over seven hundred vessels at Dives and St-Valery.</p><p>Finally, papal hostility weakened King Harold II inside England and abroad, encouraging European rulers to stay neutral while reinforcing morale among Norman troops at Hastings when Halley’s Comet appeared overhead. Therefore, papal backing supplied the religious justification and international manpower essential to launching the 1066 conquest.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Pope Alexander II’s support was important because he gave Duke William a special consecrated banner. This made William’s invasion look like a holy crusade against an oath-breaker and helped him recruit more knights and ships from France to fight King Harold.</p>",
+              "text": "<p>Pope Alexander II gave William a special flag called the papal banner. This was important because knights came to help him fight Harold.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -1318,7 +1315,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Pope Alexander II’s support was important first because granting William a consecrated papal banner transformed an ambitious claim into a holy crusade. By promising to reform the English Church and remove Archbishop Stigand, William painted Harold as a perjured oath-breaker and weakened English support abroad.</p><p>It was also important practically because Normandy alone lacked enough knights and transport ships. Rome’s blessing drew warriors from Normandy, Brittany, and Flanders to build seven hundred ships, giving William the army needed to invade England in 1066.</p>",
+              "text": "<p>Support from the Papacy was important because Pope Alexander II granted William a sacred papal banner, turning an ambitious land grab into a holy crusade. This helped William recruit mercenaries and cavalry from Brittany and Flanders while damaging Harold’s moral standing because Archbishop Stigand was out of favour with Rome.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -1326,7 +1323,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Pope Alexander II’s support was vital first because it gave Duke William unrivalled moral legitimacy across Christian Europe. Invading a fellow Christian kingdom looked reckless unless blessed by Rome. By promising Church reform and the removal of Archbishop Stigand, William secured a consecrated papal banner—turning a quarrel over Edward’s 1051 promise and Harold’s 1064 relic oath into a holy crusade that weakened Harold’s standing abroad.</p><p>Equally important, papal backing solved William’s severe manpower shortage. Normandy alone lacked enough knights, warhorses, and vessels to conquer a rich realm like England. Armed with Rome’s blessing and promises of English estates, William attracted fighters from Normandy, Brittany, and Flanders to build seven hundred transport ships and kept morale high beneath Halley’s Comet—making the 1066 invasion possible.</p>",
+              "text": "<p>Support from the Papacy—through Pope Alexander II’s endorsement—was hugely important first because it gave Duke William unmatched moral legitimacy across Christian Europe. In eleventh-century politics, invading a Christian kingdom appeared reckless and sinful unless sanctioned by Rome. By promising to reform the English Church and remove Archbishop Stigand—who held office uncanonically—William persuaded Alexander II to grant a consecrated papal banner and ring. This transformed a disputed inheritance quarrel over Edward’s 1051 promise and Harold’s 1064 oath into a holy crusade against an alleged oath-breaker.</p><p>Equally important, papal backing proved decisive in solving William’s practical recruitment crisis. Normandy alone lacked enough knights, horses, and ships to conquer a wealthy kingdom of two million people. Armed with Rome’s blessing and promises of English estates, William swiftly attracted ambitious warriors and mercenaries from Brittany, Flanders, and northern France, helping assemble over seven hundred vessels at Dives and St-Valery.</p><p>Finally, papal hostility weakened King Harold II inside England and abroad, encouraging European rulers to stay neutral while reinforcing morale among Norman troops at Hastings when Halley’s Comet appeared overhead. Therefore, papal backing supplied the religious justification and international manpower essential to launching the 1066 conquest.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -1341,14 +1338,14 @@ export default {
           "question": "Write an account of the ways in which the death of Edward the Confessor led to a succession crisis in 1066. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>King Edward the Confessor’s childless death on 5 January 1066 immediately created a dangerous power vacuum over a wealthy, well-taxed kingdom. Although fourteen-year-old Edgar Ætheling carried the closest royal Wessex blood, his Hungarian upbringing left him without estates or military experience. Fearing overseas attack, the Witan passed over Edgar and relied on Edward’s ambiguous deathbed commendation to crown Earl Harold Godwinson on 6 January.</p><p>Harold’s swift coronation then escalated competing foreign claims into two simultaneous invasions. Across the Channel, Duke William denounced Harold as a perjured oath-breaker over 1051 and 1064 pledges, using Stigand’s presence to win Pope Alexander II’s banner and gather seven hundred ships from Normandy, Brittany, and Flanders. Meanwhile, Harold’s vengeful exiled brother Tostig allied with Harald Hardrada’s 1042 pact and three hundred longships—turning an unresolved succession into a two-front war.</p>",
+          "model": "<p>The death of King Edward the Confessor on 5 January 1066 plunged England into crisis because he left no direct royal children to inherit a wealthy, tightly taxed kingdom. Although fourteen-year-old Edgar Ætheling carried the closest royal Wessex bloodline, his Hungarian upbringing left him without estates or military followers. Fearing foreign attack, the Witan passed over Edgar and relied on Edward’s ambiguous deathbed commendation to crown Earl Harold Godwinson of Wessex on 6 January.</p><p>Harold’s rapid coronation immediately escalated rival overseas ambitions into armed conflict. Across the Channel, Duke William of Normandy denounced Harold as an oath-breaker who had sworn on saintly relics in 1064 to honour Edward’s earlier 1051 succession promise. Using Stigand’s presence at Harold’s crowning, William won Pope Alexander II’s consecrated banner and assembled seven hundred ships from Normandy, Brittany, and Flanders.</p><p>Simultaneously, domestic family rivalry opened a deadly second front in the north. Harold’s bitter exiled brother Tostig—ousted from Northumbria in 1065—allied with Norwegian warrior king Harald Hardrada, who claimed England via an old 1042 Scandinavian pact. Thus, Edward’s childless death transformed competing claims and personal vendettas into two simultaneous foreign invasions by September 1066.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>King Edward the Confessor died on 5 January 1066 without leaving any children. The Witan chose Earl Harold Godwinson instead of young Edgar Ætheling. This angered Duke William of Normandy and King Harald Hardrada, so both rulers built huge fleets to invade England.</p>",
+              "text": "<p>Edward the Confessor died in January 1066 with no children. Harold became king the next day, which made William of Normandy and Harald Hardrada very angry so they both built invasion fleets.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -1356,7 +1353,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Edward the Confessor’s childless death on 5 January 1066 left wealthy, well-taxed England with no obvious heir. Although young Edgar Ætheling carried the purest royal blood, the Witan feared foreign fleets and chose experienced Earl Harold Godwinson on 6 January based on Edward’s deathbed commendation.</p><p>This swift coronation immediately triggered rival invasions. Duke William cited a 1051 promise and Harold’s 1064 oath to secure Pope Alexander II’s banner and seven hundred ships, while Harold’s exiled brother Tostig allied with Harald Hardrada’s three hundred Viking longships.</p>",
+              "text": "<p>Edward the Confessor’s childless death in January 1066 immediately divided England because young Edgar Ætheling was passed over by the Witan in favour of Earl Harold Godwinson. Harold’s rapid coronation enraged Duke William, who cited his 1051 promise and 1064 oath to gain papal backing, while Harold’s exiled brother Tostig recruited Harald Hardrada to launch a second invasion.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -1364,7 +1361,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>King Edward the Confessor’s childless death on 5 January 1066 immediately created a dangerous power vacuum over a wealthy, well-taxed kingdom. Although fourteen-year-old Edgar Ætheling carried the closest royal Wessex blood, his Hungarian upbringing left him without estates or military experience. Fearing overseas attack, the Witan passed over Edgar and relied on Edward’s ambiguous deathbed commendation to crown Earl Harold Godwinson on 6 January.</p><p>Harold’s swift coronation then escalated competing foreign claims into two simultaneous invasions. Across the Channel, Duke William denounced Harold as a perjured oath-breaker over 1051 and 1064 pledges, using Stigand’s presence to win Pope Alexander II’s banner and gather seven hundred ships from Normandy, Brittany, and Flanders. Meanwhile, Harold’s vengeful exiled brother Tostig allied with Harald Hardrada’s 1042 pact and three hundred longships—turning an unresolved succession into a two-front war.</p>",
+              "text": "<p>The death of King Edward the Confessor on 5 January 1066 plunged England into crisis because he left no direct royal children to inherit a wealthy, tightly taxed kingdom. Although fourteen-year-old Edgar Ætheling carried the closest royal Wessex bloodline, his Hungarian upbringing left him without estates or military followers. Fearing foreign attack, the Witan passed over Edgar and relied on Edward’s ambiguous deathbed commendation to crown Earl Harold Godwinson of Wessex on 6 January.</p><p>Harold’s rapid coronation immediately escalated rival overseas ambitions into armed conflict. Across the Channel, Duke William of Normandy denounced Harold as an oath-breaker who had sworn on saintly relics in 1064 to honour Edward’s earlier 1051 succession promise. Using Stigand’s presence at Harold’s crowning, William won Pope Alexander II’s consecrated banner and assembled seven hundred ships from Normandy, Brittany, and Flanders.</p><p>Simultaneously, domestic family rivalry opened a deadly second front in the north. Harold’s bitter exiled brother Tostig—ousted from Northumbria in 1065—allied with Norwegian warrior king Harald Hardrada, who claimed England via an old 1042 Scandinavian pact. Thus, Edward’s childless death transformed competing claims and personal vendettas into two simultaneous foreign invasions by September 1066.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -1582,7 +1579,7 @@ export default {
             "stat": "8m Stems · 0 SPaG",
             "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Analytical Account (Q3)</strong> answers.",
             "spoken": "AQA Paper 2B Exam and Judgement. Apply Stages 1 to 5 evidence to Interpretation Question 1, Importance Question 2, and Analytical Account Question 3.",
-            "question": "How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in January 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "question": "How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
             "svgConfig": {
               "type": "flow",
               "kicker": "AQA PAPER 2B EXAM SKILLS",
@@ -2020,9 +2017,7 @@ export default {
           "model_answer": "Source D explicitly notes that Harold engaged William too hastily \"before all his folk had come,\" leaving his army understrength while William’s Hastings castle anchored Norman control.",
           "context": "English chroniclers often blamed national sins alongside practical mistakes like marching south before Edwin and Morcar arrived.",
           "discussion_prompt": "Why did the English monk record \"great slaughter on either hand\" rather than claiming Normans won easily?",
-          "id": "aqa_norman_england_l02_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_2_sD.mp3",
-          "studio_voice_label": "The Anglo-Saxon Chronicle (D) Mo…"
+          "id": "aqa_norman_england_l02_source_d"
         },
         {
           "letter": "E",
@@ -2035,9 +2030,7 @@ export default {
           "model_answer": "Source E explains that direct attacks could not pierce the dense Saxon shieldwall (\"forest of lances\"), forcing William to use deliberate feigned retreats that tricked defenders off the ridge.",
           "context": "Calling English warriors \"barbarians\" reflects Norman propaganda portraying the invasion as civilising and divinely guided.",
           "discussion_prompt": "Could raw part-time fyrd troops tell a genuine Breton panic apart from a staged feigned retreat?",
-          "id": "aqa_norman_england_l02_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_2_sE.mp3",
-          "studio_voice_label": "William of Poitiers Describes th…"
+          "id": "aqa_norman_england_l02_source_e"
         }
       ],
       "vocab": [
@@ -2471,19 +2464,19 @@ export default {
             "author": "Adapted from a modern military survey of 1066 (2018)",
             "text": "William won at Hastings simply because King Harold’s army was worn out and second-rate. Exhausted after Stamford Bridge and lacking proper soldiers, the English shieldwall crumbled swiftly before superior Norman knights."
           },
-          "question": "How convincing is Interpretation A about why Duke William won the Battle of Hastings? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "question": "How convincing is Interpretation A about why William of Normandy won the Battle of Hastings? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
           "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 2",
-          "model": "<p>Interpretation A is convincing regarding the heavy strain placed on King Harold’s forces before 14 October 1066. Fighting at Stamford Bridge on 25 September after a 190-mile forced march cost Harold irreplaceable elite housecarls, and he rushed back south through London without waiting for Earls Edwin and Morcar’s fresh northern levies—leaving weary men and part-time fyrd spearmen facing William.</p><p>However, claiming Harold’s army was second-rate and crumbled swiftly is unconvincing. Atop steep Senlac Ridge, shielded by Anderida forest and muddy valleys, the tightly locked shieldwall of Danish battle-axes repelled hours of uphill attacks and even panicked Breton horsemen. Only when William lifted his nasal helmet to rally knights and combined overhead archery with deliberate feigned retreats did the ridge fall—proving Norman tactics mattered as much as English fatigue.</p>",
+          "model": "<p>Interpretation A is convincing in pointing out the heavy toll placed on King Harold’s army before 14 October 1066. After fighting a brutal pitched battle at Stamford Bridge on 25 September—killing Harald Hardrada and Tostig at severe cost to England’s elite housecarls—Harold marched roughly 250 miles south through London without waiting for fresh northern levies under Earls Edwin and Morcar. Many soldiers defending Senlac Ridge were weary footmen or lightly equipped part-time fyrd militia facing fresher Norman mercenaries, horses, and archers.</p><p>However, Interpretation A’s claim that Harold’s soldiers were \"second-rate\" and crumbled swiftly is thoroughly unconvincing. For nearly six hours, Harold’s tightly locked shieldwall of Danish battle-axes and kite shields atop steep Senlac Ridge—shielded on both flanks by boggy stream valleys—repelled uphill waves of Norman infantry and Breton cavalry. Around midday, Breton horsemen actually fled downhill in panic until William lifted his nasal helmet to rally them.</p><p>Rather than collapsing easily, the English line broke only through disciplined Norman military innovations and tactical leadership. William coordinated combined arms—using deliberate feigned retreats to entice raw fyrdmen off the high ground while archers rained plunging arrows overhead—until knights pierced the thinned crest and killed Harold late in the day. Therefore, while exhaustion mattered, Interpretation A seriously underestimates both English stubbornness and Norman tactical skill.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says William won easily because Harold’s soldiers were tired after Stamford Bridge. That is partly true because Harold lost good warriors there, though his shieldwall fought very hard on Senlac Ridge until feigned retreats tricked them.</p>",
+              "text": "<p>Interpretation A says Harold only lost because his soldiers were tired and weak. Actually Harold fought hard for six hours on a hill and William used archers and feigned retreats.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -2491,7 +2484,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about English exhaustion before 14 October 1066. After marching 190 miles north to crush Hardrada at Stamford Bridge on 25 September, Harold lost elite housecarls and hurried south without fresh northern levies.</p><p>However, calling Harold’s men second-rate and easily beaten is unconvincing. Atop steep Senlac Ridge, locked housecarl axes held off uphill charges and panicked Breton knights until William rallied his men and used high-angle archery and feigned retreats.</p>",
+              "text": "<p>Interpretation A is partly convincing because Stamford Bridge really did exhaust Harold’s men after a 190-mile march and cost him elite housecarls, forcing him to rely heavily on part-time fyrd troops. However, claiming the English army was \"second-rate\" and crumbled swiftly is unconvincing because Harold’s shieldwall held steep Senlac Ridge for six hours until William used feigned retreats and high-angle archery.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -2499,7 +2492,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing regarding the heavy strain placed on King Harold’s forces before 14 October 1066. Fighting at Stamford Bridge on 25 September after a 190-mile forced march cost Harold irreplaceable elite housecarls, and he rushed back south through London without waiting for Earls Edwin and Morcar’s fresh northern levies—leaving weary men and part-time fyrd spearmen facing William.</p><p>However, claiming Harold’s army was second-rate and crumbled swiftly is unconvincing. Atop steep Senlac Ridge, shielded by Anderida forest and muddy valleys, the tightly locked shieldwall of Danish battle-axes repelled hours of uphill attacks and even panicked Breton horsemen. Only when William lifted his nasal helmet to rally knights and combined overhead archery with deliberate feigned retreats did the ridge fall—proving Norman tactics mattered as much as English fatigue.</p>",
+              "text": "<p>Interpretation A is convincing in pointing out the heavy toll placed on King Harold’s army before 14 October 1066. After fighting a brutal pitched battle at Stamford Bridge on 25 September—killing Harald Hardrada and Tostig at severe cost to England’s elite housecarls—Harold marched roughly 250 miles south through London without waiting for fresh northern levies under Earls Edwin and Morcar. Many soldiers defending Senlac Ridge were weary footmen or lightly equipped part-time fyrd militia facing fresher Norman mercenaries, horses, and archers.</p><p>However, Interpretation A’s claim that Harold’s soldiers were \"second-rate\" and crumbled swiftly is thoroughly unconvincing. For nearly six hours, Harold’s tightly locked shieldwall of Danish battle-axes and kite shields atop steep Senlac Ridge—shielded on both flanks by boggy stream valleys—repelled uphill waves of Norman infantry and Breton cavalry. Around midday, Breton horsemen actually fled downhill in panic until William lifted his nasal helmet to rally them.</p><p>Rather than collapsing easily, the English line broke only through disciplined Norman military innovations and tactical leadership. William coordinated combined arms—using deliberate feigned retreats to entice raw fyrdmen off the high ground while archers rained plunging arrows overhead—until knights pierced the thinned crest and killed Harold late in the day. Therefore, while exhaustion mattered, Interpretation A seriously underestimates both English stubbornness and Norman tactical skill.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -2514,14 +2507,14 @@ export default {
           "question": "Explain what was important about castles and military innovations during the 1066 campaign. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Pre-cut motte-and-bailey castles were crucial military innovations during the opening days of William’s invasion. Unlike large Anglo-Saxon walled burhs, Norman engineers raised timber strongholds within days inside Pevensey’s Roman walls and atop a mound at Hastings after 28 September. These secure bases protected William’s seven hundred transport ships and supply line back to Normandy while allowing knights to burn Harold’s Sussex estates—goading the king into fighting on 14 October without northern reinforcements.</p><p>On the battlefield itself, combined-arms innovations broke England’s traditional infantry shieldwall. Trained Norman knights fought as coordinated cavalry squadrons from high stirrups, supported by massed bowmen and crossbowmen firing steep overhead volleys. When steep terrain stalled morning assaults, William turned Breton panic into deliberate feigned retreats that dragged fyrdmen off Senlac Ridge—enabling horsemen to slay Harold and secure Christmas coronation.</p>",
+          "model": "<p>Rapid-build motte-and-bailey castles proved vital military innovations during the opening fortnight of Duke William’s campaign. Unlike Anglo-Saxon England’s large walled burhs, which took years to raise and many men to defend, Norman engineers shipped pre-cut timber fortifications across the Channel and threw up strongholds instantly inside Pevensey’s Roman walls and atop Hastings hill. These secure bases guarded William’s seven hundred transport ships and supply lifeline back to Normandy, allowing knights to raid Sussex and force exhausted King Harold into attacking before northern reinforcements arrived.</p><p>On the battlefield of Hastings itself, combined-arms innovations—mounted shock cavalry working closely with massed archers and crossbowmen—proved decisive against a traditional infantry shieldwall. Trained Norman warhorses carried knights fighting as coordinated squadrons, whereas English warriors dismounted to fight on foot. When steep terrain blunted morning charges, William turned mounted mobility into disciplined feigned retreats, drawing impatient fyrdmen down Senlac Ridge while overhead archery thinned the front rank.</p><p>Together, castles secured the invasion foothold before 14 October and combined-arms tactics won the battle, leaving William free to build chains of castles across conquered England afterward.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Castles and military innovations were important because William built pre-cut wooden castles at Pevensey and Hastings to guard his ships and supplies. At Hastings, Norman cavalry on warhorses and massed archers helped William break the Anglo-Saxon shieldwall and win England.</p>",
+              "text": "<p>Castles and military innovations were important because William built wooden castles at Pevensey and Hastings and used cavalry and archers to defeat Harold.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -2529,7 +2522,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Rapid-build motte-and-bailey castles were important after landing on 28 September because pre-cut timber forts inside Pevensey’s Roman walls and at Hastings guarded William’s ships and supply line back to Normandy, while allowing knights to raid Sussex and force Harold into battle without northern levies.</p><p>At Hastings, Norman military innovations—heavily armoured cavalry working with massed archers—proved equally vital. When morning charges failed uphill against the shieldwall, William combined high-angle arrow volleys with feigned retreats to drag defenders down Senlac Ridge and win the throne.</p>",
+              "text": "<p>Castles were important upon landing because portable timber motte-and-bailey forts at Pevensey and Hastings secured William’s Channel ships and supplies while baiting Harold south. Cavalry and massed archers were also vital military innovations at Hastings because knights carried out feigned retreats and archers fired high-angle volleys to break Harold’s shieldwall.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -2537,7 +2530,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Pre-cut motte-and-bailey castles were crucial military innovations during the opening days of William’s invasion. Unlike large Anglo-Saxon walled burhs, Norman engineers raised timber strongholds within days inside Pevensey’s Roman walls and atop a mound at Hastings after 28 September. These secure bases protected William’s seven hundred transport ships and supply line back to Normandy while allowing knights to burn Harold’s Sussex estates—goading the king into fighting on 14 October without northern reinforcements.</p><p>On the battlefield itself, combined-arms innovations broke England’s traditional infantry shieldwall. Trained Norman knights fought as coordinated cavalry squadrons from high stirrups, supported by massed bowmen and crossbowmen firing steep overhead volleys. When steep terrain stalled morning assaults, William turned Breton panic into deliberate feigned retreats that dragged fyrdmen off Senlac Ridge—enabling horsemen to slay Harold and secure Christmas coronation.</p>",
+              "text": "<p>Rapid-build motte-and-bailey castles proved vital military innovations during the opening fortnight of Duke William’s campaign. Unlike Anglo-Saxon England’s large walled burhs, which took years to raise and many men to defend, Norman engineers shipped pre-cut timber fortifications across the Channel and threw up strongholds instantly inside Pevensey’s Roman walls and atop Hastings hill. These secure bases guarded William’s seven hundred transport ships and supply lifeline back to Normandy, allowing knights to raid Sussex and force exhausted King Harold into attacking before northern reinforcements arrived.</p><p>On the battlefield of Hastings itself, combined-arms innovations—mounted shock cavalry working closely with massed archers and crossbowmen—proved decisive against a traditional infantry shieldwall. Trained Norman warhorses carried knights fighting as coordinated squadrons, whereas English warriors dismounted to fight on foot. When steep terrain blunted morning charges, William turned mounted mobility into disciplined feigned retreats, drawing impatient fyrdmen down Senlac Ridge while overhead archery thinned the front rank.</p><p>Together, castles secured the invasion foothold before 14 October and combined-arms tactics won the battle, leaving William free to build chains of castles across conquered England afterward.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -2552,14 +2545,14 @@ export default {
           "question": "Write an account of the ways in which King Harold II’s fortunes changed between Stamford Bridge and his death at Hastings. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>In late September 1066, King Harold II stood at the height of his success. After Hardrada and Tostig beat northern earls at Gate Fulford, Harold forced-marched 190 miles in four days to catch the Vikings without chainmail at Stamford Bridge on 25 September, killing both leaders so only twenty-four of three hundred longships escaped. Yet victory carried hidden ruin: losing irreplaceable housecarls left England vulnerable when wind carried William into unopposed Pevensey three days later.</p><p>Instead of waiting in London for Edwin and Morcar’s northern troops, Harold was goaded by William’s Pevensey and Hastings castles and Sussex raids into seizing Senlac Ridge on 13 October. Although his shieldwall held for hours and panicked Breton cavalry at midday, William rallied his ranks, paired overhead archery with deliberate feigned retreats, and slew Harold beside his brothers—turning triumph into conquest.</p>",
+          "model": "<p>In late September 1066, King Harold II appeared triumphant. After his southern fleet stood down and Hardrada struck northern England, Harold forced-marched roughly 190 miles in four days to catch the Vikings unarmoured at the Battle of Stamford Bridge on 25 September. His housecarls killed both Harald Hardrada and Tostig, leaving only twenty-four of three hundred Norse longships to sail home.</p><p>Yet victory carried fatal hidden costs just three days later when fair winds carried Duke William’s fleet unopposed into Pevensey on 28 September. William rapidly built wooden castles at Pevensey and Hastings and ravaged Harold’s Sussex estates. Instead of resting his depleted housecarls or waiting in London for Edwin and Morcar’s levies, Harold raced south to block the road at Senlac Ridge on 13 October.</p><p>During six brutal hours on 14 October, Harold’s steep shieldwall nearly held victory within reach, even panicking William’s Breton flank. However, Duke William rallied his knights, combined high-angle archery with repeated feigned retreats to thin the Saxon line, and broke through late in the afternoon—slaying Harold beside his brothers and turning northern triumph into total conquest.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>On 25 September 1066 Harold won a huge victory over Harald Hardrada at Stamford Bridge. Three days later William landed at Pevensey. Harold marched south quickly and fought at Hastings on 14 October, where he was killed and England fell.</p>",
+              "text": "<p>Harold beat Harald Hardrada at Stamford Bridge on 25 September 1066. Then William landed at Pevensey so Harold marched south and fought at Hastings on 14 October, where he was killed.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -2567,7 +2560,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Harold’s fortunes peaked on 25 September 1066 when a 190-mile forced march caught Hardrada unarmoured at Stamford Bridge, killing both Hardrada and Tostig and leaving just twenty-four Viking longships. Yet this triumph cost Harold elite housecarls just days before William landed unopposed at Pevensey on 28 September.</p><p>Provoked by William’s coastal castles and Sussex raids, Harold rushed south without Edwin and Morcar’s northern levies to hold Senlac Ridge on 14 October, where Norman archers and feigned retreats broke his shieldwall and killed him.</p>",
+              "text": "<p>Harold’s fortunes peaked on 25 September 1066 when his surprise 190-mile march crushed Hardrada and Tostig at Stamford Bridge. However, William’s unopposed Pevensey landing three days later forced Harold into a hurried southern march without fresh northern troops, ending in defeat at Hastings when Norman feigned retreats and archers broke his shieldwall.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -2575,7 +2568,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>In late September 1066, King Harold II stood at the height of his success. After Hardrada and Tostig beat northern earls at Gate Fulford, Harold forced-marched 190 miles in four days to catch the Vikings without chainmail at Stamford Bridge on 25 September, killing both leaders so only twenty-four of three hundred longships escaped. Yet victory carried hidden ruin: losing irreplaceable housecarls left England vulnerable when wind carried William into unopposed Pevensey three days later.</p><p>Instead of waiting in London for Edwin and Morcar’s northern troops, Harold was goaded by William’s Pevensey and Hastings castles and Sussex raids into seizing Senlac Ridge on 13 October. Although his shieldwall held for hours and panicked Breton cavalry at midday, William rallied his ranks, paired overhead archery with deliberate feigned retreats, and slew Harold beside his brothers—turning triumph into conquest.</p>",
+              "text": "<p>In late September 1066, King Harold II appeared triumphant. After his southern fleet stood down and Hardrada struck northern England, Harold forced-marched roughly 190 miles in four days to catch the Vikings unarmoured at the Battle of Stamford Bridge on 25 September. His housecarls killed both Harald Hardrada and Tostig, leaving only twenty-four of three hundred Norse longships to sail home.</p><p>Yet victory carried fatal hidden costs just three days later when fair winds carried Duke William’s fleet unopposed into Pevensey on 28 September. William rapidly built wooden castles at Pevensey and Hastings and ravaged Harold’s Sussex estates. Instead of resting his depleted housecarls or waiting in London for Edwin and Morcar’s levies, Harold raced south to block the road at Senlac Ridge on 13 October.</p><p>During six brutal hours on 14 October, Harold’s steep shieldwall nearly held victory within reach, even panicking William’s Breton flank. However, Duke William rallied his knights, combined high-angle archery with repeated feigned retreats to thin the Saxon line, and broke through late in the afternoon—slaying Harold beside his brothers and turning northern triumph into total conquest.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -2793,7 +2786,7 @@ export default {
             "stat": "8m Stems · 0 SPaG",
             "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Analytical Account (Q3)</strong> answers.",
             "spoken": "AQA Paper 2B Exam and Judgement. Apply Stages 1 to 5 evidence to Interpretation Question 1, Importance Question 2, and Analytical Account Question 3.",
-            "question": "How convincing is Interpretation A about why Duke William won the Battle of Hastings? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "question": "How convincing is Interpretation A about why William of Normandy won the Battle of Hastings? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
             "svgConfig": {
               "type": "flow",
               "kicker": "AQA PAPER 2B EXAM SKILLS",
@@ -3192,11 +3185,11 @@ export default {
         },
         {
           "letter": "B",
-          "title": "Source B: Eleventh-Century Decorated Viking Sword Hilt",
+          "title": "Viking Iron Broadsword & Bearded Battle-Axe",
           "type": "image",
           "image": "/images/aqa_norman_england/l03_viking_sword_axe.jpg",
           "image_alt": "Preserved iron medieval broadsword and curved bearded battle-axe displayed side by side",
-          "caption": "Eleventh-century Scandinavian iron sword hilt with ornate metal grip and pommel, typical prestige weaponry carried by Anglo-Danish rebels and Sweyn’s warriors in 1069–71 (CC BY-SA 3.0).",
+          "caption": "Eleventh-century Scandinavian iron broadsword and bearded battle-axe, typical weaponry carried by Anglo-Danish rebels and Sweyn’s fleets in 1069–71 (CC BY-SA 3.0).",
           "provenance": "Surviving medieval Scandinavian steel weaponry from northern European collections.",
           "question_badge": "Material Evidence",
           "question": "Why did weaponry like Source B make the northern and Ely revolts so dangerous for Normans?",
@@ -3231,9 +3224,7 @@ export default {
           "model_answer": "Source D reveals that Orderic Vitalis—despite serving a Norman monastery—condemned William’s winter scorched-earth policy as unrestrained cruelty that starved innocent farming families alongside armed rebels.",
           "context": "Orderic had an English mother and Norman father, giving him sharp empathy for devastated northern villagers.",
           "discussion_prompt": "Does Orderic’s figure of 100,000 dead prove exact numbers, or convey the horrific scale remembered fifty years later?",
-          "id": "aqa_norman_england_l03_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_3_sD.mp3",
-          "studio_voice_label": "Orderic Vitalis Condemns the Har…"
+          "id": "aqa_norman_england_l03_source_d"
         },
         {
           "letter": "E",
@@ -3246,9 +3237,7 @@ export default {
           "model_answer": "Source E shows that English villagers and monks viewed new French abbots arriving with armed soldiers as foreign invaders, driving local people to back Hereward’s resistance at Ely.",
           "context": "Notice how Abbot Turold arrived at Peterborough with 160 armed knights—showing Church takeovers relied on military force.",
           "discussion_prompt": "Why did Ely monks eventually help William’s soldiers find a path across the marshes in 1071?",
-          "id": "aqa_norman_england_l03_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_3_sE.mp3",
-          "studio_voice_label": "Peterborough Chronicle Account o…"
+          "id": "aqa_norman_england_l03_source_e"
         }
       ],
       "vocab": [
@@ -3687,14 +3676,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 3",
-          "model": "<p>Interpretation A is convincing regarding William I’s ruthless terror when northern defiance exploded in 1069. After rebels around Edgar Ætheling and King Sweyn’s Danes killed Norman troops at Durham and York, William unleashed the winter 1069–70 Harrying of the North—burning barns, smashing ploughs, and slaughtering herds so up to a hundred thousand starved and Yorkshire stayed marked waste in 1086.</p><p>However, claiming William ruled solely through scorched-earth violence without negotiation or local support is unconvincing. After an eighteen-day siege at Exeter in 1068, he granted generous surrender terms while building Rougemont Castle, and he repeatedly paid Danish fleets silver to sail away in 1069 and 1070. Above all, planting five hundred motte-and-bailey castles, creating Marcher earldoms, and deploying loyal English fyrd troops under Lanfranc in 1075 proved control mixed terror with diplomacy and institutions.</p>",
+          "model": "<p>Interpretation A is highly convincing regarding William I’s terrifying response to major northern defiance. When northern rebels backed Edgar Ætheling and Sweyn’s Danes slaughtered York’s garrison in 1069, William abandoned patience and unleashed the Harrying of the North over winter 1069–70. Burning barns, smashing ploughs, and slaughtering herds left Yorkshire devastated—still marked \"waste\" by Domesday scribes sixteen years later—and shattered future northern rebellion by mass starvation.</p><p>However, Interpretation A’s claim that William relied \"solely\" on scorched-earth cruelty without negotiation or local backing is unconvincing. During the 1068 eighteen-day siege of Exeter, for example, William spared citizens’ lives and property once they yielded, preferring visible stone and timber intimidation—building Rougemont Castle over the gate—rather than pointless destruction. Similarly, he repeatedly resolved Danish threats through hard silver bribes rather than bloody coastal slaughter, buying Sweyn’s ships away in both 1069 and 1070.</p><p>Above all, William controlled England through permanent institutional structures: throwing up roughly five hundred motte-and-bailey castles, creating autonomous Marcher earldoms at Chester, Shrewsbury, and Hereford, and keeping native English fyrd militias loyal. By 1075, English soldiers under Archbishop Lanfranc actively helped crush the Revolt of the Earls. Thus, while ruthless terror crushed Yorkshire, strategic castles, diplomacy, and selective mercy mattered equally.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says William only kept control through terror like the Harrying of the North. That was true in Yorkshire where thousands starved, yet William also built five hundred castles and gave Exeter generous peace terms.</p>",
+              "text": "<p>Interpretation A says William only used extreme violence like the Harrying of the North. That is partly true because thousands starved in Yorkshire, though he also built castles and spared Exeter.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -3702,7 +3691,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about the Harrying of the North in 1069–70, when northern rebels and Danish ships burned York’s castles and William responded by destroying crops, ploughs, and cattle so Yorkshire became Domesday waste.</p><p>However, saying he used solely terror without negotiation or local backing is unconvincing. William spared Exeter on fair terms in 1068, bribed Danish fleets in 1069 and 1070, built five hundred castles, and used English fyrd troops in 1075.</p>",
+              "text": "<p>Interpretation A is convincing about the Harrying of the North in 1069–70, when William’s columns burned crops and killed livestock so over 100,000 starved across Yorkshire. However, it exaggerates by saying he used \"solely\" scorched-earth terror, because William also relied on motte-and-bailey castles, Marcher earldoms, bribes to Danish fleets, and generous surrender terms at Exeter.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -3710,7 +3699,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing regarding William I’s ruthless terror when northern defiance exploded in 1069. After rebels around Edgar Ætheling and King Sweyn’s Danes killed Norman troops at Durham and York, William unleashed the winter 1069–70 Harrying of the North—burning barns, smashing ploughs, and slaughtering herds so up to a hundred thousand starved and Yorkshire stayed marked waste in 1086.</p><p>However, claiming William ruled solely through scorched-earth violence without negotiation or local support is unconvincing. After an eighteen-day siege at Exeter in 1068, he granted generous surrender terms while building Rougemont Castle, and he repeatedly paid Danish fleets silver to sail away in 1069 and 1070. Above all, planting five hundred motte-and-bailey castles, creating Marcher earldoms, and deploying loyal English fyrd troops under Lanfranc in 1075 proved control mixed terror with diplomacy and institutions.</p>",
+              "text": "<p>Interpretation A is highly convincing regarding William I’s terrifying response to major northern defiance. When northern rebels backed Edgar Ætheling and Sweyn’s Danes slaughtered York’s garrison in 1069, William abandoned patience and unleashed the Harrying of the North over winter 1069–70. Burning barns, smashing ploughs, and slaughtering herds left Yorkshire devastated—still marked \"waste\" by Domesday scribes sixteen years later—and shattered future northern rebellion by mass starvation.</p><p>However, Interpretation A’s claim that William relied \"solely\" on scorched-earth cruelty without negotiation or local backing is unconvincing. During the 1068 eighteen-day siege of Exeter, for example, William spared citizens’ lives and property once they yielded, preferring visible stone and timber intimidation—building Rougemont Castle over the gate—rather than pointless destruction. Similarly, he repeatedly resolved Danish threats through hard silver bribes rather than bloody coastal slaughter, buying Sweyn’s ships away in both 1069 and 1070.</p><p>Above all, William controlled England through permanent institutional structures: throwing up roughly five hundred motte-and-bailey castles, creating autonomous Marcher earldoms at Chester, Shrewsbury, and Hereford, and keeping native English fyrd militias loyal. By 1075, English soldiers under Archbishop Lanfranc actively helped crush the Revolt of the Earls. Thus, while ruthless terror crushed Yorkshire, strategic castles, diplomacy, and selective mercy mattered equally.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -3725,14 +3714,14 @@ export default {
           "question": "Explain what was important about the Harrying of the North (1069–70) for Norman control of England. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>The Harrying of the North (1069–70) was militarily decisive because it permanently destroyed England’s most dangerous rebellion and invasion corridor. Throughout 1069, northern rebels supporting Edgar Ætheling had teamed up with Scottish allies and King Sweyn’s two hundred Danish longships to murder Earl Robert Cumin in Durham and storm York’s castles. By torching barns, smashing iron ploughs, and killing cattle across Yorkshire and Durham, William made it impossible for local armies or Viking fleets to feed themselves there again.</p><p>Equally important, the Harrying transformed northern landholding and terrified England into submission. With chroniclers claiming up to a hundred thousand starved and vast estates still recorded as waste in 1086, William eliminated native northern elites and planted loyal Norman barons behind stone fortresses like Richmond—ending serious northern risings for good.</p>",
+          "model": "<p>The Harrying of the North (winter 1069–70) was militarily vital because it permanently destroyed England’s most dangerous invasion corridor. Throughout 1069, northern English rebels around Edgar Ætheling had repeatedly teamed up with King Sweyn’s Danish longships and Scottish armies, wiping out Norman earls at Durham and burning York’s wooden mottes. By systematically torching barns, smashing iron ploughs, and slaughtering livestock across Yorkshire, William ensured neither local rebels nor foreign Danish fleets could ever live off the land in northern England again.</p><p>Equally important, the Harrying reshaped northern landholding and terrified the rest of England into submission. With tens of thousands dead or reduced to slavery and vast estates left recorded as \"waste\" in the 1086 Domesday Book, William swept away surviving Anglo-Saxon regional elites and planted loyal Norman barons inside fortified stone keeps such as Richmond and Durham.</p><p>While heavy moral guilt haunted Norman chroniclers like Orderic Vitalis, no northern English rising ever again threatened Norman kingship after 1070, proving ruthless terror had secured William’s northern frontier.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>The Harrying of the North was important because King William burned villages, barns, seed grain, and farm animals across Yorkshire during winter 1069–70. Many thousands of people starved to death, and northern English rebels could never fight Norman armies again.</p>",
+              "text": "<p>The Harrying of the North was important because William burned farms and crops in Yorkshire so many people died and northern rebels stopped fighting him.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -3740,7 +3729,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>The Harrying of the North was important militarily because burning barns, seed grain, iron ploughs, and cattle in winter 1069–70 destroyed Yorkshire’s food supply, stopping northern rebels supporting Edgar Ætheling and King Sweyn’s two hundred Danish ships from surviving there again.</p><p>It was also important politically because mass starvation and devastation wiped out surviving Anglo-Saxon northern elites. This allowed King William to hand ruined estates to loyal Norman barons, plant strongholds like Richmond across the North, and end major northern risings.</p>",
+              "text": "<p>The Harrying of the North was important because burning Yorkshire’s harvests, ploughs, and cattle starved rebels and ended any base for future Danish or Scottish invasions. It was also important politically because William removed remaining Anglo-Saxon northern lords and handed vast devastated estates to loyal Norman barons.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -3748,7 +3737,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>The Harrying of the North (1069–70) was militarily decisive because it permanently destroyed England’s most dangerous rebellion and invasion corridor. Throughout 1069, northern rebels supporting Edgar Ætheling had teamed up with Scottish allies and King Sweyn’s two hundred Danish longships to murder Earl Robert Cumin in Durham and storm York’s castles. By torching barns, smashing iron ploughs, and killing cattle across Yorkshire and Durham, William made it impossible for local armies or Viking fleets to feed themselves there again.</p><p>Equally important, the Harrying transformed northern landholding and terrified England into submission. With chroniclers claiming up to a hundred thousand starved and vast estates still recorded as waste in 1086, William eliminated native northern elites and planted loyal Norman barons behind stone fortresses like Richmond—ending serious northern risings for good.</p>",
+              "text": "<p>The Harrying of the North (winter 1069–70) was militarily vital because it permanently destroyed England’s most dangerous invasion corridor. Throughout 1069, northern English rebels around Edgar Ætheling had repeatedly teamed up with King Sweyn’s Danish longships and Scottish armies, wiping out Norman earls at Durham and burning York’s wooden mottes. By systematically torching barns, smashing iron ploughs, and slaughtering livestock across Yorkshire, William ensured neither local rebels nor foreign Danish fleets could ever live off the land in northern England again.</p><p>Equally important, the Harrying reshaped northern landholding and terrified the rest of England into submission. With tens of thousands dead or reduced to slavery and vast estates left recorded as \"waste\" in the 1086 Domesday Book, William swept away surviving Anglo-Saxon regional elites and planted loyal Norman barons inside fortified stone keeps such as Richmond and Durham.</p><p>While heavy moral guilt haunted Norman chroniclers like Orderic Vitalis, no northern English rising ever again threatened Norman kingship after 1070, proving ruthless terror had secured William’s northern frontier.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -3763,14 +3752,14 @@ export default {
           "question": "Write an account of the ways in which King William dealt with English and Norman rebellions between 1067 and 1075. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Between 1067 and 1068, King William contained scattered early revolts—sparked by Danegeld taxes and Bishop Odo’s land grabs—through speed, castles, and calculated mercy. After Eadric the Wild raided Hereford, William besieged Gytha’s Exeter for eighteen days in early 1068, granting lenient surrender terms while raising Rougemont Castle, then forced Earls Edwin and Morcar to submit by planting mottes at Warwick and Nottingham.</p><p>However, when Edgar Ætheling joined King Sweyn’s two hundred Danish ships to storm York in 1069, William escalated sharply. Buying off the Danes, he crushed Yorkshire through the 1069–70 Harrying of the North before building a two-mile timber bridge and bribing Ely monks to defeat Hereward the Wake in 1071. Consequently, by 1075 royal authority was strong enough for regent Lanfranc and English fyrd troops to defeat rebellious Norman earls, ending major risings after Waltheof’s 1076 execution.</p>",
+          "model": "<p>Between 1067 and 1068, King William I met scattered early revolts with speed, tactical concessions, and instant fortification. After Eadric the Wild raided the Welsh frontier in 1067 and Gytha rallied Exeter against heavy taxes in early 1068, William marched swiftly through winter mud, took Exeter after an eighteen-day siege on fair terms, and built Rougemont Castle. Weeks later, raising castles at Warwick and Nottingham forced Earls Edwin and Morcar to yield without major bloodshed.</p><p>However, when Edgar Ætheling joined King Sweyn’s two hundred Danish ships to slaughter York’s garrison in 1069, William escalated to total terror. He bribed the Danes with silver, rebuilt York’s mottes, and ordered the 1069–70 Harrying of the North—starving Yorkshire into wasteland before bridging two miles of Cambridgeshire marshland and bribing local monks to crush Hereward the Wake’s final native stand at Ely in 1071.</p><p>By 1075, this castle-backed authority proved strong enough to survive betrayal from within. When disgruntled Norman earls Ralph and Roger plotted the Revolt of the Earls alongside Waltheof, Archbishop Lanfranc and loyal English fyrd forces quickly blocked the rebels, leading to Waltheof’s 1076 execution and final peace.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>In 1068 King William besieged Exeter for eighteen days and built castles to defeat Edwin and Morcar. When York rebelled in 1069 he paid off the Danes and harried the North. Later he beat Hereward at Ely in 1071 and stopped the 1075 Revolt of the Earls.</p>",
+              "text": "<p>First William besieged Exeter in 1068 and built castles. In 1069 he harried the North after York rebelled. In 1071 he defeated Hereward at Ely, and in 1075 Lanfranc stopped three earls.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -3778,7 +3767,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>In 1067–68 King William ended early revolts swiftly, taking Exeter after an eighteen-day siege on fair terms and building Rougemont Castle, then raising mottes at Warwick and Nottingham to force Earls Edwin and Morcar into submission.</p><p>When 1069 rebels joined Danish ships at York, William escalated sharply by bribing Sweyn’s fleet and unleashing the 1069–70 Harrying of the North. He then built a two-mile bridge across Ely’s marshes against Hereward in 1071 and relied on Lanfranc and English militias to crush rebel earls in 1075.</p>",
+              "text": "<p>In 1067–68 William used swift marches and castle-building to end early risings at Exeter and by Edwin and Morcar. When 1069 rebels joined Danish fleets at York, he combined silver bribes with the brutal Harrying of the North before bridging Ely marshes to beat Hereward in 1071 and letting Lanfranc rally English troops against the 1075 Earls.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -3786,7 +3775,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Between 1067 and 1068, King William contained scattered early revolts—sparked by Danegeld taxes and Bishop Odo’s land grabs—through speed, castles, and calculated mercy. After Eadric the Wild raided Hereford, William besieged Gytha’s Exeter for eighteen days in early 1068, granting lenient surrender terms while raising Rougemont Castle, then forced Earls Edwin and Morcar to submit by planting mottes at Warwick and Nottingham.</p><p>However, when Edgar Ætheling joined King Sweyn’s two hundred Danish ships to storm York in 1069, William escalated sharply. Buying off the Danes, he crushed Yorkshire through the 1069–70 Harrying of the North before building a two-mile timber bridge and bribing Ely monks to defeat Hereward the Wake in 1071. Consequently, by 1075 royal authority was strong enough for regent Lanfranc and English fyrd troops to defeat rebellious Norman earls, ending major risings after Waltheof’s 1076 execution.</p>",
+              "text": "<p>Between 1067 and 1068, King William I met scattered early revolts with speed, tactical concessions, and instant fortification. After Eadric the Wild raided the Welsh frontier in 1067 and Gytha rallied Exeter against heavy taxes in early 1068, William marched swiftly through winter mud, took Exeter after an eighteen-day siege on fair terms, and built Rougemont Castle. Weeks later, raising castles at Warwick and Nottingham forced Earls Edwin and Morcar to yield without major bloodshed.</p><p>However, when Edgar Ætheling joined King Sweyn’s two hundred Danish ships to slaughter York’s garrison in 1069, William escalated to total terror. He bribed the Danes with silver, rebuilt York’s mottes, and ordered the 1069–70 Harrying of the North—starving Yorkshire into wasteland before bridging two miles of Cambridgeshire marshland and bribing local monks to crush Hereward the Wake’s final native stand at Ely in 1071.</p><p>By 1075, this castle-backed authority proved strong enough to survive betrayal from within. When disgruntled Norman earls Ralph and Roger plotted the Revolt of the Earls alongside Waltheof, Archbishop Lanfranc and loyal English fyrd forces quickly blocked the rebels, leading to Waltheof’s 1076 execution and final peace.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -4442,9 +4431,7 @@ export default {
           "model_answer": "Source D reveals that William Rufus survived Odo’s revolt by appealing directly to native English soldiers with promises of fairer laws and lower taxes, proving English fyrd forces preferred royal order over unruly barons.",
           "context": "English peasants feared tyrannical local barons like Odo far more than a strong crowned king in Westminster.",
           "discussion_prompt": "Why did William Rufus feel safe breaking his 1088 tax promises once Odo was banished?",
-          "id": "aqa_norman_england_l04_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_4_sD.mp3",
-          "studio_voice_label": "Orderic Vitalis on English Loyal…"
+          "id": "aqa_norman_england_l04_source_d"
         },
         {
           "letter": "E",
@@ -4457,9 +4444,7 @@ export default {
           "model_answer": "Source E is highly revealing of deep monastic hatred toward Rufus, accurately noting his heavy war taxes and Church vacancies while reflecting clerical outrage that he treated abbeys purely as royal cash machines.",
           "context": "Because monks wrote almost all medieval chronicles, secular kings who taxed churches heavily received scathing portraits.",
           "discussion_prompt": "Compare Source D and Source E: could a king be simultaneously effective at keeping order and deeply hated?",
-          "id": "aqa_norman_england_l04_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_4_sE.mp3",
-          "studio_voice_label": "The Anglo-Saxon Chronicle Judges…"
+          "id": "aqa_norman_england_l04_source_e"
         }
       ],
       "vocab": [
@@ -4898,14 +4883,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 4",
-          "model": "<p>Interpretation A is convincing regarding the bitter resentment provoked by William II Rufus’s financial policies after 1088. Once secure, Rufus abandoned his pledges of mild laws and lower taxes, using despised minister Ranulf Flambard to squeeze heavy Danegeld, crushing feudal reliefs, and empty bishoprics like Canterbury—earning scathing monastic verdicts after his death in the New Forest in August 1100.</p><p>However, dismissing Rufus as an utter failure who lost control of his borders is unconvincing. In 1088 he rallied English fyrd troops to starve Bishop Odo out of Pevensey and Rochester castles and banish him. Far from losing border grip, Rufus forced King Malcolm III of Scotland to submit, built Carlisle castle, and raised ten thousand marks in 1096 to lease Normandy—proving he was ruthless and disliked by clergy yet militarily formidable.</p>",
+          "model": "<p>Interpretation A is convincing in capturing the bitter unpopularity surrounding William II Rufus’s financial policies after 1088. Once secure on the throne, Rufus quickly broke the promises of mild laws and lower taxes that had rallied English soldiers to his side. Alongside despised royal clerk Ranulf Flambard, Rufus imposed heavy Danegeld taxes to fund mercenaries and London’s Tower curtain wall, charged crushing feudal reliefs when barons inherited lands, and famously left Canterbury and other abbeys vacant to pocket their rents—provoking scathing verdicts from monastic chroniclers upon his 1100 New Forest death.</p><p>Nevertheless, Interpretation A’s dismissal of William Rufus as an \"utter failure\" who lost control of his borders is largely unconvincing. In 1088, when his uncle Bishop Odo rallied powerful Anglo-Norman magnates behind Robert Curthose, young Rufus proved decisive: he rallied thousands of loyal English fyrd troops, starved Odo out of Pevensey and Rochester castles, and banished his chief rival cleanly.</p><p>Far from losing border authority, Rufus proved a formidable warrior king. He forced Scottish King Malcolm III into submission, annexed Cumbria, fortified Carlisle castle, and even raised ten thousand marks in 1096 to lease Normandy cleanly while Robert left on crusade. Therefore, while Rufus ruled harshly and alienated churchmen, Interpretation A ignores his remarkable military and political grip across Britain until 1100.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says William II Rufus was an utter failure hated by everyone. He really was hated by monks for taxing churches and raising reliefs, though he beat Odo in 1088 and took Carlisle from Scotland.</p>",
+              "text": "<p>Interpretation A says Rufus was a complete failure hated by everyone. He was hated by monks for taxing churches, though he beat Bishop Odo in 1088 and took Carlisle.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -4913,7 +4898,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about the intense anger sparked by Rufus’s harsh finances after 1088. Breaking vows of lower taxes, he and Ranulf Flambard squeezed heavy Danegeld, steep feudal reliefs, and vacant bishoprics like Canterbury.</p><p>However, calling him an utter failure who lost border control is unconvincing. Rufus crushed Bishop Odo’s 1088 revolt with English fyrd help, forced Scottish King Malcolm III to submit, fortified Carlisle, and leased Normandy for ten thousand marks in 1096.</p>",
+              "text": "<p>Interpretation A is partly convincing because Rufus’s tax minister Ranulf Flambard squeezed harsh feudal reliefs, broke 1088 promises, and exploited vacant bishoprics, sparking fierce monastic hatred. However, claiming he was an \"utter failure\" who lost borders is unconvincing because Rufus crushed Odo’s 1088 rebellion with English fyrd help, secured Carlisle against Scotland, and leased Normandy in 1096.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -4921,7 +4906,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing regarding the bitter resentment provoked by William II Rufus’s financial policies after 1088. Once secure, Rufus abandoned his pledges of mild laws and lower taxes, using despised minister Ranulf Flambard to squeeze heavy Danegeld, crushing feudal reliefs, and empty bishoprics like Canterbury—earning scathing monastic verdicts after his death in the New Forest in August 1100.</p><p>However, dismissing Rufus as an utter failure who lost control of his borders is unconvincing. In 1088 he rallied English fyrd troops to starve Bishop Odo out of Pevensey and Rochester castles and banish him. Far from losing border grip, Rufus forced King Malcolm III of Scotland to submit, built Carlisle castle, and raised ten thousand marks in 1096 to lease Normandy—proving he was ruthless and disliked by clergy yet militarily formidable.</p>",
+              "text": "<p>Interpretation A is convincing in capturing the bitter unpopularity surrounding William II Rufus’s financial policies after 1088. Once secure on the throne, Rufus quickly broke the promises of mild laws and lower taxes that had rallied English soldiers to his side. Alongside despised royal clerk Ranulf Flambard, Rufus imposed heavy Danegeld taxes to fund mercenaries and London’s Tower curtain wall, charged crushing feudal reliefs when barons inherited lands, and famously left Canterbury and other abbeys vacant to pocket their rents—provoking scathing verdicts from monastic chroniclers upon his 1100 New Forest death.</p><p>Nevertheless, Interpretation A’s dismissal of William Rufus as an \"utter failure\" who lost control of his borders is largely unconvincing. In 1088, when his uncle Bishop Odo rallied powerful Anglo-Norman magnates behind Robert Curthose, young Rufus proved decisive: he rallied thousands of loyal English fyrd troops, starved Odo out of Pevensey and Rochester castles, and banished his chief rival cleanly.</p><p>Far from losing border authority, Rufus proved a formidable warrior king. He forced Scottish King Malcolm III into submission, annexed Cumbria, fortified Carlisle castle, and even raised ten thousand marks in 1096 to lease Normandy cleanly while Robert left on crusade. Therefore, while Rufus ruled harshly and alienated churchmen, Interpretation A ignores his remarkable military and political grip across Britain until 1100.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -4936,14 +4921,14 @@ export default {
           "question": "Explain what was important about Bishop Odo’s 1088 rebellion for William II Rufus’s authority. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Bishop Odo’s 1088 rebellion was critically important first because it tested whether William I’s 1087 division of his empire could survive. Cross-Channel barons including Robert of Mortain and Roger of Montgomery joined freed Odo to crown pliable Duke Robert Curthose and reunite their estates. By starving Odo out of Pevensey and Rochester castles while Robert failed to sail, Rufus secured England’s crown, banished his uncle, and tried rebel bishop William of St Calais in a royal court.</p><p>Equally important, defeating 1088 reshaped how Rufus governed until c1100. Winning depended on promising lower taxes and fair laws to thirty thousand English fyrd troops alongside Archbishop Lanfranc; yet once rivals fell and Lanfranc died in 1089, Rufus broke those promises and unleashed Ranulf Flambard’s harsh taxes unchallenged.</p>",
+          "model": "<p>Bishop Odo’s 1088 rebellion was critically important first because it directly challenged William I’s 1087 inheritance settlement. Because William I had divided Normandy (given to eldest son Robert Curthose) from England (given to second son William II Rufus), wealthy barons holding estates across both realms feared conflicting loyalties. Freed from prison, Odo united powerful magnates—including Robert of Mortain and Roger of Montgomery—in an attempt to depose Rufus and reunite the Anglo-Norman realm under pliable Robert.</p><p>Equally important, crushing the rebellion at Pevensey and Rochester proved how decisively English loyalty and royal cash outweighed noble faction. Lacking Robert’s promised invasion fleet, Odo’s scattered garrisons faced royal silver mercenaries plus thirty thousand English fyrd soldiers whom Rufus won over with promises of fair laws and lighter taxes. Supported loyally by Archbishop Lanfranc, Rufus starved Rochester into submission, banished Odo forever, and shattered domestic baronial defiance.</p><p>Ironically, victory also unleashed the harsher side of Rufus’s rule: once rivals fell and Lanfranc died in 1089, Rufus dropped his mild promises and relied on Ranulf Flambard to tax England heavily until 1100. Thus, 1088 secured Rufus’s throne and shaped his unchallenged, assertive kingship.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Bishop Odo’s 1088 rebellion was important because newly freed Odo joined rich Norman barons to remove William II Rufus and make Robert Curthose king of England. Rufus defeated Odo at Pevensey and Rochester castles, banished him, and became much stronger as king.</p>",
+              "text": "<p>Odo’s 1088 rebellion was important because Odo tried to make Robert Curthose king instead of William Rufus, but Rufus won at Rochester.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -4951,7 +4936,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Bishop Odo’s 1088 rebellion was important first because it directly challenged William I’s 1087 division of Normandy and England. Powerful cross-Channel barons including Robert of Mortain and Roger of Montgomery backed Odo to replace Rufus with pliable Robert Curthose and reunite their divided English and Norman estates.</p><p>It was also important because Rufus’s victory at Pevensey and Rochester—backed by Archbishop Lanfranc and thirty thousand English fyrd soldiers—banished Odo forever, secured Rufus’s English throne, and enabled him to rule harshly through Ranulf Flambard until 1100.</p>",
+              "text": "<p>Bishop Odo’s 1088 rebellion was important because it tested whether barons could force Rufus off the throne to keep their English and Norman lands united under Robert Curthose. Rufus’s victory at Pevensey and Rochester—backed by English fyrd soldiers and Lanfranc—secured his crown and banished Odo forever.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -4959,7 +4944,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Bishop Odo’s 1088 rebellion was critically important first because it tested whether William I’s 1087 division of his empire could survive. Cross-Channel barons including Robert of Mortain and Roger of Montgomery joined freed Odo to crown pliable Duke Robert Curthose and reunite their estates. By starving Odo out of Pevensey and Rochester castles while Robert failed to sail, Rufus secured England’s crown, banished his uncle, and tried rebel bishop William of St Calais in a royal court.</p><p>Equally important, defeating 1088 reshaped how Rufus governed until c1100. Winning depended on promising lower taxes and fair laws to thirty thousand English fyrd troops alongside Archbishop Lanfranc; yet once rivals fell and Lanfranc died in 1089, Rufus broke those promises and unleashed Ranulf Flambard’s harsh taxes unchallenged.</p>",
+              "text": "<p>Bishop Odo’s 1088 rebellion was critically important first because it directly challenged William I’s 1087 inheritance settlement. Because William I had divided Normandy (given to eldest son Robert Curthose) from England (given to second son William II Rufus), wealthy barons holding estates across both realms feared conflicting loyalties. Freed from prison, Odo united powerful magnates—including Robert of Mortain and Roger of Montgomery—in an attempt to depose Rufus and reunite the Anglo-Norman realm under pliable Robert.</p><p>Equally important, crushing the rebellion at Pevensey and Rochester proved how decisively English loyalty and royal cash outweighed noble faction. Lacking Robert’s promised invasion fleet, Odo’s scattered garrisons faced royal silver mercenaries plus thirty thousand English fyrd soldiers whom Rufus won over with promises of fair laws and lighter taxes. Supported loyally by Archbishop Lanfranc, Rufus starved Rochester into submission, banished Odo forever, and shattered domestic baronial defiance.</p><p>Ironically, victory also unleashed the harsher side of Rufus’s rule: once rivals fell and Lanfranc died in 1089, Rufus dropped his mild promises and relied on Ranulf Flambard to tax England heavily until 1100. Thus, 1088 secured Rufus’s throne and shaped his unchallenged, assertive kingship.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -4974,14 +4959,14 @@ export default {
           "question": "Write an account of the ways in which King William I’s government and his 1087 inheritance shaped Norman rule down to c1100. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Because Normandy demanded over half his reign, King William I built a resilient cross-Channel government merging Anglo-Saxon shires, sealed writs, and Winchester’s silver treasury with scattered baronial patronage, triple crown-wearings, and iron discipline—even jailing half-brother Bishop Odo in 1082. Yet William’s September 1087 deathbed inheritance fractured that balance: Robert Curthose inherited Normandy while loyal William II Rufus seized England’s crown and treasury, driving divided barons into Odo’s 1088 revolt.</p><p>Rufus’s survival at Rochester—won through Lanfranc’s counsel and thirty thousand English fyrd soldiers—enabled him to intensify his father’s royal machinery down to c1100. Breaking early tax pledges, Rufus used Ranulf Flambard’s harsh reliefs and vacant Church revenues to secure Carlisle against Scotland and lease Normandy in 1096, until his August 1100 New Forest death handed Winchester’s treasury to Henry I.</p>",
+          "model": "<p>Because King William I spent over half his reign defending Normandy, he built a resilient cross-Channel government merging Norman force with Anglo-Saxon efficiency. From Winchester’s silver-filled royal treasury, William paid mercenaries and castled sheriffs, issuing orders swiftly via sealed royal writs while trusted regents like Lanfranc governed during his absences. Controlled land patronage and triple annual crown-wearings kept barons loyal, backed by iron discipline when William jailed even his half-brother Bishop Odo in 1082.</p><p>However, William’s deathbed inheritance on 9 September 1087 disrupted that cross-Channel balance. Passing Normandy to rebellious eldest son Robert Curthose while sending loyal William II Rufus rushing to seize Winchester’s treasury left barons divided between two brothers. Immediately, newly freed Bishop Odo launched the 1088 rebellion to topple Rufus and reunite both realms.</p><p>Surviving 1088 through English fyrd support and Lanfranc’s guidance, William Rufus then pushed his father’s royal treasury machinery to harsh extremes under Ranulf Flambard. Raising heavy taxes to lease Normandy in 1096 and fortify Carlisle, Rufus maintained iron control until his sudden 1100 New Forest death handed Winchester’s wealth cleanly to Henry I.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>William I governed England across the Channel using sealed royal writs and Winchester’s silver treasury while defending Normandy. When he died in September 1087, he gave Normandy to Robert and England to Rufus, sparking Odo’s 1088 rebellion before Rufus died in 1100.</p>",
+              "text": "<p>William I ruled with writs, castles, and Winchester’s treasury. When he died in 1087 he split Normandy and England between Robert and Rufus, causing Odo’s 1088 revolt.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -4989,7 +4974,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>William I maintained cross-Channel control using English shire courts, sealed royal writs, Winchester’s silver treasury, scattered patronage, and stern discipline—even jailing his half-brother Bishop Odo in 1082. However, his September 1087 deathbed split Normandy to Robert Curthose and England to William II Rufus, immediately driving cross-Channel barons into Odo’s 1088 revolt.</p><p>Surviving 1088 with English fyrd support and Lanfranc’s guidance, Rufus pushed inherited tax tools much further under Ranulf Flambard, funding Carlisle castle and Normandy’s 1096 lease until his sudden 1100 New Forest death.</p>",
+              "text": "<p>William I governed England across the Channel using sealed writs, Winchester’s silver treasury, patronage, and harsh authority—even jailing Bishop Odo in 1082. Splitting Normandy and England between Robert Curthose and William II Rufus in 1087 sparked Odo’s 1088 revolt, yet Rufus used English backing and inherited royal machinery under Flambard to rule powerfully until 1100.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -4997,7 +4982,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Because Normandy demanded over half his reign, King William I built a resilient cross-Channel government merging Anglo-Saxon shires, sealed writs, and Winchester’s silver treasury with scattered baronial patronage, triple crown-wearings, and iron discipline—even jailing half-brother Bishop Odo in 1082. Yet William’s September 1087 deathbed inheritance fractured that balance: Robert Curthose inherited Normandy while loyal William II Rufus seized England’s crown and treasury, driving divided barons into Odo’s 1088 revolt.</p><p>Rufus’s survival at Rochester—won through Lanfranc’s counsel and thirty thousand English fyrd soldiers—enabled him to intensify his father’s royal machinery down to c1100. Breaking early tax pledges, Rufus used Ranulf Flambard’s harsh reliefs and vacant Church revenues to secure Carlisle against Scotland and lease Normandy in 1096, until his August 1100 New Forest death handed Winchester’s treasury to Henry I.</p>",
+              "text": "<p>Because King William I spent over half his reign defending Normandy, he built a resilient cross-Channel government merging Norman force with Anglo-Saxon efficiency. From Winchester’s silver-filled royal treasury, William paid mercenaries and castled sheriffs, issuing orders swiftly via sealed royal writs while trusted regents like Lanfranc governed during his absences. Controlled land patronage and triple annual crown-wearings kept barons loyal, backed by iron discipline when William jailed even his half-brother Bishop Odo in 1082.</p><p>However, William’s deathbed inheritance on 9 September 1087 disrupted that cross-Channel balance. Passing Normandy to rebellious eldest son Robert Curthose while sending loyal William II Rufus rushing to seize Winchester’s treasury left barons divided between two brothers. Immediately, newly freed Bishop Odo launched the 1088 rebellion to topple Rufus and reunite both realms.</p><p>Surviving 1088 through English fyrd support and Lanfranc’s guidance, William Rufus then pushed his father’s royal treasury machinery to harsh extremes under Ranulf Flambard. Raising heavy taxes to lease Normandy in 1096 and fortify Carlisle, Rufus maintained iron control until his sudden 1100 New Forest death handed Winchester’s wealth cleanly to Henry I.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -5638,9 +5623,7 @@ export default {
           "model_answer": "Source C proves that even abbots and bishops acted as tenants-in-chief, required by royal writ to muster specific quotas of fully armoured knights whenever the king summoned an army.",
           "context": "Evesham Abbey had to supply five knights, while richer bishoprics like Winchester or Canterbury owed sixty knights each.",
           "discussion_prompt": "Why did turning bishops and abbots into feudal tenants-in-chief sometimes create clashes between king and Pope?",
-          "id": "aqa_norman_england_l05_source_c",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_5_sC.mp3",
-          "studio_voice_label": "King William I Summons Abbot Æth…"
+          "id": "aqa_norman_england_l05_source_c"
         },
         {
           "letter": "D",
@@ -5653,9 +5636,7 @@ export default {
           "model_answer": "Source D highlights the sharp drop in social status suffered by ordinary English landholders, who lost free property rights to Norman knights and faced new unpaid labour and marriage fines.",
           "context": "Domesday Book contains hundreds of \"clamores\" (disputed claims) where English widows and thegns begged commissioners to restore stolen hides.",
           "discussion_prompt": "Why did so few English claimants win their land back even when Domesday proved Norman seizures were illegal?",
-          "id": "aqa_norman_england_l05_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_5_sD.mp3",
-          "studio_voice_label": "A Dispossessed Anglo-Saxon Famil…"
+          "id": "aqa_norman_england_l05_source_d"
         },
         {
           "letter": "E",
@@ -5668,9 +5649,7 @@ export default {
           "model_answer": "Source E shows that while Norman conquest enriched royal kinswomen like Countess Judith with huge English estates, the king tightly controlled noble heiresses’ marriages and could forfeit their lands if disobeyed.",
           "context": "Judith remained one of the wealthiest female tenants-in-chief in 1086 despite losing parts of her Northamptonshire estates.",
           "discussion_prompt": "Why did Norman kings guard the marriages of wealthy widows and heiresses so closely?",
-          "id": "aqa_norman_england_l05_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_5_sE.mp3",
-          "studio_voice_label": "Countess Judith & The Disputed M…"
+          "id": "aqa_norman_england_l05_source_e"
         }
       ],
       "vocab": [
@@ -6109,14 +6088,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 5",
-          "model": "<p>Interpretation A is convincing only when viewing the upper ranks of Norman society. Feudalism certainly imposed disciplined military order at the top: claiming all English soil, William I granted fiefs to roughly two hundred loyal tenants-in-chief for homage and forty days’ annual knight service—securing five thousand horsemen—while primogeniture and the 1086 Oath of Salisbury checked noble disorder.</p><p>However, calling feudalism a fair partnership from top to bottom is deeply unconvincing. For Anglo-Saxon nobles, conquest meant near-total dispossession, leaving less than five per cent of land in English hands by 1086 and half of England inside eleven Norman families. Meanwhile, over ninety per cent of people—ordinary peasants—saw free ceorls pushed into tied unfree villeins owing unpaid weekly labour, mill fees, and marriage fines, proving stability served rulers rather than fairness.</p>",
+          "model": "<p>Interpretation A is convincing only when viewing the upper levels of Norman government from the monarch’s perspective. Feudalism and government certainly imposed crisp hierarchy and military stability at the top: by declaring all English soil Crown property and granting fiefs to roughly two hundred loyal tenants-in-chief in exchange for sworn homage and forty days’ knight service, William I secured around five thousand armoured horsemen while eliminating chaotic private civil wars through strict primogeniture and the 1086 Oath of Salisbury.</p><p>However, Interpretation A’s portrayal of feudalism as a \"fair partnership\" benefiting everyone in England is overwhelmingly unconvincing. For the native Anglo-Saxon aristocracy, Norman lordship meant total dispossession rather than partnership: after Hastings and the 1067–75 revolts, less than five per cent of England’s land remained in English hands by 1086, leaving half the kingdom concentrated in just eleven Norman families.</p><p>Worse still, for over ninety per cent of society—everyday English peasants—feudalism meant shrinking freedom and heavier exploitation. Free Anglo-Saxon ceorls were pushed downward into tied unfree villeins and poor bordars, forbidden to leave the manor or marry without paying fines, and forced to perform two or three days of unpaid weekly labour on their lord’s demesne plus costly mill and oven dues. Thus, Interpretation A mistakes top-down military order for genuine social fairness.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says feudalism was a fair partnership for everyone. That is true at the top because the king got knights and order from barons, but peasants lost freedom and worked unpaid days for harsh Norman lords.</p>",
+              "text": "<p>Interpretation A says feudalism was fair for everyone. Actually peasants lost freedom and worked three days a week for Norman lords, though kings and barons got order and knights.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -6124,7 +6103,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is partly convincing because Norman feudalism created clear order at the top: the king owned all land, ~200 tenants-in-chief supplied ~5,000 knights, and primogeniture kept estates intact.</p><p>However, calling it a fair partnership for everyone is unconvincing. Native English lords lost over 95% of their land by 1086, while free ceorls sank into tied unfree villeins owing two or three weekly days of unpaid work plus mill and marriage fines.</p>",
+              "text": "<p>Interpretation A is partly convincing because feudalism gave the king and roughly 200 Norman tenants-in-chief clear order, knight service of 5,000 horsemen, and strict inheritance laws. However, calling it a \"fair partnership\" for peasants is unconvincing because native English lords lost 95% of their land and free ceorls sank into unfree villeins owing unpaid week-work and mill fines.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -6132,7 +6111,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing only when viewing the upper ranks of Norman society. Feudalism certainly imposed disciplined military order at the top: claiming all English soil, William I granted fiefs to roughly two hundred loyal tenants-in-chief for homage and forty days’ annual knight service—securing five thousand horsemen—while primogeniture and the 1086 Oath of Salisbury checked noble disorder.</p><p>However, calling feudalism a fair partnership from top to bottom is deeply unconvincing. For Anglo-Saxon nobles, conquest meant near-total dispossession, leaving less than five per cent of land in English hands by 1086 and half of England inside eleven Norman families. Meanwhile, over ninety per cent of people—ordinary peasants—saw free ceorls pushed into tied unfree villeins owing unpaid weekly labour, mill fees, and marriage fines, proving stability served rulers rather than fairness.</p>",
+              "text": "<p>Interpretation A is convincing only when viewing the upper levels of Norman government from the monarch’s perspective. Feudalism and government certainly imposed crisp hierarchy and military stability at the top: by declaring all English soil Crown property and granting fiefs to roughly two hundred loyal tenants-in-chief in exchange for sworn homage and forty days’ knight service, William I secured around five thousand armoured horsemen while eliminating chaotic private civil wars through strict primogeniture and the 1086 Oath of Salisbury.</p><p>However, Interpretation A’s portrayal of feudalism as a \"fair partnership\" benefiting everyone in England is overwhelmingly unconvincing. For the native Anglo-Saxon aristocracy, Norman lordship meant total dispossession rather than partnership: after Hastings and the 1067–75 revolts, less than five per cent of England’s land remained in English hands by 1086, leaving half the kingdom concentrated in just eleven Norman families.</p><p>Worse still, for over ninety per cent of society—everyday English peasants—feudalism meant shrinking freedom and heavier exploitation. Free Anglo-Saxon ceorls were pushed downward into tied unfree villeins and poor bordars, forbidden to leave the manor or marry without paying fines, and forced to perform two or three days of unpaid weekly labour on their lord’s demesne plus costly mill and oven dues. Thus, Interpretation A mistakes top-down military order for genuine social fairness.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -6147,14 +6126,14 @@ export default {
           "question": "Explain what was important about feudal landholding and inheritance laws for Norman kings. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Feudal landholding was fundamentally important because it turned conquered English soil into political loyalty and cheap armed strength. Claiming ownership of every acre, William I rewarded roughly two hundred tenants-in-chief with scattered fiefs outside the Welsh Marches so none could easily mount regional revolts. Through homage and subinfeudation, those fiefs funded five thousand armoured knights owing forty days’ yearly service—or cash scutage under William II Rufus to hire mercenaries.</p><p>Equally important, strict Norman inheritance laws gave monarchs lasting financial and dynastic control over great families. Primogeniture kept estates intact under eldest sons so barons could afford knights and castles, while Crown rights over reliefs—driven sky-high by Rufus and Ranulf Flambard—plus wardship of underage heirs, marriage control, and treason forfeiture kept the aristocracy permanently dependent on royal favour.</p>",
+          "model": "<p>Feudal landholding was fundamentally important because it turned conquered English soil into both political loyalty and reliable military force. Because the king claimed ultimate ownership of every acre, William I used land patronage selectively—rewarding roughly two hundred Norman tenants-in-chief with estates scattered across multiple counties so none could easily mount regional rebellion outside the Welsh Marches. In return for holding land, barons knelt in homage and supplied forty days of annual knight service, giving the Crown around five thousand armoured cavalrymen without emptying the Winchester treasury.</p><p>Equally important, Norman inheritance customs handed monarchs continuous financial and dynastic leverage over noble families. Enforcing primogeniture ensured estates passed intact to the eldest son rather than splitting into tiny farms too poor to equip knights. Crucially, whenever a tenant-in-chief died, his fief reverted to the Crown until his heir paid a heavy feudal relief—money William II Rufus and Ranulf Flambard drove sharply higher—while wardship allowed the king to run minors’ estates and sell wealthy widows’ marriages.</p><p>Combined with instant forfeiture for treason, feudal landholding and inheritance laws ensured baronial wealth remained permanently dependent on royal goodwill.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Feudal landholding and inheritance laws were important because the king claimed ownership of every acre in England and granted fiefs to barons in return for knights. Rules like reliefs, wardship, and primogeniture also brought the king steady money and control.</p>",
+              "text": "<p>Feudal landholding and inheritance laws were important because the king owned all the land and made barons pay reliefs and give him knights.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -6162,7 +6141,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Feudal landholding was important because granting scattered fiefs across multiple counties to two hundred tenants-in-chief bought baronial loyalty while supplying five thousand mounted knights for forty days each year—or cash scutage under Rufus to hire mercenaries—without draining the Winchester treasury.</p><p>Norman inheritance laws were equally important because primogeniture stopped estates splitting into poor fragments, while heavy feudal reliefs, wardship over underage heirs, arranged noble marriages, and treason forfeiture gave William I and Rufus constant financial and political leverage over barons.</p>",
+              "text": "<p>Feudal landholding was important because granting scattered fiefs to tenants-in-chief bought loyalty and supplied 5,000 knights without paying permanent wages. Inheritance rules like primogeniture, reliefs, and wardship were also vital because they kept estates strong enough for knight service while giving William I and Rufus huge cash taxes and control over noble marriages.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -6170,7 +6149,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Feudal landholding was fundamentally important because it turned conquered English soil into political loyalty and cheap armed strength. Claiming ownership of every acre, William I rewarded roughly two hundred tenants-in-chief with scattered fiefs outside the Welsh Marches so none could easily mount regional revolts. Through homage and subinfeudation, those fiefs funded five thousand armoured knights owing forty days’ yearly service—or cash scutage under William II Rufus to hire mercenaries.</p><p>Equally important, strict Norman inheritance laws gave monarchs lasting financial and dynastic control over great families. Primogeniture kept estates intact under eldest sons so barons could afford knights and castles, while Crown rights over reliefs—driven sky-high by Rufus and Ranulf Flambard—plus wardship of underage heirs, marriage control, and treason forfeiture kept the aristocracy permanently dependent on royal favour.</p>",
+              "text": "<p>Feudal landholding was fundamentally important because it turned conquered English soil into both political loyalty and reliable military force. Because the king claimed ultimate ownership of every acre, William I used land patronage selectively—rewarding roughly two hundred Norman tenants-in-chief with estates scattered across multiple counties so none could easily mount regional rebellion outside the Welsh Marches. In return for holding land, barons knelt in homage and supplied forty days of annual knight service, giving the Crown around five thousand armoured cavalrymen without emptying the Winchester treasury.</p><p>Equally important, Norman inheritance customs handed monarchs continuous financial and dynastic leverage over noble families. Enforcing primogeniture ensured estates passed intact to the eldest son rather than splitting into tiny farms too poor to equip knights. Crucially, whenever a tenant-in-chief died, his fief reverted to the Crown until his heir paid a heavy feudal relief—money William II Rufus and Ranulf Flambard drove sharply higher—while wardship allowed the king to run minors’ estates and sell wealthy widows’ marriages.</p><p>Combined with instant forfeiture for treason, feudal landholding and inheritance laws ensured baronial wealth remained permanently dependent on royal goodwill.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -6185,14 +6164,14 @@ export default {
           "question": "Write an account of the ways in which landholding and the aristocracy changed in England between 1066 and 1086. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Immediately after his 1066 coronation, King William I claimed personal ownership of every acre in England and confiscated the vast lands of Harold’s family and warriors slain at Hastings to reward Norman allies. Initially, William permitted cooperative native leaders—including Earls Edwin, Morcar, and Waltheof—to retain estates under sworn homage, hoping for peaceful fusion.</p><p>However, repeated uprisings between 1067 and 1075 triggered systematic feudal forfeiture that swept away England’s old ruling class. Rebel English estates passed to French-speaking tenants-in-chief such as Roger of Montgomery, while strict primogeniture replaced English estate-sharing and subinfeudation planted five thousand knights across village halls. By the 1086 Domesday Book, less than five per cent of land remained English, only two minor English tenants-in-chief survived, and eleven Norman families held half the kingdom.</p>",
+          "model": "<p>Immediately after his Christmas 1066 coronation, King William I claimed ownership of all English land and seized the vast estates of Harold Godwinson and warriors killed at Hastings to reward loyal Norman barons. At first, William retained cooperative native leaders—including Earls Edwin, Morcar, and Waltheof—hoping for a mixed Anglo-Norman ruling class under sworn homage.</p><p>However, repeated uprisings between 1067 and 1075 accelerated total dispossession through feudal forfeiture. As Exeter, northern Yorkshire, Ely, and the 1075 Earls failed, William stripped rebel English families systematically and handed whole counties to French-speaking tenants-in-chief such as Roger of Montgomery in Shropshire and William de Warenne in Sussex and Norfolk. Simultaneously, Norman primogeniture replaced English estate-sharing while subinfeudation planted thousands of Norman knights into village halls.</p><p>By the time the 1086 Domesday Book surveyed England, the Anglo-Saxon aristocracy had virtually vanished: less than five per cent of land remained in native hands, only two minor English tenants-in-chief survived, and half the kingdom belonged to eleven great Norman dynasties.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>After 1066 King William claimed all English land and gave Harold’s family estates to loyal Norman followers. After English rebellions failed between 1067 and 1075, William confiscated surviving Saxon estates until under 5% belonged to English lords in the 1086 Domesday Book.</p>",
+              "text": "<p>After 1066 William took English land from rebels and gave it to Normans. By 1086, English lords owned less than 5% of the land and Normans built castles and introduced feudalism.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -6200,7 +6179,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Immediately after Hastings, William claimed all English soil and seized fallen English warriors’ estates for loyal Norman followers, though cooperative native earls like Edwin, Morcar, and Waltheof briefly kept lands under sworn homage.</p><p>However, following the 1067–75 revolts, William used treason forfeiture to hand entire counties to French-speaking tenants-in-chief while imposing primogeniture and knight subinfeudation—leaving under five per cent of English land in native hands, only two minor English tenants-in-chief, and half of England inside eleven Norman families by 1086.</p>",
+              "text": "<p>Immediately after Hastings William seized Harold’s family lands, briefly allowing compliant earls like Edwin, Morcar, and Waltheof to keep estates. However, following the 1067–75 revolts, William used forfeiture to wipe out native Anglo-Saxon aristocrats—leaving under 5% of land in English hands by 1086 as 200 Norman tenants-in-chief imposed feudal knight service and primogeniture.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -6208,7 +6187,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Immediately after his 1066 coronation, King William I claimed personal ownership of every acre in England and confiscated the vast lands of Harold’s family and warriors slain at Hastings to reward Norman allies. Initially, William permitted cooperative native leaders—including Earls Edwin, Morcar, and Waltheof—to retain estates under sworn homage, hoping for peaceful fusion.</p><p>However, repeated uprisings between 1067 and 1075 triggered systematic feudal forfeiture that swept away England’s old ruling class. Rebel English estates passed to French-speaking tenants-in-chief such as Roger of Montgomery, while strict primogeniture replaced English estate-sharing and subinfeudation planted five thousand knights across village halls. By the 1086 Domesday Book, less than five per cent of land remained English, only two minor English tenants-in-chief survived, and eleven Norman families held half the kingdom.</p>",
+              "text": "<p>Immediately after his Christmas 1066 coronation, King William I claimed ownership of all English land and seized the vast estates of Harold Godwinson and warriors killed at Hastings to reward loyal Norman barons. At first, William retained cooperative native leaders—including Earls Edwin, Morcar, and Waltheof—hoping for a mixed Anglo-Norman ruling class under sworn homage.</p><p>However, repeated uprisings between 1067 and 1075 accelerated total dispossession through feudal forfeiture. As Exeter, northern Yorkshire, Ely, and the 1075 Earls failed, William stripped rebel English families systematically and handed whole counties to French-speaking tenants-in-chief such as Roger of Montgomery in Shropshire and William de Warenne in Sussex and Norfolk. Simultaneously, Norman primogeniture replaced English estate-sharing while subinfeudation planted thousands of Norman knights into village halls.</p><p>By the time the 1086 Domesday Book surveyed England, the Anglo-Saxon aristocracy had virtually vanished: less than five per cent of land remained in native hands, only two minor English tenants-in-chief survived, and half the kingdom belonged to eleven great Norman dynasties.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -6855,7 +6834,7 @@ export default {
         },
         {
           "letter": "D",
-          "title": "Source D: The Anglo-Saxon Chronicle Reacts with Bitterness to Domesday (1085)",
+          "title": "The Anglo-Saxon Chronicle Reacts Bitterness to Domesday (1085)",
           "type": "text",
           "quote": "Then at midwinter at Gloucester the King had deep speech with his council about this land, how it was peopled and with what sort of men. So very narrowly did he have it searched out that there was not a single hide nor yard of land, nor even—it is shame to tell, though it seemed no shame to him to do—one ox, nor one cow, nor one swine left out that was not set down in his writ.",
           "provenance": "Adapted from the Peterborough Chronicle (MS E) entry written by an English monk in 1085–86.",
@@ -6864,9 +6843,7 @@ export default {
           "model_answer": "Source D reveals intense English humiliation and anger at Domesday’s intrusive questioning, viewing counting every cow and pig as shameful royal greed designed purely to squeeze higher taxes.",
           "context": "Notice the chronicler admits William himself felt zero shame—believing strong kings had every right to know their kingdom’s full value.",
           "discussion_prompt": "Why did English observers call the survey \"Domesday\" after the Day of Final Judgement?",
-          "id": "aqa_norman_england_l06_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_6_sD.mp3",
-          "studio_voice_label": "The Anglo-Saxon Chronicle Reacts…"
+          "id": "aqa_norman_england_l06_source_d"
         },
         {
           "letter": "E",
@@ -6879,9 +6856,7 @@ export default {
           "model_answer": "Source E shows that Forest laws alienated both rich barons and poor peasants alike by imposing brutal blinding penalties to guard royal deer, proving royal pleasure and power overrode popular anger.",
           "context": "Unlike Saxon kings who let nobles hunt freely on their own estates, Normans monopolised huge royal hunting zones across thirty counties.",
           "discussion_prompt": "Why did chroniclers note even rich Norman barons murmured against royal Forest laws?",
-          "id": "aqa_norman_england_l06_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_6_sE.mp3",
-          "studio_voice_label": "English Complaints About William…"
+          "id": "aqa_norman_england_l06_source_e"
         }
       ],
       "vocab": [
@@ -7320,14 +7295,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 6",
-          "model": "<p>Interpretation A is convincing about the harsh new laws Normans imposed to protect a small conquering elite. William introduced warrior trial by battle for serious land or treason disputes, diverted old family wergild into royal fines, and enforced the forty-six-mark murdrum fine on entire English hundreds whenever a murdered Norman’s killer escaped. Even more despised were the Forest laws covering nearly a third of England—notably the New Forest—which punished poachers with blinding.</p><p>Nevertheless, claiming Normans swept away almost the entire Anglo-Saxon legal system overnight is unconvincing. Pragmatic Norman kings preserved England’s highly effective local courts: shire courts, hundred courts, tithings of ten men, hue-and-cry chases, and priest-led trial by ordeal of hot iron and cold water all continued under Norman sheriffs—blending Saxon policing with conqueror defences.</p>",
+          "model": "<p>Interpretation A is convincing in highlighting several fierce legal innovations introduced after 1066 to protect Norman dominance and warrior culture. Most visibly, William added trial by battle to settle serious noble land and treason disputes by combat, abolished traditional family wergild payments in favour of royal fines, and imposed the harsh forty-six-mark murdrum fine on whole English hundreds whenever a murdered Norman’s killer escaped. Even more resented were the Forest laws—eventually covering nearly a third of England, notably the New Forest—which punished poachers with blinding and fined villagers for cutting firewood.</p><p>Nevertheless, Interpretation A’s claim that Normans \"swept away almost the entire Anglo-Saxon legal system\" is deeply unconvincing. In reality, pre-1066 England already possessed Europe’s tightest local policing, and pragmatic Norman kings relied heavily on continuity. William retained shire courts, hundred courts, and the tithing system keeping every villager over twelve accountable for catching suspects through the hue and cry.</p><p>Furthermore, ordinary village crimes continued to be judged through traditional Anglo-Saxon trial by ordeal—testing suspects with blessed cold water or red-hot iron overseen by parish priests—while Norman sheriffs ran existing English writs and tax courts. Therefore, rather than sweeping Saxon law away overnight, Normans preserved local English machinery while bolting sharp conquerors’ laws on top.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Normans swept away almost all Saxon law overnight with trial by battle and Forest laws. Normans did introduce trial by battle, the murdrum fine, and Forest laws, but they kept shire courts and trial by ordeal.</p>",
+              "text": "<p>Interpretation A says Normans swept away all English law and brought trial by battle and Forest laws. They did add trial by battle and Forest laws, but they kept shire courts and trial by ordeal.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -7335,7 +7310,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about fierce Norman legal changes after 1066: William introduced knightly trial by battle, replaced family wergild with royal fines, imposed the 46-mark murdrum fine on hundreds, and carved Forest laws across nearly a third of England.</p><p>However, saying Normans swept away almost the entire Saxon system overnight is unconvincing. William retained Europe’s best local policing—shire courts, hundred courts, tithings, sheriffs, and priest-led trial by ordeal of hot iron and cold water.</p>",
+              "text": "<p>Interpretation A is partly convincing because Normans introduced knightly trial by battle, harsh Forest laws across nearly a third of England, and the 46-mark murdrum fine to shield conquerors. However, saying they \"swept away almost the entire Anglo-Saxon legal system\" is unconvincing because William kept shire courts, hundred courts, tithings, sheriffs, and trial by ordeal.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -7343,7 +7318,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about the harsh new laws Normans imposed to protect a small conquering elite. William introduced warrior trial by battle for serious land or treason disputes, diverted old family wergild into royal fines, and enforced the forty-six-mark murdrum fine on entire English hundreds whenever a murdered Norman’s killer escaped. Even more despised were the Forest laws covering nearly a third of England—notably the New Forest—which punished poachers with blinding.</p><p>Nevertheless, claiming Normans swept away almost the entire Anglo-Saxon legal system overnight is unconvincing. Pragmatic Norman kings preserved England’s highly effective local courts: shire courts, hundred courts, tithings of ten men, hue-and-cry chases, and priest-led trial by ordeal of hot iron and cold water all continued under Norman sheriffs—blending Saxon policing with conqueror defences.</p>",
+              "text": "<p>Interpretation A is convincing in highlighting several fierce legal innovations introduced after 1066 to protect Norman dominance and warrior culture. Most visibly, William added trial by battle to settle serious noble land and treason disputes by combat, abolished traditional family wergild payments in favour of royal fines, and imposed the harsh forty-six-mark murdrum fine on whole English hundreds whenever a murdered Norman’s killer escaped. Even more resented were the Forest laws—eventually covering nearly a third of England, notably the New Forest—which punished poachers with blinding and fined villagers for cutting firewood.</p><p>Nevertheless, Interpretation A’s claim that Normans \"swept away almost the entire Anglo-Saxon legal system\" is deeply unconvincing. In reality, pre-1066 England already possessed Europe’s tightest local policing, and pragmatic Norman kings relied heavily on continuity. William retained shire courts, hundred courts, and the tithing system keeping every villager over twelve accountable for catching suspects through the hue and cry.</p><p>Furthermore, ordinary village crimes continued to be judged through traditional Anglo-Saxon trial by ordeal—testing suspects with blessed cold water or red-hot iron overseen by parish priests—while Norman sheriffs ran existing English writs and tax courts. Therefore, rather than sweeping Saxon law away overnight, Normans preserved local English machinery while bolting sharp conquerors’ laws on top.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -7358,14 +7333,14 @@ export default {
           "question": "Explain what was important about the Domesday Book (1085–1086) for Norman royal control. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>The Domesday Book (1085–1086) was enormously important first as an urgent tax weapon. Triggered at Gloucester in Christmas 1085 by Cnut IV of Denmark’s threatened invasion, William needed exact cash figures to hire continental mercenaries. Within eight months, seven commissioner circuits inspected 13,418 settlements via sworn local juries—comparing 1066 and 1086 values and counting ploughs and livestock so neither barons nor villages could conceal revenue from Danegeld or Rufus’s later feudal reliefs.</p><p>Equally important, Domesday legally cemented the Conquest on parchment. After twenty years of seizures and bitter property disputes, Winchester’s locked volumes settled ownership permanently—nicknamed “Day of Judgement” because zero appeal stood against them. Paired with the August 1086 Oath of Salisbury binding knights directly to the king, Domesday locked down Norman power.</p>",
+          "model": "<p>The Domesday Book (1085–1086) was enormously important first as an urgent financial weapon for royal survival. Triggered at Gloucester in Christmas 1085 by the threat of Danish-Flemish invasion, William needed exact figures to pay continental mercenaries. Sending seven commissioner circuits across 13,418 settlements in eight months exposed under-assessed manors immediately—counting ploughs, mills, peasants, and livestock so neither barons nor villages could hide taxable wealth from Danegeld or William II Rufus’s later feudal reliefs.</p><p>Equally important, Domesday completed the legal conquest of England on parchment. Twenty years of seizures after Hastings and the 1067–75 revolts had sparked hundreds of bitter property disputes between Normans and surviving English claimants. By recording sworn jury verdicts comparing 1066 (\"TRE\") against 1086 inside Winchester’s locked volumes, Domesday froze Norman landholding permanently—earning its nickname \"Day of Judgement\" because no appeal stood against it.</p><p>Paired closely with the August 1086 Oath of Salisbury binding major knights straight to the Crown, the Domesday Book locked England’s wealth, taxation, and feudal hierarchy securely under royal control.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>The Domesday Book was important because in 1086 King William sent royal officials across England to count every village, plough, and farm animal. This helped the king charge higher taxes for continental mercenaries and proved who legally owned every English manor.</p>",
+              "text": "<p>The Domesday Book was important because William counted all the villages, ploughs, and cows in 1086 so he could charge higher taxes.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -7373,7 +7348,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>The Domesday Book was important financially because after Cnut IV of Denmark’s 1085 invasion threat, seven commissioner circuits surveyed 13,418 English settlements in eight months—exposing hidden manor wealth so William I and William II Rufus could maximise Danegeld taxes and feudal reliefs to hire continental mercenaries.</p><p>It was also legally decisive because its locked Winchester volumes froze twenty years of Norman land seizures with zero appeal allowed, working closely alongside the August 1086 Oath of Salisbury to lock down royal power.</p>",
+              "text": "<p>The Domesday Book was important financially because it audited 13,418 English settlements in eight months after 1085 invasion scares, helping William I and Rufus raise maximum Danegeld and feudal reliefs. It was also legally decisive because its iron-locked Winchester volumes gave final proof of Norman land ownership with zero appeal.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -7381,7 +7356,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>The Domesday Book (1085–1086) was enormously important first as an urgent tax weapon. Triggered at Gloucester in Christmas 1085 by Cnut IV of Denmark’s threatened invasion, William needed exact cash figures to hire continental mercenaries. Within eight months, seven commissioner circuits inspected 13,418 settlements via sworn local juries—comparing 1066 and 1086 values and counting ploughs and livestock so neither barons nor villages could conceal revenue from Danegeld or Rufus’s later feudal reliefs.</p><p>Equally important, Domesday legally cemented the Conquest on parchment. After twenty years of seizures and bitter property disputes, Winchester’s locked volumes settled ownership permanently—nicknamed “Day of Judgement” because zero appeal stood against them. Paired with the August 1086 Oath of Salisbury binding knights directly to the king, Domesday locked down Norman power.</p>",
+              "text": "<p>The Domesday Book (1085–1086) was enormously important first as an urgent financial weapon for royal survival. Triggered at Gloucester in Christmas 1085 by the threat of Danish-Flemish invasion, William needed exact figures to pay continental mercenaries. Sending seven commissioner circuits across 13,418 settlements in eight months exposed under-assessed manors immediately—counting ploughs, mills, peasants, and livestock so neither barons nor villages could hide taxable wealth from Danegeld or William II Rufus’s later feudal reliefs.</p><p>Equally important, Domesday completed the legal conquest of England on parchment. Twenty years of seizures after Hastings and the 1067–75 revolts had sparked hundreds of bitter property disputes between Normans and surviving English claimants. By recording sworn jury verdicts comparing 1066 (\"TRE\") against 1086 inside Winchester’s locked volumes, Domesday froze Norman landholding permanently—earning its nickname \"Day of Judgement\" because no appeal stood against it.</p><p>Paired closely with the August 1086 Oath of Salisbury binding major knights straight to the Crown, the Domesday Book locked England’s wealth, taxation, and feudal hierarchy securely under royal control.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -7396,14 +7371,14 @@ export default {
           "question": "Write an account of the ways in which Forest laws and legal changes affected English society under Norman rule. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Following 1066, Norman rulers grafted conqueror protections onto existing English courts. Everyday policing stayed anchored in shire courts, hundred courts, tithings, and priest-led trial by ordeal, yet Normans introduced baronial honorial courts, warrior trial by battle, and Crown fines replacing victim wergild. Most menacingly, the forty-six-mark murdrum fine forced entire English hundreds to surrender killers within five days or pay crippling penalties.</p><p>By the late 1070s and 1080s, royal intrusion intensified sharply across countryside and hamlet. Expanding Forest laws across nearly a third of England—above all Hampshire’s New Forest—cleared villages, clipped dogs’ claws, barred firewood gathering, and threatened poachers with blinding, angering rich and poor alike. Finally, the 1085–86 Domesday Book recorded every ox, cow, and swine, extending unappealable royal reach across English society down to c1100.</p>",
+          "model": "<p>Following the 1066 conquest, Norman rulers blended familiar English local law with harsh measures protecting a small conquering elite. Everyday policing stayed anchored in Anglo-Saxon tithings, shire courts, and priest-led trial by ordeal. Yet Normans added baronial honorial courts, warrior trial by battle, and the feared murdrum fine—fining entire hundreds up to forty-six silver marks if a slain Norman’s killer vanished—while diverting old wergild compensation straight into the royal treasury.</p><p>By the 1070s and 1080s, royal Forest laws intensified resentment across rural society. Turning nearly a third of England—most visibly Hampshire’s New Forest—into fenced royal deer reserves barred villagers from clearing brushwood, fencing fields, carrying bows, or keeping unclipped hunting dogs. Poachers risked blinding or mutilation, while even wealthy barons faced stiff forest court fines.</p><p>By 1086, the intrusive Domesday Book survey extended royal reach into every hamlet, leaving chroniclers mourning that not one ox, cow, or pig escaped royal ink—tightening Crown grip across both manor and forest down to c1100.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>After 1066 Normans kept shire courts, hundred courts, and trial by ordeal, while adding trial by battle and the murdrum fine. Later, royal Forest laws banned peasants from hunting or taking firewood in the New Forest, and Domesday counted livestock.</p>",
+              "text": "<p>Normans kept trial by ordeal and shire courts, added trial by battle and the murdrum fine, and created the New Forest where poachers were blinded.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -7411,7 +7386,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Immediately after 1066, Norman kings kept shire courts, hundred courts, tithings, and priest-led trial by ordeal to maintain village order, while adding honorial courts, warrior trial by battle, royal fines instead of wergild, and the forty-six-mark murdrum fine to deter secret ambushes.</p><p>From the late 1070s, royal Forest laws covering nearly a third of England—especially Hampshire’s New Forest—cleared hamlets, banned hunting and firewood, and blinded poachers, before the 1085–86 Domesday Book survey pushed royal scrutiny deep into every English village.</p>",
+              "text": "<p>After 1066, Normans kept shire courts, tithings, and trial by ordeal while adding knightly trial by battle and the collective murdrum fine to stop ambushes. Simultaneously, imposing royal Forest laws across nearly a third of England cleared New Forest hamlets, banned peasant wood-cutting and dogs, and stirred deep hatred among rich and poor alike.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -7419,7 +7394,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Following 1066, Norman rulers grafted conqueror protections onto existing English courts. Everyday policing stayed anchored in shire courts, hundred courts, tithings, and priest-led trial by ordeal, yet Normans introduced baronial honorial courts, warrior trial by battle, and Crown fines replacing victim wergild. Most menacingly, the forty-six-mark murdrum fine forced entire English hundreds to surrender killers within five days or pay crippling penalties.</p><p>By the late 1070s and 1080s, royal intrusion intensified sharply across countryside and hamlet. Expanding Forest laws across nearly a third of England—above all Hampshire’s New Forest—cleared villages, clipped dogs’ claws, barred firewood gathering, and threatened poachers with blinding, angering rich and poor alike. Finally, the 1085–86 Domesday Book recorded every ox, cow, and swine, extending unappealable royal reach across English society down to c1100.</p>",
+              "text": "<p>Following the 1066 conquest, Norman rulers blended familiar English local law with harsh measures protecting a small conquering elite. Everyday policing stayed anchored in Anglo-Saxon tithings, shire courts, and priest-led trial by ordeal. Yet Normans added baronial honorial courts, warrior trial by battle, and the feared murdrum fine—fining entire hundreds up to forty-six silver marks if a slain Norman’s killer vanished—while diverting old wergild compensation straight into the royal treasury.</p><p>By the 1070s and 1080s, royal Forest laws intensified resentment across rural society. Turning nearly a third of England—most visibly Hampshire’s New Forest—into fenced royal deer reserves barred villagers from clearing brushwood, fencing fields, carrying bows, or keeping unclipped hunting dogs. Poachers risked blinding or mutilation, while even wealthy barons faced stiff forest court fines.</p><p>By 1086, the intrusive Domesday Book survey extended royal reach into every hamlet, leaving chroniclers mourning that not one ox, cow, or pig escaped royal ink—tightening Crown grip across both manor and forest down to c1100.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -8060,9 +8035,7 @@ export default {
           "model_answer": "Source C shows that exhausting dawn-till-dusk ox-ploughing under a strict lord’s eye already burdened unfree English workers before 1066, proving tough farm work was a major continuity across Norman rule.",
           "context": "Notice how Ælfric recorded unfree labour around AD 1000—yet Normans expanded unfree villein status over formerly free ceorls.",
           "discussion_prompt": "If peasants already worked hard before 1066, what specifically made life feel worse under new Norman lords?",
-          "id": "aqa_norman_england_l07_source_c",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_7_sC.mp3",
-          "studio_voice_label": "The Ploughman’s Daily Work"
+          "id": "aqa_norman_england_l07_source_c"
         },
         {
           "letter": "D",
@@ -8075,9 +8048,7 @@ export default {
           "model_answer": "Source D reveals that northern peasants faced years of starvation without seed or plough-oxen after 1069, before Norman lords eventually repopulated ruined valleys under tighter manorial control.",
           "context": "Archaeology and Domesday both show slow recovery across Yorkshire well into the 1090s.",
           "discussion_prompt": "Why could broken iron ploughs and killed oxen keep a village starving long after soldiers marched away?",
-          "id": "aqa_norman_england_l07_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_7_sD.mp3",
-          "studio_voice_label": "A Yorkshire Villager’s Lament Af…"
+          "id": "aqa_norman_england_l07_source_d"
         },
         {
           "letter": "E",
@@ -8090,9 +8061,7 @@ export default {
           "model_answer": "Source E proves Norman lords sharply pushed up cash rents by fifty per cent, enforced profitable watermill monopolies, and stripped formerly free English sokemen down into unfree villeins.",
           "context": "Domesday shows hundreds of eastern and Midland free peasants (\"sokemen\" and \"liberi homines\") losing independent status after 1066.",
           "discussion_prompt": "Why does checking Domesday manor values show change where village houses and ploughs suggest continuity?",
-          "id": "aqa_norman_england_l07_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_7_sE.mp3",
-          "studio_voice_label": "Manorial Mill & Rent Changes in…"
+          "id": "aqa_norman_england_l07_source_e"
         }
       ],
       "vocab": [
@@ -8531,14 +8500,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 7",
-          "model": "<p>Interpretation A is convincing regarding the everyday physical routines of peaceful southern and Midland villages. Because Norman lords wanted profitable harvests rather than ruined farms, open-field strip rotation of wheat, barley, and oats stayed intact under native English reeves guiding teams of eight yoked oxen. Similarly, daily diet and shelter showed real continuity: families still ate dark barley bread and vegetable pottage inside smoky wattle-and-daub cottages.</p><p>However, claiming peasants barely noticed the Conquest ignores deep social, economic, and regional shocks. On intact manors, Norman lords raised cash rents, imposed costly watermill and bread-oven fees, and squeezed free ceorls and sokemen down into tied unfree villeins. Worse still, Forest laws banned firewood and hunting across a third of England, while the 1069–70 Harrying left a third of Yorkshire waste in 1086.</p>",
+          "model": "<p>Interpretation A is strongly convincing regarding the everyday physical routines of quiet lowland villages. Norman barons needed productive manors rather than ruined harvests, so open-field strip rotation of wheat, barley, and oats stayed intact under native English reeves guiding teams of eight yoked oxen. Likewise, daily diet and shelter showed real continuity: families still ate coarse rye or barley bread and boiled oat-and-pea pottage inside cramped, smoky wattle-and-daub cottages shared with winter livestock.</p><p>However, Interpretation A’s claim that peasants \"barely noticed the Norman Conquest\" seriously ignores harsh social, economic, and regional changes. Even on untouched Midlands and southern manors, Norman lords squeezed rents steeply upward, enforced profitable watermill and oven monopolies, and forced formerly free English ceorls and sokemen down into tied unfree villeins who could not leave or marry without paying fines.</p><p>Above all, villagers across huge regions felt the Conquest violently. Harsh Forest laws across nearly a third of England barred peasants from cutting firewood or hunting deer on pain of blinding—clearing hamlets inside the New Forest—while the 1069–70 Harrying of the North starved entire valleys, leaving roughly one-third of Yorkshire still recorded as empty \"waste\" in 1086. Thus, beneath familiar ploughs and huts, Norman rule brought heavy loss of freedom and regional trauma.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says village life hardly changed after 1066 because peasants farmed the same fields and lived in the same huts. That was true for farming and houses, though rents rose, free ceorls became villeins, and Yorkshire was starved.</p>",
+              "text": "<p>Interpretation A says peasants barely noticed the Conquest because they ploughed the same fields and lived in the same huts. That is partly true, except rents went up, free farmers became villeins, and Yorkshire was starved.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -8546,7 +8515,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about physical farming routines in quiet lowland villages: peasants still worked open-field strips with eight-oxen teams under English reeves, ate barley bread and pottage, and lived in smoky wattle-and-daub cottages.</p><p>However, claiming villagers barely noticed conquest is unconvincing. Even in southern shires, Norman lords hiked rents, enforced mill fees, and pushed free ceorls into unfree villeins, while Forest laws and the 1069–70 Harrying devastated whole regions.</p>",
+              "text": "<p>Interpretation A is convincing about everyday physical continuity: across southern villages, peasants still worked open-field strips with oxen under English reeves, ate coarse barley bread and vegetable pottage, and sheltered in smoky wattle-and-daub cottages. However, claiming villagers \"barely noticed\" conquest is unconvincing because free ceorls sank into unfree villeins, Forest laws barred hunting, rents rose, and northern Yorkshire suffered catastrophic devastation.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -8554,7 +8523,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing regarding the everyday physical routines of peaceful southern and Midland villages. Because Norman lords wanted profitable harvests rather than ruined farms, open-field strip rotation of wheat, barley, and oats stayed intact under native English reeves guiding teams of eight yoked oxen. Similarly, daily diet and shelter showed real continuity: families still ate dark barley bread and vegetable pottage inside smoky wattle-and-daub cottages.</p><p>However, claiming peasants barely noticed the Conquest ignores deep social, economic, and regional shocks. On intact manors, Norman lords raised cash rents, imposed costly watermill and bread-oven fees, and squeezed free ceorls and sokemen down into tied unfree villeins. Worse still, Forest laws banned firewood and hunting across a third of England, while the 1069–70 Harrying left a third of Yorkshire waste in 1086.</p>",
+              "text": "<p>Interpretation A is strongly convincing regarding the everyday physical routines of quiet lowland villages. Norman barons needed productive manors rather than ruined harvests, so open-field strip rotation of wheat, barley, and oats stayed intact under native English reeves guiding teams of eight yoked oxen. Likewise, daily diet and shelter showed real continuity: families still ate coarse rye or barley bread and boiled oat-and-pea pottage inside cramped, smoky wattle-and-daub cottages shared with winter livestock.</p><p>However, Interpretation A’s claim that peasants \"barely noticed the Norman Conquest\" seriously ignores harsh social, economic, and regional changes. Even on untouched Midlands and southern manors, Norman lords squeezed rents steeply upward, enforced profitable watermill and oven monopolies, and forced formerly free English ceorls and sokemen down into tied unfree villeins who could not leave or marry without paying fines.</p><p>Above all, villagers across huge regions felt the Conquest violently. Harsh Forest laws across nearly a third of England barred peasants from cutting firewood or hunting deer on pain of blinding—clearing hamlets inside the New Forest—while the 1069–70 Harrying of the North starved entire valleys, leaving roughly one-third of Yorkshire still recorded as empty \"waste\" in 1086. Thus, beneath familiar ploughs and huts, Norman rule brought heavy loss of freedom and regional trauma.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -8569,14 +8538,14 @@ export default {
           "question": "Explain what was important about social and economic changes in rural villages under Norman rule. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Economic changes in rural villages were vitally important because peasant labour funded the entire Norman conquest state. Although open-field ploughing stayed English, French-speaking bailiffs and tenants-in-chief drove manor rents upward, enforced mandatory watermill and bread-oven fees, and extracted two to three days of unpaid weekly demesne labour alongside Forest fines—turning village harvests directly into silver for stone castles, five thousand knights, and wars in Normandy.</p><p>Equally important, these pressures transformed village class structure and regional geography. Before 1066, independent ceorls and eastern sokemen could choose lords freely; by 1086, widespread downgrading pushed free farmers into unfree villeins and bordars who paid fines to marry or leave, even as chattel slavery faded. Meanwhile, 1069–70 devastation left a third of Yorkshire waste in 1086, widening regional gaps.</p>",
+          "model": "<p>Economic changes inside rural villages were vitally important because peasant farming funded the entire Norman conquest state. Although open-field ploughing remained familiar, new Norman tenants-in-chief and knights pushed up manorial cash rents, enforced mandatory watermill and bread-oven fees, and extracted two to three days of unpaid weekly demesne labour. Simultaneously, harsh Forest laws fined rural communities for grazing pigs or clearing woodland—turning village sweat directly into the silver supporting stone castles, five thousand knights, and cathedrals.</p><p>Socially, these pressures permanently reshaped English village class structure. Before 1066, many independent ceorls and eastern sokemen could choose lords freely; by 1086 Domesday Book shows widespread downward pressure turning free farmers into unfree villeins and poor bordars tied to their lord’s court, even as outright chattel slavery steadily declined.</p><p>Finally, uneven regional devastation showed how sharply conquest reshaped rural geography: while southern farms fed booming towns, northern Yorkshire and Welsh Marcher borderlands lost whole villages to scorched-earth famine and raids, leaving a third of Yorkshire marked \"waste\" until long after 1086.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Village changes were important because Norman lords raised cash rents and forced villagers to use their watermills and bread ovens for steep fees. Free English ceorls also sank into unfree villeins, and northern Yorkshire lost many villages during the Harrying.</p>",
+              "text": "<p>Rural changes were important because Normans made peasants pay higher rents, turned free people into villeins, and starved Yorkshire in 1069.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -8584,7 +8553,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Economic changes in villages were important because Norman lords pushed manor rents upward, enforced watermill and bread-oven monopolies, and demanded two or three days of unpaid weekly demesne work alongside Forest fines, turning rural harvests into silver for castles and knights.</p><p>Socially, these pressures pushed free English ceorls and eastern sokemen downward into tied unfree villeins and poor bordars needing fines to marry or leave, while Forest laws and the 1069–70 Harrying left deep devastation across Yorkshire and the Welsh Marches.</p>",
+              "text": "<p>Rural changes were important economically because Norman lords raised manor rents, added mill monopolies, and squeezed peasant surpluses to fund castles and cathedrals. Socially, they were important because free English ceorls lost legal independence into unfree villeins while Forest laws and northern devastation reshaped regional life.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -8592,7 +8561,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Economic changes in rural villages were vitally important because peasant labour funded the entire Norman conquest state. Although open-field ploughing stayed English, French-speaking bailiffs and tenants-in-chief drove manor rents upward, enforced mandatory watermill and bread-oven fees, and extracted two to three days of unpaid weekly demesne labour alongside Forest fines—turning village harvests directly into silver for stone castles, five thousand knights, and wars in Normandy.</p><p>Equally important, these pressures transformed village class structure and regional geography. Before 1066, independent ceorls and eastern sokemen could choose lords freely; by 1086, widespread downgrading pushed free farmers into unfree villeins and bordars who paid fines to marry or leave, even as chattel slavery faded. Meanwhile, 1069–70 devastation left a third of Yorkshire waste in 1086, widening regional gaps.</p>",
+              "text": "<p>Economic changes inside rural villages were vitally important because peasant farming funded the entire Norman conquest state. Although open-field ploughing remained familiar, new Norman tenants-in-chief and knights pushed up manorial cash rents, enforced mandatory watermill and bread-oven fees, and extracted two to three days of unpaid weekly demesne labour. Simultaneously, harsh Forest laws fined rural communities for grazing pigs or clearing woodland—turning village sweat directly into the silver supporting stone castles, five thousand knights, and cathedrals.</p><p>Socially, these pressures permanently reshaped English village class structure. Before 1066, many independent ceorls and eastern sokemen could choose lords freely; by 1086 Domesday Book shows widespread downward pressure turning free farmers into unfree villeins and poor bordars tied to their lord’s court, even as outright chattel slavery steadily declined.</p><p>Finally, uneven regional devastation showed how sharply conquest reshaped rural geography: while southern farms fed booming towns, northern Yorkshire and Welsh Marcher borderlands lost whole villages to scorched-earth famine and raids, leaving a third of Yorkshire marked \"waste\" until long after 1086.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -8607,14 +8576,14 @@ export default {
           "question": "Write an account of the ways in which village life experienced both continuity and change under Norman rule (c1066–c1100). [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Across most quiet southern and Midland shires between c1066 and c1100, rural life endured on deep Anglo-Saxon foundations. Native English reeves still led eight-oxen teams across open strips of wheat, barley, and oats; women spun wool and brewed weak ale; and families shared smoky wattle-and-daub cottages with winter livestock while parish church bells set the seasonal rhythm.</p><p>Yet beneath familiar tools and huts, Norman lordship drove relentless economic and legal change. Needing cash for castles and continental wars, French bailiffs pushed rents upward, enforced watermill and oven monopolies, and forced free ceorls into tied unfree villeins while Forest laws barred firewood and hunting on pain of blinding. In northern and border districts, change turned catastrophic—leaving a third of Yorkshire waste in 1086 even as limestone parish churches transformed village skylines.</p>",
+          "model": "<p>Across most peaceful southern and Midland shires between 1066 and 1100, village life began and continued on familiar Anglo-Saxon foundations. English reeves still organised teams of eight oxen ploughing three-field open strips of wheat, barley, and oats; women still brewed weak ale and spun wool; and families ate plain barley bread and pottage inside smoky wattle-and-daub cottages beside parish church bells.</p><p>Yet beneath that surface stability, Norman lordship triggered relentless social and legal change. Seeking cash for castles and Normandy wars, French bailiffs raised manorial rents, enforced mill and oven fees, and pushed free English ceorls downward into unfree villeins bound to the manor. Meanwhile, expanding royal Forest laws across roughly a third of England barred peasants from cutting brushwood or hunting wild game on pain of blinding.</p><p>In northern and border shires, change turned catastrophic during the 1069–70 Harrying of the North and Welsh Marcher raids—burning seed and oxen so a third of Yorkshire stayed \"waste\" in 1086—while across England stone parish churches slowly replaced timber naves, leaving rural life visibly transformed under tighter foreign lordship.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>After 1066, peasants continued ploughing open fields with oxen, eating barley bread and pottage, and living in smoky wattle-and-daub huts. However, Norman lords raised rents, turned free farmers into villeins, added Forest laws, and destroyed many Yorkshire villages in 1069.</p>",
+              "text": "<p>Peasants still ploughed open fields, ate pottage, and lived in wattle-and-daub huts. However, Normans raised rents, made free farmers into villeins, added Forest laws, and harried Yorkshire.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -8622,7 +8591,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>In peaceful southern and Midland shires after 1066, rural life showed strong continuity in open-field strips led by native English reeves, year-round family farm work, plain barley bread and vegetable pottage diets, and smoky wattle-and-daub cottages shared with winter animals.</p><p>Beneath this surface, however, Norman lords drove major change by hiking rents and mill tolls, forcing free ceorls into unfree villeins, imposing Forest hunting bans, and devastating a third of Yorkshire in 1069–70 while rebuilding village parish churches in carved limestone.</p>",
+              "text": "<p>Between 1066 and 1100 rural England maintained strong continuity in open-field strip farming under English reeves, plain diets of barley bread and pottage, and timber wattle-and-daub cottages. At the same time, Norman lords drove major change by raising rents and mill dues, stripping ceorls’ freedom, imposing Forest hunting bans, and devastating Yorkshire in 1069–70.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -8630,7 +8599,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Across most quiet southern and Midland shires between c1066 and c1100, rural life endured on deep Anglo-Saxon foundations. Native English reeves still led eight-oxen teams across open strips of wheat, barley, and oats; women spun wool and brewed weak ale; and families shared smoky wattle-and-daub cottages with winter livestock while parish church bells set the seasonal rhythm.</p><p>Yet beneath familiar tools and huts, Norman lordship drove relentless economic and legal change. Needing cash for castles and continental wars, French bailiffs pushed rents upward, enforced watermill and oven monopolies, and forced free ceorls into tied unfree villeins while Forest laws barred firewood and hunting on pain of blinding. In northern and border districts, change turned catastrophic—leaving a third of Yorkshire waste in 1086 even as limestone parish churches transformed village skylines.</p>",
+              "text": "<p>Across most peaceful southern and Midland shires between 1066 and 1100, village life began and continued on familiar Anglo-Saxon foundations. English reeves still organised teams of eight oxen ploughing three-field open strips of wheat, barley, and oats; women still brewed weak ale and spun wool; and families ate plain barley bread and pottage inside smoky wattle-and-daub cottages beside parish church bells.</p><p>Yet beneath that surface stability, Norman lordship triggered relentless social and legal change. Seeking cash for castles and Normandy wars, French bailiffs raised manorial rents, enforced mill and oven fees, and pushed free English ceorls downward into unfree villeins bound to the manor. Meanwhile, expanding royal Forest laws across roughly a third of England barred peasants from cutting brushwood or hunting wild game on pain of blinding.</p><p>In northern and border shires, change turned catastrophic during the 1069–70 Harrying of the North and Welsh Marcher raids—burning seed and oxen so a third of Yorkshire stayed \"waste\" in 1086—while across England stone parish churches slowly replaced timber naves, leaving rural life visibly transformed under tighter foreign lordship.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -9271,9 +9240,7 @@ export default {
           "model_answer": "Source C reveals that burgage tenure freed townspeople from humiliating unpaid farm labour for a low fixed cash rent and allowed them to buy or sell workshops freely.",
           "context": "Even escaped villeins who lived peacefully inside a chartered town for a year and a day often gained legal freedom.",
           "discussion_prompt": "Why were Norman barons willing to give townspeople cash-only burgage rights they denied rural peasants?",
-          "id": "aqa_norman_england_l08_source_c",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_8_sC.mp3",
-          "studio_voice_label": "Burgage Tenure Customs in Herefo…"
+          "id": "aqa_norman_england_l08_source_c"
         },
         {
           "letter": "D",
@@ -9286,9 +9253,7 @@ export default {
           "model_answer": "Source D shows guilds protected local burgesses from outside price-cutting while defending town consumers by punishing bakers who cheated on bread weight and guarding fair quality.",
           "context": "By c1100 guilds in Winchester, London, and Oxford paid Crown silver fees for formal trading monopolies.",
           "discussion_prompt": "Could guilds sometimes keep prices artificially high by shutting out newcomers?",
-          "id": "aqa_norman_england_l08_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_8_sD.mp3",
-          "studio_voice_label": "Merchant & Weaver Guild Rules in…"
+          "id": "aqa_norman_england_l08_source_d"
         },
         {
           "letter": "E",
@@ -9301,9 +9266,7 @@ export default {
           "model_answer": "Source E proves Norman conquest created a clear linguistic class barrier—with Latin in records and French in castles and courts—while Old English remained the living tongue of everyday trade and village streets.",
           "context": "Modern English absorbed thousands of French words for law (\"court\", \"jury\"), government (\"crown\", \"parliament\"), and dining (\"pork\", \"venison\").",
           "discussion_prompt": "How long would ordinary English townspeople and Norman knights stay separate before intermarriage blended both tongues?",
-          "id": "aqa_norman_england_l08_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_8_sE.mp3",
-          "studio_voice_label": "An Anglo-Norman Chronicler Refle…"
+          "id": "aqa_norman_england_l08_source_e"
         }
       ],
       "vocab": [
@@ -9742,14 +9705,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 8",
-          "model": "<p>Interpretation A is convincing about the severe initial shock English towns suffered immediately after 1066. Planting five hundred motte-and-bailey castles cleared hundreds of English homes—including ninety-eight in Norwich and 166 in Lincoln—while 1068–70 sieges damaged York and Oxford and conflict with Denmark disrupted older Scandinavian trade.</p><p>However, concluding that Norman rule ruined urban commerce and left townsmen poorer down to c1100 is unconvincing. From the 1070s, royal peace, stone building sites, and cross-Channel links drove rapid growth: lords founded twenty-one new towns and French quarters, London swelled past fifteen thousand, and east-coast ports exported Cotswold and Lincoln wool to Flanders for wine and Caen stone. Combined with cash-rent burgage tenure, protective craft guilds, and Rouen Jewish credit, towns prospered far beyond 1066.</p>",
+          "model": "<p>Interpretation A is convincing in describing the sharp initial damage many English towns suffered immediately after 1066. To plant roughly five hundred motte-and-bailey castles inside strategic towns, Norman builders cleared hundreds of English timber homes—ninety-eight in Norwich and 166 in Lincoln—while York and Oxford endured heavy war destruction during the 1068–70 revolts. Likewise, political hostility with Denmark severed England’s older Scandinavian North Sea trade networks.</p><p>However, Interpretation A’s conclusion that Norman rule ruined urban commerce and impoverished townsmen down to c1100 is largely unconvincing. By the 1080s and 1090s, strong royal peace, booming stone cathedral and castle construction sites, and cross-Channel union with Normandy drove rapid urban expansion. English east- and south-coast ports pivoted profitably toward Flanders and France, exporting Cotswold and Lincoln wool while importing Gascon wine and pale Caen stone.</p><p>Moreover, townspeople gained unique advantages missing in the countryside. Under burgage tenure, free burgesses paid fixed cash rent without forced farm labour, while early merchant and craft guilds regulated prices and quality. Lords planted thriving French boroughs beside castles in Norwich and Nottingham, monumental stone buildings like Lincoln’s Jew’s House reshaped skylines, and Rouen Jewish financiers injected credit—leaving Norman towns far richer and larger by 1100 than before Hastings.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says the Conquest ruined English towns by knocking down houses for castles and cutting Viking trade. That happened early on in Lincoln and York, but later towns grew bigger with markets, guilds, and wool trade.</p>",
+              "text": "<p>Interpretation A says the Conquest ruined English towns by knocking down houses for castles. That happened at first in Lincoln and York, but later towns grew bigger with markets, French boroughs, and wool trade.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -9757,7 +9720,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about immediate post-1066 shock: Normans demolished houses in Norwich, Lincoln, and York to build urban castles, war battered Oxford and York, and Danish hostility reduced older North Sea links.</p><p>However, claiming Norman rule ruined urban commerce long term is unconvincing. By the 1090s, 21 new castle boroughs, booming wool exports to Flanders, burgage tenure, craft guilds, and Rouen Jewish credit left towns richer than before 1066.</p>",
+              "text": "<p>Interpretation A is convincing about immediate post-1066 shock: Normans demolished scores of English homes in York, Lincoln, and Norwich for castles and reduced older Viking trade. However, claiming it ruined urban commerce long term is unconvincing because weekly markets, wool exports to Flanders, French boroughs, craft guilds, and burgage tenure made towns boom by the 1090s.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -9765,7 +9728,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about the severe initial shock English towns suffered immediately after 1066. Planting five hundred motte-and-bailey castles cleared hundreds of English homes—including ninety-eight in Norwich and 166 in Lincoln—while 1068–70 sieges damaged York and Oxford and conflict with Denmark disrupted older Scandinavian trade.</p><p>However, concluding that Norman rule ruined urban commerce and left townsmen poorer down to c1100 is unconvincing. From the 1070s, royal peace, stone building sites, and cross-Channel links drove rapid growth: lords founded twenty-one new towns and French quarters, London swelled past fifteen thousand, and east-coast ports exported Cotswold and Lincoln wool to Flanders for wine and Caen stone. Combined with cash-rent burgage tenure, protective craft guilds, and Rouen Jewish credit, towns prospered far beyond 1066.</p>",
+              "text": "<p>Interpretation A is convincing in describing the sharp initial damage many English towns suffered immediately after 1066. To plant roughly five hundred motte-and-bailey castles inside strategic towns, Norman builders cleared hundreds of English timber homes—ninety-eight in Norwich and 166 in Lincoln—while York and Oxford endured heavy war destruction during the 1068–70 revolts. Likewise, political hostility with Denmark severed England’s older Scandinavian North Sea trade networks.</p><p>However, Interpretation A’s conclusion that Norman rule ruined urban commerce and impoverished townsmen down to c1100 is largely unconvincing. By the 1080s and 1090s, strong royal peace, booming stone cathedral and castle construction sites, and cross-Channel union with Normandy drove rapid urban expansion. English east- and south-coast ports pivoted profitably toward Flanders and France, exporting Cotswold and Lincoln wool while importing Gascon wine and pale Caen stone.</p><p>Moreover, townspeople gained unique advantages missing in the countryside. Under burgage tenure, free burgesses paid fixed cash rent without forced farm labour, while early merchant and craft guilds regulated prices and quality. Lords planted thriving French boroughs beside castles in Norwich and Nottingham, monumental stone buildings like Lincoln’s Jew’s House reshaped skylines, and Rouen Jewish financiers injected credit—leaving Norman towns far richer and larger by 1100 than before Hastings.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -9780,14 +9743,14 @@ export default {
           "question": "Explain what was important about language and social changes in Norman England (c1066–c1100). [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Language changes after 1066 were deeply important because they erected an unmistakable daily barrier between rulers and ruled across England. Replacing English earls and abbots meant royal halls and honorial courts functioned in Anglo-Norman French, while royal scribes and monasteries abandoned Old English for Latin. Since over ninety per cent of ordinary people kept speaking Old English, speech visibly marked class—leaving lasting contrasts where peasants raised “cows” and “sheep” while lords ate “beef” and “mutton”.</p><p>Simultaneously, contrasting social changes reshaped opportunity between town and country. While rural ceorls sank into unfree villeins paying rising rents and Forest fines, urban burgesses gained freer burgage tenure for fixed cash rent, formed protective craft guilds, and traded alongside invited Rouen Jewish financiers who funded stone keeps, cathedrals, and booming Flemish wool exports.</p>",
+          "model": "<p>Changes in language after 1066 were hugely important because they erected an everyday barrier between rulers and ruled across Anglo-Saxon and Norman society. Replacing native earls and abbots meant royal courts, castles, and honorial trials operated in Anglo-Norman French, while royal scribes and cathedral monks abandoned Old English in favour of Latin for writs, Domesday Book, and Church records. Because over ninety per cent of ordinary people kept speaking Old English, language marked class status visibly—leaving lasting contrasts where peasants raised \"cows\" and \"sheep\" while lords ate \"beef\" and \"mutton\".</p><p>Simultaneously, sharp social and economic changes altered opportunities between town and country. While rural ceorls sank into unfree villeins paying steeper rents and Forest fines, urban burgesses gained freer burgage tenure for cash rent and organised protective craft guilds. Inviting Jewish financiers from Rouen supplied credit for monumental stone buildings and wool commerce with Flanders.</p><p>Together, linguistic division and contrasting social mobility reshaped English identity permanently—separating a French-speaking elite from English-speaking communities while forging vibrant, multicultural towns.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Language and social changes were important because Norman rulers spoke French in royal courts and clerks wrote in Latin while ordinary English people kept speaking Old English. Towns also grew richer with craft guilds, burgage tenure, and invited Jewish moneylenders.</p>",
+              "text": "<p>Language and social changes were important because Normans spoke French and wrote in Latin while ordinary people spoke English, and towns grew with guilds and stone houses.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -9795,7 +9758,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Language changes were important because replacing Old English with Anglo-Norman French in castles and law courts—and Latin in royal writs, Domesday Book, and churches—created a sharp everyday cultural divide between foreign Norman rulers and ordinary English villagers.</p><p>Social and economic changes were equally important because while rural ceorls lost freedom into unfree villeinage, town burgesses won cash-rent burgage tenure and protective craft guilds, and invited Rouen Jewish financiers funded monumental stone buildings, wool commerce with Flanders, and royal castles across England.</p>",
+              "text": "<p>Language changes were important because replacing Old English with Anglo-Norman French in courts and Latin in writs and churches sharpened the divide between foreign rulers and English villagers. Social changes were also important because burgage tenure, craft guilds, and Jewish financiers created richer towns even as rural ceorls lost freedom.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -9803,7 +9766,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Language changes after 1066 were deeply important because they erected an unmistakable daily barrier between rulers and ruled across England. Replacing English earls and abbots meant royal halls and honorial courts functioned in Anglo-Norman French, while royal scribes and monasteries abandoned Old English for Latin. Since over ninety per cent of ordinary people kept speaking Old English, speech visibly marked class—leaving lasting contrasts where peasants raised “cows” and “sheep” while lords ate “beef” and “mutton”.</p><p>Simultaneously, contrasting social changes reshaped opportunity between town and country. While rural ceorls sank into unfree villeins paying rising rents and Forest fines, urban burgesses gained freer burgage tenure for fixed cash rent, formed protective craft guilds, and traded alongside invited Rouen Jewish financiers who funded stone keeps, cathedrals, and booming Flemish wool exports.</p>",
+              "text": "<p>Changes in language after 1066 were hugely important because they erected an everyday barrier between rulers and ruled across Anglo-Saxon and Norman society. Replacing native earls and abbots meant royal courts, castles, and honorial trials operated in Anglo-Norman French, while royal scribes and cathedral monks abandoned Old English in favour of Latin for writs, Domesday Book, and Church records. Because over ninety per cent of ordinary people kept speaking Old English, language marked class status visibly—leaving lasting contrasts where peasants raised \"cows\" and \"sheep\" while lords ate \"beef\" and \"mutton\".</p><p>Simultaneously, sharp social and economic changes altered opportunities between town and country. While rural ceorls sank into unfree villeins paying steeper rents and Forest fines, urban burgesses gained freer burgage tenure for cash rent and organised protective craft guilds. Inviting Jewish financiers from Rouen supplied credit for monumental stone buildings and wool commerce with Flanders.</p><p>Together, linguistic division and contrasting social mobility reshaped English identity permanently—separating a French-speaking elite from English-speaking communities while forging vibrant, multicultural towns.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -9818,14 +9781,14 @@ export default {
           "question": "Write an account of the ways in which English towns and commerce developed under Norman rule (c1066–c1100). [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>In the immediate wake of 1066, many English towns endured sharp disruption as Normans cleared hundreds of timber houses for castles in Lincoln, York, and Norwich, 1068–70 fighting damaged Oxford and York, and older Scandinavian routes faded. Yet from the 1070s onward, internal peace and massive castle and cathedral building sites drew artisans back, prompting lords to found twenty-one new towns and separate French quarters in Norwich, Nottingham, and Hereford.</p><p>This cross-Channel union then accelerated commercial and institutional transformation down to c1100. Profiting from tolls, kings licensed weekly markets and fairs while ports like Boston and London exported Lincoln and Cotswold wool to Flanders for wine and Caen stone. Simultaneously, cash-only burgage tenure, quality-policing craft guilds, Rouen Jewish credit, and fireproof stone townhouses propelled London past fifteen thousand inhabitants.</p>",
+          "model": "<p>In the immediate aftermath of 1066, many English towns endured disruption as Normans demolished hundreds of houses to erect urban motte-and-bailey castles in Lincoln, York, and Norwich, while 1068–70 sieges battered Exeter and Oxford. At the same time, northern ties with Viking Scandinavia weakened sharply.</p><p>Yet from the 1070s onward, stability and continental links sparked rapid urban recovery. Because kings and barons profited from market tolls, weekly licensed markets and fairs multiplied while cross-Channel commerce surged—exporting raw English wool to Flemish looms and importing French wine and Caen limestone. Lords actively founded French boroughs beside castles in Norwich, Nottingham, and Hereford, drawing masons, weavers, and burgesses into growing streets.</p><p>By c1100, towns possessed distinct institutions and skylines. Cash-only burgage tenure freed citizens from rural labour, craft guilds policed prices and training, Jewish financiers from Rouen supplied credit, and towering stone buildings—from castles and cathedrals to merchant stone townhouses—made Norman towns England’s fastest-growing centres of wealth.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>First Normans knocked down hundreds of town houses in Lincoln, Norwich, and York to build urban castles and lost older Scandinavian trade. Later, licensed markets, wool exports to Flanders, burgage tenure, craft guilds, and stone buildings helped Norman towns grow rapidly.</p>",
+              "text": "<p>First Normans knocked down houses in towns to build castles. Then markets, wool trade with France and Flanders, guilds, burgage tenure, and stone buildings helped towns grow bigger.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -9833,7 +9796,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Immediately after 1066, towns suffered house demolitions for castles at Lincoln, York, and Norwich alongside wartime damage in Oxford and fading Scandinavian trade. From the 1070s, however, internal peace, busy stone building sites, and twenty-one new castle boroughs drew artisans and sparked rapid urban recovery.</p><p>By c1100, licensed weekly markets and Saint’s-day fairs, booming raw wool exports to Flanders, cash-rent burgage tenure, protective craft guilds, and Rouen Jewish credit expanded leading English boroughs like London past fifteen thousand inhabitants across England.</p>",
+              "text": "<p>Immediately after 1066, towns suffered castle demolitions and wartime damage at York and Lincoln. However, from the 1070s onward, royal market charters, booming wool trade with Flanders, new French boroughs, cash-rent burgage tenure, craft guilds, stone buildings, and Rouen Jewish credit drove sustained urban expansion.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -9841,7 +9804,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>In the immediate wake of 1066, many English towns endured sharp disruption as Normans cleared hundreds of timber houses for castles in Lincoln, York, and Norwich, 1068–70 fighting damaged Oxford and York, and older Scandinavian routes faded. Yet from the 1070s onward, internal peace and massive castle and cathedral building sites drew artisans back, prompting lords to found twenty-one new towns and separate French quarters in Norwich, Nottingham, and Hereford.</p><p>This cross-Channel union then accelerated commercial and institutional transformation down to c1100. Profiting from tolls, kings licensed weekly markets and fairs while ports like Boston and London exported Lincoln and Cotswold wool to Flanders for wine and Caen stone. Simultaneously, cash-only burgage tenure, quality-policing craft guilds, Rouen Jewish credit, and fireproof stone townhouses propelled London past fifteen thousand inhabitants.</p>",
+              "text": "<p>In the immediate aftermath of 1066, many English towns endured disruption as Normans demolished hundreds of houses to erect urban motte-and-bailey castles in Lincoln, York, and Norwich, while 1068–70 sieges battered Exeter and Oxford. At the same time, northern ties with Viking Scandinavia weakened sharply.</p><p>Yet from the 1070s onward, stability and continental links sparked rapid urban recovery. Because kings and barons profited from market tolls, weekly licensed markets and fairs multiplied while cross-Channel commerce surged—exporting raw English wool to Flemish looms and importing French wine and Caen limestone. Lords actively founded French boroughs beside castles in Norwich, Nottingham, and Hereford, drawing masons, weavers, and burgesses into growing streets.</p><p>By c1100, towns possessed distinct institutions and skylines. Cash-only burgage tenure freed citizens from rural labour, craft guilds policed prices and training, Jewish financiers from Rouen supplied credit, and towering stone buildings—from castles and cathedrals to merchant stone townhouses—made Norman towns England’s fastest-growing centres of wealth.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -10482,9 +10445,7 @@ export default {
           "model_answer": "Source C shows Lanfranc enforcing strict celibacy on cathedral canons and all newly ordained clergy while wisely sparing existing married village priests to avoid sudden chaos in English parishes.",
           "context": "Gradually over a generation, celibacy took root as older married Saxon priests retired or passed away.",
           "discussion_prompt": "Why would instantly sacking every married village priest in 1076 have backfired on Norman rule?",
-          "id": "aqa_norman_england_l09_source_c",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_9_sC.mp3",
-          "studio_voice_label": "Decrees of Lanfranc’s Council of…"
+          "id": "aqa_norman_england_l09_source_c"
         },
         {
           "letter": "D",
@@ -10497,9 +10458,7 @@ export default {
           "model_answer": "Source D reveals that William saw Church unity under Canterbury as vital political security, fearing an independent Archbishop of York might crown northern rebels or ally with Scotland and Denmark.",
           "context": "Only three years earlier in 1069, York had formed the epicentre of northern rebellion.",
           "discussion_prompt": "How did keeping York subordinate to Canterbury help safeguard William’s throne?",
-          "id": "aqa_norman_england_l09_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_9_sD.mp3",
-          "studio_voice_label": "The Accord of Winchester on Cant…"
+          "id": "aqa_norman_england_l09_source_d"
         },
         {
           "letter": "E",
@@ -10512,9 +10471,7 @@ export default {
           "model_answer": "Source E shows that devout English bishops like Wulfstan admired Norman skill yet mourned how rapid Normanisation swept away native English churches, saints’ shrines, and familiar heritage.",
           "context": "Wulfstan kept his post because even Lanfranc respected his spotless personal holiness and pastoral care.",
           "discussion_prompt": "Why did Normans dismiss many Anglo-Saxon saints at first before eventually adopting figures like Edward and Wulfstan?",
-          "id": "aqa_norman_england_l09_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_9_sE.mp3",
-          "studio_voice_label": "Bishop Wulfstan of Worcester Def…"
+          "id": "aqa_norman_england_l09_source_e"
         }
       ],
       "vocab": [
@@ -10953,14 +10910,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 9",
-          "model": "<p>Interpretation A is convincing in recognising genuine pre-1066 abuses and the rapid Normanisation of senior clergy after 1070. Papal reformers rightly criticised Archbishop Stigand’s pluralism—holding Canterbury and Winchester together—alongside simony and married priests. Once northern revolts fell in 1070, King William and papal legates deposed Stigand and installed Archbishop Lanfranc, replacing nearly every English bishop by 1080 and outlawing simony, pluralism, and nepotism in national synods.</p><p>However, claiming the Saxon Church was utterly corrupt, purged overnight, and freed from royal control is unconvincing. Pre-1066 England boasted devout figures like Bishop Wulfstan of Worcester, whom Lanfranc respected and retained, while his 1076 Winchester compromise let existing married village priests keep their wives. Moreover, despite creating separate Church courts, William still picked bishops and used Lanfranc as loyal regent.</p>",
+          "model": "<p>Interpretation A is convincing in recognising both genuine pre-1066 clerical weaknesses and the sweeping scale of Normanisation at the top of the Church. Before 1066, Archbishop Stigand’s uncanonical pluralism—holding Canterbury and Winchester simultaneously—alongside simony and married parish priests drew real papal hostility. Once northern revolts fell in 1070, King William and papal legates deposed Stigand and installed Italian scholar Archbishop Lanfranc, who replaced almost every Anglo-Saxon bishop with Normans by 1080 and outlawed simony, pluralism, and nepotism via national councils and synods.</p><p>However, Interpretation A’s claim that the Anglo-Saxon Church was \"utterly corrupt\" and that Lanfranc sacked every English priest overnight is unconvincing. Pre-1066 England possessed vibrant parish piety, fine vernacular Gospels, and saintly bishops such as Wulfstan of Worcester, whom Lanfranc kept in office. Far from purging every village priest instantly, Lanfranc’s 1076 Council of Winchester compromised pragmatically by letting existing married rural priests keep their wives while enforcing clerical celibacy strictly on all newly ordained clergy.</p><p>Finally, claiming Lanfranc built a Church \"completely free from royal interference\" misreads his partnership with William I. Even though Lanfranc created separate Church courts under Canon Law and won Canterbury primacy in 1072, William still chose every bishop, took feudal knight service from Church lands, and relied on Lanfranc as loyal royal regent—leaving royal-papal tension to erupt only later under William II and Anselm.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says the Saxon Church was utterly corrupt and Lanfranc sacked every English priest overnight. Stigand really did break Church rules, yet Wulfstan stayed a bishop, married priests kept their wives in 1076, and William worked with Lanfranc.</p>",
+              "text": "<p>Interpretation A says the Saxon Church was utterly corrupt and Lanfranc sacked every English priest overnight. Actually Lanfranc let married village priests keep their wives in 1076 and worked closely with King William.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -10968,7 +10925,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about pre-1066 abuses like Archbishop Stigand’s pluralism and married priests, and Lanfranc’s rapid Normanisation replaced almost every Saxon bishop by 1080 while banning simony and pluralism.</p><p>However, calling the Saxon Church utterly corrupt and free of royal interference is unconvincing. Devout Bishop Wulfstan of Worcester kept his see, the 1076 Council of Winchester let existing married rural priests keep wives, and William I still appointed bishops.</p>",
+              "text": "<p>Interpretation A is partly convincing because papal reformers criticised real abuses before 1066—such as Stigand’s pluralism and married clergy—and Lanfranc replaced native bishops almost completely by 1080 while banning simony and pluralism. However, calling the Saxon Church \"utterly corrupt\" ignores pious figures like Wulfstan, and Lanfranc compromised in 1076 while working in tight royal partnership with William I.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -10976,7 +10933,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in recognising genuine pre-1066 abuses and the rapid Normanisation of senior clergy after 1070. Papal reformers rightly criticised Archbishop Stigand’s pluralism—holding Canterbury and Winchester together—alongside simony and married priests. Once northern revolts fell in 1070, King William and papal legates deposed Stigand and installed Archbishop Lanfranc, replacing nearly every English bishop by 1080 and outlawing simony, pluralism, and nepotism in national synods.</p><p>However, claiming the Saxon Church was utterly corrupt, purged overnight, and freed from royal control is unconvincing. Pre-1066 England boasted devout figures like Bishop Wulfstan of Worcester, whom Lanfranc respected and retained, while his 1076 Winchester compromise let existing married village priests keep their wives. Moreover, despite creating separate Church courts, William still picked bishops and used Lanfranc as loyal regent.</p>",
+              "text": "<p>Interpretation A is convincing in recognising both genuine pre-1066 clerical weaknesses and the sweeping scale of Normanisation at the top of the Church. Before 1066, Archbishop Stigand’s uncanonical pluralism—holding Canterbury and Winchester simultaneously—alongside simony and married parish priests drew real papal hostility. Once northern revolts fell in 1070, King William and papal legates deposed Stigand and installed Italian scholar Archbishop Lanfranc, who replaced almost every Anglo-Saxon bishop with Normans by 1080 and outlawed simony, pluralism, and nepotism via national councils and synods.</p><p>However, Interpretation A’s claim that the Anglo-Saxon Church was \"utterly corrupt\" and that Lanfranc sacked every English priest overnight is unconvincing. Pre-1066 England possessed vibrant parish piety, fine vernacular Gospels, and saintly bishops such as Wulfstan of Worcester, whom Lanfranc kept in office. Far from purging every village priest instantly, Lanfranc’s 1076 Council of Winchester compromised pragmatically by letting existing married rural priests keep their wives while enforcing clerical celibacy strictly on all newly ordained clergy.</p><p>Finally, claiming Lanfranc built a Church \"completely free from royal interference\" misreads his partnership with William I. Even though Lanfranc created separate Church courts under Canon Law and won Canterbury primacy in 1072, William still chose every bishop, took feudal knight service from Church lands, and relied on Lanfranc as loyal royal regent—leaving royal-papal tension to erupt only later under William II and Anselm.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -10991,14 +10948,14 @@ export default {
           "question": "Explain what was important about Archbishop Lanfranc’s Church reforms for Norman England. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Archbishop Lanfranc’s reforms were deeply important morally and institutionally because they aligned the English Church with European reform. Appointed in 1070 after Stigand’s deposition, Lanfranc used regular national councils and synods to outlaw simony, pluralism, and nepotism while phasing in clerical celibacy via his pragmatic 1076 Winchester compromise. Removing clerical and moral cases from secular shire courts into separate Church courts under new archdeacons enforced Roman Canon Law and won papal respect.</p><p>Equally important, Lanfranc’s reorganisation fortified Norman political control across England. Shifting isolated rural sees into bustling fortified towns like Lincoln, Norwich, and Old Sarum planted Norman bishops right beside royal castles and sheriffs. Furthermore, winning the 1072 Accord of Winchester subordinated York to Canterbury’s primacy, preventing any northern clerical split while forging a loyal Church leadership under William I.</p>",
+          "model": "<p>Archbishop Lanfranc’s reforms were deeply important morally and institutionally for bringing the English Church into step with continental European reform. Appointed in 1070 after Stigand’s deposition, Lanfranc used national councils and synods to root out simony, pluralism, and nepotism while introducing a realistic pathway to clerical celibacy at the 1076 Council of Winchester. Creating dedicated Church courts alongside new archdeacons separated spiritual trials—covering clergy, heresy, and marriage—from lay shire courts under Roman Canon Law.</p><p>Equally important, Lanfranc’s reorganisation strengthened Norman political control over conquered England. Moving isolated rural sees into bustling fortified towns such as Lincoln, Norwich, and Old Sarum planted Norman bishops directly beside royal castles and sheriffs. Furthermore, securing the 1072 Accord of Winchester forced York to accept Canterbury’s primacy, eliminating any chance of northern bishops backing Scottish or Danish rebellions.</p><p>Together, moral renewal satisfied Pope Alexander II while Normanisation of bishops forged an educated, loyal clerical leadership supporting William I cleanly until 1087.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Archbishop Lanfranc’s reforms were important because he ended Church abuses like simony, pluralism, and nepotism, stopped new village priests from marrying, moved isolated rural cathedrals into big fortified English towns, and created separate Church courts outside England’s local shire courts.</p>",
+              "text": "<p>Lanfranc’s reforms were important because he banned simony and pluralism, stopped new priests marrying, and built separate Church courts.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -11006,7 +10963,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Lanfranc’s reforms were important morally and legally because his regular national councils banned simony, pluralism, and nepotism, introduced clerical celibacy via the pragmatic 1076 Council of Winchester compromise, and created separate Church courts under Roman Canon Law and archdeacons to satisfy Pope Alexander II.</p><p>They were also politically important for Norman control: moving isolated rural bishoprics into fortified towns like Lincoln, Norwich, and Old Sarum beside royal castles—and forcing York to obey Canterbury in the 1072 Accord of Winchester—united bishops behind William I.</p>",
+              "text": "<p>Lanfranc’s reforms were morally important because banning simony, pluralism, nepotism, and new clerical marriages aligned England with European Church standards. Structurally, they were vital for Norman royal control because separate Church courts, national synods, urban cathedrals, and the 1072 Accord of Winchester united bishops firmly behind Canterbury and King William.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -11014,7 +10971,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Archbishop Lanfranc’s reforms were deeply important morally and institutionally because they aligned the English Church with European reform. Appointed in 1070 after Stigand’s deposition, Lanfranc used regular national councils and synods to outlaw simony, pluralism, and nepotism while phasing in clerical celibacy via his pragmatic 1076 Winchester compromise. Removing clerical and moral cases from secular shire courts into separate Church courts under new archdeacons enforced Roman Canon Law and won papal respect.</p><p>Equally important, Lanfranc’s reorganisation fortified Norman political control across England. Shifting isolated rural sees into bustling fortified towns like Lincoln, Norwich, and Old Sarum planted Norman bishops right beside royal castles and sheriffs. Furthermore, winning the 1072 Accord of Winchester subordinated York to Canterbury’s primacy, preventing any northern clerical split while forging a loyal Church leadership under William I.</p>",
+              "text": "<p>Archbishop Lanfranc’s reforms were deeply important morally and institutionally for bringing the English Church into step with continental European reform. Appointed in 1070 after Stigand’s deposition, Lanfranc used national councils and synods to root out simony, pluralism, and nepotism while introducing a realistic pathway to clerical celibacy at the 1076 Council of Winchester. Creating dedicated Church courts alongside new archdeacons separated spiritual trials—covering clergy, heresy, and marriage—from lay shire courts under Roman Canon Law.</p><p>Equally important, Lanfranc’s reorganisation strengthened Norman political control over conquered England. Moving isolated rural sees into bustling fortified towns such as Lincoln, Norwich, and Old Sarum planted Norman bishops directly beside royal castles and sheriffs. Furthermore, securing the 1072 Accord of Winchester forced York to accept Canterbury’s primacy, eliminating any chance of northern bishops backing Scottish or Danish rebellions.</p><p>Together, moral renewal satisfied Pope Alexander II while Normanisation of bishops forged an educated, loyal clerical leadership supporting William I cleanly until 1087.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -11029,14 +10986,14 @@ export default {
           "question": "Write an account of the ways in which Norman rule changed leadership and organisation in the English Church between 1066 and 1089. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>For four cautious years after 1066, King William left native bishops—even pluralist Archbishop Stigand—in post while securing England militarily. Once northern rebellion collapsed in 1070, however, William brought papal legates to Winchester to depose Stigand and install Italian scholar Lanfranc of Caen, accelerating rapid Normanisation until saintly Wulfstan of Worcester stood as the sole English bishop by 1080.</p><p>Under French-speaking prelates, Lanfranc then overhauled Church morals, law, and geography down to 1089. Regular national councils and synods banned simony, pluralism, and nepotism while curbing clerical marriage through the 1076 Winchester compromise. Simultaneously, the 1072 Accord of Winchester forced York to obey Canterbury, separate Church courts and archdeacons enforced Canon Law outside shire courts, and rural sees moved into fortified towns like Lincoln and Norwich beside royal castles.</p>",
+          "model": "<p>During his first four years after 1066, King William I moved cautiously, tolerating controversial Archbishop Stigand and native English bishops while crushing military revolts. Once northern defiance collapsed in 1070, however, William invited papal legates to Winchester to depose Stigand for pluralism and uncanonical office, appointing gifted Caen scholar Lanfranc to Canterbury and accelerating rapid Normanisation until only Wulfstan of Worcester remained by 1080.</p><p>From 1070 onward, Archbishop Lanfranc transformed Church morals and administration through regular national councils and synods. His decrees outlawed simony, pluralism, and nepotism while curbing clerical marriage via the 1076 Winchester compromise requiring all new priests to profess celibacy.</p><p>Simultaneously, structural reforms reshaped English Church geography and law down to 1089. The 1072 Accord of Winchester subjected York to Canterbury’s primacy, separate Church courts removed clerical and moral cases from shire courts under archdeacons, and rural bishoprics shifted into major towns such as Lincoln and Norwich—creating a disciplined, French-led Church partnered with Norman kingship.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>At first King William kept Saxon bishops like Stigand until 1070, when papal legates deposed Stigand and chose Lanfranc. Then Lanfranc replaced English bishops with Normans, banned simony and priest marriage, created Church courts, and moved cathedrals into fortified towns.</p>",
+              "text": "<p>First William kept Archbishop Stigand until 1070, when papal legates deposed him and Lanfranc became Archbishop. Then Lanfranc replaced Saxon bishops, banned simony and married priests, and moved cathedrals to towns.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -11044,7 +11001,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Between 1066 and 1070 King William tolerated native bishops including pluralist Archbishop Stigand while crushing military revolts. Once northern rebels fell in 1070, papal legates deposed Stigand at Winchester and appointed Lanfranc, driving rapid Normanisation until only Wulfstan of Worcester remained by 1080.</p><p>From 1070 to 1089, Lanfranc used national synods to ban simony, pluralism, and new priest marriages (1076), secured Canterbury primacy over York in 1072, set up separate Church courts under archdeacons, and moved rural sees into towns.</p>",
+              "text": "<p>Between 1066 and 1070 William tolerated native bishops like Stigand until revolts ended. In 1070 papal legates deposed Stigand and appointed Lanfranc, driving rapid Normanisation of bishops while banning simony, pluralism, and new priest marriages. From 1072 to 1089, Lanfranc secured Canterbury primacy, established separate Church courts, and shifted rural sees into fortified towns.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -11052,7 +11009,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>For four cautious years after 1066, King William left native bishops—even pluralist Archbishop Stigand—in post while securing England militarily. Once northern rebellion collapsed in 1070, however, William brought papal legates to Winchester to depose Stigand and install Italian scholar Lanfranc of Caen, accelerating rapid Normanisation until saintly Wulfstan of Worcester stood as the sole English bishop by 1080.</p><p>Under French-speaking prelates, Lanfranc then overhauled Church morals, law, and geography down to 1089. Regular national councils and synods banned simony, pluralism, and nepotism while curbing clerical marriage through the 1076 Winchester compromise. Simultaneously, the 1072 Accord of Winchester forced York to obey Canterbury, separate Church courts and archdeacons enforced Canon Law outside shire courts, and rural sees moved into fortified towns like Lincoln and Norwich beside royal castles.</p>",
+              "text": "<p>During his first four years after 1066, King William I moved cautiously, tolerating controversial Archbishop Stigand and native English bishops while crushing military revolts. Once northern defiance collapsed in 1070, however, William invited papal legates to Winchester to depose Stigand for pluralism and uncanonical office, appointing gifted Caen scholar Lanfranc to Canterbury and accelerating rapid Normanisation until only Wulfstan of Worcester remained by 1080.</p><p>From 1070 onward, Archbishop Lanfranc transformed Church morals and administration through regular national councils and synods. His decrees outlawed simony, pluralism, and nepotism while curbing clerical marriage via the 1076 Winchester compromise requiring all new priests to profess celibacy.</p><p>Simultaneously, structural reforms reshaped English Church geography and law down to 1089. The 1072 Accord of Winchester subjected York to Canterbury’s primacy, separate Church courts removed clerical and moral cases from shire courts under archdeacons, and rural bishoprics shifted into major towns such as Lincoln and Norwich—creating a disciplined, French-led Church partnered with Norman kingship.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -11693,9 +11650,7 @@ export default {
           "model_answer": "Source C reflects Anglo-Norman monastic pride in the sheer speed and gleaming Caen-stone scale of post-1070 rebuilding, seeing soaring Romanesque churches as visible proof of religious revival.",
           "context": "Born to an English mother and Norman father, Malmesbury admired monumental Norman stonework even while valuing Saxon saints.",
           "discussion_prompt": "How might an ordinary taxed English villager contributing tithes and cart-work view that \"white garment of new churches\"?",
-          "id": "aqa_norman_england_l10_source_c",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_10_sC.mp3",
-          "studio_voice_label": "William of Malmesbury Describes…"
+          "id": "aqa_norman_england_l10_source_c"
         },
         {
           "letter": "D",
@@ -11708,9 +11663,7 @@ export default {
           "model_answer": "Source D exposes the stark wealth gap between prince-bishops acting as rich feudal tenants-in-chief owing sixty knights and humble English-born parish priests farming tiny plots beside villagers.",
           "context": "Bishops of Durham, Lincoln, and Winchester ranked among England’s richest magnates, whereas rural priests rarely learned advanced theology.",
           "discussion_prompt": "Why did having such wealthy feudal bishops make kings eager to control who got appointed to every cathedral?",
-          "id": "aqa_norman_england_l10_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_10_sD.mp3",
-          "studio_voice_label": "Domesday Survey & Bishoprics’ Fe…"
+          "id": "aqa_norman_england_l10_source_d"
         },
         {
           "letter": "E",
@@ -11723,9 +11676,7 @@ export default {
           "model_answer": "Source E shows cathedral schools raised rigorous Latin literacy and accounting standards for clerks and future priests, yet actively suppressed Old English and excluded peasant masses outside town elites.",
           "context": "Most grammar schools remained attached to cathedrals or monasteries, training boys destined for clergy or royal writs.",
           "discussion_prompt": "Who gained and who lost out when Norman cathedral schools banned Old English speech in classrooms?",
-          "id": "aqa_norman_england_l10_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_10_sE.mp3",
-          "studio_voice_label": "Rules of a Norman Cathedral Gram…"
+          "id": "aqa_norman_england_l10_source_e"
         }
       ],
       "vocab": [
@@ -12164,14 +12115,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 10",
-          "model": "<p>Interpretation A is convincing in noting genuine losses suffered by Anglo-Saxon religious culture after 1070. Rapid Normanisation saw French bishops sweep away ancient Saxon minsters and saints’ shrines—moving Bishop Wulfstan to tears—while replacing native Old English prose and classroom teaching entirely with Latin and Anglo-Norman French, even as poor English parish priests gained little from the Church’s twenty-six per cent share of English land.</p><p>However, claiming Normans caused pure destruction that weakened religion and narrowed education is unconvincing. Between 1070 and c1100, bishops rebuilt almost every cathedral in soaring Romanesque style—with rounded arches, cylindrical piers, chevron carvings, and Durham’s 1093 stone rib vault—plus over two thousand stone village churches. Meanwhile, active archdeacons tightened parish care and urban cathedral schools at York, Lincoln, and Winchester expanded Latin learning.</p>",
+          "model": "<p>Interpretation A is convincing in recognising the genuine cultural losses inflicted on Anglo-Saxon ecclesiastical heritage after 1070. Driven by rapid Normanisation, bishops swept away ancient Saxon minsters and shrines—moving Bishop Wulfstan of Worcester to tears—while replacing vibrant Old English prose, poetry, and classroom teaching entirely with Latin and Anglo-Norman French. Furthermore, vast cathedral wealth—roughly a quarter of England’s land plus compulsory tithes—financed elite buildings while leaving humble village parish priests nearly as poor as peasant neighbours.</p><p>Nevertheless, Interpretation A’s claim of \"pure destruction\" that weakened religion and narrowed education is largely unconvincing. Between 1070 and c1100, Norman cathedral-building programmes transformed towns with monumental Romanesque architecture—showcasing soaring rounded arches, thick cylindrical piers, carved chevron doorways, and Europe’s earliest stone rib vaults at Durham Cathedral (1093)—alongside over two thousand stone village church rebuilds.</p><p>Far from collapsing learning, Norman rule reshaped diocesan administration via active archdeacons and expanded urban cathedral schools at Canterbury, York, Lincoln, and Winchester. Though excluding rural peasants and Old English, these Latin grammar schools raised scholarly standards and trained capable clerks for Church courts and royal government—proving Norman impact blended cultural erasure with dynamic architectural and educational renewal.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Normans destroyed Saxon churches and learning. They really did knock down Saxon cathedrals and stop teaching Old English, yet Normans built huge Romanesque stone cathedrals like Durham and expanded Latin cathedral schools.</p>",
+              "text": "<p>Interpretation A says Normans destroyed Saxon churches and learning. They did knock down Saxon cathedrals and drop Old English teaching, but they built giant Romanesque cathedrals and cathedral schools.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -12179,7 +12130,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about real cultural losses after 1070: Norman bishops demolished revered Saxon minsters, moved Bishop Wulfstan of Worcester to tears, and ended Old English classroom writing in favour of Latin and Anglo-Norman French.</p><p>However, claiming this weakened religion and narrowed education is unconvincing. Cathedral-building programmes raised huge Romanesque landmarks at Canterbury, Winchester, and Durham alongside 2,000 stone village churches, while cathedral schools expanded Latin literacy and Canon Law.</p>",
+              "text": "<p>Interpretation A is partly convincing because Normans demolished older Saxon minsters and ended Old English literary traditions inside classrooms, replacing them with Latin and French. However, claiming it caused \"pure destruction\" and narrowed education is unconvincing because massive Romanesque cathedrals rose at Durham and Canterbury, over 2,000 village churches gained stone rebuilds, and cathedral grammar schools expanded Latin literacy.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -12187,7 +12138,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in noting genuine losses suffered by Anglo-Saxon religious culture after 1070. Rapid Normanisation saw French bishops sweep away ancient Saxon minsters and saints’ shrines—moving Bishop Wulfstan to tears—while replacing native Old English prose and classroom teaching entirely with Latin and Anglo-Norman French, even as poor English parish priests gained little from the Church’s twenty-six per cent share of English land.</p><p>However, claiming Normans caused pure destruction that weakened religion and narrowed education is unconvincing. Between 1070 and c1100, bishops rebuilt almost every cathedral in soaring Romanesque style—with rounded arches, cylindrical piers, chevron carvings, and Durham’s 1093 stone rib vault—plus over two thousand stone village churches. Meanwhile, active archdeacons tightened parish care and urban cathedral schools at York, Lincoln, and Winchester expanded Latin learning.</p>",
+              "text": "<p>Interpretation A is convincing in recognising the genuine cultural losses inflicted on Anglo-Saxon ecclesiastical heritage after 1070. Driven by rapid Normanisation, bishops swept away ancient Saxon minsters and shrines—moving Bishop Wulfstan of Worcester to tears—while replacing vibrant Old English prose, poetry, and classroom teaching entirely with Latin and Anglo-Norman French. Furthermore, vast cathedral wealth—roughly a quarter of England’s land plus compulsory tithes—financed elite buildings while leaving humble village parish priests nearly as poor as peasant neighbours.</p><p>Nevertheless, Interpretation A’s claim of \"pure destruction\" that weakened religion and narrowed education is largely unconvincing. Between 1070 and c1100, Norman cathedral-building programmes transformed towns with monumental Romanesque architecture—showcasing soaring rounded arches, thick cylindrical piers, carved chevron doorways, and Europe’s earliest stone rib vaults at Durham Cathedral (1093)—alongside over two thousand stone village church rebuilds.</p><p>Far from collapsing learning, Norman rule reshaped diocesan administration via active archdeacons and expanded urban cathedral schools at Canterbury, York, Lincoln, and Winchester. Though excluding rural peasants and Old English, these Latin grammar schools raised scholarly standards and trained capable clerks for Church courts and royal government—proving Norman impact blended cultural erasure with dynamic architectural and educational renewal.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -12202,14 +12153,14 @@ export default {
           "question": "Explain what was important about cathedral-building programmes and Romanesque architecture in Norman England. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Norman cathedral-building programmes were immensely important religiously because they transformed English worship within a single generation. Drawing on roughly twenty-six per cent of English land and compulsory parish tithes, new bishops swept away smaller Saxon minsters at Canterbury, Winchester, Ely, Lincoln, and Durham. Adopting continental Romanesque architecture—symmetrical three-storey arcades, rounded semicircular arches, giant cylindrical piers, chevron doorways, and Durham’s 1093 stone rib vault—masons built awe-inspiring spaces glorifying God and Continental Church renewal.</p><p>Equally important, monumental stone cathedrals anchored Norman political dominance across conquered cities. Placing rebuilt sees directly beside royal castles in towns like Lincoln, Norwich, and Durham—and importing pale Caen and Barnack limestone towering over humble wooden English cottages—delivered unmistakable visual propaganda reminding townsfolk that heavenly blessing and earthly kingship spoke Norman.</p>",
+          "model": "<p>Norman cathedral-building programmes were immensely important spiritually and culturally because they transformed English religious landscapes within a single generation. Dissatisfied with smaller Anglo-Saxon stone minsters, Norman bishops used roughly a quarter of England’s land wealth to demolish old cathedrals at Canterbury, Winchester, Ely, Lincoln, and Durham. Adopting continental Romanesque architecture—featuring symmetrical three-storey interiors, massive cylindrical piers, rounded semicircular arches, carved chevron doorways, and pioneering 1093 stone rib vaults at Durham—builders created awe-inspiring spaces designed to glorify God and showcase European Church renewal.</p><p>Equally important, these monumental stone buildings reinforced Norman political power and urban control. Shifting isolated rural bishoprics into bustling towns like Lincoln, Norwich, and Old Sarum planted giant cathedrals right beside royal castles. Towering brightly in imported Caen or Barnack limestone above modest timber Saxon cottages, Romanesque cathedrals stood as permanent propaganda reminding conquered English communities that both heavenly favour and earthly kingship belonged firmly to the Normans.</p><p>Thus, cathedral building fused genuine religious ambition with visible imperial dominance across every English region.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Cathedral-building and Romanesque architecture were important because Normans replaced older Saxon minsters with giant stone cathedrals like Durham, Winchester, and Canterbury. Their huge round arches and tall stone towers showed both God’s glory and permanent Norman power over English towns.</p>",
+              "text": "<p>Cathedrals and Romanesque architecture were important because Normans built huge stone churches like Durham and Canterbury with round arches to show God’s power and Norman strength.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -12217,7 +12168,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Cathedral-building programmes were religiously important because Norman bishops used Church land wealth and tithes to replace smaller Saxon minsters at Canterbury, Winchester, Ely, and Durham within one generation, building soaring Romanesque churches with rounded arches, giant cylindrical piers, chevron carvings, and Durham’s 1093 stone rib vault.</p><p>They were also politically important because planting huge Caen- and Barnack-stone cathedrals directly beside royal castles in Lincoln, Norwich, and Durham dwarfed humble timber English houses and displayed permanent Norman royal power across England.</p>",
+              "text": "<p>Cathedral-building programmes were religiously important because soaring Romanesque stone churches at Durham, Canterbury, and Ely used round arches, thick piers, and rib vaults to glorify God. Politically, they were equally vital because monumental stone cathedrals beside castles visually demonstrated permanent Norman supremacy over conquered English towns.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -12225,7 +12176,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Norman cathedral-building programmes were immensely important religiously because they transformed English worship within a single generation. Drawing on roughly twenty-six per cent of English land and compulsory parish tithes, new bishops swept away smaller Saxon minsters at Canterbury, Winchester, Ely, Lincoln, and Durham. Adopting continental Romanesque architecture—symmetrical three-storey arcades, rounded semicircular arches, giant cylindrical piers, chevron doorways, and Durham’s 1093 stone rib vault—masons built awe-inspiring spaces glorifying God and Continental Church renewal.</p><p>Equally important, monumental stone cathedrals anchored Norman political dominance across conquered cities. Placing rebuilt sees directly beside royal castles in towns like Lincoln, Norwich, and Durham—and importing pale Caen and Barnack limestone towering over humble wooden English cottages—delivered unmistakable visual propaganda reminding townsfolk that heavenly blessing and earthly kingship spoke Norman.</p>",
+              "text": "<p>Norman cathedral-building programmes were immensely important spiritually and culturally because they transformed English religious landscapes within a single generation. Dissatisfied with smaller Anglo-Saxon stone minsters, Norman bishops used roughly a quarter of England’s land wealth to demolish old cathedrals at Canterbury, Winchester, Ely, Lincoln, and Durham. Adopting continental Romanesque architecture—featuring symmetrical three-storey interiors, massive cylindrical piers, rounded semicircular arches, carved chevron doorways, and pioneering 1093 stone rib vaults at Durham—builders created awe-inspiring spaces designed to glorify God and showcase European Church renewal.</p><p>Equally important, these monumental stone buildings reinforced Norman political power and urban control. Shifting isolated rural bishoprics into bustling towns like Lincoln, Norwich, and Old Sarum planted giant cathedrals right beside royal castles. Towering brightly in imported Caen or Barnack limestone above modest timber Saxon cottages, Romanesque cathedrals stood as permanent propaganda reminding conquered English communities that both heavenly favour and earthly kingship belonged firmly to the Normans.</p><p>Thus, cathedral building fused genuine religious ambition with visible imperial dominance across every English region.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -12240,14 +12191,14 @@ export default {
           "question": "Write an account of the ways in which Norman rule transformed Church wealth, buildings, and education between 1070 and c1100. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Following the 1070 Normanisation of English bishoprics, French-speaking prelates commanded enormous wealth and political influence. Domesday Book showed the Church holding roughly twenty-six per cent of England’s land alongside parish tithes, enabling wealthy tenants-in-chief like Lanfranc and Durham’s prince-bishops to act as regents, judges, and suppliers of knights. Using that income, bishops replaced nearly every Saxon minster with monumental Romanesque cathedrals—featuring rounded arches, drum piers, chevron carvings, and Durham’s 1093 rib vault—alongside over two thousand stone village churches.</p><p>Simultaneously, Church oversight and education grew far more centralised down to c1100. Bishops divided dioceses into archdeaconries and rural deaneries to inspect mostly native-born parish priests, while continental masters expanded cathedral and town grammar schools at Canterbury, York, and Lincoln—replacing Old English with international Latin grammar and Canon Law to train royal clerks and clergy.</p>",
+          "model": "<p>Following the 1070 Normanisation of English bishoprics, new French-speaking prelates commanded extraordinary economic and political power. Domesday Book recorded the Church holding roughly twenty-six per cent of England’s land alongside parish tithes—allowing wealthy bishops like Lanfranc and Durham’s prince-bishops to serve as royal regents, judges, and suppliers of hundreds of feudal knights.</p><p>Equipped with this wealth, Norman bishops launched unprecedented cathedral-building programmes between 1070 and c1100. Replacing nearly every major Saxon church—and shifting rural sees into towns like Norwich and Lincoln—masons built vast Romanesque landmarks featuring rounded arches, drum piers, chevron doorways, and Durham’s 1093 rib-vaulted ceiling alongside over two thousand stone village parish rebuilds.</p><p>Simultaneously, daily Church organisation and education grew far more centralised. Archdeacons and rural deans inspected local English-born parish priests regularly, while continental masters replaced Old English classroom writing with Latin grammar and Canon Law inside expanding cathedral schools—binding Church buildings, law, and literacy tightly into Norman rule.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>After 1070 the Norman Church owned about 26% of English land and collected parish tithes. Norman bishops used this wealth to rebuild cathedrals like Durham in Romanesque style, appointed archdeacons over parish priests, and replaced Old English with Latin cathedral schools.</p>",
+              "text": "<p>Normans owned a quarter of English land and took tithes. They rebuilt almost every cathedral in Romanesque style like Durham and set up Latin cathedral schools.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -12255,7 +12206,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>From 1070 onward, Normanisation placed French prelates over twenty-six per cent of English land and compulsory parish tithes, enabling bishops to serve as royal regents, judges, and knight suppliers while tearing down Saxon minsters to raise Romanesque cathedrals like Durham and over two thousand stone parish churches.</p><p>Simultaneously, bishops divided dioceses into archdeaconries and rural deaneries to inspect mostly native parish priests, while continental masters from Bec and Paris expanded Latin cathedral schools at York, Canterbury, Lincoln, and Winchester for clerks.</p>",
+              "text": "<p>From 1070 onward, Norman bishops and abbeys held roughly 26% of English land and parish tithes, enabling vast cathedral-building programmes in Romanesque stone at Canterbury, Winchester, and Durham. Simultaneously, archdeacons tightened diocesan administration over English parish priests while Latin cathedral schools replaced Old English teaching.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -12263,7 +12214,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Following the 1070 Normanisation of English bishoprics, French-speaking prelates commanded enormous wealth and political influence. Domesday Book showed the Church holding roughly twenty-six per cent of England’s land alongside parish tithes, enabling wealthy tenants-in-chief like Lanfranc and Durham’s prince-bishops to act as regents, judges, and suppliers of knights. Using that income, bishops replaced nearly every Saxon minster with monumental Romanesque cathedrals—featuring rounded arches, drum piers, chevron carvings, and Durham’s 1093 rib vault—alongside over two thousand stone village churches.</p><p>Simultaneously, Church oversight and education grew far more centralised down to c1100. Bishops divided dioceses into archdeaconries and rural deaneries to inspect mostly native-born parish priests, while continental masters expanded cathedral and town grammar schools at Canterbury, York, and Lincoln—replacing Old English with international Latin grammar and Canon Law to train royal clerks and clergy.</p>",
+              "text": "<p>Following the 1070 Normanisation of English bishoprics, new French-speaking prelates commanded extraordinary economic and political power. Domesday Book recorded the Church holding roughly twenty-six per cent of England’s land alongside parish tithes—allowing wealthy bishops like Lanfranc and Durham’s prince-bishops to serve as royal regents, judges, and suppliers of hundreds of feudal knights.</p><p>Equipped with this wealth, Norman bishops launched unprecedented cathedral-building programmes between 1070 and c1100. Replacing nearly every major Saxon church—and shifting rural sees into towns like Norwich and Lincoln—masons built vast Romanesque landmarks featuring rounded arches, drum piers, chevron doorways, and Durham’s 1093 rib-vaulted ceiling alongside over two thousand stone village parish rebuilds.</p><p>Simultaneously, daily Church organisation and education grew far more centralised. Archdeacons and rural deans inspected local English-born parish priests regularly, while continental masters replaced Old English classroom writing with Latin grammar and Canon Law inside expanding cathedral schools—binding Church buildings, law, and literacy tightly into Norman rule.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -12904,9 +12855,7 @@ export default {
           "model_answer": "Source C shows William I kept cordial relations by honouring traditional cash gifts (Peter’s Pence) and backing moral reform, while drawing calm, consistent legal boundaries against papal interference.",
           "context": "Gregory VII respected William’s honesty and moral standards so much he chose not to excommunicate England.",
           "discussion_prompt": "Compare William I’s polite firmness in Source C with Rufus’s open bullying of Anselm at Rockingham.",
-          "id": "aqa_norman_england_l11_source_c",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_11_sC.mp3",
-          "studio_voice_label": "King William I’s Famous Three-Po…"
+          "id": "aqa_norman_england_l11_source_c"
         },
         {
           "letter": "D",
@@ -12919,9 +12868,7 @@ export default {
           "model_answer": "Source D reveals that royal-appointed bishops feared Rufus enough to back royal supremacy, whereas lay Norman barons respected Anselm’s spiritual stand and refused to condemn him.",
           "context": "Eadmer sat beside Anselm throughout the tense Rockingham debates and wrote England’s fullest account of his struggles.",
           "discussion_prompt": "Why did Norman bishops side with King Rufus at Rockingham while lay barons stayed fairer to Anselm?",
-          "id": "aqa_norman_england_l11_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_11_sD.mp3",
-          "studio_voice_label": "Eadmer Describes Anselm at the C…"
+          "id": "aqa_norman_england_l11_source_d"
         },
         {
           "letter": "E",
@@ -12934,9 +12881,7 @@ export default {
           "model_answer": "Source E proves Ranulf Flambard’s vacancy policies shocked clergy by treating sacred abbeys and bishoprics like taxable inheritances—leaving posts empty or selling them for royal cash.",
           "context": "When Henry I took power in August 1100, his first popular move was locking Flambard inside the White Tower.",
           "discussion_prompt": "Why was Flambard’s exploitation of Church vacancies even harder for clergy to bear than William I’s stern control?",
-          "id": "aqa_norman_england_l11_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_11_sE.mp3",
-          "studio_voice_label": "The Anglo-Saxon Chronicle Condem…"
+          "id": "aqa_norman_england_l11_source_e"
         }
       ],
       "vocab": [
@@ -13375,14 +13320,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 11",
-          "model": "<p>Interpretation A is strongly convincing regarding Crown–Papacy breakdown under William II Rufus after 1089. Once Lanfranc died, Rufus teamed up with Ranulf Flambard to squeeze vacant bishoprics—keeping Canterbury empty nearly four years for cash. Though 1093 illness made him force Anselm into Canterbury, recovered Rufus rejected reform synods, clashed fiercely over Pope Urban II at the 1095 Council of Rockingham, and drove Anselm into 1097 exile.</p><p>However, claiming William I also treated the Church purely for profit and sparked continuous papal hostility from 1066 is unconvincing. William I sailed under Alexander II’s banner, backed Lanfranc’s moral reforms, and paid Peter’s Pence; even when Gregory VII demanded feudal homage in 1080, William’s polite refusal alongside royal customs kept peace because Rome valued his sincerity—proving conflict erupted only under Rufus.</p>",
+          "model": "<p>Interpretation A is strongly convincing regarding the sharp deterioration in Crown–Papacy relations under William II Rufus after 1089. Once Lanfranc died, Rufus abandoned his father’s reform alliance and teamed up with clerk Ranulf Flambard to squeeze the Church financially—keeping Canterbury vacant for nearly four years to pocket its rents and practising simony. Forced in 1093 illness to appoint pious Bec scholar Anselm, recovered Rufus demanded huge cash gifts, blocked reform synods, clashed fiercely over papal authority at the 1095 Council of Rockingham, and drove Anselm into 1097 exile.</p><p>However, Interpretation A’s claim that William I also treated the Church purely for profit and sparked continuous papal hostility from 1066 is thoroughly unconvincing. William I won Pope Alexander II’s consecrated banner in 1066 partly by promising genuine Church renewal. Once secure in 1070, William worked harmoniously with Archbishop Lanfranc—holding national councils, banning simony and pluralism, creating separate Church courts, and paying traditional Peter’s Pence faithfully.</p><p>Even when assertive Pope Gregory VII demanded feudal homage in 1080, William’s polite written refusal—paired with strict royal control over papal letters—avoided open conflict precisely because Rome respected his moral reform sincerity. Thus, Crown–Papacy conflict was not constant from 1066, erupting only when Rufus’s greed collided with Anselm and Rome’s Investiture decrees.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says William I and Rufus always clashed with the Pope for money. That was true for William Rufus and Flambard when they clashed with Anselm, yet William I got on well with Lanfranc and Pope Gregory VII.</p>",
+              "text": "<p>Interpretation A says William I and Rufus always fought the Pope for money. Actually William I worked well with Pope Gregory VII and Lanfranc, while Rufus and Flambard fought Anselm.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -13390,7 +13335,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about William II Rufus after 1089: he and Ranulf Flambard exploited vacant bishoprics like Canterbury for cash, refused reform synods, clashed with Archbishop Anselm at the 1095 Council of Rockingham, and drove him into exile.</p><p>However, claiming continuous hostility from 1066 is unconvincing. William I carried Pope Alexander II’s banner, backed Lanfranc’s reforms, paid Peter’s Pence, and politely managed Pope Gregory VII in 1080 without open conflict.</p>",
+              "text": "<p>Interpretation A is convincing about William II Rufus’s reign after 1089, when Ranulf Flambard exploited vacant bishoprics for cash and Rufus clashed bitterly with Anselm at the 1095 Council of Rockingham. However, claiming conflict was continuous from 1066 is unconvincing because William I fought under a papal banner, backed Lanfranc’s moral reforms, paid Peter’s Pence, and avoided clash with Gregory VII.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -13398,7 +13343,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is strongly convincing regarding Crown–Papacy breakdown under William II Rufus after 1089. Once Lanfranc died, Rufus teamed up with Ranulf Flambard to squeeze vacant bishoprics—keeping Canterbury empty nearly four years for cash. Though 1093 illness made him force Anselm into Canterbury, recovered Rufus rejected reform synods, clashed fiercely over Pope Urban II at the 1095 Council of Rockingham, and drove Anselm into 1097 exile.</p><p>However, claiming William I also treated the Church purely for profit and sparked continuous papal hostility from 1066 is unconvincing. William I sailed under Alexander II’s banner, backed Lanfranc’s moral reforms, and paid Peter’s Pence; even when Gregory VII demanded feudal homage in 1080, William’s polite refusal alongside royal customs kept peace because Rome valued his sincerity—proving conflict erupted only under Rufus.</p>",
+              "text": "<p>Interpretation A is strongly convincing regarding the sharp deterioration in Crown–Papacy relations under William II Rufus after 1089. Once Lanfranc died, Rufus abandoned his father’s reform alliance and teamed up with clerk Ranulf Flambard to squeeze the Church financially—keeping Canterbury vacant for nearly four years to pocket its rents and practising simony. Forced in 1093 illness to appoint pious Bec scholar Anselm, recovered Rufus demanded huge cash gifts, blocked reform synods, clashed fiercely over papal authority at the 1095 Council of Rockingham, and drove Anselm into 1097 exile.</p><p>However, Interpretation A’s claim that William I also treated the Church purely for profit and sparked continuous papal hostility from 1066 is thoroughly unconvincing. William I won Pope Alexander II’s consecrated banner in 1066 partly by promising genuine Church renewal. Once secure in 1070, William worked harmoniously with Archbishop Lanfranc—holding national councils, banning simony and pluralism, creating separate Church courts, and paying traditional Peter’s Pence faithfully.</p><p>Even when assertive Pope Gregory VII demanded feudal homage in 1080, William’s polite written refusal—paired with strict royal control over papal letters—avoided open conflict precisely because Rome respected his moral reform sincerity. Thus, Crown–Papacy conflict was not constant from 1066, erupting only when Rufus’s greed collided with Anselm and Rome’s Investiture decrees.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -13413,14 +13358,14 @@ export default {
           "question": "Explain what was important about the 1095 Council of Rockingham for Crown–Church relations. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>The March 1095 Council of Rockingham was critically important because it brought the clash between royal power and papal authority into open crisis. Under William I, royal customs barring subjects from recognising a pope without royal consent had worked smoothly alongside Lanfranc. By insisting on collecting his pallium directly from Pope Urban II—whom William II Rufus refused to acknowledge—Archbishop Anselm triggered a direct constitutional showdown at Rockingham Castle.</p><p>Equally important, Rockingham exposed cracks inside England’s ruling class and deepened long-term conflict. While dependent Norman bishops backed Rufus, lay barons respected Anselm’s distinction between earthly service and spiritual obedience to Rome, refusing to strip his office and forcing a truce. Harried again over Welsh knight quotas, Anselm fled into 1097–1100 exile, pulling England straight into Europe’s Investiture Controversy past Rufus’s death.</p>",
+          "model": "<p>The March 1095 Council of Rockingham was critically important because it brought the unspoken clash between royal power and rising papal authority into dramatic public view. Under William I, royal customs barring bishops from recognising popes without royal consent had worked smoothly alongside Lanfranc. By demanding to travel for his archbishop’s pallium from Pope Urban II—whom William II Rufus refused to acknowledge—Archbishop Anselm forced an unprecedented constitutional test at Rockingham Castle.</p><p>Equally important, Rockingham exposed deep divisions inside England’s ruling class. When Rufus accused Anselm of treason, Anselm calmly separated earthly royal dues from spiritual obedience owed solely to Rome. While royal-appointed Norman bishops urged Anselm to cave in to the king, lay Norman barons refused to condemn their primate—forcing fierce Rufus into a frustrating truce rather than instant dismissal.</p><p>Although Rufus temporarily manoeuvred to fetch Urban’s pallium himself, Rockingham’s unresolved clash over sovereignty hardened both sides—driving Anselm into 1097–1100 exile in Rome and pulling England directly into Europe’s bitter Investiture Controversy after 1100.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>The 1095 Council of Rockingham was important because King William Rufus and Archbishop Anselm argued publicly at Rockingham Castle over obeying Pope Urban II. Lay barons refused to condemn Anselm, leading to a truce before Anselm later went into exile in Rome.</p>",
+              "text": "<p>The Council of Rockingham was important because William Rufus and Anselm argued over Pope Urban II and Anselm refused to give up papal authority.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -13428,7 +13373,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>The 1095 Council of Rockingham was important first because Anselm’s refusal to abandon spiritual obedience to Pope Urban II turned private tension with William II Rufus into a dramatic public test of royal customs versus papal supremacy.</p><p>It was also important because it exposed divisions inside England’s ruling class: dependent Norman bishops urged Anselm to submit, yet lay barons refused to condemn him. This unstable truce soon collapsed when Anselm entered 1097 exile, pulling England directly into Europe’s Investiture Controversy.</p>",
+              "text": "<p>The 1095 Council of Rockingham was important because Anselm openly defied King William II by placing spiritual obedience to Pope Urban II above royal customs, exposing a split between timid Norman bishops and supportive lay barons. It deepened the rift leading to Anselm’s 1097 exile and England’s wider Investiture Controversy.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -13436,7 +13381,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>The March 1095 Council of Rockingham was critically important because it brought the clash between royal power and papal authority into open crisis. Under William I, royal customs barring subjects from recognising a pope without royal consent had worked smoothly alongside Lanfranc. By insisting on collecting his pallium directly from Pope Urban II—whom William II Rufus refused to acknowledge—Archbishop Anselm triggered a direct constitutional showdown at Rockingham Castle.</p><p>Equally important, Rockingham exposed cracks inside England’s ruling class and deepened long-term conflict. While dependent Norman bishops backed Rufus, lay barons respected Anselm’s distinction between earthly service and spiritual obedience to Rome, refusing to strip his office and forcing a truce. Harried again over Welsh knight quotas, Anselm fled into 1097–1100 exile, pulling England straight into Europe’s Investiture Controversy past Rufus’s death.</p>",
+              "text": "<p>The March 1095 Council of Rockingham was critically important because it brought the unspoken clash between royal power and rising papal authority into dramatic public view. Under William I, royal customs barring bishops from recognising popes without royal consent had worked smoothly alongside Lanfranc. By demanding to travel for his archbishop’s pallium from Pope Urban II—whom William II Rufus refused to acknowledge—Archbishop Anselm forced an unprecedented constitutional test at Rockingham Castle.</p><p>Equally important, Rockingham exposed deep divisions inside England’s ruling class. When Rufus accused Anselm of treason, Anselm calmly separated earthly royal dues from spiritual obedience owed solely to Rome. While royal-appointed Norman bishops urged Anselm to cave in to the king, lay Norman barons refused to condemn their primate—forcing fierce Rufus into a frustrating truce rather than instant dismissal.</p><p>Although Rufus temporarily manoeuvred to fetch Urban’s pallium himself, Rockingham’s unresolved clash over sovereignty hardened both sides—driving Anselm into 1097–1100 exile in Rome and pulling England directly into Europe’s bitter Investiture Controversy after 1100.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -13451,14 +13396,14 @@ export default {
           "question": "Write an account of the ways in which relations between Norman kings and the Church changed between 1066 and c1100. [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Between 1066 and 1087, Crown–Church relations operated in firm yet cooperative harmony. Having invaded under Pope Alexander II’s banner, William I partnered with Lanfranc from 1070 to curb simony and pluralism while paying Peter’s Pence faithfully. Even when reforming Pope Gregory VII demanded feudal homage in 1080, William’s polite written refusal alongside strict royal customs avoided conflict because Rome respected his sincere moral reforms.</p><p>Harmony collapsed after Lanfranc died in May 1089. Needing silver for wars, William II Rufus and Ranulf Flambard turned Church vacancies into royal cash machines—keeping Canterbury empty nearly four years. Though 1093 illness made Rufus appoint Anselm, recovery brought rejected reform, open confrontation over Pope Urban II at the March 1095 Council of Rockingham, and Anselm’s 1097 exile into Europe’s full Investiture Controversy by c1100.</p>",
+          "model": "<p>Between 1066 and 1087, relations between the Crown and Church ran on firm yet cooperative rails. Having sailed under Pope Alexander II’s banner, King William I partnered closely with Archbishop Lanfranc from 1070 to clean up simony and pluralism, establish Church courts, and pay Peter’s Pence. Even when reforming Pope Gregory VII demanded feudal homage in 1080, William’s polite refusal alongside genuine moral reform preserved peace with Rome.</p><p>Everything changed abruptly after Lanfranc died in May 1089. Needing silver for wars, King William II Rufus and finance minister Ranulf Flambard practised blatant royal exploitation of Church vacancies—leaving Canterbury empty nearly four years to confiscate rents. Though panicking illness in 1093 made Rufus force pious scholar Anselm into Canterbury, recovered Rufus immediately rejected reform synods and demanded money.</p><p>Conflict escalated sharply at the March 1095 Council of Rockingham when Anselm asserted Pope Urban II’s spiritual authority over royal customs. Harried again in 1097, Anselm fled into exile in Rome, embracing papal bans on royal investiture and turning Rufus’s greed into England’s full Investiture Controversy by c1100.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>William I worked closely with Lanfranc and stayed polite with Pope Gregory VII in 1080. After Lanfranc died in 1089, William II Rufus and Ranulf Flambard took money from empty churches and fought Anselm at Rockingham in 1095 before Anselm went into exile.</p>",
+              "text": "<p>William I and Lanfranc got along well, even when Gregory VII asked for homage in 1080. After Lanfranc died in 1089, William II and Ranulf Flambard robbed empty churches and clashed with Anselm at Rockingham.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -13466,7 +13411,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Between 1066 and 1087, King William I partnered smoothly with Lanfranc to reform Church abuses, paid Peter’s Pence faithfully, and avoided open clashes with Pope Gregory VII despite guarding strict royal customs in 1080.</p><p>After Lanfranc’s 1089 death, however, William II Rufus and Ranulf Flambard raided vacant bishoprics like Canterbury for war silver. Forcing Anselm into Canterbury in 1093 sparked bitter disputes over Pope Urban II at the 1095 Council of Rockingham, leading directly to Anselm’s 1097–1100 Investiture exile in Rome.</p>",
+              "text": "<p>Between 1066 and 1087 William I maintained warm reform partnership with Lanfranc and Pope Gregory VII while firmly guarding royal boundaries. After Lanfranc’s 1089 death, however, William II Rufus and Ranulf Flambard exploited Church vacancies for cash, provoking fierce clashes with Archbishop Anselm at the 1095 Council of Rockingham and the 1097–1100 Investiture exile.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -13474,7 +13419,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Between 1066 and 1087, Crown–Church relations operated in firm yet cooperative harmony. Having invaded under Pope Alexander II’s banner, William I partnered with Lanfranc from 1070 to curb simony and pluralism while paying Peter’s Pence faithfully. Even when reforming Pope Gregory VII demanded feudal homage in 1080, William’s polite written refusal alongside strict royal customs avoided conflict because Rome respected his sincere moral reforms.</p><p>Harmony collapsed after Lanfranc died in May 1089. Needing silver for wars, William II Rufus and Ranulf Flambard turned Church vacancies into royal cash machines—keeping Canterbury empty nearly four years. Though 1093 illness made Rufus appoint Anselm, recovery brought rejected reform, open confrontation over Pope Urban II at the March 1095 Council of Rockingham, and Anselm’s 1097 exile into Europe’s full Investiture Controversy by c1100.</p>",
+              "text": "<p>Between 1066 and 1087, relations between the Crown and Church ran on firm yet cooperative rails. Having sailed under Pope Alexander II’s banner, King William I partnered closely with Archbishop Lanfranc from 1070 to clean up simony and pluralism, establish Church courts, and pay Peter’s Pence. Even when reforming Pope Gregory VII demanded feudal homage in 1080, William’s polite refusal alongside genuine moral reform preserved peace with Rome.</p><p>Everything changed abruptly after Lanfranc died in May 1089. Needing silver for wars, King William II Rufus and finance minister Ranulf Flambard practised blatant royal exploitation of Church vacancies—leaving Canterbury empty nearly four years to confiscate rents. Though panicking illness in 1093 made Rufus force pious scholar Anselm into Canterbury, recovered Rufus immediately rejected reform synods and demanded money.</p><p>Conflict escalated sharply at the March 1095 Council of Rockingham when Anselm asserted Pope Urban II’s spiritual authority over royal customs. Harried again in 1097, Anselm fled into exile in Rome, embracing papal bans on royal investiture and turning Rufus’s greed into England’s full Investiture Controversy by c1100.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -14115,9 +14060,7 @@ export default {
           "model_answer": "Source C proves that forcing French abbots, new chants, and armed retainers onto proud Anglo-Saxon monasteries provoked violent clashes—leaving native monks feeling attacked inside their own sacred churches.",
           "context": "Even King William was horrified by bloodshed at the altar, sending Abbot Thurstan back to Normandy.",
           "discussion_prompt": "Why did something seemingly small—changing liturgical music chants—spark such furious resistance at Glastonbury?",
-          "id": "aqa_norman_england_l12_source_c",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_12_sC.mp3",
-          "studio_voice_label": "The Anglo-Saxon Chronicle Record…"
+          "id": "aqa_norman_england_l12_source_c"
         },
         {
           "letter": "D",
@@ -14130,9 +14073,7 @@ export default {
           "model_answer": "Source D combines ruthless personal poverty and silent cloister discipline with active daily charity outside the gate, ensuring monks served both God internally and poor neighbours externally.",
           "context": "Lanfranc listed dozens of silent sign-language gestures so monks could ask for bread, ink, or shoes without speaking.",
           "discussion_prompt": "How did strict hand-sign silence help turn monasteries into disciplined scriptoria and schools?",
-          "id": "aqa_norman_england_l12_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_12_sD.mp3",
-          "studio_voice_label": "Extracts from Archbishop Lanfran…"
+          "id": "aqa_norman_england_l12_source_d"
         },
         {
           "letter": "E",
@@ -14145,9 +14086,7 @@ export default {
           "model_answer": "Source E shows that barons like the Warennes admired Cluny’s pure reputation and ceaseless sung prayers, trusting disciplined French monks to pray effectively for their dynasty’s salvation.",
           "context": "Cluniac houses remained strictly loyal daughter priories of Cluny in Burgundy, bypassing local interference.",
           "discussion_prompt": "Why did having Cluny’s mother abbey sitting abroad in France later bother English kings during wars with France?",
-          "id": "aqa_norman_england_l12_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_12_sE.mp3",
-          "studio_voice_label": "William de Warenne’s Charter for…"
+          "id": "aqa_norman_england_l12_source_e"
         }
       ],
       "vocab": [
@@ -14586,14 +14525,14 @@ export default {
           "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 12",
-          "model": "<p>Interpretation A is convincing about the painful early shock inflicted on older Anglo-Saxon monasteries. Suspecting abbeys that had backed Harold or sheltered Hereward at Ely, William and Lanfranc replaced native superiors until just three English abbots remained by 1087. Forced chant changes caused real trauma—notably Abbot Thurstan’s 1083 Glastonbury riot, where soldiers killed three monks at the altar—while Old English prose faded outside Peterborough.</p><p>However, calling Norman rule disastrous and harmful to learning is largely unconvincing. Monastic foundations surged from roughly sixty to over two hundred and fifty houses via Battle Abbey and French Cluniac priories at Lewes (1077) and Castle Acre (c1089), while Lanfranc’s c1077 Monastic Constitutions restored strict poverty and silence. Simultaneously, imported libraries, universal Latin usage, and historians like Orderic Vitalis and Eadmer revitalised monastic scholarship and charity.</p>",
+          "model": "<p>Interpretation A is convincing in capturing the genuine shock and cultural erasure suffered by established Anglo-Saxon houses after 1066. Because English abbeys like Ely and Peterborough backed resistance, King William and Lanfranc carried out an uncompromising replacement of Anglo-Saxon abbots until just three native abbots survived by 1087. Forced liturgical changes provoked real trauma—most infamously Abbot Thurstan’s 1083 Glastonbury riot, when Norman soldiers shot three monks dead beside the altar—while Old English monastic prose faded almost everywhere outside Peterborough Abbey.</p><p>However, Interpretation A’s conclusion that Norman rule proved \"disastrous\" and weakened learning is largely unconvincing. In numbers and discipline, monasticism experienced dramatic growth: foundations leaped from roughly sixty houses in 1066 toward over two hundred and fifty across new Benedictine houses like Battle Abbey and continental Cluniac orders at Lewes (1077) and Castle Acre (c1089). Archbishop Lanfranc’s c1077 Monastic Constitutions tightened vows of poverty, silence, and obedience, restoring spiritual energy.</p><p>Similarly, rather than weakening English learning, Norman scriptoria imported European libraries and expanded abbey schools. Shifting to international Latin usage connected England to continental thought, inspiring brilliant Anglo-Norman historians like Eadmer, Simeon of Durham, and Orderic Vitalis alongside vital gatehouse charity and infirmary care. Thus, despite painful early coercion, Norman rule revitalised monastic life and scholarship.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Normans ruined monasteries by forcing French abbots on them, like at Glastonbury in 1083, and dropping Old English. That caused real anger, yet Normans built many new Cluniac monasteries and improved Latin learning.</p>",
+              "text": "<p>Interpretation A says Normans ruined monasteries by forcing French abbots on them like at Glastonbury in 1083. Actually Normans founded loads of new Benedictine and Cluniac monasteries and boosted Latin learning.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -14601,7 +14540,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about early conflict and loss: Normans replaced almost all Saxon abbots until three remained by 1087, sparked Abbot Thurstan’s 1083 Glastonbury bloodshed, and sidelined Old English prose outside Peterborough.</p><p>However, calling Norman rule disastrous for monasticism and learning is unconvincing. Houses leaped from sixty to over two hundred and fifty through Cluniac priories like Lewes and Castle Acre, Lanfranc’s Constitutions raised discipline, and Latin abbey schools flourished.</p>",
+              "text": "<p>Interpretation A is convincing about early violence and cultural loss: Normans replaced all but three Saxon abbots by 1087, sparked bloodshed at Glastonbury in 1083 under Abbot Thurstan, and sidelined Old English prose. However, claiming it crushed monastic life and weakened learning is unconvincing because monasteries grew from 60 to over 250 under Cluniac revival, Lanfranc’s Constitutions raised discipline, and Latin chronicles by Eadmer and Orderic flourished.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -14609,7 +14548,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about the painful early shock inflicted on older Anglo-Saxon monasteries. Suspecting abbeys that had backed Harold or sheltered Hereward at Ely, William and Lanfranc replaced native superiors until just three English abbots remained by 1087. Forced chant changes caused real trauma—notably Abbot Thurstan’s 1083 Glastonbury riot, where soldiers killed three monks at the altar—while Old English prose faded outside Peterborough.</p><p>However, calling Norman rule disastrous and harmful to learning is largely unconvincing. Monastic foundations surged from roughly sixty to over two hundred and fifty houses via Battle Abbey and French Cluniac priories at Lewes (1077) and Castle Acre (c1089), while Lanfranc’s c1077 Monastic Constitutions restored strict poverty and silence. Simultaneously, imported libraries, universal Latin usage, and historians like Orderic Vitalis and Eadmer revitalised monastic scholarship and charity.</p>",
+              "text": "<p>Interpretation A is convincing in capturing the genuine shock and cultural erasure suffered by established Anglo-Saxon houses after 1066. Because English abbeys like Ely and Peterborough backed resistance, King William and Lanfranc carried out an uncompromising replacement of Anglo-Saxon abbots until just three native abbots survived by 1087. Forced liturgical changes provoked real trauma—most infamously Abbot Thurstan’s 1083 Glastonbury riot, when Norman soldiers shot three monks dead beside the altar—while Old English monastic prose faded almost everywhere outside Peterborough Abbey.</p><p>However, Interpretation A’s conclusion that Norman rule proved \"disastrous\" and weakened learning is largely unconvincing. In numbers and discipline, monasticism experienced dramatic growth: foundations leaped from roughly sixty houses in 1066 toward over two hundred and fifty across new Benedictine houses like Battle Abbey and continental Cluniac orders at Lewes (1077) and Castle Acre (c1089). Archbishop Lanfranc’s c1077 Monastic Constitutions tightened vows of poverty, silence, and obedience, restoring spiritual energy.</p><p>Similarly, rather than weakening English learning, Norman scriptoria imported European libraries and expanded abbey schools. Shifting to international Latin usage connected England to continental thought, inspiring brilliant Anglo-Norman historians like Eadmer, Simeon of Durham, and Orderic Vitalis alongside vital gatehouse charity and infirmary care. Thus, despite painful early coercion, Norman rule revitalised monastic life and scholarship.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -14624,14 +14563,14 @@ export default {
           "question": "Explain what was important about Cluniac orders and Lanfranc’s Monastic Constitutions for English monasticism. [8 marks]",
           "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
           "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Continental Cluniac orders were hugely important because they ignited England’s post-1066 monastic revival and channelled aristocratic guilt into lasting institutions. Following William de Warenne and Gundrada’s 1077 foundation at Lewes—England’s first daughter house of Cluny in Burgundy—barons founded grand priories including Castle Acre (c1089). Answering only to Cluny’s abbot, Cluniac monks offered nonstop sung liturgy and Romanesque splendour that helped lift English houses from sixty to over two hundred and fifty.</p><p>Equally important, Archbishop Lanfranc’s c1077 Monastic Constitutions standardised strict daily life across Benedictine abbeys. Combining St Benedict’s Rule with Cluniac rigour, his handbook banned private money, hunting dogs, and worldly feasts while enforcing poverty, cloister hand-sign silence, and eight daily Latin services from 2 a.m.—creating disciplined communities supporting scriptoria, gatehouse alms, and infirmaries.</p>",
+          "model": "<p>The arrival of continental Cluniac orders was hugely important because it sparked England’s post-1066 monastic revival and reshaped noble piety. Following William de Warenne and Gundrada’s 1077 foundation of Lewes Priory—the first English daughter house of Cluny Abbey in Burgundy—barons founded dozens of Cluniac priories including Castle Acre in Norfolk (c1089). Unlike older Saxon abbeys caught in local politics, Cluniac houses answered solely to the Abbot of Cluny, importing dazzling Romanesque architecture, nonstop sung liturgy, and pure devotion that satisfied barons seeking prayers for their souls.</p><p>Alongside Cluniac expansion, Archbishop Lanfranc’s c1077 Monastic Constitutions were vital for imposing consistent internal discipline across Benedictine houses. Replacing looser pre-1066 habits, Lanfranc’s handbook enforced strict poverty, chastity, cloister hand-sign silence, and eight daily Latin prayer hours starting around 2 a.m., banning private coins and worldly feasts.</p><p>Together, Cluniac ideals and Lanfranc’s Constitutions raised monastic standards, nourished Latin scriptoria and abbey schools, and embedded reformed European monasticism deeply into English life by c1100.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>Cluniac orders and Lanfranc’s Monastic Constitutions were important because Norman barons built many new Cluniac priories like Lewes and Castle Acre across England, and Lanfranc’s strict handbook rules made English monks obey poverty, cloister silence, and regular daily prayer services.</p>",
+              "text": "<p>Cluniac orders and Lanfranc’s Constitutions were important because they built priories like Lewes and Castle Acre and made monks obey strict silent rules.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -14639,7 +14578,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Cluniac orders were important because barons like William de Warenne founded priories at Lewes (1077) and Castle Acre (c1089) loyal solely to Burgundy’s Abbot of Cluny, driving a major monastic revival that lifted England from sixty to over two hundred and fifty religious houses.</p><p>Lanfranc’s c1077 Monastic Constitutions were equally vital because they merged Benedictine and Cluniac customs to enforce poverty, cloister hand-sign silence, and eight daily prayer services—ending lax habits and supporting gatehouse charity and Latin abbey schools across England.</p>",
+              "text": "<p>Cluniac orders were important because barons like William de Warenne founded houses at Lewes (1077) and Castle Acre (c1089), bringing glorious liturgy and pure Burgundian obedience to England. Lanfranc’s Monastic Constitutions were equally vital because they standardised Benedictine vows of poverty, silence, and eight daily prayer services across English abbeys.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -14647,7 +14586,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Continental Cluniac orders were hugely important because they ignited England’s post-1066 monastic revival and channelled aristocratic guilt into lasting institutions. Following William de Warenne and Gundrada’s 1077 foundation at Lewes—England’s first daughter house of Cluny in Burgundy—barons founded grand priories including Castle Acre (c1089). Answering only to Cluny’s abbot, Cluniac monks offered nonstop sung liturgy and Romanesque splendour that helped lift English houses from sixty to over two hundred and fifty.</p><p>Equally important, Archbishop Lanfranc’s c1077 Monastic Constitutions standardised strict daily life across Benedictine abbeys. Combining St Benedict’s Rule with Cluniac rigour, his handbook banned private money, hunting dogs, and worldly feasts while enforcing poverty, cloister hand-sign silence, and eight daily Latin services from 2 a.m.—creating disciplined communities supporting scriptoria, gatehouse alms, and infirmaries.</p>",
+              "text": "<p>The arrival of continental Cluniac orders was hugely important because it sparked England’s post-1066 monastic revival and reshaped noble piety. Following William de Warenne and Gundrada’s 1077 foundation of Lewes Priory—the first English daughter house of Cluny Abbey in Burgundy—barons founded dozens of Cluniac priories including Castle Acre in Norfolk (c1089). Unlike older Saxon abbeys caught in local politics, Cluniac houses answered solely to the Abbot of Cluny, importing dazzling Romanesque architecture, nonstop sung liturgy, and pure devotion that satisfied barons seeking prayers for their souls.</p><p>Alongside Cluniac expansion, Archbishop Lanfranc’s c1077 Monastic Constitutions were vital for imposing consistent internal discipline across Benedictine houses. Replacing looser pre-1066 habits, Lanfranc’s handbook enforced strict poverty, chastity, cloister hand-sign silence, and eight daily Latin prayer hours starting around 2 a.m., banning private coins and worldly feasts.</p><p>Together, Cluniac ideals and Lanfranc’s Constitutions raised monastic standards, nourished Latin scriptoria and abbey schools, and embedded reformed European monasticism deeply into English life by c1100.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -14662,14 +14601,14 @@ export default {
           "question": "Write an account of the ways in which monasteries and monastic life changed under Norman rule (c1066–c1100). [8 marks]",
           "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
           "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Immediately after 1066, Norman rulers distrusted Anglo-Saxon monasteries whose abbots had fought at Hastings and sheltered Hereward at Ely. Consequently, William and Lanfranc replaced native superiors systematically until only three English abbots survived by 1087—sparking bitter resistance that turned deadly at Glastonbury in 1083 when Abbot Thurstan’s soldiers shot three monks beside the altar.</p><p>Once Norman leadership settled, internal monasticism and institutional growth transformed England down to c1100. Around 1077, Lanfranc’s Monastic Constitutions enforced uniform poverty, hand-sign silence, and eight daily Latin offices alongside gatehouse alms and herb infirmaries. Meanwhile, noble penance for Conquest bloodshed multiplied foundations from sixty to over two hundred and fifty houses—including Battle Abbey and Cluniac priories at Lewes (1077) and Castle Acre (c1089)—while abbey scriptoria shifted scholarship from Old English to international Latin.</p>",
+          "model": "<p>Immediately after 1066, Norman rulers viewed native Anglo-Saxon abbeys with suspicion because abbots had fought at Hastings and sheltered Hereward at Ely. Consequently, William I and Lanfranc conducted a sweeping replacement of Anglo-Saxon abbots until only three survived by 1087—causing fierce resentment that boiled into bloodshed in 1083 when Abbot Thurstan’s soldiers killed three protesting Glastonbury monks.</p><p>Once Norman superiors took charge, internal monastic daily life underwent rigorous reform. Around 1077, Lanfranc’s Monastic Constitutions enforced uniform Benedictine poverty, silent hand-signs, and eight daily Latin prayer services beginning at 2 a.m., alongside gatehouse alms and herb infirmaries. Simultaneously, baronial piety expanded England’s sixty monasteries toward over two hundred and fifty houses through new Benedictine foundations like Battle Abbey and French Cluniac orders at Lewes (1077) and Castle Acre (c1089).</p><p>By c1100, abbey scriptoria and schools had largely replaced Old English prose—outside Peterborough—with European Latin usage, leaving reformed monasteries larger, stricter, and deeply tied to continental learning.</p>",
           "model_tiers": {
             "tier_2m": {
               "title": "2/8 Basic",
               "score": "2 / 8 marks",
               "level": "Level 1 (Simple Assertion)",
               "badge": "Grade 2–3",
-              "text": "<p>First Normans replaced almost all Saxon abbots by 1087, causing a deadly fight at Glastonbury in 1083. Then Lanfranc wrote strict Monastic Constitutions, barons built Cluniac priories like Lewes and Castle Acre, and monks shifted their writing from Old English to Latin.</p>",
+              "text": "<p>Normans replaced almost all Saxon abbots, leading to a fight at Glastonbury in 1083. Then Lanfranc wrote Monastic Constitutions, barons built Cluniac priories, and monks wrote in Latin.</p>",
               "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
             "tier_5m": {
@@ -14677,7 +14616,7 @@ export default {
               "score": "5 / 8 marks",
               "level": "Level 2–3 (Developed Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>Soon after 1066, King William and Archbishop Lanfranc purged native abbots—leaving only three English abbots by 1087 and sparking Abbot Thurstan’s 1083 Glastonbury riot—because Saxon abbeys had backed resistance at Hastings and Ely.</p><p>Once Norman superiors led English abbeys, Lanfranc’s c1077 Monastic Constitutions enforced strict poverty, hand-sign silence, and eight daily prayer services; simultaneously, noble penance expanded Benedictine and Cluniac houses from sixty to over two hundred and fifty, while abbey scriptoria and schools shifted learning to universal Latin usage.</p>",
+              "text": "<p>Initially Normans purged native abbots—leaving only three by 1087 and triggering the 1083 Glastonbury riot—to crush abbey resistance. Soon, however, Lanfranc’s c1077 Monastic Constitutions tightened cloister vows and daily prayer routines, barons multiplied Benedictine and Cluniac houses like Lewes and Castle Acre, and abbey schools drove a shift toward universal Latin learning.</p>",
               "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
             },
             "tier_8m": {
@@ -14685,7 +14624,7 @@ export default {
               "score": "8 / 8 marks",
               "level": "Level 4 (Convincing / Sustained Analysis)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>Immediately after 1066, Norman rulers distrusted Anglo-Saxon monasteries whose abbots had fought at Hastings and sheltered Hereward at Ely. Consequently, William and Lanfranc replaced native superiors systematically until only three English abbots survived by 1087—sparking bitter resistance that turned deadly at Glastonbury in 1083 when Abbot Thurstan’s soldiers shot three monks beside the altar.</p><p>Once Norman leadership settled, internal monasticism and institutional growth transformed England down to c1100. Around 1077, Lanfranc’s Monastic Constitutions enforced uniform poverty, hand-sign silence, and eight daily Latin offices alongside gatehouse alms and herb infirmaries. Meanwhile, noble penance for Conquest bloodshed multiplied foundations from sixty to over two hundred and fifty houses—including Battle Abbey and Cluniac priories at Lewes (1077) and Castle Acre (c1089)—while abbey scriptoria shifted scholarship from Old English to international Latin.</p>",
+              "text": "<p>Immediately after 1066, Norman rulers viewed native Anglo-Saxon abbeys with suspicion because abbots had fought at Hastings and sheltered Hereward at Ely. Consequently, William I and Lanfranc conducted a sweeping replacement of Anglo-Saxon abbots until only three survived by 1087—causing fierce resentment that boiled into bloodshed in 1083 when Abbot Thurstan’s soldiers killed three protesting Glastonbury monks.</p><p>Once Norman superiors took charge, internal monastic daily life underwent rigorous reform. Around 1077, Lanfranc’s Monastic Constitutions enforced uniform Benedictine poverty, silent hand-signs, and eight daily Latin prayer services beginning at 2 a.m., alongside gatehouse alms and herb infirmaries. Simultaneously, baronial piety expanded England’s sixty monasteries toward over two hundred and fifty houses through new Benedictine foundations like Battle Abbey and French Cluniac orders at Lewes (1077) and Castle Acre (c1089).</p><p>By c1100, abbey scriptoria and schools had largely replaced Old English prose—outside Peterborough—with European Latin usage, leaving reformed monasteries larger, stricter, and deeply tied to continental learning.</p>",
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
@@ -15350,9 +15289,7 @@ export default {
           "model_answer": "Source D proves Senlac’s steep wooded hill made Harold’s shieldwall nearly impenetrable until Norman feigned retreats tricked overeager defenders onto flat lower slopes where cavalry overwhelmed them.",
           "context": "Notice how Source D distinguishes disciplined fighters on the hilltop from \"rustics\" (fyrd) who broke line downhill.",
           "discussion_prompt": "What does Source D suggest about the interaction between terrain, English mistakes, and Norman cunning?",
-          "id": "aqa_norman_england_l13_source_d",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_13_sD.mp3",
-          "studio_voice_label": "The Carmen de Hastingae Proelio…"
+          "id": "aqa_norman_england_l13_source_d"
         },
         {
           "letter": "E",
@@ -15365,9 +15302,7 @@ export default {
           "model_answer": "Source E shows Castle Acre Priory grew directly out of feudal loyalty and religious piety—endowed with mills and Nar meadows by the Warenne family right beside their castle to pray eternally for both family and king.",
           "context": "Within one village, Castle Acre paired a mighty baronial earth-and-stone castle with a daughter priory of Lewes and Cluny.",
           "discussion_prompt": "Compare Castle Acre’s charter motives with King William’s motive for raising Battle Abbey over Harold’s death spot.",
-          "id": "aqa_norman_england_l13_source_e",
-          "studio_audio": "/audio/sources/aqa_norman_england/lesson_13_sE.mp3",
-          "studio_voice_label": "William de Warenne II’s Foundati…"
+          "id": "aqa_norman_england_l13_source_e"
         }
       ],
       "vocab": [
@@ -15801,14 +15736,14 @@ export default {
           "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 13",
-          "model": "<p>A study of the 1066 Battle of Hastings site strongly supports the judgement that Duke William’s tactics and leadership turned an even fight into decisive conquest. Around midday along the lower slopes of Senlac Ridge, Breton cavalry panicked amid rumours of William’s death, tempting English defenders down the hill. By lifting his nasal helmet to rally his ranks and cut down isolated pursuers, William spotted a decisive weakness. Through the afternoon, he integrated combined arms rarely seen in England: massed archers tilted bows skyward to drop arrows onto weary defenders’ heads while disciplined Norman knights executed repeated feigned retreats toward Telham Hill—enticing raw fyrdmen out of line until horsemen breached the crest and killed King Harold late in the day.</p><p>Nevertheless, the physical terrain of the battlefield also explains why resistance lasted roughly nine hours. King Harold anchored his army along the steep, 750-metre east-west crest of Senlac Ridge, blocking the narrow Weald road out of Hastings. Backed by Anderida forest and guarded on both flanks by muddy stream valleys, this sharp gradient completely negated uphill cavalry charges all morning while chainmailed housecarls swung two-handed Danish axes behind locked shields.</p><p>Pre-battle preparation and English exhaustion weighed heavily alongside terrain. Landing unopposed at Pevensey on 28 September, William built pre-cut timber castles inside Pevensey’s Roman walls and atop Hastings hill to shield his Channel fleet, then burned Sussex estates. That pressure forced Harold—already depleted after his 25 September Stamford Bridge victory and 190-mile forced march—to fight on 13–14 October without waiting for northern levies under Earls Edwin and Morcar.</p><p>Overall, while Senlac Ridge’s steep slopes gave Harold a formidable morning advantage and Stamford Bridge fatigue thinned his elite reserves, neither explains why the shieldwall collapsed. It was William’s calm leadership—converting Senlac’s slope from a barrier into a trap through archers and feigned retreats—that decided Hastings, commemorated later when William set Battle Abbey’s high altar squarely over Harold’s death spot.</p>",
+          "model": "<p>A study of the 1066 Battle of Hastings strongly supports the judgement that Duke William’s superior tactics and calm battlefield leadership turned an even struggle into decisive conquest. For roughly six hours atop steep Senlac Ridge, traditional Anglo-Saxon tactics nearly held firm—until tactical flexibility proved decisive. Around midday, when Breton horsemen fled downhill amid rumours of his death, William shoved back his nasal helmet to rally his ranks and slaughter isolated pursuers. Learning swiftly from that accident, William integrated combined arms rarely seen in England: ordering massed archers to fire steep overhead volleys onto raised faces while disciplined Norman cavalry executed repeated feigned retreats down the Telham-facing slopes, enticing raw fyrd troops off the high ridge until horsemen pierced the shieldwall and killed King Harold late in the day.</p><p>However, physical terrain and pre-battle exhaustion weighed almost as heavily. The 750-metre east-west ridge crest—backed by Anderida Weald woodland and shielded on both flanks by boggy stream valleys—initially negated Norman heavy cavalry momentum completely, forcing costly frontal uphill assaults against housecarls wielding two-handed Danish axes. Meanwhile, Harold fought at Hastings with an understrength, exhausted army after marching 190 miles north to crush Harald Hardrada at Stamford Bridge on 25 September and rushing south without fresh northern levies under Earls Edwin and Morcar.</p><p>Finally, preparation and coastal fortification mattered: building pre-cut timber castles at Pevensey and Hastings protected William’s Channel lifeline while goading Harold into hasty battle. Overall, while Stamford Bridge fatigue and Senlac terrain shaped the first six hours, William’s leadership—especially turning cavalry feigned retreats and archery onto an unbroken wall—proved the indispensable catalyst of Norman victory.</p>",
           "model_tiers": {
             "tier_4m": {
               "title": "4/16 Basic",
               "score": "4 / 16 marks",
               "level": "Level 1 (Simple Description / Tour-Guide)",
               "badge": "Grade 2–3",
-              "text": "<p>A study of the Battle of Hastings supports the statement because Duke William used clever tactics and strong leadership on 14 October 1066. When his Breton horsemen panicked and retreated, William lifted his helmet to show he was alive and rallied his army. Later, he ordered his knights to use feigned retreats to trick English soldiers into chasing them down Senlac Ridge, while his archers fired arrows overhead onto Harold’s shieldwall until the line broke and King Harold was killed.</p><p>However, other factors mattered too, such as the steep hill Harold held all morning and the tiredness of English troops after fighting at Stamford Bridge. Overall, William’s tactics and leadership were very important in winning the battle.</p>",
+              "text": "<p>William won the Battle of Hastings because he had horsemen and archers and pretended to run away so the English ran down the hill and got killed.</p>",
               "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
             },
             "tier_10m": {
@@ -15816,7 +15751,7 @@ export default {
               "score": "10 / 16 marks",
               "level": "Level 2–3 (Structured Site Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>A study of the 1066 Battle of Hastings strongly supports the statement that Duke William’s tactics and leadership drove Norman victory. On 14 October, after Breton cavalry panicked on the left flank, William pushed back his nasal helmet to rally his knights and slaughter English pursuers. Recognising how dangerous this was, William combined massed archers firing plunging overhead volleys with deliberate cavalry feigned retreats down the Telham-facing slopes of Senlac Ridge. These tactics enticed part-time fyrdmen out of formation until knights pierced the thinned crest and killed King Harold late in the day.</p><p>However, terrain and battlefield layout shaped the nine-hour struggle heavily. Harold blocked the narrow Weald road along steep, 750-metre Senlac Ridge, backed by Anderida forest and protected on both flanks by boggy stream valleys. This high gradient blunted Norman heavy cavalry all morning against housecarls wielding two-handed Danish axes.</p><p>Furthermore, pre-battle preparation and English exhaustion mattered: William landed unopposed at Pevensey on 28 September, threw up a wooden fort at Hastings, and raided Sussex estates to force Harold into battle straight after Stamford Bridge without waiting for fresh northern levies. Overall, terrain and fatigue created the stalemate, while William’s tactics broke it.</p>",
+              "text": "<p>Superior Norman tactics and leadership clearly drove victory at Hastings: William rallied panicked Bretons by lifting his helmet, coordinated archers with mounted cavalry, and used feigned retreats to break Senlac Ridge’s shieldwall. However, Harold’s Stamford Bridge exhaustion, missing northern levies, and steep ridge terrain also heavily shaped the outcome.</p>",
               "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
             },
             "tier_16m": {
@@ -15824,7 +15759,7 @@ export default {
               "score": "16 / 16 marks",
               "level": "Level 4 (Sustained Comparative Evaluation)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of the 1066 Battle of Hastings site strongly supports the judgement that Duke William’s tactics and leadership turned an even fight into decisive conquest. Around midday along the lower slopes of Senlac Ridge, Breton cavalry panicked amid rumours of William’s death, tempting English defenders down the hill. By lifting his nasal helmet to rally his ranks and cut down isolated pursuers, William spotted a decisive weakness. Through the afternoon, he integrated combined arms rarely seen in England: massed archers tilted bows skyward to drop arrows onto weary defenders’ heads while disciplined Norman knights executed repeated feigned retreats toward Telham Hill—enticing raw fyrdmen out of line until horsemen breached the crest and killed King Harold late in the day.</p><p>Nevertheless, the physical terrain of the battlefield also explains why resistance lasted roughly nine hours. King Harold anchored his army along the steep, 750-metre east-west crest of Senlac Ridge, blocking the narrow Weald road out of Hastings. Backed by Anderida forest and guarded on both flanks by muddy stream valleys, this sharp gradient completely negated uphill cavalry charges all morning while chainmailed housecarls swung two-handed Danish axes behind locked shields.</p><p>Pre-battle preparation and English exhaustion weighed heavily alongside terrain. Landing unopposed at Pevensey on 28 September, William built pre-cut timber castles inside Pevensey’s Roman walls and atop Hastings hill to shield his Channel fleet, then burned Sussex estates. That pressure forced Harold—already depleted after his 25 September Stamford Bridge victory and 190-mile forced march—to fight on 13–14 October without waiting for northern levies under Earls Edwin and Morcar.</p><p>Overall, while Senlac Ridge’s steep slopes gave Harold a formidable morning advantage and Stamford Bridge fatigue thinned his elite reserves, neither explains why the shieldwall collapsed. It was William’s calm leadership—converting Senlac’s slope from a barrier into a trap through archers and feigned retreats—that decided Hastings, commemorated later when William set Battle Abbey’s high altar squarely over Harold’s death spot.</p>",
+              "text": "<p>A study of the 1066 Battle of Hastings strongly supports the judgement that Duke William’s superior tactics and calm battlefield leadership turned an even struggle into decisive conquest. For roughly six hours atop steep Senlac Ridge, traditional Anglo-Saxon tactics nearly held firm—until tactical flexibility proved decisive. Around midday, when Breton horsemen fled downhill amid rumours of his death, William shoved back his nasal helmet to rally his ranks and slaughter isolated pursuers. Learning swiftly from that accident, William integrated combined arms rarely seen in England: ordering massed archers to fire steep overhead volleys onto raised faces while disciplined Norman cavalry executed repeated feigned retreats down the Telham-facing slopes, enticing raw fyrd troops off the high ridge until horsemen pierced the shieldwall and killed King Harold late in the day.</p><p>However, physical terrain and pre-battle exhaustion weighed almost as heavily. The 750-metre east-west ridge crest—backed by Anderida Weald woodland and shielded on both flanks by boggy stream valleys—initially negated Norman heavy cavalry momentum completely, forcing costly frontal uphill assaults against housecarls wielding two-handed Danish axes. Meanwhile, Harold fought at Hastings with an understrength, exhausted army after marching 190 miles north to crush Harald Hardrada at Stamford Bridge on 25 September and rushing south without fresh northern levies under Earls Edwin and Morcar.</p><p>Finally, preparation and coastal fortification mattered: building pre-cut timber castles at Pevensey and Hastings protected William’s Channel lifeline while goading Harold into hasty battle. Overall, while Stamford Bridge fatigue and Senlac terrain shaped the first six hours, William’s leadership—especially turning cavalry feigned retreats and archery onto an unbroken wall—proved the indispensable catalyst of Norman victory.</p>",
               "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
             }
           },
@@ -15840,14 +15775,14 @@ export default {
           "prompt": "Test the stated factor using precise physical site evidence first, weigh two alternative causes/functions, and reach a sustained comparative judgement. Never write source provenance—and avoid the tour-guide trap!",
           "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
           "inWorkbook": false,
-          "model": "<p>A study of the White Tower in London strongly confirms that intimidating England’s largest city and crushing rebellion were its primary purpose. Begun around 1078 under monk-architect Bishop Gundulf of Rochester to replace William’s temporary 1066 timber fort, the 27-metre keep sat inside the south-east angle of London’s Roman wall, dominating timber English streets after the 1067–75 revolts. Its monumental 4.6-metre thick ragstone walls—dressed in pale whitewashed Caen limestone—broadcast permanent Norman strength. Inside, every architectural feature answered siege defence: windowless vaulted stores, an elevated first-floor doorway reached only by removable wooden stairs, tight clockwise spiral corner stairs hindering sword-arms, an internal dividing spine wall, and a deep freshwater well enabling a small garrison to hold out indefinitely.</p><p>Nevertheless, reducing the White Tower solely to military terror overlooks its role projecting royal majesty and Christian kingship. Unlike bare frontier motte-and-bailey forts, its spacious upper floors contained a grand Great Hall, Council Chamber, stone fireplaces, and built-in latrines where William I and William II Rufus held court in splendour. Embedding serene St John’s Chapel into the south-east corner with smooth Caen stone and rounded Romanesque arches visibly declared that Norman monarchy stood blessed by God and continental Church reform.</p><p>Strategic siting beside the River Thames added vital economic and naval security. Standing directly above the riverfront, the keep controlled England’s wealthiest port, monitored merchant shipping and royal customs, and blocked foreign Danish fleets from sailing up the Thames into London—while William II Rufus added a heavy stone curtain wall around 1097 to tighten state security and hold high-status prisoners.</p><p>Overall, while Romanesque faith, Thames trade, and palace grandeur shaped the White Tower’s upper rooms and riverside location, deterring urban unrest and securing permanent feudal control after post-1066 revolts dictated its towering height, 4.6-metre walls, and Roman-wall stronghold—making military intimidation its decisive foundation purpose.</p>",
+          "model": "<p>A study of the White Tower in London strongly confirms that military intimidation and security against urban or foreign rebellion were its primary driving purpose. Begun around 1078 under monk-architect Bishop Gundulf of Rochester to replace William’s temporary 1066 timber enclosure, the keep rose 27 metres above London’s timber skyline inside the south-east angle of the old Roman wall. Its monumental 4.6-metre thick ragstone walls—faced in gleaming whitewashed Caen limestone—sent an unmistakable visual warning across England’s largest city after the bitter 1067–75 revolts. Every defensive feature inside its floorplan reinforced siege survival: windowless vaulted lower stores, an elevated first-floor doorway requiring removable wooden stairs, tight clockwise spiral corner turrets hindering attackers, an internal dividing spine wall, and a deep freshwater well enabling a small Norman garrison to hold out indefinitely.</p><p>Nevertheless, reducing the White Tower solely to fear ignores how vividly it expressed royal prestige and Christian kingship. Unlike bare frontier motte-and-bailey forts, its spacious upper storeys housed a magnificent Great Hall, Council Chamber, stone fireplaces, and wall-built latrines—functioning as a glittering royal residence where William I and William II Rufus held court. Equally revealing, integrating serene St John’s Chapel cleanly into the south-east corner using smooth Caen stone and rounded Romanesque arches proclaimed that Norman monarchy stood blessed by God and continental Church reform.</p><p>Finally, strategic location beside the River Thames guarded England’s richest port and royal customs while Rufus’s 1097 outer curtain wall later served as state prison. Overall, while palace prestige, Romanesque faith, and Thames trade shaped its design, crushing rebellion and overawing London remained the decisive core purpose.</p>",
           "model_tiers": {
             "tier_4m": {
               "title": "4/16 Basic",
               "score": "4 / 16 marks",
               "level": "Level 1 (Simple Description / Tour-Guide)",
               "badge": "Grade 2–3",
-              "text": "<p>A study of the White Tower supports the statement because William I built it around 1078 to scare Londoners and stop rebellions. It stood twenty-seven metres high inside the Roman wall with huge 4.6-metre thick stone walls trimmed in pale Caen stone so everyone in London could see Norman power. Inside, it had an upper first-floor doorway with removable stairs, corner spiral staircases, and an internal well so Norman soldiers could survive a siege if citizens attacked.</p><p>However, the White Tower was also built to look like a grand royal palace, with a Great Hall, Council Chamber, and St John’s Chapel, and to watch ships on the River Thames. Therefore, frightening London was very important alongside showing royal power.</p>",
+              "text": "<p>The White Tower was built by William I with very thick stone walls and a high doorway so Londoners could not attack Norman soldiers inside.</p>",
               "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
             },
             "tier_10m": {
@@ -15855,7 +15790,7 @@ export default {
               "score": "10 / 16 marks",
               "level": "Level 2–3 (Structured Site Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>A study of the White Tower strongly supports the statement that military intimidation and crushing rebellions drove its construction. Begun around 1078 under Bishop Gundulf of Rochester to replace William’s temporary 1066 timber enclosure, the keep rose twenty-seven metres above London’s timber houses inside the south-east corner of the old Roman wall. Its massive 4.6-metre thick walls faced in gleaming Caen limestone towered over England’s largest city after the 1067–75 revolts. Inside its floorplan, vaulted lower stores, an elevated first-floor entrance, tight spiral corner turrets, an internal dividing spine wall, and a freshwater well ensured a small Norman garrison could survive siege and overawe Londoners.</p><p>However, the White Tower also functioned as a majestic royal palace and religious statement. Its spacious upper storeys housed a Great Hall, Council Chamber, stone fireplaces, and wall-built latrines where William I and William II Rufus held royal court. Incorporating Romanesque St John’s Chapel with smooth Caen stone and rounded arches proclaimed that Norman kingship enjoyed divine blessing.</p><p>Additionally, placing the tower beside the River Thames guarded England’s busiest port, royal customs, and approaches against Danish raids, while Rufus’s 1097 outer wall expanded royal grip. Overall, although royal majesty and river trade shaped its rooms, intimidating London and deterring rebellion remained central.</p>",
+              "text": "<p>Military intimidation and security strongly drove the White Tower’s construction: begun c1078 inside London’s Roman wall with 4.6m walls, first-floor doorway, and internal well, it towered over timber Saxon London to deter revolts and Danish raids. However, upper royal halls, St John’s Chapel, and its Thames siting also show royal prestige, Christian kingship, and trade control mattered.</p>",
               "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
             },
             "tier_16m": {
@@ -15863,7 +15798,7 @@ export default {
               "score": "16 / 16 marks",
               "level": "Level 4 (Sustained Comparative Evaluation)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of the White Tower in London strongly confirms that intimidating England’s largest city and crushing rebellion were its primary purpose. Begun around 1078 under monk-architect Bishop Gundulf of Rochester to replace William’s temporary 1066 timber fort, the 27-metre keep sat inside the south-east angle of London’s Roman wall, dominating timber English streets after the 1067–75 revolts. Its monumental 4.6-metre thick ragstone walls—dressed in pale whitewashed Caen limestone—broadcast permanent Norman strength. Inside, every architectural feature answered siege defence: windowless vaulted stores, an elevated first-floor doorway reached only by removable wooden stairs, tight clockwise spiral corner stairs hindering sword-arms, an internal dividing spine wall, and a deep freshwater well enabling a small garrison to hold out indefinitely.</p><p>Nevertheless, reducing the White Tower solely to military terror overlooks its role projecting royal majesty and Christian kingship. Unlike bare frontier motte-and-bailey forts, its spacious upper floors contained a grand Great Hall, Council Chamber, stone fireplaces, and built-in latrines where William I and William II Rufus held court in splendour. Embedding serene St John’s Chapel into the south-east corner with smooth Caen stone and rounded Romanesque arches visibly declared that Norman monarchy stood blessed by God and continental Church reform.</p><p>Strategic siting beside the River Thames added vital economic and naval security. Standing directly above the riverfront, the keep controlled England’s wealthiest port, monitored merchant shipping and royal customs, and blocked foreign Danish fleets from sailing up the Thames into London—while William II Rufus added a heavy stone curtain wall around 1097 to tighten state security and hold high-status prisoners.</p><p>Overall, while Romanesque faith, Thames trade, and palace grandeur shaped the White Tower’s upper rooms and riverside location, deterring urban unrest and securing permanent feudal control after post-1066 revolts dictated its towering height, 4.6-metre walls, and Roman-wall stronghold—making military intimidation its decisive foundation purpose.</p>",
+              "text": "<p>A study of the White Tower in London strongly confirms that military intimidation and security against urban or foreign rebellion were its primary driving purpose. Begun around 1078 under monk-architect Bishop Gundulf of Rochester to replace William’s temporary 1066 timber enclosure, the keep rose 27 metres above London’s timber skyline inside the south-east angle of the old Roman wall. Its monumental 4.6-metre thick ragstone walls—faced in gleaming whitewashed Caen limestone—sent an unmistakable visual warning across England’s largest city after the bitter 1067–75 revolts. Every defensive feature inside its floorplan reinforced siege survival: windowless vaulted lower stores, an elevated first-floor doorway requiring removable wooden stairs, tight clockwise spiral corner turrets hindering attackers, an internal dividing spine wall, and a deep freshwater well enabling a small Norman garrison to hold out indefinitely.</p><p>Nevertheless, reducing the White Tower solely to fear ignores how vividly it expressed royal prestige and Christian kingship. Unlike bare frontier motte-and-bailey forts, its spacious upper storeys housed a magnificent Great Hall, Council Chamber, stone fireplaces, and wall-built latrines—functioning as a glittering royal residence where William I and William II Rufus held court. Equally revealing, integrating serene St John’s Chapel cleanly into the south-east corner using smooth Caen stone and rounded Romanesque arches proclaimed that Norman monarchy stood blessed by God and continental Church reform.</p><p>Finally, strategic location beside the River Thames guarded England’s richest port and royal customs while Rufus’s 1097 outer curtain wall later served as state prison. Overall, while palace prestige, Romanesque faith, and Thames trade shaped its design, crushing rebellion and overawing London remained the decisive core purpose.</p>",
               "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
             }
           },
@@ -15879,14 +15814,14 @@ export default {
           "prompt": "Test the stated factor using precise physical site evidence first, weigh two alternative causes/functions, and reach a sustained comparative judgement. Never write source provenance—and avoid the tour-guide trap!",
           "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
           "inWorkbook": false,
-          "model": "<p>A study of Castle Acre Priory in Norfolk clearly demonstrates that displaying Norman aristocratic wealth and feudal status powerfully shaped its placement and stonework. Founded around 1089 by William de Warenne II after monks outgrew his cramped castle bailey, the priory rose in the sheltered River Nar valley just half a mile west of the family’s massive earth-and-stone castle beside the Peddars Way—physically pairing baronial lordship and monastic grandeur. Warenne wealth funded costly cream Barnack limestone shipped along Fenland waterways to carve an astonishing West Front packed with tiered Romanesque blind arcading and chevron patterns, while the spacious heated Prior’s Lodging entertained travelling nobles and patrons in high feudal comfort.</p><p>Yet reducing Castle Acre to aristocratic vanity misses the profound religious fear of purgatory driving its endowment. Deeply inspired after visiting Cluny Abbey in Burgundy with his wife Gundrada before founding Lewes Priory in 1077, William de Warenne I and his son sought eternal salvation after the slaughter of 1066 and the northern campaigns. As Warenne’s foundation charter proves, granting churches, mills, and Nar meadows ensured Cluniac monks chanted eight nonstop daily Latin services praying for Warenne and royal souls forever.</p><p>Equally important, the priory’s layout reflected continental Cluniac monasticism and Lanfranc’s wider reform discipline. Its enclosed square cloister garth and chapter house enforced silent obedience and separation from worldly life, while an advanced channel tapped from the River Nar continuously flushed the two-storey stone reredorter (latrines) and fed monastic fishponds. Meanwhile, gatehouse almoners distributed bread to poor Norfolk villagers and tended travellers in the infirmary.</p><p>Overall, while Warenne money paid for Castle Acre’s dazzling Barnack West Front, heated Prior’s Lodging, and castle-side prominence, aristocratic status alone did not build monasteries. Sincere spiritual anxiety for eternal salvation and Cluniac reform discipline formed the bedrock purpose, with baronial wealth serving to express that devotion visibly across Norfolk.</p>",
+          "model": "<p>A study of Castle Acre Priory in Norfolk clearly demonstrates that displaying Norman aristocratic wealth and feudal lordship strongly influenced its scale and placement. Endowed around 1089 by William de Warenne II just half a mile west of the family’s massive earth-and-stone fortress beside the Peddars Way, the priory physically paired baronial sword and prayer across the Nar valley. No expense was spared projecting Warenne status: costly cream Barnack limestone carried via Fenland waterways dressed an extraordinarily ornate West Front packed with tiered Romanesque blind arcading and chevron carvings, while the comfortable heated Prior’s Lodging welcomed travelling barons, bishops, and patrons in feudal style.</p><p>However, explaining Castle Acre purely as noble vanity misses the profound medieval religious faith driving its foundation. Deeply moved after visiting Cluny Abbey in Burgundy with his wife Gundrada before founding Lewes Priory (1077), William de Warenne I and his son truly feared purgatory after the bloodshed of 1066 and 1069–70. Endowing a Cluniac daughter priory ensured disciplined French monks chanted eight nonstop daily Latin services praying eternally for Warenne family and royal souls.</p><p>Equally important, Castle Acre’s layout embodied continental monastic reform and community service. Its square cloister garth, chapter house, and advanced River Nar water channel flushing the two-storey stone reredorter followed Lanfranc’s and Cluny’s strict standards of hygiene, silence, and Benedictine order—while gatehouse almoners fed local poor and tended herbal infirmaries. Thus, while Warenne wealth made Castle Acre dazzle visually, sincere religious anxiety and Cluniac monastic reform remained inseparable from its purpose.</p>",
           "model_tiers": {
             "tier_4m": {
               "title": "4/16 Basic",
               "score": "4 / 16 marks",
               "level": "Level 1 (Simple Description / Tour-Guide)",
               "badge": "Grade 2–3",
-              "text": "<p>A study of Castle Acre Priory supports the statement because William de Warenne II built it around 1089 right near his family castle in Norfolk to display Norman wealth and feudal power. He paid for expensive Barnack limestone from Fenland waterways to decorate an ornate West Front covered in rounded Romanesque arches and chevron carvings, alongside a comfortable heated Prior’s Lodging for rich guests.</p><p>However, Castle Acre Priory also showed deep religious faith and Cluniac reform. The Warenne family wanted French Cluniac monks to pray endlessly for their souls after the Conquest, while its cloister, piped river reredorter, and almoners followed strict monastic rules and helped local poor villagers.</p>",
+              "text": "<p>Castle Acre Priory was built by the Warenne family near their castle with a fancy stone front to show everyone in Norfolk how rich and powerful they were.</p>",
               "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
             },
             "tier_10m": {
@@ -15894,7 +15829,7 @@ export default {
               "score": "10 / 16 marks",
               "level": "Level 2–3 (Structured Site Explanation)",
               "badge": "Grade 5–6",
-              "text": "<p>A study of Castle Acre Priory clearly shows that displaying aristocratic wealth and feudal status strongly shaped its design and setting. Founded around 1089 by William de Warenne II just half a mile west of his huge earth-and-stone castle beside the Peddars Way, the priory paired baronial sword and monastery across the River Nar valley. Expense flowed visibly into costly cream Barnack limestone shipped through Fenland rivers to dress a dazzling West Front covered in tiered Romanesque blind arcading and chevron carvings, while the heated Prior’s Lodging hosted noble patrons and guests in feudal comfort.</p><p>However, viewing Castle Acre purely as noble display misses sincere medieval religious anxiety. Having visited Cluny Abbey in Burgundy with Gundrada before founding Lewes Priory in 1077, the Warenne family feared purgatory after 1066 bloodshed. Endowing a Cluniac daughter priory with mills and Nar meadows guaranteed disciplined monks chanted eight daily Latin offices eternally for family and royal souls.</p><p>Equally, its square cloister, chapter house, and piped River Nar water flushing the two-storey stone reredorter embodied Cluniac and Lanfranc’s monastic reforms alongside gatehouse charity for local poor. Overall, baronial status and genuine salvation worked closely together at Castle Acre.</p>",
+              "text": "<p>Displaying Norman wealth and feudal status clearly shaped Castle Acre Priory: William de Warenne II funded an ornate Barnack-stone West Front and spacious Prior’s Lodging right beside his family castle in Norfolk. However, genuine religious anxiety for salvation through Cluniac prayers, Lanfranc’s monastic reform movement, and community charity at the gatehouse also drove its foundation and layout.</p>",
               "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
             },
             "tier_16m": {
@@ -15902,7 +15837,7 @@ export default {
               "score": "16 / 16 marks",
               "level": "Level 4 (Sustained Comparative Evaluation)",
               "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of Castle Acre Priory in Norfolk clearly demonstrates that displaying Norman aristocratic wealth and feudal status powerfully shaped its placement and stonework. Founded around 1089 by William de Warenne II after monks outgrew his cramped castle bailey, the priory rose in the sheltered River Nar valley just half a mile west of the family’s massive earth-and-stone castle beside the Peddars Way—physically pairing baronial lordship and monastic grandeur. Warenne wealth funded costly cream Barnack limestone shipped along Fenland waterways to carve an astonishing West Front packed with tiered Romanesque blind arcading and chevron patterns, while the spacious heated Prior’s Lodging entertained travelling nobles and patrons in high feudal comfort.</p><p>Yet reducing Castle Acre to aristocratic vanity misses the profound religious fear of purgatory driving its endowment. Deeply inspired after visiting Cluny Abbey in Burgundy with his wife Gundrada before founding Lewes Priory in 1077, William de Warenne I and his son sought eternal salvation after the slaughter of 1066 and the northern campaigns. As Warenne’s foundation charter proves, granting churches, mills, and Nar meadows ensured Cluniac monks chanted eight nonstop daily Latin services praying for Warenne and royal souls forever.</p><p>Equally important, the priory’s layout reflected continental Cluniac monasticism and Lanfranc’s wider reform discipline. Its enclosed square cloister garth and chapter house enforced silent obedience and separation from worldly life, while an advanced channel tapped from the River Nar continuously flushed the two-storey stone reredorter (latrines) and fed monastic fishponds. Meanwhile, gatehouse almoners distributed bread to poor Norfolk villagers and tended travellers in the infirmary.</p><p>Overall, while Warenne money paid for Castle Acre’s dazzling Barnack West Front, heated Prior’s Lodging, and castle-side prominence, aristocratic status alone did not build monasteries. Sincere spiritual anxiety for eternal salvation and Cluniac reform discipline formed the bedrock purpose, with baronial wealth serving to express that devotion visibly across Norfolk.</p>",
+              "text": "<p>A study of Castle Acre Priory in Norfolk clearly demonstrates that displaying Norman aristocratic wealth and feudal lordship strongly influenced its scale and placement. Endowed around 1089 by William de Warenne II just half a mile west of the family’s massive earth-and-stone fortress beside the Peddars Way, the priory physically paired baronial sword and prayer across the Nar valley. No expense was spared projecting Warenne status: costly cream Barnack limestone carried via Fenland waterways dressed an extraordinarily ornate West Front packed with tiered Romanesque blind arcading and chevron carvings, while the comfortable heated Prior’s Lodging welcomed travelling barons, bishops, and patrons in feudal style.</p><p>However, explaining Castle Acre purely as noble vanity misses the profound medieval religious faith driving its foundation. Deeply moved after visiting Cluny Abbey in Burgundy with his wife Gundrada before founding Lewes Priory (1077), William de Warenne I and his son truly feared purgatory after the bloodshed of 1066 and 1069–70. Endowing a Cluniac daughter priory ensured disciplined French monks chanted eight nonstop daily Latin services praying eternally for Warenne family and royal souls.</p><p>Equally important, Castle Acre’s layout embodied continental monastic reform and community service. Its square cloister garth, chapter house, and advanced River Nar water channel flushing the two-storey stone reredorter followed Lanfranc’s and Cluny’s strict standards of hygiene, silence, and Benedictine order—while gatehouse almoners fed local poor and tended herbal infirmaries. Thus, while Warenne wealth made Castle Acre dazzle visually, sincere religious anxiety and Cluniac monastic reform remained inseparable from its purpose.</p>",
               "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
             }
           },
@@ -16219,3 +16154,7 @@ export default {
     }
   ]
 };
+if (typeof window !== 'undefined') {
+  window.UNIT_DATA = unitData;
+}
+export default unitData;

@@ -14,6 +14,11 @@ const { execSync } = require('child_process');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { renderVersoLessonQr, generateQrSvg } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const SCRATCH_PREVIEWS =
@@ -190,7 +195,7 @@ const MINI_MOCK_DATA = {
     provenance: 'Adapted from a twentieth-century military survey of 1066 (1992)',
     text: 'Duke William won at Hastings solely because superior Norman luck and stray arrows struck down King Harold II late in the afternoon. Throughout the fighting on Senlac Hill, Norman knights proved unable to coordinate with archers, and English fyrd troops easily drove back every Norman advance without breaking discipline.',
   },
-  q1Stem: 'How convincing is Interpretation A about why Duke William won the Battle of Hastings in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]',
+  q1Stem: 'How convincing is Interpretation A about why William of Normandy won the Battle of Hastings in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]',
   q3Stem: 'Write an account of the ways in which Archbishop Lanfranc reformed the English Church between 1070 and 1089. [8 marks]',
 };
 
@@ -268,6 +273,7 @@ const WORKBOOK_CSS = `
     }
     .stage-heading-left { text-align: left !important; }
     .interior-monochrome { color: #000000 !important; }
+    ${getGcseBackCoverCss()}
   </style>
 `;
 
@@ -871,91 +877,29 @@ function renderColdMiniMockSpread() {
 }
 
 function renderBackCover() {
-  const hubQr = generateQrSvg(`${HUB_BASE}/?view=lessons&unit=aqa_norman_england`);
+  const allNodes = [...(CENTREFOLD_DATA.leftNodes || []), ...(CENTREFOLD_DATA.rightNodes || [])];
+  const anchorDates = [0, 2, 4, 6, 8, 11]
+    .filter((i) => i < allNodes.length)
+    .map((i) => ({ date: allNodes[i].date, event: allNodes[i].title }));
 
-  const rowsHtml = LESSON_CONFIGS.map(
-    (l) => `
-      <tr style="border-bottom: 0.9px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 3px 6px; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #1b365d; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.prefix}</td>
-        <td style="padding: 3px 6px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 700; color: #0f172a; border-right: 1px solid #cbd5e1;">${esc(l.cleanTitle)}</td>
-        <td style="padding: 3px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.pages}</td>
-        <td style="padding: 3px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.qTypeLabel.split(' ')[0]}: ___/8</td>
-        <td style="padding: 3px 5px; text-align: center; width: 12mm;"><span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-      </tr>`,
-  ).join('');
-
-  return `
-  <div class="page page-container verso-page back-cover-page" id="page-32" style="padding: 5mm 9mm 5mm 6mm !important; background: #ffffff;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 6px;">
-      <div style="background: linear-gradient(135deg, #0b192e 0%, #1b365d 100%); color: #ffffff; border-radius: 4px; padding: 7px 11px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
-        <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; color: #fcd34d; text-transform: uppercase; letter-spacing: 0.5px;">
-            Progress Tracker &amp; Assessment Record &bull; AQA 8145/2B/A
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.5pt; font-weight: 900; margin: 1px 0 0 0; color: #ffffff;">
-            Norman England, c1066&ndash;c1100: Mastery Log
-          </h2>
-        </div>
-        <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2.5px; border-radius: 3px;">
-          <div style="width: 13mm; height: 13mm;">${hubQr}</div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #0f223d; line-height: 1.05;">Hub</span>
-        </div>
-      </div>
-
-      <div style="border: 1.4px solid #1b365d; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #1b365d; color: #ffffff; padding: 3px 8px; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between;">
-          <span>All 12 Enquiries + Consolidation Workout &amp; Closed-Book Mini-Mock</span>
-          <span>Record Marks &amp; DIRT</span>
-        </div>
-        <table style="width: 100%; border-collapse: collapse; flex: 1;">
-          <thead>
-            <tr style="background: #f8fafc; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f172a;">
-              <th style="padding: 2.5px 6px; text-align: left; border-right: 1px solid #cbd5e1;">Unit</th>
-              <th style="padding: 2.5px 6px; text-align: left; border-right: 1px solid #cbd5e1;">Canonical Enquiry Title</th>
-              <th style="padding: 2.5px 5px; text-align: center; border-right: 1px solid #cbd5e1;">Pages</th>
-              <th style="padding: 2.5px 5px; text-align: center; border-right: 1px solid #cbd5e1;">Exam Score</th>
-              <th style="padding: 2.5px 5px; text-align: center;">DIRT</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${rowsHtml}
-            <tr style="border-bottom: 0.9px solid #cbd5e1; background: #f8fafc;">
-              <td style="padding: 3.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Workout</td>
-              <td style="padding: 3.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 800; color: #0f172a; border-right: 1px solid #cbd5e1;">Master Chronology (p. 28) &amp; Q2/Q3 Drills (p. 29)</td>
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-align: center; border-right: 1px solid #cbd5e1;">pp. 28&ndash;29</td>
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; border-right: 1px solid #cbd5e1;">___/14 &bull; ___/16</td>
-              <td style="padding: 3.5px 5px; text-align: center;"><span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-            </tr>
-            <tr style="background: #fef3c7;">
-              <td style="padding: 3.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #92400e; border-right: 1px solid #cbd5e1;">Mini-Mock</td>
-              <td style="padding: 3.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Closed-Book AQA Paper 2B Mini-Mock (Q1 + Q3)</td>
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">pp. 30&ndash;31</td>
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Total: ___/16</td>
-              <td style="padding: 3.5px 5px; text-align: center;"><span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div style="border: 1.4px solid #1b365d; border-radius: 4px; padding: 6px 10px; background: #f8fafc; flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: #1b365d; margin-bottom: 4px;">
-          Exam-Hall Golden Rules for AQA Paper 2B (8145/2B/A &bull; 50 Minutes &bull; 40 Marks &bull; 0 SPaG)
-        </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-family: 'Inter', sans-serif; font-size: 7.55pt; color: #0f172a; line-height: 1.28;">
-          <div><strong>1. Guard the Q1 Rule:</strong> Evaluate what Interpretation A claims against Norman context ONLY &mdash; zero provenance!</div>
-          <div><strong>2. Balance Q2 Importance:</strong> Weigh short-term consequences against longer-term impact across William I &amp; William II’s reigns.</div>
-          <div><strong>3. Q3 Cause &amp; Shift:</strong> Trace turning points chronologically with crisp causal connectives rather than isolated storytelling.</div>
-          <div><strong>4. Specified Site Packs:</strong> Prepare your exam-year 8p Historic Environment Site Pack (Battle of Hastings 2027, White Tower 2028, or Castle Acre Priory 2029).</div>
-        </div>
-      </div>
-
-      <div data-department-name="The History Department" style="text-align: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; flex-shrink: 0;">
-        <strong style="color: #0f172a;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub</strong> (historyrevisionhub.co.uk) &bull; Independent Publication &bull; Not endorsed by AQA
-      </div>
-
-      ${renderFooterStrip(32, 'AQA is a registered trademark of AQA Education • Not endorsed by AQA', true)}
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: 'aqa_norman_england',
+    examCode: 'AQA 8145/2B/A',
+    kicker: 'Course Revision Record &bull; Progress, Feedback &amp; Home Study',
+    datesTitle: 'Course Chronology &bull; Six Anchor Dates to Know Cold',
+    hubLabel: 'Full Course Hub',
+    title: 'Norman England, c1066–c1100',
+    lessons: LESSON_CONFIGS.map((l) => ({
+      code: l.prefix,
+      subTitle: l.cleanTitle,
+      pages: l.pages,
+      id: l.lessonId,
+    })),
+    anchorDates,
+    examGuideKey: 'aqa_p2b',
+    totalPages: TOTAL_PAGES,
+    footerHtml: renderFooterStrip(32, 'AQA is a registered trademark of AQA Education • Not endorsed by AQA', true),
+  });
 }
 
 function buildWorkbookData() {
@@ -1025,6 +969,7 @@ function buildWorkbookHtml() {
     }
     window.addEventListener('DOMContentLoaded', autoFillWritingLines);
     if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;
@@ -1070,6 +1015,7 @@ async function compileWorkbook() {
     await Promise.race([page.evaluateHandle('document.fonts.ready'), new Promise((r) => setTimeout(r, 1500))]);
     await page.evaluate(() => {
       if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
+      if (typeof window.fillGcseBackCoverLines === 'function') window.fillGcseBackCoverLines();
     });
     await new Promise((r) => setTimeout(r, 400));
 

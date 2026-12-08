@@ -24,6 +24,12 @@ const {
   renderVersoLessonQr,
   generateQrSvg,
 } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
@@ -212,7 +218,7 @@ const WORKBOOK_FALLBACK_QUESTIONS = {
   },
   5: {
     q1: {
-      question: 'Explain one consequence of Joseph McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]',
+      question: 'Explain one consequence of McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]',
       wagoll: 'One consequence of Joseph McCoy building stockyards and a hotel beside the Kansas Pacific Railroad at Abilene in 1867—west of Missouri and eastern Kansas Texas-fever quarantine lines—was a dramatic boom in the Long Drive along the Chisholm Trail. By advertising safe rail transport directly to Chicago meatpackers, McCoy turned $4 Texas Longhorns into $40 northern steers, with over three million cattle driven through Abilene between 1867 and 1871.',
       options: [],
     },
@@ -230,8 +236,8 @@ const WORKBOOK_FALLBACK_QUESTIONS = {
   },
   7: {
     q1: {
-      question: 'Explain one consequence of Custer’s 1874 expedition to the Black Hills (Pahá Sápa). [4 marks]',
-      wagoll: 'One consequence of Lt Col George Armstrong Custer’s 1874 military survey confirming gold in Pahá Sápa (the Black Hills) was a massive illegal gold rush that shattered the 1868 Second Fort Laramie Treaty. Within months thousands of white miners poured onto sacred Sioux territory, and when Sitting Bull, Crazy Horse, and Red Cloud refused US offers to buy or lease the Hills for $6 million, Washington ordered all off-reservation bands in by January 1876—igniting the Great Sioux War.',
+      question: 'Explain one consequence of gold prospecting in 1874 for Indigenous peoples of the Plains. [4 marks]',
+      wagoll: 'One consequence of gold prospecting after Lt Col George Armstrong Custer’s 1874 military survey confirming gold in Pahá Sápa (the Black Hills) was a massive illegal gold rush that shattered the 1868 Second Fort Laramie Treaty. Within months thousands of white miners poured onto sacred Sioux territory, and when Sitting Bull, Crazy Horse, and Red Cloud refused US offers to buy or lease the Hills for $6 million, Washington ordered all off-reservation bands in by January 1876—igniting the Great Sioux War.',
       options: [],
     },
   },
@@ -716,52 +722,27 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
         </div>`
       : '';
 
-  return `
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px; flex-shrink: 0;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${cfg.code} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'Enquiry Notes'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
-              Textbook ${cfg.textbookPages}
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
-            ${cfg.inquiryQuestion}
-          </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">
-            ${cfg.subTitle}
-          </div>
-        </div>
-        ${renderVersoLessonQr({
-          unitId: 'american_west',
-          lessonId: cfg.lessonSlug,
-          hubUrl: lessonUrl,
-          label: 'Audio &bull; Quiz',
-          sizeMm: 13.5,
-        })}
-      </div>
+  const isWorkedPage2 = booklet.keyTopicNum === 1 && leftPageNum === 2;
+  const versoHtml = renderGcseOpenVerso({
+    unitId: 'american_west',
+    lessonId: cfg.lessonSlug,
+    pageNum: leftPageNum,
+    totalPages,
+    code: cfg.code,
+    inquiryQuestion: cfg.inquiryQuestion,
+    subTitle: cfg.subTitle,
+    textbookPages: cfg.textbookPages,
+    hubUrl: lessonUrl,
+    stages: cfg.stages,
+    spineMode: cfg.spineMode,
+    vocabBank: cfg.vocabBank,
+    workedCue: isWorkedPage2 ? 'c1835' : '',
+    workedNote: isWorkedPage2 ? 'Bands (20–50 families) &rarr; council consensus; buffalo hides &amp; horses sustain Plains life' : '',
+    pageStyle: 'padding: 4mm 6mm;',
+    footerHtml: renderClassicFooter(leftPageNum, booklet, totalPages),
+  });
 
-      <div class="spine-notes-container" style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 3px; margin-bottom: 3px;">
-        ${stagesHtml}
-      </div>
-
-      <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
-          <span>10 Core Terms</span>
-        </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
-          ${vocabItemsHtml}
-        </div>
-      </div>
-
-      ${renderClassicFooter(leftPageNum, booklet, totalPages)}
-    </div>
-  </div>
+  return versoHtml + `
 
   <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
@@ -862,7 +843,7 @@ function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, to
           ${cf.titleLeft}
         </h2>
         <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.85pt; color: #000000; line-height: 1.2;">
-          <strong>REVISION MIND-MAP CANVAS (pp. 8–9):</strong> At the end of each lesson, use the app&rsquo;s <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Causes, Leaders &amp; Key Details to the left &bull; Direct Consequences to the right).
+          <strong>REVISION MIND-MAP CANVAS (pp. 8–9):</strong> At the end of each lesson, add 3&ndash;4 key terms from your notes and branch out your mind-map across the open page (Causes, Leaders &amp; Key Details to the left &bull; Direct Consequences to the right).
         </div>
       </div>
       <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
@@ -1144,8 +1125,9 @@ function buildBookletHtml(ktKey) {
   <title>The American West (${booklet.dateRange}) — Key Topic ${booklet.keyTopicNum} Pupil Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   ${GOLDEN_STYLE}
+  <style>${getGcseBackCoverCss()}</style>
 </head>
 <body>
 `;
@@ -1182,31 +1164,32 @@ function buildBookletHtml(ktKey) {
   html += renderWorkoutSpread(booklet, 16);
   html += renderColdMiniMockSpread(booklet, 14, 15, 16);
 
-  html += renderStandardBackCover({
+  const awAnchors = [0, 1, 3, 4, 6, 7]
+    .map((i) => ([...(booklet.centrefold.leftBoxes || []), ...(booklet.centrefold.rightBoxes || [])])[i])
+    .filter(Boolean)
+    .map((b) => ({ date: b.date, event: b.title }));
+
+  html += renderGcseEditorialBackCover({
     unitId: 'american_west',
+    examCode: 'Edexcel GCSE (1HI0/P3)',
     keyTopicNum: booklet.keyTopicNum,
-    enquiries: backCoverRows,
-    footerQuip: booklet.runningFooterLeft,
-    totalPageCount: 16,
-    renderFooterStrip: (p, _q, tot) => renderClassicFooter(p, booklet, tot),
+    title: booklet.title,
+    examGuideKey: 'edexcel_p2_period',
+    lessons: (booklet.lessons || []).map((l, idx) => ({
+      ...l,
+      id: l.lessonId || `lesson_${idx + 1}`,
+      code: l.code || `KT${booklet.keyTopicNum}.${idx + 1}`,
+      pages: l.pages || `pp. ${idx === 3 ? 10 : 2 + idx * 2}&ndash;${idx === 3 ? 11 : 3 + idx * 2}`,
+    })),
+    anchorDates: awAnchors,
+    totalPages: 16,
+    footerHtml: renderClassicFooter(16, booklet, 16),
   });
 
   html += `
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '7.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(2, Math.floor(availablePx / lineHPx));
-        el.innerHTML = Array(count)
-          .fill('<div class="task-line" style="height: ' + lineHMm + 'mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>')
-          .join('');
-      });
-    }
-    window.addEventListener('DOMContentLoaded', autoFillWritingLines);
-    if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseOpenVersoScript()}
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;

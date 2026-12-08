@@ -155,7 +155,7 @@ export const MOCK_BANK_AQA_ELIZABETHAN_ENGLAND = {
         "marks": 8,
         "spag": 0,
         "targetMins": 10,
-        "questionText": "How convincing is Interpretation A about why Essex’s Rebellion failed in February 1601? Explain your answer based on your contextual knowledge and what it says in Interpretation A.",
+        "questionText": "How convincing is Interpretation A about why Essex’s Rebellion failed in 1601? Explain your answer based on your contextual knowledge and what it says in Interpretation A.",
         "stimulus": [
           {
             "label": "Interpretation A",
@@ -206,23 +206,23 @@ export const MOCK_BANK_AQA_ELIZABETHAN_ENGLAND = {
         "marks": 8,
         "spag": 0,
         "targetMins": 10,
-        "questionText": "Explain what was important about Hardwick Hall and the Great Rebuilding for Elizabethan society.",
+        "questionText": "Explain what was important about Hardwick Hall and Elizabethan country houses for Elizabethan society.",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "<p>The Great Rebuilding was socially important because it inscribed Tudor stability and shifting wealth directly into England’s countryside. Freed from medieval baronial civil wars, gentry landowners enriched by ex-monastic estates and sheep rents replaced draughty stone castles with comfortable brick and limestone homes fitted with chimneys, oak galleries, and glass panes—seen even at smaller yeomen farmhouses.</p><p>At the elite summit, Bess of Hardwick and Robert Smythson’s <strong>Hardwick Hall</strong> (1590–97)—famed for \"more glass than wall\"—demonstrated extraordinary gentry ambition alongside rising female property influence. Yet these dazzling prodigy houses simultaneously underlined growing inequality: while gentry sons filled 70+ grammar schools and Oxford colleges, half the nation stayed in bare cottages facing falling real wages.</p>",
+        "modelAnswer": "<p>Hardwick Hall and new Elizabethan country houses—part of the wider Great Rebuilding—were socially important because they inscribed Tudor stability and shifting wealth directly into England’s countryside. Freed from medieval baronial civil wars, gentry landowners enriched by ex-monastic estates and sheep rents replaced draughty stone castles with comfortable brick and limestone homes fitted with chimneys, oak galleries, and glass panes—seen even at smaller yeomen farmhouses.</p><p>At the elite summit, Bess of Hardwick and Robert Smythson’s <strong>Hardwick Hall</strong> (1590–97)—famed for \"more glass than wall\"—demonstrated extraordinary gentry ambition alongside rising female property influence. Yet these dazzling prodigy houses simultaneously underlined growing inequality: while gentry sons filled 70+ grammar schools and Oxford colleges, half the nation stayed in bare cottages facing falling real wages.</p>",
         "model_tiers": {
           "tier_2m": {
             "title": "2/8 Basic Recall",
             "score": "2 / 8 marks",
             "level": "Level 1 (Simple Assertion)",
-            "text": "<p>Hardwick Hall and the Great Rebuilding were important because rich gentry built comfortable big houses with lots of glass instead of dark castles.</p>",
+            "text": "<p>Hardwick Hall and Elizabethan country houses were important because rich gentry built comfortable big houses with lots of glass instead of dark castles.</p>",
             "verdict": "Level 1 (2/8) — Basic assertion; expand with two precise Elizabethan paragraphs and direct causal explanation."
           },
           "tier_5m": {
             "title": "5/8 Developed Response",
             "score": "5 / 8 marks",
             "level": "Level 3 (Developed Explanation)",
-            "text": "<p>First, the Great Rebuilding reflected domestic peace and the dramatic rise of untitled gentry enriched by former monastic estates and rising agricultural rents. Second, architect Robert Smythson’s towering glass-filled Hardwick Hall built for Bess of Hardwick showed how luxury display and formal education divided comfortable elites from struggling poor cottagers.</p>",
+            "text": "<p>First, the expansion of Elizabethan country houses during the Great Rebuilding reflected domestic peace and the dramatic rise of untitled gentry enriched by former monastic estates and rising agricultural rents. Second, architect Robert Smythson’s towering glass-filled Hardwick Hall built for Bess of Hardwick showed how luxury display and formal education divided comfortable elites from struggling poor cottagers.</p>",
             "verdict": "Level 3 (5/8) — Clear two-sided or twin-factor explanation; deepen exact period dates and overall verdict for Level 4."
           },
           "tier_8m": {
@@ -230,7 +230,7 @@ export const MOCK_BANK_AQA_ELIZABETHAN_ENGLAND = {
             "score": "8 / 8 marks",
             "level": "Level 4 Top (Sustained Analysis)",
             "badge": "AQA 2B Benchmark",
-            "text": "<p>The Great Rebuilding was socially important because it inscribed Tudor stability and shifting wealth directly into England’s countryside. Freed from medieval baronial civil wars, gentry landowners enriched by ex-monastic estates and sheep rents replaced draughty stone castles with comfortable brick and limestone homes fitted with chimneys, oak galleries, and glass panes—seen even at smaller yeomen farmhouses.</p><p>At the elite summit, Bess of Hardwick and Robert Smythson’s <strong>Hardwick Hall</strong> (1590–97)—famed for \"more glass than wall\"—demonstrated extraordinary gentry ambition alongside rising female property influence. Yet these dazzling prodigy houses simultaneously underlined growing inequality: while gentry sons filled 70+ grammar schools and Oxford colleges, half the nation stayed in bare cottages facing falling real wages.</p>",
+            "text": "<p>Hardwick Hall and new Elizabethan country houses—part of the wider Great Rebuilding—were socially important because they inscribed Tudor stability and shifting wealth directly into England’s countryside. Freed from medieval baronial civil wars, gentry landowners enriched by ex-monastic estates and sheep rents replaced draughty stone castles with comfortable brick and limestone homes fitted with chimneys, oak galleries, and glass panes—seen even at smaller yeomen farmhouses.</p><p>At the elite summit, Bess of Hardwick and Robert Smythson’s <strong>Hardwick Hall</strong> (1590–97)—famed for \"more glass than wall\"—demonstrated extraordinary gentry ambition alongside rising female property influence. Yet these dazzling prodigy houses simultaneously underlined growing inequality: while gentry sons filled 70+ grammar schools and Oxford colleges, half the nation stayed in bare cottages facing falling real wages.</p>",
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding (~250–320w)."
           }
         },
@@ -300,23 +300,23 @@ export const MOCK_BANK_AQA_ELIZABETHAN_ENGLAND = {
         "marks": 8,
         "spag": 0,
         "targetMins": 10,
-        "questionText": "Explain what was important about the 1570 Norwich Census of the Poor in shaping attitudes to poverty.",
+        "questionText": "Explain what was important about local schemes for the poor in Norwich and Ipswich in shaping attitudes to poverty.",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "<p>Norwich’s 1570 Census of the Poor was crucial because it replaced fearful class stereotypes with hard social evidence. Influenced by sensational 1567 tracts like Thomas Harman’s <em>Caveat</em>, Tudor lawmakers assumed wandering beggars were idle rogues—leading to brutal whipping and ear-boring under the 1572 Vagabonds Act. By interviewing over two thousand local poor residents individually, Norwich magistrates proved most needy folk were respectable elderly widows and underpaid textile spinners desperate for honest wages.</p><p>Consequently, Norwich’s solutions transformed national welfare policy. Combining compulsory weekly local taxes on wealthy citizens with parish wool supplies and youth training, Norwich (alongside Ipswich and York) proved structured municipal relief worked—directly supplying the blueprint Parliament codified nationwide in the 1601 Poor Law.</p>",
+        "modelAnswer": "<p>Local schemes in Norwich and Ipswich were crucial because they replaced fearful class stereotypes with hard social evidence. Influenced by sensational 1567 tracts like Thomas Harman’s <em>Caveat</em>, Tudor lawmakers assumed wandering beggars were idle rogues—leading to brutal whipping and ear-boring under the 1572 Vagabonds Act. In Ipswich (1569), authorities pioneered formal licensing for the deserving poor alongside youth training and a hospital for the sick, while Norwich’s 1570 survey of over two thousand poor residents proved most needy folk were respectable elderly widows and underpaid textile spinners desperate for honest wages.</p><p>Consequently, these municipal solutions transformed national welfare policy. Combining compulsory weekly local taxes on wealthy citizens with parish wool supplies, workrooms, and clear classification between impotent and idle poor, Norwich and Ipswich (alongside York) proved structured municipal relief worked—directly supplying the blueprint Parliament codified nationwide in the 1601 Poor Law.</p>",
         "model_tiers": {
           "tier_2m": {
             "title": "2/8 Basic Recall",
             "score": "2 / 8 marks",
             "level": "Level 1 (Simple Assertion)",
-            "text": "<p>The 1570 Norwich Census was important because magistrates counted over 2,000 poor people, saw they were hard workers, taxed rich houses, and gave them wool work.</p>",
+            "text": "<p>Local schemes in Norwich and Ipswich were important because towns licensed deserving poor people, counted over 2,000 poor residents in Norwich, taxed rich houses, and gave them wool work.</p>",
             "verdict": "Level 1 (2/8) — Basic assertion; expand with two precise Elizabethan paragraphs and direct causal explanation."
           },
           "tier_5m": {
             "title": "5/8 Developed Response",
             "score": "5 / 8 marks",
             "level": "Level 3 (Developed Explanation)",
-            "text": "<p>First, the 1570 Norwich Census proved that most poor people were elderly widows, injured workers, and low-paid female spinners rather than lazy vagabond tricksters mocked by Thomas Harman. Second, Norwich’s compulsory weekly poor tax and raw wool spinning schemes created the practical blueprint later copied into the national 1601 Elizabethan Poor Law.</p>",
+            "text": "<p>First, local schemes in Ipswich (1569 licensing and youth training) and Norwich (its 1570 survey) proved that most poor people were elderly widows, injured workers, and low-paid female spinners rather than lazy vagabond tricksters mocked by Thomas Harman. Second, Norwich’s compulsory weekly poor tax and raw wool spinning schemes created the practical blueprint later copied into the national 1601 Elizabethan Poor Law.</p>",
             "verdict": "Level 3 (5/8) — Clear two-sided or twin-factor explanation; deepen exact period dates and overall verdict for Level 4."
           },
           "tier_8m": {
@@ -324,7 +324,7 @@ export const MOCK_BANK_AQA_ELIZABETHAN_ENGLAND = {
             "score": "8 / 8 marks",
             "level": "Level 4 Top (Sustained Analysis)",
             "badge": "AQA 2B Benchmark",
-            "text": "<p>Norwich’s 1570 Census of the Poor was crucial because it replaced fearful class stereotypes with hard social evidence. Influenced by sensational 1567 tracts like Thomas Harman’s <em>Caveat</em>, Tudor lawmakers assumed wandering beggars were idle rogues—leading to brutal whipping and ear-boring under the 1572 Vagabonds Act. By interviewing over two thousand local poor residents individually, Norwich magistrates proved most needy folk were respectable elderly widows and underpaid textile spinners desperate for honest wages.</p><p>Consequently, Norwich’s solutions transformed national welfare policy. Combining compulsory weekly local taxes on wealthy citizens with parish wool supplies and youth training, Norwich (alongside Ipswich and York) proved structured municipal relief worked—directly supplying the blueprint Parliament codified nationwide in the 1601 Poor Law.</p>",
+            "text": "<p>Local schemes in Norwich and Ipswich were crucial because they replaced fearful class stereotypes with hard social evidence. Influenced by sensational 1567 tracts like Thomas Harman’s <em>Caveat</em>, Tudor lawmakers assumed wandering beggars were idle rogues—leading to brutal whipping and ear-boring under the 1572 Vagabonds Act. In Ipswich (1569), authorities pioneered formal licensing for the deserving poor alongside youth training and a hospital for the sick, while Norwich’s 1570 survey of over two thousand poor residents proved most needy folk were respectable elderly widows and underpaid textile spinners desperate for honest wages.</p><p>Consequently, these municipal solutions transformed national welfare policy. Combining compulsory weekly local taxes on wealthy citizens with parish wool supplies, workrooms, and clear classification between impotent and idle poor, Norwich and Ipswich (alongside York) proved structured municipal relief worked—directly supplying the blueprint Parliament codified nationwide in the 1601 Poor Law.</p>",
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding (~250–320w)."
           }
         },

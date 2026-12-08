@@ -54,6 +54,11 @@ const COMMON_STOPWORDS = new Set([
   'economic', 'social', 'political', 'religious', 'military', 'cultural', 'financial',
 ]);
 
+const OCR_STOPWORDS = new Set([
+  'name', 'state', 'identify', 'outline', 'evaluate', 'compare',
+  'using', 'what', 'passage', 'passages', 'river', 'great',
+]);
+
 const EXACT_DAY_RX = /\b(?:\d{1,2}(?:st|nd|rd|th)?(?:\s*[-–]\s*\d{1,2})?\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?)\b/i;
 
 function decodeHtml(str) {
@@ -85,11 +90,26 @@ function stripStimulusSuffix(stem) {
 function loadSpecText(specFile) {
   const spec = JSON.parse(fs.readFileSync(path.join(SPECS_DIR, specFile), 'utf8'));
   const parts = [];
+  if (/OCR/i.test(spec.examBoard || '')) {
+    if (spec.paper) parts.push(spec.paper);
+    if (spec.paperType) parts.push(spec.paperType);
+  }
+  for (const ct of spec.consistentThemes || []) {
+    parts.push(ct);
+  }
+  if (spec.prescribedSources) {
+    for (const s of spec.prescribedSources.literary || []) parts.push(s);
+    for (const s of spec.prescribedSources.archaeological || []) parts.push(s);
+  }
+  for (const he of spec.historicEnvironmentYears || []) {
+    parts.push(he.title || '');
+  }
   for (const sec of spec.sections || []) {
     parts.push(sec.title || '');
     for (const t of sec.topics || []) {
       parts.push(t.title || '');
       for (const p of t.points || []) parts.push(p);
+      for (const ps of t.prescribedSetSources || []) parts.push(ps);
     }
   }
   return parts.join(' \n ').toLowerCase();
@@ -108,6 +128,7 @@ function loadMockBanks() {
       exports.push(n);
       return `const ${n}`;
     });
+    code = code.replace(/export\s+function\s+(\w+)/g, 'function $1');
     code = code.replace(/export\s+default\s+/g, 'const __DEFAULT__ = ');
     code = code.replace(/^\s*import\s+.*?;?\s*$/gm, '');
     const ret = exports.length ? `{ ${exports.join(', ')} }` : '__DEFAULT__';
@@ -126,11 +147,16 @@ function loadMockBanks() {
 function extractHtmlMockQuestions(filePath) {
   const html = fs.readFileSync(filePath, 'utf8');
   const clean = decodeHtml(html.replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<script[\s\S]*?<\/script>/gi, ''));
-  const matches = clean.match(/(?:(?:\([a-b]\)\s*)?Describe\s+(?:one|two)\s+features?\s+of[^.?]{5,180}[.?]|Explain\s+why[^.?]{5,180}[.?]|['‘“][^'’”]{10,200}['’”]\s*How\s+far\s+do\s+you\s+agree\??[^.?]{0,60}[.?]?|How\s+convincing\s+is\s+Interpretation[^.?]{5,180}[.?]|Write\s+an?\s+(?:narrative\s+)?account[^.?]{5,180}[.?]|Explain\s+(?:one|two)\s+(?:consequence|way)[^.?]{5,180}[.?])/gi) || [];
-  return matches.filter((m) => !/^Explain why\.?$/i.test(m.trim()));
+  const matches = clean.match(/(?:(?:\([a-b]\)\s*)?Describe\s+(?:one|two)\s+(?:features?\s+of|(?:problems|features|ways|reasons|differences)\s+(?:faced|of|in|between|why|which|caused))[^.?]{5,200}[.?]|Explain\s+why[^.?]{5,180}[.?]|['‘“][^'’”]{10,200}['’”]\s*How\s+far\s+do\s+you\s+agree\??[^.?]{0,60}[.?]?|How\s+convincing\s+is\s+Interpretation[^.?]{5,180}[.?]|Write\s+an?\s+(?:narrative\s+)?account\s+(?:of|analysing|analyzing|explaining)\b[^.?]{5,220}[.?]|Explain\s+(?:one|two)\s+(?:consequence|way)[^.?]{5,180}[.?]|How\s+does\s+Interpretation\s+B\s+differ\s+from\s+Interpretation\s+A[^.?]{5,220}[.?]|Why\s+might\s+the\s+authors?\s+of\s+Interpretations\s+A\s+and\s+B\s+have\s+a\s+different\s+interpretation[^.?]{5,220}[.?]|Which\s+interpretation\s+gives\s+the\s+more\s+convincing\s+opinion[^.?]{5,220}[.?]|Explain\s+what\s+the\s+two\s+interpretations\s+show[^.?]{5,220}[.?]|In\s+what\s+ways\s+(?:were|was|did)\b[^.?]{5,220}[.?]|Which\s+of\s+the\s+following\s+(?:was|had)\b[^?]{5,320}\?|Source\s+[A-E]\s+(?:supports|opposes|criticises|suggests|shows|reveals)\b[^.?]{5,220}[.?]|How\s+useful\s+(?:is|are)\s+Sources?\s+[A-E](?:\s+and\s+[A-E])?\s+to\s+a\s+historian\s+studying\b[^.?]{5,220}[.?])/gi) || [];
+  return matches.filter((m) => {
+    const t = m.trim();
+    if (/^Explain why\.?$/i.test(t)) return false;
+    if (/^explain\s+why\s+they\s+differ\s+using\s+provenance\b/i.test(t)) return false;
+    return true;
+  });
 }
 
-function checkStem(stemRaw, specText, isSourceInference) {
+function checkStem(stemRaw, specText, isSourceInference, options = {}) {
   const stem = stripStimulusSuffix(stemRaw);
   const issues = [];
   // Skip checking source author/location on Paper 1/3 Q1 Source Inference stems
@@ -143,6 +169,7 @@ function checkStem(stemRaw, specText, isSourceInference) {
   for (const w of caps) {
     const wl = w.toLowerCase();
     if (COMMON_STOPWORDS.has(wl)) continue;
+    if (options.isOcr && OCR_STOPWORDS.has(wl)) continue;
     if (!specText.includes(wl)) missing.push(w);
   }
   if (missing.length > 0) {
@@ -150,13 +177,16 @@ function checkStem(stemRaw, specText, isSourceInference) {
   }
   if (!isSourceInference && EXACT_DAY_RX.test(stem)) {
     const m = stem.match(EXACT_DAY_RX);
-    issues.push(`exact calendar-day date [${m[0]}]`);
+    if (!specText.includes(m[0].toLowerCase())) {
+      issues.push(`exact calendar-day date [${m[0]}]`);
+    }
   }
   return issues;
 }
 
 function auditUnit(unitId, reg, mockBanks) {
   const specText = loadSpecText(reg.specFile);
+  const isOcr = /OCR/i.test(reg.examBoard || '');
   const findings = [];
 
   // 1. data/<unit_id>.json exam_practice
@@ -168,7 +198,7 @@ function auditUnit(unitId, reg, mockBanks) {
       for (const q of qs) {
         const stem = q.question || q.prompt || q.questionText || '';
         const isInfer = /\binfer\b/i.test(stem) || String(q.type || '').includes('infer');
-        const issues = checkStem(stem, specText, isInfer);
+        const issues = checkStem(stem, specText, isInfer, { isOcr });
         if (issues.length) {
           findings.push({ source: `data/${unitId}.json [${l.id}]`, issues, stem: stripStimulusSuffix(stem) });
         }
@@ -184,7 +214,7 @@ function auditUnit(unitId, reg, mockBanks) {
       for (const q of qs) {
         const stem = q.questionText || q.question || '';
         const isInfer = /\binfer\b/i.test(stem) || String(q.type || '').includes('infer');
-        const issues = checkStem(stem, specText, isInfer);
+        const issues = checkStem(stem, specText, isInfer, { isOcr });
         if (issues.length) {
           findings.push({ source: `mock_exam_bank [${lid}]`, issues, stem: stripStimulusSuffix(stem) });
         }
@@ -210,7 +240,7 @@ function auditUnit(unitId, reg, mockBanks) {
   }
   for (const hp of htmlPaths) {
     for (const stem of extractHtmlMockQuestions(hp)) {
-      const issues = checkStem(stem, specText, false);
+      const issues = checkStem(stem, specText, false, { isOcr });
       if (issues.length) {
         findings.push({
           source: path.relative(ROOT, hp).replace(/\\/g, '/'),
@@ -229,7 +259,7 @@ function auditUnit(unitId, reg, mockBanks) {
     let m;
     while ((m = rx.exec(txt)) !== null) {
       const stem = m[2];
-      const issues = checkStem(stem, specText, /\binfer\b/i.test(stem));
+      const issues = checkStem(stem, specText, /\binfer\b/i.test(stem), { isOcr });
       if (issues.length) {
         findings.push({
           source: `scripts/${unitId}_workbook_master_data.cjs`,

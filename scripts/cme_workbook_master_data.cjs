@@ -384,7 +384,7 @@ const CME_BOOKLETS = {
           'United Arab Republic',
         ],
         q1: {
-          question: 'Explain one consequence of the Israeli attack on Gaza in February 1955. [4 marks]',
+          question: 'Explain one consequence of the Israeli attack on Gaza in 1955. [4 marks]',
           modelAnswer:
             'One consequence of the Israeli attack on Gaza on 28 February 1955 (Operation Black Arrow) was Egypt’s pivot to Soviet weaponry via the Czech arms deal. Because Israeli paratroopers killed 38 Egyptian soldiers and humiliated President Gamal Abdel Nasser while Western powers tied weapons sales to Cold War alliances, Nasser signed the September 1955 Czech arms deal for 200 Soviet MiG-15 jets and 300 tanks. This ended the Western arms monopoly in the Middle East and escalated border tension as Nasser tightened the blockade of the Straits of Tiran.',
           wagoll:
@@ -408,7 +408,7 @@ const CME_BOOKLETS = {
       timeMinutes: 25,
       q1: {
         stemA: 'Explain one consequence of Israel passing the Law of Return (1950). [4 marks]',
-        stemB: 'Explain one consequence of Britain’s decision to hand Palestine over to the United Nations (1947). [4 marks]',
+        stemB: 'Explain one consequence of Britain’s decision to hand Palestine over to the UN (1947). [4 marks]',
         consequence1Model:
           'One consequence of the Law of Return (July 1950) was a rapid demographic surge that more than doubled Israel’s Jewish population within four years. By granting every Jewish person worldwide the legal right to settle in Israel with immediate citizenship and organising airlifts such as Operation Magic Carpet from Yemen and Iraq, Israel’s population grew from 650,000 to over 1.4 million by 1952. This secured Israel’s Jewish majority and expanded manpower for frontier settlements and the reserve IDF.',
         consequence2Model:
@@ -699,7 +699,7 @@ const CME_BOOKLETS = {
           'MiG-21',
         ],
         q1: {
-          question: 'Explain one consequence of Israel’s raid on Samu in November 1966. [4 marks]',
+          question: 'Explain one consequence of Israel’s raid on Samu (1966). [4 marks]',
           modelAnswer:
             'One consequence of Israel’s massive reprisal raid on Samu in the Jordanian West Bank on 13 November 1966 was violent anti-government rioting that destabilised King Hussein’s monarchy. Because 4,000 IDF soldiers supported by tanks flattened over 100 houses and killed 15 Jordanian soldiers in retaliation for a Fatah landmine, West Bank Palestinians rioted accusing Hussein of failing to defend them. To survive politically, King Hussein abandoned secret moderation and was pressured into signing the 30 May 1967 Joint Defence Pact with President Nasser ahead of the Six-Day War.',
           wagoll:
@@ -774,7 +774,7 @@ const CME_BOOKLETS = {
         extended: {
           type: 'narrative_8',
           tariff: 'Question 2: Narrative Account [8 marks • 12 mins]',
-          stem: 'Write a narrative account analysing the key events leading up to and during the Six Day War in May–June 1967. [8 marks]',
+          stem: 'Write a narrative account analysing the key events leading up to and during the Six Day War (1967). [8 marks]',
           stimulus: [
             'The closure of the Straits of Tiran (22 May 1967)',
             'Israel’s pre-emptive air strike (5 June 1967)',
@@ -836,7 +836,7 @@ const CME_BOOKLETS = {
         ],
         q1: {
           question:
-            'Explain one consequence of the continued dispute over the Suez Canal after June 1967. [4 marks]',
+            'Explain one consequence of the continued dispute over the Suez Canal after the 1967 war. [4 marks]',
           modelAnswer:
             'One consequence of the continued dispute over the Suez Canal after June 1967 was the prolonged closure of the waterway and the outbreak of the War of Attrition (1969–70). Because the Suez Canal remained blocked by sunken wrecks while Israel constructed the 20-metre sand ramparts and bunkers of the Bar-Lev Line along the east bank, Egypt lost vital canal revenues and feared Sinai’s occupation becoming permanent. From March 1969, Nasser launched heavy artillery bombardments and commando raids across the canal to wear down Israeli resolve.',
           wagoll:
@@ -845,7 +845,7 @@ const CME_BOOKLETS = {
         extended: {
           type: 'importance_8',
           tariff: 'Question 3: Explain the Importance [8 marks • 12 mins]',
-          stem: 'Explain the importance of UN Resolution 242 (November 1967) for Arab-Israeli relations after the Six Day War. [8 marks]',
+          stem: 'Explain the importance of UN Resolution 242 (1967) for Arab-Israeli relations after the Six Day War. [8 marks]',
           modelAnswer:
             'First, UN Security Council Resolution 242 (22 November 1967) was important because it established the enduring "Land for Peace" diplomatic framework for future Middle East negotiations. Passed unanimously after Arab leaders issued the Khartoum Summit’s uncompromising "Three Noes" (1 September 1967), British-drafted Resolution 242 linked Israeli military withdrawal from conquered territory to Arab recognition of every regional state’s right to live in peace within secure and recognised borders, creating the benchmark later used in Egyptian, Jordanian, and Palestinian peace talks.\n\nSecond, deliberate ambiguity in Resolution 242’s wording entrenched diplomatic deadlock with Arab states and alienated the PLO. Calling in English for withdrawal from "territories occupied" rather than "the territories" allowed Israel to argue for defensible border adjustments while building the Bar-Lev Line and Allon Plan settlements, whereas Arab governments demanded total pre-war withdrawal; meanwhile, referring to Palestinians merely as a "refugee problem" ignored Palestinian statehood, prompting the PLO to reject Resolution 242 and escalate armed struggle.',
           wagoll:
@@ -992,15 +992,15 @@ const CME_BOOKLETS = {
       timeMinutes: 25,
       q1: {
         stemA: 'Explain one consequence of the PFLP airplane hijacks of 1970. [4 marks]',
-        stemB: 'Explain one consequence of the OAPEC oil embargo during the Yom Kippur War (1973). [4 marks]',
+        stemB: 'Explain one consequence of the oil crisis following the Yom Kippur War (1973). [4 marks]',
         consequence1Model:
           'One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.',
         consequence2Model:
-          'One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
+          'One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
         wagoll1:
           'One consequence of the PFLP airplane hijacks of 6 September 1970 was King Hussein’s military crackdown and expulsion of the PLO from Jordan in Black September. By landing three hijacked Western passenger jets at Dawson’s Field in Jordan and blowing them up on world television in defiance of royal authority, George Habash’s PFLP convinced Hussein his throne was in danger. On 16 September 1970, Jordanian tanks shelled guerrilla camps in Amman, driving the PLO out to southern Lebanon by 1971.',
         wagoll2:
-          'One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
+          'One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 "shuttle diplomacy", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.',
       },
       extended: {
         type: 'importance_8',
@@ -1494,7 +1494,7 @@ const CME_BOOKLETS = {
         "extended": {
           "type": "narrative_8",
           "tariff": "Question 2: Narrative Account [8 marks • 12 mins]",
-          "stem": "Write a narrative account analysing attempts at a solution between Israel and the Palestinians in the years 1993–95. [8 marks]",
+          "stem": "Write a narrative account analysing attempts at a solution between Israel and the PLO in the years 1993–95. [8 marks]",
           "stimulus": [
             "The Oslo Accords (1993)",
             "Oslo II (1995)"

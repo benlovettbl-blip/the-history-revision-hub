@@ -115,7 +115,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: 'Cupid on a Dolphin Roman Mosaic at Fishbourne Palace',
     },
     lesson_6: {
-      cardImage: '/units/ks2_romans/assets/mildenhall_great_silver_dish.jpg',
+      cardImage: '/units/ks2_romans/assets/york_roman_multangular_tower.jpg',
+      cardPosition: 'center 42%',
       heroCameo: '/units/ks2_romans/assets/constantine_statue_york_minster.jpg',
       cameoAlt: 'Emperor Constantine the Great at York (Eboracum)',
     },
@@ -126,7 +127,8 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: '/units/ks2_anglo_saxons_vikings/assets/nydam_oak_boat_migration.jpg',
     },
     lesson_2: {
-      cardImage: '/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg',
+      cardImage: '/images/upgraded/ks2-ancient/asv_l2_blk0_sutton_hoo_mounds.jpg',
+      cardPosition: 'center 52%',
       heroCameo: '/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg',
       cameoAlt: 'The Iconic Sutton Hoo Helmet (British Museum)',
     },
@@ -134,12 +136,14 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: '/units/ks2_anglo_saxons_vikings/assets/gokstad_viking_longship.jpg',
     },
     lesson_4: {
-      cardImage: '/images/upgraded/ks2-ancient/asv_l4_blk1_alfred_statue_winchester.jpg',
+      cardImage: '/units/ks2_anglo_saxons_vikings/assets/viking_palisade_shield_wall.jpg',
+      cardPosition: 'center 30%',
       heroCameo: '/units/ks2_anglo_saxons_vikings/assets/alfred_jewel_ashmolean.jpg',
       cameoAlt: 'The Gold and Rock-Crystal Alfred Jewel (Ashmolean Museum)',
     },
     lesson_5: {
-      cardImage: '/units/ks2_anglo_saxons_vikings/assets/coppergate_helmet_york.jpg',
+      cardImage: '/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg',
+      cardPosition: 'center 45%',
       heroCameo: '/units/ks2_anglo_saxons_vikings/assets/coppergate_helmet_york.jpg',
       cameoAlt: 'Coppergate Helmet from Viking-Age York',
     },
@@ -152,7 +156,8 @@ export const ICONIC_LESSON_VISUALS = {
 
   ks2_ww2: {
     lesson_1: {
-      cardImage: '/units/ks2_ww2/assets/gas_masks_children_1939.jpg',
+      cardImage: '/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg',
+      cardPosition: 'center 35%',
     },
     lesson_3: {
       cardImage: '/units/ks2_ww2/assets/kracowski_family_bialystok_1935.jpg',
@@ -171,7 +176,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "St Paul's Cathedral standing amidst Blitz smoke (December 1940)",
     },
     lesson_8: {
-      cardImage: '/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg',
+      cardImage: '/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg',
+      cardPosition: 'center 35%',
     },
     lesson_9: {
       cardImage: '/units/ks2_ww2/assets/enigma_machine_bletchley.jpg',
@@ -220,7 +226,8 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: '/units/ks2_ancient_egypt/assets/great_sphinx_giza_khafre.jpg',
     },
     lesson_3: {
-      cardImage: '/units/ks2_ancient_egypt/assets/seated_scribe_statue_louvre.jpg',
+      cardImage: '/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg',
+      cardPosition: 'center 40%',
       heroCameo: '/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg',
       cameoAlt: 'The Rosetta Stone Inscribed in Three Scripts (196 BC)',
     },
@@ -235,7 +242,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: 'Painted Limestone Royal Bust of Queen Nefertiti',
     },
     lesson_6: {
-      cardImage: '/units/ks2_ancient_egypt/assets/tutankhamun_golden_death_mask.jpg',
+      cardImage: '/units/ks2_ancient_egypt/assets/tutankhamun_painted_chariot_chest.jpg',
+      cardPosition: 'center 45%',
       heroCameo: '/units/ks2_ancient_egypt/assets/tutankhamun_golden_death_mask.jpg',
       cameoAlt: 'Golden Funerary Mask of Boy-Pharaoh Tutankhamun (KV62)',
     },
@@ -246,12 +254,14 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: '/units/ks2_ancient_greece/assets/cape_sounion_poseidon_aegean.jpg',
     },
     lesson_2: {
-      cardImage: '/units/ks2_ancient_greece/assets/erechtheion_caryatid_porch.jpg',
+      cardImage: '/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg',
+      cardPosition: 'center 50%',
       heroCameo: '/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg',
       cameoAlt: 'Helmeted Marble Portrait Bust of Athenian Leader Pericles',
     },
     lesson_3: {
-      cardImage: '/units/ks2_ancient_greece/assets/parthenon_doric_marble_columns.jpg',
+      cardImage: '/units/ks2_ancient_greece/assets/olympia_ancient_running_track.jpg',
+      cardPosition: 'center 48%',
     },
     lesson_4: {
       cardImage: '/units/ks2_ancient_greece/assets/olympias_wooden_greek_trireme.jpg',
@@ -277,10 +287,12 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: 'Abbasid Gold Dinar Coin Minted in Baghdad',
     },
     lesson_2: {
-      cardImage: '/units/ks2_early_islamic_baghdad/assets/yahya_al_wasiti_baghdad_library.jpg',
+      cardImage: '/images/upgraded/ks2-world/baghdad_l2_banner_mustansiriya_madrasah.jpg',
+      cardPosition: 'center 35%',
     },
     lesson_3: {
-      cardImage: '/units/ks2_early_islamic_baghdad/assets/islamic_brass_planispheric_astrolabe.jpg',
+      cardImage: '/units/ks2_early_islamic_baghdad/assets/al_zahrawi_surgical_tools_page.jpg',
+      cardPosition: 'center 48%',
       heroCameo: '/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg',
       cameoAlt: 'Arabic Manuscript Page from Al-Khwarizmi’s Kitab al-Jabr (Algebra)',
     },
@@ -470,7 +482,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Roman marble portrait bust of Emperor Claudius (reigned AD 41–54, Antikensammlung Berlin Sk 1965.10), whose AD 43 invasion brought walled towns, stone aqueducts, and public bathhouses to Roman Britain",
     },
     lesson_2: {
-      cardImage: "/images/ks3_was/was_l2_card_tournai_plague_burial_1349.jpg",
+      cardImage: "/images/upgraded/ks3-early/was_l2_banner_medieval_plague_victims.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/ks3_was/was_l2_cameo_king_edward_iii_npg.jpg",
       cameoAlt: "Portrait of King Edward III of England (reigned 1327–1377, National Portrait Gallery NPG 4980), who issued the 1349 Royal Sanitary Writ ordering the Mayor of London to clear human waste and filth from the streets during the Black Death",
     },
@@ -490,7 +503,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "German bacteriologist Dr Robert Koch (1843–1910), who isolated the comma-shaped cholera bacterium (Vibrio cholerae) under the microscope in 1884, proving Dr John Snow and Louis Pasteur right",
     },
     lesson_6: {
-      cardImage: "/images/ks3_was/was_l6_card_crossness_main_drainage_1865.jpg",
+      cardImage: "/images/upgraded/ks3-early/was_l6_banner_thames_embankment_1869.jpg",
+      cardPosition: "center 48%",
       heroCameo: "/images/ks3_was/was_l6_cameo_benjamin_disraeli_millais_npg.jpg",
       cameoAlt: "Prime Minister Benjamin Disraeli, 1st Earl of Beaconsfield (painted by Sir John Everett Millais, 1881, National Portrait Gallery NPG 3241), whose government passed the landmark compulsory Public Health Act of 1875",
     },
@@ -518,7 +532,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Crowned portrait engraving of King John of England (r. 1199–1216), whose military defeat in France, crushing feudal taxes, and clash with the barons led to the sealing of Magna Carta at Runnymede in June 1215",
     },
     lesson_5: {
-      cardImage: "/images/ks3_med7/med7_l5_card_luttrell_psalter_manor_mill.jpg",
+      cardImage: "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg",
+      cardPosition: "center 38%",
       heroCameo: "/images/ks3_med7/med7_l5_cameo_king_richard_ii_westminster_portrait.jpg",
       cameoAlt: "Contemporary Westminster Abbey panel portrait of young King Richard II (r. 1377–1399) enthroned in ermine robes holding the royal orb and sceptre (c. 1390s)",
     },
@@ -531,7 +546,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "King Henry VIII (1491–1547), painted on oak panel by Hans Holbein the Younger (c. 1537, Museo Nacional Thyssen-Bornemisza, Madrid), who severed England from papal authority through the 1534 Act of Supremacy",
     },
     lesson_2: {
-      cardImage: "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
+      cardImage: "/images/eee/kt1/banner_l2_coronation_procession_1559.jpg",
+      cardPosition: "center 68%",
       heroCameo: "/images/ks3_mrp/mrp_l2_cameo_elizabeth_darnley_npg2082.jpg",
       cameoAlt: "Queen Elizabeth I (1533–1603), The Darnley Portrait (c. 1575, National Portrait Gallery NPG 2082), architect of the 1559 Protestant 'Middle Way' Religious Settlement",
     },
@@ -569,12 +585,14 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Admiral of the Fleet Sir John \"Jackie\" Fisher (1841–1920), First Sea Lord of the Royal Navy who championed HMS Dreadnought in 1906",
     },
     lesson_4: {
-      cardImage: "/images/great_war/gw1_l4_b3_bosnian_crisis_1908_petit_journal.jpg",
+      cardImage: "/images/upgraded/ks3-empire-gw/gw1_l4_banner_congress_of_berlin_1878_werner.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/units/great_war/assets/alfred_von_schlieffen.jpg",
       cameoAlt: "Field Marshal Count Alfred von Schlieffen (1833–1913), Chief of the Imperial German General Staff (1891–1906) who devised the 1905 plan to knock out France via Belgium",
     },
     lesson_5: {
-      cardImage: "/units/great_war/assets/sarajevo_assassination_beltrame_1914.jpg",
+      cardImage: "/images/upgraded/ks3-empire-gw/gw1_l5_banner_sarajevo_arrest_28_june_1914.jpg",
+      cardPosition: "center 30%",
       heroCameo: "/images/great_war/gw1_l5_cameo_archduke_franz_ferdinand.jpg",
       cameoAlt: "Archduke Franz Ferdinand of Austria-Este (1863–1914), Heir Presumptive to the Austro-Hungarian throne whose assassination in Sarajevo ignited the July Crisis",
     },
@@ -587,12 +605,14 @@ export const ICONIC_LESSON_VISUALS = {
 
   great_war_part2: {
     lesson_1_enlistment: {
-      cardImage: "/images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg",
+      cardImage: "/images/upgraded/ks3-empire-gw/gw2_l1_banner_lincolnshire_recruits_1914_q53285.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/great_war_part2/gw2_l1_cameo_lord_kitchener_portrait.jpg",
       cameoAlt: "Field Marshal Horatio Herbert Kitchener, 1st Earl Kitchener (1850–1916), Secretary of State for War who foresaw a multi-year conflict and launched the August 1914 appeal for New Army volunteers",
     },
     lesson_2_trenches_haig: {
-      cardImage: "/images/great_war_part2/gw2_l2_cameo_douglas_haig_portrait.jpg",
+      cardImage: "/images/upgraded/ks3-empire-gw/gw2_l2_banner_somme_advance_ginchy_1916_q1302.jpg",
+      cardPosition: "center 52%",
       heroCameo: "/images/great_war_part2/gw2_l2_cameo_douglas_haig_portrait.jpg",
       cameoAlt: "Field Marshal Sir Douglas Haig (1861–1928), Commander-in-Chief of the British Expeditionary Force on the Western Front from December 1915 to 1918 (Library of Congress Bain Collection)",
     },
@@ -625,12 +645,14 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Profile portrait engraving of British abolitionist campaigner Granville Sharp (1735–1813), who fought chattel slavery in the English courts and exposed the 1781 Zong slave-ship massacre alongside Olaudah Equiano",
     },
     lesson_3: {
-      cardImage: "/images/ks3_fbe/fbe_l3_card_maroon_pacification_brunias.jpg",
+      cardImage: "/images/upgraded/ks3-early/fbe_l3_banner_roaring_river_jamaica_1778.jpg",
+      cardPosition: "center 55%",
       heroCameo: "/images/ks3_fbe/fbe_l3_cameo_oliver_cromwell_cooper.jpg",
       cameoAlt: "Lord Protector Oliver Cromwell (1599–1658) in steel armour (after Samuel Cooper, 1656, National Portrait Gallery), whose 1655 Western Design expedition seized Jamaica from Spain and sparked Maroon mountain resistance",
     },
     lesson_4: {
-      cardImage: "/images/ks3_fbe/fbe_l4_card_samuel_adams_copley_1772.jpg",
+      cardImage: "/images/upgraded/ks3-early/fbe_l4_banner_revere_boston_landing_1768.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/king_george_iii.jpg",
       cameoAlt: "Coronation portrait of King George III (r. 1760–1820) in gold-embroidered robes and ermine mantle (Allan Ramsay, 1762), whose ministers sought to tax the Thirteen Colonies after the Seven Years’ War",
     },
@@ -645,7 +667,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Bust-length portrait engraving of General Toussaint Louverture (c. 1743–1803) in plumed revolutionary bicorne, supreme commander of Saint-Domingue whose victories defeated Spanish, British, and French armies",
     },
     lesson_7: {
-      cardImage: "/images/ks3_fbe/fbe_l7_card_friends_negro_emancipation_1834.jpg",
+      cardImage: "/images/ks3_fbe/fbe_l7_banner_antislavery_convention_haydon.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/ks3_fbe/fbe_l7_s2_thomas_fowell_buxton_portrait.jpg",
       cameoAlt: "Engraved oval portrait of Thomas Fowell Buxton MP (1786–1845), who steered the 1833 Slavery Abolition Act through the House of Commons following Sam Sharpe's Jamaican Baptist War and 1.3 million British petition signatures",
     },
@@ -653,7 +676,8 @@ export const ICONIC_LESSON_VISUALS = {
 
   industrialisation_and_empire: {
     lesson_1: {
-      cardImage: "/images/ks3_ind/ind_l1_card_wright_iron_forge_1772.jpg",
+      cardImage: "/images/upgraded/ks3-empire-gw/ind_l1_banner_iron_bridge_coalbrookdale.jpg",
+      cardPosition: "center 55%",
       heroCameo: "/images/ks3_ind/ind_l1_cameo_matthew_boulton_beechey.jpg",
       cameoAlt: "Matthew Boulton FRS (1728–1809), Birmingham industrialist and Soho Manufactory partner of James Watt who commercialised rotary steam power across Britain (engraved by William Sharp after Sir William Beechey, 1801, Wellcome Collection V0006455)",
     },
@@ -729,7 +753,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Cecil John Rhodes (1853–1902), De Beers diamond financier, founder of the Chartered British South Africa Company, and Prime Minister of the Cape Colony who championed 'Cape to Cairo' imperial expansion",
     },
     lesson_5: {
-      cardImage: "/images/ks3_sbe/sbe_l5_card_rhodes_colossus_1892.jpg",
+      cardImage: "/images/upgraded/ks3-empire-gw/sbe_l5_banner_suez_canal_opening_1869.jpg",
+      cardPosition: "center 55%",
       heroCameo: "/images/ks3_sbe/sbe_l5_cameo_lord_curzon_viceroy.jpg",
       cameoAlt: "George Nathaniel Curzon, 1st Marquess Curzon of Kedleston (1859–1925), Viceroy of India from 1899 to 1905 in ceremonial Star of India robes, chief defender of Britain’s imperial 'civilising' mission (Library of Congress)",
     },
@@ -752,7 +777,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Polish-Jewish paediatrician, children’s author, and Warsaw Ghetto orphanage director Dr Janusz Korczak (Henryk Goldszmit, 1878–1942), who refused offers of personal escape in August 1942 so he would not abandon his 192 Jewish orphans on the deportation train to Treblinka",
     },
     lesson_4: {
-      cardImage: "/images/the_shoah/shoah_l4_b2_babi_yar_clothes_haehle_1941.jpg",
+      cardImage: "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/the_shoah/shoah_l4_cameo_benjamin_ferencz_nuremberg.jpg",
       cameoAlt: "Twenty-seven-year-old US Chief Prosecutor Benjamin B. Ferencz (1920–2023) at the Nuremberg Einsatzgruppen Trial (1947–1948), where captured SS daily tally reports convicted mobile killing squad commanders of murdering over one million civilians",
     },
@@ -767,7 +793,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Swedish diplomat Raoul Wallenberg (1912–c. 1947) at his desk in 1944, who issued thousands of protective Swedish Schutz-Pass documents and established safe houses in Budapest to rescue tens of thousands of Hungarian Jews",
     },
     lesson_7: {
-      cardImage: "/images/the_shoah/shoah_l7_b2_bergen_belsen_dp_camp_1946.jpg",
+      cardImage: "/images/upgraded/ks3-modern/shoah_l7_banner_nuremberg_courtroom_600.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/the_shoah/shoah_l7_cameo_robert_jackson_nuremberg.jpg",
       cameoAlt: "United States Supreme Court Justice and Chief Prosecutor Robert H. Jackson (1892–1954) addressing the International Military Tribunal from the podium in Courtroom 600 at Nuremberg (November 1945)",
     },
@@ -1263,7 +1290,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Winston Churchill, Gertrude Bell, and T. E. Lawrence mounted on camels before the Great Sphinx during the March 1921 Cairo Conference",
     },
     lesson_1: {
-      cardImage: "/images/cme_new/kt1/cme_l1_iconic_ernest_bevin.jpg",
+      cardImage: "/images/upgraded/gcse-cw-cme/cme_l1_british_soldiers_jerusalem_bus_1947.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/cme_new/kt1/cme_l1_iconic_ernest_bevin.jpg",
       cameoAlt: "British Foreign Secretary Ernest Bevin (1945–51), who enforced Mandate refugee quotas before handing the Palestine question to the United Nations",
     },
@@ -1278,7 +1306,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Egyptian President Gamal Abdel Nasser cheered by vast crowds in Cairo after nationalising the Suez Canal Company (1 August 1956)",
     },
     lesson_4: {
-      cardImage: "/images/cme_new/kt2/cme_l4_cameo_eshkol_rabin_1964_67.jpg",
+      cardImage: "/images/upgraded/gcse-cw-cme/cme_l4_national_water_carrier_pipeline_1964.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/cme_new/kt2/cme_l4_cameo_eshkol_rabin_1964_67.jpg",
       cameoAlt: "Israeli Prime Minister and Defence Minister Levi Eshkol conferring with IDF Chief of Staff Yitzhak Rabin (October 1966)",
     },
@@ -1288,7 +1317,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Israeli Defence Minister Moshe Dayan buckling his combat helmet beside Central Command chief Major General Uzi Narkis during the Six-Day War (8 June 1967)",
     },
     lesson_6: {
-      cardImage: "/images/cme_paratroopers_western_wall_1967.jpg",
+      cardImage: "/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/upgraded/gcse-cw-cme/cme_l6_rabin_mount_scopus_june_1967.jpg",
       cameoAlt: "IDF Chief of Staff Yitzhak Rabin delivering his landmark address at the Hebrew University amphitheatre on Mount Scopus, Jerusalem (June 1967)",
     },
@@ -1298,7 +1328,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "King Hussein bin Talal of Jordan in military uniform addressing international journalists at a palace press conference in Amman",
     },
     lesson_8: {
-      cardImage: "/images/cme_new/kt2/cme_l8_cameo_anwar_sadat_october_1973.jpg",
+      cardImage: "/images/upgraded/gcse-cw-cme/cme_l8_yom_kippur_suez_pontoon_bridge_1973.jpg",
+      cardPosition: "center 50%",
       heroCameo: "/images/cme_new/kt2/cme_l8_cameo_anwar_sadat_october_1973.jpg",
       cameoAlt: "Egyptian President Anwar Sadat in field uniform holding his marshal’s baton during the October 1973 Yom Kippur War",
     },
@@ -1336,12 +1367,14 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Winston Churchill flashing his V-for-Victory sign beside President Harry S. Truman aboard the special train to Fulton, Missouri, March 1946",
     },
     lesson_3: {
-      cardImage: '/images/cold_war/berlin_airlift_c54_tempelhof.jpg',
+      cardImage: '/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg',
+      cardPosition: 'center 30%',
       heroCameo: '/images/cold_war/candy_bomber_gail_halvorsen_1948.jpg',
       cameoAlt: "USAF Lieutenant Gail Halvorsen ('The Candy Bomber') rigging miniature handkerchief parachutes for West Berlin children, 1948",
     },
     lesson_4: {
-      cardImage: '/images/gcse_cold_war/budapest_damaged_tank_1956.jpg',
+      cardImage: '/images/upgraded/gcse-cw-cme/cw_l4_budapest_kossuth_square_1956.jpg',
+      cardPosition: 'center 35%',
       heroCameo: '/images/gcse_cold_war/imre_nagy_portrait.jpg',
       cameoAlt: "Imre Nagy, Reformist Prime Minister of Hungary during the October–November 1956 Hungarian Uprising",
     },
@@ -1356,7 +1389,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "President John F. Kennedy meeting with ExComm advisers in the White House Cabinet Room during the Cuban Missile Crisis (October 1962)",
     },
     lesson_7: {
-      cardImage: '/images/gcse_cold_war/alexander_dubcek_portrait.png',
+      cardImage: '/images/gcse_cold_war/kt2/cw_l7_srcd_prague_spring_rip_may_1968.jpg',
+      cardPosition: 'center 40%',
       heroCameo: '/images/gcse_cold_war/alexander_dubcek_portrait.png',
       cameoAlt: "Alexander Dubček, First Secretary of the Communist Party of Czechoslovakia and architect of the 1968 Prague Spring",
     },
@@ -1531,14 +1565,16 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_3_2: {
       banner: "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
       bannerAlt: "Excavated Hellenistic ramparts and river plain of Ai Khanoum on the Oxus frontier in Bactria",
-      cardImage: "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
+      cardImage: "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/ocr_ancient/q09_alex_acropolis_portrait_head.jpg",
       cameoAlt: "Marble portrait bust detail of the youthful Alexander Rondanini displaying the heroic anastole mane (Glyptothek Munich)",
     },
     lesson_3_3: {
       banner: "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
       bannerAlt: "Eroded loess mounds and ramparts of ancient Maracanda (Afrasiab, Samarkand) in Sogdiana",
-      cardImage: "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
+      cardImage: "/images/ocr_ancient/alex_macedonian_phalanx.jpg",
+      cardPosition: "center 30%",
       heroCameo: "/images/ocr_ancient/q09_alex_bactria_helmeted_coin.jpg",
       cameoAlt: "Silver tetradrachm of Greco-Bactrian King Eucratides I wearing a crested Macedonian cavalry helmet",
     },
@@ -1613,7 +1649,8 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_3_1: {
       banner: "/images/ocr_ancient/q09_rome_lapis_niger_cippus.jpg",
       bannerAlt: "Archaic tufa cippus of the Lapis Niger in the Comitium inscribed in sixth-century BC boustrophedon Latin mentioning a rex",
-      cardImage: "/images/ocr_ancient/q09_rome_lapis_niger_cippus.jpg",
+      cardImage: "/images/ocr_ancient/rome_rostra_forum.jpg",
+      cardPosition: "center 40%",
       heroCameo: "/images/ocr_ancient/q09_rome_brutus_lictors_fasces_denarius.jpg",
       cameoAlt: "Silver denarius of Marcus Junius Brutus (54 BC) showing Rome’s first consul L. Junius Brutus walking between two lictors carrying fasces",
     },
@@ -1674,7 +1711,8 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_1_3: {
       banner: "/images/ocr_ancient/q09_cleo_ptolemaic_queen_isis_statue.jpg",
       bannerAlt: "Carved black basalt Egyptian statue of a Ptolemaic queen wearing the tripartite wig and knotted Isis-mantle (Metropolitan Museum of Art)",
-      cardImage: "/images/ocr_ancient/q09_cleo_ptolemaic_queen_isis_statue.jpg",
+      cardImage: "/images/ocr_ancient/cleo_pharos_coin.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/ocr_ancient/q09_cleo_herculaneum_portrait_mann.jpg",
       cameoAlt: "Preserved first-century AD Roman fresco medallion from Herculaneum depicting a red-haired royal woman wearing the white Hellenistic diadem and pearl hairpin (Naples MANN)",
     },
@@ -1817,7 +1855,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Industrialist Henry Ford, whose moving assembly line turned the Model T into America's mass-produced consumer symbol",
     },
     lesson_2: {
-      cardImage: "/images/aqa_america_opportunity/l02_banner_jazz_band_1920s.jpg",
+      cardImage: "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/aqa_america_opportunity/ki_bessie_smith.jpg",
       cameoAlt: "Blues singer Bessie Smith, celebrated as the Empress of the Blues during the 1920s Jazz Age",
     },
@@ -1832,22 +1871,26 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Italian-born anarchists Nicola Sacco and Bartolomeo Vanzetti, executed in 1927 after a deeply disputed Red Scare trial",
     },
     lesson_5: {
-      cardImage: "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+      cardImage: "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
+      cardPosition: "center 42%",
       heroCameo: "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
       cameoAlt: "US President Herbert Hoover (1929–33), whose belief in rugged individualism struggled against the Great Depression",
     },
     lesson_6: {
-      cardImage: "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+      cardImage: "/images/aqa_america_opportunity/l06_b2_ccc_workers.jpg",
+      cardPosition: "center 30%",
       heroCameo: "/images/aqa_america_opportunity/ki_franklin_roosevelt.jpg",
       cameoAlt: "US President Franklin D. Roosevelt, architect of the Hundred Days and New Deal Alphabet Agencies",
     },
     lesson_7: {
-      cardImage: "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+      cardImage: "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+      cardPosition: "center 55%",
       heroCameo: "/images/aqa_america_opportunity/ki_huey_long.jpg",
       cameoAlt: "Louisiana Senator Huey Long, populist Share Our Wealth critic who argued the New Deal did not go far enough",
     },
     lesson_8: {
-      cardImage: "/images/aqa_america_opportunity/l08_banner_rosie_riveter_1942.jpg",
+      cardImage: "/images/aqa_america_opportunity/l08_b3_willow_run_bombers.jpg",
+      cardPosition: "center 25%",
       heroCameo: "/images/aqa_america_opportunity/ki_a_philip_randolph.jpg",
       cameoAlt: "Union leader A. Philip Randolph, whose 1941 threatened march on Washington secured Executive Order 8802",
     },
@@ -1877,7 +1920,8 @@ export const ICONIC_LESSON_VISUALS = {
   // =========================================================================
   aqa_conflict_ww1: {
     lesson_1: {
-      cardImage: "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
+      cardImage: "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
+      cardPosition: "center 30%",
       heroCameo: "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
       cameoAlt: "Kaiser Wilhelm II — Emperor of Germany (1888–1918)",
     },
@@ -1902,7 +1946,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Sepoy Khudadad Khan VC — Machine-Gunner, 129th Baluchis (Indian Expeditionary Force)",
     },
     lesson_6: {
-      cardImage: "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
+      cardImage: "/images/aqa_conflict_ww1/l06_b5_tank_western_front_1916.jpg",
+      cardPosition: "center 42%",
       heroCameo: "/images/aqa_conflict_ww1/ki_elsie_inglis.jpg",
       cameoAlt: "Dr Elsie Inglis — Scottish Surgeon & Founder of the Scottish Women’s Hospitals",
     },
@@ -1923,6 +1968,8 @@ export const ICONIC_LESSON_VISUALS = {
     },
     lesson_10: {
       cardImage: "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
+      cardFit: "contain",
+      cardPosition: "center 20%",
       heroCameo: "/images/aqa_conflict_ww1/ki_erich_ludendorff.jpg",
       cameoAlt: "General Erich Ludendorff — First Quartermaster-General of Germany (1916–1918)",
     },
@@ -1967,7 +2014,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Norwegian explorer and League of Nations High Commissioner for Refugees Fridtjof Nansen, creator of the stateless Nansen Passport",
     },
     lesson_6: {
-      cardImage: "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
+      cardImage: "/images/aqa_conflict_interwar/l05_b3_peace_palace_hague.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/aqa_conflict_interwar/ki_rachel_crowdy.jpg",
       cameoAlt: "Dame Rachel Crowdy, head of the League of Nations Opium Traffic and Social Questions Section (1919–31)",
     },
@@ -1982,7 +2030,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Emperor Haile Selassie I of Ethiopia, who warned the League Assembly in Geneva in June 1936: “It is us today. It will be you tomorrow.”",
     },
     lesson_9: {
-      cardImage: "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
+      cardImage: "/images/aqa_conflict_interwar/l09_b3_saar_plebiscite_1935.jpg",
+      cardPosition: "center 40%",
       heroCameo: "/images/aqa_conflict_interwar/q09_saar_plebiscite_stamp_1935.jpg",
       cameoAlt: "Official January 1935 Saar Plebiscite postage stamp overprinted VOLKSABSTIMMUNG 1935 for the League-supervised return vote",
     },
@@ -1997,7 +2046,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Czechoslovak President Edvard Beneš, excluded from the September 1938 Munich Conference as Britain and France ceded the Sudetenland",
     },
     lesson_12: {
-      cardImage: "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+      cardImage: "/images/aqa_conflict_interwar/l12_b3_invasion_of_poland_1939.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/aqa_conflict_interwar/q09_vyacheslav_molotov_1939.jpg",
       cameoAlt: "Soviet Foreign Commissar Vyacheslav Molotov, co-signatory of the 23 August 1939 Nazi–Soviet Pact in Moscow",
     },
@@ -2017,17 +2067,20 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Yugoslav communist leader Josip Broz Tito, who broke openly with Stalin in 1948 outside Red Army control",
     },
     lesson_3: {
-      cardImage: "/images/aqa_cold_war/l03_s3_marshall_plan_berlin_poster_1949.jpg",
+      cardImage: "/images/aqa_cold_war/l03_banner_truman_congress_1947.jpg",
+      cardPosition: "center 25%",
       heroCameo: "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
       cameoAlt: "German factory displaying the Hier hilft der Marshallplan sign showing American recovery aid in action, 1948",
     },
     lesson_4: {
-      cardImage: "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+      cardImage: "/images/aqa_cold_war/l04_b2_c54_skymaster_unloading_1948.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/aqa_cold_war/ki_joseph_stalin.jpg",
       cameoAlt: "Soviet leader Joseph Stalin, whose 1948–49 Berlin Blockade was defeated by Western airlift supply lines",
     },
     lesson_5: {
-      cardImage: "/images/aqa_cold_war/l05_banner_mao_prc_1949.jpg",
+      cardImage: "/images/aqa_cold_war/l05_b2_sino_soviet_mao_stalin.jpg",
+      cardPosition: "center 25%",
       heroCameo: "/images/aqa_cold_war/ki_mao_zedong.jpg",
       cameoAlt: "Chinese Communist leader Mao Zedong, whose 1949 victory and 1950 Sino-Soviet Treaty expanded Cold War rivalry across Asia",
     },
@@ -2037,7 +2090,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Vietnamese independence leader Ho Chi Minh, whose Viet Minh victory at Dien Bien Phu ended French Indochina",
     },
     lesson_7: {
-      cardImage: "/images/aqa_cold_war/l07_banner_apollo_11_launch_1969.jpg",
+      cardImage: "/images/aqa_cold_war/l07_b1_castle_bravo_1954.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/aqa_cold_war/ki_yuri_gagarin.jpg",
       cameoAlt: "Soviet cosmonaut Yuri Gagarin, the first human in space aboard Vostok 1 on 12 April 1961",
     },
@@ -2194,7 +2248,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Notched medieval English Exchequer wooden tally stick split down the grain to audit sheriff county farms (British Museum, CC BY-SA 3.0)",
     },
     lesson_4: {
-      cardImage: "/images/richard_and_john/l04_banner_cliffords_tower_york.jpg",
+      cardImage: "/images/richard_and_john/l04_b3_jews_house_lincoln.jpg",
+      cardPosition: "center 42%",
       heroCameo: "/images/richard_and_john/l04_src_b_york_shambles_medieval.jpg",
       cameoAlt: "Overhanging medieval timber-framed shops along The Shambles in York illustrating merchant guild streets and urban trade",
     },
@@ -2347,7 +2402,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Norman stone curtain walls and square keep of Richmond Castle above the River Swale, built after the 1069–70 Harrying of the North",
     },
     lesson_8: {
-      cardImage: "/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg",
+      cardImage: "/images/anglo_saxon_norman/l08_b2_crowland_abbey_waltheof.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/anglo_saxon_norman/ki_archbishop_stigand_bayeux.jpg",
       cameoAlt: "Bayeux Tapestry detail inscribed STIGANT ARCHIEPS showing pluralist Anglo-Saxon Archbishop Stigand in liturgical vestments",
     },
@@ -2402,12 +2458,14 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Andrew J. Russell’s 10 May 1869 photograph East and West Shaking Hands at Laying of Last Rail at Promontory Summit, Utah",
     },
     lesson_6: {
-      cardImage: "/images/american_west/l06_banner_cowboys_roundup.jpg",
+      cardImage: "/images/american_west/cinema/cinema_l06_cowboys_roundup_1887.jpg",
+      cardPosition: "center 62%",
       heroCameo: "/images/american_west/portrait_nat_love.jpg",
       cameoAlt: "1907 studio portrait of formerly enslaved Texas trail cowboy Nat Love (“Deadwood Dick”) wearing saddle holsters and lariat",
     },
     lesson_7: {
-      cardImage: "/images/american_west/l07_p2_dodge_city_peace_commission.jpg",
+      cardImage: "/images/american_west/cinema/cinema_l07_union_pacific_camp_1868.jpg",
+      cardPosition: "center 40%",
       heroCameo: "/images/american_west/l07_p1_wild_bill_hickok.png",
       cameoAlt: "19th-century sepia portrait photograph of frontier scout and Abilene marshal James Butler Wild Bill Hickok with shoulder-length hair",
     },
@@ -2570,7 +2628,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Bayeux Tapestry Scene 44 showing Duke William seated with drawn sword flanked by Bishop Odo and Robert of Mortain",
     },
     lesson_4: {
-      cardImage: "/images/aqa_norman_england/l04_rochester_castle.jpg",
+      cardImage: "/images/aqa_norman_england/l04_william_tomb_caen.jpg",
+      cardPosition: "center 52%",
       heroCameo: "/images/aqa_norman_england/ki_bishop_odo.jpg",
       cameoAlt: "Bayeux Tapestry Scene 43 showing Bishop Odo of Bayeux blessing Duke William's banquet on English soil",
     },

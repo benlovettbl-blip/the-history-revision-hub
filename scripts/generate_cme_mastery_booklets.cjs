@@ -25,7 +25,7 @@ const KT_DATA = {
     exam: {
       q1a: {
         num: '1 (a)',
-        stem: 'Explain one consequence of the Irgun attack on the King David Hotel in July 1946.',
+        stem: 'Explain one consequence of the bombing of the King David Hotel (1946).',
         marks: 4,
         provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
@@ -189,7 +189,7 @@ const KT_DATA = {
       },
       q4b: {
         num: '4 (b)',
-        stem: 'Explain one consequence of the formation of the United Arab Republic (UAR) in 1958.',
+        stem: 'Explain one consequence of the formation of the UAR (1958).',
         marks: 4,
         provenance: { tag: 'Unexamined Spec Target', type: 'unexamined' },
         lines: 9,
@@ -408,7 +408,7 @@ const KT_DATA = {
       {
         num: 4,
         type: '4m Consequence',
-        q: 'Explain one consequence of growing Jewish insurgency during the British Mandate in the years 1945–1947.',
+        q: 'Explain one consequence of conflicting interests and demands within the British Mandate in the years 1945–47.',
       },
       {
         num: 5,
@@ -423,7 +423,7 @@ const KT_DATA = {
       {
         num: 7,
         type: '8m Importance',
-        q: 'Explain the importance of the formation of the United Arab Republic (UAR) in 1958 for regional tensions in the Middle East.',
+        q: 'Explain the importance of the formation of the UAR in 1958 for regional tensions in the Middle East.',
       },
     ],
   },
@@ -461,7 +461,7 @@ const KT_DATA = {
       },
       q1b: {
         num: '1 (b)',
-        stem: 'Explain one consequence of King Hussein’s crackdown on the PLO during Black September (1970).',
+        stem: 'Explain one consequence of the expulsion of the PLO from Jordan (1970).',
         marks: 4,
         provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
@@ -484,7 +484,7 @@ const KT_DATA = {
       },
       q2: {
         num: '2',
-        stem: 'Write a narrative account tracing the decisive stages of the June 1967 Six-Day War.',
+        stem: 'Write a narrative account analysing the key events of the Six Day War (1967).',
         marks: 8,
         provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         stimulus: [
@@ -521,7 +521,7 @@ const KT_DATA = {
       },
       q3a: {
         num: '3 (a)',
-        stem: 'Explain the importance of UN Security Council Resolution 242 for diplomacy after the 1967 war.',
+        stem: 'Explain the importance of UN Resolution 242 for diplomacy after the 1967 war.',
         marks: 8,
         provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         focus:
@@ -601,7 +601,7 @@ const KT_DATA = {
       },
       q4b: {
         num: '4 (b)',
-        stem: 'Explain one consequence of the Black September attack at the 1972 Munich Olympic Games.',
+        stem: 'Explain one consequence of Black September and the Munich Olympics (1972).',
         marks: 4,
         provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
@@ -677,7 +677,7 @@ const KT_DATA = {
       },
       q7: {
         num: '7',
-        stem: 'Write a narrative account tracing the course and outcome of the October 1973 Yom Kippur War.',
+        stem: 'Write a narrative account analysing the key events of the Yom Kippur War (1973) and its aftermath.',
         marks: 8,
         provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         stimulus: [
@@ -828,12 +828,12 @@ const KT_DATA = {
       {
         num: 5,
         type: '4m Consequence',
-        q: 'Explain one consequence of the PFLP airplane hijackings of 1970 (Dawson’s Field).',
+        q: 'Explain one consequence of the PFLP airplane hijacks of 1970.',
       },
       {
         num: 6,
         type: '8m Importance',
-        q: 'Explain the importance of the War of Attrition (1969–70) for Egyptian-Israeli relations.',
+        q: 'Explain the importance of the continued dispute over the Suez Canal for Egyptian relations with Israel in the years 1967–73.',
       },
       {
         num: 7,
@@ -852,7 +852,7 @@ const KT_DATA = {
     exam: {
       q1a: {
         num: '1 (a)',
-        stem: 'Explain one consequence of the 1979 Egyptian-Israeli Peace Treaty signed at Washington.',
+        stem: 'Explain one consequence of the Treaty of Washington (1979).',
         marks: 4,
         provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         lines: 9,
@@ -1037,7 +1037,7 @@ const KT_DATA = {
       },
       q5: {
         num: '5',
-        stem: 'Explain the importance of President Jimmy Carter’s mediation for the 1978 Camp David Accords.',
+        stem: 'Explain the importance of US President Carter for Camp David (1978).',
         marks: 8,
         provenance: { tag: 'Hub Exam-Style Practice', type: 'hub' },
         focus:

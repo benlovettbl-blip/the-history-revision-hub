@@ -749,7 +749,7 @@ const KT2_LESSONS = [
     },
     exam_practice: {
       q4a: {
-        question: 'Describe two features of Richard I’s victory at the Battle of Arsuf (September 1191). [4 marks]',
+        question: 'Describe two features of Richard I’s military victory at Arsuf (1191). [4 marks]',
         feature1_model:
           'One feature was tight defensive march discipline beside the coastal fleet. Crossbowmen wearing arrow-stopping felt armour shielded knights from Saladin’s horse-archers while supply ships kept troops fed.',
         feature2_model:

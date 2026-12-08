@@ -95,16 +95,16 @@ export const MOCK_BANK_AQA_GERMANY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two consequences of the Franco-Belgian Occupation of the Ruhr in 1923.",
+        "questionText": "Describe two problems caused by the Occupation of the Ruhr in 1923.",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "<p><strong>Point 1:</strong> One consequence was the Weimar government’s call for \"passive resistance\", ordering Ruhr miners and factory workers to strike while Berlin continued paying their wages despite collapsing industrial output.</p><p><strong>Point 2:</strong> A second consequence was catastrophic hyperinflation: printing trillions of paper marks drove a loaf of bread to 200 billion marks by November 1923, wiping out middle-class savings and tempting Hitler into the Munich Putsch.</p>",
+        "modelAnswer": "<p><strong>Point 1:</strong> One problem was the Weimar government’s call for \"passive resistance\", ordering Ruhr miners and factory workers to strike while Berlin continued paying their wages despite collapsing industrial output.</p><p><strong>Point 2:</strong> A second problem was catastrophic hyperinflation: printing trillions of paper marks drove a loaf of bread to 200 billion marks by November 1923, wiping out middle-class savings and tempting Hitler into the Munich Putsch.</p>",
         "model_tiers": {
           "tier_2m": {
             "title": "2/4 Basic Points",
             "score": "2 / 4 Marks",
             "level": "Level 1 (Simple Identification)",
-            "text": "<p>One consequence was the Weimar government’s call for \"passive resistance\", ordering Ruhr miners and factory workers to strike while Berlin continued paying their wages despite collapsing industrial output.</p>",
+            "text": "<p>One problem was the Weimar government’s call for \"passive resistance\", ordering Ruhr miners and factory workers to strike while Berlin continued paying their wages despite collapsing industrial output.</p>",
             "verdict": "2/4 marks — Identifies clear points; add specific dates, laws, or figures to each point for 4/4."
           },
           "tier_4m": {
@@ -112,7 +112,7 @@ export const MOCK_BANK_AQA_GERMANY = {
             "score": "4 / 4 Marks",
             "level": "Level 2 Top (AQA 4/4 Benchmark)",
             "badge": "AQA 1A Benchmark",
-            "text": "<p><strong>Point 1:</strong> One consequence was the Weimar government’s call for \"passive resistance\", ordering Ruhr miners and factory workers to strike while Berlin continued paying their wages despite collapsing industrial output.</p><p><strong>Point 2:</strong> A second consequence was catastrophic hyperinflation: printing trillions of paper marks drove a loaf of bread to 200 billion marks by November 1923, wiping out middle-class savings and tempting Hitler into the Munich Putsch.</p>",
+            "text": "<p><strong>Point 1:</strong> One problem was the Weimar government’s call for \"passive resistance\", ordering Ruhr miners and factory workers to strike while Berlin continued paying their wages despite collapsing industrial output.</p><p><strong>Point 2:</strong> A second problem was catastrophic hyperinflation: printing trillions of paper marks drove a loaf of bread to 200 billion marks by November 1923, wiping out middle-class savings and tempting Hitler into the Munich Putsch.</p>",
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
@@ -131,7 +131,7 @@ export const MOCK_BANK_AQA_GERMANY = {
         "type": "aqa_in_what_ways_8",
         "marks": 8,
         "targetMins": 10,
-        "questionText": "In what ways did German culture and society change during the Weimar Golden Twenties (1924–1929)?",
+        "questionText": "In what ways did Weimar culture and society change during the Stresemann era (1924–1929)?",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "<p>Between 1924 and 1929, lifting imperial censorship sparked a remarkable cultural flowering across Germany’s cities. Walter Gropius’s Bauhaus school pioneered clean glass, steel, and concrete design; UFA cinema dazzled Europe with masterpieces like Fritz Lang’s Metropolis (1927); and Berlin’s jazz cabaret clubs hosted bold political satire and stars like Marlene Dietrich. Alongside thirty-seven women elected to parliament in 1919, many young urban \"New Women\" embraced office jobs, bobbed hair, and greater social independence.</p><p>Yet these cultural shifts deepened a sharp social divide between modern cities and conservative small towns. Rural Protestants, Catholic leaders, and right-wing nationalist groups such as the DNVP mounted intense traditionalist opposition, denouncing Berlin nightlife, jazz, and Bauhaus buildings as un-German decay and insisting women belonged strictly at home. Combined with falling farm prices from 1927, this cultural backlash later handed Nazi propagandists fertile ground.</p>",
@@ -174,7 +174,7 @@ export const MOCK_BANK_AQA_GERMANY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two ways in which Chancellor Heinrich Brüning tried to deal with the Great Depression between 1930 and 1932.",
+        "questionText": "Describe two ways in which Chancellor Brüning tried to deal with the Great Depression between 1930 and 1932.",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "<p><strong>Point 1:</strong> First, terrified of repeating 1923 hyperinflation, Brüning pursued harsh spending cuts—raising taxes, reducing civil servants’ wages, and slashing unemployment benefits, earning hatred as the \"Hunger Chancellor\".</p><p><strong>Point 2:</strong> Second, lacking a Reichstag majority after Müller’s coalition collapsed, Brüning bypassed parliament through President Hindenburg’s Article 48 emergency decrees, which surged from 5 in 1930 to 44 in 1931.</p>",
@@ -253,7 +253,7 @@ export const MOCK_BANK_AQA_GERMANY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two reasons why General Kurt von Schleicher failed as Chancellor between December 1932 and January 1933.",
+        "questionText": "Describe two reasons why Kurt von Schleicher failed as Chancellor before January 1933.",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "<p><strong>Point 1:</strong> First, Schleicher’s attempt to split the Nazi Party by offering Gregor Strasser the Vice-Chancellorship failed when Hitler forced Strasser to resign, leaving Schleicher with zero Reichstag majority.</p><p><strong>Point 2:</strong> Second, Schleicher’s talk of redistributing bankrupt eastern Prussian estates alarmed wealthy Junkers, who lobbied President Hindenburg to refuse Schleicher emergency powers and force his resignation on 28 January 1933.</p>",
@@ -289,10 +289,10 @@ export const MOCK_BANK_AQA_GERMANY = {
         "type": "aqa_two_bullets_12",
         "marks": 12,
         "targetMins": 15,
-        "questionText": "Which of the following was the more important reason why Hitler consolidated absolute dictatorship by August 1934: • the Reichstag Fire and Fire Decree (February 1933) • the death of Hindenburg and the Army Oath (August 1934)? Explain your answer with reference to both bullet points.",
+        "questionText": "Which of the following was the more important reason why Hitler consolidated dictatorship by 1934: • the Reichstag Fire and the Reichstag Fire Decree (February 1933) • the death of Hindenburg and the Army Oath (1934)? Explain your answer with reference to both bullet points.",
         "stimulus": [
-          "the Reichstag Fire and Fire Decree (February 1933)",
-          "the death of Hindenburg and the Army Oath (August 1934)"
+          "the Reichstag Fire and the Reichstag Fire Decree (February 1933)",
+          "the death of Hindenburg and the Army Oath (1934)"
         ],
         "sourceExtract": "",
         "modelAnswer": "<p>The Reichstag Fire and Fire Decree of February 1933 provided the essential breakthrough that shattered democratic opposition right at the start of Hitler’s Chancellorship. Exploiting Dutchman Marinus van der Lubbe’s arrest on 27 February to claim a Communist plot, Hitler obtained the Article 48 Reichstag Fire Decree suspending free speech, press, and assembly indefinitely. With Göring’s 50,000 SA auxiliary police arresting 4,000 Communists and barring 81 KPD deputies from parliament, Hitler cleared the path to the March 1933 Enabling Act and one-party Gleichschaltung.</p><p>The death of President Hindenburg and the Army Oath on 2 August 1934, however, supplied the final keystone that made Hitler’s rule constitutionally irreversible. Until Hindenburg died aged eighty-six, the President retained formal authority to dismiss Hitler and command the German armed forces. Merging President and Chancellor into supreme Führer immediately after Hindenburg’s death—and requiring every officer and soldier to swear unconditional personal obedience to Hitler after the June 1934 Night of the Long Knives—locked military power permanently behind the dictator.</p><p>Overall, the Reichstag Fire Decree was the more important turning point because it broke all legal and political resistance inside Germany in early 1933, creating the permanent police-state machinery that lasted until 1945. By the time Hindenburg died in August 1934, Hitler already controlled parliament, unions, parties, and the SS—Hindenburg’s death simply sealed an absolute dictatorship that February 1933 had already unlocked.</p>",
@@ -414,7 +414,7 @@ export const MOCK_BANK_AQA_GERMANY = {
         "type": "aqa_describe_4",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two key terms of the Nuremberg Laws passed in September 1935.",
+        "questionText": "Describe two features of the Nuremberg Laws (1935).",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "<p><strong>Point 1:</strong> First, the Reich Citizenship Law stripped German Jews of their citizenship and right to vote, turning them legally into second-class \"subjects\" of the state.</p><p><strong>Point 2:</strong> Second, the Law for the Protection of German Blood and Honour outlawed marriage or sexual relationships between Jewish and non-Jewish Germans, defining Jewishness strictly by grandparents’ racial ancestry.</p>",
@@ -450,7 +450,7 @@ export const MOCK_BANK_AQA_GERMANY = {
         "type": "aqa_in_what_ways_8",
         "marks": 8,
         "targetMins": 10,
-        "questionText": "In what ways did Joseph Goebbels use propaganda and censorship to influence German public opinion between 1933 and 1945?",
+        "questionText": "In what ways did Goebbels use propaganda and censorship to control German public opinion between 1933 and 1945?",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "<p>Joseph Goebbels combined negative censorship with positive mass persuasion so Nazi ideology saturated daily German life. To eliminate alternative viewpoints, his ministry shut over 1,600 opposition newspapers by 1935, dictated daily headlines to editors, oversaw the May 1933 Opernplatz burning of 25,000 banned books, closed the Bauhaus, and mocked modern art as \"Degenerate Art\" in 1937.</p><p>Simultaneously, Goebbels engineered dazzling spectacles to build voluntary admiration for the \"Hitler Myth\". Cheap subsidised Volksempfänger (\"People’s Receiver\") radios placed Hitler’s voice inside 70 per cent of homes by 1939 while deliberately blocking foreign stations like the BBC. Annual Nuremberg rallies illuminated by Albert Speer’s searchlight \"Cathedral of Light\", the international showcase of the 1936 Berlin Olympics (33 German golds), and light cinema comedies paired with mandatory newsreels persuaded millions—until Stalingrad and Allied bombing exposed propaganda lies after 1943.</p>",

@@ -31,6 +31,12 @@ const { execSync } = require('child_process');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { renderVersoLessonQr, generateQrSvg } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
@@ -342,7 +348,7 @@ function renderClassicFooter(pageNum) {
   }
   return `
       <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left;">The History Revision Hub &bull; Golden-Template Pupil Workbook (Parts 1–3)</span>
+        <span class="footer-quip" style="text-align: left;">The History Revision Hub &bull; GCSE Pupil Workbook (Parts 1–3)</span>
         <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
       </div>`;
 }
@@ -374,14 +380,14 @@ function renderFrontCover() {
       if (row.partHeader) {
         return `
       <tr style="background: #fef2f2; border-bottom: 1px solid #94a3b8;">
-        <td colspan="3" style="padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #7f1d1d; text-transform: uppercase; letter-spacing: 0.2px;">
+        <td colspan="3" style="padding: 1.8px 6px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; color: #7f1d1d; text-transform: uppercase; letter-spacing: 0.25px; line-height: 1.14;">
           ${esc(row.partHeader)}
         </td>
       </tr>`;
       }
       return `
       <tr style="border-bottom: 0.8px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.12; color: #0f172a; border-right: 1px solid #cbd5e1;">
+        <td style="padding: 1.8px 6px; font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.16; color: #0f172a; border-right: 1px solid #cbd5e1;">
           <strong style="color: #7f1d1d;">Part ${row.code}</strong> &bull; ${esc(row.title)} <span style="color: #64748b; font-weight: 600;">(${row.pp})</span>
         </td>
         <td style="width: 13mm; text-align: center; vertical-align: middle; border-right: 1px solid #cbd5e1;">
@@ -441,7 +447,7 @@ function renderFrontCover() {
           </div>
           <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2.5px; border-radius: 3px; flex-shrink: 0;">
             <div style="width: 13mm; height: 13mm;">${hubQr}</div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; App</span>
+            <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; App</span>
           </div>
         </div>
         <div style="display: grid; grid-template-columns: 1.4fr 0.9fr 0.7fr; gap: 8px; margin-top: 4px; padding-top: 4px; border-top: 1px solid rgba(255,255,255,0.28); font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700;">
@@ -461,10 +467,10 @@ function renderFrontCover() {
             <strong>Archival Plate:</strong> “A Threatening Situation” (<em>Brooklyn Eagle</em>, July 1914, Public Domain).
           </div>
         </div>
-        <div style="display: flex; flex-direction: column; justify-content: space-between; font-family: 'Inter', sans-serif;">
+        <div style="display: flex; flex-direction: column; justify-content: flex-start; gap: 5px; font-family: 'Inter', sans-serif;">
           <div>
             <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #b45309; letter-spacing: 0.3px; margin-bottom: 1.5px;">
-              Primary Evidence Pre-Flight &bull; 3 Details to Spot
+              Look Closely &bull; 3 Details to Spot
             </div>
             <ul style="margin: 0 0 3px 0; padding-left: 13px; font-size: 7.5pt; line-height: 1.18; color: #0f172a;">
               <li style="margin-bottom: 1.5px;">Tiny Serbia threatened by Austria, while bigger giants (Russia, Germany, France) stand chained behind ready to strike.</li>
@@ -550,55 +556,27 @@ function renderLessonSpread(cfg) {
   const lessonUrl = `${HUB_BASE}/?view=lessons&unit=aqa_conflict_ww1&lesson=${cfg.lessonId}`;
   const isThematic = cfg.spineMode === 'thematic';
 
-  const stagesHtml = cfg.stages
-    .map((st) => {
-      const pillText = isThematic ? st.theme || st.date : st.date;
-      const badgeHtml = pillText
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.3px 4.5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-        : '';
-
-      const workedStage1 =
-        cfg.leftPage === 2 && st.step === 1
-          ? `<div style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: flex-start; padding: 0 5px;">
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-style: italic; color: #334155;">
-                 <strong style="font-style: normal; color: #000000; margin-right: 4px;">[MODELLED STAGE 1 SHORTHAND]:</strong> 1882 Triple Alliance (Ger, A-H, Italy) &rarr; Bismarck isolates France
-               </div>
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-style: italic; color: #334155;">
-                 1890: Kaiser drops Russian treaty &rarr; 1894 Franco-Russian Alliance &rarr; two-front trap
-               </div>
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000;"></div>
-             </div>`
-          : `<div data-auto-lines data-line-height="8.5" style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: flex-start; padding: 0 5px;"></div>`;
-
-      return `
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 2.5px; overflow: hidden; background: #ffffff;">
-          <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2.5px 7px; display: flex; align-items: baseline; gap: 5.5px; border-bottom: 1.2px solid #000000; flex-shrink: 0;">
-            <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-              Stage ${st.step}
-            </span>
-            ${badgeHtml}
-            ${pillText ? '<span style="font-weight: 900; font-size: 7.3pt; flex-shrink: 0;">&bull;</span>' : ''}
-            <span style="font-family: 'Georgia', serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.16; white-space: normal; flex: 1; min-width: 0;">
-              ${st.questionHeading}
-            </span>
-          </div>
-          ${workedStage1}
-        </div>`;
-    })
-    .join('\n');
-
-  const vocabItemsHtml = cfg.vocabBank
-    .slice(0, 10)
-    .map(
-      (term) => `
-      <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap;">
-        <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-        <span>${esc(term)}</span>
-      </div>`,
-    )
-    .join('\n');
+  const versoHtml = renderGcseOpenVerso({
+    unitId: 'aqa_conflict_ww1',
+    lessonId: cfg.lessonId,
+    pageNum: cfg.leftPage,
+    totalPages: TOTAL_PAGES,
+    code: `${cfg.code} &bull; Enquiry ${String(cfg.num).padStart(2, '0')}`,
+    inquiryQuestion: cfg.inquiryQuestion,
+    subTitle: cfg.subTitle,
+    textbookPages: cfg.textbookPages,
+    hubUrl: lessonUrl,
+    stages: cfg.stages,
+    spineMode: cfg.spineMode,
+    vocabBank: cfg.vocabBank,
+    workedCue: cfg.leftPage === 2 ? '1882–1894' : '',
+    workedNote:
+      cfg.leftPage === 2
+        ? '1882 Triple Alliance isolates France &rarr; 1890 Kaiser drops Russia &rarr; 1894 Franco-Russian Alliance'
+        : '',
+    pageStyle: 'padding: 4mm 6mm;',
+    footerHtml: renderClassicFooter(cfg.leftPage),
+  });
 
   const methodStripHtml = `
       <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #000000; background: #f4f4f5;">
@@ -733,52 +711,7 @@ function renderLessonSpread(cfg) {
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 1px 0 2px 0;"></div>`;
   }
 
-  return `
-  <div class="page page-container verso-page interior-monochrome" id="page-${cfg.leftPage}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px; flex-shrink: 0;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${cfg.code} &bull; Enquiry ${String(cfg.num).padStart(2, '0')} &bull; 5-Stage Chronological Spine
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
-              Textbook ${cfg.textbookPages}
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
-            ${esc(cfg.inquiryQuestion)}
-          </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 600; color: #000000; line-height: 1.14;">
-            ${esc(cfg.subTitle)}
-          </div>
-        </div>
-        ${renderVersoLessonQr({
-          unitId: 'aqa_conflict_ww1',
-          lessonId: cfg.lessonId,
-          hubUrl: lessonUrl,
-          label: 'Audio &bull; Quiz',
-          sizeMm: 13.5,
-        })}
-      </div>
-
-      <div class="spine-notes-container" style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 3px; margin-bottom: 3px;">
-        ${stagesHtml}
-      </div>
-
-      <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
-          <span>10 Core Terms</span>
-        </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
-          ${vocabItemsHtml}
-        </div>
-      </div>
-
-      ${renderClassicFooter(cfg.leftPage)}
-    </div>
-  </div>
+  return versoHtml + `
 
   <div class="page page-container recto-page interior-monochrome" id="page-${cfg.rightPage}" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
@@ -1090,99 +1023,24 @@ function renderColdMiniMockSpread() {
 }
 
 function renderBackCover(lessons) {
-  const hubQr = generateQrSvg(`${HUB_BASE}/?view=lessons&unit=aqa_conflict_ww1`);
+  const allNodes = [...(CENTREFOLD_DATA.leftNodes || []), ...(CENTREFOLD_DATA.rightNodes || [])];
+  const anchorDates = [0, 2, 4, 6, 8, 11]
+    .filter((i) => i < allNodes.length)
+    .map((i) => ({ date: allNodes[i].date, event: allNodes[i].title }));
 
-  const rowsHtml = lessons
-    .map((l) => {
-      const t1Cell = l.task1 ? `${l.task1.codeLabel}: ___/${l.task1.marks}` : 'Full-Page';
-      const t2Cell = `${l.task2.codeLabel}: ___/${l.task2.marks}`;
-      return `
-      <tr style="border-bottom: 0.9px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #7f1d1d; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.code}</td>
-        <td style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #0f172a; border-right: 1px solid #cbd5e1;">${esc(l.subTitle)}</td>
-        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.pages}</td>
-        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${t1Cell}</td>
-        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${t2Cell}</td>
-        <td style="padding: 2px 4px; text-align: center; width: 12mm;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-      </tr>`;
-    })
-    .join('');
-
-  return `
-  <div class="page page-container back-cover-page" id="page-32" style="padding: 4.5mm 6.5mm; background: #ffffff;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 4.5px;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #7f1d1d 100%); color: #ffffff; border-radius: 4px; padding: 6px 10px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
-        <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #fcd34d; text-transform: uppercase; letter-spacing: 0.5px;">
-            PROGRESS TRACKER &amp; ASSESSMENT RECORD &bull; AQA 8145/1B/A
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13pt; font-weight: 900; margin: 1px 0 0 0; color: #ffffff;">
-            Conflict and Tension, 1894–1918: Course Mastery Log
-          </h2>
-        </div>
-        <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2.5px; border-radius: 3px;">
-          <div style="width: 13mm; height: 13mm;">${hubQr}</div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase;">Revision Hub</span>
-        </div>
-      </div>
-
-      <div style="border: 1.4px solid #0f172a; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #7f1d1d; color: #ffffff; padding: 2.5px 7px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between;">
-          <span>All 12 Enquiries + Consolidation Workout &amp; Closed-Book Mini-Mock</span>
-          <span>Record Marks &amp; Tick Green-Pen DIRT</span>
-        </div>
-        <table style="width: 100%; border-collapse: collapse; flex: 1;">
-          <thead>
-            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f172a;">
-              <th style="padding: 2px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Unit</th>
-              <th style="padding: 2px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Enquiry Title</th>
-              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Pages</th>
-              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 1</th>
-              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 2</th>
-              <th style="padding: 2px 4px; text-align: center;">DIRT</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${rowsHtml}
-            <tr style="border-bottom: 0.9px solid #cbd5e1; background: #f8fafc;">
-              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Workout</td>
-              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f172a; border-right: 1px solid #cbd5e1;">Master Chronology, Causation &amp; Q1 Visual / Q3 Drills</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-align: center; border-right: 1px solid #cbd5e1;">pp. 28–29</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; border-right: 1px solid #cbd5e1;">p. 28: ___/14</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-align: center; border-right: 1px solid #cbd5e1;">p. 29: ___/16</td>
-              <td style="padding: 2.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-            </tr>
-            <tr style="background: #fef3c7;">
-              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #92400e; border-right: 1px solid #cbd5e1;">Mini-Mock</td>
-              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Closed-Book AQA Paper 1B Mini-Mock (Q1 + Q3 + Q4)</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">pp. 30–31</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Q1+Q3: ___/12</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Q4: ___/20</td>
-              <td style="padding: 2.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div style="border: 1.3px solid #7f1d1d; border-radius: 4px; padding: 5px 8px; background: #f8fafc; flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #7f1d1d; margin-bottom: 2px;">
-          Exam-Hall Golden Rules for AQA Paper 1 Section B (8145/1B/A &bull; 60 Minutes &bull; 40 + 4 SPaG Marks)
-        </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #0f172a; line-height: 1.22;">
-          <div><strong>1. Cartoon Discipline (Q1 &amp; Q2):</strong> Never dismiss wartime cartoons as “just propaganda”. Decode symbols and judge every source at its exact date.</div>
-          <div><strong>2. Q2 Utility Formula (12m):</strong> Cover Content + Provenance + Own Knowledge on BOTH Sources, then finish with a clear comparative verdict.</div>
-          <div><strong>3. Q3 Account &amp; Q4 Essay (8m / 16+4):</strong> For Q3 explain 2–3 linked causal phases; for Q4 weigh alternative factor(s), link them, and earn 4/4 SPaG cleanly.</div>
-          <div><strong>4. Digital Revision Companion:</strong> Scan the QR code for interactive Living Timelines, 5-Ring Mind Map, Quick Story Sheets, and 3&times; 44-mark Mocks.</div>
-        </div>
-      </div>
-
-      <div data-department-name="The History Department" style="text-align: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #475569; flex-shrink: 0;">
-        <strong style="color: #0f172a;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub</strong> (historyrevisionhub.co.uk) &bull; Independent Classroom Publication
-      </div>
-
-      ${renderClassicFooter(32)}
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: 'aqa_conflict_ww1',
+    examCode: 'AQA 8145/1B/A',
+    kicker: 'Course Revision Record &bull; Progress, Feedback &amp; Home Study',
+    datesTitle: 'Course Chronology &bull; Six Anchor Dates to Know Cold',
+    hubLabel: 'Full Course Hub',
+    title: 'Conflict & Tension: First World War, 1894–1918',
+    lessons: lessons.map((l) => ({ ...l, id: l.id || l.lessonId })),
+    anchorDates,
+    examGuideKey: 'aqa_p1b',
+    totalPages: TOTAL_PAGES,
+    footerHtml: renderClassicFooter(32),
+  });
 }
 
 function buildWorkbookData() {
@@ -1196,11 +1054,12 @@ function buildWorkbookHtml() {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Conflict and Tension: The First World War, 1894–1918 (AQA 8145/1B/A) — 32-Page Golden-Template Pupil Workbook</title>
+  <title>Conflict and Tension: The First World War, 1894–1918 (AQA 8145/1B/A) — 32-Page GCSE Pupil Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   ${GOLDEN_STYLE}
+  <style>${getGcseBackCoverCss()}</style>
 </head>
 <body>
 `;
@@ -1216,20 +1075,8 @@ function buildWorkbookHtml() {
 
   html += `
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(1, Math.floor(availablePx / lineHPx));
-        el.innerHTML = Array(count)
-          .fill('<div class="task-line" style="height: ' + lineHMm + 'mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>')
-          .join('');
-      });
-    }
-    window.addEventListener('DOMContentLoaded', autoFillWritingLines);
-    if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseOpenVersoScript()}
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;
@@ -1276,6 +1123,7 @@ async function compileWorkbook() {
     await page.evaluateHandle('document.fonts.ready');
     await page.evaluate(() => {
       if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
+      if (typeof window.fillGcseBackCoverLines === 'function') window.fillGcseBackCoverLines();
     });
 
     await page.pdf({

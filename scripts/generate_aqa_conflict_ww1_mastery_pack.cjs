@@ -85,9 +85,9 @@ const MOCK_PAPERS = [
         'If, in a crisis like this, we run away from obligations of honour and interest as regards the Belgian Treaty, I doubt whether whatever material force we might have at the end would be of much value in the face of the respect we should have lost. We have great interests in Belgium’s independence along the Channel coast, and we cannot stand idly by while Europe falls under one military power.',
     },
     q1: {
-      stem: 'Study Source A. Source A shows bitter French anger over the loss of Alsace-Lorraine before 1914. How do you know? Explain your answer using Source A and your contextual knowledge.',
+      stem: 'Study Source A. Source A shows bitter French hostility toward Germany before 1914. How do you know? Explain your answer using Source A and your contextual knowledge.',
       model:
-        '<p>Source A vividly demonstrates French bitterness over losing Alsace-Lorraine because the classroom schoolmaster points solemnly at a black mourning stain marking Alsace-Lorraine on the map of France while young boys sit wearing military cadet caps beside a rack of rifles, raising the next generation for revenge. From contextual knowledge, France lost iron-rich Alsace-Lorraine after defeat by Prussia in 1871; Bismarck then forged the 1882 Triple Alliance to isolate France, pushing Paris to escape encirclement through the 1894 Franco-Russian Alliance and 1904 Entente Cordiale with Britain.</p>',
+        '<p>Source A vividly demonstrates French hostility toward Germany and bitterness over losing Alsace-Lorraine because the classroom schoolmaster points solemnly at a black mourning stain marking Alsace-Lorraine on the map of France while young boys sit wearing military cadet caps beside a rack of rifles, raising the next generation for revenge. From contextual knowledge, France lost iron-rich Alsace-Lorraine after defeat by Prussia in 1871; Bismarck then forged the 1882 Triple Alliance to isolate France, pushing Paris to escape encirclement through the 1894 Franco-Russian Alliance and 1904 Entente Cordiale with Britain.</p>',
     },
     q2: {
       stem: 'Study Sources B and C. How useful are Sources B and C to a historian studying why European crises led to war in August 1914? Explain your answer using Sources B and C and your contextual knowledge.',
@@ -185,7 +185,7 @@ const MOCK_PAPERS = [
         'Because of the collapse of Macedonia and the irreplaceable losses suffered by our armies on the Western Front, there remains no human prospect of forcing peace upon the enemy. Every twenty-four hours could worsen our position and enable the enemy to break through our remaining lines. The Army insists that an immediate peace offer be sent to President Wilson.',
     },
     q1: {
-      stem: 'Study Source A. Source A shows that entering the war in April 1917 had major national significance for the United States. How do you know? Explain your answer using Source A and your contextual knowledge.',
+      stem: 'Study Source A. Source A shows that entering the war in April 1917 had major national significance for the USA. How do you know? Explain your answer using Source A and your contextual knowledge.',
       model:
         '<p>Source A highlights the historic national importance of American war entry because President Woodrow Wilson stands formally beneath a giant Stars and Stripes flag addressing packed floor seats and galleries of cheering Senators and Representatives on 2 April 1917. From contextual knowledge, Wilson had campaigned for peace in 1916 until Germany resumed unrestricted submarine warfare in February 1917 and British intelligence revealed the Zimmermann Telegram urging Mexico to invade US states—uniting Congress to declare war on 6 April 1917 and rush loans, convoy destroyers, and two million doughboys to France.</p>',
     },

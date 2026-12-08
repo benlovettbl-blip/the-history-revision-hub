@@ -19,7 +19,7 @@ export const MOCK_BANK_AMERICAN_WEST = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of Indigenous beliefs about land and nature for how nations lived on the Great Plains.',
+        questionText: 'Explain one consequence of Indigenous beliefs about land and nature for how nations lived on the Plains.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -72,7 +72,7 @@ export const MOCK_BANK_AMERICAN_WEST = {
         type: '8-Mark Importance',
         marks: 8,
         targetMins: 12,
-        questionText: 'Explain the importance of Brigham Young’s leadership for the success of the Mormon migration to the Great Salt Lake (1846–47).',
+        questionText: 'Explain the importance of leadership for the success of the Mormon migration (1846–47).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -221,7 +221,7 @@ export const MOCK_BANK_AMERICAN_WEST = {
         type: '8-Mark Importance',
         marks: 8,
         targetMins: 12,
-        questionText: 'Explain the importance of the First Transcontinental Railroad (1869) for the settlement of the Great Plains.',
+        questionText: 'Explain the importance of the First Transcontinental Railroad (1869) for the settlement of the Plains.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -264,7 +264,7 @@ export const MOCK_BANK_AMERICAN_WEST = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of John Iliff’s development of open-range ranching in Colorado and Wyoming from 1866.',
+        questionText: 'Explain one consequence of Iliff’s development of open-range ranching on the Plains from 1866.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -317,7 +317,7 @@ export const MOCK_BANK_AMERICAN_WEST = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of the arrival of Texas cowboys at the end of the Long Drive for law and order in Kansas cow towns such as Abilene.',
+        questionText: 'Explain one consequence of cowboys arriving in cattle towns such as Abilene for law and order in settlements.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -456,7 +456,7 @@ export const MOCK_BANK_AMERICAN_WEST = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of the gunfight at the OK Corral (1881) in Tombstone.',
+        questionText: 'Explain one consequence of the gunfight at the OK Corral (1881).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -509,7 +509,7 @@ export const MOCK_BANK_AMERICAN_WEST = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of the Wounded Knee Massacre (December 1890).',
+        questionText: 'Explain one consequence of the Wounded Knee Massacre (1890).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:

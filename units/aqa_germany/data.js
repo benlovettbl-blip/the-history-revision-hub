@@ -15097,14 +15097,14 @@ window.UNIT_DATA = {
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (Part 3)",
-            "question": "Q6. Which of the following was more successfully controlled by the Nazi regime between 1933 and 1945: • German youth and education • Christian churches and religion? Explain your answer with reference to both bullet points. [12 marks]",
+            "question": "Q6. Which of the following was more successfully controlled by the Nazi regime between 1933 and 1945: • German youth and education • the Catholic and Protestant churches and religion? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "German youth and education",
-              "Christian churches and religion"
+              "the Catholic and Protestant churches and religion"
             ],
             "bullet_points": [
               "German youth and education",
-              "Christian churches and religion"
+              "the Catholic and Protestant churches and religion"
             ],
             "prompt": "Analyse Bullet 1 in depth → Analyse Bullet 2 in depth → Explain how the two factors interacted → Reach a decisive, sustained judgement on which was MORE important (0 SPaG marks on Paper 1A).",
             "examiner_tip": "AQA Paper 1A Q6 (12m, 0 SPaG) requires you to evaluate BOTH printed bullets in depth—do NOT waste time adding a 3rd bullet! Link both bullets directly to reach Level 4 (10–12).",
@@ -16380,7 +16380,7 @@ window.UNIT_DATA = {
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (Part 3)",
-            "question": "Q4. Describe two ways in which Nazi racial persecution affected non-Jewish minority groups between 1933 and 1945. [4 marks]",
+            "question": "Q4. Describe two ways in which Nazi racial persecution affected disabled people, Roma and Sinti, and gay men between 1933 and 1945. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
             "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
             "model": "<p><strong>Point 1:</strong> First, under Nazi eugenics, a July 1933 law forcibly sterilised over 350,000 disabled people, and from 1939 the secret T4 programme murdered over 70,000 adults and 5,000 children by injection and gas.</p><p><strong>Point 2:</strong> Second, 30,000 German Roma and Sinti lost citizenship before hundreds of thousands across Europe were murdered at Auschwitz-Birkenau, while 50,000 gay men were arrested under Paragraph 175.</p>",
@@ -16443,7 +16443,7 @@ window.UNIT_DATA = {
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (Part 3)",
-            "question": "Q5. In what ways did the lives of Jewish people under Nazi rule change between 1933 and 1945? [8 marks]",
+            "question": "Q5. In what ways were the lives of Jews under Nazi rule affected between 1933 and 1945? [8 marks]",
             "prompt": "Explain two or more developed impacts across different social groups or changing time periods using precise factual evidence.",
             "examiner_tip": "AQA Paper 1A Q5 (8m) rewards showing COMPLEXITY: explain how different social groups (e.g. workers vs middle class) or different phases (early vs late) experienced contrasting impacts.",
             "model": "<p>Between 1933 and 1945, Jewish lives shifted violently from legal marginalisation inside Germany to total industrial genocide across Europe. From 1933 to 1937, the 1 April 1933 shop boycotts and dismissals from law, teaching, and the civil service wrecked livelihoods, before the September 1935 Nuremberg Laws stripped citizenship and defined Jewishness by grandparent ancestry. This turned openly violent during <em>Kristallnacht</em> (9–10 November 1938), when mobs burned 250 synagogues, smashed 7,500 shops, jailed 30,000 men, imposed a one-billion-mark fine, and expelled Jewish children—forcing 10,000 children abroad via the <em>Kindertransport</em>.</p><p>War in 1939 closed emigration and transformed exclusion into annihilation. Trapping three million Polish Jews in walled ghettos like Warsaw and Łódź on under 300 calories daily spread starvation and typhus. After invading the Soviet Union in June 1941, mobile <em>Einsatzgruppen</em> shot over one million victims in ravines like Babi Yar, before Heydrich’s January 1942 Wannsee Conference organised railways to six extermination camps including Auschwitz-Birkenau and Treblinka—murdering six million Jews despite Warsaw Ghetto resistance.</p>",
@@ -16506,7 +16506,7 @@ window.UNIT_DATA = {
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 9 (Part 3)",
-            "question": "Q6. Which of the following was the more important turning point in Nazi persecution of Jewish people between 1933 and 1945: • Kristallnacht (November 1938) • the outbreak and expansion of the Second World War (1939–1942)? Explain your answer with reference to both bullet points. [12 marks]",
+            "question": "Q6. Which of the following was the more important turning point in Nazi persecution of Jews between 1933 and 1945: • Kristallnacht (November 1938) • the outbreak and expansion of the Second World War (1939–1942)? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "Kristallnacht (November 1938)",
               "the outbreak and expansion of the Second World War (1939–1942)"

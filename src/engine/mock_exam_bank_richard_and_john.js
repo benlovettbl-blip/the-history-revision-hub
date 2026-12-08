@@ -179,7 +179,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why Richard I’s Chinon naval discipline and England’s military orders helped hold the crusading expedition together.",
+        "questionText": "Explain why King Richard I’s English crusading army held together during the Third Crusade (1190–92).",
         "stimulus": [
           "Richard’s 1190 Chinon ordinances at sea",
           "The role of the Knights Templar and Hospitallers"
@@ -269,7 +269,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
         "type": "4-Mark Two Features",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of Emperor Henry VI’s terms for releasing King Richard I in 1193–94.",
+        "questionText": "Describe two features of the ransom terms for releasing King Richard I in 1193–94.",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was an enormous financial price of 150,000 silver marks (around £100,000), equal to more than double the English Crown’s annual income, backed by two hundred English noble hostages.<br><br>A second feature was symbolic feudal humiliation: Richard was forced to surrender England’s crown and receive his kingdom back in homage as a vassal paying annual tribute to the German Empire.",
@@ -349,7 +349,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why Pope Innocent III’s 1208 Interdict placed severe pressure on ordinary English people without breaking King John immediately.",
+        "questionText": "Explain why Innocent III’s 1208 Interdict placed severe pressure on ordinary English people without breaking King John immediately.",
         "stimulus": [
           "Closure of parish church services and burials (1208–13)",
           "Royal seizure of English Church estates and incomes"
@@ -429,7 +429,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why King John succeeded in storming Rochester Castle in November 1215 yet still failed to crush the barons by summer 1216.",
+        "questionText": "Explain why King John succeeded in the siege and taking of Rochester in 1215 yet still failed to crush the barons by summer 1216.",
         "stimulus": [
           "Mining the keep with burning pig-fat at Rochester (1215)",
           "The May 1216 invasion of Prince Louis of France"
@@ -474,7 +474,7 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
         "type": "4-Mark Two Features",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of how William Marshal strengthened Henry III’s government in late 1216.",
+        "questionText": "Describe two features of how William Marshal as Protector strengthened royal government in late 1216.",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was stepping forward as elderly Protector (‘Rector’) to unite royalist captains, crowning nine-year-old Henry III rapidly at Gloucester Abbey with his mother’s gold circlet under Papal Legate Guala’s blessing.<br><br>A second feature was reissuing a revised Magna Carta at Bristol in November 1216 in the boy-king’s name—removing rebellious Clause 61 while confirming fair liberties so moderate English rebels abandoned Prince Louis.",

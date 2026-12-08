@@ -23,6 +23,11 @@ const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { PDFDocument } = require('pdf-lib');
 const { renderVersoLessonQr, generateQrSvg } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
@@ -311,7 +316,7 @@ const KT_METADATA = {
       },
       q4b: {
         tariff: 'Question 2 &bull; Explain Why [12 Marks]',
-        stem: 'Explain why Hubert Walter was successful in governing England during Richard I’s absence, 1193–98. [12 marks]',
+        stem: 'Explain why England was governed successfully during King Richard I’s absence, 1189–99. [12 marks]',
         stimulus: ['experience in law, Church, and royal administration', 'reforms to local policing and taxation'],
         wagoll: 'First, Hubert Walter combined unmatched dual authority across both Church and state that silenced elite rivals. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, Walter enjoyed far higher prestige than fallen predecessor William Longchamp, uniting royal bishops and Anglo-Norman barons behind Richard I’s ransom and French war effort.\n\nSecond, Walter’s practical administrative reforms kept the shires orderly and the treasury solvent under severe pressure. In 1194 he ordered judicial Eyres and established the Archae (locked chests registering Jewish loans so debtors could not burn records like at York in 1190), while in 1195 he empowered local gentry knights as keepers of the peace to enforce the Hue and Cry and curb violent crime.\n\nFinally, beyond the stimulus bullets, Richard I’s total trust and clear strategic backing gave Walter decisive room to act. Having fought beside Richard at Acre and negotiated his German ransom, Walter faced no royal second-guessing—allowing him to even crush William FitzOsbert’s 1196 London tax protest before retiring undefeated as Archbishop in 1198.',
       },
@@ -652,14 +657,14 @@ const KT_METADATA = {
         wagoll: 'One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs up to 10,000 marks, and rewarded loyal Poitevin mercenaries over English peers.\n\nA second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside Windsor in 1210 convinced lords by the 1212 Plot that no noble family was safe.',
       },
       drill2: {
-        question: 'Describe two problems facing Henry III’s supporters immediately after King John’s death in October 1216. [4 marks]',
+        question: 'Describe two problems of the succession at the time of King John’s death in 1216. [4 marks]',
         wagoll: 'One feature was massive territorial occupation by a rival French claimant: Prince Louis controlled London, Westminster Abbey (holding the real coronation crown), and over half of England’s rebel-held counties and eastern ports.\n\nA second feature was dangerous minority kingship and empty royal coffers: Henry III was only nine years old, had to be crowned rapidly at Gloucester using his mother’s gold circlet, and needed loyal barons to unite around aging regent William Marshal.',
       },
     },
     miniMock: {
       title: 'Key Topic 3 Assessment: King John’s Downfall, 1205–16',
       q4a: {
-        stem: 'Describe two features of Magna Carta sealed at Runnymede in June 1215. [4 marks]',
+        stem: 'Describe two features of Magna Carta sealed at Runnymede in 1215. [4 marks]',
         wagoll1: 'One feature was protecting free people and barons against arbitrary royal justice and extortion: Clause 2 capped feudal inheritance reliefs at £100 per barony, while Clauses 39 and 40 barred unlawful imprisonment and promised never to sell or delay justice.',
         wagoll2: 'A second feature was creating an enforcement mechanism under Clause 61: twenty-five elected barons were authorised to monitor John’s compliance and legally seize royal castles and lands if the king broke his promises.',
       },
@@ -1377,185 +1382,31 @@ const QR_SHORT_LABELS = {
 
 function renderB2BackCover(booklet, totalPages = 16) {
   const { lessons } = booklet;
-  const assessmentRows = [
-    ...lessons.map((l) => {
-      const extTopic = wordTrim(l.subTitle.split('&mdash;')[0].split('—')[0], 42);
-      const extFocus =
-        l.extended.marks === 16
-          ? `<strong>Q4(c):</strong> Essay &mdash; ${extTopic} [16m]`
-          : `<strong>Q4(b):</strong> Explain Why &mdash; ${wordTrim(l.subTitle, 40)} [12m]`;
-      return {
-        enquiry: l.code,
-        q1: `<strong>Q4(a):</strong> Two Features &mdash; ${wordTrim(l.subTitle, 42)} [4m]`,
-        p1: l.pages.split('–')[1] ? `p. ${l.pages.split('–')[1]}` : l.pages,
-        max1: 4,
-        q2: extFocus,
-        p2: l.pages,
-        max2: l.extended.marks,
-      };
-    }),
-    {
-      enquiry: `KT${booklet.keyTopicNum}.W`,
-      q1: '<strong>Task A+B:</strong> 8-Event Chronology &amp; Causal Matrix [12m]',
-      p1: 'p. 12',
-      max1: 12,
-      q2: '<strong>Drills 1&ndash;2:</strong> Twin Q4(a) Two-Features Drills [8m]',
-      p2: 'p. 13',
-      max2: 8,
-    },
-    {
-      enquiry: `KT${booklet.keyTopicNum}.M`,
-      q1: '<strong>Mini-Mock Q4(a):</strong> Closed-Book Two Features [4m]',
-      p1: 'p. 14',
-      max1: 4,
-      q2: '<strong>Mini-Mock Q4(b):</strong> Closed-Book Explain Why [12m]',
-      p2: 'p. 15',
-      max2: 12,
-    },
+  const allCentrefold = [
+    ...(booklet.centrefold.leftBoxes || []),
+    ...(booklet.centrefold.rightBoxes || []),
   ];
+  const anchorIndices = [0, 1, 3, 4, 6, 7].filter((i) => i < allCentrefold.length);
+  const anchorDates = anchorIndices.map((i) => ({
+    date: allCentrefold[i].date,
+    event: allCentrefold[i].title,
+  }));
 
-  const tableBodyHtml = assessmentRows
-    .map(
-      (item) => `
-      <tr style="border-bottom: 1px dashed #cbd5e1;">
-        <td rowspan="2" style="padding: 8px 4px; text-align: center; font-weight: 900; font-size: 8.6pt; border-right: 1.2px solid #cbd5e1; background: #f0f4f9; color: #0f284e; vertical-align: middle;">
-          ${esc(item.enquiry)}
-        </td>
-        <td style="padding: 8px 7px; font-weight: 600; line-height: 1.28; border-right: 1.2px solid #cbd5e1; font-size: 7.7pt; color: #0f284e;">
-          ${item.q1}
-        </td>
-        <td style="padding: 8px 4px; text-align: center; font-weight: 800; font-size: 7.8pt; border-right: 1.2px solid #cbd5e1; white-space: nowrap; color: #0f284e;">
-          ${esc(item.p1)}
-        </td>
-        <td style="padding: 8px 4px; text-align: center; font-size: 8.6pt; font-weight: 900; border-right: 1.2px solid #cbd5e1; white-space: nowrap; color: #0f284e;">
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / ${item.max1}
-        </td>
-        <td rowspan="2" style="padding: 5px 7px; vertical-align: top; font-size: 7.5pt; background: #ffffff;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #475569; font-weight: 700; text-transform: uppercase; margin-bottom: 2px;">
-            Feedback &bull; Targets:
-          </div>
-          <div style="display: flex; flex-direction: column; justify-content: space-around; height: 21mm;">
-            <div style="border-bottom: 1px dotted #94a3b8; height: 5.2mm;"></div>
-            <div style="border-bottom: 1px dotted #94a3b8; height: 5.2mm;"></div>
-            <div style="border-bottom: 1px dotted #94a3b8; height: 5.2mm;"></div>
-            <div style="border-bottom: 1px dotted #94a3b8; height: 5.2mm;"></div>
-          </div>
-        </td>
-      </tr>
-      <tr style="border-bottom: 1.5px solid #0f284e;">
-        <td style="padding: 8px 7px; font-weight: 600; line-height: 1.28; border-right: 1.2px solid #cbd5e1; font-size: 7.7pt; color: #0f284e;">
-          ${item.q2}
-        </td>
-        <td style="padding: 8px 4px; text-align: center; font-weight: 800; font-size: 7.8pt; border-right: 1.2px solid #cbd5e1; white-space: nowrap; color: #0f284e;">
-          ${esc(item.p2)}
-        </td>
-        <td style="padding: 8px 4px; text-align: center; font-size: 8.6pt; font-weight: 900; border-right: 1.2px solid #cbd5e1; white-space: nowrap; color: #0f284e;">
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / ${item.max2}
-        </td>
-      </tr>`,
-    )
-    .join('\n');
-
-  const qrCardsHtml = [
-    ...lessons.map((l) => {
-      const lessonUrl = `${HUB_BASE}/?unit=richard_and_john&lesson=${l.lessonId}&view=lessons`;
-      const quizUrl = `${HUB_BASE}/?unit=richard_and_john&lesson=${l.lessonId}&quiz=true`;
-      return `
-        <div style="border: 1.2px solid #0f284e; border-radius: 3px; padding: 3px 2px; background: #ffffff; display: flex; flex-direction: column; align-items: center; justify-content: space-between;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">${esc(l.code)}</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #475569; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; margin-bottom: 2px;">${esc(QR_SHORT_LABELS[l.code] || wordTrim(l.subTitle, 14))}</div>
-          <div style="display: flex; flex-direction: column; align-items: center; margin-bottom: 2px; width: 100%;">
-            <div style="width: 14.5mm; height: 14.5mm; margin: 0 auto 1px auto;">${generateQrSvg(lessonUrl)}</div>
-            <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; background: #0f284e; color: #ffffff; padding: 0.5px 3px; border-radius: 2px;">Lesson Hub</span>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
-            <div style="width: 14.5mm; height: 14.5mm; margin: 0 auto 1px auto;">${generateQrSvg(quizUrl)}</div>
-            <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; background: #0f284e; color: #ffffff; padding: 0.5px 3px; border-radius: 2px;">20-Q Quiz</span>
-          </div>
-        </div>`;
-    }),
-    (() => {
-      const specUrl = `${HUB_BASE}/?unit=richard_and_john&view=lessons`;
-      const examUrl = `${HUB_BASE}/?unit=richard_and_john&view=mock-exams`;
-      return `
-        <div style="border: 1.2px solid #0f284e; border-radius: 3px; padding: 3px 2px; background: #ffffff; display: flex; flex-direction: column; align-items: center; justify-content: space-between;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">KT ${booklet.keyTopicNum} Hub</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #475569; margin-bottom: 2px;">Exam &amp; Pack</div>
-          <div style="display: flex; flex-direction: column; align-items: center; margin-bottom: 2px; width: 100%;">
-            <div style="width: 14.5mm; height: 14.5mm; margin: 0 auto 1px auto;">${generateQrSvg(specUrl)}</div>
-            <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; background: #0f284e; color: #ffffff; padding: 0.5px 3px; border-radius: 2px;">Course Hub</span>
-          </div>
-          <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
-            <div style="width: 14.5mm; height: 14.5mm; margin: 0 auto 1px auto;">${generateQrSvg(examUrl)}</div>
-            <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; background: #b91c1c; color: #ffffff; padding: 0.5px 3px; border-radius: 2px;">Paper 2B Pack</span>
-          </div>
-        </div>`;
-    })(),
-  ].join('\n');
-
-  return `
-  <div class="page page-container verso-page" id="page-${totalPages}" data-department-name="The History Department">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 5px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
-        <div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 9.4pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.8px;">
-            <span class="school-brand-target">The History Department</span>
-          </span>
-        </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f284e;">
-          KEY TOPIC ${booklet.keyTopicNum} ASSESSMENT RECORD &bull; EDEXCEL 1HI0/B2 &bull; ${esc(booklet.dateRange)}
-        </div>
-      </div>
-
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 7px 12px; background: #ffffff; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; align-items: center; flex-shrink: 0;">
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #0f284e; text-transform: uppercase; margin-right: 6px;">Pupil Name:</strong>
-          <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 14px;"></div>
-        </div>
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #0f284e; text-transform: uppercase; margin-right: 6px;">Target:</strong>
-          <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 14px;"></div>
-        </div>
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #0f284e; text-transform: uppercase; margin-right: 6px;">Current Grade:</strong>
-          <div style="flex: 1; border-bottom: 1.4px solid #0f284e; height: 14px;"></div>
-        </div>
-      </div>
-
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <table style="width: 100%; height: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
-          <thead>
-            <tr style="background: #0f284e; color: #ffffff; text-transform: uppercase; letter-spacing: 0.4px;">
-              <th style="padding: 6px 4px; text-align: center; width: 8%; font-size: 7.6pt; font-weight: 800;">Enquiry</th>
-              <th style="padding: 6px 7px; text-align: left; width: 42%; font-size: 7.6pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Assessment Component Focus</th>
-              <th style="padding: 6px 4px; text-align: center; width: 8%; font-size: 7.6pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Page</th>
-              <th style="padding: 6px 4px; text-align: center; width: 10%; font-size: 7.6pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Score</th>
-              <th style="padding: 6px 7px; text-align: left; width: 32%; font-size: 7.6pt; font-weight: 800; border-left: 1px solid rgba(255,255,255,0.25);">Teacher Comment &amp; Next Steps</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${tableBodyHtml}
-          </tbody>
-        </table>
-      </div>
-
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 5px 6px; background: #f0f4f9; flex-shrink: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.6pt; text-transform: uppercase; letter-spacing: 0.4px; color: #0f284e;">
-            &bull; Digital Learning &amp; Retrieval Hub &bull; Interactive Lessons &amp; 20-Question Quizzes
-          </strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #475569;">
-            The History Revision Hub &bull; Scan for Audio &amp; Quizzes
-          </span>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px;">
-          ${qrCardsHtml}
-        </div>
-      </div>
-
-      ${renderClassicFooter(totalPages, booklet, totalPages)}
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: 'richard_and_john',
+    examCode: 'Edexcel 1HI0/B2',
+    keyTopicNum: booklet.keyTopicNum,
+    title: booklet.title,
+    lessons: lessons.map((l) => ({
+      ...l,
+      id: l.lessonId,
+      enquiryQuestion: l.inquiryQuestion || l.enquiryQuestion,
+    })),
+    anchorDates,
+    examGuideKey: 'edexcel_p2_british',
+    totalPages,
+    footerHtml: renderClassicFooter(totalPages, booklet, totalPages),
+  });
 }
 
 const WORKBOOK_CSS = `<style>
@@ -1635,6 +1486,7 @@ const WORKBOOK_CSS = `<style>
   .interior-monochrome [style*="background: #000000"] * {
     color: #ffffff !important;
   }
+  ${getGcseBackCoverCss()}
 </style>`;
 
 function buildBookletConfig(ktKey) {
@@ -1707,6 +1559,7 @@ function buildBookletHtml(ktKey) {
     }
     window.addEventListener('DOMContentLoaded', autoFillWritingLines);
     if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;

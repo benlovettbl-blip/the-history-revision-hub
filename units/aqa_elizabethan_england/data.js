@@ -1,4 +1,5 @@
-export default {
+// Auto-generated from data/aqa_elizabethan_england.json — DO NOT EDIT MANUALLY
+const unitData = {
   "id": "aqa_elizabethan_england",
   "title": "Elizabethan England, c1568–1603",
   "subtitle": "AQA GCSE (9–1) Paper 2 Section B • British Depth Study (8145/2B/C)",
@@ -482,7 +483,7 @@ export default {
           "heading": "1558–1603: Court Life, Patronage & Royal Progresses",
           "date": "1558–1603",
           "title": "Court Life, Patronage & Royal Progresses",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Wherever the Queen stayed—at Whitehall, Hampton Court, Greenwich, or Windsor—<strong>court life</strong> formed England’s true political nerve centre. Up to a thousand nobles, gentry, musicians, and servants crowded the presence chambers. To rise in wealth or status, ambitious families needed <strong>patronage</strong>: valuable royal jobs, monopolies, leases in reversion, and titles that Elizabeth guarded carefully.</p>\n<p><span class=\"para-ref\">[2.2]</span> Every summer, Elizabeth took court life onto the road through glittering <strong>royal progresses</strong> across southern and Midland counties. Riding in open carriages through cheering towns, she escaped London summer plague and visited noble mansions such as Kenilworth Castle. Progresses turned noblemen into eager, respectful hosts who paid huge banquet costs to keep the Queen’s goodwill.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Wherever the Queen stayed—at Whitehall, Hampton Court, Greenwich, or Windsor—<strong>court life</strong> formed England’s true political nerve centre. Up to a thousand nobles, gentry, musicians, and servants crowded the presence chambers. To rise in wealth or status, ambitious families needed <strong>patronage</strong>: valuable royal jobs, tax-collecting posts, land grants, and knighthoods that Elizabeth guarded carefully.</p>\n<p><span class=\"para-ref\">[2.2]</span> Every summer, Elizabeth took court life onto the road through glittering <strong>royal progresses</strong> across southern and Midland counties. Riding in open carriages through cheering towns, she escaped London summer plague and visited noble mansions such as Kenilworth Castle. Progresses turned noblemen into eager, respectful hosts who paid huge banquet costs to keep the Queen’s goodwill.</p>",
           "prose_hash": "04baf8c0d076",
           "concept_widget": {
             "type": "stepper_cards",
@@ -520,7 +521,7 @@ export default {
               }
             ]
           },
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Wherever the Queen stayed—at Whitehall, Hampton Court, Greenwich, or Windsor—<strong>court life</strong> formed England’s true political nerve centre. Up to a thousand nobles, gentry, musicians, and servants crowded the presence chambers. To rise in wealth or status, ambitious families needed <strong>patronage</strong>: valuable royal jobs, monopolies, leases in reversion, and titles that Elizabeth guarded carefully.</p>\n<p><span class=\"para-ref\">[2.2]</span> Every summer, Elizabeth took court life onto the road through glittering <strong>royal progresses</strong> across southern and Midland counties. Riding in open carriages through cheering towns, she escaped London summer plague and visited noble mansions such as Kenilworth Castle. Progresses turned noblemen into eager, respectful hosts who paid huge banquet costs to keep the Queen’s goodwill.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Wherever the Queen stayed—at Whitehall, Hampton Court, Greenwich, or Windsor—<strong>court life</strong> formed England’s true political nerve centre. Up to a thousand nobles, gentry, musicians, and servants crowded the presence chambers. To rise in wealth or status, ambitious families needed <strong>patronage</strong>: valuable royal jobs, tax-collecting posts, land grants, and knighthoods that Elizabeth guarded carefully.</p>\n<p><span class=\"para-ref\">[2.2]</span> Every summer, Elizabeth took court life onto the road through glittering <strong>royal progresses</strong> across southern and Midland counties. Riding in open carriages through cheering towns, she escaped London summer plague and visited noble mansions such as Kenilworth Castle. Progresses turned noblemen into eager, respectful hosts who paid huge banquet costs to keep the Queen’s goodwill.</p>"
         },
         {
           "id": "aqa_elizabethan_england_l1_b3",
@@ -597,7 +598,7 @@ export default {
           "level_4": "Elizabeth used court life and patronage—granting offices, titles, and trade monopolies—to reward loyalty, while summer royal progresses let subjects see her splendour while noble hosts paid her household bills.",
           "spec_focus": "court life • patronage • royal progresses • palaces • loyalty",
           "heading": "How did court life, patronage, and royal progresses strengthen Elizabeth’s rule?",
-          "prose_hash": "49574fd608"
+          "prose_hash": "6c7eb47054"
         },
         {
           "step": 3,
@@ -682,7 +683,7 @@ export default {
             "summary": "Elizabeth used court life and patronage—granting offices, titles, and trade monopolies—to reward loyalty, while summer royal progresses let subjects see her splendour while noble hosts paid her household bills.",
             "connective": "Bound ambitious landowners directly to the Queen’s goodwill in London and across English counties.",
             "paraRef": "[2.1]–[2.2]",
-            "prose_hash": "49574fd608"
+            "prose_hash": "6c7eb47054"
           },
           {
             "step": 3,
@@ -738,9 +739,7 @@ export default {
           "question": "What does Source A reveal about how Elizabeth controlled ambitious courtiers?",
           "model_answer": "Source A reveals that Elizabeth actively created and balanced court factions, keeping ministers respectful by distributing or withholding royal patronage whenever she judged fit.",
           "context": "Naunton observed Elizabeth’s court directly during the 1590s before serving under James I.",
-          "discussion_prompt": "What were the advantages—and hidden dangers—of ruling \"by faction and parties\" once older ministers died?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_1_sA.mp3",
-          "studio_voice_label": "Sir Robert Naunton Recalls Eliza…"
+          "discussion_prompt": "What were the advantages—and hidden dangers—of ruling \"by faction and parties\" once older ministers died?"
         },
         {
           "id": "aqa_elizabethan_england_l1_src_b",
@@ -770,9 +769,7 @@ export default {
           "question": "What does Source C show about how royal patronage reached ordinary county families?",
           "model_answer": "Source C shows that even distant Yorkshire gentry relied on London patronage networks tied to Burghley’s clerks for offices, while gentry women exercised real local authority caring for tenants.",
           "context": "Margaret Hoby managed a large northern estate, oversaw medical care for villagers, and tracked court news from London.",
-          "discussion_prompt": "Why is a gentry woman’s private diary valuable evidence alongside official court portraits?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_1_sC.mp3",
-          "studio_voice_label": "Lady Margaret Hoby’s Yorkshire G…"
+          "discussion_prompt": "Why is a gentry woman’s private diary valuable evidence alongside official court portraits?"
         },
         {
           "id": "aqa_elizabethan_england_l1_src_d",
@@ -786,9 +783,7 @@ export default {
           "question": "How does Source D challenge the claim that ministers dictated Elizabethan policy?",
           "model_answer": "Source D proves that even her powerful Principal Secretary Walsingham could not force Elizabeth to act against her cautious judgement when her crown was at stake.",
           "context": "Walsingham often clashed respectfully with Elizabeth when she delayed money for intelligence or European Protestants.",
-          "discussion_prompt": "Why did Elizabeth’s caution frustrate Protestant councillors like Walsingham yet often protect England from bankruptcy?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_1_sD.mp3",
-          "studio_voice_label": "Sir Francis Walsingham Warns a C…"
+          "discussion_prompt": "Why did Elizabeth’s caution frustrate Protestant councillors like Walsingham yet often protect England from bankruptcy?"
         },
         {
           "id": "aqa_elizabethan_england_l1_src_e",
@@ -802,9 +797,7 @@ export default {
           "question": "What does Source E suggest about the impact of royal progresses on ordinary subjects?",
           "model_answer": "Source E shows that royal progresses turned distant monarchy into an unforgettable face-to-face spectacle, building personal loyalty among ordinary villagers as well as gentry hosts.",
           "context": "During her 1578 progress through Suffolk and Norfolk, Elizabeth met crowds, watched civic pageants, and knighted loyal local squires.",
-          "discussion_prompt": "Why might a glowing eyewitness account omit the financial burden progresses placed on towns and hosts?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_1_sE.mp3",
-          "studio_voice_label": "A Yeoman Witness Describes a Roy…"
+          "discussion_prompt": "Why might a glowing eyewitness account omit the financial burden progresses placed on towns and hosts?"
         }
       ],
       "vocab": [
@@ -951,9 +944,9 @@ export default {
           "question": "Why was Elizabeth I imprisoned inside the Tower of London for eight weeks in 1554?",
           "options": [
             "Suspect rebels linked her to plots against Mary I",
-            "She refused to attend Catholic Mass with Mary I",
-            "She marched armed retainers across the border",
-            "She publicly opposed Henry VIII’s church laws"
+            "She refused to speak French at court",
+            "She invaded Scotland with Robert Dudley",
+            "She opposed Henry VIII’s church laws"
           ],
           "a": "Suspect rebels linked her to plots against Mary I",
           "answer": "Suspect rebels linked her to plots against Mary I",
@@ -995,10 +988,10 @@ export default {
           "q": "How did Elizabeth I usually handle pressure to enter costly wars or rash choices?",
           "question": "How did Elizabeth I usually handle pressure to enter costly wars or rash choices?",
           "options": [
-            "She acted hastily without Privy Council advice",
+            "She acted hastily without advice",
             "She stayed cautious and preferred to delay",
-            "She handed war decisions over to Parliament",
-            "She disbanded her royal court at Whitehall"
+            "She handed power to Parliament",
+            "She disbanded her royal court"
           ],
           "a": "She stayed cautious and preferred to delay",
           "answer": "She stayed cautious and preferred to delay",
@@ -1025,10 +1018,10 @@ export default {
           "q": "What was royal patronage in Elizabethan court life?",
           "question": "What was royal patronage in Elizabethan court life?",
           "options": [
-            "Selling cathedral bells to Spanish merchants",
+            "Selling church bells to Spain",
             "Valuable royal jobs, land grants, and knighthoods",
-            "Paying weekly parish rates to elderly villagers",
-            "Holding annual elections for Privy Councillors"
+            "Paying parish taxes to the poor",
+            "Electing members of the Privy Council"
           ],
           "a": "Valuable royal jobs, land grants, and knighthoods",
           "answer": "Valuable royal jobs, land grants, and knighthoods",
@@ -1040,10 +1033,10 @@ export default {
           "q": "Why did Queen Elizabeth I undertake summer royal progresses into southern and Midland counties?",
           "question": "Why did Queen Elizabeth I undertake summer royal progresses into southern and Midland counties?",
           "options": [
-            "To inspect coastal ports and collect naval ship taxes personally",
+            "To collect ship taxes personally",
             "To escape London plague and make noble hosts pay her bills",
-            "To lead English cavalry regiments personally into northern France",
-            "To punish rebellious barons by closing down their country houses"
+            "To lead armies into France",
+            "To close down country mansions"
           ],
           "a": "To escape London plague and make noble hosts pay her bills",
           "answer": "To escape London plague and make noble hosts pay her bills",
@@ -1146,9 +1139,9 @@ export default {
           "question": "How did Sir Francis Walsingham protect Queen Elizabeth I from Catholic assassins?",
           "options": [
             "He built a permanent spy network intercepting coded letters",
-            "He hired foreign Spanish warships to patrol the English Channel",
-            "He banished all Catholic MPs permanently from Whitehall debates",
-            "He persuaded Queen Elizabeth to cancel all summer royal progresses"
+            "He hired Spanish galleons to patrol Dover",
+            "He banished all MPs from Whitehall",
+            "He cancelled royal progresses permanently"
           ],
           "a": "He built a permanent spy network intercepting coded letters",
           "answer": "He built a permanent spy network intercepting coded letters",
@@ -1191,9 +1184,9 @@ export default {
           "question": "How did Elizabeth I keep control when Burghley, Leicester, and Walsingham disagreed?",
           "options": [
             "She played rival ministers off and kept the final vote",
-            "She handed all war and tax decisions over to Burghley alone",
-            "She dismissed the entire Privy Council at Whitehall in 1580",
-            "She allowed the House of Commons to vote out her ministers"
+            "She handed all decisions to Burghley alone",
+            "She dismissed the Privy Council in 1580",
+            "She let Parliament pick her ministers"
           ],
           "a": "She played rival ministers off and kept the final vote",
           "answer": "She played rival ministers off and kept the final vote",
@@ -1206,9 +1199,9 @@ export default {
           "question": "Why did Elizabeth send angry warning letters to Robert Dudley in 1586?",
           "options": [
             "He accepted command in the Netherlands without permission",
-            "He secretly offered to sell Nonsuch Palace to French envoys",
-            "He refused to attend Privy Council meetings at Whitehall Palace",
-            "He backed Pope Pius V’s bull during the Northern Rebellion"
+            "He sold Nonsuch Palace to France",
+            "He refused to attend Whitehall",
+            "He joined the Papal conspiracy"
           ],
           "a": "He accepted command in the Netherlands without permission",
           "answer": "He accepted command in the Netherlands without permission",
@@ -1235,10 +1228,10 @@ export default {
           "q": "Why did Elizabeth’s balanced circle of ministers work well until around 1590?",
           "question": "Why did Elizabeth’s balanced circle of ministers work well until around 1590?",
           "options": [
-            "Elizabeth governed alone without calling any Parliament until after 1590",
+            "England had no Parliament before 1590",
             "Cautious Burghley balanced bold Leicester and Walsingham until they died",
-            "Foreign Catholic monarchs funded most English court expenses in the 1580s",
-            "Elizabeth retired permanently to Kenilworth Castle and ruled through envoys"
+            "Foreign monarchs paid all court costs",
+            "Elizabeth retired to Kenilworth Castle"
           ],
           "a": "Cautious Burghley balanced bold Leicester and Walsingham until they died",
           "answer": "Cautious Burghley balanced bold Leicester and Walsingham until they died",
@@ -1269,33 +1262,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in recognising that Tudor patriarchal attitudes doubted female rule and that male councillors carried huge daily workloads. William Cecil (Lord Burghley) served forty years managing finances and Parliament, while Sir Francis Walsingham ran a European spy service from 1573 protecting Elizabeth from Catholic plots.</p><p>However, calling Elizabeth a passive \"figurehead\" is deeply unconvincing. Shaped by her dangerous youth and humanist education, she held the final casting vote on war, religion, and marriage. She balanced cautious advisers like Burghley and Christopher Hatton against militant Protestants like Walsingham and Robert Dudley, furiously rebuking Dudley in 1586 for taking Dutch command unasked. Nor were patronage or progresses empty entertainment: controlling monopolies, offices, and costly Kenilworth-style visits forced nobles to compete for royal goodwill. Overall, ministers advised, but Elizabeth firmly ruled.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing only in recognising the heavy workload carried by Elizabeth’s leading Privy Councillors. William Cecil (Lord Burghley) served for forty years as Secretary of State and Lord High Treasurer, balancing accounts and steering Parliament, while Sir Francis Walsingham built a Europe-wide spy service from 1573 that protected the Queen from Catholic plots. Tudor patriarchal assumptions genuinely meant some male councillors expected a female monarch to lean heavily on their advice.</p><p>However, Interpretation A is largely unconvincing because it underestimates Elizabeth’s personal command over both policy and patronage. Forged by her dangerous childhood background and humanist education in six languages, Elizabeth consistently retained the final casting vote on war, religion, and marriage. She deliberately balanced cautious advisers such as Burghley and Sir Christopher Hatton against militant Protestants like Robert Dudley (Earl of Leicester) and Walsingham so no faction could corner her. When Leicester accepted command in the Netherlands without permission in 1586, Elizabeth furiously rebuked him and asserted total supremacy.</p><p>Furthermore, dismissing royal patronage and summer progresses as empty entertainment misses how Tudor power actually worked. Controlling offices, titles, and land grants forced ambitious nobles to compete for Elizabeth’s goodwill at Whitehall and Hampton Court, while progresses let her showcase majesty across provincial England at noble hosts’ expense. Therefore, while ministers advised and administered, Interpretation A seriously understates Elizabeth’s firm personal control.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is partly convincing because William Cecil and Sir Francis Walsingham were very powerful ministers who handled daily finances and spies. However, it is wrong to call Elizabeth a weak figurehead because she spoke six languages, chose her own councillors, and rebuked Robert Dudley when he disobeyed her in 1586.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in recognising how much daily work Elizabeth’s leading Privy Councillors handled and that Tudor society doubted female rulers. William Cecil (Lord Burghley) ran royal finances for forty years, while Sir Francis Walsingham built a Europe-wide spy service from 1573 to uncover Catholic plots.</p><p>However, calling Elizabeth a \"figurehead\" is unconvincing because she made the final decisions on war, religion, and marriage. She balanced rival advisers like Burghley and Robert Dudley, and used patronage and summer progresses to keep ambitious nobles loyal to her will.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in recognising that Tudor patriarchal attitudes doubted female rule and that male councillors carried huge daily workloads. William Cecil (Lord Burghley) served forty years managing finances and Parliament, while Sir Francis Walsingham ran a European spy service from 1573 protecting Elizabeth from Catholic plots.</p><p>However, calling Elizabeth a passive \"figurehead\" is deeply unconvincing. Shaped by her dangerous youth and humanist education, she held the final casting vote on war, religion, and marriage. She balanced cautious advisers like Burghley and Christopher Hatton against militant Protestants like Walsingham and Robert Dudley, furiously rebuking Dudley in 1586 for taking Dutch command unasked. Nor were patronage or progresses empty entertainment: controlling monopolies, offices, and costly Kenilworth-style visits forced nobles to compete for royal goodwill. Overall, ministers advised, but Elizabeth firmly ruled.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says William Cecil and Walsingham really controlled Elizabeth because she was a woman. However, Elizabeth was very clever, spoke six languages, and imprisoned nobles if they disobeyed her.",
+            "tier_5m": "Interpretation A has some truth because key ministers like William Cecil (Lord Burghley) and Francis Walsingham handled huge amounts of daily work, finances, and intelligence. However, it is unconvincing overall because Elizabeth regularly overruled her Council—delaying costly wars, choosing her own favourites like Robert Dudley, and using patronage and progresses to bind nobles personally to her will.",
+            "tier_8m": "<p>Interpretation A is convincing only in recognising the heavy workload carried by Elizabeth’s leading Privy Councillors. William Cecil (Lord Burghley) served for forty years as Secretary of State and Lord High Treasurer, balancing accounts and steering Parliament, while Sir Francis Walsingham built a Europe-wide spy service from 1573 that protected the Queen from Catholic plots. Tudor patriarchal assumptions genuinely meant some male councillors expected a female monarch to lean heavily on their advice.</p><p>However, Interpretation A is largely unconvincing because it underestimates Elizabeth’s personal command over both policy and patronage. Forged by her dangerous childhood background and humanist education in six languages, Elizabeth consistently retained the final casting vote on war, religion, and marriage. She deliberately balanced cautious advisers such as Burghley and Sir Christopher Hatton against militant Protestants like Robert Dudley (Earl of Leicester) and Walsingham so no faction could corner her. When Leicester accepted command in the Netherlands without permission in 1586, Elizabeth furiously rebuked him and asserted total supremacy.</p><p>Furthermore, dismissing royal patronage and summer progresses as empty entertainment misses how Tudor power actually worked. Controlling offices, titles, and land grants forced ambitious nobles to compete for Elizabeth’s goodwill at Whitehall and Hampton Court, while progresses let her showcase majesty across provincial England at noble hosts’ expense. Therefore, while ministers advised and administered, Interpretation A seriously understates Elizabeth’s firm personal control.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -1314,34 +1286,13 @@ export default {
           "question": "Q2. Explain what was important about patronage and royal progresses in Elizabethan England. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Royal patronage was politically vital because Elizabeth lacked a standing army or salaried national bureaucracy, relying instead on nobles and gentry to govern voluntarily. By tightly controlling coveted Crown posts, leases in reversion, titles, and monopolies, she gave ambitious courtiers a direct financial stake in loyalty. Spreading rewards carefully across rival circles around Lord Burghley, Christopher Hatton, and Robert Dudley also prevented any single faction from dominating court politics.</p><p>Equally important, annual summer progresses extended royal authority beyond Whitehall into southern and Midland shires. Travelling visibly in open carriages escaped summer London plague while compelling wealthy noble hosts at mansions like Kenilworth Castle to absorb huge hospitality bills. Crucially, cheering market-town crowds saw their female monarch in splendour, binding provincial elites and ordinary subjects to the Crown across her reign.</p>",
+          "model": "<p>Royal patronage was politically vital because Tudor England lacked a standing royal army or salaried national bureaucracy, meaning Elizabeth relied on powerful nobles and gentry to govern voluntarily. By controlling coveted Crown appointments—such as Privy Council seats, bishoprics, land leases, and trade monopolies—she gave ambitious courtiers a massive financial stake in staying loyal. Distributing rewards across competing circles around Burghley, Hatton, and Robert Dudley also prevented any single noble faction from monopolising court power or building a rival regional following.</p><p>Equally important, summer royal progresses extended court life beyond Whitehall and Hampton Court into the shires. Each summer Elizabeth travelled with hundreds of courtiers through southern and Midland counties, staying at grand houses such as Kenilworth Castle. This solved two major governance challenges simultaneously: it spared the Queen London’s summer plague while forcing wealthy hosts to absorb huge hospitality expenses, keeping noble fortunes busy serving the Crown. At the same time, riding visibly through cheering market towns transformed a distant female monarch into a living presence for ordinary subjects, reinforcing loyalty and awe across England.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Patronage was important because Elizabeth gave royal jobs, titles, and monopolies to nobles who stayed loyal to her at Whitehall and Hampton Court. Royal progresses were also important because travelling around southern counties every summer saved the Queen money, avoided London plague, and made rich hosts pay for huge royal banquets.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Royal patronage was important because Tudor England had no standing army or paid civil service, so Elizabeth needed noble support to govern. Giving out royal jobs, titles, and monopolies kept ambitious courtiers competing peacefully for her goodwill at Whitehall rather than plotting against her.</p><p>Summer royal progresses were also important because travelling through southern and Midland counties let Elizabeth escape London’s summer plague and inspect noble households like Kenilworth Castle. Making wealthy hosts pay enormous banquet bills weakened their spare wealth while letting ordinary townspeople cheer their Queen in person.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Royal patronage was politically vital because Elizabeth lacked a standing army or salaried national bureaucracy, relying instead on nobles and gentry to govern voluntarily. By tightly controlling coveted Crown posts, leases in reversion, titles, and monopolies, she gave ambitious courtiers a direct financial stake in loyalty. Spreading rewards carefully across rival circles around Lord Burghley, Christopher Hatton, and Robert Dudley also prevented any single faction from dominating court politics.</p><p>Equally important, annual summer progresses extended royal authority beyond Whitehall into southern and Midland shires. Travelling visibly in open carriages escaped summer London plague while compelling wealthy noble hosts at mansions like Kenilworth Castle to absorb huge hospitality bills. Crucially, cheering market-town crowds saw their female monarch in splendour, binding provincial elites and ordinary subjects to the Crown across her reign.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "Patronage and progresses were important because Elizabeth gave jobs to nobles she liked and stayed at their big houses every summer so she did not have to pay for food.",
+            "tier_5m": "Patronage was important because giving out offices, titles, and monopolies kept ambitious nobles loyal and competing for Elizabeth’s favour instead of rebelling. Royal progresses were also important because travelling through southern and Midland counties each summer let Elizabeth inspect local lords, project royal splendour to ordinary subjects, and shift the cost of feeding her court onto wealthy hosts.",
+            "tier_8m": "<p>Royal patronage was politically vital because Tudor England lacked a standing royal army or salaried national bureaucracy, meaning Elizabeth relied on powerful nobles and gentry to govern voluntarily. By controlling coveted Crown appointments—such as Privy Council seats, bishoprics, land leases, and trade monopolies—she gave ambitious courtiers a massive financial stake in staying loyal. Distributing rewards across competing circles around Burghley, Hatton, and Robert Dudley also prevented any single noble faction from monopolising court power or building a rival regional following.</p><p>Equally important, summer royal progresses extended court life beyond Whitehall and Hampton Court into the shires. Each summer Elizabeth travelled with hundreds of courtiers through southern and Midland counties, staying at grand houses such as Kenilworth Castle. This solved two major governance challenges simultaneously: it spared the Queen London’s summer plague while forcing wealthy hosts to absorb huge hospitality expenses, keeping noble fortunes busy serving the Crown. At the same time, riding visibly through cheering market towns transformed a distant female monarch into a living presence for ordinary subjects, reinforcing loyalty and awe across England.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         }
       ],
       "teacher_notes": {
@@ -1452,10 +1403,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Spending half of Paper 2B essays on pre-1568 Accession/1559 background instead of post-1568 governance.",
-            "correction": "Keep 1558–59 purely as brief context and anchor arguments after c1568."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -1494,7 +1441,7 @@ export default {
             "step": 1,
             "date": "1533–1568",
             "heading": "Background & Character",
-            "img": "/images/aqa_elizabethan_england/cinema/c01_tower_of_london_hollar.jpg",
+            "img": "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg",
             "mode": "contain",
             "stat": "6 Languages • Tower Survivor (1554)",
             "html": "<strong>Elizabeth I</strong> combined humanist scholarship with cautious political <strong>character</strong> forged during dangerous <strong>background</strong> years under Henry VIII and Mary I.",
@@ -1545,8 +1492,8 @@ export default {
             "num": 3,
             "step": 3,
             "date": "1558–1598",
-            "heading": "Burghley & Christopher Hatton",
-            "img": "/images/aqa_elizabethan_england/cinema/c02_burghley_house_exterior.jpg",
+            "heading": "William Cecil (Lord Burghley) &",
+            "img": "/images/aqa_elizabethan_england/l01_christopher_hatton.jpg",
             "mode": "caviglioli_svg",
             "stat": "40 Years Service • Burghley & Hatton",
             "html": "<strong>William Cecil (Lord Burghley)</strong> steered finance and policy for forty years, while <strong>Sir Christopher Hatton</strong> rose from court dancer to Lord Chancellor.",
@@ -1570,7 +1517,7 @@ export default {
             "step": 4,
             "date": "1568–1590",
             "heading": "Francis Walsingham & Robert Dudley",
-            "img": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
+            "img": "/images/aqa_elizabethan_england/l01_nonsuch_palace_1568.jpg",
             "mode": "contain",
             "stat": "50+ European Spies • Leicester’s Favour",
             "html": "<strong>Sir Francis Walsingham</strong> ran England’s spy network against Catholic assassins, while <strong>Robert Dudley, Earl of Leicester</strong> pushed bold Protestant policies.",
@@ -1587,7 +1534,7 @@ export default {
             "step": 5,
             "date": "1568–1590s",
             "heading": "Controlled Balance Among Ministers",
-            "img": "/images/aqa_elizabethan_england/elizabeth_procession_1601.jpg",
+            "img": "/images/aqa_elizabethan_england/elizabeth_darnley_portrait.jpg",
             "mode": "caviglioli_svg",
             "stat": "Divide & Rule • Final Royal Vote",
             "html": "Elizabeth balanced <strong>Burghley’s</strong> caution against <strong>Leicester</strong> and <strong>Walsingham</strong> so no minister could ever corner her royal decisions.",
@@ -1612,16 +1559,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "c1568–1590s",
-            "heading": "Big Judgement: Personal Command",
-            "img": "/images/aqa_elizabethan_england/l01_nonsuch_palace_1568.jpg",
+            "heading": "AQA Paper 2B Exam & Judgement",
+            "img": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Patronage • Balance • Royal Veto",
-            "html": "Elizabeth ruled firmly by balancing rival ministers—<strong>Burghley</strong>, <strong>Walsingham</strong>, <strong>Dudley</strong>, and <strong>Hatton</strong>—while keeping final patronage in her own hands.",
-            "spoken": "Elizabeth ruled firmly by balancing rival ministers—Burghley, Walsingham, Dudley, and Hatton—while keeping final patronage in her own hands.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about patronage and royal progresses in Elizabethan England. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -1676,8 +1623,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_01_visual_story.html",
-        "num": "01"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_01_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which tool did Elizabeth I rely on MOST to keep her court and ministers loyal?",
@@ -1995,9 +1941,7 @@ export default {
           "question": "What complaint does Source A raise about limits on freedom of speech in Elizabeth’s Parliament?",
           "model_answer": "Source A argues that MPs could not debate honestly when royal warnings made them afraid of displeasing Queen Elizabeth, showing tight limits on parliamentary freedom of speech.",
           "context": "MPs themselves interrupted Wentworth’s 1576 speech and briefly committed him to the Tower before Elizabeth released him.",
-          "discussion_prompt": "Why did fellow MPs—not just the Queen—stop Wentworth mid-speech in 1576?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sA.mp3",
-          "studio_voice_label": "Peter Wentworth Challenges the Q…"
+          "discussion_prompt": "Why did fellow MPs—not just the Queen—stop Wentworth mid-speech in 1576?"
         },
         {
           "id": "aqa_elizabethan_england_l2_src_b",
@@ -2011,9 +1955,7 @@ export default {
           "question": "Why did monopolies provoke such fierce anger in the 1601 Parliament according to Source B?",
           "model_answer": "Source B reveals that monopolies on basic goods caused acute hardship for ordinary shoppers, leading MPs to mock royal patents sarcastically and warn that even daily bread might soon be monopolised.",
           "context": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch.",
-          "discussion_prompt": "Why did Elizabeth choose to surrender on monopolies in 1601 rather than jail protesters as she had jailed Wentworth?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sB.mp3",
-          "studio_voice_label": "MPs Protest Over Monopolies in t…"
+          "discussion_prompt": "Why did Elizabeth choose to surrender on monopolies in 1601 rather than jail protesters as she had jailed Wentworth?"
         },
         {
           "id": "aqa_elizabethan_england_l2_src_c",
@@ -2027,9 +1969,7 @@ export default {
           "question": "How does Source C demonstrate the vital role of JPs in Elizabethan local government?",
           "model_answer": "Source C proves the Privy Council relied directly on local JPs to inspect grain supplies, curb food profiteering, and police disorder across English parishes.",
           "context": "During the terrible harvests of 1594–97, the Privy Council issued its Book of Orders requiring JPs to regulate town corn markets.",
-          "discussion_prompt": "What happened if wealthy local JPs were themselves grain farmers who disliked capping corn prices?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sC.mp3",
-          "studio_voice_label": "Privy Council Orders to County J…"
+          "discussion_prompt": "What happened if wealthy local JPs were themselves grain farmers who disliked capping corn prices?"
         },
         {
           "id": "aqa_elizabethan_england_l2_src_d",
@@ -2059,9 +1999,7 @@ export default {
           "question": "What does Source E reveal about how court patronage could hurt ordinary English families?",
           "model_answer": "Source E illustrates that when Elizabeth rewarded courtiers with monopolies on essentials like salt, prices multiplied sharply and harmed small tradesmen and working households.",
           "context": "Artisans, fishermen, and urban householders relied heavily on cheap salt to preserve meat and fish through winter.",
-          "discussion_prompt": "How does reading a tradesman’s grievance alongside Elizabeth’s Golden Speech deepen our view of late Tudor rule?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_2_sE.mp3",
-          "studio_voice_label": "A Surrey Mustard-Maker Petitions…"
+          "discussion_prompt": "How does reading a tradesman’s grievance alongside Elizabeth’s Golden Speech deepen our view of late Tudor rule?"
         }
       ],
       "vocab": [
@@ -2227,9 +2165,9 @@ export default {
           "question": "What did Elizabeth mean by her \"royal prerogative\"?",
           "options": [
             "Exclusive royal authority over marriage, religion, and war",
-            "The power of county JPs to set national war taxes in Parliament",
-            "The House of Commons’ right to elect senior Privy Councillors",
-            "A royal charter granting London merchants duty-free wool exports"
+            "The right of JPs to set county taxes",
+            "The Commons’ right to elect Privy Councillors",
+            "Free trade for London merchants"
           ],
           "a": "Exclusive royal authority over marriage, religion, and war",
           "answer": "Exclusive royal authority over marriage, religion, and war",
@@ -2242,9 +2180,9 @@ export default {
           "question": "How did Elizabeth respond when Privy Councillors pressed her to act before she wished?",
           "options": [
             "She often stayed away or overruled their petitions",
-            "She permanently dismissed the entire Privy Council at Whitehall",
-            "She allowed the House of Commons to appoint new councillors",
-            "She signed every Parliamentary bill immediately without reading"
+            "She dissolved the Privy Council forever",
+            "She let the Commons appoint replacements",
+            "She signed every bill at once"
           ],
           "a": "She often stayed away or overruled their petitions",
           "answer": "She often stayed away or overruled their petitions",
@@ -2377,9 +2315,9 @@ export default {
           "question": "Why did Elizabeth grant courtiers royal monopolies during the 1590s?",
           "options": [
             "Unable to afford cash rewards, she gave exclusive licences",
-            "Parliament abolished all royal customs duties on English wool",
-            "Wealthy London merchants petitioned the Queen for higher prices",
-            "Spain demanded free English port access under the 1585 treaty"
+            "Parliament banned Crown customs duties",
+            "London merchants requested higher prices",
+            "Spain demanded free English trade"
           ],
           "a": "Unable to afford cash rewards, she gave exclusive licences",
           "answer": "Unable to afford cash rewards, she gave exclusive licences",
@@ -2392,9 +2330,9 @@ export default {
           "question": "Which everyday household goods soared in price due to 1590s monopolies?",
           "options": [
             "Salt, starch, iron, glass, and vinegar",
-            "French claret wine, Flemish lace, and sugar",
-            "Welsh sea coal and pewter drinking mugs",
-            "Italian silk stockings, velvet, and spices"
+            "Tea, coffee, and porcelain",
+            "Coal and steam engines",
+            "Silk stockings from China"
           ],
           "a": "Salt, starch, iron, glass, and vinegar",
           "answer": "Salt, starch, iron, glass, and vinegar",
@@ -2407,9 +2345,9 @@ export default {
           "question": "How did Elizabeth settle the furious 1601 Parliament row over monopolies?",
           "options": [
             "She cancelled the worst monopolies and gave her Golden Speech",
-            "She arrested all four hundred MPs inside Westminster Hall",
-            "She ordered MPs home and refused to summon Parliament ever again",
-            "She transferred every contested monopoly to the Earl of Essex"
+            "She arrested all 400 MPs",
+            "She refused to summon Parliament ever again",
+            "She handed monopolies to the Earl of Essex"
           ],
           "a": "She cancelled the worst monopolies and gave her Golden Speech",
           "answer": "She cancelled the worst monopolies and gave her Golden Speech",
@@ -2437,9 +2375,9 @@ export default {
           "question": "What was the main duty of a county Lord Lieutenant in Elizabethan local government?",
           "options": [
             "Commanding county trained-band militias and warning beacons",
-            "Fixing parish bread prices and local wages at Quarter Sessions",
-            "Collecting extraordinary parliamentary subsidies across London wards",
-            "Inspecting Latin grammar books inside Oxford and Cambridge colleges"
+            "Fixing bread prices at Quarter Sessions",
+            "Collecting parliamentary subsidies in London",
+            "Teaching Cambridge Latin"
           ],
           "a": "Commanding county trained-band militias and warning beacons",
           "answer": "Commanding county trained-band militias and warning beacons",
@@ -2451,10 +2389,10 @@ export default {
           "q": "Who carried out daily judicial and administrative duties in counties as Justices of the Peace (JPs)?",
           "question": "Who carried out daily judicial and administrative duties in counties as Justices of the Peace (JPs)?",
           "options": [
-            "Salaried royal judges sent from London",
+            "Salaried royal soldiers",
             "Unpaid wealthy county gentlemen",
-            "Foreign Spanish diplomats at court",
-            "Elected parish craftsmen and farmers"
+            "Spanish diplomats",
+            "Parish apprentices"
           ],
           "a": "Unpaid wealthy county gentlemen",
           "answer": "Unpaid wealthy county gentlemen",
@@ -2482,9 +2420,9 @@ export default {
           "question": "Why were unpaid JPs willing to carry out so many Privy Council orders?",
           "options": [
             "Serving unpaid brought prestige and local power",
-            "Elizabeth paid every county JP a generous £1,000 salary",
-            "Refusing appointment carried automatic treason execution",
-            "Every JP received a lucrative royal monopoly on salt"
+            "Elizabeth paid each JP £1,000 a year",
+            "Refusal meant automatic execution",
+            "JPs received monopolies on salt"
           ],
           "a": "Serving unpaid brought prestige and local power",
           "answer": "Serving unpaid brought prestige and local power",
@@ -2507,34 +2445,13 @@ export default {
           "question": "Q2. Explain what was important about the Privy Council and Justices of the Peace (JPs) in governing Elizabethan England. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>The Privy Council was essential as the central steering engine of Elizabethan government. Trimming Mary I’s sprawling council to between twelve and nineteen skilled nobles and lawyers meeting almost daily at Whitehall allowed rapid coordination on foreign policy, national security, and trade. Sitting in both Houses, councillors like Burghley and Hatton steered vital war subsidies through Parliament, yet Elizabeth guarded her royal prerogative by overruling unanimous Council advice whenever she chose.</p><p>However, Whitehall decrees depended entirely on local Justices of the Peace (JPs), because England possessed no salaried police force or civil service. Meeting four times yearly at Quarter Sessions, unpaid county gentlemen judged thefts, fined Catholic recusants, regulated grain and wages, and supervised parish poor relief alongside noble Lords Lieutenant. Granting unpaid authority brought prestige, binding county gentry firmly to Crown stability.</p>",
+          "model": "<p>The Privy Council was essential as the central steering wheel of Elizabethan government. By trimming Mary I’s sprawling body down to twelve to nineteen capable nobles and administrators meeting almost daily at Whitehall, Elizabeth ensured rapid coordination on foreign policy, national security, and parliamentary bills. Crucially, while Burghley, Walsingham, and Hatton debated sharply and managed Parliament’s subsidies, Elizabeth kept her royal prerogative intact by consulting or overruling councillors as she judged fit.</p><p>However, Privy Council orders would have remained parchment letters without local Justices of the Peace (JPs). Because England had no paid national police force or standing civil service, unpaid county gentlemen executed Crown policy across every parish. Meeting four times yearly at Quarter Sessions courts, JPs judged thefts, regulated grain and wage rates during 1590s famines, policed religious recusancy, and supervised parish poor relief, while noble Lords Lieutenant readied local militias. Rewarding county gentlemen with unpaid authority bound provincial elites loyally to London, creating remarkably stable two-tier government.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>The Privy Council was important because twelve to nineteen trusted nobles and lawyers met almost daily at Whitehall to advise Elizabeth on war, religion, and Parliament. Justices of the Peace were important in every county because unpaid gentlemen held Quarter Sessions courts to punish thefts, fix bread prices, and check poor relief.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>The Privy Council was important as the daily centre of Elizabethan government. Elizabeth trimmed Mary I’s sprawling council to between twelve and nineteen capable advisers who oversaw diplomacy, national security, and trade regulations, while councillors like Cecil and Hatton guided royal tax bills through Parliament.</p><p>Justices of the Peace (JPs) were just as important locally because England had no paid national police force. Meeting four times yearly at Quarter Sessions, unpaid county gentlemen judged thefts, fined Catholic recusants, fixed local wages, and oversaw poor relief—binding provincial gentry loyally to Elizabeth’s Crown.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>The Privy Council was essential as the central steering engine of Elizabethan government. Trimming Mary I’s sprawling council to between twelve and nineteen skilled nobles and lawyers meeting almost daily at Whitehall allowed rapid coordination on foreign policy, national security, and trade. Sitting in both Houses, councillors like Burghley and Hatton steered vital war subsidies through Parliament, yet Elizabeth guarded her royal prerogative by overruling unanimous Council advice whenever she chose.</p><p>However, Whitehall decrees depended entirely on local Justices of the Peace (JPs), because England possessed no salaried police force or civil service. Meeting four times yearly at Quarter Sessions, unpaid county gentlemen judged thefts, fined Catholic recusants, regulated grain and wages, and supervised parish poor relief alongside noble Lords Lieutenant. Granting unpaid authority brought prestige, binding county gentry firmly to Crown stability.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "The Privy Council met nearly every day to give Elizabeth advice, and JPs worked in the counties to stop crimes and check poor relief without getting paid.",
+            "tier_5m": "The Privy Council was important because twelve to nineteen senior ministers met almost daily at Whitehall to run foreign diplomacy, defence, and finances. Justices of the Peace were equally important in local government because unpaid county gentlemen judged crimes at Quarter Sessions, fixed wages, fined Catholic recusants, and ran poor relief.",
+            "tier_8m": "<p>The Privy Council was essential as the central steering wheel of Elizabethan government. By trimming Mary I’s sprawling body down to twelve to nineteen capable nobles and administrators meeting almost daily at Whitehall, Elizabeth ensured rapid coordination on foreign policy, national security, and parliamentary bills. Crucially, while Burghley, Walsingham, and Hatton debated sharply and managed Parliament’s subsidies, Elizabeth kept her royal prerogative intact by consulting or overruling councillors as she judged fit.</p><p>However, Privy Council orders would have remained parchment letters without local Justices of the Peace (JPs). Because England had no paid national police force or standing civil service, unpaid county gentlemen executed Crown policy across every parish. Meeting four times yearly at Quarter Sessions courts, JPs judged thefts, regulated grain and wage rates during 1590s famines, policed religious recusancy, and supervised parish poor relief, while noble Lords Lieutenant readied local militias. Rewarding county gentlemen with unpaid authority bound provincial elites loyally to London, creating remarkably stable two-tier government.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l2_q3",
@@ -2550,35 +2467,14 @@ export default {
           "provenance_pill": "Cause → Turning Point → Consequence",
           "question": "Q3. Write an account of the ways in which relations between Elizabeth I and Parliament became strained over freedom of speech and monopolies. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Relations between Elizabeth I and Parliament shifted from routine cooperation toward sharp friction whenever parliamentary claims collided with royal prerogative. In 1566 and 1571, Puritan MPs defied royal limits on freedom of speech by pressing Elizabeth over marriage and Prayer Book reform, prompting stern royal rebukes. Tension escalated when bold MP Peter Wentworth denounced royal interference in 1576 and returned with a 1593 succession petition—leading to his final imprisonment in the Tower until death.</p><p>By the late 1590s, grinding war in Ireland and rising inflation turned constitutional tension into acute economic anger. Unable to fund patronage in cash, Elizabeth awarded courtiers monopolies over salt, starch, iron, glass, and vinegar. After 1597 grumbles exploded into November 1601 uproar threatening vital war subsidies, Elizabeth deftly retreated, cancelling abusive patents and restoring loyalty through her Golden Speech.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>Relations between Elizabeth I and Parliament shifted from broad mid-reign cooperation toward sharper tension whenever parliamentary independence collided with royal prerogative and war finance. In the 1560s and 1570s, Puritan MPs pressed repeatedly for deeper Church reform and a named royal successor. Elizabeth permitted free debate on local trade or poor relief, yet treated religion, marriage, and succession as strictly royal affairs. When MP Peter Wentworth challenged these boundaries in 1576—and again in 1593 with a succession petition—fearful MPs and royal anger combined to send him to the Tower of London, where he died.</p><p>By the late 1590s, tension shifted from religious conscience to economic grievance, driven directly by war costs in Ireland and Spain. Unable to fund court patronage in cash, Elizabeth awarded monopolies giving courtiers sole control over everyday essentials like salt, iron, and starch, inflating household prices during harvest hardship. Complaints in 1597 escalated into uproar in November 1601, when MPs threatened to delay war subsidies unless monopolies ended. Realising confrontation could cost vital taxes, Elizabeth deftly retreated—revoking abusive patents and winning back MPs’ devotion through her 1601 Golden Speech.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>First, relations grew strained over freedom of speech when MPs pressed Elizabeth to marry in 1566 and Peter Wentworth complained in 1576 and 1593, ending up in the Tower of London. Later, in 1597 and 1601, MPs angrily protested about royal monopolies raising everyday prices until Elizabeth cancelled the worst patents.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Tension first flared over freedom of speech when MPs stepped onto Elizabeth’s royal prerogative by urging her to marry in 1566 and alter the Prayer Book in 1571. When Puritan MP Peter Wentworth demanded free debate in 1576 and brought a succession petition in 1593, he was imprisoned in the Tower, where he died.</p><p>By the late 1590s, Irish war costs and inflation shifted conflict onto royal monopolies on salt, starch, and iron. Outraged MPs shouted down patent lists in November 1601, threatening war subsidies until Elizabeth revoked abusive patents in her Golden Speech.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Relations between Elizabeth I and Parliament shifted from routine cooperation toward sharp friction whenever parliamentary claims collided with royal prerogative. In 1566 and 1571, Puritan MPs defied royal limits on freedom of speech by pressing Elizabeth over marriage and Prayer Book reform, prompting stern royal rebukes. Tension escalated when bold MP Peter Wentworth denounced royal interference in 1576 and returned with a 1593 succession petition—leading to his final imprisonment in the Tower until death.</p><p>By the late 1590s, grinding war in Ireland and rising inflation turned constitutional tension into acute economic anger. Unable to fund patronage in cash, Elizabeth awarded courtiers monopolies over salt, starch, iron, glass, and vinegar. After 1597 grumbles exploded into November 1601 uproar threatening vital war subsidies, Elizabeth deftly retreated, cancelling abusive patents and restoring loyalty through her Golden Speech.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "Relations got strained because Peter Wentworth wanted freedom of speech in Parliament, so Elizabeth put him in the Tower. Later in 1601 MPs got cross about monopolies on salt, so she cancelled them.",
+            "tier_5m": "First, relations became strained over freedom of speech when Puritan MPs like Peter Wentworth tried to debate Elizabeth’s marriage, succession, and Church reform in 1576 and 1593. Elizabeth insisted these belonged to her royal prerogative and imprisoned Wentworth in the Tower. Later, in 1597 and November 1601, MPs protested furiously against royal monopolies raising prices on salt and starch, forcing Elizabeth to cancel hated patents and deliver her Golden Speech.",
+            "tier_8m": "<p>Relations between Elizabeth I and Parliament shifted from broad mid-reign cooperation toward sharper tension whenever parliamentary independence collided with royal prerogative and war finance. In the 1560s and 1570s, Puritan MPs pressed repeatedly for deeper Church reform and a named royal successor. Elizabeth permitted free debate on local trade or poor relief, yet treated religion, marriage, and succession as strictly royal affairs. When MP Peter Wentworth challenged these boundaries in 1576—and again in 1593 with a succession petition—fearful MPs and royal anger combined to send him to the Tower of London, where he died.</p><p>By the late 1590s, tension shifted from religious conscience to economic grievance, driven directly by war costs in Ireland and Spain. Unable to fund court patronage in cash, Elizabeth awarded monopolies giving courtiers sole control over everyday essentials like salt, iron, and starch, inflating household prices during harvest hardship. Complaints in 1597 escalated into uproar in November 1601, when MPs threatened to delay war subsidies unless monopolies ended. Realising confrontation could cost vital taxes, Elizabeth deftly retreated—revoking abusive patents and winning back MPs’ devotion through her 1601 Golden Speech.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -2689,10 +2585,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Omitting exact parliamentary vocabulary on Q2/Q3 (freedom of speech, Peter Wentworth, royal prerogative, 1601 monopolies).",
-            "correction": "Deploy precise parliamentary terms alongside named clashes in 1571–1601."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -2730,7 +2622,7 @@ export default {
             "num": 1,
             "step": 1,
             "date": "1558–1603",
-            "heading": "Privy Council & Daily Rule",
+            "heading": "The Privy Council’s Role & Daily",
             "img": "/images/aqa_elizabethan_england/l02_great_seal_parchment.jpg",
             "mode": "contain",
             "stat": "12–19 Councillors • Met Almost Daily",
@@ -2747,7 +2639,7 @@ export default {
             "num": 2,
             "step": 2,
             "date": "1559–1601",
-            "heading": "Parliament, Taxes & Law",
+            "heading": "Elizabeth & Parliament: Taxation &",
             "img": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
             "mode": "caviglioli_svg",
             "stat": "13 Sessions in 44 Years • War Subsidies",
@@ -2772,8 +2664,8 @@ export default {
             "num": 3,
             "step": 3,
             "date": "1566–1593",
-            "heading": "Free Speech & Royal Prerogative",
-            "img": "/images/aqa_elizabethan_england/cinema/c03_westminster_hall_hollar.jpg",
+            "heading": "Clashes Over Freedom of Speech &",
+            "img": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
             "mode": "caviglioli_svg",
             "stat": "1576 & 1593 • Wentworth Imprisoned",
             "html": "Puritan MP <strong>Peter Wentworth</strong> demanded parliamentary <strong>freedom of speech</strong> on marriage and religion, leading Elizabeth to lock him in the Tower.",
@@ -2797,7 +2689,7 @@ export default {
             "step": 4,
             "date": "1597–1601",
             "heading": "1597–1601 Monopolies Crisis",
-            "img": "/images/aqa_elizabethan_england/cinema/c11_golden_speech_1601_print.jpg",
+            "img": "/images/aqa_elizabethan_england/l02_great_seal_parchment.jpg",
             "mode": "caviglioli_svg",
             "stat": "Salt, Soap & Vinegar • 1601 Retreat",
             "html": "Cash-strapped Elizabeth granted courtiers <strong>monopolies</strong> on everyday goods, sparking fierce <strong>Parliament</strong> anger in 1597 and 1601 until she revoked key patents.",
@@ -2832,7 +2724,7 @@ export default {
             "step": 5,
             "date": "1558–1603",
             "heading": "Lords Lieutenant & County JPs",
-            "img": "/images/aqa_elizabethan_england/l02_saxton_map_1579.jpg",
+            "img": "/images/aqa_elizabethan_england/l07_norwich_guildhall_tudor.jpg",
             "mode": "contain",
             "stat": "Unpaid County Elites • Militias & Courts",
             "html": "In <strong>local government</strong>, <strong>Lords Lieutenant</strong> commanded county militias while <strong>Justices of the Peace (JPs)</strong> judged crimes, fixed wages, and collected poor relief.",
@@ -2844,16 +2736,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "c1568–1601",
-            "heading": "Big Judgement: Crown & Commons",
+            "heading": "AQA Paper 2B Exam & Judgement",
             "img": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Cooperation • Prerogative • Shires",
-            "html": "Daily <strong>Privy Council</strong> oversight and unpaid <strong>county JPs</strong> anchored Tudor order, while Elizabeth blended prerogative firmness with timely concessions to <strong>Parliament</strong>.",
-            "spoken": "Daily Privy Council oversight and unpaid county JPs anchored Tudor order, while Elizabeth blended prerogative firmness with timely concessions to Parliament.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about the Privy Council and Justices of the Peace (JPs) in governing Elizabethan England. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -2908,8 +2800,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_02_visual_story.html",
-        "num": "02"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_02_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which aspect of Elizabethan governance showed the GREATEST strength?",
@@ -3209,9 +3100,7 @@ export default {
           "question": "How does Source A show Elizabeth turning expectations of marriage and motherhood to her political advantage?",
           "model_answer": "Source A shows Elizabeth disarming male MPs by presenting herself as already married to England and mother to every subject, turning criticism of her single state into patriotic devotion.",
           "context": "Camden compiled his Annals using Burghley’s state papers, though writing early in James I’s reign.",
-          "discussion_prompt": "Why was presenting herself as \"married to the kingdom\" cleverer than simply telling MPs to mind their own business?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_3_sA.mp3",
-          "studio_voice_label": "Elizabeth I Answers Parliament’s…"
+          "discussion_prompt": "Why was presenting herself as \"married to the kingdom\" cleverer than simply telling MPs to mind their own business?"
         },
         {
           "id": "aqa_elizabethan_england_l3_src_b",
@@ -3241,9 +3130,7 @@ export default {
           "question": "Why did many English Protestants fiercely oppose the Duke of Anjou match according to Source C?",
           "model_answer": "Source C explains that English Protestants distrusted Anjou because of French Catholic persecution like the 1572 Paris massacre and feared a foreign prince would undermine England’s Protestant Church.",
           "context": "Furious at Stubbs’s public attack on her marriage plans, Elizabeth had his right hand severed by a butcher’s cleaver in Westminster.",
-          "discussion_prompt": "Why did Elizabeth punish Stubbs so savagely even though she herself broke off the Anjou match two years later?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_3_sC.mp3",
-          "studio_voice_label": "John Stubbs Condemns the French…"
+          "discussion_prompt": "Why did Elizabeth punish Stubbs so savagely even though she herself broke off the Anjou match two years later?"
         },
         {
           "id": "aqa_elizabethan_england_l3_src_d",
@@ -3257,9 +3144,7 @@ export default {
           "question": "What does Source D reveal about how foreign diplomats judged Elizabeth’s marriage talks?",
           "model_answer": "Source D reveals that sharp ambassadors realised Elizabeth used competing suitors from Austria, France, and Spain like diplomatic chess pieces to keep rival powers divided while protecting her personal crown.",
           "context": "Foreign ambassadors spent years reporting Elizabeth’s health, temper, and marriage hints back to Catholic capitals.",
-          "discussion_prompt": "If ambassadors suspected Elizabeth would never marry, why did European kings still keep sending marriage proposals?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_3_sD.mp3",
-          "studio_voice_label": "Spanish Ambassador De Silva Repo…"
+          "discussion_prompt": "If ambassadors suspected Elizabeth would never marry, why did European kings still keep sending marriage proposals?"
         },
         {
           "id": "aqa_elizabethan_england_l3_src_e",
@@ -3273,9 +3158,7 @@ export default {
           "question": "What does Source E prove about how the Elizabethan government managed royal propaganda?",
           "model_answer": "Source E proves the Privy Council actively censored unapproved portraits so subjects saw only ageless, majestic likenesses of the ageing Virgin Queen.",
           "context": "By 1596, sixty-three-year-old Elizabeth adopted Nicholas Hilliard’s youthful \"Mask of Youth\" pattern across all new portraits.",
-          "discussion_prompt": "Why did strict control over portraits become even more important in the 1590s than in the 1560s?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_3_sE.mp3",
-          "studio_voice_label": "Privy Council Order Controlling…"
+          "discussion_prompt": "Why did strict control over portraits become even more important in the 1590s than in the 1560s?"
         }
       ],
       "vocab": [
@@ -3426,9 +3309,9 @@ export default {
           "question": "Why did Tudor law create a special trap for a reigning queen who married?",
           "options": [
             "A wife was expected to obey her husband, threatening sovereignty",
-            "Married queens surrendered all Crown lands directly to Parliament",
-            "Parliament was forced to abdicate power whenever a royal wedding took place",
-            "Anglican bishops forbade married queens from wearing a royal crown"
+            "Married queens lost all Crown lands",
+            "Parliament automatically dissolved upon royal weddings",
+            "Bishops forbade queens from wearing crowns"
           ],
           "a": "A wife was expected to obey her husband, threatening sovereignty",
           "answer": "A wife was expected to obey her husband, threatening sovereignty",
@@ -3471,9 +3354,9 @@ export default {
           "question": "Why did King Philip II of Spain propose marriage to Elizabeth I in 1559?",
           "options": [
             "To keep England Catholic and allied against France",
-            "To restore the French port of Calais directly to English troops",
-            "To convert Spanish royal territories gradually to Protestantism",
-            "To reward Sir Francis Drake for raiding Spanish galleons"
+            "To restore Calais to English soldiers",
+            "To convert Spain to Protestantism",
+            "To reward Sir Francis Drake"
           ],
           "a": "To keep England Catholic and allied against France",
           "answer": "To keep England Catholic and allied against France",
@@ -3486,9 +3369,9 @@ export default {
           "question": "Why did English subjects strongly oppose any marriage to King Philip II?",
           "options": [
             "They blamed Spain for Mary I’s burnings and the loss of Calais",
-            "They feared Philip II lacked enough warships to defend the Kent coast",
-            "They complained Philip II spoke only Latin and refused English advisers",
-            "They believed Philip II planned to abolish the English Parliament"
+            "Philip II had no royal army",
+            "He spoke only Latin",
+            "He wanted to abolish Parliament"
           ],
           "a": "They blamed Spain for Mary I’s burnings and the loss of Calais",
           "answer": "They blamed Spain for Mary I’s burnings and the loss of Calais",
@@ -3501,9 +3384,9 @@ export default {
           "question": "What scandal in 1560 helped block Elizabeth from marrying her favourite Robert Dudley?",
           "options": [
             "His wife Amy Robsart was found dead at the foot of a staircase",
-            "Dudley marched English troops across the Scottish border without orders",
-            "He converted openly to Catholicism during a royal embassy in Paris",
-            "He was accused of stealing parliamentary war subsidies from Whitehall"
+            "Dudley invaded Scotland without orders",
+            "He converted openly to Catholicism",
+            "He stole taxes from Whitehall"
           ],
           "a": "His wife Amy Robsart was found dead at the foot of a staircase",
           "answer": "His wife Amy Robsart was found dead at the foot of a staircase",
@@ -3546,9 +3429,9 @@ export default {
           "question": "Why did Elizabeth’s 1578–81 courtship with the Duke of Anjou alarm English Protestants?",
           "options": [
             "Anjou was a French Catholic linked to the house behind the 1572 massacre",
-            "Anjou demanded the immediate closure of Shoreditch playhouses in 1579",
-            "He refused to visit Greenwich Palace or sign any English trade treaty",
-            "He insisted that England hand Ireland over to Catholic French rule in 1580"
+            "Anjou demanded to close the Globe Theatre",
+            "He refused to visit Greenwich",
+            "He wanted England to conquer Ireland"
           ],
           "a": "Anjou was a French Catholic linked to the house behind the 1572 massacre",
           "answer": "Anjou was a French Catholic linked to the house behind the 1572 massacre",
@@ -3621,9 +3504,9 @@ export default {
           "question": "What did the Privy Council do to unflattering likenesses of Elizabeth I?",
           "options": [
             "Destroyed unflattering likenesses and issued approved court patterns",
-            "Displayed them inside Westminster Hall for visiting foreign ambassadors",
-            "Gifted them to foreign Catholic courts to prove the Queen’s plain honesty",
-            "Sold them openly to London street balladeers across Southwark stalls"
+            "Hung them inside Parliament",
+            "Sent them as gifts to Philip II",
+            "Printed them in textbooks"
           ],
           "a": "Destroyed unflattering likenesses and issued approved court patterns",
           "answer": "Destroyed unflattering likenesses and issued approved court patterns",
@@ -3651,9 +3534,9 @@ export default {
           "question": "How did twenty-three years of courtship diplomacy protect England before 1581?",
           "options": [
             "Stopped France and Spain forming a united Catholic crusade",
-            "It persuaded Spanish privateers to end all raids in the Atlantic",
-            "It forced Pope Pius V to recognise Elizabeth’s Protestant settlement",
-            "It persuaded Scotland and Spain to abandon Mary, Queen of Scots"
+            "It ended all piracy in the Atlantic",
+            "It forced the Pope to crown Elizabeth",
+            "It united Scotland and Spain"
           ],
           "a": "Stopped France and Spain forming a united Catholic crusade",
           "answer": "Stopped France and Spain forming a united Catholic crusade",
@@ -3681,9 +3564,9 @@ export default {
           "question": "Why did Elizabeth’s refusal to name an heir remain a lasting risk throughout her reign?",
           "options": [
             "It kept Catholic hopes alive for Mary, Queen of Scots until 1587",
-            "It forced angry MPs to vote against all royal subsidies after 1571",
-            "It drove cautious William Cecil into permanent exile in Scotland",
-            "It forced Elizabeth to cancel every summer royal progress after 1580"
+            "It forced MPs to abolish subsidies",
+            "It drove William Cecil into exile",
+            "It banned royal progresses"
           ],
           "a": "It kept Catholic hopes alive for Mary, Queen of Scots until 1587",
           "answer": "It kept Catholic hopes alive for Mary, Queen of Scots until 1587",
@@ -3729,33 +3612,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in highlighting the acute succession anxiety caused by Elizabeth remaining single. When smallpox nearly killed her in October 1562, England lacked any Protestant heir, giving MPs and councillors genuine fear of religious civil war under Catholic Mary, Queen of Scots—an anxiety persisting until Peter Wentworth’s 1593 petition.</p><p>However, calling her refusal a \"selfish gamble\" or her imagery \"empty flattery\" is largely unconvincing. Tudor law subordinated wives to husbands, making every suitor dangerous: Philip II (1559) risked hated Spanish control, Robert Dudley after Amy Robsart’s 1560 death risked noble rebellion, and Catholic Duke of Anjou (1578–81) sparked John Stubbs’s tract. Far from reckless, twenty-three years of courtship kept Spain and France divided, while censored Hilliard and Gheeraerts portraits plus 17 November Accession Day tournaments built sacred \"Virgin Queen\" authority.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing in highlighting the acute anxiety caused by an unresolved succession. When twenty-nine-year-old Elizabeth nearly died of smallpox in October 1562, England possessed no agreed Protestant heir, giving Parliament and the Privy Council genuine reason to fear religious civil war or a takeover by Catholic Mary, Queen of Scots. Even as late as 1593, MP Peter Wentworth risked the Tower to press her on the succession, showing anxiety persisted throughout her reign.</p><p>However, Interpretation A is deeply unconvincing in dismissing Elizabeth’s refusal to marry as a \"selfish gamble\" or her propaganda as \"empty flattery.\" Tudor patriarchy meant any husband threatened to subordinate the Queen’s sovereignty. King Philip II’s 1559 offer was rejected by English subjects who hated Spanish influence, Robert Dudley’s candidacy after Amy Robsart’s 1560 death threatened noble rebellion, and the 1578–81 match with the Catholic Duke of Anjou provoked fierce Protestant outrage exemplified by John Stubbs’s tract. Far from reckless, dangling those negotiations for twenty-three years brilliantly kept France and Spain divided.</p><p>Equally, royal portraits by Nicholas Hilliard and Marcus Gheeraerts alongside 17 November Accession Day festivals were deliberate statecraft, not vanity. By crafting the \"Virgin Queen\" married to England, Elizabeth transformed a potential female weakness into sacred unity. Thus, while succession risk was real, Interpretation A misses the shrewd political logic behind her single rule.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because Elizabeth left England without an heir, and MPs panicked when smallpox nearly killed her in 1562. However, calling her choice selfish is unconvincing because marrying Philip II would have given Spain control, while Virgin Queen portraits helped show her strength as a female ruler.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in showing that staying single created real succession danger. When twenty-nine-year-old Elizabeth nearly died of smallpox in October 1562, England had no agreed Protestant heir, leaving councillors terrified of Catholic Mary, Queen of Scots.</p><p>However, dismissing her refusal to marry as a \"selfish gamble\" or her portraits as \"empty flattery\" is unconvincing. Marrying Philip II risked hated Spanish influence, while the French Duke of Anjou sparked fierce Puritan protests like John Stubbs’s 1579 pamphlet. Meanwhile, Nicholas Hilliard portraits and Accession Day pageants deliberately projected Protestant unity.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in highlighting the acute succession anxiety caused by Elizabeth remaining single. When smallpox nearly killed her in October 1562, England lacked any Protestant heir, giving MPs and councillors genuine fear of religious civil war under Catholic Mary, Queen of Scots—an anxiety persisting until Peter Wentworth’s 1593 petition.</p><p>However, calling her refusal a \"selfish gamble\" or her imagery \"empty flattery\" is largely unconvincing. Tudor law subordinated wives to husbands, making every suitor dangerous: Philip II (1559) risked hated Spanish control, Robert Dudley after Amy Robsart’s 1560 death risked noble rebellion, and Catholic Duke of Anjou (1578–81) sparked John Stubbs’s tract. Far from reckless, twenty-three years of courtship kept Spain and France divided, while censored Hilliard and Gheeraerts portraits plus 17 November Accession Day tournaments built sacred \"Virgin Queen\" authority.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says Elizabeth refused to marry because of her childhood and put England in danger. This is partly true because she nearly died of smallpox in 1562, but her Virgin Queen portraits were actually popular.",
+            "tier_5m": "Interpretation A is partly convincing because Elizabeth’s refusal to marry or name an heir genuinely terrified Parliament and Councillors after her 1562 smallpox crisis, leaving Catholic Mary, Queen of Scots as a threat. However, it is unconvincing in calling her policy merely selfish: marrying Philip II risked Spanish domination, marrying Robert Dudley risked noble revolt, and her marriage diplomacy plus Virgin Queen propaganda protected England’s independence for decades.",
+            "tier_8m": "<p>Interpretation A is convincing in highlighting the acute anxiety caused by an unresolved succession. When twenty-nine-year-old Elizabeth nearly died of smallpox in October 1562, England possessed no agreed Protestant heir, giving Parliament and the Privy Council genuine reason to fear religious civil war or a takeover by Catholic Mary, Queen of Scots. Even as late as 1593, MP Peter Wentworth risked the Tower to press her on the succession, showing anxiety persisted throughout her reign.</p><p>However, Interpretation A is deeply unconvincing in dismissing Elizabeth’s refusal to marry as a \"selfish gamble\" or her propaganda as \"empty flattery.\" Tudor patriarchy meant any husband threatened to subordinate the Queen’s sovereignty. King Philip II’s 1559 offer was rejected by English subjects who hated Spanish influence, Robert Dudley’s candidacy after Amy Robsart’s 1560 death threatened noble rebellion, and the 1578–81 match with the Catholic Duke of Anjou provoked fierce Protestant outrage exemplified by John Stubbs’s tract. Far from reckless, dangling those negotiations for twenty-three years brilliantly kept France and Spain divided.</p><p>Equally, royal portraits by Nicholas Hilliard and Marcus Gheeraerts alongside 17 November Accession Day festivals were deliberate statecraft, not vanity. By crafting the \"Virgin Queen\" married to England, Elizabeth transformed a potential female weakness into sacred unity. Thus, while succession risk was real, Interpretation A misses the shrewd political logic behind her single rule.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -3773,35 +3635,14 @@ export default {
           "provenance_pill": "Cause → Turning Point → Consequence",
           "question": "Q3. Write an account of the ways in which Queen Elizabeth I dealt with the problem of marriage and the succession during her reign. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Elizabeth I managed the linked problems of marriage and succession through tactical delay, diplomatic courtship, and firm defence of royal prerogative. In 1559, she stalled King Philip II long enough to pass her Protestant Religious Settlement without provoking Spain, then kept Robert Dudley strictly as favourite after Amy Robsart’s 1560 death threatened noble revolt. When near-fatal smallpox in October 1562 alarmed MPs into demanding an heir, Elizabeth barred Parliament from debating her marriage, fearing a named successor would attract plots.</p><p>In the late 1570s, Spanish power pushed Elizabeth into a final courtship with the French Duke of Anjou (1578–81), keeping France allied until John Stubbs’s outrage and Council splits forced her to pay Anjou off. Thereafter, censored Hilliard and Gheeraerts portraits and 17 November tournaments projected the \"Virgin Queen\" wedded to England until James VI’s peaceful 1603 succession.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>Elizabeth I tackled the interlocking problems of marriage and succession through cautious delay, diplomatic courtship, and tight control over Parliament and her royal image. Immediately after 1558, she faced intense pressure as a female ruler to wed, yet every suitor carried sharp danger. She gently stalled Catholic King Philip II of Spain in 1559—avoiding foreign domination while securing peace for her Religious Settlement—and rejected beloved English courtier Robert Dudley after Amy Robsart’s 1560 death made elevating him explosive among rival nobles. When near-fatal smallpox in 1562 alarmed the Commons into demanding an heir, Elizabeth asserted her royal prerogative and barred MPs from interfering.</p><p>During the late 1570s, rising Spanish power pushed Elizabeth into one final strategic courtship with the French Catholic Duke of Anjou (1578–81). Though this move kept France friendly against Spain, fierce Protestant opposition led by Puritan writer John Stubbs and divisions inside her Privy Council convinced her to pay Anjou off in 1581. Thereafter, Elizabeth turned permanent singleness into royal propaganda: celebrating herself as the ageless \"Virgin Queen\" wedded to England through censored portraits by Hilliard and Gheeraerts and annual Accession Day pageants, keeping power undivided until James VI peacefully succeeded her in 1603.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Elizabeth had suitors like King Philip II of Spain in 1559 and Robert Dudley, whose wife died mysteriously in 1560, so she did not marry either. After catching smallpox in 1562 she stopped Parliament debating marriage, later courted the French Duke of Anjou in 1578–81, and finally presented herself as the Virgin Queen.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Immediately after 1558, Elizabeth faced intense pressure to marry, yet every suitor carried danger. She stalled Catholic Philip II politely in 1559 to protect her Religious Settlement and rejected favourite Robert Dudley after Amy Robsart’s 1560 death sparked scandal. When 1562 smallpox panicked Parliament into demanding an heir, Elizabeth forbade MPs from interfering in her royal prerogative.</p><p>Later, Spanish threats led Elizabeth into courtship with the Catholic Duke of Anjou (1578–81) until Puritan protests like John Stubbs’s pamphlet forced her to pay him off. Thereafter, censored portraits and Accession Day pageants built her \"Virgin Queen\" authority until 1603.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Elizabeth I managed the linked problems of marriage and succession through tactical delay, diplomatic courtship, and firm defence of royal prerogative. In 1559, she stalled King Philip II long enough to pass her Protestant Religious Settlement without provoking Spain, then kept Robert Dudley strictly as favourite after Amy Robsart’s 1560 death threatened noble revolt. When near-fatal smallpox in October 1562 alarmed MPs into demanding an heir, Elizabeth barred Parliament from debating her marriage, fearing a named successor would attract plots.</p><p>In the late 1570s, Spanish power pushed Elizabeth into a final courtship with the French Duke of Anjou (1578–81), keeping France allied until John Stubbs’s outrage and Council splits forced her to pay Anjou off. Thereafter, censored Hilliard and Gheeraerts portraits and 17 November tournaments projected the \"Virgin Queen\" wedded to England until James VI’s peaceful 1603 succession.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "Elizabeth had lots of suitors like Philip II, Robert Dudley, and the Duke of Anjou, but she said no to all of them. When she caught smallpox in 1562 everyone panicked, so she made portraits calling herself the Virgin Queen.",
+            "tier_5m": "Elizabeth dealt with marriage first by using early suitors like Philip II and Robert Dudley diplomatically before rejecting them to protect English independence and court peace. When Parliament pressed her after the 1562 smallpox crisis, she banned MPs from debating her marriage. Later she courted the Duke of Anjou (1578–81) to deter Spain, before embracing the Virgin Queen image through propaganda portraits.",
+            "tier_8m": "<p>Elizabeth I tackled the interlocking problems of marriage and succession through cautious delay, diplomatic courtship, and tight control over Parliament and her royal image. Immediately after 1558, she faced intense pressure as a female ruler to wed, yet every suitor carried sharp danger. She gently stalled Catholic King Philip II of Spain in 1559—avoiding foreign domination while securing peace for her Religious Settlement—and rejected beloved English courtier Robert Dudley after Amy Robsart’s 1560 death made elevating him explosive among rival nobles. When near-fatal smallpox in 1562 alarmed the Commons into demanding an heir, Elizabeth asserted her royal prerogative and barred MPs from interfering.</p><p>During the late 1570s, rising Spanish power pushed Elizabeth into one final strategic courtship with the French Catholic Duke of Anjou (1578–81). Though this move kept France friendly against Spain, fierce Protestant opposition led by Puritan writer John Stubbs and divisions inside her Privy Council convinced her to pay Anjou off in 1581. Thereafter, Elizabeth turned permanent singleness into royal propaganda: celebrating herself as the ageless \"Virgin Queen\" wedded to England through censored portraits by Hilliard and Gheeraerts and annual Accession Day pageants, keeping power undivided until James VI peacefully succeeded her in 1603.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -3912,10 +3753,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Treating Privy Council/Court politics separately from Elizabeth’s marriage crisis.",
-            "correction": "Link suitor diplomacy (Anjou, Dudley, Norfolk 1569) directly to succession security."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -3953,8 +3790,8 @@ export default {
             "num": 1,
             "step": 1,
             "date": "1558–1566",
-            "heading": "Female Rule & Succession Fear",
-            "img": "/images/aqa_elizabethan_england/cinema/c08_knox_first_blast_1558.jpg",
+            "heading": "The Difficulties of a Female Ruler &",
+            "img": "/images/aqa_elizabethan_england/elizabeth_pelican_portrait.jpg",
             "mode": "contain",
             "stat": "1562 Smallpox Scare • No Named Heir",
             "html": "Patriarchal critics doubted <strong>a female ruler</strong>, while the 1562 smallpox crisis fuelled terror of a <strong>succession crisis</strong> if Elizabeth stayed single.",
@@ -3970,8 +3807,8 @@ export default {
             "num": 2,
             "step": 2,
             "date": "1559–1575",
-            "heading": "Suitors: Philip II & Dudley",
-            "img": "/images/aqa_elizabethan_england/cinema/c07_elizabeth_dudley_dancing.jpg",
+            "heading": "Early Suitors: Philip II of Spain &",
+            "img": "/images/aqa_elizabethan_england/ki_philip_ii.jpg",
             "mode": "caviglioli_svg",
             "stat": "1559 Philip Offer • 1560 Amy Robsart",
             "html": "Marrying Catholic <strong>Philip II</strong> risked English independence, while marrying favourite <strong>Robert Dudley</strong> risked splitting the English nobility.",
@@ -4000,8 +3837,8 @@ export default {
             "num": 3,
             "step": 3,
             "date": "1578–1581",
-            "heading": "French Match: Duke of Anjou",
-            "img": "/images/aqa_elizabethan_england/cinema/c09_valois_court_tournament.jpg",
+            "heading": "The French Courtship: Francis, Duke",
+            "img": "/images/aqa_elizabethan_england/l03_duke_of_anjou_valois.jpg",
             "mode": "caviglioli_svg",
             "stat": "1578–81 • Last Serious Suitor",
             "html": "Courting Catholic <strong>Duke of Anjou</strong> won brief French protection against Spain, yet horrified English Protestants and ended Elizabeth’s <strong>marriage</strong> plans.",
@@ -4036,7 +3873,7 @@ export default {
             "step": 4,
             "date": "1575–1603",
             "heading": "The Virgin Queen & Royal Propaganda",
-            "img": "/images/aqa_elizabethan_england/cinema/c05_allegory_tudor_succession.jpg",
+            "img": "/images/aqa_elizabethan_england/elizabeth_sieve_portrait.jpg",
             "mode": "caviglioli_svg",
             "stat": "17 Nov Accession Day • Portrait Control",
             "html": "Court artists crafted the <strong>Virgin Queen</strong> myth through controlled portraits, coins, and annual Accession Day jousts as visual <strong>royal propaganda</strong>.",
@@ -4070,8 +3907,8 @@ export default {
             "num": 5,
             "step": 5,
             "date": "1558–1592",
-            "heading": "Marriage Diplomacy as Leverage",
-            "img": "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg",
+            "heading": "Turning Marriage Diplomacy into",
+            "img": "/images/aqa_elizabethan_england/elizabeth_ermine_portrait.jpg",
             "mode": "caviglioli_svg",
             "stat": "23 Years of Suitors • Sovereign Crown",
             "html": "Dangling <strong>marriage</strong> offers kept rivals divided for two decades, preserving English independence even though the unresolved <strong>succession</strong> worried councillors.",
@@ -4091,16 +3928,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "c1558–1592",
-            "heading": "Big Judgement: Virgin Queen",
-            "img": "/images/aqa_elizabethan_england/cinema/c05_allegory_tudor_succession.jpg",
+            "heading": "AQA Paper 2B Exam & Judgement",
+            "img": "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Diplomacy • Gloriana • Succession",
-            "html": "Dangling marriage offers kept <strong>France and Spain</strong> divided for two decades, while <strong>Virgin Queen</strong> propaganda turned singleness into sacred royal authority.",
-            "spoken": "Dangling marriage offers kept France and Spain divided for two decades, while Virgin Queen propaganda turned singleness into sacred royal authority.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "How convincing is Interpretation A about Elizabeth I’s handling of marriage and royal authority? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -4155,8 +3992,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_03_visual_story.html",
-        "num": "03"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_03_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which suitor posed the MOST realistic yet politically dangerous marriage option for Elizabeth I?",
@@ -4178,22 +4014,7 @@ export default {
             "summary": "Preserved total female independence at the cost of an unsettled heir."
           }
         ]
-      },
-      "extra_videos": [
-        {
-          "id": "hub_gallery_peake_elizabeth_procession",
-          "type": "youtube",
-          "hub_original": true,
-          "url": "https://www.youtube.com/watch?v=4lrVH8zCqDk",
-          "title": "The Gallery: Why Was a 67-Year-Old Queen Painted Youthful? — Elizabeth I Procession (c. 1601)",
-          "duration": "1:55",
-          "pathway": "Source Analysis",
-          "teacher_guidance": "Two-voice Hub Original tour of the Procession Portrait of Queen Elizabeth I (c. 1601), analysing the official \"Mask of Youth\", Garter Knights, and late-Elizabethan factional politics.",
-          "viewing_task": "Why was Elizabeth I painted with unblemished youthful features around 1600–1601, and what do the Garter Knights around her litter reveal?",
-          "model_answer": "The \"Mask of Youth\" hid the ageing monarch’s frailty to calm succession fears, while the Earl of Worcester and Garter Knights displayed united aristocratic loyalty on the eve of the 1601 Essex Rebellion.",
-          "publish_at": "2027-02-25T18:00:00Z"
-        }
-      ]
+      }
     },
     {
       "id": "lesson_4",
@@ -4465,9 +4286,7 @@ export default {
           "question": "How does Source A explain why the 1601 Golden Speech restored loyalty in Parliament?",
           "model_answer": "Source A shows Elizabeth appealing humbly to shared Christian duty and portraying ruling as a heavy burden borne out of love for her people, disarming angry MPs after the monopolies crisis.",
           "context": "Elizabeth ordered copies of the Golden Speech printed immediately so subjects across England could read her words.",
-          "discussion_prompt": "Was the Golden Speech genuine maternal emotion, calculated political theatre—or both?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_4_sA.mp3",
-          "studio_voice_label": "Queen Elizabeth I’s Golden Speec…"
+          "discussion_prompt": "Was the Golden Speech genuine maternal emotion, calculated political theatre—or both?"
         },
         {
           "id": "aqa_elizabethan_england_l4_src_b",
@@ -4497,9 +4316,7 @@ export default {
           "question": "What motives pushed the Earl of Essex toward rebellion according to Source C?",
           "model_answer": "Source C shows Essex was driven by injured noble pride, hatred of Robert Cecil’s monopoly over royal access, and financial ruin after losing his court patents.",
           "context": "By late 1600 Essex owed over £16,000 and lost his sweet wines patent worth around £5,000 a year.",
-          "discussion_prompt": "Why did Essex still pretend his rising aimed to \"rescue\" Elizabeth from Cecil rather than overthrow the Queen?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_4_sC.mp3",
-          "studio_voice_label": "Essex’s Desperate Letter Before…"
+          "discussion_prompt": "Why did Essex still pretend his rising aimed to \"rescue\" Elizabeth from Cecil rather than overthrow the Queen?"
         },
         {
           "id": "aqa_elizabethan_england_l4_src_d",
@@ -4513,9 +4330,7 @@ export default {
           "question": "What does Source D reveal about ordinary Londoners’ attitudes during Essex’s Rebellion?",
           "model_answer": "Source D reveals that although ordinary Londoners disliked 1590s taxes and monopolies, they still valued peace and loyalty to Elizabeth far too strongly to join an aristocratic revolt.",
           "context": "London merchants feared street looting and civil war far more than royal monopolies.",
-          "discussion_prompt": "What does London’s refusal to support Essex tell us about the real difference between grumbling at policy and rebelling against the monarch?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_4_sD.mp3",
-          "studio_voice_label": "A London Apprentice Witness to E…"
+          "discussion_prompt": "What does London’s refusal to support Essex tell us about the real difference between grumbling at policy and rebelling against the monarch?"
         },
         {
           "id": "aqa_elizabethan_england_l4_src_e",
@@ -4529,9 +4344,7 @@ export default {
           "question": "How does Source E balance the confident public image shown in Sources A and B?",
           "model_answer": "Source E shows that behind her triumphant public Golden Speech and court processions, the ageing Queen felt lonely, irritable, and deeply strained after losing her old ministers and executing Essex.",
           "context": "Harington wrote frankly to friends away from court, contrasting private royal frailty with public majesty.",
-          "discussion_prompt": "Why do historians need private eyewitness letters like Source E alongside official speeches and paintings?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_4_sE.mp3",
-          "studio_voice_label": "Sir John Harington Notes the Que…"
+          "discussion_prompt": "Why do historians need private eyewitness letters like Source E alongside official speeches and paintings?"
         }
       ],
       "vocab": [
@@ -4697,9 +4510,9 @@ export default {
           "question": "Which two ongoing conflicts drained royal money during the 1590s?",
           "options": [
             "War with Spain and Hugh O’Neill’s Irish rebellion",
-            "Civil war across Scotland and an invasion of northern France",
-            "A religious war against France and Scottish border raids",
-            "A Dutch naval blockade of Dover and southern Kent"
+            "Civil war in Scotland and war with France",
+            "Crusades and German wars",
+            "Dutch invasion of Kent"
           ],
           "a": "War with Spain and Hugh O’Neill’s Irish rebellion",
           "answer": "War with Spain and Hugh O’Neill’s Irish rebellion",
@@ -4712,9 +4525,9 @@ export default {
           "question": "Why did court competition grow sharper in the 1590s than in earlier decades?",
           "options": [
             "Hungry younger courtiers fought over dwindling offices as the Queen aged",
-            "Elizabeth stopped summoning the Privy Council and ruled solely from Kenilworth",
-            "Parliament voted to abolish hereditary noble titles across English counties",
-            "Spanish troops briefly captured Whitehall Palace and seized royal treasuries"
+            "Elizabeth stopped calling the Privy Council",
+            "Parliament banned all noble titles",
+            "Spain captured Whitehall Palace"
           ],
           "a": "Hungry younger courtiers fought over dwindling offices as the Queen aged",
           "answer": "Hungry younger courtiers fought over dwindling offices as the Queen aged",
@@ -4757,9 +4570,9 @@ export default {
           "question": "What happened during the famous 1598 Privy Council argument over Ireland?",
           "options": [
             "Elizabeth boxed Essex’s ears and he half-drew his sword",
-            "Robert Cecil resigned as Secretary of State and left Whitehall",
-            "Parliament ordered both Essex and Cecil into the Tower of London",
-            "Essex sailed immediately to Virginia without royal permission"
+            "Cecil resigned as Secretary",
+            "Parliament arrested both men",
+            "Essex sailed to Virginia"
           ],
           "a": "Elizabeth boxed Essex’s ears and he half-drew his sword",
           "answer": "Elizabeth boxed Essex’s ears and he half-drew his sword",
@@ -4772,9 +4585,9 @@ export default {
           "question": "Why did Robert Cecil win out over Essex in daily court politics?",
           "options": [
             "Cecil stayed at Whitehall mastering paperwork while Essex went to sea",
-            "Cecil led sixteen thousand royal soldiers to victory across northern Ireland",
-            "Cecil secured Parliament’s backing by marrying a Scottish royal heiress",
-            "Essex proudly refused every royal office, patent, or title offered by Elizabeth"
+            "Cecil commanded sixteen thousand soldiers",
+            "Cecil married Mary, Queen of Scots",
+            "Essex refused to accept any titles"
           ],
           "a": "Cecil stayed at Whitehall mastering paperwork while Essex went to sea",
           "answer": "Cecil stayed at Whitehall mastering paperwork while Essex went to sea",
@@ -4832,9 +4645,9 @@ export default {
           "question": "How did Essex shock the Queen immediately upon returning uninvited from Ireland in 1599?",
           "options": [
             "He burst travel-stained into her unguarded bedchamber",
-            "He marched armed Irish soldiers straight into Westminster Hall",
-            "He printed an angry pamphlet attacking Cecil alongside John Stubbs",
-            "He sailed straight to Spain to negotiate peace with Philip II"
+            "He marched armed troops into Westminster Hall",
+            "He wrote a pamphlet with John Stubbs",
+            "He sailed straight to Spain"
           ],
           "a": "He burst travel-stained into her unguarded bedchamber",
           "answer": "He burst travel-stained into her unguarded bedchamber",
@@ -4891,10 +4704,10 @@ export default {
           "q": "What happened to the Earl of Essex on 25 February 1601?",
           "question": "What happened to the Earl of Essex on 25 February 1601?",
           "options": [
-            "He fled London by river and escaped safely to Scotland",
+            "He escaped to Scotland",
             "He surrendered and died on the Tower scaffold",
-            "He was promoted to Lord High Treasurer in 1601",
-            "He was pardoned by Elizabeth after apologising to Parliament"
+            "He became Lord Treasurer",
+            "He was pardoned by Parliament"
           ],
           "a": "He surrendered and died on the Tower scaffold",
           "answer": "He surrendered and died on the Tower scaffold",
@@ -4922,9 +4735,9 @@ export default {
           "question": "What immediate policy concession did Elizabeth promise in her 1601 Golden Speech?",
           "options": [
             "Immediate cancellation of hated patents",
-            "Naming Secretary Robert Cecil as her official heir",
-            "Abolishing all parliamentary war subsidies forever",
-            "Leading an English army personally into Ireland"
+            "Naming Robert Cecil as king",
+            "Ending all taxes forever",
+            "Invading Ireland personally"
           ],
           "a": "Immediate cancellation of hated patents",
           "answer": "Immediate cancellation of hated patents",
@@ -4952,9 +4765,9 @@ export default {
           "question": "What does the rapid failure of Essex’s 1601 rebellion prove about Elizabeth’s authority?",
           "options": [
             "Essex failed to win a single London street and Parliament cheered her",
-            "Her elderly Privy Councillors refused to enforce royal proclamations in London",
-            "Armed London apprentices rose eagerly to overthrow Robert Cecil’s government",
-            "Spanish warships sailed unopposed up the Thames to demand Essex’s release"
+            "Her Privy Council no longer obeyed her",
+            "London supported Cecil’s overthrow",
+            "Spain controlled the Thames"
           ],
           "a": "Essex failed to win a single London street and Parliament cheered her",
           "answer": "Essex failed to win a single London street and Parliament cheered her",
@@ -4985,33 +4798,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in identifying real late-reign strain. Losing veteran ministers—Leicester (1588), Walsingham (1590), Hatton (1591), and Lord Burghley (1598)—triggered bitter faction between Secretary Robert Cecil and the fiery Earl of Essex. Simultaneously, four failed harvests (1594–97), costly Irish and Spanish wars, and resented monopolies damaged royal prestige and sparked fierce parliamentary protests in 1597 and 1601.</p><p>However, claiming Elizabeth \"lost real control\" or survived only through Essex’s mistakes is deeply unconvincing. After Essex’s 1599 Irish truce, Elizabeth decisively stripped his offices and withheld his sweet wines monopoly in 1600. On 8 February 1601, despite staging <em>Richard II</em>, Essex failed to rouse a single Londoner before Cecil’s proclamations trapped him. Finally, Elizabeth’s 30 November 1601 Golden Speech turned monopolies anger into devotion, securing a peaceful 1603 transition to James VI.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing in pointing out the severe strains on late Elizabethan government during the 1590s. Having lost veteran councillors such as Leicester (1588), Walsingham (1590), Hatton (1591), and Lord Burghley (1598), sixty-something Elizabeth faced fierce factional rivalry between desk-bound Robert Cecil and reckless war hero the Earl of Essex. At the same time, four bad harvests (1594–97), grinding Irish and Spanish war taxation, and inflated monopolies genuinely eroded royal prestige—illustrated by MPs’ anger in the 1597 and 1601 Parliaments.</p><p>However, Interpretation A goes far too far in claiming Elizabeth had \"lost real control\" or was saved solely by Essex’s blunders. Even after Essex disobeyed orders in Ireland in 1599, Elizabeth decisively stripped his posts and withheld his sweet wines monopoly in 1600, breaking his faction cleanly. When Essex marched two hundred armed men through London on 8 February 1601—even staging <em>Richard II</em> to incite crowds—not one London citizen joined him, while Cecil’s proclamations and royal guards crushed the rising within hours.</p><p>Finally, Elizabeth’s deft cancellation of hated patents during her 30 November 1601 Golden Speech turned parliamentary revolt into devotion, and England transferred peacefully to James VI in March 1603. Therefore, while late Elizabethan rule suffered real economic strain and faction, Interpretation A severely underestimates the enduring strength of Elizabeth’s authority.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because in the 1590s four bad harvests pushed bread prices up, and Robert Cecil and the Earl of Essex fought bitterly in Council. However, it is wrong that Elizabeth lost control because zero Londoners joined Essex’s 1601 rising and her Golden Speech cheered Parliament.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in showing real 1590s strains on Elizabeth’s rule. After old ministers like Burghley died in 1598, fierce rivalry between Robert Cecil and the Earl of Essex divided court, while four bad harvests (1594–97), Irish war taxes, and hated monopolies stirred popular grumbling.</p><p>However, claiming Elizabeth \"lost real control\" is unconvincing. She stripped Essex’s posts and sweet wines monopoly in 1600, not a single London citizen backed his February 1601 rising, and her November 1601 Golden Speech restored deep parliamentary loyalty before James I succeeded peacefully in 1603.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in identifying real late-reign strain. Losing veteran ministers—Leicester (1588), Walsingham (1590), Hatton (1591), and Lord Burghley (1598)—triggered bitter faction between Secretary Robert Cecil and the fiery Earl of Essex. Simultaneously, four failed harvests (1594–97), costly Irish and Spanish wars, and resented monopolies damaged royal prestige and sparked fierce parliamentary protests in 1597 and 1601.</p><p>However, claiming Elizabeth \"lost real control\" or survived only through Essex’s mistakes is deeply unconvincing. After Essex’s 1599 Irish truce, Elizabeth decisively stripped his offices and withheld his sweet wines monopoly in 1600. On 8 February 1601, despite staging <em>Richard II</em>, Essex failed to rouse a single Londoner before Cecil’s proclamations trapped him. Finally, Elizabeth’s 30 November 1601 Golden Speech turned monopolies anger into devotion, securing a peaceful 1603 transition to James VI.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says Elizabeth lost control in the 1590s because Cecil and Essex argued and prices went up. However, Essex got zero help in London and everyone liked her Golden Speech in 1601.",
+            "tier_5m": "Interpretation A is partly convincing because the 1590s saw declining prestige: Elizabeth lost old advisers like Burghley (1598), faced bad harvests and monopolies anger, and saw sharp faction between Robert Cecil and Essex. However, it exaggerates her weakness because Londoners refused to support Essex’s February 1601 rising and her 1601 Golden Speech restored deep parliamentary loyalty before a peaceful 1603 succession.",
+            "tier_8m": "<p>Interpretation A is convincing in pointing out the severe strains on late Elizabethan government during the 1590s. Having lost veteran councillors such as Leicester (1588), Walsingham (1590), Hatton (1591), and Lord Burghley (1598), sixty-something Elizabeth faced fierce factional rivalry between desk-bound Robert Cecil and reckless war hero the Earl of Essex. At the same time, four bad harvests (1594–97), grinding Irish and Spanish war taxation, and inflated monopolies genuinely eroded royal prestige—illustrated by MPs’ anger in the 1597 and 1601 Parliaments.</p><p>However, Interpretation A goes far too far in claiming Elizabeth had \"lost real control\" or was saved solely by Essex’s blunders. Even after Essex disobeyed orders in Ireland in 1599, Elizabeth decisively stripped his posts and withheld his sweet wines monopoly in 1600, breaking his faction cleanly. When Essex marched two hundred armed men through London on 8 February 1601—even staging <em>Richard II</em> to incite crowds—not one London citizen joined him, while Cecil’s proclamations and royal guards crushed the rising within hours.</p><p>Finally, Elizabeth’s deft cancellation of hated patents during her 30 November 1601 Golden Speech turned parliamentary revolt into devotion, and England transferred peacefully to James VI in March 1603. Therefore, while late Elizabethan rule suffered real economic strain and faction, Interpretation A severely underestimates the enduring strength of Elizabeth’s authority.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -5030,34 +4822,13 @@ export default {
           "question": "Q2. Explain what was important about Essex’s Rebellion (1601) for Elizabeth I’s authority. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Essex’s Rebellion of February 1601 was important first as a dramatic warning that Elizabeth’s long-standing balance among court factions had broken down. After veteran advisers died and Robert Cecil became Secretary of State in 1596, proud favourite Robert Devereux, Earl of Essex felt shut out. Following his unauthorised 1599 truce with Hugh O’Neill in Ireland and Elizabeth’s refusal in 1600 to renew his vital sweet wines monopoly, financial ruin pushed court rivalry into open treason.</p><p>Yet the rising’s swift collapse proved even more important by demonstrating the enduring resilience of Elizabeth’s authority. Despite staging <em>Richard II</em> at the Globe and leading two hundred armed men into London on 8 February 1601, not one citizen joined Essex against Cecil’s proclamations and Bishop Bancroft’s guards. Executed on 25 February—before Elizabeth’s November Golden Speech—Essex’s fall confirmed public loyalty endured until 1603.</p>",
+          "model": "<p>Essex’s Rebellion of February 1601 was important first as a dramatic warning of how unstable late Elizabethan court politics had become after Elizabeth’s old inner circle died. Once Robert Cecil secured control of Council offices in 1596, proud favourite Robert Devereux, Earl of Essex felt shut out. Following his disastrous 1599 truce with Hugh O’Neill in Ireland, house arrest, and Elizabeth’s refusal to renew his lucrative sweet wines monopoly in 1600, desperate court ambition escalated into open treason—showing that Elizabeth’s old strategy of balancing competing favourites had broken down.</p><p>Yet the rebellion’s swift collapse was even more important in proving the underlying strength of Elizabeth’s authority at the end of her reign. Even though Essex commissioned Shakespeare’s <em>Richard II</em> and marched two hundred armed followers through London claiming to rescue the Queen, not a single citizen joined him, and Cecil’s guards captured him before nightfall. Combined with her masterly November 1601 Golden Speech defusing the monopolies crisis, Essex’s execution on 25 February 1601 showed that neither desperate courtiers nor economic discontent could shake public loyalty before Elizabeth’s peaceful handover to James I in 1603.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Essex’s Rebellion was important because it showed how badly court rivals Robert Cecil and the Earl of Essex hated each other after Essex lost his sweet wines monopoly. Also, its fast failure in February 1601 proved Elizabeth still had strong authority because ordinary London citizens refused to fight against her.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Essex’s Rebellion was important first because it revealed dangerous instability at Elizabeth’s court after veteran ministers died in the 1590s. Once Robert Cecil gained control of Council posts, Essex’s failed 1599 Irish campaign, house arrest, and lost sweet wines monopoly in 1600 drove him from royal favourite into open armed treason.</p><p>Second, its rapid collapse within hours proved Elizabeth’s authority remained strong across England. Even after staging Shakespeare’s <em>Richard II</em> and marching two hundred armed men into London, Essex gained zero public support—leaving Cecil’s guards to capture him and reinforcing royal power alongside the 1601 Golden Speech.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Essex’s Rebellion of February 1601 was important first as a dramatic warning that Elizabeth’s long-standing balance among court factions had broken down. After veteran advisers died and Robert Cecil became Secretary of State in 1596, proud favourite Robert Devereux, Earl of Essex felt shut out. Following his unauthorised 1599 truce with Hugh O’Neill in Ireland and Elizabeth’s refusal in 1600 to renew his vital sweet wines monopoly, financial ruin pushed court rivalry into open treason.</p><p>Yet the rising’s swift collapse proved even more important by demonstrating the enduring resilience of Elizabeth’s authority. Despite staging <em>Richard II</em> at the Globe and leading two hundred armed men into London on 8 February 1601, not one citizen joined Essex against Cecil’s proclamations and Bishop Bancroft’s guards. Executed on 25 February—before Elizabeth’s November Golden Speech—Essex’s fall confirmed public loyalty endured until 1603.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "Essex’s Rebellion was important because Essex marched into London in 1601 to fight Cecil, got arrested, and had his head cut off, showing Elizabeth was still in charge.",
+            "tier_5m": "Essex’s Rebellion was important first because it exposed how dangerous factional rivalry had grown in the 1590s after old ministers died and Essex lost his sweet wines monopoly. Second, its rapid failure within twelve hours—with zero Londoners joining—proved that despite 1590s war taxes and bad harvests, Elizabeth I’s royal authority remained strong at the end of her reign.",
+            "tier_8m": "<p>Essex’s Rebellion of February 1601 was important first as a dramatic warning of how unstable late Elizabethan court politics had become after Elizabeth’s old inner circle died. Once Robert Cecil secured control of Council offices in 1596, proud favourite Robert Devereux, Earl of Essex felt shut out. Following his disastrous 1599 truce with Hugh O’Neill in Ireland, house arrest, and Elizabeth’s refusal to renew his lucrative sweet wines monopoly in 1600, desperate court ambition escalated into open treason—showing that Elizabeth’s old strategy of balancing competing favourites had broken down.</p><p>Yet the rebellion’s swift collapse was even more important in proving the underlying strength of Elizabeth’s authority at the end of her reign. Even though Essex commissioned Shakespeare’s <em>Richard II</em> and marched two hundred armed followers through London claiming to rescue the Queen, not a single citizen joined him, and Cecil’s guards captured him before nightfall. Combined with her masterly November 1601 Golden Speech defusing the monopolies crisis, Essex’s execution on 25 February 1601 showed that neither desperate courtiers nor economic discontent could shake public loyalty before Elizabeth’s peaceful handover to James I in 1603.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         }
       ],
       "teacher_notes": {
@@ -5168,10 +4939,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Reciting generic Q3 Essex Rebellion facts without explaining why patronage losses triggered rebellion.",
-            "correction": "Warn that Q3 purely chronological storytelling is capped at Level 2 (max 4/8)."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -5209,7 +4976,7 @@ export default {
             "num": 1,
             "step": 1,
             "date": "1588–1598",
-            "heading": "1590s Strain & Old Guard Lost",
+            "heading": "Declining Prestige & Loss of the Old",
             "img": "/images/aqa_elizabethan_england/l04_essex_house_strand_hollar.jpg",
             "mode": "contain",
             "stat": "1594–97 Famine • War Costs Soar",
@@ -5226,8 +4993,8 @@ export default {
             "num": 2,
             "step": 2,
             "date": "1591–1599",
-            "heading": "Rivalry: Robert Cecil vs Essex",
-            "img": "/images/aqa_elizabethan_england/cinema/c04_agas_map_london_strand.jpg",
+            "heading": "Factional Rivalry: Robert Cecil vs",
+            "img": "/images/aqa_elizabethan_england/ki_robert_cecil_salisbury.jpg",
             "mode": "caviglioli_svg",
             "stat": "Cecil (Desk Control) vs Essex (War Glory)",
             "html": "In the 1590s, bitter <strong>factional rivalry</strong> pitted patient administrator <strong>Robert Cecil</strong> against proud war hero <strong>Robert Devereux, Earl of Essex</strong>.",
@@ -5256,8 +5023,8 @@ export default {
             "num": 3,
             "step": 3,
             "date": "1599–1600",
-            "heading": "Ireland Disaster & Lost Patent",
-            "img": "/images/aqa_elizabethan_england/cinema/c10_derricke_image_of_irelande_1581.jpg",
+            "heading": "Disaster in Ireland & Loss of Sweet",
+            "img": "/images/aqa_elizabethan_england/ki_robert_devereux_essex.jpg",
             "mode": "caviglioli_svg",
             "stat": "1599 Irish Truce • Sweet Wines Lost",
             "html": "After failing in <strong>Ireland</strong> and bursting into Elizabeth’s room in 1599, Essex was banned from court and stripped of his <strong>sweet wines</strong> monopoly.",
@@ -5292,7 +5059,7 @@ export default {
             "step": 4,
             "date": "Feb 1601",
             "heading": "Essex’s Rebellion (February 1601)",
-            "img": "/images/aqa_elizabethan_england/cinema/c01_tower_of_london_hollar.jpg",
+            "img": "/images/aqa_elizabethan_england/ki_robert_devereux_essex.jpg",
             "mode": "contain",
             "stat": "8 Feb 1601 • Zero Citizens Joined",
             "html": "On 8 February 1601, <strong>Essex’s Rebellion</strong> marched 200 men into London, yet not one citizen joined and Cecil’s royal guards swiftly captured him.",
@@ -5308,8 +5075,8 @@ export default {
             "num": 5,
             "step": 5,
             "date": "Nov 1601–1603",
-            "heading": "1601 Golden Speech & Authority",
-            "img": "/images/aqa_elizabethan_england/cinema/c11_golden_speech_1601_print.jpg",
+            "heading": "The Golden Speech & Strength of Late",
+            "img": "/images/aqa_elizabethan_england/elizabeth_procession_1601.jpg",
             "mode": "caviglioli_svg",
             "stat": "30 Nov 1601 • Peaceable 1603 Transition",
             "html": "Elizabeth’s <strong>1601 Golden Speech</strong> defused the <strong>monopolies crisis</strong>, proving the lasting <strong>strength of Elizabeth’s authority at the end of her reign</strong>.",
@@ -5329,16 +5096,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "1590–1603",
-            "heading": "Big Judgement: Late Authority",
-            "img": "/images/aqa_elizabethan_england/elizabeth_procession_1601.jpg",
+            "heading": "AQA Paper 2B Exam & Judgement",
+            "img": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
             "mode": "caviglioli_svg",
-            "stat": "1601 Coup Failed • Peaceful 1603",
-            "html": "Although 1590s famine and <strong>Cecil–Essex rivalry</strong> strained prestige, London’s loyalty during <strong>Essex’s Rebellion</strong> and the <strong>Golden Speech</strong> proved royal control endured.",
-            "spoken": "Although 1590s famine and Cecil–Essex rivalry strained prestige, London’s loyalty during Essex’s Rebellion and the Golden Speech proved royal control endured.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about Essex’s Rebellion (1601) for Elizabeth I’s authority. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -5393,8 +5160,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_04_visual_story.html",
-        "num": "04"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_04_visual_story.html"
       },
       "four_corners": {
         "prompt": "How strong was Elizabeth I’s authority between 1598 and 1603?",
@@ -5416,22 +5182,7 @@ export default {
             "summary": "Ageing queen relied heavily on Cecil preparing quietly for James VI."
           }
         ]
-      },
-      "extra_videos": [
-        {
-          "id": "hub_gallery_peake_elizabeth_procession",
-          "type": "youtube",
-          "hub_original": true,
-          "url": "https://www.youtube.com/watch?v=4lrVH8zCqDk",
-          "title": "The Gallery: Why Was a 67-Year-Old Queen Painted Youthful? — Elizabeth I Procession (c. 1601)",
-          "duration": "1:55",
-          "pathway": "Source Analysis",
-          "teacher_guidance": "Two-voice Hub Original tour of the Procession Portrait of Queen Elizabeth I (c. 1601), analysing the official \"Mask of Youth\", Garter Knights, and late-Elizabethan factional politics.",
-          "viewing_task": "Why was Elizabeth I painted with unblemished youthful features around 1600–1601, and what do the Garter Knights around her litter reveal?",
-          "model_answer": "The \"Mask of Youth\" hid the ageing monarch’s frailty to calm succession fears, while the Earl of Worcester and Garter Knights displayed united aristocratic loyalty on the eve of the 1601 Essex Rebellion.",
-          "publish_at": "2027-02-25T18:00:00Z"
-        }
-      ]
+      }
     },
     {
       "id": "lesson_5",
@@ -5445,7 +5196,7 @@ export default {
       "key_topic_title": "Life in Elizabethan Times",
       "prefix": "KT 2.1",
       "thematic_strand": "Society, Economy & Architecture",
-      "title": "KT 2.1: A ‘Golden Age’: Living Standards, Gentry & the Great Rebuilding",
+      "title": "KT 2.1: A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding",
       "enquiry": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
       "enquiryQuestion": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
       "enquiry_question": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
@@ -5766,9 +5517,7 @@ export default {
           "question": "How does Source A support the view that living standards were sharply divided in Elizabethan England?",
           "model_answer": "Source A contrasts the varied meats, spices, and wine enjoyed by nobles and merchants with the plain rye bread and thin pottage eaten by ordinary workers when food prices rose.",
           "context": "William Harrison was a country parson in Essex who observed everyday Tudor houses, furniture, and meals closely.",
-          "discussion_prompt": "Why is an observant rural parson’s description useful alongside grand noble portraits when measuring living standards?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_5_sA.mp3",
-          "studio_voice_label": "William Harrison Describes Diet…"
+          "discussion_prompt": "Why is an observant rural parson’s description useful alongside grand noble portraits when measuring living standards?"
         },
         {
           "id": "aqa_elizabethan_england_l5_src_b",
@@ -5798,9 +5547,7 @@ export default {
           "question": "What does Source C tell historians about why the gentry invested in the Great Rebuilding?",
           "model_answer": "Source C shows Bess of Hardwick demanding towering height and abundant light so Hardwick Hall would outshine rival gentry and noble houses in Derbyshire as a monument to her status.",
           "context": "Born into minor Derbyshire gentry, Bess amassed vast coal, lead, and land wealth through four shrewd marriages.",
-          "discussion_prompt": "Why did ambitious Elizabethan gentry spend fortunes on huge glass windows instead of defensive castle battlements?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_5_sC.mp3",
-          "studio_voice_label": "Bess of Hardwick Instructs Build…"
+          "discussion_prompt": "Why did ambitious Elizabethan gentry spend fortunes on huge glass windows instead of defensive castle battlements?"
         },
         {
           "id": "aqa_elizabethan_england_l5_src_d",
@@ -5830,9 +5577,7 @@ export default {
           "question": "How does Source E challenge the idea of widespread prosperity across all classes?",
           "model_answer": "Source E proves that even late in Elizabeth’s reign, a rural labourer’s entire lifetime possessions amounted to bare stools, an iron pot, and a straw mattress worth only twenty-eight shillings.",
           "context": "Historians use thousands of parish probate inventories to test whether rising prosperity reached ordinary cottages.",
-          "discussion_prompt": "How do ordinary household lists like Source E change our verdict on the \"Golden Age\"?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_5_sE.mp3",
-          "studio_voice_label": "A Suffolk Parish Inventory of a…"
+          "discussion_prompt": "How do ordinary household lists like Source E change our verdict on the \"Golden Age\"?"
         }
       ],
       "vocab": [
@@ -5968,9 +5713,9 @@ export default {
           "question": "What did Elizabethans believe the Great Chain of Being showed?",
           "options": [
             "God fixed every person’s rank in a strict social ladder",
-            "Parliament granted every English adult equal voting rights",
-            "London merchants stood higher in rank than kings and noble peers",
-            "Only licensed playwrights could legally own stone manor houses"
+            "All citizens had equal voting rights",
+            "Merchants ruled above kings and nobles",
+            "Only playwrights could own stone houses"
           ],
           "a": "God fixed every person’s rank in a strict social ladder",
           "answer": "God fixed every person’s rank in a strict social ladder",
@@ -5998,9 +5743,9 @@ export default {
           "question": "What formed the daily staple food of the Elizabethan labouring poor?",
           "options": [
             "Coarse rye or barley bread and vegetable pottage",
-            "Sweet imported sugar marzipan, roast beef, and venison",
-            "Imported French wine served nightly with roasted swan",
-            "Candied oranges, white wheat cakes, and Canary wine"
+            "Imported sugar marzipan and venison",
+            "French wine and roast swan",
+            "Spiced oranges and white cake"
           ],
           "a": "Coarse rye or barley bread and vegetable pottage",
           "answer": "Coarse rye or barley bread and vegetable pottage",
@@ -6013,9 +5758,9 @@ export default {
           "question": "Which middling groups stood between nobles and the labouring poor?",
           "options": [
             "Country gentlemen, yeomen farmers, and craftsmen",
-            "Homeless vagabonds, disbanded soldiers, and beggars",
-            "Catholic monks, parish abbots, and cloistered nuns",
-            "Foreign merchants, Spanish sailors, and royal guards"
+            "Homeless vagabonds",
+            "Monks and nuns",
+            "Spanish sailors"
           ],
           "a": "Country gentlemen, yeomen farmers, and craftsmen",
           "answer": "Country gentlemen, yeomen farmers, and craftsmen",
@@ -6028,9 +5773,9 @@ export default {
           "question": "What former property helped spark the rise of the gentry?",
           "options": [
             "Former church estates sold after Henry VIII closed monasteries",
-            "Ancient feudal manors gifted directly by William the Conqueror",
-            "Royal hunting palaces in Westminster sold off by Elizabeth I’s Council",
-            "Conquered Irish farmland distributed to London wool merchants"
+            "William the Conqueror’s Doomsday gifts",
+            "Selling royal palaces in Westminster",
+            "Importing Irish farmland"
           ],
           "a": "Former church estates sold after Henry VIII closed monasteries",
           "answer": "Former church estates sold after Henry VIII closed monasteries",
@@ -6043,9 +5788,9 @@ export default {
           "question": "What did Elizabethan sumptuary laws control?",
           "options": [
             "Which rank could wear purple silk, cloth of gold, or sable fur",
-            "How many public stage plays William Shakespeare could print each year",
-            "When village parishes were allowed to ring bells on Sunday mornings",
-            "Which English counties could build brick mansions with glass windows"
+            "How many plays Shakespeare wrote yearly",
+            "When parishes held church bells",
+            "How wide ships could sail across the Channel"
           ],
           "a": "Which rank could wear purple silk, cloth of gold, or sable fur",
           "answer": "Which rank could wear purple silk, cloth of gold, or sable fur",
@@ -6073,9 +5818,9 @@ export default {
           "question": "Apart from estate rents, where did smart gentry sons seek profitable new careers?",
           "options": [
             "Law, Parliament, and overseas trading ventures",
-            "Building stone fortresses along the Welsh border",
-            "Serving as monks inside English Catholic abbeys",
-            "Working as unpaid village farm day-labourers"
+            "Building medieval castles",
+            "Serving Catholic monasteries",
+            "Working as farm day-labourers"
           ],
           "a": "Law, Parliament, and overseas trading ventures",
           "answer": "Law, Parliament, and overseas trading ventures",
@@ -6088,9 +5833,9 @@ export default {
           "question": "What architectural change defined the Elizabethan Great Rebuilding?",
           "options": [
             "Replacing grim castles with bright symmetrical glass-windowed houses",
-            "Constructing thick defensive stone artillery forts along the Scottish border",
-            "Demolishing London’s timber river bridges to widen Thames shipping lanes",
-            "Forbidding yeomen farmers from adding brick hearths to village halls"
+            "Building stone forts along the Scottish border",
+            "Pulling down London’s bridges",
+            "Forbidding brick chimneys in villages"
           ],
           "a": "Replacing grim castles with bright symmetrical glass-windowed houses",
           "answer": "Replacing grim castles with bright symmetrical glass-windowed houses",
@@ -6193,9 +5938,9 @@ export default {
           "question": "Who remained largely excluded from grammar schools and universities?",
           "options": [
             "Labouring poor children and almost all girls",
-            "Older sons of wealthy London merchants and gentry",
-            "Younger sons of prosperous knights and landowners",
-            "Future Anglican clergy trained for parish churches"
+            "Sons of wealthy town merchants",
+            "Younger sons of knights",
+            "Future Anglican clergy"
           ],
           "a": "Labouring poor children and almost all girls",
           "answer": "Labouring poor children and almost all girls",
@@ -6223,9 +5968,9 @@ export default {
           "question": "Why did poets like Edmund Spenser describe Elizabeth I as \"Gloriana\"?",
           "options": [
             "To view Elizabeth as bringing harmony after Mary I’s burnings",
-            "To celebrate her military conquest of Flanders and northern Spain",
-            "To praise her for abolishing every parliamentary subsidy forever",
-            "To mock Robert Dudley’s failed military expedition in 1586"
+            "Because she conquered northern Spain",
+            "Because she abolished all taxes",
+            "To mock Robert Dudley in 1588"
           ],
           "a": "To view Elizabeth as bringing harmony after Mary I’s burnings",
           "answer": "To view Elizabeth as bringing harmony after Mary I’s burnings",
@@ -6238,9 +5983,9 @@ export default {
           "question": "Which economic shift between 1550 and 1600 challenges the Golden Age claim?",
           "options": [
             "Inflation halved the spending power of farm wages while plague hit London",
-            "A prolonged French military invasion occupied southern ports across Kent",
-            "The complete closure of England’s grammar schools and Oxford colleges",
-            "Queen Elizabeth ordered all landlords to ban sheep farming nationwide"
+            "A French conquest of Kent",
+            "Complete collapse of grammar schools",
+            "Elizabeth banning all sheep farming"
           ],
           "a": "Inflation halved the spending power of farm wages while plague hit London",
           "answer": "Inflation halved the spending power of farm wages while plague hit London",
@@ -6252,13 +5997,13 @@ export default {
           "q": "For which group was Elizabethan England chiefly a ‘Golden Age’?",
           "question": "For which group was Elizabethan England chiefly a ‘Golden Age’?",
           "options": [
-            "Chiefly for the wealthy elite",
-            "Chiefly for landless village labourers",
-            "Chiefly for wandering town vagrants",
-            "Chiefly for discharged army veterans"
+            "Making England a golden age chiefly for the wealthy elite",
+            "Every English villager owned glass windows by 1600",
+            "Only sailors earned money during the reign",
+            "England experienced constant civil war in the 1570s"
           ],
-          "a": "Chiefly for the wealthy elite",
-          "answer": "Chiefly for the wealthy elite",
+          "a": "Making England a golden age chiefly for the wealthy elite",
+          "answer": "Making England a golden age chiefly for the wealthy elite",
           "explanation": "Social class determined whether Elizabeth’s reign felt golden or grim."
         }
       ],
@@ -6286,33 +6031,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in capturing genuine expansion among gentry and prosperous yeomen. Buying former church estates and selling wool and grain fuelled the Great Rebuilding, replacing dark medieval halls with brick chimneys, oak panelling, and glass windows—peaking in Robert Smythson’s Hardwick Hall (1590–97). Over seventy new grammar schools and doubled Oxford and Cambridge admissions genuinely widened education for middling and elite boys alongside thriving drama and architecture.</p><p>However, claiming this Golden Age reshaped \"the entire nation\" or filled \"every table\" is deeply unconvincing. Within the rigid Great Chain of Being, farm wages lost half their real value between 1550 and 1600. Labourers remained in smoky two-room cottages eating rye bread and pea pottage, worked fields from age seven instead of attending grammar schools, and faced famine during four failed 1594–97 harvests—making the Golden Age largely elite.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing in recognising genuine economic and cultural expansion among England’s upper and middling ranks. Buying ex-monastic estates and profiting from wool and grain sparked the rise of the gentry, who rebuilt medieval timber halls into symmetrical brick and stone houses fitted with chimneys, pewterware, and glass panes during the Great Rebuilding. Prodigy houses like Bess of Hardwick’s Hardwick Hall—designed by Robert Smythson—alongside over seventy new grammar schools and booming Oxford and Cambridge admissions prove that opportunities genuinely widened for gentlemen and prosperous yeomen.</p><p>However, Interpretation A is largely unconvincing in claiming this Golden Age reshaped \"the entire nation\" and lifted every table. Under the rigid Great Chain of Being, over half of England belonged to the labouring poor, whose daily wages lost roughly half their buying power to inflation between 1550 and 1600. Farm labourers still rented bare two-room cottages, ate dark barley bread and vegetable pottage, could not enter grammar schools, and faced acute hunger during four failed harvests between 1594 and 1597.</p><p>Therefore, while Interpretation A rightly highlights elite architectural, educational, and fashionable vitality, it seriously exaggerates how widely prosperity reached ordinary English families.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because rich gentry rebuilt homes with glass windows like Hardwick Hall and opened over seventy grammar schools. However, claiming it changed the whole nation is wrong because farm labourers still lived in smoky two-room cottages, ate coarse rye bread, and suffered 1590s famines.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about real progress among wealthier and middling ranks. Profiting from former monastery land, wool, and grain, the rising gentry launched the Great Rebuilding—shown by Bess of Hardwick’s glass-filled Hardwick Hall—while over seventy new grammar schools and doubled university numbers trained gentlemen and bright yeomen.</p><p>However, claiming prosperity reached \"the entire nation\" and filled \"every table\" is unconvincing. Over half of England belonged to the labouring poor, whose real wages halved between 1550 and 1600, leaving cottagers eating rye bread and pottage while suffering hunger during 1594–97 harvest failures.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in capturing genuine expansion among gentry and prosperous yeomen. Buying former church estates and selling wool and grain fuelled the Great Rebuilding, replacing dark medieval halls with brick chimneys, oak panelling, and glass windows—peaking in Robert Smythson’s Hardwick Hall (1590–97). Over seventy new grammar schools and doubled Oxford and Cambridge admissions genuinely widened education for middling and elite boys alongside thriving drama and architecture.</p><p>However, claiming this Golden Age reshaped \"the entire nation\" or filled \"every table\" is deeply unconvincing. Within the rigid Great Chain of Being, farm wages lost half their real value between 1550 and 1600. Labourers remained in smoky two-room cottages eating rye bread and pea pottage, worked fields from age seven instead of attending grammar schools, and faced famine during four failed 1594–97 harvests—making the Golden Age largely elite.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says everyone got rich in a Golden Age with glass houses and better schools. However, poor people stayed poor, ate rye bread, and suffered bad harvests in the 1590s.",
+            "tier_5m": "Interpretation A is partly convincing because the gentry and yeomen enjoyed growing prosperity during the Great Rebuilding, seen at Hardwick Hall, while over seventy grammar schools opened. However, it exaggerates how far wealth spread because the labouring poor saw real wages halve, endured rye bread and pottage diets, and suffered famine in the 1590s.",
+            "tier_8m": "<p>Interpretation A is convincing in recognising genuine economic and cultural expansion among England’s upper and middling ranks. Buying ex-monastic estates and profiting from wool and grain sparked the rise of the gentry, who rebuilt medieval timber halls into symmetrical brick and stone houses fitted with chimneys, pewterware, and glass panes during the Great Rebuilding. Prodigy houses like Bess of Hardwick’s Hardwick Hall—designed by Robert Smythson—alongside over seventy new grammar schools and booming Oxford and Cambridge admissions prove that opportunities genuinely widened for gentlemen and prosperous yeomen.</p><p>However, Interpretation A is largely unconvincing in claiming this Golden Age reshaped \"the entire nation\" and lifted every table. Under the rigid Great Chain of Being, over half of England belonged to the labouring poor, whose daily wages lost roughly half their buying power to inflation between 1550 and 1600. Farm labourers still rented bare two-room cottages, ate dark barley bread and vegetable pottage, could not enter grammar schools, and faced acute hunger during four failed harvests between 1594 and 1597.</p><p>Therefore, while Interpretation A rightly highlights elite architectural, educational, and fashionable vitality, it seriously exaggerates how widely prosperity reached ordinary English families.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -6331,34 +6055,13 @@ export default {
           "question": "Q2. Explain what was important about the rise of the gentry in Elizabethan England. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>The rise of the gentry was politically vital because it reshaped how Elizabethan England was governed from Whitehall down to every village. Untitled gentry families bought former monastic estates, multiplied rents through wool and grain farming, and entered overseas trade and law. With roughly four hundred gentlemen and merchants sitting in the Commons—and county squires serving unpaid as Justices of the Peace at Quarter Sessions—gentry loyalty gave Elizabeth stable administration without a salaried bureaucracy.</p><p>Culturally and socially, rising gentry ambition transformed England’s built landscape and education. Eager to display rank within the Great Chain of Being, gentry patrons drove the Great Rebuilding—peaking in Bess of Hardwick’s glass-walled Hardwick Hall—and flaunted ruffs and lace despite sumptuary laws. Sending sons to seventy new grammar schools, Oxford, Cambridge, and the Inns of Court cemented the gentry as England’s ruling elite.</p>",
+          "model": "<p>The rise of the gentry was politically vital because it reshaped how England was governed at both national and parish level. Having purchased former monastic estates earlier in the century and profited from rising agricultural rents and overseas trade, untitled gentry squires came to dominate the House of Commons and serve unpaid as Justices of the Peace. By binding ambitious county gentlemen directly to Crown law enforcement and Quarter Sessions courts, Elizabeth maintained order across England without a costly royal army or salaried bureaucracy.</p><p>Socially and culturally, the gentry’s growing prosperity transformed England’s landscape and education. Determined to display status inside the Great Chain of Being, gentry patrons launched the Great Rebuilding—exemplified by Bess of Hardwick and Robert Smythson’s glass-filled Hardwick Hall—while competing through starched ruffs and fine fashions despite royal sumptuary laws. At the same time, gentry demand for legally trained administrators doubled student numbers at Oxford, Cambridge, and endowed grammar schools, cementing the gentry as England’s enduring ruling class.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>The rise of the gentry was important because country gentlemen bought old monastery lands and made lots of money from wool and grain. They became MPs in the House of Commons and unpaid Justices of the Peace, while building bright new houses like Hardwick Hall and sending their sons to grammar schools.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>The rise of the gentry was important politically because untitled gentlemen who bought former church lands and profited from higher food prices came to run England’s government. Dominating the House of Commons and serving unpaid as Justices of the Peace, they kept parish order and collected taxes loyally for Elizabeth.</p><p>Socially and culturally, gentry wealth reshaped Tudor England’s landscape and schooling. Ambitious gentlemen drove the Great Rebuilding of symmetrical stone houses with glass windows—exemplified by Hardwick Hall—wore starched ruffs and lace, and doubled university numbers at Oxford, Cambridge, and London’s Inns of Court.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>The rise of the gentry was politically vital because it reshaped how Elizabethan England was governed from Whitehall down to every village. Untitled gentry families bought former monastic estates, multiplied rents through wool and grain farming, and entered overseas trade and law. With roughly four hundred gentlemen and merchants sitting in the Commons—and county squires serving unpaid as Justices of the Peace at Quarter Sessions—gentry loyalty gave Elizabeth stable administration without a salaried bureaucracy.</p><p>Culturally and socially, rising gentry ambition transformed England’s built landscape and education. Eager to display rank within the Great Chain of Being, gentry patrons drove the Great Rebuilding—peaking in Bess of Hardwick’s glass-walled Hardwick Hall—and flaunted ruffs and lace despite sumptuary laws. Sending sons to seventy new grammar schools, Oxford, Cambridge, and the Inns of Court cemented the gentry as England’s ruling elite.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "The rise of the gentry was important because country gentlemen bought old monastery land, built big houses like Hardwick Hall, and wore silk clothes.",
+            "tier_5m": "The rise of the gentry was important first because gentlemen enriched by ex-monastic lands took over vital local government roles as Justices of the Peace and MPs. Second, their growing prosperity drove the Great Rebuilding of glass-filled mansions like Hardwick Hall and boosted grammar school and university education.",
+            "tier_8m": "<p>The rise of the gentry was politically vital because it reshaped how England was governed at both national and parish level. Having purchased former monastic estates earlier in the century and profited from rising agricultural rents and overseas trade, untitled gentry squires came to dominate the House of Commons and serve unpaid as Justices of the Peace. By binding ambitious county gentlemen directly to Crown law enforcement and Quarter Sessions courts, Elizabeth maintained order across England without a costly royal army or salaried bureaucracy.</p><p>Socially and culturally, the gentry’s growing prosperity transformed England’s landscape and education. Determined to display status inside the Great Chain of Being, gentry patrons launched the Great Rebuilding—exemplified by Bess of Hardwick and Robert Smythson’s glass-filled Hardwick Hall—while competing through starched ruffs and fine fashions despite royal sumptuary laws. At the same time, gentry demand for legally trained administrators doubled student numbers at Oxford, Cambridge, and endowed grammar schools, cementing the gentry as England’s enduring ruling class.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l5_q3",
@@ -6374,35 +6077,14 @@ export default {
           "provenance_pill": "Cause → Turning Point → Consequence",
           "question": "Q3. Write an account of how living standards changed during Elizabeth I’s reign. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Living standards diverged sharply across Elizabeth I’s reign as economic change rewarded property owners while squeezing wage earners. Beginning in the 1560s, rising wool and grain profits enabled gentry and prosperous yeomen to launch the Great Rebuilding, replacing smoky open hearths and wooden shutters with symmetrical stone homes, tall chimneys, and costly glass windows—culminating in Robert Smythson’s Hardwick Hall (1590–97). Wealthy elites also dined on spiced venison and wine while expanding grammar schools and university admissions for their sons.</p><p>Conversely, for over half the population—the labouring poor—rising population and silver-driven inflation halved farm wages’ real spending power between 1550 and 1600. Cottagers still survived on coarse rye bread and pea pottage in bare two-room huts, until four failed 1594–97 harvests and war taxes drove widespread hunger and forced the 1601 Poor Law.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>Living standards changed sharply along class lines across Elizabeth I’s reign, widening the gap between landed families and wage earners. Beginning in the 1560s and 1570s, rising food and wool prices combined with domestic peace enrichment triggered the Great Rebuilding for gentry and prosperous yeomen. Families replaced smoky open hearths with brick chimneys, fitted clear glass windows instead of wooden shutters, and swapped wooden trenchers for pewter dishes and feather beds—reaching an elite peak in mansions like Hardwick Hall in the 1590s and expanding grammar school education for gentry boys.</p><p>Yet for the labouring poor—over half the population—the long-term trend ran in reverse. Rapid population growth outpaced jobs, driving bread prices up while real wages roughly halved between 1550 and 1600. Cottagers still survived on dark rye bread and thin pottage in bare timber dwellings. By the 1590s, four failed harvests alongside war taxation tipped fragile living standards into acute poverty, prompting Parliament’s 1601 Poor Law.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>During Elizabeth’s reign, living standards got much better for rich gentry and yeomen who earned money from wool and built stone houses with glass windows and chimneys during the Great Rebuilding. However, poor labourers got worse off because rising prices halved their wages and bad harvests caused hunger in the 1590s.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>From the 1560s onward, domestic peace and rising grain and wool prices boosted living standards for landowners and prosperous yeomen. In the Great Rebuilding, richer families upgraded dark halls with brick chimneys, oak panelling, and clear glass windows—culminating in Hardwick Hall (1590–97)—while founding grammar schools and flaunting starched ruffs.</p><p>By contrast, living standards deteriorated sharply for England’s labouring poor. Rapid population growth and coin inflation halved real farm wages between 1550 and 1600, trapping cottagers on rye bread and pottage until four failed harvests in 1594–97 turned poverty into severe crisis.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Living standards diverged sharply across Elizabeth I’s reign as economic change rewarded property owners while squeezing wage earners. Beginning in the 1560s, rising wool and grain profits enabled gentry and prosperous yeomen to launch the Great Rebuilding, replacing smoky open hearths and wooden shutters with symmetrical stone homes, tall chimneys, and costly glass windows—culminating in Robert Smythson’s Hardwick Hall (1590–97). Wealthy elites also dined on spiced venison and wine while expanding grammar schools and university admissions for their sons.</p><p>Conversely, for over half the population—the labouring poor—rising population and silver-driven inflation halved farm wages’ real spending power between 1550 and 1600. Cottagers still survived on coarse rye bread and pea pottage in bare two-room huts, until four failed 1594–97 harvests and war taxes drove widespread hunger and forced the 1601 Poor Law.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "Living standards went up for rich nobles and gentry who built Hardwick Hall and wore nice clothes, while poor people still lived in small houses and struggled when food got expensive.",
+            "tier_5m": "Early in the reign, rising wool and grain profits enabled gentry and yeomen to upgrade homes with brick chimneys, glass windows, and pewterware during the Great Rebuilding. However, ongoing population growth and food inflation squeezed the labouring poor’s real wages, leading to severe hardship during the 1594–97 bad harvests.",
+            "tier_8m": "<p>Living standards changed sharply along class lines across Elizabeth I’s reign, widening the gap between landed families and wage earners. Beginning in the 1560s and 1570s, rising food and wool prices combined with domestic peace enrichment triggered the Great Rebuilding for gentry and prosperous yeomen. Families replaced smoky open hearths with brick chimneys, fitted clear glass windows instead of wooden shutters, and swapped wooden trenchers for pewter dishes and feather beds—reaching an elite peak in mansions like Hardwick Hall in the 1590s and expanding grammar school education for gentry boys.</p><p>Yet for the labouring poor—over half the population—the long-term trend ran in reverse. Rapid population growth outpaced jobs, driving bread prices up while real wages roughly halved between 1550 and 1600. Cottagers still survived on dark rye bread and thin pottage in bare timber dwellings. By the 1590s, four failed harvests alongside war taxation tipped fragile living standards into acute poverty, prompting Parliament’s 1601 Poor Law.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -6513,10 +6195,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Assuming Hardwick Hall & Theatre culture benefited labourers equally alongside gentry.",
-            "correction": "Separate gentry \"Great Rebuilding\" from rising wage squeeze."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -6555,7 +6233,7 @@ export default {
             "step": 1,
             "date": "1558–1603",
             "heading": "Great Chain & Living Standards",
-            "img": "/images/aqa_elizabethan_england/cinema/c13_great_chain_of_being_1579.jpg",
+            "img": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
             "mode": "caviglioli_svg",
             "stat": "Top 5% Wealth • Bread & Pottage Diet",
             "html": "Under the <strong>Great Chain of Being</strong>, growing prosperity lifted <strong>living standards</strong> for the wealthy <strong>elite</strong> while the <strong>labouring poor</strong> ate coarse food and rye bread.",
@@ -6590,7 +6268,7 @@ export default {
             "step": 2,
             "date": "1560s–1590s",
             "heading": "Rise of Gentry & Fashions",
-            "img": "/images/aqa_elizabethan_england/cinema/c12_bermondsey_festival_1569.jpg",
+            "img": "/images/aqa_elizabethan_england/ki_bess_of_hardwick.jpg",
             "mode": "contain",
             "stat": "Ex-Abbey Lands • Starch Ruffs & Silk",
             "html": "Former abbey lands and trade fuelled the <strong>rise of the gentry</strong>, whose <strong>fashions</strong> and country estates showcased <strong>growing prosperity</strong>.",
@@ -6607,7 +6285,7 @@ export default {
             "step": 3,
             "date": "1570–1597",
             "heading": "Smythson & Hardwick Hall",
-            "img": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
+            "img": "/images/aqa_elizabethan_england/l05_bess_hardwick_chamber_interior.jpg",
             "mode": "contain",
             "stat": "1590–1597 • “More Glass Than Wall”",
             "html": "In the <strong>Great Rebuilding</strong>, <strong>Robert Smythson</strong> designed <strong>Hardwick Hall</strong> for <strong>Bess of Hardwick</strong> with huge glass windows instead of castle arrow slits.",
@@ -6641,7 +6319,7 @@ export default {
             "step": 5,
             "date": "1590s–1603",
             "heading": "Golden Age: Myth vs Reality",
-            "img": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
+            "img": "/images/aqa_elizabethan_england/elizabeth_ermine_portrait.jpg",
             "mode": "caviglioli_svg",
             "stat": "Culture vs Hardship • 1590s Crisis",
             "html": "Royal portraits spun a dazzling <strong>Golden Age</strong> image, yet rising prices, plague, and <strong>labouring poor</strong> hardship meant prosperity reached only a narrow minority.",
@@ -6666,16 +6344,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "c1568–1603",
-            "heading": "Big Judgement: Golden Age?",
+            "heading": "AQA Paper 2B Exam & Judgement",
             "img": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Gentry Boom vs Labouring Hardship",
-            "html": "Internal peace brought a genuine <strong>Golden Age</strong> for landed gentry and merchants, yet rising prices and <strong>1590s bad harvests</strong> deepened hardship for ordinary labourers.",
-            "spoken": "Internal peace brought a genuine Golden Age for landed gentry and merchants, yet rising prices and 1590s bad harvests deepened hardship for ordinary labourers.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about the rise of the gentry in Elizabethan England. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -6730,8 +6408,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_05_visual_story.html",
-        "num": "05"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_05_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which judgement best captures Elizabethan society between 1568 and 1603?",
@@ -6808,12 +6485,12 @@ export default {
           "heading": "1576–1599: Birth of Permanent Theatres & the Globe",
           "date": "1576–1599",
           "title": "Birth of Permanent Theatres & the Globe",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Early Tudor actors had wandered England performing on carts or inside noisy coaching-inn yards. Worried by rowdy crowds and plague spread, the City of London Council banned public inn-yard plays inside city walls in 1574. Instead of quitting, clever actor-manager James Burbage leased land just north of the City boundaries in Shoreditch and opened England’s first permanent purpose-built playhouse, simply named <strong>The Theatre</strong>, in 1576.</p>\n<p><span class=\"para-ref\">[2.2]</span> Rival venues soon followed—the Curtain, the Rose, and the Swan—turning London into Europe’s liveliest drama capital. When Burbage’s Shoreditch lease expired over winter 1598, his actor son Richard Burbage and fellow players dismantled The Theatre’s oak frame and hauled it across the Thames. In summer 1599 they erected <strong>the Globe</strong> in freewheeling Southwark, welcoming up to three thousand spectators a day.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Early Tudor actors had wandered England performing on carts or inside noisy coaching-inn yards. Worried by rowdy crowds and plague spread, the City of London Council banned public inn-yard plays inside city walls in 1574. Instead of quitting, clever actor-manager James Burbage leased land just north of the City boundaries in Shoreditch and opened England’s first permanent purpose-built playhouse, simply named <strong>The Theatre</strong>, in 1576.</p>\n<p><span class=\"para-ref\">[2.2]</span> Rival venues soon followed—the Curtain, the Rose, and the Swan—turning London into Europe’s liveliest drama capital. When Burbage’s Shoreditch lease expired over winter 1598, his sons and fellow actors dismantled The Theatre’s oak frame overnight and floated it across the frozen Thames. In summer 1599 they erected <strong>the Globe</strong> in freewheeling Southwark, welcoming up to three thousand spectators a day.</p>",
           "prose_hash": "e33a2710b407",
           "image": "/images/aqa_elizabethan_england/l06_globe_theatre_hollar_1647.jpg",
           "image_alt": "17th-century etching by Wenceslaus Hollar depicting the polygonal timber Globe theatre in Southwark beside the Hope playhouse",
           "caption": "Wenceslaus Hollar’s etching of the Globe theatre on Bankside (mislabeled due to engraving mix-up with Bear Garden, still preserving the authentic round Bankside exterior) (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Early Tudor actors had wandered England performing on carts or inside noisy coaching-inn yards. Worried by rowdy crowds and plague spread, the City of London Council banned public inn-yard plays inside city walls in 1574. Instead of quitting, clever actor-manager James Burbage leased land just north of the City boundaries in Shoreditch and opened England’s first permanent purpose-built playhouse, simply named <strong>The Theatre</strong>, in 1576.</p>\n<p><span class=\"para-ref\">[2.2]</span> Rival venues soon followed—the Curtain, the Rose, and the Swan—turning London into Europe’s liveliest drama capital. When Burbage’s Shoreditch lease expired over winter 1598, his actor son Richard Burbage and fellow players dismantled The Theatre’s oak frame and hauled it across the Thames. In summer 1599 they erected <strong>the Globe</strong> in freewheeling Southwark, welcoming up to three thousand spectators a day.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Early Tudor actors had wandered England performing on carts or inside noisy coaching-inn yards. Worried by rowdy crowds and plague spread, the City of London Council banned public inn-yard plays inside city walls in 1574. Instead of quitting, clever actor-manager James Burbage leased land just north of the City boundaries in Shoreditch and opened England’s first permanent purpose-built playhouse, simply named <strong>The Theatre</strong>, in 1576.</p>\n<p><span class=\"para-ref\">[2.2]</span> Rival venues soon followed—the Curtain, the Rose, and the Swan—turning London into Europe’s liveliest drama capital. When Burbage’s Shoreditch lease expired over winter 1598, his sons and fellow actors dismantled The Theatre’s oak frame overnight and floated it across the frozen Thames. In summer 1599 they erected <strong>the Globe</strong> in freewheeling Southwark, welcoming up to three thousand spectators a day.</p>"
         },
         {
           "id": "aqa_elizabethan_england_l6_b3",
@@ -6923,7 +6600,7 @@ export default {
           "level_4": "Banned inside London walls in 1574, actor-manager James Burbage built The Theatre in Shoreditch in 1576, and his sons later rebuilt its timbers in Southwark in 1599 as the iconic Globe.",
           "spec_focus": "The Theatre 1576 • the Globe 1599 • Southwark • purpose-built theatres",
           "heading": "Why did acting move into permanent buildings like the Globe?",
-          "prose_hash": "8646615adf"
+          "prose_hash": "bdf426e6a5"
         },
         {
           "step": 3,
@@ -7008,7 +6685,7 @@ export default {
             "summary": "Banned inside London walls in 1574, actor-manager James Burbage built The Theatre in Shoreditch in 1576, and his sons later rebuilt its timbers in Southwark in 1599 as the iconic Globe.",
             "connective": "Turned roaming street players into wealthy shareholders running commercial stages for thousands daily.",
             "paraRef": "[2.1]–[2.2]",
-            "prose_hash": "8646615adf"
+            "prose_hash": "bdf426e6a5"
           },
           {
             "step": 3,
@@ -7064,9 +6741,7 @@ export default {
           "question": "What does Source A show about the appeal and organisation of the newly built Globe theatre?",
           "model_answer": "Source A confirms that the Globe was drawing overseas visitors by 1599 with impressive Shakespeare plays like Julius Caesar, energetic closing dances, and tiered ticket prices starting at one penny.",
           "context": "Platter also noted the proximity of taverns, bear-baiting pits, and ferry boats carrying thousands daily across the Thames to Bankside.",
-          "discussion_prompt": "Why is a foreign visitor’s private diary often less biased about English theatres than either a court poet or a Puritan sermon?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_6_sA.mp3",
-          "studio_voice_label": "Swiss Traveller Thomas Platter V…"
+          "discussion_prompt": "Why is a foreign visitor’s private diary often less biased about English theatres than either a court poet or a Puritan sermon?"
         },
         {
           "id": "aqa_elizabethan_england_l6_src_b",
@@ -7080,9 +6755,7 @@ export default {
           "question": "Why does Source B oppose Elizabethan theatres so fiercely?",
           "model_answer": "Source B attacks playhouses on moral and religious grounds, claiming they corrupt young people’s behaviour, encourage sin, lure servants away from honest work, and rival godly church preaching.",
           "context": "Stubbes wrote repeatedly against dancing, Sunday sports, bear-baiting, and flashy ruffs as signs of national sin.",
-          "discussion_prompt": "Why did Puritan writers link playgoing to London’s terrible plague outbreaks in the 1590s?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_6_sB.mp3",
-          "studio_voice_label": "Puritan Writer Philip Stubbes De…"
+          "discussion_prompt": "Why did Puritan writers link playgoing to London’s terrible plague outbreaks in the 1590s?"
         },
         {
           "id": "aqa_elizabethan_england_l6_src_c",
@@ -7096,9 +6769,7 @@ export default {
           "question": "Compare Source C with Source B: how do London authorities’ objections differ slightly from Puritan attacks?",
           "model_answer": "While Source B emphasises moral sin against God, Source C stresses practical civic dangers—crime, masterless vagrants, potential political treason, and bubonic plague infection inside crowded City streets.",
           "context": "Four years later, Essex’s supporters indeed paid the Globe forty shillings to stage Richard II right before their 1601 rebellion.",
-          "discussion_prompt": "How did the geography of Southwark allow acting companies to dodge the London Mayor’s rules?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_6_sC.mp3",
-          "studio_voice_label": "Lord Mayor and Aldermen Petition…"
+          "discussion_prompt": "How did the geography of Southwark allow acting companies to dodge the London Mayor’s rules?"
         },
         {
           "id": "aqa_elizabethan_england_l6_src_d",
@@ -7112,9 +6783,7 @@ export default {
           "question": "How does Source D explain why theatres stayed open despite protests like Source C?",
           "model_answer": "Source D proves the Privy Council directly shielded top companies like the Lord Chamberlain’s Men because Queen Elizabeth enjoyed their court shows and wanted actors rehearsed for royal holidays.",
           "context": "By narrowing public licences to two elite companies, ministers satisfied court tastes while calming City fears of uncontrolled troupes.",
-          "discussion_prompt": "Who held more practical power over theatre survival in 1598: London’s Mayor or the Privy Council?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_6_sD.mp3",
-          "studio_voice_label": "Royal Privy Council Order Protec…"
+          "discussion_prompt": "Who held more practical power over theatre survival in 1598: London’s Mayor or the Privy Council?"
         },
         {
           "id": "aqa_elizabethan_england_l6_src_e",
@@ -7128,9 +6797,7 @@ export default {
           "question": "What does Source E suggest about why ordinary London workers defied civic disapproval to attend plays?",
           "model_answer": "Source E shows that exciting costumes, heroic drama, and affordable penny entry gave hard-worked apprentices a thrilling escape worth risking their masters’ anger.",
           "context": "Guild masters complained regularly that apprentices slipped across London Bridge during workdays to watch plays and bear-baiting.",
-          "discussion_prompt": "Why do working-class perspectives like Source E prove that Tudor theatres were genuine mass culture rather than elite entertainment?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_6_sE.mp3",
-          "studio_voice_label": "Testimony of a London Silk-Weave…"
+          "discussion_prompt": "Why do working-class perspectives like Source E prove that Tudor theatres were genuine mass culture rather than elite entertainment?"
         }
       ],
       "vocab": [
@@ -7266,9 +6933,9 @@ export default {
           "question": "Which blood sport drew loud Bankside crowds outside London’s walls?",
           "options": [
             "Mastiff dogs attacking chained bears, bulls, and fighting cocks",
-            "Four-horse Roman chariot races staged inside stone amphitheatres",
-            "Armed noble knights jousting on decorated royal river barges",
-            "Archery tournaments and quiet bowling matches inside churchyards"
+            "Chariot racing",
+            "Jousting on barges",
+            "Golf matches"
           ],
           "a": "Mastiff dogs attacking chained bears, bulls, and fighting cocks",
           "answer": "Mastiff dogs attacking chained bears, bulls, and fighting cocks",
@@ -7281,9 +6948,9 @@ export default {
           "question": "Which leisure pastimes belonged chiefly to wealthy nobles and gentry?",
           "options": [
             "Hunting deer, hawking, real tennis, and lute music",
-            "Chaotic village field football, maypoles, and morris dancing",
-            "Gambling pennies on tavern cockfights and street ballads",
-            "Unlicensed cart drama performed outside London inn-yards"
+            "Village field football and morris dancing",
+            "Cockfighting inside taverns",
+            "Unlicensed cart drama"
           ],
           "a": "Hunting deer, hawking, real tennis, and lute music",
           "answer": "Hunting deer, hawking, real tennis, and lute music",
@@ -7296,9 +6963,9 @@ export default {
           "question": "Why did Southwark’s Bankside grow into a booming leisure zone?",
           "options": [
             "It lay outside City magistrates’ reach across the River Thames",
-            "Queen Elizabeth owned and ran Southwark’s Bear Garden personally",
-            "Poor London apprentices were legally barred from crossing London Bridge",
-            "Spanish merchants financed its timber bull-baiting arenas in 1570"
+            "Elizabeth owned the Bear Garden personally",
+            "No poor people were allowed across London Bridge",
+            "Spain financed its stone arenas"
           ],
           "a": "It lay outside City magistrates’ reach across the River Thames",
           "answer": "It lay outside City magistrates’ reach across the River Thames",
@@ -7311,9 +6978,9 @@ export default {
           "question": "Before purpose-built playhouses opened, what rough games and tavern fun did apprentices enjoy?",
           "options": [
             "Chaotic village football, maypoles, and street ballads in taverns",
-            "Private court masques and lute concerts inside noble stone castles",
-            "Silent Latin sermons and choir rehearsals inside St Paul’s Cathedral",
-            "Fencing tournaments and real tennis played on walled royal courts"
+            "Stone castles only",
+            "Inside St Paul’s Choir",
+            "Royal navy galleons"
           ],
           "a": "Chaotic village football, maypoles, and street ballads in taverns",
           "answer": "Chaotic village football, maypoles, and street ballads in taverns",
@@ -7341,9 +7008,9 @@ export default {
           "question": "Why did London’s City Council ban inn-yard plays inside the walls in 1574?",
           "options": [
             "Worried by rowdy crowds and plague spread",
-            "Severe shortage of oak timber across southern England",
-            "Direct diplomatic pressure from Catholic King Philip II",
-            "Because London apprentices refused to buy penny tickets"
+            "Lack of oak wood in Kent",
+            "Orders from King Philip II",
+            "Because no one bought tickets"
           ],
           "a": "Worried by rowdy crowds and plague spread",
           "answer": "Worried by rowdy crowds and plague spread",
@@ -7355,13 +7022,13 @@ export default {
           "q": "How did actors obtain oak timbers to build the Globe in Southwark in 1599?",
           "question": "How did actors obtain oak timbers to build the Globe in Southwark in 1599?",
           "options": [
-            "They dismantled The Theatre’s oak frame and hauled it across the Thames",
-            "Queen Elizabeth gifted mature oak trees cut from Kenilworth Castle’s park",
-            "Lord Burghley imported seasoned timber beams directly from Muscovy merchants",
-            "They purchased the old oak roof timbers removed from Westminster Great Hall"
+            "They dismantled The Theatre overnight and carried beams across the Thames",
+            "Elizabeth gifted trees from Kenilworth Castle",
+            "Lord Burghley imported timber from Muscovy",
+            "They bought Westminster Hall roof"
           ],
-          "a": "They dismantled The Theatre’s oak frame and hauled it across the Thames",
-          "answer": "They dismantled The Theatre’s oak frame and hauled it across the Thames",
+          "a": "They dismantled The Theatre overnight and carried beams across the Thames",
+          "answer": "They dismantled The Theatre overnight and carried beams across the Thames",
           "explanation": "Cuthbert and Richard Burbage salvaged The Theatre’s frame when its lease ended."
         },
         {
@@ -7416,9 +7083,9 @@ export default {
           "question": "How did playhouses create dramatic spectacle without painted scenery backdrops?",
           "options": [
             "Costly noble costumes, trapdoors, flying harnesses, and cannon blasts",
-            "Glass candlelight projectors imported from Venetian theatre workshops",
-            "Large rotating painted canvas screens moved by horses behind the stage",
-            "Midnight performances lit exclusively by tallow torches inside dark halls"
+            "Candlelight projectors from Venice",
+            "Painted stone statues on every seat",
+            "Performances only at midnight"
           ],
           "a": "Costly noble costumes, trapdoors, flying harnesses, and cannon blasts",
           "answer": "Costly noble costumes, trapdoors, flying harnesses, and cannon blasts",
@@ -7431,9 +7098,9 @@ export default {
           "question": "At what time of day did open-air Elizabethan plays normally begin?",
           "options": [
             "Around two in the afternoon",
-            "At nine o’clock by torchlight",
-            "At six in the early morning",
-            "Strictly after midnight curfews"
+            "At nine at night",
+            "At dawn",
+            "Only after midnight"
           ],
           "a": "Around two in the afternoon",
           "answer": "Around two in the afternoon",
@@ -7446,9 +7113,9 @@ export default {
           "question": "Why did Elizabethan acting companies urgently need wealthy noble patrons after 1572?",
           "options": [
             "Without a lord’s licence, players risked whipping as illegal vagabonds",
-            "Only titled English noblemen were permitted to own printed play scripts",
-            "Wealthy noble patrons paid every penny ticket cost for London crowds",
-            "Puritan magistrates were forbidden from fining players inside London inns"
+            "Only nobles knew how to read plays",
+            "Patrons paid every penny ticket",
+            "Puritans could not enter noble houses"
           ],
           "a": "Without a lord’s licence, players risked whipping as illegal vagabonds",
           "answer": "Without a lord’s licence, players risked whipping as illegal vagabonds",
@@ -7476,9 +7143,9 @@ export default {
           "question": "Why did playwright Christopher Marlowe also matter to Elizabethan theatre?",
           "options": [
             "The Admiral’s Men starred Christopher Marlowe’s tragedies",
-            "He served as Queen Elizabeth’s Archbishop of Canterbury",
-            "He designed Hardwick Hall and Burghley’s brick Almshouses",
-            "He served as Elizabeth’s Master of the Revels censoring plays"
+            "He served as Archbishop of Canterbury",
+            "He built Hardwick Hall",
+            "He commanded Drake’s flagship"
           ],
           "a": "The Admiral’s Men starred Christopher Marlowe’s tragedies",
           "answer": "The Admiral’s Men starred Christopher Marlowe’s tragedies",
@@ -7506,9 +7173,9 @@ export default {
           "question": "Who gave the Elizabethan theatre crucial survival backing despite local bans?",
           "options": [
             "Queen Elizabeth I and her Privy Council",
-            "London’s Lord Mayor and the City Council",
-            "Strict Puritan preachers across London",
-            "Pope Pius V and Spanish court diplomats"
+            "London’s Lord Mayor",
+            "Radical Puritan preachers",
+            "Pope Pius V"
           ],
           "a": "Queen Elizabeth I and her Privy Council",
           "answer": "Queen Elizabeth I and her Privy Council",
@@ -7536,9 +7203,9 @@ export default {
           "question": "Why did Puritan preachers attack the Elizabethan theatre?",
           "options": [
             "Condemned stages as dens of sin promoting Sabbath-breaking",
-            "Complained that playhouses excluded wealthy merchants from gallery seats",
-            "Argued that plays taught audiences to support Spanish Catholic invasions",
-            "Insisted that playwrights perform every scene strictly in Church Latin"
+            "Plays were far too quiet and short",
+            "Actors refused to charge enough money",
+            "Theatres taught Latin theology"
           ],
           "a": "Condemned stages as dens of sin promoting Sabbath-breaking",
           "answer": "Condemned stages as dens of sin promoting Sabbath-breaking",
@@ -7551,9 +7218,9 @@ export default {
           "question": "What practical dangers made London’s Lord Mayor oppose theatres?",
           "options": [
             "Apprentices skipping workshops, pickpockets, and bubonic plague",
-            "Shortages of Thames ferrymen, timber beams, and stage candles",
-            "Fears of Spanish spies, falling timber galleries, and tax riots",
-            "Complaints from country wool merchants and royal customs officers"
+            "Lack of ferry boats on the Thames",
+            "Shortage of bear food",
+            "Complaints from Scottish sheep farmers"
           ],
           "a": "Apprentices skipping workshops, pickpockets, and bubonic plague",
           "answer": "Apprentices skipping workshops, pickpockets, and bubonic plague",
@@ -7584,33 +7251,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in highlighting real hostility from Puritan preachers and London civic leaders. Puritans attacked playhouses as dens of sin encouraging Sabbath-breaking and cross-dressing boy actors, while London’s Lord Mayor repeatedly complained that packed crowds spread bubonic plague, drew apprentices from work, and sheltered thieves—leading to the 1574 ban on City inn-yard plays.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept stages running is largely unconvincing. Far from hating drama, up to three thousand spectators—servants, apprentices, and market women paying a penny in the pit beside gallery merchants—packed Southwark’s Globe daily. Nor did companies rely on bribery: under the 1572 Vagabonds Act, noble patrons such as Leicester and Lord Hunsdon legally licensed Shakespeare’s Lord Chamberlain’s Men, while Elizabeth enjoyed Christmas plays at Whitehall and approved scripts through her Master of the Revels.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing only when describing the real hostility directed at playhouses by Puritan moralists and London’s civic rulers. Strict Puritans denounced theatres as sinful distractions from Sunday worship where boy actors dressed as women, while London’s Lord Mayor and aldermen repeatedly petitioned the Privy Council warning that crammed yards spread plague, drew apprentices from workshops, and sheltered pickpockets and unrest—prompting City bans in 1574 that forced venues out to Shoreditch and Southwark.</p><p>However, Interpretation A is fundamentally unconvincing in claiming \"overwhelming public disgust\" or \"bribery\" kept stages alive. Up to three thousand Londoners packed the Globe each afternoon, proving enormous ordinary enthusiasm—from apprentices paying one penny as standing groundlings to merchants sitting in cushioned galleries. Far from needing bribery, top acting companies like the Lord Chamberlain’s Men thrived through open, legal support from court: noble patrons protected actors from 1572 vagrancy laws, Queen Elizabeth watched plays every Christmas, and the Master of the Revels officially licensed scripts.</p><p>Therefore, while opposition from Puritans and London authorities was intense, Interpretation A completely ignores both fierce popular appetite and vital royal patronage.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because Puritan preachers hated theatres as sinful and London’s Lord Mayor worried about pickpockets and plague, banning inn-yard plays in 1574. However, it is wrong that ordinary people hated plays because thousands of penny groundlings packed Shakespeare’s Globe and Elizabeth loved Christmas plays.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about fierce hostility from Puritan moralists and London’s civic rulers. Puritans condemned stages for Sunday-breaking and boy actors in women’s roles, while London’s Lord Mayor banned inn-yard plays in 1574 over plague, pickpockets, and idling apprentices.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept stages open is unconvincing. Up to three thousand Londoners filled the Globe daily—paying a penny to stand as groundlings—while open legal patronage from Queen Elizabeth, her Master of the Revels, and nobles like Lord Hunsdon protected leading companies.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in highlighting real hostility from Puritan preachers and London civic leaders. Puritans attacked playhouses as dens of sin encouraging Sabbath-breaking and cross-dressing boy actors, while London’s Lord Mayor repeatedly complained that packed crowds spread bubonic plague, drew apprentices from work, and sheltered thieves—leading to the 1574 ban on City inn-yard plays.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept stages running is largely unconvincing. Far from hating drama, up to three thousand spectators—servants, apprentices, and market women paying a penny in the pit beside gallery merchants—packed Southwark’s Globe daily. Nor did companies rely on bribery: under the 1572 Vagabonds Act, noble patrons such as Leicester and Lord Hunsdon legally licensed Shakespeare’s Lord Chamberlain’s Men, while Elizabeth enjoyed Christmas plays at Whitehall and approved scripts through her Master of the Revels.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says nearly everyone hated theatres except a few courtiers. That is wrong because poor groundlings paid a penny to stand there and Shakespeare’s Globe held three thousand people.",
+            "tier_5m": "Interpretation A is convincing about strong opposition from Puritans like Philip Stubbes and London authorities fearing plague and crime. However, it is unconvincing overall because thousands of ordinary Londoners flocked daily as penny groundlings to the Globe, while decisive support from Queen Elizabeth and noble patrons kept leading companies open legitimately.",
+            "tier_8m": "<p>Interpretation A is convincing only when describing the real hostility directed at playhouses by Puritan moralists and London’s civic rulers. Strict Puritans denounced theatres as sinful distractions from Sunday worship where boy actors dressed as women, while London’s Lord Mayor and aldermen repeatedly petitioned the Privy Council warning that crammed yards spread plague, drew apprentices from workshops, and sheltered pickpockets and unrest—prompting City bans in 1574 that forced venues out to Shoreditch and Southwark.</p><p>However, Interpretation A is fundamentally unconvincing in claiming \"overwhelming public disgust\" or \"bribery\" kept stages alive. Up to three thousand Londoners packed the Globe each afternoon, proving enormous ordinary enthusiasm—from apprentices paying one penny as standing groundlings to merchants sitting in cushioned galleries. Far from needing bribery, top acting companies like the Lord Chamberlain’s Men thrived through open, legal support from court: noble patrons protected actors from 1572 vagrancy laws, Queen Elizabeth watched plays every Christmas, and the Master of the Revels officially licensed scripts.</p><p>Therefore, while opposition from Puritans and London authorities was intense, Interpretation A completely ignores both fierce popular appetite and vital royal patronage.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -7629,34 +7275,13 @@ export default {
           "question": "Q2. Explain what was important about the Elizabethan theatre in England’s ‘Golden Age’. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>The Elizabethan theatre was socially important because it built England’s first mass entertainment industry uniting every rank of Tudor society. Beginning with James Burbage’s The Theatre (1576) and culminating in Southwark’s Globe (1599), open-air playhouses welcomed up to three thousand people daily. Charging one penny for standing groundlings alongside two- or three-penny covered galleries and sixpenny stage seats let apprentices, soldiers, merchants, and gentry share dramatic cannon fire, trapdoor ghosts, and velvet costumes side by side.</p><p>Culturally and politically, noble and royal patronage transformed acting from vagabondage into lasting national heritage. Protected from the 1572 Vagabonds Act by patrons like Lord Hunsdon and Queen Elizabeth’s Master of the Revels, William Shakespeare wrote <em>Henry V</em> and <em>Hamlet</em>, stirring Protestant patriotism at Whitehall and enriching English language—even while fierce Puritan and civic hostility exposed deep social divisions.</p>",
+          "model": "<p>The Elizabethan theatre was socially important because it created England’s first mass-market cultural institution bridging deep class divisions. Starting with James Burbage’s The Theatre in 1576 and climaxing in Southwark’s Globe in 1599, permanent playhouses welcomed up to three thousand spectators an afternoon. Charging a single penny for open-pit groundlings alongside gallery seating for gentry allowed rich and poor to share Shakespeare’s histories, comedies, and tragedies side by side—a cultural achievement rarely matched elsewhere in sixteenth-century Europe.</p><p>Equally important, theatre achievements demonstrated both the power of royal patronage and sharp religious tensions of the age. Under noble patrons, companies like the Lord Chamberlain’s Men employed genius writers such as William Shakespeare and Christopher Marlowe, entertaining Queen Elizabeth at Whitehall while reinforcing Tudor patriotism in plays like <em>Henry V</em>. Yet intense Puritan attacks and civic plague bans showed how fragile cultural freedoms remained without Privy Council protection.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>The Elizabethan theatre was important because James Burbage built The Theatre in 1576 and Shakespeare’s company opened the Globe in 1599, where three thousand people watched plays. Charging one penny meant poor groundlings and rich gentry watched together, while Queen Elizabeth enjoyed plays at Christmas and supported companies.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>The Elizabethan theatre was important socially because permanent venues like The Theatre (1576) and the Globe (1599) brought rich and poor together in shared national culture. Paying just one penny let servants and apprentices stand as groundlings beside gallery merchants and sixpenny gallants watching dramatic stagecraft with trapdoors and velvet costumes.</p><p>Culturally and politically, royal and noble patronage helped William Shakespeare and Christopher Marlowe create enduring plays like <em>Henry V</em> and <em>Hamlet</em>. Performing at Whitehall reinforced Tudor pride, even as fierce Puritan and City opposition revealed ongoing religious and social tensions.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>The Elizabethan theatre was socially important because it built England’s first mass entertainment industry uniting every rank of Tudor society. Beginning with James Burbage’s The Theatre (1576) and culminating in Southwark’s Globe (1599), open-air playhouses welcomed up to three thousand people daily. Charging one penny for standing groundlings alongside two- or three-penny covered galleries and sixpenny stage seats let apprentices, soldiers, merchants, and gentry share dramatic cannon fire, trapdoor ghosts, and velvet costumes side by side.</p><p>Culturally and politically, noble and royal patronage transformed acting from vagabondage into lasting national heritage. Protected from the 1572 Vagabonds Act by patrons like Lord Hunsdon and Queen Elizabeth’s Master of the Revels, William Shakespeare wrote <em>Henry V</em> and <em>Hamlet</em>, stirring Protestant patriotism at Whitehall and enriching English language—even while fierce Puritan and civic hostility exposed deep social divisions.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "The Elizabethan theatre was important because Shakespeare wrote famous plays at the Globe and poor people could pay just a penny to watch.",
+            "tier_5m": "The Elizabethan theatre was important first because cheap penny admission created shared national culture bringing groundlings and gentry together in purpose-built playhouses like the Globe. Second, protected by court patrons, playwrights like William Shakespeare produced lasting English drama that also reinforced royal loyalty.",
+            "tier_8m": "<p>The Elizabethan theatre was socially important because it created England’s first mass-market cultural institution bridging deep class divisions. Starting with James Burbage’s The Theatre in 1576 and climaxing in Southwark’s Globe in 1599, permanent playhouses welcomed up to three thousand spectators an afternoon. Charging a single penny for open-pit groundlings alongside gallery seating for gentry allowed rich and poor to share Shakespeare’s histories, comedies, and tragedies side by side—a cultural achievement rarely matched elsewhere in sixteenth-century Europe.</p><p>Equally important, theatre achievements demonstrated both the power of royal patronage and sharp religious tensions of the age. Under noble patrons, companies like the Lord Chamberlain’s Men employed genius writers such as William Shakespeare and Christopher Marlowe, entertaining Queen Elizabeth at Whitehall while reinforcing Tudor patriotism in plays like <em>Henry V</em>. Yet intense Puritan attacks and civic plague bans showed how fragile cultural freedoms remained without Privy Council protection.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l6_q3",
@@ -7672,35 +7297,14 @@ export default {
           "provenance_pill": "Cause → Turning Point → Consequence",
           "question": "Q3. Write an account of how the Elizabethan theatre developed between 1574 and 1603. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Elizabethan theatre evolved rapidly from banned inn-yard touring into a thriving commercial industry between 1574 and 1603. Because the 1572 Vagabonds Act punished unlicensed strolling players—and London’s City Council banned inn-yard plays inside city walls in 1574 over plague and rowdy apprentices—leading companies secured noble patrons for legal protection. Bypassing City jurisdiction completely, James Burbage opened England’s first permanent purpose-built playhouse, The Theatre, in Shoreditch in 1576.</p><p>Immediate commercial success triggered a building wave in Southwark’s Bankside, adding the Rose and Swan before Richard Burbage dismantled The Theatre’s oak frame over winter 1598 and raised the Globe in 1599. Holding three thousand groundlings and gallery-goers with trapdoors and velvet costumes—and licensed by Elizabeth’s Master of the Revels—William Shakespeare’s Lord Chamberlain’s Men flourished despite persistent Puritan and Lord Mayor attacks.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>The Elizabethan theatre transformed rapidly from disorganised street performances into a thriving commercial industry within thirty years. Earlier wandering players had performed inside noisy tavern courtyards, leaving actors vulnerable after the 1572 Vagabonds Act threatened unlicensed performers with whipping and London’s City Council banned inn-yard plays inside city walls in 1574 over plague and crime fears. In response, companies secured noble patrons for legal protection, while James Burbage bypassed City rules by opening The Theatre in Shoreditch in 1576.</p><p>Its instant commercial success sparked a construction boom in Southwark’s freewheeling Bankside—producing the Rose, the Swan, and finally the Globe in 1599 when Burbage’s sons floated The Theatre’s timbers across the Thames. Backed by Queen Elizabeth and her Master of the Revels, William Shakespeare and the Lord Chamberlain’s Men drew three thousand rich and poor spectators daily, even as Puritan preachers and London’s Mayor fought relentlessly to shut them down.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>After London banned plays inside city walls in 1574, James Burbage built England’s first permanent playhouse called The Theatre in Shoreditch in 1576. Other theatres like the Rose opened in Southwark, and in 1599 Burbage’s son used old timbers to build the Globe, where Shakespeare’s company performed for Queen Elizabeth.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>When London’s City Council banned public inn-yard plays inside city walls in 1574 over crime and plague fears, actor-manager James Burbage responded in 1576 by leasing land in Shoreditch to open The Theatre, England’s first permanent purpose-built playhouse. Meanwhile, noble patrons like Robert Dudley and Lord Hunsdon legally shielded companies from the 1572 Vagabonds Act.</p><p>Success sparked rapid growth across Southwark’s Bankside—producing the Rose, the Swan, and finally the 1599 Globe using The Theatre’s timbers. There, William Shakespeare’s Lord Chamberlain’s Men drew three thousand spectators daily with royal Whitehall backing despite Puritan opposition.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Elizabethan theatre evolved rapidly from banned inn-yard touring into a thriving commercial industry between 1574 and 1603. Because the 1572 Vagabonds Act punished unlicensed strolling players—and London’s City Council banned inn-yard plays inside city walls in 1574 over plague and rowdy apprentices—leading companies secured noble patrons for legal protection. Bypassing City jurisdiction completely, James Burbage opened England’s first permanent purpose-built playhouse, The Theatre, in Shoreditch in 1576.</p><p>Immediate commercial success triggered a building wave in Southwark’s Bankside, adding the Rose and Swan before Richard Burbage dismantled The Theatre’s oak frame over winter 1598 and raised the Globe in 1599. Holding three thousand groundlings and gallery-goers with trapdoors and velvet costumes—and licensed by Elizabeth’s Master of the Revels—William Shakespeare’s Lord Chamberlain’s Men flourished despite persistent Puritan and Lord Mayor attacks.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "First London banned plays inside the city in 1574, so James Burbage built The Theatre outside in 1576. Later actors built the Globe in 1599 where Shakespeare wrote famous plays.",
+            "tier_5m": "After London’s 1574 inn-yard ban and the 1572 Vagabonds Act, companies secured noble patrons and James Burbage opened The Theatre outside City walls in 1576. Expansion on Bankside culminated in the 1599 Globe, where Shakespeare’s Lord Chamberlain’s Men flourished under court support despite ongoing Puritan and civic opposition.",
+            "tier_8m": "<p>The Elizabethan theatre transformed rapidly from disorganised street performances into a thriving commercial industry within thirty years. Earlier wandering players had performed inside noisy tavern courtyards, leaving actors vulnerable after the 1572 Vagabonds Act threatened unlicensed performers with whipping and London’s City Council banned inn-yard plays inside city walls in 1574 over plague and crime fears. In response, companies secured noble patrons for legal protection, while James Burbage bypassed City rules by opening The Theatre in Shoreditch in 1576.</p><p>Its instant commercial success sparked a construction boom in Southwark’s freewheeling Bankside—producing the Rose, the Swan, and finally the Globe in 1599 when Burbage’s sons floated The Theatre’s timbers across the Thames. Backed by Queen Elizabeth and her Master of the Revels, William Shakespeare and the Lord Chamberlain’s Men drew three thousand rich and poor spectators daily, even as Puritan preachers and London’s Mayor fought relentlessly to shut them down.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -7811,10 +7415,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Describing Globe Theatre trivia without evaluating what playhouses show about social hierarchy & censorship.",
-            "correction": "Link galleries/groundlings and Privy Council censorship to Elizabethan social order."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -7904,7 +7504,7 @@ export default {
             "step": 4,
             "date": "1588–1603",
             "heading": "Shakespeare & Acting Patrons",
-            "img": "/images/aqa_elizabethan_england/cinema/c16_shakespeare_midsummer_1600.jpg",
+            "img": "/images/aqa_elizabethan_england/ki_shakespeare.jpg",
             "mode": "contain",
             "stat": "1572 Licensing • 38+ Plays",
             "html": "Because unattached players risked arrest, <strong>acting companies</strong> sought noble <strong>patrons</strong>—enabling <strong>William Shakespeare</strong> to transform English drama.",
@@ -7951,16 +7551,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "1576–1603",
-            "heading": "Big Judgement: Stage Triumph",
+            "heading": "AQA Paper 2B Exam & Judgement",
             "img": "/images/aqa_elizabethan_england/l06_banner_visscher_southwark.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Crown Shield • Shared Culture",
-            "html": "Royal backing, noble <strong>patrons</strong>, and affordable Bankside tickets let <strong>Shakespeare’s</strong> stage flourish despite relentless opposition from <strong>Puritans</strong> and City magistrates.",
-            "spoken": "Royal backing, noble patrons, and affordable Bankside tickets let Shakespeare’s stage flourish despite relentless opposition from Puritans and City magistrates.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about the Elizabethan theatre in England’s ‘Golden Age’. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -8015,8 +7615,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_06_visual_story.html",
-        "num": "06"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_06_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which factor mattered MOST to the success of the Elizabethan theatre?",
@@ -8080,12 +7679,12 @@ export default {
           "heading": "1558–1597: Population Growth, Inflation & Bad Harvests",
           "date": "1558–1597",
           "title": "Population Growth, Inflation & Bad Harvests",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> The sharp <strong>increase in poverty</strong> across Elizabeth’s reign began with relentless <strong>population growth</strong>. Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could not create enough farm work for younger sons, pushing landless teenagers onto dusty roads toward London and market towns just as wages fell.</p>\n<p><span class=\"para-ref\">[1.2]</span> Worse still, sharp price inflation—or <strong>hyperinflation</strong> of grain—sent wheat and firewood costs soaring roughly fourfold since 1520. European silver imports and earlier coin debasement fuelled rising prices. Whenever cold wet summers brought <strong>bad harvests</strong>—above all four failures in 1594–97—bread turned unaffordable. Thousands of working families fell rapidly into sudden beggary.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> The sharp <strong>increase in poverty</strong> across Elizabeth’s reign began with relentless <strong>population growth</strong>. Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could not create enough farm work for younger sons, pushing landless teenagers onto dusty roads toward London and market towns just as wages fell.</p>\n<p><span class=\"para-ref\">[1.2]</span> Worse still, relentless <strong>inflation</strong> sent wheat and firewood prices soaring to roughly four times their 1520 levels. European silver imports and earlier coin debasement fuelled rising prices. Whenever cold wet summers brought <strong>bad harvests</strong>—above all four failures in 1594–97—bread turned unaffordable. Thousands of working families fell rapidly into sudden beggary.</p>",
           "prose_hash": "66625bc25e60",
           "image": "/images/aqa_elizabethan_england/l07_silver_shilling.jpg",
           "image_alt": "Sixteenth-century hammered silver Tudor shilling bearing the crowned profile of Queen Elizabeth I",
           "caption": "Hammered Elizabethan silver shilling; Elizabeth withdrew Henry VIII’s debased coins in 1560, yet European silver imports kept food inflation climbing (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> The sharp <strong>increase in poverty</strong> across Elizabeth’s reign began with relentless <strong>population growth</strong>. Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could not create enough farm work for younger sons, pushing landless teenagers onto dusty roads toward London and market towns just as wages fell.</p>\n<p><span class=\"para-ref\">[1.2]</span> Worse still, sharp price inflation—or <strong>hyperinflation</strong> of grain—sent wheat and firewood costs soaring roughly fourfold since 1520. European silver imports and earlier coin debasement fuelled rising prices. Whenever cold wet summers brought <strong>bad harvests</strong>—above all four failures in 1594–97—bread turned unaffordable. Thousands of working families fell rapidly into sudden beggary.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> The sharp <strong>increase in poverty</strong> across Elizabeth’s reign began with relentless <strong>population growth</strong>. Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could not create enough farm work for younger sons, pushing landless teenagers onto dusty roads toward London and market towns just as wages fell.</p>\n<p><span class=\"para-ref\">[1.2]</span> Worse still, relentless <strong>inflation</strong> sent wheat and firewood prices soaring to roughly four times their 1520 levels. European silver imports and earlier coin debasement fuelled rising prices. Whenever cold wet summers brought <strong>bad harvests</strong>—above all four failures in 1594–97—bread turned unaffordable. Thousands of working families fell rapidly into sudden beggary.</p>"
         },
         {
           "id": "aqa_elizabethan_england_l7_b2",
@@ -8139,12 +7738,12 @@ export default {
           "heading": "1567–1598: Attitudes to the Poor: Vagabondage, Pamphlets & Fear",
           "date": "1567–1598",
           "title": "Attitudes to the Poor: Vagabondage, Pamphlets & Fear",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Shifting attitudes to poverty mixed genuine Christian sympathy with intense class fear. Most Elizabethans accepted helping the \"impotent\" or <strong>deserving poor</strong>—elderly widows, orphans, blind neighbours, and injured folk too weak to labour. By contrast, wandering beggars—blamed for <strong>vagabondage</strong> as <strong>undeserving</strong> or <strong>idle poor</strong>—horrified respectable householders who saw unemployment as laziness rather than economic bad luck.</p>\n<p><span class=\"para-ref\">[3.2]</span> Lurid tracts like Kent magistrate Thomas Harman’s 1567 warning book fuelled panic about roaming \"sturdy beggars\". Stories claimed vagabonds faked sores with soap foam and spread plague. Fearing rising mobs like 1549’s Kett’s Rebellion, harsh early <strong>responses to poverty</strong> hardened. Parliament’s 1572 Vagabonds Act ordered caught vagrants whipped and ear-bored with hot iron, with hanging for repeat offenders.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Shifting <strong>attitudes to poverty</strong> mixed genuine Christian sympathy with intense class fear. Most Elizabethans accepted helping the \"impotent\" or <strong>deserving poor</strong>—elderly widows, orphans, blind neighbours, and injured folk too weak to labour. By contrast, wandering able-bodied beggars without a master—known as <strong>vagabonds</strong> or the <strong>idle poor</strong>—horrified respectable householders who saw unemployment as laziness rather than economic bad luck.</p>\n<p><span class=\"para-ref\">[3.2]</span> Lurid tracts like Kent magistrate Thomas Harman’s 1567 warning book fuelled panic about roaming \"sturdy beggars\". Stories claimed vagabonds faked sores with soap foam and spread plague. Fearing rising mobs like 1549’s Kett’s Rebellion, harsh early <strong>responses to poverty</strong> hardened. Parliament’s 1572 Vagabonds Act ordered caught vagrants whipped and ear-bored with hot iron, with hanging for repeat offenders.</p>",
           "prose_hash": "8cf89df3b51a",
           "image": "/images/aqa_elizabethan_england/l07_sturdy_beggar_woodcut.jpg",
           "image_alt": "16th-century English woodcut depicting a ragged barefoot wanderer carrying a walking staff and beggar’s satchel along a country road",
           "caption": "Sixteenth-century Tudor woodcut of a ragged wandering beggar; wealthy observers often blamed unemployment on idleness rather than inflation (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Shifting attitudes to poverty mixed genuine Christian sympathy with intense class fear. Most Elizabethans accepted helping the \"impotent\" or <strong>deserving poor</strong>—elderly widows, orphans, blind neighbours, and injured folk too weak to labour. By contrast, wandering beggars—blamed for <strong>vagabondage</strong> as <strong>undeserving</strong> or <strong>idle poor</strong>—horrified respectable householders who saw unemployment as laziness rather than economic bad luck.</p>\n<p><span class=\"para-ref\">[3.2]</span> Lurid tracts like Kent magistrate Thomas Harman’s 1567 warning book fuelled panic about roaming \"sturdy beggars\". Stories claimed vagabonds faked sores with soap foam and spread plague. Fearing rising mobs like 1549’s Kett’s Rebellion, harsh early <strong>responses to poverty</strong> hardened. Parliament’s 1572 Vagabonds Act ordered caught vagrants whipped and ear-bored with hot iron, with hanging for repeat offenders.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Shifting <strong>attitudes to poverty</strong> mixed genuine Christian sympathy with intense class fear. Most Elizabethans accepted helping the \"impotent\" or <strong>deserving poor</strong>—elderly widows, orphans, blind neighbours, and injured folk too weak to labour. By contrast, wandering able-bodied beggars without a master—known as <strong>vagabonds</strong> or the <strong>idle poor</strong>—horrified respectable householders who saw unemployment as laziness rather than economic bad luck.</p>\n<p><span class=\"para-ref\">[3.2]</span> Lurid tracts like Kent magistrate Thomas Harman’s 1567 warning book fuelled panic about roaming \"sturdy beggars\". Stories claimed vagabonds faked sores with soap foam and spread plague. Fearing rising mobs like 1549’s Kett’s Rebellion, harsh early <strong>responses to poverty</strong> hardened. Parliament’s 1572 Vagabonds Act ordered caught vagrants whipped and ear-bored with hot iron, with hanging for repeat offenders.</p>"
         },
         {
           "id": "aqa_elizabethan_england_l7_b4",
@@ -8223,7 +7822,7 @@ export default {
           "level_4": "Population growth from three million to over four million strained jobs and pushed food prices up via inflation, while bad harvests—especially four failures in 1594–97—pushed struggling labourers into starvation.",
           "spec_focus": "increase in poverty • population growth • inflation • bad harvests",
           "heading": "How did population growth, inflation, and bad harvests raise poverty?",
-          "prose_hash": "8f25473902"
+          "prose_hash": "a5309ce7f0"
         },
         {
           "step": 2,
@@ -8259,7 +7858,7 @@ export default {
           "level_4": "Most Elizabethans aided helpless deserving poor—elderly widows, orphans, and blind neighbours—while Parliament’s 1572 Vagabonds Act ordered idle wandering beggars whipped and ear-bored.",
           "spec_focus": "attitudes to poverty • vagabondage • deserving poor • idle poor",
           "heading": "Why did attitudes to poverty divide ‘deserving’ and ‘idle’ poor?",
-          "prose_hash": "239fe4438a"
+          "prose_hash": "68b895e81b"
         },
         {
           "step": 4,
@@ -8313,7 +7912,7 @@ export default {
             "summary": "Population growth from three million to over four million strained jobs and pushed food prices up via inflation, while bad harvests—especially four failures in 1594–97—pushed struggling labourers into starvation.",
             "connective": "Left more mouths competing for fewer jobs while weekly farm wages bought half as much bread.",
             "paraRef": "[1.1]–[1.2]",
-            "prose_hash": "8f25473902"
+            "prose_hash": "a5309ce7f0"
           },
           {
             "step": 2,
@@ -8339,7 +7938,7 @@ export default {
             "summary": "Most Elizabethans aided helpless deserving poor—elderly widows, orphans, and blind neighbours—while Parliament’s 1572 Vagabonds Act ordered idle wandering beggars whipped and ear-bored.",
             "connective": "Separated deserving poor widows and orphans from idle vagabonds whipped under the 1572 Vagabonds Act.",
             "paraRef": "[3.1]–[3.2]",
-            "prose_hash": "239fe4438a"
+            "prose_hash": "68b895e81b"
           },
           {
             "step": 4,
@@ -8382,9 +7981,7 @@ export default {
           "question": "How useful is Source A for explaining Tudor attitudes to poverty—and why should historians treat it cautiously?",
           "model_answer": "Source A usefully reveals deep gentry suspicion that mobile able-bodied beggars were dishonest idlers and criminals, though historians treat its stereotypes cautiously because Harman sensationalised rare tricksters while ignoring real unemployment.",
           "context": "Harman’s bestselling pamphlet helped inspire Parliament’s harsh 1572 Vagabonds Act.",
-          "discussion_prompt": "Why did wealthy magistrates prefer blaming tricksters and laziness rather than enclosure or low wages?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_7_sA.mp3",
-          "studio_voice_label": "Thomas Harman Warns Gentlemen Ag…"
+          "discussion_prompt": "Why did wealthy magistrates prefer blaming tricksters and laziness rather than enclosure or low wages?"
         },
         {
           "id": "aqa_elizabethan_england_l7_src_b",
@@ -8414,9 +8011,7 @@ export default {
           "question": "How does Source C challenge Thomas Harman’s claims in Source A?",
           "model_answer": "Source C proves that typical poor people in Norwich were not idle tricksters but hardworking injured widows and elderly textile spinners eager to earn honest wages despite crushing poverty.",
           "context": "Norwich’s 1570 survey interviewed over 2,300 poor residents individually, reshaping civic policy across Tudor England.",
-          "discussion_prompt": "Why did carrying out house-by-house interviews change how Norwich magistrates treated poor citizens?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_7_sC.mp3",
-          "studio_voice_label": "Entries from the Norwich Census…"
+          "discussion_prompt": "Why did carrying out house-by-house interviews change how Norwich magistrates treated poor citizens?"
         },
         {
           "id": "aqa_elizabethan_england_l7_src_d",
@@ -8446,9 +8041,7 @@ export default {
           "question": "What major change in government action is shown in Source E?",
           "model_answer": "Source E shows the government making every parish legally obliged to raise local taxes, provide paid work stock for able adults, and support helpless elderly or disabled neighbours directly.",
           "context": "Parliament acted in 1601 partly out of pity and partly out of real alarm following 1590s famine and unrest.",
-          "discussion_prompt": "Why was it significant that the 1601 Act created both work for the able-bodied and relief for the elderly rather than relying only on whipping?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_7_sE.mp3",
-          "studio_voice_label": "Clause from the Act for the Reli…"
+          "discussion_prompt": "Why was it significant that the 1601 Act created both work for the able-bodied and relief for the elderly rather than relying only on whipping?"
         }
       ],
       "vocab": [
@@ -8599,9 +8192,9 @@ export default {
           "question": "How did bad harvests between 1594 and 1597 directly increase poverty?",
           "options": [
             "Four harvest failures sent grain and bread prices soaring beyond labourers’ wages",
-            "Spanish raiding fleets repeatedly burned southern cornfields before autumn harvests",
-            "Elizabeth’s Privy Council ordered farmers to replace all wheat crops with wool pasture",
-            "Bubonic plague wiped out every working farmhorse across southern English counties"
+            "Spanish fleets burned Kent cornfields",
+            "Farmers stopped growing wheat by royal order",
+            "Plague wiped out every sheep"
           ],
           "a": "Four harvest failures sent grain and bread prices soaring beyond labourers’ wages",
           "answer": "Four harvest failures sent grain and bread prices soaring beyond labourers’ wages",
@@ -8614,9 +8207,9 @@ export default {
           "question": "Why did everyday prices rise so sharply across sixteenth-century England?",
           "options": [
             "Inflation from rising demand, earlier coin debasement, and imported silver",
-            "Queen Elizabeth imposed a harsh fifty-percent income tax on all country towns",
-            "London merchants burned older gold sovereigns to prevent foreign wool exports",
-            "Parliament abolished all silver shillings and banned copper pennies nationwide"
+            "Elizabeth raised income tax to 50%",
+            "Merchants burned gold coins",
+            "Parliament abolished silver shillings"
           ],
           "a": "Inflation from rising demand, earlier coin debasement, and imported silver",
           "answer": "Inflation from rising demand, earlier coin debasement, and imported silver",
@@ -8629,9 +8222,9 @@ export default {
           "question": "Why did landless teenagers leave Tudor villages in large numbers?",
           "options": [
             "Lack of village work pushed them toward towns in search of wages",
-            "Newly built town grammar schools offered free board to every labourer",
-            "Every rural parish walled off its fields and expelled unmarried youths",
-            "Elizabeth’s Privy Council ordered all younger sons to move north to York"
+            "Grammar schools recruited them all",
+            "Every village was walled off",
+            "Elizabeth ordered youths to move to York"
           ],
           "a": "Lack of village work pushed them toward towns in search of wages",
           "answer": "Lack of village work pushed them toward towns in search of wages",
@@ -8644,9 +8237,9 @@ export default {
           "question": "How did enclosure by landlords throw village ploughmen out of work?",
           "options": [
             "A single shepherd and dog replaced a dozen ploughmen",
-            "Wealthy landlords flooded open fields to dig shipping canals",
-            "Hedged wheat fields paid ploughmen double their old daily wages",
-            "Town magistrates banned village ploughmen from using iron ploughs"
+            "Landlords flooded fields to build canals",
+            "Enclosure doubled wheat wages",
+            "Sheep ate village houses"
           ],
           "a": "A single shepherd and dog replaced a dozen ploughmen",
           "answer": "A single shepherd and dog replaced a dozen ploughmen",
@@ -8659,9 +8252,9 @@ export default {
           "question": "Why did the 1530s dissolution of monasteries still deepen Elizabethan poverty decades later?",
           "options": [
             "Abbeys had fed travellers, nursed elderly villagers, and handed bread",
-            "Retired monks returned in the 1580s to collect extra taxes from villagers",
-            "Former abbeys had funded urban playhouses and paid apprenticeship wages",
-            "Elizabeth rebuilt forty wealthy abbeys across Yorkshire using parish rates"
+            "Monks taxed poor farmers in 1580",
+            "Monasteries owned the Globe Theatre",
+            "Elizabeth rebuilt forty abbeys"
           ],
           "a": "Abbeys had fed travellers, nursed elderly villagers, and handed bread",
           "answer": "Abbeys had fed travellers, nursed elderly villagers, and handed bread",
@@ -8689,9 +8282,9 @@ export default {
           "question": "Why did disbanded Tudor soldiers add to roadside poverty in the 1580s–90s?",
           "options": [
             "Unpaid wounded soldiers drifted home from European wars",
-            "Demobilised soldiers refused to work on farms for parish wages",
-            "King Philip II hired English veterans to garrison Spanish ports",
-            "Elizabeth banned former army veterans from returning to villages"
+            "Soldiers refused all pay",
+            "Spain hired English soldiers",
+            "Elizabeth banned soldiers from farming"
           ],
           "a": "Unpaid wounded soldiers drifted home from European wars",
           "answer": "Unpaid wounded soldiers drifted home from European wars",
@@ -8704,9 +8297,9 @@ export default {
           "question": "Which group did Tudors regard sympathetically as the \"deserving\" or impotent poor?",
           "options": [
             "Elderly widows, sick neighbours, orphans, and blind villagers",
-            "Able-bodied wandering beggars and masterless discharged soldiers",
-            "Runaway London apprentices who skipped workshops for playhouses",
-            "Prosperous town merchants wearing velvet cloaks and linen ruffs"
+            "Travelling soldiers with weapons",
+            "Young apprentices skipping work",
+            "Rich merchants wearing velvet"
           ],
           "a": "Elderly widows, sick neighbours, orphans, and blind villagers",
           "answer": "Elderly widows, sick neighbours, orphans, and blind villagers",
@@ -8734,9 +8327,9 @@ export default {
           "question": "What punishment did the harsh 1572 Vagabonds Act impose on first-time caught vagrants?",
           "options": [
             "Whipped and ear-bored with hot iron",
-            "Six months’ unpaid service inside a parish workshop",
-            "A ten-shilling parish grant to buy farming tools",
-            "Immediate deportation to Spanish colonial mines"
+            "Six months in grammar school",
+            "Ten shillings cash grant",
+            "Deportation to Spain"
           ],
           "a": "Whipped and ear-bored with hot iron",
           "answer": "Whipped and ear-bored with hot iron",
@@ -8749,9 +8342,9 @@ export default {
           "question": "Why did gentry JPs fear wandering vagabonds so intensely?",
           "options": [
             "Fearing rising mobs like 1549’s Kett’s Rebellion",
-            "Because masterless beggars had seized Bristol’s guildhall in 1565",
-            "Because armed vagabonds formed half of Parliament’s Commons in 1570",
-            "Because unemployed actors disrupted Norwich cloth markets in 1572"
+            "Vagrants controlled the House of Lords",
+            "Beggars owned sheep farms",
+            "Vagabonds ran the Globe Theatre"
           ],
           "a": "Fearing rising mobs like 1549’s Kett’s Rebellion",
           "answer": "Fearing rising mobs like 1549’s Kett’s Rebellion",
@@ -8763,13 +8356,13 @@ export default {
           "q": "What did the groundbreaking 1570 Norwich Census of the Poor discover?",
           "question": "What did the groundbreaking 1570 Norwich Census of the Poor discover?",
           "options": [
-            "Over two thousand townsfolk, mostly poor female spinners and widows",
-            "Fewer than fifty idle beggars lived across all Norwich parishes combined",
-            "Most poor citizens in Norwich were wealthy travelling actors avoiding taxes",
-            "Local wool spinners earned higher weekly wages than Norfolk county knights"
+            "Over two thousand poor townsfolk—mostly industrious widows and sick workers—genuinely needed relief",
+            "All poor people in Norwich were actors",
+            "Only five beggars lived in the city",
+            "Wool workers were wealthier than knights"
           ],
-          "a": "Over two thousand townsfolk, mostly poor female spinners and widows",
-          "answer": "Over two thousand townsfolk, mostly poor female spinners and widows",
+          "a": "Over two thousand poor townsfolk—mostly industrious widows and sick workers—genuinely needed relief",
+          "answer": "Over two thousand poor townsfolk—mostly industrious widows and sick workers—genuinely needed relief",
           "explanation": "Facts proved unemployment and low female spinning wages drove poverty, not pure idleness."
         },
         {
@@ -8779,9 +8372,9 @@ export default {
           "question": "How did Norwich finance its 1570s local poor relief and spinning jobs?",
           "options": [
             "By taxing wealthy citizens with compulsory weekly poor rates",
-            "By investing Norwich Guildhall funds in Drake’s Pacific silver raids",
-            "By selling Norwich Guildhall and medieval city gatehouses to merchants",
-            "By charging poor parishioners entrance fees for Sunday cathedral prayers"
+            "By raiding Spanish silver ships",
+            "By selling Norwich Guildhall",
+            "By charging admission to cathedral prayers"
           ],
           "a": "By taxing wealthy citizens with compulsory weekly poor rates",
           "answer": "By taxing wealthy citizens with compulsory weekly poor rates",
@@ -8809,9 +8402,9 @@ export default {
           "question": "What did Lord Burghley’s 1597 Almshouses in Stamford shelter?",
           "options": [
             "Brick refuges sheltering twelve elderly men free",
-            "A strict House of Correction punishing idle vagabonds",
-            "A royal manor house hosting Queen Elizabeth’s progresses",
-            "A large weaving workshop training retired royal sailors"
+            "A punishment prison for vagabonds",
+            "A royal theatre complex",
+            "A wool factory for Drake’s sailors"
           ],
           "a": "Brick refuges sheltering twelve elderly men free",
           "answer": "Brick refuges sheltering twelve elderly men free",
@@ -8854,9 +8447,9 @@ export default {
           "question": "How did the 1601 Poor Law treat fit, able-bodied people who genuinely wanted work?",
           "options": [
             "Supplied parish wool, flax, or hemp so they could earn wages",
-            "Whipped and ear-bored every jobless adult on their first offence",
-            "Gave them permanent cash pensions without asking for any labour",
-            "Banned them from remaining inside their birth parish after 1601"
+            "Hung them immediately",
+            "Sent them to Oxford colleges",
+            "Forced them into Bear Gardens"
           ],
           "a": "Supplied parish wool, flax, or hemp so they could earn wages",
           "answer": "Supplied parish wool, flax, or hemp so they could earn wages",
@@ -8902,33 +8495,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in capturing the harsh fear behind early Elizabethan laws. Alarmed by pamphlets like Kent magistrate Thomas Harman’s 1567 <em>Caveat</em> claiming rogues faked sores with soap foam—and remembering 1549’s Kett’s Rebellion—Parliament passed the brutal 1572 Vagabonds Act, ordering caught vagrants whipped, bored through the ear with hot iron, and hanged if caught repeatedly.</p><p>However, claiming Elizabeth’s government showed \"zero compassion\" and changed nothing before 1603 is deeply unconvincing. Progressive cities like Norwich (whose 1570 Census proved most poor were elderly widows and female spinners), Ipswich, and York pioneered local poor rates and work stocks. Facing 1594–97 famine and 1596 Oxfordshire riots, Parliament scaled these reforms nationally in the 1601 Elizabethan Poor Law—appointing parish Overseers to tax property, care for deserving elders, and employ jobless adults until 1834.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing in highlighting the harsh fear with which Tudor elites initially viewed wandering unemployment. Influenced by sensational tracts like Thomas Harman’s 1567 <em>Caveat</em>, magistrates feared mobile \"sturdy beggars\" threatened crime, plague, and riots—producing brutal statutes such as the 1572 Vagabonds Act, which ordered able-bodied vagrants whipped and burned through the ear, with execution for repeat offenders.</p><p>However, Interpretation A is deeply unconvincing in claiming the government showed \"zero compassion\" and changed nothing before 1603. Progressive cities like Norwich (whose 1570 Census revealed hardworking elderly widows rather than rogues), Ipswich, and York proved local compulsory taxes and work stocks worked far better than cruelty. Frightened by the seriousness of 1594–97 famine and Oxfordshire unrest, Parliament copied these reforms nationally in the 1601 Elizabethan Poor Law.</p><p>By forcing every parish through Overseers of the Poor to raise compulsory poor rates, feed the helpless deserving poor, apprentice youths, and supply wool or flax to jobless workers alongside Houses of Correction for refusers, 1601 marked a watershed change in state responsibility that lasted until 1834.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because early Tudor laws were harsh: influenced by Thomas Harman’s pamphlet, the 1572 Vagabonds Act ordered caught beggars to be whipped and ear-bored. However, it is wrong that nothing changed because Norwich helped unemployed spinners and Parliament passed the 1601 Elizabethan Poor Law.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in noting early Tudor brutality shaped by fear of wandering rogues. Sensational pamphlets like Thomas Harman’s 1567 warning fuelled panic over \"sturdy beggars\", producing the 1572 Vagabonds Act ordering whipping, ear-boring with hot iron, and execution for repeat offenders.</p><p>However, claiming the government showed \"zero compassion\" and changed nothing before 1603 is unconvincing. Towns like Norwich (1570 Census) and Ipswich proved compulsory local taxes and work schemes worked, inspiring Parliament’s 1601 Poor Law that supported elderly \"impotent\" villagers and gave jobless workers wool or flax.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in capturing the harsh fear behind early Elizabethan laws. Alarmed by pamphlets like Kent magistrate Thomas Harman’s 1567 <em>Caveat</em> claiming rogues faked sores with soap foam—and remembering 1549’s Kett’s Rebellion—Parliament passed the brutal 1572 Vagabonds Act, ordering caught vagrants whipped, bored through the ear with hot iron, and hanged if caught repeatedly.</p><p>However, claiming Elizabeth’s government showed \"zero compassion\" and changed nothing before 1603 is deeply unconvincing. Progressive cities like Norwich (whose 1570 Census proved most poor were elderly widows and female spinners), Ipswich, and York pioneered local poor rates and work stocks. Facing 1594–97 famine and 1596 Oxfordshire riots, Parliament scaled these reforms nationally in the 1601 Elizabethan Poor Law—appointing parish Overseers to tax property, care for deserving elders, and employ jobless adults until 1834.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says the government only whipped poor people and changed nothing. That is wrong because Norwich helped poor people and Parliament passed the 1601 Poor Law.",
+            "tier_5m": "Interpretation A is partly convincing about early Tudor brutality, such as the 1572 Vagabonds Act ordering whipping and ear-boring for vagrants inspired by Harman’s pamphlets. However, it is unconvincing overall because civic leaders in Norwich and Ipswich pioneered structured work relief, culminating in the compassionate and lasting 1601 Elizabethan Poor Law.",
+            "tier_8m": "<p>Interpretation A is convincing in highlighting the harsh fear with which Tudor elites initially viewed wandering unemployment. Influenced by sensational tracts like Thomas Harman’s 1567 <em>Caveat</em>, magistrates feared mobile \"sturdy beggars\" threatened crime, plague, and riots—producing brutal statutes such as the 1572 Vagabonds Act, which ordered able-bodied vagrants whipped and burned through the ear, with execution for repeat offenders.</p><p>However, Interpretation A is deeply unconvincing in claiming the government showed \"zero compassion\" and changed nothing before 1603. Progressive cities like Norwich (whose 1570 Census revealed hardworking elderly widows rather than rogues), Ipswich, and York proved local compulsory taxes and work stocks worked far better than cruelty. Frightened by the seriousness of 1594–97 famine and Oxfordshire unrest, Parliament copied these reforms nationally in the 1601 Elizabethan Poor Law.</p><p>By forcing every parish through Overseers of the Poor to raise compulsory poor rates, feed the helpless deserving poor, apprentice youths, and supply wool or flax to jobless workers alongside Houses of Correction for refusers, 1601 marked a watershed change in state responsibility that lasted until 1834.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -8947,34 +8519,13 @@ export default {
           "question": "Q2. Explain what was important about the 1601 Elizabethan Poor Law. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>The 1601 Elizabethan Poor Law was a major milestone because it established England’s first permanent, nationwide welfare system backed by mandatory taxation. With old abbey charity gone since the 1530s and voluntary alms overwhelmed by 1594–97 harvest failures and 1596 Oxfordshire unrest, codifying 1597 measures in 1601 compelled every parish’s unpaid Overseers—supervised by JPs—to levy a regular poor rate on property holders, creating a framework lasting until 1834.</p><p>Equally important, the 1601 Act transformed how the state sorted and treated poverty by copying pioneers like Norwich and Ipswich nationwide. Rather than punishing all jobless people under 1572 vagrancy rules, parishes gave food and shelter to deserving elderly, sick, and blind villagers, apprenticed poor children, and supplied wool or flax to willing workers, reserving Houses of Correction strictly for idle refusers.</p>",
+          "model": "<p>The 1601 Elizabethan Poor Law was a turning point in English social history because it created England’s first permanent, nationwide welfare system funded by mandatory taxation. Earlier monasteries had collapsed in the 1530s and voluntary charity could not cope with 1590s population growth, four failed harvests, and cloth slumps. By obliging unpaid parish Overseers of the Poor under JP supervision to levy compulsory poor rates on every property owner, the 1601 Act established local state responsibility that survived until 1834.</p><p>Just as important, the 1601 Act replaced indiscriminate cruelty with a clear three-way distinction copied from pioneers like Norwich and Ipswich. Elderly, sick, and orphaned \"deserving poor\" received steady food and shelter; unemployed adults willing to work were supplied parish wool, flax, or iron while poor children became apprentices; and only persistent refusers faced whipping or Houses of Correction. Although strangers were still moved back to home parishes, the law preserved social stability during severe crisis.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>The 1601 Poor Law was important because it forced every parish to collect a poor rate tax from richer inhabitants to help poor neighbours. It gave food and shelter to old and sick people, gave wool or flax to unemployed workers so they could earn wages, and punished idle refusers.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>The 1601 Elizabethan Poor Law was important first because it made nationwide poor relief a legal duty funded by compulsory local taxes. Earlier monastery closures and 1594–97 bad harvests overwhelmed private charity, so ordering unpaid parish Overseers to collect poor rates created a permanent state welfare framework lasting until 1834.</p><p>Second, the Act was important for replacing blanket cruelty with a clear practical system copied from Norwich and Ipswich. Helpless \"impotent\" elders and orphans received food or shelter, willing unemployed adults spun parish wool or flax for wages, while only refusers faced Houses of Correction.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>The 1601 Elizabethan Poor Law was a major milestone because it established England’s first permanent, nationwide welfare system backed by mandatory taxation. With old abbey charity gone since the 1530s and voluntary alms overwhelmed by 1594–97 harvest failures and 1596 Oxfordshire unrest, codifying 1597 measures in 1601 compelled every parish’s unpaid Overseers—supervised by JPs—to levy a regular poor rate on property holders, creating a framework lasting until 1834.</p><p>Equally important, the 1601 Act transformed how the state sorted and treated poverty by copying pioneers like Norwich and Ipswich nationwide. Rather than punishing all jobless people under 1572 vagrancy rules, parishes gave food and shelter to deserving elderly, sick, and blind villagers, apprenticed poor children, and supplied wool or flax to willing workers, reserving Houses of Correction strictly for idle refusers.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "The 1601 Poor Law was important because it taxed rich people in every parish to feed old and sick poor people and give jobs to unemployed workers.",
+            "tier_5m": "The 1601 Poor Law was important first because it made parish taxation and state responsibility for poverty permanent law rather than leaving welfare to voluntary alms. Second, it crucially recognised the difference between helpless deserving poor, genuinely jobless workers needing flax or wool, and idle refusers.",
+            "tier_8m": "<p>The 1601 Elizabethan Poor Law was a turning point in English social history because it created England’s first permanent, nationwide welfare system funded by mandatory taxation. Earlier monasteries had collapsed in the 1530s and voluntary charity could not cope with 1590s population growth, four failed harvests, and cloth slumps. By obliging unpaid parish Overseers of the Poor under JP supervision to levy compulsory poor rates on every property owner, the 1601 Act established local state responsibility that survived until 1834.</p><p>Just as important, the 1601 Act replaced indiscriminate cruelty with a clear three-way distinction copied from pioneers like Norwich and Ipswich. Elderly, sick, and orphaned \"deserving poor\" received steady food and shelter; unemployed adults willing to work were supplied parish wool, flax, or iron while poor children became apprentices; and only persistent refusers faced whipping or Houses of Correction. Although strangers were still moved back to home parishes, the law preserved social stability during severe crisis.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l7_q3",
@@ -8990,35 +8541,14 @@ export default {
           "provenance_pill": "Cause → Turning Point → Consequence",
           "question": "Q3. Write an account of the ways in which poverty increased and attitudes to the poor changed during Elizabeth I’s reign. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Poverty escalated sharply across Elizabeth’s reign through interlocking demographic and farming changes. As population climbed past four million and inflation quadrupled wheat prices, landless youths drifted into towns while real farm wages halved. Simultaneously, landlords enclosed open fields for profitable sheep pastures—replacing ploughmen with single shepherds—while Antwerp cloth disputes hit cottage spinners and Henry VIII’s abbey closures left towns without monastic charity before four failed harvests in 1594–97 sparked acute hunger.</p><p>This rising crisis forced attitudes to evolve from fearful punishment toward organised civic relief. Initially, sensational tracts like Thomas Harman’s 1567 warning hardened suspicion of \"sturdy beggars\", producing whipping and ear-boring under the 1572 Vagabonds Act. However, Norwich’s 1570 Census proved most poor were struggling widows and spinners, persuading Parliament amid 1590s unrest to adopt nationwide parish rates and work relief in the 1601 Poor Law.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>Poverty surged across Elizabeth’s reign due to deep economic and demographic shocks. England’s population climbed from three to over four million while inflation quadrupled grain prices, slashing farm workers’ real wages in half. Enclosure of open fields for profitable sheep pastures removed village ploughmen, Antwerp trade disputes hurt cloth spinners, the loss of monasteries left towns without old alms, and four disastrous harvests between 1594 and 1597 tipped marginal families into severe want.</p><p>These pressures drove a decisive shift in Tudor attitudes and law. In the 1560s and 1570s, sensational warnings like Thomas Harman’s fuelled fear of wandering vagabonds, prompting brutal punishments under the 1572 Vagabonds Act. Yet civic surveys such as Norwich’s 1570 Census demonstrated that many poor folk genuinely lacked available work. Faced with famine and Oxfordshire unrest in the late 1590s, Parliament combined local experiments into the 1601 Poor Law, balancing deterrence against refusers with permanent parish taxation to feed the helpless and employ the jobless.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Poverty increased because England’s population rose past four million, grain prices soared fourfold, and enclosure for sheep cost ploughmen their jobs, worsened by 1594–97 bad harvests. At first pamphlets like Thomas Harman’s made Parliament pass the harsh 1572 Vagabonds Act, before Norwich’s 1570 Census and crisis led to the 1601 Poor Law.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Poverty increased steadily across Elizabeth’s reign due to connected economic pressures. England’s population grew by over a third past four million while grain prices jumped fourfold, halving real wages. Meanwhile, landowners enclosed fields for sheep, Antwerp cloth disputes hit cottage spinners, and monastery closures left towns without abbey relief before 1594–97 harvest failures brought acute famine.</p><p>These pressures gradually transformed attitudes and government policy. Early fear fuelled by Thomas Harman’s 1567 tract produced the brutal 1572 Vagabonds Act, yet Norwich’s 1570 Census proved most poor needed work—leading Parliament through 1597 to pass the compassionate 1601 Poor Law.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Poverty escalated sharply across Elizabeth’s reign through interlocking demographic and farming changes. As population climbed past four million and inflation quadrupled wheat prices, landless youths drifted into towns while real farm wages halved. Simultaneously, landlords enclosed open fields for profitable sheep pastures—replacing ploughmen with single shepherds—while Antwerp cloth disputes hit cottage spinners and Henry VIII’s abbey closures left towns without monastic charity before four failed harvests in 1594–97 sparked acute hunger.</p><p>This rising crisis forced attitudes to evolve from fearful punishment toward organised civic relief. Initially, sensational tracts like Thomas Harman’s 1567 warning hardened suspicion of \"sturdy beggars\", producing whipping and ear-boring under the 1572 Vagabonds Act. However, Norwich’s 1570 Census proved most poor were struggling widows and spinners, persuading Parliament amid 1590s unrest to adopt nationwide parish rates and work relief in the 1601 Poor Law.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "Poverty increased because England’s population grew, bad harvests pushed bread prices up, and enclosure cost farm workers their jobs. At first the government whipped beggars in 1572, then passed the 1601 Poor Law.",
+            "tier_5m": "Population growth past four million, inflation, enclosure for sheep, and 1594–97 bad harvests drove sharp increases in poverty. Initially pamphlets like Harman’s spurred brutal laws like the 1572 Vagabonds Act, before local pioneers in Norwich and severe 1590s crisis shifted policy into parish taxation and work under the 1601 Poor Law.",
+            "tier_8m": "<p>Poverty surged across Elizabeth’s reign due to deep economic and demographic shocks. England’s population climbed from three to over four million while inflation quadrupled grain prices, slashing farm workers’ real wages in half. Enclosure of open fields for profitable sheep pastures removed village ploughmen, Antwerp trade disputes hurt cloth spinners, the loss of monasteries left towns without old alms, and four disastrous harvests between 1594 and 1597 tipped marginal families into severe want.</p><p>These pressures drove a decisive shift in Tudor attitudes and law. In the 1560s and 1570s, sensational warnings like Thomas Harman’s fuelled fear of wandering vagabonds, prompting brutal punishments under the 1572 Vagabonds Act. Yet civic surveys such as Norwich’s 1570 Census demonstrated that many poor folk genuinely lacked available work. Faced with famine and Oxfordshire unrest in the late 1590s, Parliament combined local experiments into the 1601 Poor Law, balancing deterrence against refusers with permanent parish taxation to feed the helpless and employ the jobless.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -9129,10 +8659,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Writing generic \"people were starving\" poverty answers missing mechanisms and 1594–97 bad harvests.",
-            "correction": "Explicitly cite population rise, grain hyperinflation, enclosure, vagabondage laws, deserving/undeserving poor, and the 1601 Poor Law."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -9188,7 +8714,7 @@ export default {
             "step": 2,
             "date": "1536–1590s",
             "heading": "Enclosure & Lost Abbeys",
-            "img": "/images/aqa_elizabethan_england/l07_spenser_shepherds_1579.jpg",
+            "img": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
             "mode": "caviglioli_svg",
             "stat": "Sheep Over Men • Closed Abbeys",
             "html": "Hedging common land through <strong>enclosure</strong> cut farm jobs while the earlier <strong>dissolution legacy</strong> and cloth trade slumps wiped out old village safety nets.",
@@ -9257,10 +8783,10 @@ export default {
             "step": 5,
             "date": "1597–1601",
             "heading": "The 1601 Elizabethan Poor Law",
-            "img": "/images/aqa_elizabethan_england/cinema/c17_bridewell_hospital_wellcome.jpg",
+            "img": "/images/aqa_elizabethan_england/l07_norwich_guildhall_tudor.jpg",
             "mode": "caviglioli_svg",
             "stat": "1601 Act • 4 Categories • Lasted to 1834",
-            "html": "Faced with the seriousness of the problem in the 1590s, <strong>government action</strong> climaxed in the <strong>1601 Elizabethan Poor Law</strong> taxing every English parish.",
+            "html": "Faced with the <strong>seriousness of the problem</strong> in the 1590s, <strong>government action</strong> climaxed in the <strong>1601 Elizabethan Poor Law</strong> taxing every English parish.",
             "spoken": "1597–1601. The 1601 Elizabethan Poor Law. Faced with the seriousness of the problem in the 1590s, government action climaxed in the 1601 Elizabethan Poor Law taxing every English parish.",
             "question": "Why did the government act, and how did the 1601 Elizabethan Poor Law work?",
             "svgConfig": {
@@ -9287,16 +8813,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "1563–1601",
-            "heading": "Big Judgement: Welfare Shift",
+            "heading": "AQA Paper 2B Exam & Judgement",
             "img": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Local Pioneers → 1601 National Law",
-            "html": "Scaling <strong>Norwich’s</strong> civic innovations nationwide, the <strong>1601 Poor Law</strong> accepted permanent state duty for parish welfare while keeping stern discipline for vagrants.",
-            "spoken": "Scaling Norwich’s civic innovations nationwide, the 1601 Poor Law accepted permanent state duty for parish welfare while keeping stern discipline for vagrants.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about the 1601 Elizabethan Poor Law. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -9351,8 +8877,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_07_visual_story.html",
-        "num": "07"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_07_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which cause contributed MOST to the increase in Elizabethan poverty?",
@@ -9468,7 +8993,7 @@ export default {
           "heading": "1555–1600: Global Trading Companies & the East India Company (1600)",
           "date": "1555–1600",
           "title": "Global Trading Companies & the East India Company (1600)",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Long-term change came less from risky piracy than from organised <strong>voyages and trade</strong>. Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic Muscovy Company (1555), Elizabeth signed treaties with Ottoman Sultan Murad III. Her 1581 <strong>Levant Company</strong> brought Middle Eastern silk, cotton, and currants directly into London.</p>\n<p><span class=\"para-ref\">[5.2]</span> On 31 December 1600, Queen Elizabeth signed the charter creating the <strong>East India Company</strong>. Over two hundred London merchants won sole English rights to trade across Asia past the Cape of Good Hope. James Lancaster’s 1601 expedition to Sumatra broke Portuguese spice monopolies, laying commercial roots for global empire.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Long-term change came less from risky piracy than from organised <strong>voyages and trade</strong>. Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic <strong>Muscovy Company</strong> (1555), Elizabeth signed treaties with Ottoman Sultan Murad III. Her 1581 <strong>Levant Company</strong> brought Middle Eastern silk, cotton, and currants directly into London.</p>\n<p><span class=\"para-ref\">[5.2]</span> On 31 December 1600, Queen Elizabeth signed the charter creating the <strong>East India Company</strong>. Over two hundred London merchants won sole English rights to trade across Asia past the Cape of Good Hope. James Lancaster’s 1601 expedition to Sumatra broke Portuguese spice monopolies, laying commercial roots for global empire.</p>",
           "prose_hash": "2d9364b8a1ef",
           "concept_widget": {
             "type": "stepper_cards",
@@ -9506,7 +9031,7 @@ export default {
               }
             ]
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Long-term change came less from risky piracy than from organised <strong>voyages and trade</strong>. Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic Muscovy Company (1555), Elizabeth signed treaties with Ottoman Sultan Murad III. Her 1581 <strong>Levant Company</strong> brought Middle Eastern silk, cotton, and currants directly into London.</p>\n<p><span class=\"para-ref\">[5.2]</span> On 31 December 1600, Queen Elizabeth signed the charter creating the <strong>East India Company</strong>. Over two hundred London merchants won sole English rights to trade across Asia past the Cape of Good Hope. James Lancaster’s 1601 expedition to Sumatra broke Portuguese spice monopolies, laying commercial roots for global empire.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Long-term change came less from risky piracy than from organised <strong>voyages and trade</strong>. Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic <strong>Muscovy Company</strong> (1555), Elizabeth signed treaties with Ottoman Sultan Murad III. Her 1581 <strong>Levant Company</strong> brought Middle Eastern silk, cotton, and currants directly into London.</p>\n<p><span class=\"para-ref\">[5.2]</span> On 31 December 1600, Queen Elizabeth signed the charter creating the <strong>East India Company</strong>. Over two hundred London merchants won sole English rights to trade across Asia past the Cape of Good Hope. James Lancaster’s 1601 expedition to Sumatra broke Portuguese spice monopolies, laying commercial roots for global empire.</p>"
         }
       ],
       "workbook_stages": [
@@ -9685,9 +9210,7 @@ export default {
           "question": "How does Source A challenge patriotic Elizabethan descriptions of John Hawkins’s voyages?",
           "model_answer": "While Elizabethan investors praised Hawkins as a daring naval hero, Source A exposes the terror, family separation, and armed violence inflicted upon West African communities during England’s earliest slave raids.",
           "context": "Hawkins teamed briefly with Portuguese renegades and rival local kings, capturing over 1,200 people across three voyages.",
-          "discussion_prompt": "Why is it vital for historians to read accounts of African victims’ experiences alongside royal investors’ profit ledgers?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_8_sA.mp3",
-          "studio_voice_label": "An Early Witness Account of Slav…"
+          "discussion_prompt": "Why is it vital for historians to read accounts of African victims’ experiences alongside royal investors’ profit ledgers?"
         },
         {
           "id": "aqa_elizabethan_england_l8_src_b",
@@ -9717,9 +9240,7 @@ export default {
           "question": "What does Source C reveal about the real reasons Walter Raleigh’s Roanoke colonies failed?",
           "model_answer": "Source C reveals that English colonists relied on Secotan corn and fishing knowledge to survive, yet ruined trust through violent grain raids, false parleys, and imported European diseases.",
           "context": "Ralph Lane murdered Secotan leader Wingina in 1586, destroying local alliances before Drake rescued the starving 1585 garrison.",
-          "discussion_prompt": "How does Source C change the traditional mystery story of the \"Lost Colony\" into a clearer explanation of English mistakes?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_8_sC.mp3",
-          "studio_voice_label": "Algonquian Chief Wingina’s Respo…"
+          "discussion_prompt": "How does Source C change the traditional mystery story of the \"Lost Colony\" into a clearer explanation of English mistakes?"
         },
         {
           "id": "aqa_elizabethan_england_l8_src_d",
@@ -9749,9 +9270,7 @@ export default {
           "question": "Compare Source E with Elizabeth’s knighting of Drake in 1581: what does this show about Anglo-Spanish relations?",
           "model_answer": "While Mendoza furiously condemned Drake as a pirate demanding treasure back, Elizabeth’s decision to knight Drake on the Golden Hind showed open royal defiance and growing hostility toward Spain.",
           "context": "Elizabeth actually got the French ambassador to tap Drake’s shoulder with the sword—a clever diplomatic wink that still enraged Philip II.",
-          "discussion_prompt": "Why did privateering make open war with Spain almost unavoidable by the mid-1580s?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_8_sE.mp3",
-          "studio_voice_label": "Spanish Ambassador Mendoza Deman…"
+          "discussion_prompt": "Why did privateering make open war with Spain almost unavoidable by the mid-1580s?"
         }
       ],
       "vocab": [
@@ -9838,7 +9357,7 @@ export default {
           {
             "stage": 4,
             "question": "What did the groundbreaking 1570 Norwich Census of the Poor discover?",
-            "answer": "Over two thousand townsfolk, mostly poor female spinners and widows",
+            "answer": "Over two thousand poor townsfolk—mostly industrious widows and sick workers—genuinely needed relief",
             "explanation": "Facts proved unemployment and low female spinning wages drove poverty, not pure idleness."
           },
           {
@@ -9887,9 +9406,9 @@ export default {
           "question": "Why did London merchants seek brand-new overseas voyages in the 1560s?",
           "options": [
             "Disputes with Catholic Spain disrupted Netherlands ports",
-            "English shipwrights ran short of seasoned oak trees",
-            "Spain invited London merchants to share Peru’s mines",
-            "Queen Elizabeth closed London Bridge to wool barges"
+            "England ran out of oak ships",
+            "Spain invited England to share Peru’s mines",
+            "Elizabeth closed London Bridge"
           ],
           "a": "Disputes with Catholic Spain disrupted Netherlands ports",
           "answer": "Disputes with Catholic Spain disrupted Netherlands ports",
@@ -9904,7 +9423,7 @@ export default {
             "The astrolabe",
             "The telescope",
             "The barometer",
-            "The sandglass"
+            "The telegraph"
           ],
           "a": "The astrolabe",
           "answer": "The astrolabe",
@@ -9932,9 +9451,9 @@ export default {
           "question": "How did joint-stock partnerships allow risky voyages to go ahead?",
           "options": [
             "English gentlemen pooled risks inside joint-stock partnerships",
-            "Pope Pius V secretly financed English shipwrights at Plymouth",
-            "Ordinary farm labourers paid a compulsory overseas ship tax",
-            "Queen Elizabeth funded every merchant ship from Crown reserves"
+            "The Pope paid their shipwrights",
+            "Ordinary farm labourers paid an overseas tax",
+            "Only the Queen funded every ship alone"
           ],
           "a": "English gentlemen pooled risks inside joint-stock partnerships",
           "answer": "English gentlemen pooled risks inside joint-stock partnerships",
@@ -9962,9 +9481,9 @@ export default {
           "question": "Where did Hawkins trade enslaved African captives illegally despite Philip II’s ban?",
           "options": [
             "Spanish Caribbean colonies",
-            "Scottish Highland ports",
-            "Arctic Muscovy harbours",
-            "Southwark river wharves"
+            "Scottish Highlands",
+            "Arctic Russia",
+            "Southwark Bankside"
           ],
           "a": "Spanish Caribbean colonies",
           "answer": "Spanish Caribbean colonies",
@@ -9977,9 +9496,9 @@ export default {
           "question": "What happened to Hawkins and young Drake at San Juan de Ulúa in Mexico in 1568?",
           "options": [
             "A Spanish fleet ambushed their ships, leaving only two vessels surviving",
-            "Spanish officials granted Hawkins a permanent licence to trade silver freely",
-            "English sailors captured the port and held Vera Cruz for three full years",
-            "Storms scattered both fleets before either side fired a single cannon shot"
+            "Philip II awarded Hawkins a castle",
+            "They settled the Roanoke colony",
+            "They captured Lisbon peacefully"
           ],
           "a": "A Spanish fleet ambushed their ships, leaving only two vessels surviving",
           "answer": "A Spanish fleet ambushed their ships, leaving only two vessels surviving",
@@ -9992,9 +9511,9 @@ export default {
           "question": "What did Queen Elizabeth I invest in John Hawkins’s third Caribbean voyage?",
           "options": [
             "Elizabeth invested ships in his third voyage",
-            "She appointed Hawkins lifelong Governor of Virginia",
-            "She passed the 1601 Poor Law to fund his seamen",
-            "She granted him a royal tax monopoly on Welsh wool"
+            "She served as Governor of Virginia",
+            "She signed the 1601 Poor Law",
+            "She directed plays at the Globe"
           ],
           "a": "Elizabeth invested ships in his third voyage",
           "answer": "Elizabeth invested ships in his third voyage",
@@ -10037,9 +9556,9 @@ export default {
           "question": "What prize vessel did Drake capture off Peru carrying massive Spanish silver?",
           "options": [
             "The Cacafuego (Nuestra Señora de la Concepción)",
-            "The San Martín (Medina Sidonia’s royal flagship)",
-            "The Great Harry (Henry VIII’s old Tudor warship)",
-            "The Madre de Deus (Portuguese East Indies carrack)"
+            "The San Martin",
+            "The Great Harry",
+            "The Santa Maria"
           ],
           "a": "The Cacafuego (Nuestra Señora de la Concepción)",
           "answer": "The Cacafuego (Nuestra Señora de la Concepción)",
@@ -10052,9 +9571,9 @@ export default {
           "question": "How did Elizabeth I respond in 1581 despite Spanish demands to execute Drake as a pirate?",
           "options": [
             "She openly knighted Drake aboard the Golden Hind at Deptford",
-            "She imprisoned Drake in the Tower and returned all captured silver",
-            "She exiled Drake to Scotland to calm King Philip II’s ambassadors",
-            "She fined investors half their profits and banned Pacific voyages"
+            "She handed Drake to Madrid",
+            "She burned his silver at Whitehall",
+            "She banished him to Roanoke"
           ],
           "a": "She openly knighted Drake aboard the Golden Hind at Deptford",
           "answer": "She openly knighted Drake aboard the Golden Hind at Deptford",
@@ -10082,9 +9601,9 @@ export default {
           "question": "Why did relations break down fatally between Roanoke settlers and local Secotan peoples in 1585–86?",
           "options": [
             "Soldiers stole corn supplies and killed Secotan leader Wingina",
-            "Spanish warships blockaded Roanoke and armed Secotan coastal bands",
-            "Settlers abandoned all crops to dig inland for silver and gold mines",
-            "Raleigh ordered colonists to march north toward the St Lawrence"
+            "Secotan warriors invaded Plymouth",
+            "Spanish ships landed at Roanoke first",
+            "Settlers refused to carry metal tools"
           ],
           "a": "Soldiers stole corn supplies and killed Secotan leader Wingina",
           "answer": "Soldiers stole corn supplies and killed Secotan leader Wingina",
@@ -10097,9 +9616,9 @@ export default {
           "question": "Why did relief take three years to reach John White’s second Roanoke colony?",
           "options": [
             "Delayed three years by the 1588 Armada",
-            "Blocked by winter storms and French privateers in 1587",
-            "Halted when Parliament cancelled Raleigh’s 1584 patent",
-            "Diverted to search for silver along the Peruvian coast"
+            "The Atlantic Ocean froze solid",
+            "Raleigh forgot where Virginia lay",
+            "Parliament banned voyages west"
           ],
           "a": "Delayed three years by the 1588 Armada",
           "answer": "Delayed three years by the 1588 Armada",
@@ -10172,9 +9691,9 @@ export default {
           "question": "What long-term impact did Elizabethan voyages and trading companies achieve?",
           "options": [
             "Broke Portuguese spice monopolies, laying roots for global empire",
-            "Ended English naval conflict with Spain by signing an Atlantic truce",
-            "Replaced London’s cloth exports completely with Roanoke timber imports",
-            "Transferred control of all American silver mines straight to Whitehall"
+            "Ended all conflict with Spain immediately",
+            "Made Roanoke England’s biggest city",
+            "Stopped all wool farming in England"
           ],
           "a": "Broke Portuguese spice monopolies, laying roots for global empire",
           "answer": "Broke Portuguese spice monopolies, laying roots for global empire",
@@ -10205,33 +9724,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in celebrating the seamanship, navigation, and commercial energy of Elizabethan mariners. Aided by Ortelius atlases, brass astrolabes, and Matthew Baker’s sleek race-built galleons, Francis Drake completed the first English circumnavigation (1577–80), returning a 4,700 per cent investor profit, while joint-stock charters built lasting Asian and Mediterranean trade via the 1581 Levant and 1600 East India companies.</p><p>However, portraying sailors as peaceful empire-builders bringing \"unstained wealth\" without blame is deeply unconvincing. Sir Walter Raleigh’s Roanoke Island expeditions (1585 and 1587) collapsed completely amid late planting, violent grain theft, and the murder of Secotan chief Wingina, leaving no permanent American colony by 1603. Worse still, Drake’s wealth came largely from privateering plunder off ships like the <em>Cacafuego</em>, while John Hawkins’s 1562–68 Guinea raids launched England’s bloody transatlantic slave trade.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing only in recognising the remarkable seamanship, enterprise, and strategic ambition of Elizabethan mariners. Supported by printed Ortelius maps, astrolabes, and Matthew Baker’s fast race-built galleons, Francis Drake completed England’s first circumnavigation between 1577 and 1580, challenging Spain’s global monopoly and returning a 4,700 per cent profit to investors. Furthermore, merchant pioneers forged real long-term commercial routes through the Muscovy, Levant, and 1600 East India companies.</p><p>However, Interpretation A is deeply unconvincing in portraying sailors as spotless founders of peaceful colonies. Sir Walter Raleigh’s 1585 and 1587 settlements at Roanoke Island failed completely amid starvation, violent theft of Secotan grain, and Armada shipping delays, leaving zero permanent Elizabethan colonies in America. Even more starkly, the wealth brought home was far from \"unstained\": Drake’s knighthood rewarded state-backed privateering plunder from ships like the <em>Cacafuego</em>, while John Hawkins launched England’s bloody participation in the transatlantic slave trade between 1562 and 1568.</p><p>Therefore, Interpretation A romanticises maritime skill while ignoring rampant piracy, colonial failure, and human enslavement.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because English sailors showed real seamanship—Francis Drake sailed around the world in 1577–80 and merchants started the East India Company in 1600. However, calling them peaceful or blameless is wrong because Drake raided Spanish silver ships, Raleigh’s Roanoke colonies failed, and John Hawkins traded African slaves.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in recognising genuine maritime skill and global ambition. Guided by Ortelius maps, astrolabes, and Matthew Baker’s fast race-built galleons, Francis Drake completed England’s first circumnavigation (1577–80) with huge profits, while merchants founded the Levant (1581) and East India (1600) trading companies.</p><p>However, claiming sailors built peaceful American settlements with \"unstained wealth\" is unconvincing. Walter Raleigh’s 1585 and 1587 Roanoke Island colonies collapsed after soldiers killed Secotan chief Wingina, Drake’s fortune came from state-backed piracy on ships like the <em>Cacafuego</em>, and John Hawkins violently kidnapped Africans in the transatlantic slave trade.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in celebrating the seamanship, navigation, and commercial energy of Elizabethan mariners. Aided by Ortelius atlases, brass astrolabes, and Matthew Baker’s sleek race-built galleons, Francis Drake completed the first English circumnavigation (1577–80), returning a 4,700 per cent investor profit, while joint-stock charters built lasting Asian and Mediterranean trade via the 1581 Levant and 1600 East India companies.</p><p>However, portraying sailors as peaceful empire-builders bringing \"unstained wealth\" without blame is deeply unconvincing. Sir Walter Raleigh’s Roanoke Island expeditions (1585 and 1587) collapsed completely amid late planting, violent grain theft, and the murder of Secotan chief Wingina, leaving no permanent American colony by 1603. Worse still, Drake’s wealth came largely from privateering plunder off ships like the <em>Cacafuego</em>, while John Hawkins’s 1562–68 Guinea raids launched England’s bloody transatlantic slave trade.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says Drake and Raleigh were spotless empire-builders who made peaceful colonies. That is wrong because Roanoke failed, Drake stole Spanish treasure, and Hawkins kidnapped African slaves.",
+            "tier_5m": "Interpretation A is convincing about the huge courage and maritime skill of sailors like Francis Drake in completing his 1577–80 circumnavigation and raising profits for London investors. However, it is unconvincing because Raleigh’s Roanoke colonies collapsed violently and failed to settle permanently, Drake’s fortune came largely from privateering theft, and John Hawkins pioneered England’s brutal transatlantic slave trade.",
+            "tier_8m": "<p>Interpretation A is convincing only in recognising the remarkable seamanship, enterprise, and strategic ambition of Elizabethan mariners. Supported by printed Ortelius maps, astrolabes, and Matthew Baker’s fast race-built galleons, Francis Drake completed England’s first circumnavigation between 1577 and 1580, challenging Spain’s global monopoly and returning a 4,700 per cent profit to investors. Furthermore, merchant pioneers forged real long-term commercial routes through the Muscovy, Levant, and 1600 East India companies.</p><p>However, Interpretation A is deeply unconvincing in portraying sailors as spotless founders of peaceful colonies. Sir Walter Raleigh’s 1585 and 1587 settlements at Roanoke Island failed completely amid starvation, violent theft of Secotan grain, and Armada shipping delays, leaving zero permanent Elizabethan colonies in America. Even more starkly, the wealth brought home was far from \"unstained\": Drake’s knighthood rewarded state-backed privateering plunder from ships like the <em>Cacafuego</em>, while John Hawkins launched England’s bloody participation in the transatlantic slave trade between 1562 and 1568.</p><p>Therefore, Interpretation A romanticises maritime skill while ignoring rampant piracy, colonial failure, and human enslavement.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -10250,34 +9748,13 @@ export default {
           "question": "Q2. Explain what was important about Sir Francis Drake’s voyages for Elizabethan England. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Sir Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> carried major economic importance for Elizabethan England. With Spanish disputes disrupting traditional Antwerp cloth exports, Elizabeth and Walsingham secretly backed Drake’s Pacific privateering. Despite losing four of five ships, Drake raided unguarded ports in Chile and Peru, captured the silver-laden <em>Cacafuego</em>, and returned spices from Asia—handing London investors and the Crown an astonishing 4,700 per cent profit.</p><p>Equally important, Drake’s voyage reshaped English naval pride and foreign relations. Reaching \"Nova Albion\" and crossing the Pacific proved Ortelius maps, astrolabes, and Matthew Baker’s fast ships could outrun Spain globally, inspiring later ventures like the 1600 East India Company. Yet knighting Drake despite Ambassador Mendoza’s protests enraged Philip II, directly escalating tensions toward war in 1585 and the 1588 Armada.</p>",
+          "model": "<p>Francis Drake’s 1577–1580 circumnavigation aboard the <em>Golden Hind</em> was economically and strategically vital for Elizabethan England. At a time when traditional Antwerp wool markets faced disruption, Drake’s Pacific raids on unguarded ports and the silver ship <em>Cacafuego</em> brought home roughly £400,000 in treasure, handing Queen Elizabeth and London investors an astonishing 4,700 per cent return that helped stabilise royal finances and pay down Crown debt.</p><p>Equally important, Drake’s voyages reshaped international politics and English confidence. Making the first English voyage around the globe proved that Matthew Baker’s race-built galleons, astrolabes, and seamen could challenge Spain anywhere in the oceans—establishing early trade links in the Moluccas and inspiring later charters like the 1600 East India Company. Yet by openly knighting Drake in 1581 despite Ambassador Mendoza’s protests, Elizabeth enraged King Philip II, turning Atlantic privateering into a direct trigger for the 1585 war and 1588 Armada.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Francis Drake’s voyages were important because his 1577–80 trip around the world brought home huge Spanish silver from ships like the Cacafuego, making Elizabeth and investors rich. Also, when Elizabeth knighted Drake in 1581, King Philip II of Spain grew furious, pushing England and Spain closer to war.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> was important economically because it broke Spain’s Pacific monopoly when Antwerp cloth markets were disrupted. Plundering unguarded ports in Chile and Peru and seizing the silver ship <em>Cacafuego</em> earned investors a massive 4,700 per cent profit, boosting royal finances.</p><p>Strategically, Drake’s voyages proved English race-built galleons and navigation could challenge Spain globally and open Asian spice links. Yet Elizabeth’s public knighthood of Drake in 1581 infuriated King Philip II and Ambassador Mendoza—turning privateering into a major cause of the 1585–88 Anglo-Spanish war.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Sir Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> carried major economic importance for Elizabethan England. With Spanish disputes disrupting traditional Antwerp cloth exports, Elizabeth and Walsingham secretly backed Drake’s Pacific privateering. Despite losing four of five ships, Drake raided unguarded ports in Chile and Peru, captured the silver-laden <em>Cacafuego</em>, and returned spices from Asia—handing London investors and the Crown an astonishing 4,700 per cent profit.</p><p>Equally important, Drake’s voyage reshaped English naval pride and foreign relations. Reaching \"Nova Albion\" and crossing the Pacific proved Ortelius maps, astrolabes, and Matthew Baker’s fast ships could outrun Spain globally, inspiring later ventures like the 1600 East India Company. Yet knighting Drake despite Ambassador Mendoza’s protests enraged Philip II, directly escalating tensions toward war in 1585 and the 1588 Armada.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "Drake’s voyages were important because he sailed around the world in the Golden Hind from 1577 to 1580, stole lots of Spanish silver, and made Elizabeth rich.",
+            "tier_5m": "Drake’s 1577–80 circumnavigation was important first because plundering Spanish Pacific treasure ships like the Cacafuego brought enormous wealth and 4,700 per cent returns to Elizabeth and London investors. Second, proving English galleons could outfight Spain worldwide inspired naval confidence while worsening Anglo-Spanish tensions toward war.",
+            "tier_8m": "<p>Francis Drake’s 1577–1580 circumnavigation aboard the <em>Golden Hind</em> was economically and strategically vital for Elizabethan England. At a time when traditional Antwerp wool markets faced disruption, Drake’s Pacific raids on unguarded ports and the silver ship <em>Cacafuego</em> brought home roughly £400,000 in treasure, handing Queen Elizabeth and London investors an astonishing 4,700 per cent return that helped stabilise royal finances and pay down Crown debt.</p><p>Equally important, Drake’s voyages reshaped international politics and English confidence. Making the first English voyage around the globe proved that Matthew Baker’s race-built galleons, astrolabes, and seamen could challenge Spain anywhere in the oceans—establishing early trade links in the Moluccas and inspiring later charters like the 1600 East India Company. Yet by openly knighting Drake in 1581 despite Ambassador Mendoza’s protests, Elizabeth enraged King Philip II, turning Atlantic privateering into a direct trigger for the 1585 war and 1588 Armada.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l8_q3",
@@ -10291,37 +9768,16 @@ export default {
           "inWorkbook": false,
           "workbook_badge": "Digital Mastery Extension • Paper 2B Q3",
           "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of how English voyages of exploration and trade developed between 1568 and 1600. [8 marks]",
+          "question": "Q3. Write an account of how English voyages of exploration and trade developed between 1562 and 1600. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Between 1568 and 1600, English overseas ventures shifted from violent anti-Spanish retaliation into organised global trade. Spain’s 1568 ambush of John Hawkins’s illegal Caribbean slaving fleet at San Juan de Ulúa shattered peaceful commerce and inspired Francis Drake’s fierce anti-Spanish privateering. Backed by improved Ortelius maps, astrolabes, and Matthew Baker’s fast race-built galleons, Drake completed his 1577–80 circumnavigation aboard the <em>Golden Hind</em>—plundering the silver ship <em>Cacafuego</em> for a 4,700 per cent return and winning a royal knighthood.</p><p>In the 1580s, exploration broadened beyond raiding as Sir Walter Raleigh planted \"Virginia\" colonies on Roanoke Island (1585 and 1587), though Secotan conflict and 1588 Armada delays doomed both attempts. Ultimately, lasting commercial expansion came from joint-stock merchants—building on the 1581 Levant Company with Sultan Murad III to establish Elizabeth’s East India Company charter in December 1600.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>English ocean enterprise shifted rapidly from violent opportunistic raids toward permanent global trade networks between 1562 and 1600. Cut off from Dutch Antwerp cloth ports, Plymouth captains led first by John Hawkins in 1562–68 broke forcibly into Spain’s New World monopoly by kidnapping West Africans for Caribbean sale—until Spain’s 1568 ambush at San Juan de Ulúa ignited open hostility. Armed with improved atlases, astrolabes, and race-built galleons, Francis Drake then turned retaliation global during his 1577–80 circumnavigation, raiding Pacific treasure ships and winning a royal knighthood.</p><p>From the 1580s, ventures broadened beyond piracy. Sir Walter Raleigh funded two ambitious North American settlement attempts at Roanoke Island (1585–87), which failed through late planting, brutal clashes with Secotan peoples, and 1588 Armada delays. Ultimately, England’s most durable breakthroughs came from organised merchant companies—building on Muscovy and 1581 Levant ties to secure Elizabeth’s 31 December 1600 charter creating the East India Company.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>After Spain ambushed John Hawkins’s slave-trading ships at San Juan de Ulúa in 1568, young Francis Drake turned to raiding Spanish treasure during his 1577–80 circumnavigation. In 1585–87 Walter Raleigh tried settling Roanoke Island but failed, and finally merchants founded the East India Company in 1600.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>English sea ventures escalated sharply after 1568 when a Spanish fleet ambushed John Hawkins’s slaving squad at San Juan de Ulúa in Mexico, fuelling Francis Drake’s lifelong hatred. Armed with Ortelius atlases, astrolabes, and race-built galleons, Drake retaliated globally in 1577–80 by raiding Pacific Spanish ports and returning a 4,700 per cent profit.</p><p>From the 1580s, voyages broadened from privateering toward colonisation and permanent trade. Walter Raleigh’s 1585 and 1587 Roanoke settlements collapsed amid Secotan conflict and Armada delays, whereas joint-stock merchants forged lasting routes through the 1581 Levant Company and December 1600 East India Company.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Between 1568 and 1600, English overseas ventures shifted from violent anti-Spanish retaliation into organised global trade. Spain’s 1568 ambush of John Hawkins’s illegal Caribbean slaving fleet at San Juan de Ulúa shattered peaceful commerce and inspired Francis Drake’s fierce anti-Spanish privateering. Backed by improved Ortelius maps, astrolabes, and Matthew Baker’s fast race-built galleons, Drake completed his 1577–80 circumnavigation aboard the <em>Golden Hind</em>—plundering the silver ship <em>Cacafuego</em> for a 4,700 per cent return and winning a royal knighthood.</p><p>In the 1580s, exploration broadened beyond raiding as Sir Walter Raleigh planted \"Virginia\" colonies on Roanoke Island (1585 and 1587), though Secotan conflict and 1588 Armada delays doomed both attempts. Ultimately, lasting commercial expansion came from joint-stock merchants—building on the 1581 Levant Company with Sultan Murad III to establish Elizabeth’s East India Company charter in December 1600.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "First John Hawkins traded slaves in the 1560s, then Drake sailed round the world in 1577–80. In 1585 Walter Raleigh sent settlers to Roanoke who disappeared, and in 1600 the East India Company started.",
+            "tier_5m": "Blocked Antwerp cloth markets pushed Hawkins into 1562–68 Caribbean slaving raids and Drake into his 1577–80 privateering circumnavigation. In the 1580s Walter Raleigh attempted permanent colonisation at Roanoke while peaceful merchants turned joint-stock voyages toward Asia in the 1600 East India Company.",
+            "tier_8m": "<p>English ocean enterprise shifted rapidly from violent opportunistic raids toward permanent global trade networks between 1562 and 1600. Cut off from Dutch Antwerp cloth ports, Plymouth captains led first by John Hawkins in 1562–68 broke forcibly into Spain’s New World monopoly by kidnapping West Africans for Caribbean sale—until Spain’s 1568 ambush at San Juan de Ulúa ignited open hostility. Armed with improved atlases, astrolabes, and race-built galleons, Francis Drake then turned retaliation global during his 1577–80 circumnavigation, raiding Pacific treasure ships and winning a royal knighthood.</p><p>From the 1580s, ventures broadened beyond piracy. Sir Walter Raleigh funded two ambitious North American settlement attempts at Roanoke Island (1585–87), which failed through late planting, brutal clashes with Secotan peoples, and 1588 Armada delays. Ultimately, England’s most durable breakthroughs came from organised merchant companies—building on Muscovy and 1581 Levant ties to secure Elizabeth’s 31 December 1600 charter creating the East India Company.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -10432,10 +9888,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Conflating Drake’s 1572/1577 New World raids with the 1588 Channel Armada campaign.",
-            "correction": "Distinguish 1570s Spanish-Main privateering from open war and the 1587–88 Armada crisis."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -10491,7 +9943,7 @@ export default {
             "step": 2,
             "date": "1562–1569",
             "heading": "Hawkins & the Slave Trade",
-            "img": "/images/aqa_elizabethan_england/cinema/c28_west_africa_guinea_map.jpg",
+            "img": "/images/aqa_elizabethan_england/ki_john_hawkins.jpg",
             "mode": "contain",
             "stat": "1562–68 Voyages • San Juan de Ulúa",
             "html": "Backed by wealthy London investors, <strong>John Hawkins</strong> launched England’s bloody <strong>transatlantic slave trade</strong> until a Spanish ambush at San Juan de Ulúa.",
@@ -10542,7 +9994,7 @@ export default {
             "step": 5,
             "date": "1555–1600",
             "heading": "1600 East India Company",
-            "img": "/images/aqa_elizabethan_england/l08_east_india_company_charter.jpg",
+            "img": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
             "mode": "caviglioli_svg",
             "stat": "1555 Muscovy • 1600 East India Co.",
             "html": "Royal charters crowned Elizabethan <strong>voyages and trade</strong> when merchants launched the 1600 <strong>East India Company</strong>, transforming England into a global maritime trader.",
@@ -10572,16 +10024,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "1562–1600",
-            "heading": "Big Judgement: Ocean Power",
+            "heading": "AQA Paper 2B Exam & Judgement",
             "img": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Trade, Plunder & Enslavement",
-            "html": "Driven by profit and Spanish rivalry, Elizabethan sailors launched both global <strong>joint-stock trade</strong> (1600) and England’s violent entry into the <strong>transatlantic slave trade</strong>.",
-            "spoken": "Driven by profit and Spanish rivalry, Elizabethan sailors launched both global joint-stock trade (1600) and England’s violent entry into the transatlantic slave trade.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about Sir Francis Drake’s voyages for Elizabethan England. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -10636,8 +10088,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_08_visual_story.html",
-        "num": "08"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_08_visual_story.html"
       },
       "four_corners": {
         "prompt": "What BEST explains why Elizabethan overseas voyages expanded so rapidly?",
@@ -10727,12 +10178,12 @@ export default {
           "heading": "1570: Elizabeth’s Excommunication: The 1570 Papal Bull",
           "date": "1570",
           "title": "Elizabeth’s Excommunication: The 1570 Papal Bull",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Too late to save the northern earls, <strong>Pope Pius V</strong> dealt religious peace a harsh blow in February 1570. His Latin decree Regnans in Excelsis pronounced Elizabeth’s <strong>excommunication</strong>, calling her a pretended queen. The Papal Bull commanded English Catholics never to obey her laws, threatening her supporters with excommunication too.</p>\n<p><span class=\"para-ref\">[3.2]</span> When lawyer John Felton nailed the decree onto the Bishop of London’s gate, Whitehall reacted furiously. Felton was executed for treason, and 1571 laws made bringing papal decrees into England high treason. Sadly for peaceful believers, Rome’s order made councillors view every English Catholic as a suspected assassin.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Too late to save the northern earls, <strong>Pope Pius V</strong> dealt religious peace a harsh blow in February 1570. His Latin decree <strong>Regnans in Excelsis</strong> pronounced Elizabeth’s <strong>excommunication</strong>, calling her a pretended queen. The Papal Bull commanded English Catholics never to obey her laws, threatening her supporters with excommunication too.</p>\n<p><span class=\"para-ref\">[3.2]</span> When lawyer John Felton nailed the decree onto the Bishop of London’s gate, Whitehall reacted furiously. Felton was executed for treason, and 1571 laws made bringing papal decrees into England high treason. Sadly for peaceful believers, Rome’s order made councillors view every English Catholic as a suspected assassin.</p>",
           "prose_hash": "7264c6fbfbd2",
           "image": "/images/aqa_elizabethan_england/l09_regnans_in_excelsis_1570.jpg",
           "image_alt": "Printed 1570 Latin broadsheet of Pope Pius V’s papal bull Regnans in Excelsis bearing papal coat of arms and keys of Saint Peter",
           "caption": "Original 1570 printed text of Pope Pius V’s Regnans in Excelsis, excommunicating Queen Elizabeth I and commanding Catholic subjects to withdraw obedience (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Too late to save the northern earls, <strong>Pope Pius V</strong> dealt religious peace a harsh blow in February 1570. His Latin decree Regnans in Excelsis pronounced Elizabeth’s <strong>excommunication</strong>, calling her a pretended queen. The Papal Bull commanded English Catholics never to obey her laws, threatening her supporters with excommunication too.</p>\n<p><span class=\"para-ref\">[3.2]</span> When lawyer John Felton nailed the decree onto the Bishop of London’s gate, Whitehall reacted furiously. Felton was executed for treason, and 1571 laws made bringing papal decrees into England high treason. Sadly for peaceful believers, Rome’s order made councillors view every English Catholic as a suspected assassin.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Too late to save the northern earls, <strong>Pope Pius V</strong> dealt religious peace a harsh blow in February 1570. His Latin decree <strong>Regnans in Excelsis</strong> pronounced Elizabeth’s <strong>excommunication</strong>, calling her a pretended queen. The Papal Bull commanded English Catholics never to obey her laws, threatening her supporters with excommunication too.</p>\n<p><span class=\"para-ref\">[3.2]</span> When lawyer John Felton nailed the decree onto the Bishop of London’s gate, Whitehall reacted furiously. Felton was executed for treason, and 1571 laws made bringing papal decrees into England high treason. Sadly for peaceful believers, Rome’s order made councillors view every English Catholic as a suspected assassin.</p>"
         },
         {
           "id": "aqa_elizabethan_england_l9_b4",
@@ -10753,7 +10204,7 @@ export default {
           "heading": "1581–1603: Recusancy Fines, Repression & Divided Catholic Loyalties",
           "date": "1581–1603",
           "title": "Recusancy Fines, Repression & Divided Catholic Loyalties",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter <strong>recusancy laws</strong>. In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585 Priests Act made simply being an overseas priest in England high treason. Even lay helpers faced execution, like York wife Margaret Clitherow pressed to death in 1586.</p>\n<p><span class=\"para-ref\">[5.2]</span> Added to a 1593 law confining recusants within five miles of home, repression broke open political resistance. By 1600 under two per cent risked strict recusancy, while many attended parish church outwardly as \"church papists\". Crucially, when Spain’s Armada arrived in 1588, overwhelming majorities of English Catholics backed Queen Elizabeth loyally.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter <strong>recusancy laws</strong>. In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585 Priests Act made simply being an overseas priest in England high treason. Even lay helpers faced execution, like York wife <strong>Margaret Clitherow</strong> pressed to death in 1586.</p>\n<p><span class=\"para-ref\">[5.2]</span> Added to a 1593 law confining recusants within five miles of home, repression broke open political resistance. By 1600 under two per cent risked strict recusancy, while many attended parish church outwardly as \"church papists\". Crucially, when Spain’s Armada arrived in 1588, overwhelming majorities of English Catholics backed Queen Elizabeth loyally.</p>",
           "prose_hash": "ae4774115e4b",
           "concept_widget": {
             "type": "stepper_cards",
@@ -10791,7 +10242,7 @@ export default {
               }
             ]
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter <strong>recusancy laws</strong>. In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585 Priests Act made simply being an overseas priest in England high treason. Even lay helpers faced execution, like York wife Margaret Clitherow pressed to death in 1586.</p>\n<p><span class=\"para-ref\">[5.2]</span> Added to a 1593 law confining recusants within five miles of home, repression broke open political resistance. By 1600 under two per cent risked strict recusancy, while many attended parish church outwardly as \"church papists\". Crucially, when Spain’s Armada arrived in 1588, overwhelming majorities of English Catholics backed Queen Elizabeth loyally.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter <strong>recusancy laws</strong>. In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585 Priests Act made simply being an overseas priest in England high treason. Even lay helpers faced execution, like York wife <strong>Margaret Clitherow</strong> pressed to death in 1586.</p>\n<p><span class=\"para-ref\">[5.2]</span> Added to a 1593 law confining recusants within five miles of home, repression broke open political resistance. By 1600 under two per cent risked strict recusancy, while many attended parish church outwardly as \"church papists\". Crucially, when Spain’s Armada arrived in 1588, overwhelming majorities of English Catholics backed Queen Elizabeth loyally.</p>"
         }
       ],
       "workbook_stages": [
@@ -10970,9 +10421,7 @@ export default {
           "question": "How does Source A reflect Elizabeth I’s Middle Way approach to religious matters?",
           "model_answer": "Source A shows Elizabeth deliberately calming religious hatred by banning insults, mandating one shared English Prayer Book, yet preserving traditional church robes and order so moderate Protestants and Catholics could conform.",
           "context": "Elizabeth famously refused to \"make windows into men’s souls\" so long as subjects attended parish church outwardly.",
-          "discussion_prompt": "Why did Elizabeth work so hard to avoid upsetting either moderate Catholics or returning Protestants in 1559?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_9_sA.mp3",
-          "studio_voice_label": "From Elizabeth’s Injunctions on…"
+          "discussion_prompt": "Why did Elizabeth work so hard to avoid upsetting either moderate Catholics or returning Protestants in 1559?"
         },
         {
           "id": "aqa_elizabethan_england_l9_src_b",
@@ -11002,9 +10451,7 @@ export default {
           "question": "How does Source C complicate Privy Council claims that all Jesuits were Spanish traitors?",
           "model_answer": "Source C shows Campion insisting his mission was strictly spiritual—preaching and giving Catholic sacraments rather than plotting rebellion—challenging government propaganda used to justify his 1581 execution.",
           "context": "Even after brutal Tower torture, Campion amazed London spectators by praying for Elizabeth on the Tyburn scaffold.",
-          "discussion_prompt": "Why did Walsingham refuse to trust promises like Source C once Pope Pius V’s 1570 Bull existed?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_9_sC.mp3",
-          "studio_voice_label": "Jesuit Missionary Edmund Campion…"
+          "discussion_prompt": "Why did Walsingham refuse to trust promises like Source C once Pope Pius V’s 1570 Bull existed?"
         },
         {
           "id": "aqa_elizabethan_england_l9_src_d",
@@ -11034,9 +10481,7 @@ export default {
           "question": "What does Source E reveal about the courage and impact of Elizabeth’s 1585 Priests Act on ordinary families?",
           "model_answer": "Source E shows that the 1585 Priests Act reached ordinary merchant wives like Margaret Clitherow, who risked horrific execution rather than force her own children to testify against hidden Catholic priests.",
           "context": "Clitherow ran a secret upstairs Mass room in York’s Shambles while her husband remained outwardly conforming Anglican.",
-          "discussion_prompt": "Why do ordinary non-elite voices like Clitherow’s matter alongside noble rebellions when studying Elizabethan religion?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_9_sE.mp3",
-          "studio_voice_label": "York Butcher’s Wife Margaret Cli…"
+          "discussion_prompt": "Why do ordinary non-elite voices like Clitherow’s matter alongside noble rebellions when studying Elizabethan religion?"
         }
       ],
       "vocab": [
@@ -11172,9 +10617,9 @@ export default {
           "question": "What title did Elizabeth I take in her 1559 Act of Supremacy instead of \"Supreme Head\"?",
           "options": [
             "Supreme Governor of the Church of England",
-            "Archbishop Primate of All England and Wales",
-            "Defender of the Old Catholic Faith in Britain",
-            "Royal Protector of the Parish Prayer Book"
+            "Archbishop of London",
+            "Catholic Defender",
+            "Holy Vicar"
           ],
           "a": "Supreme Governor of the Church of England",
           "answer": "Supreme Governor of the Church of England",
@@ -11187,9 +10632,9 @@ export default {
           "question": "Why is Elizabeth’s 1559 religious settlement often called the ‘Middle Way’?",
           "options": [
             "It blended Protestant English services with traditional bishops, cathedrals, and robes",
-            "It restored papal authority while letting southern towns read English Bible translations",
-            "It abolished all bishops and cathedrals while keeping Latin Mass in parish chapels",
-            "It split England legally so northern counties stayed Catholic and London turned Calvinist"
+            "It stayed completely loyal to Rome",
+            "It banned all churches across England",
+            "It let each county pick its own king"
           ],
           "a": "It blended Protestant English services with traditional bishops, cathedrals, and robes",
           "answer": "It blended Protestant English services with traditional bishops, cathedrals, and robes",
@@ -11217,9 +10662,9 @@ export default {
           "question": "How did most English Catholics respond to Elizabeth’s settlement in the 1560s?",
           "options": [
             "Conformed quietly at parish church while praying at home",
-            "Refused to attend parish church and sailed straight to France",
-            "Launched armed county rebellions across Kent and Essex in 1561",
-            "Demanded Latin Mass be restored inside every southern cathedral"
+            "Pope Pius V praised Elizabeth in 1560",
+            "Latin Mass was made compulsory",
+            "Puritans abolished the Prayer Book"
           ],
           "a": "Conformed quietly at parish church while praying at home",
           "answer": "Conformed quietly at parish church while praying at home",
@@ -11262,9 +10707,9 @@ export default {
           "question": "Why did the 1569 Northern Rebellion collapse quickly?",
           "options": [
             "Southern Catholics stayed loyal, Spanish troops never landed, and royal armies approached",
-            "French troops landed at Berwick to arrest both rebel earls on behalf of Mary, Queen of Scots",
-            "Queen Elizabeth offered to restore Latin Mass in Yorkshire if the earls laid down arms",
-            "Heavy November blizzards blocked Durham roads before the rebels could capture the city"
+            "Rebels ran out of Latin books",
+            "Queen Elizabeth converted to Catholicism",
+            "Parliament abolished Yorkshire taxes"
           ],
           "a": "Southern Catholics stayed loyal, Spanish troops never landed, and royal armies approached",
           "answer": "Southern Catholics stayed loyal, Spanish troops never landed, and royal armies approached",
@@ -11307,9 +10752,9 @@ export default {
           "question": "What dangerous command did the 1570 Papal Bull give English Catholic subjects?",
           "options": [
             "Commanded English Catholics never to obey her laws",
-            "Ordered English Catholics to sail out of Kent",
-            "Required loyal Catholics to donate to Drake",
-            "Commanded English bishops to crown James VI"
+            "They must move immediately to Rome",
+            "They must donate money to Drake’s voyages",
+            "They must vote for Puritan MPs"
           ],
           "a": "Commanded English Catholics never to obey her laws",
           "answer": "Commanded English Catholics never to obey her laws",
@@ -11337,9 +10782,9 @@ export default {
           "question": "How did Parliament respond immediately to the 1570 Papal Bull in 1571?",
           "options": [
             "Made calling Elizabeth a heretic or importing papal decrees high treason",
-            "Legalised private Latin Mass in northern counties to prevent another rebellion",
-            "Repealed the Act of Supremacy and placed Archbishop Parker under house arrest",
-            "Required all Catholic nobles to surrender their estates to Privy Councillors"
+            "Legalised Latin Mass nationwide",
+            "Ended the Act of Supremacy",
+            "Closed Oxford University"
           ],
           "a": "Made calling Elizabeth a heretic or importing papal decrees high treason",
           "answer": "Made calling Elizabeth a heretic or importing papal decrees high treason",
@@ -11352,9 +10797,9 @@ export default {
           "question": "Where did exiled English scholar William Allen open a college in 1568 to train English priests?",
           "options": [
             "Douai (in the Spanish Netherlands)",
-            "Madrid (capital of Habsburg Spain)",
-            "Edinburgh (royal capital of Scotland)",
-            "Geneva (Swiss city on Lake Geneva)"
+            "Madrid",
+            "Edinburgh",
+            "Geneva"
           ],
           "a": "Douai (in the Spanish Netherlands)",
           "answer": "Douai (in the Spanish Netherlands)",
@@ -11382,9 +10827,9 @@ export default {
           "question": "How did Nicholas Owen help English Catholic gentry protect hunted priests?",
           "options": [
             "Sheltered them inside clever secret wall priest holes",
-            "Forged Anglican preaching licences in Antwerp and Calais",
-            "Led armed Catholic patrols outside Greenwich and Whitehall",
-            "Smuggled priests aboard Spanish merchant galleons at Bristol"
+            "Forged Anglican passports in Seville",
+            "Led armed militias around Whitehall",
+            "Rebuilt Durham Cathedral"
           ],
           "a": "Sheltered them inside clever secret wall priest holes",
           "answer": "Sheltered them inside clever secret wall priest holes",
@@ -11397,9 +10842,9 @@ export default {
           "question": "What happened to Edmund Campion after his capture in Berkshire in July 1581?",
           "options": [
             "Tortured in the Tower and executed at Tyburn for treason",
-            "Spared execution after swearing loyalty to the Act of Supremacy",
-            "Fined twenty pounds per month and confined within five miles",
-            "Exchanged with Spain for captured English sailors from Cadiz"
+            "Appointed Archbishop of York",
+            "Fined twenty pounds and freed",
+            "Deported to Roanoke Island"
           ],
           "a": "Tortured in the Tower and executed at Tyburn for treason",
           "answer": "Tortured in the Tower and executed at Tyburn for treason",
@@ -11412,9 +10857,9 @@ export default {
           "question": "How sharply did the 1581 Recusancy Act raise the monthly fine for missing Anglican church?",
           "options": [
             "From 4 shillings a month up to £20 a month",
-            "From one shilling down to sixpence a year",
-            "From five shillings up to fifty shillings",
-            "From four shillings to two weeks in prison"
+            "Down to one penny yearly",
+            "Up to five shillings yearly",
+            "No fine was collected"
           ],
           "a": "From 4 shillings a month up to £20 a month",
           "answer": "From 4 shillings a month up to £20 a month",
@@ -11427,9 +10872,9 @@ export default {
           "question": "What did the harsh 1585 Priests Act declare?",
           "options": [
             "Simply being an overseas priest in England high treason",
-            "Every English Catholic gentleman had to serve in the navy",
-            "Jesuits could preach freely if they avoided London parishes",
-            "Only bishops born before 1558 could hold parish services"
+            "All Catholic gentry must serve in the navy",
+            "Jesuits could preach openly in Norwich",
+            "Church bells must ring hourly"
           ],
           "a": "Simply being an overseas priest in England high treason",
           "answer": "Simply being an overseas priest in England high treason",
@@ -11457,9 +10902,9 @@ export default {
           "question": "How did the vast majority of English Catholics act during the 1588 Spanish Armada?",
           "options": [
             "Overwhelming majorities backed Queen Elizabeth loyally",
-            "Most northern gentry seized Durham and York for Philip II",
-            "Thousands rose in Sussex to guide Parma’s barges ashore",
-            "Nearly every recusant family sailed into exile at Douai"
+            "They seized Durham Cathedral again",
+            "They opened London’s gates to Parma",
+            "They sailed away to Douai"
           ],
           "a": "Overwhelming majorities backed Queen Elizabeth loyally",
           "answer": "Overwhelming majorities backed Queen Elizabeth loyally",
@@ -11490,33 +10935,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in capturing why Privy Councillors feared a Catholic threat after 1568. In 1569, four thousand northern horsemen celebrated Mass in Durham Cathedral during the Northern Rebellion. In February 1570, Pope Pius V’s Papal Bull <em>Regnans in Excelsis</em> excommunicated Elizabeth and ordered Catholics not to obey her, while Douai priests (1574) and Jesuits like Edmund Campion (1580) revived Catholic worship inside Nicholas Owen’s priest holes.</p><p>However, calling English Catholics a \"united underground army\" eager to kill Elizabeth is deeply unconvincing. Southern Catholics ignored the 1569 rising, allowing royal forces to crush it and hang 450 villagers. Campion’s famous letter rejected treason, and under £20 monthly recusancy fines (1581) and the 1593 Five Mile Act, fewer than two per cent stayed open recusants—while most loyal \"church papists\" supported Elizabeth against Spain’s 1588 Armada.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing in capturing the genuine security alarm felt by Elizabeth’s Privy Council after 1568. In 1569, Catholic earls seized Durham Cathedral in the Northern Rebellion; in 1570, Pope Pius V issued <em>Regnans in Excelsis</em> commanding Catholic subjects to withdraw obedience; and from 1574–80, Douai seminary priests and Jesuits such as Edmund Campion toured gentry priest holes while exiled Cardinal Allen urged foreign intervention. These pressures genuinely triggered brutal statutes—£20 monthly recusancy fines (1581) and the 1585 Priests Act.</p><p>However, Interpretation A seriously overstates Catholic unity and disloyalty by describing a \"united underground army.\" Southern English Catholics largely ignored the 1569 Northern Rebellion, starving it into defeat. Even missionaries split sharply: while foreign plots involved tiny circles around Mary Queen of Scots, Campion insisted on the scaffold that he prayed for his Queen and refused treason. Facing £20 fines and the 1593 Five Mile Act, fewer than two per cent remained open recusants, while most became quiet \"church papists\" who rallied loyally behind Elizabeth when Spain’s Armada arrived in 1588.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because there were real Catholic threats like the 1569 Northern Rebellion, Pope Pius V’s 1570 Papal Bull, and Jesuit missionaries in 1580. However, calling Catholics a united army is wrong because southern Catholics ignored the 1569 rising and most backed Elizabeth against the 1588 Armada.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in highlighting serious Catholic challenges that alarmed Elizabeth’s government. In 1569, northern earls seized Durham Cathedral in the Northern Rebellion; in 1570, Pope Pius V’s Papal Bull excommunicated Elizabeth; and Douai priests (1574) and Jesuits like Edmund Campion (1580) toured gentry priest holes.</p><p>However, describing English Catholics as a \"united underground army\" is unconvincing. Southern Catholics stayed loyal during 1569, Campion denied plotting treason before his 1581 execution, and most ordinary \"church papists\" rallied loyally behind Elizabeth when Spain’s Armada arrived in 1588.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in capturing why Privy Councillors feared a Catholic threat after 1568. In 1569, four thousand northern horsemen celebrated Mass in Durham Cathedral during the Northern Rebellion. In February 1570, Pope Pius V’s Papal Bull <em>Regnans in Excelsis</em> excommunicated Elizabeth and ordered Catholics not to obey her, while Douai priests (1574) and Jesuits like Edmund Campion (1580) revived Catholic worship inside Nicholas Owen’s priest holes.</p><p>However, calling English Catholics a \"united underground army\" eager to kill Elizabeth is deeply unconvincing. Southern Catholics ignored the 1569 rising, allowing royal forces to crush it and hang 450 villagers. Campion’s famous letter rejected treason, and under £20 monthly recusancy fines (1581) and the 1593 Five Mile Act, fewer than two per cent stayed open recusants—while most loyal \"church papists\" supported Elizabeth against Spain’s 1588 Armada.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says all English Catholics wanted to kill Elizabeth and join Spain. That is too strong because most Catholics did not join the Northern Rebellion and stayed loyal against the 1588 Spanish Armada.",
+            "tier_5m": "Interpretation A is convincing in noting real shocks like the 1569 Northern Rebellion, Pope Pius V’s 1570 Papal Bull declaring excommunication, and foreign missionary pressure from Jesuits after 1580. However, it exaggerates because English Catholics were deeply divided: southern families refused to join the 1569 rising, Jesuit Edmund Campion rejected treason, and most loyalist Catholics backed Elizabeth in 1588.",
+            "tier_8m": "<p>Interpretation A is convincing in capturing the genuine security alarm felt by Elizabeth’s Privy Council after 1568. In 1569, Catholic earls seized Durham Cathedral in the Northern Rebellion; in 1570, Pope Pius V issued <em>Regnans in Excelsis</em> commanding Catholic subjects to withdraw obedience; and from 1574–80, Douai seminary priests and Jesuits such as Edmund Campion toured gentry priest holes while exiled Cardinal Allen urged foreign intervention. These pressures genuinely triggered brutal statutes—£20 monthly recusancy fines (1581) and the 1585 Priests Act.</p><p>However, Interpretation A seriously overstates Catholic unity and disloyalty by describing a \"united underground army.\" Southern English Catholics largely ignored the 1569 Northern Rebellion, starving it into defeat. Even missionaries split sharply: while foreign plots involved tiny circles around Mary Queen of Scots, Campion insisted on the scaffold that he prayed for his Queen and refused treason. Facing £20 fines and the 1593 Five Mile Act, fewer than two per cent remained open recusants, while most became quiet \"church papists\" who rallied loyally behind Elizabeth when Spain’s Armada arrived in 1588.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -11535,34 +10959,13 @@ export default {
           "question": "Q2. Explain what was important about the 1570 Papal Bull and Catholic missionaries for Elizabethan England. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> was crucial because it permanently ended the peaceful compromise of Elizabeth’s 1559 Religious Settlement. By excommunicating Elizabeth as a pretended queen and commanding Catholics to disobey her laws—before John Felton nailed it to the Bishop of London’s gate—the Bull convinced Whitehall that every practising Catholic was a potential traitor, prompting immediate 1571 Treason Acts.</p><p>Building on that crisis, Douai seminary priests trained by William Allen from 1574 and Jesuits led by Edmund Campion in 1580 prevented Catholicism from dying out quietly. Hiding in Nicholas Owen’s secret priest holes, missionaries sustained gentry worship even as Campion insisted he sought only souls. In response, Parliament raised recusancy fines to £20 monthly (1581) and passed the 1585 Priests Act, executing priests and helpers like Margaret Clitherow.</p>",
+          "model": "<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> permanently poisoned relations between Elizabeth’s government and English Catholics. During the 1560s, Elizabeth’s Middle Way had encouraged quiet outward conformity and tolerance. By pronouncing Elizabeth’s excommunication and absolving Catholics from obeying royal laws, Rome placed loyal Catholic subjects in an impossible dilemma and convinced William Cecil and Walsingham that every practising Catholic posed a security risk—prompting immediate 1571 Treason Acts.</p><p>Building on that crisis, Douai seminary priests from 1574 and Jesuit missionaries led by Edmund Campion in 1580 kept Catholic belief vibrant inside secret gentry priest holes just when ministers hoped old priests would die out. Although Campion claimed purely spiritual aims, exiled founders like William Allen backed Spanish invasion, causing Parliament to enact £20 monthly recusancy fines (1581) and the deadly 1585 Priests Act—making Catholic priesthood itself treason and executing over 180 priests and lay protectors including Margaret Clitherow.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>The 1570 Papal Bull was important because Pope Pius V excommunicated Elizabeth and told English Catholics not to obey her laws, making the government suspect Catholics of treason. Missionary priests from Douai and Jesuits like Edmund Campion were important because they kept Catholicism alive, causing harsh 1581 fines and the 1585 Priests Act.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Pope Pius V’s 1570 Papal Bull (<em>Regnans in Excelsis</em>) was important because it shattered the quiet tolerance of Elizabeth’s 1559 Middle Way. By declaring Elizabeth excommunicated and ordering Catholics to disobey her, Rome forced loyal Catholics into an impossible position and prompted 1571 laws making papal decrees high treason.</p><p>Douai seminary priests (1574) and Jesuits led by Edmund Campion (1580) were equally important because their disguises and gentry priest holes kept Catholic faith alive—provoking £20 monthly recusancy fines (1581), the 1585 Priests Act, and executions like Campion and Margaret Clitherow.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> was crucial because it permanently ended the peaceful compromise of Elizabeth’s 1559 Religious Settlement. By excommunicating Elizabeth as a pretended queen and commanding Catholics to disobey her laws—before John Felton nailed it to the Bishop of London’s gate—the Bull convinced Whitehall that every practising Catholic was a potential traitor, prompting immediate 1571 Treason Acts.</p><p>Building on that crisis, Douai seminary priests trained by William Allen from 1574 and Jesuits led by Edmund Campion in 1580 prevented Catholicism from dying out quietly. Hiding in Nicholas Owen’s secret priest holes, missionaries sustained gentry worship even as Campion insisted he sought only souls. In response, Parliament raised recusancy fines to £20 monthly (1581) and passed the 1585 Priests Act, executing priests and helpers like Margaret Clitherow.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "The 1570 Papal Bull was important because the Pope told Catholics not to obey Elizabeth, and Jesuit missionaries like Edmund Campion came to preach secretly, making Elizabeth pass harsh laws.",
+            "tier_5m": "Pope Pius V’s 1570 Papal Bull was crucial because excommunicating Elizabeth turned Catholic faith into suspected treason, triggering 1571 anti-papal laws. Subsequent Douai and Jesuit missionaries like Edmund Campion kept Catholicism alive in gentry priest holes, prompting crushing £20 recusancy fines (1581) and the 1585 Priests Act.",
+            "tier_8m": "<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> permanently poisoned relations between Elizabeth’s government and English Catholics. During the 1560s, Elizabeth’s Middle Way had encouraged quiet outward conformity and tolerance. By pronouncing Elizabeth’s excommunication and absolving Catholics from obeying royal laws, Rome placed loyal Catholic subjects in an impossible dilemma and convinced William Cecil and Walsingham that every practising Catholic posed a security risk—prompting immediate 1571 Treason Acts.</p><p>Building on that crisis, Douai seminary priests from 1574 and Jesuit missionaries led by Edmund Campion in 1580 kept Catholic belief vibrant inside secret gentry priest holes just when ministers hoped old priests would die out. Although Campion claimed purely spiritual aims, exiled founders like William Allen backed Spanish invasion, causing Parliament to enact £20 monthly recusancy fines (1581) and the deadly 1585 Priests Act—making Catholic priesthood itself treason and executing over 180 priests and lay protectors including Margaret Clitherow.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l9_q3",
@@ -11576,37 +10979,16 @@ export default {
           "inWorkbook": false,
           "workbook_badge": "Digital Mastery Extension • Paper 2B Q3",
           "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of how Elizabeth I’s government dealt with the Catholic challenge between 1568 and 1593. [8 marks]",
+          "question": "Q3. Write an account of how Elizabeth I’s government dealt with the Catholic challenge between 1559 and 1593. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Between 1568 and 1593, Elizabethan policy toward Catholics escalated from measured security warnings into rigorous statutory repression. Following William Allen’s opening of Douai seminary in 1568, the 1569 Northern Rebellion saw four thousand horsemen restore Latin Mass in Durham Cathedral—provoking royal forces to crush the earls and hang roughly 450 northern villagers as a stark deterrent. When Pope Pius V’s 1570 Papal Bull declared Elizabeth excommunicated, Parliament’s 1571 Act made importing papal decrees high treason.</p><p>From 1574, undercover Douai priests and 1580 Jesuits under Edmund Campion kept manor Catholicism alive inside priest holes, forcing harsher escalation. Walsingham’s spies tortured and executed Campion in 1581 while Parliament raised recusancy fines twentyfold to £20 monthly, made overseas priesthood treason in the 1585 Priests Act, and confined recusants within five miles in 1593.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>Government policy toward Catholics escalated steadily from careful compromise in 1559 into ruthless legal containment by 1593. Initially, Elizabeth’s Middle Way Acts of Supremacy and Uniformity fined Sunday absence just one shilling while retaining bishops and vestments to win quiet compliance. That calm shattered with the 1569 Northern Rebellion—crushed with 450 rebel executions—and Pope Pius V’s 1570 Papal Bull, which declared Elizabeth excommunicated and spurred Parliament’s 1571 Treason Act banning papal decrees.</p><p>When young seminary priests from Douai (1574) and Jesuits led by Edmund Campion (1580) revitalised secret manor worship inside priest holes, Walsingham’s spies arrested Campion for Tyburn execution in 1581 while Parliament lifted recusancy fines twentyfold to £20 a month. Amid escalating Spanish war dangers, the 1585 Priests Act made overseas-ordained priesthood high treason, followed by the 1593 Five Mile Act restricting recusants’ movement—successfully confining open Catholicism to under two per cent of England.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>After the 1569 Northern Rebellion, Elizabeth hanged about 450 villagers and passed 1571 treason laws following the 1570 Papal Bull. When Douai priests and Jesuits like Edmund Campion arrived from 1574 to 1580, Parliament increased recusancy fines to £20 a month in 1581, passed the 1585 Priests Act, and restricted movement in 1593.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Between 1568 and 1593, Elizabeth’s government moved from harsh deterrence after rebellion to systematic legal repression. When the 1569 Northern Rebellion saw earls celebrate Latin Mass in Durham Cathedral, royal armies crushed it and executed roughly 450 villagers; Pope Pius V’s 1570 Papal Bull then prompted the 1571 law making papal decrees high treason.</p><p>Arrival of Douai priests (1574) and Jesuits like Edmund Campion (1580) escalated the crackdown. Walsingham’s spies executed Campion in 1581 while Parliament imposed £20 monthly recusancy fines, passed the 1585 Priests Act, and confined Catholics under the 1593 Five Mile Act.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Between 1568 and 1593, Elizabethan policy toward Catholics escalated from measured security warnings into rigorous statutory repression. Following William Allen’s opening of Douai seminary in 1568, the 1569 Northern Rebellion saw four thousand horsemen restore Latin Mass in Durham Cathedral—provoking royal forces to crush the earls and hang roughly 450 northern villagers as a stark deterrent. When Pope Pius V’s 1570 Papal Bull declared Elizabeth excommunicated, Parliament’s 1571 Act made importing papal decrees high treason.</p><p>From 1574, undercover Douai priests and 1580 Jesuits under Edmund Campion kept manor Catholicism alive inside priest holes, forcing harsher escalation. Walsingham’s spies tortured and executed Campion in 1581 while Parliament raised recusancy fines twentyfold to £20 monthly, made overseas priesthood treason in the 1585 Priests Act, and confined recusants within five miles in 1593.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "First Elizabeth passed a mild Middle Way in 1559. When northern earls rebelled in 1569 she defeated them, and after the 1570 Papal Bull and Edmund Campion arrived, Parliament charged £20 recusancy fines in 1581 and passed the 1585 Priests Act.",
+            "tier_5m": "Beginning with a mild 1559 Middle Way settlement charging one shilling per absence, policy hardened dramatically after the 1569 Northern Rebellion and 1570 Papal Bull. Facing Douai priests and 1580 Jesuits like Edmund Campion, Parliament enacted £20 monthly recusancy fines (1581), made priesthood treason (1585), and confined recusants within five miles (1593).",
+            "tier_8m": "<p>Government policy toward Catholics escalated steadily from careful compromise in 1559 into ruthless legal containment by 1593. Initially, Elizabeth’s Middle Way Acts of Supremacy and Uniformity fined Sunday absence just one shilling while retaining bishops and vestments to win quiet compliance. That calm shattered with the 1569 Northern Rebellion—crushed with 450 rebel executions—and Pope Pius V’s 1570 Papal Bull, which declared Elizabeth excommunicated and spurred Parliament’s 1571 Treason Act banning papal decrees.</p><p>When young seminary priests from Douai (1574) and Jesuits led by Edmund Campion (1580) revitalised secret manor worship inside priest holes, Walsingham’s spies arrested Campion for Tyburn execution in 1581 while Parliament lifted recusancy fines twentyfold to £20 a month. Amid escalating Spanish war dangers, the 1585 Priests Act made overseas-ordained priesthood high treason, followed by the 1593 Five Mile Act restricting recusants’ movement—successfully confining open Catholicism to under two per cent of England.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -11717,10 +11099,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Paraphrasing Interpretation A quotes on Q1 without testing claims against contextual knowledge.",
-            "correction": "Prove WHY claims are convincing/flawed with factual knowledge (0 provenance marks; one-sided answers cap at Level 2)."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -11793,7 +11171,7 @@ export default {
             "step": 3,
             "date": "1570",
             "heading": "1570 Papal Bull Excommunication",
-            "img": "/images/aqa_elizabethan_england/cinema/c19_book_common_prayer_1559.jpg",
+            "img": "/images/aqa_elizabethan_england/l09_regnans_in_excelsis_1570.jpg",
             "mode": "contain",
             "stat": "1570 Bull • Obedience Torn",
             "html": "Pope Pius V’s 1570 <strong>Papal Bull</strong> declared Elizabeth’s <strong>excommunication</strong>, forcing ordinary English Catholics to choose between Pope and Queen.",
@@ -11810,7 +11188,7 @@ export default {
             "step": 4,
             "date": "1574–1585",
             "heading": "Douai Priests & Edmund Campion",
-            "img": "/images/aqa_elizabethan_england/cinema/c21_verstegan_catholic_martyrs_1587.jpg",
+            "img": "/images/aqa_elizabethan_england/ki_edmund_campion.jpg",
             "mode": "contain",
             "stat": "1574 Douai • 1580 Jesuits",
             "html": "Trained abroad at Douai, daring <strong>missionaries</strong> led by Jesuit <strong>Edmund Campion</strong> entered England in 1580, preaching inside secret gentry houses.",
@@ -11857,16 +11235,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "1559–1588",
-            "heading": "Big Judgement: Catholic Threat",
-            "img": "/images/aqa_elizabethan_england/l09_bishops_bible_frontispiece.jpg",
+            "heading": "AQA Paper 2B Exam & Judgement",
+            "img": "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Middle Way → Strict Recusancy Laws",
-            "html": "After the <strong>1569 Northern Rebellion</strong> and <strong>1570 Papal Bull</strong>, harsh treason laws and spycraft contained militant plots while most English Catholics stayed loyal.",
-            "spoken": "After the 1569 Northern Rebellion and 1570 Papal Bull, harsh treason laws and spycraft contained militant plots while most English Catholics stayed loyal.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about the 1570 Papal Bull and Catholic missionaries for Elizabethan England. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -11921,8 +11299,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_09_visual_story.html",
-        "num": "09"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_09_visual_story.html"
       },
       "four_corners": {
         "prompt": "How serious was the internal Catholic threat to Elizabeth I between 1569 and 1588?",
@@ -12280,9 +11657,7 @@ export default {
           "question": "Why does Source B show how sharply prophesyings challenged Elizabeth I’s royal authority?",
           "model_answer": "Source B shows even her own Archbishop of Canterbury telling Elizabeth directly that God’s Word overruled royal commands, explaining why she saw prophesyings as dangerous defiance and suspended Grindal.",
           "context": "Only Grindal’s high reputation saved him from full dismissal, though Elizabeth blocked him from governance until 1583.",
-          "discussion_prompt": "Was Grindal bravely defending poor parish education or foolishly undermining his Queen’s religious peace?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_10_sB.mp3",
-          "studio_voice_label": "Archbishop Edmund Grindal Refuse…"
+          "discussion_prompt": "Was Grindal bravely defending poor parish education or foolishly undermining his Queen’s religious peace?"
         },
         {
           "id": "aqa_elizabethan_england_l10_src_c",
@@ -12296,9 +11671,7 @@ export default {
           "question": "Why did signing Source C defeat the Presbyterian campaign inside the Church?",
           "model_answer": "Source C forced ministers to swear explicitly that the Prayer Book and royal control over bishops agreed fully with the Bible—exposing and ejecting stubborn Presbyterians who refused to compromise.",
           "context": "Whitgift followed up with a twenty-four-question High Commission oath forcing clergy to testify against fellow radicals.",
-          "discussion_prompt": "Why did even Protestant Lord Burghley criticise Whitgift’s interrogation methods in 1584?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_10_sC.mp3",
-          "studio_voice_label": "Archbishop John Whitgift’s Three…"
+          "discussion_prompt": "Why did even Protestant Lord Burghley criticise Whitgift’s interrogation methods in 1584?"
         },
         {
           "id": "aqa_elizabethan_england_l10_src_d",
@@ -12312,9 +11685,7 @@ export default {
           "question": "How do Henry Barrow’s views in Source D differ from moderate Puritans like Grindal?",
           "model_answer": "While moderates worked inside parish churches hoping to improve preaching and reform robes, Separatist Barrow argued the whole national parish system was false and demanded Christians break away completely.",
           "context": "Unlike moderate Puritans, Barrow and John Greenwood were hanged at Tyburn in April 1593 under sedition laws.",
-          "discussion_prompt": "Why did mainstream Puritans distance themselves sharply from Separatists like Barrow?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_10_sD.mp3",
-          "studio_voice_label": "Separatist Leader Henry Barrow D…"
+          "discussion_prompt": "Why did mainstream Puritans distance themselves sharply from Separatists like Barrow?"
         },
         {
           "id": "aqa_elizabethan_england_l10_src_e",
@@ -12328,9 +11699,7 @@ export default {
           "question": "How does Source E explain why Puritans never became a revolutionary threat like Catholic rebels?",
           "model_answer": "Source E proves most Puritans deeply respected Elizabeth’s life and opposed Catholic threats, seeking gentle conscience exemptions inside parish peace rather than political revolt or foreign alliance.",
           "context": "Backed quietly by Burghley and Leicester, many ministers reached local compromises allowing preaching while keeping order.",
-          "discussion_prompt": "Which proved a harder test for Elizabeth’s 1559 settlement overall: Catholic plots or Puritan reform demands?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_10_sE.mp3",
-          "studio_voice_label": "Petition of Loyal Warwickshire P…"
+          "discussion_prompt": "Which proved a harder test for Elizabeth’s 1559 settlement overall: Catholic plots or Puritan reform demands?"
         }
       ],
       "vocab": [
@@ -12481,9 +11850,9 @@ export default {
           "question": "Which features of Elizabeth’s 1559 Church angered Puritans most?",
           "options": [
             "Saints’ holidays, organ music, kneeling, and chapel crucifixes",
-            "Translating the English Bible for every parish congregation",
-            "Rejecting papal supremacy through the 1559 Act of Supremacy",
-            "Replacing Latin Mass with plain vernacular Sunday preaching"
+            "Using the English Bible",
+            "Refusing to accept Pope Pius V",
+            "Banning Latin parish Mass"
           ],
           "a": "Saints’ holidays, organ music, kneeling, and chapel crucifixes",
           "answer": "Saints’ holidays, organ music, kneeling, and chapel crucifixes",
@@ -12496,9 +11865,9 @@ export default {
           "question": "What did strict Presbyterians led by Thomas Cartwright demand?",
           "options": [
             "Replacing bishops with elected elders",
-            "Mandatory parish Sunday attendance",
-            "Opening new town Latin grammar schools",
-            "Compulsory Latin Mass inside parishes"
+            "Sunday church attendance",
+            "Latin grammar schools",
+            "English Prayer altogether"
           ],
           "a": "Replacing bishops with elected elders",
           "answer": "Replacing bishops with elected elders",
@@ -12511,9 +11880,9 @@ export default {
           "question": "How did most moderate English Puritans act under Elizabeth’s rule?",
           "options": [
             "Accepted Elizabeth as Supreme Governor while urging plainer services",
-            "Refused to attend parish churches and formed secret Separatist sects",
-            "Supported Spanish invasion plans to remove Anglican bishops by force",
-            "Abandoned England immediately for Catholic Spain and French courts"
+            "Allied with King Philip II",
+            "Plotted to crown Mary Stuart",
+            "Left England in 1559"
           ],
           "a": "Accepted Elizabeth as Supreme Governor while urging plainer services",
           "answer": "Accepted Elizabeth as Supreme Governor while urging plainer services",
@@ -12526,9 +11895,9 @@ export default {
           "question": "What caused the 1560s Vestments Controversy?",
           "options": [
             "Puritan clergy refused to wear the white linen surplice robes required by royal rules",
-            "Puritan clergy demanded ornate golden copes and jewelled mitres in every village church",
-            "Archbishop Parker ordered every parish congregation to purchase new silver crucifixes",
-            "Parliament banned English woollen cloth exports to Catholic ports in Flanders"
+            "Puritans wanted golden robes embroidered with pearls",
+            "Bishops refused to wear square caps",
+            "Spain banned woollen cloth exports"
           ],
           "a": "Puritan clergy refused to wear the white linen surplice robes required by royal rules",
           "answer": "Puritan clergy refused to wear the white linen surplice robes required by royal rules",
@@ -12571,9 +11940,9 @@ export default {
           "question": "How did Elizabeth treat Puritan MPs who tried changing the Prayer Book in 1571?",
           "options": [
             "Elizabeth swiftly silenced them to guard her royal control",
-            "She warmly approved their bill and abolished all surplices",
-            "She dismissed Archbishop Parker and appointed Cartwright",
-            "She allowed Parliament to rewrite the Thirty-Nine Articles"
+            "Passed every Puritan reform willingly",
+            "Resigned as Supreme Governor",
+            "Arrested Archbishop Parker"
           ],
           "a": "Elizabeth swiftly silenced them to guard her royal control",
           "answer": "Elizabeth swiftly silenced them to guard her royal control",
@@ -12586,9 +11955,9 @@ export default {
           "question": "What were Elizabethan clergy ‘prophesyings’?",
           "options": [
             "Regional meetings where ministers practised sermons and discussed Bible passages",
-            "Popular fortune-telling fairs held outside London walls during royal progresses",
-            "Secret Catholic meetings where Jesuit priests planned the Northern Rebellion",
-            "Annual Crown naval inspections designed to test gunnery before the 1588 Spanish Armada"
+            "Fortune-telling fairs outside London",
+            "Secret Jesuit plots in Durham",
+            "Crown naval inspections"
           ],
           "a": "Regional meetings where ministers practised sermons and discussed Bible passages",
           "answer": "Regional meetings where ministers practised sermons and discussed Bible passages",
@@ -12601,9 +11970,9 @@ export default {
           "question": "Why did Queen Elizabeth order prophesyings banned in 1576?",
           "options": [
             "She feared noisy gatherings bred dangerous Puritan criticism of bishops and monarchy",
-            "Archbishop Grindal warned her that village vicars could not read the English Bible",
-            "King Philip II threatened immediate invasion unless all weekly English sermons stopped",
-            "Severe grain shortages prevented ministers from travelling safely to regional towns"
+            "Poor harvests interrupted road travel",
+            "Puritans charged entry pennies",
+            "Philip II threatened invasion over sermons"
           ],
           "a": "She feared noisy gatherings bred dangerous Puritan criticism of bishops and monarchy",
           "answer": "She feared noisy gatherings bred dangerous Puritan criticism of bishops and monarchy",
@@ -12616,9 +11985,9 @@ export default {
           "question": "How did Archbishop Edmund Grindal respond when Elizabeth commanded him to stop prophesyings?",
           "options": [
             "He bravely refused in a personal letter citing safe conscience and God’s Word",
-            "He obeyed at once and suspended thirty-seven London ministers within one week",
-            "He resigned his post quietly and fled back into Protestant exile in Geneva",
-            "He arrested Thomas Cartwright and handed every suspect to the High Commission"
+            "He sacked all Puritan clergy within one week",
+            "He fled to Geneva permanently",
+            "He joined the Northern Rebellion"
           ],
           "a": "He bravely refused in a personal letter citing safe conscience and God’s Word",
           "answer": "He bravely refused in a personal letter citing safe conscience and God’s Word",
@@ -12631,9 +12000,9 @@ export default {
           "question": "What punishment did Elizabeth impose on Archbishop Grindal in 1577?",
           "options": [
             "Suspended him from his official duties under house arrest until his death in 1583",
-            "Tried him for treason in the Star Chamber and executed him at Tyburn in 1578",
-            "Fined him twenty pounds every month under the strict 1581 Recusancy Act rules",
-            "Stripped him of English citizenship and banished him to Dutch exile until 1585"
+            "Executed him at Tyburn",
+            "Fined him £20 a month",
+            "Exiled him to Roanoke"
           ],
           "a": "Suspended him from his official duties under house arrest until his death in 1583",
           "answer": "Suspended him from his official duties under house arrest until his death in 1583",
@@ -12661,9 +12030,9 @@ export default {
           "question": "What did Archbishop Whitgift’s 1583 Three Articles require every clergyman to swear?",
           "options": [
             "Full support for royal supremacy, the Prayer Book, and the Thirty-Nine Articles",
-            "Unconditional obedience to papal decrees, Latin Mass, and the Douai seminary",
-            "Immediate abolition of all English bishops, cathedrals, and white surplice robes",
-            "Approval for elected village elders to replace the Queen as Supreme Governor"
+            "Loyalty to Pope Pius V",
+            "Abolition of English bishops",
+            "Obedience to Puritan elders"
           ],
           "a": "Full support for royal supremacy, the Prayer Book, and the Thirty-Nine Articles",
           "answer": "Full support for royal supremacy, the Prayer Book, and the Thirty-Nine Articles",
@@ -12676,9 +12045,9 @@ export default {
           "question": "Roughly how many ministers initially hesitated under Whitgift’s Three Articles?",
           "options": [
             "Three to four hundred ministers",
-            "Only five to ten London vicars",
-            "More than ten thousand ministers",
-            "Nearly two thousand parish curates"
+            "Only 5",
+            "Over 10,000",
+            "None"
           ],
           "a": "Three to four hundred ministers",
           "answer": "Three to four hundred ministers",
@@ -12691,9 +12060,9 @@ export default {
           "question": "Why did Privy Councillor Lord Burghley briefly criticise Whitgift’s High Commission interrogations?",
           "options": [
             "Warned against sounding like the Spanish Inquisition",
-            "Demanded immediate public executions at Tyburn",
-            "Converted secretly to Rome while guiding policy",
-            "Feared heavy fines would bankrupt village churches"
+            "He wanted even harsher executions",
+            "Burghley converted to Rome",
+            "Whitgift threatened Hardwick Hall"
           ],
           "a": "Warned against sounding like the Spanish Inquisition",
           "answer": "Warned against sounding like the Spanish Inquisition",
@@ -12706,9 +12075,9 @@ export default {
           "question": "Who were the ‘Separatists’ (like Robert Browne and Henry Barrow)?",
           "options": [
             "Radicals who left parishes to build independent congregations",
-            "Moderate Puritan councillors advising Queen Elizabeth in Whitehall",
-            "Evangelical bishops who supported regional sermon prophesyings",
-            "Northern Catholic gentlemen sheltering seminary priests in York"
+            "Puritan Privy Councillors in Whitehall",
+            "Moderate bishops defending prophesyings",
+            "Catholic recusants in York"
           ],
           "a": "Radicals who left parishes to build independent congregations",
           "answer": "Radicals who left parishes to build independent congregations",
@@ -12721,9 +12090,9 @@ export default {
           "question": "Why did the illegal 1588–89 \"Martin Marprelate\" tracts actually weaken Puritan support?",
           "options": [
             "Their vulgar mocking of bishops disgusted respectable Puritan gentry during Armada unity",
-            "They openly urged English Protestants to welcome Spanish soldiers during the 1588 Armada",
-            "They were printed exclusively in Latin so ordinary parish ministers could not understand them",
-            "They defended silver crucifixes and vestments, upsetting strict Presbyterians in London"
+            "They praised Philip II openly",
+            "Nobody could read English",
+            "Elizabeth secretly paid for them"
           ],
           "a": "Their vulgar mocking of bishops disgusted respectable Puritan gentry during Armada unity",
           "answer": "Their vulgar mocking of bishops disgusted respectable Puritan gentry during Armada unity",
@@ -12736,9 +12105,9 @@ export default {
           "question": "Which deaths between 1588 and 1590 robbed Puritans of their strongest court protectors?",
           "options": [
             "Robert Dudley (Earl of Leicester) and Sir Francis Walsingham",
-            "Sir William Cecil (Lord Burghley) and Sir Christopher Hatton",
-            "Archbishop Matthew Parker and Lord Admiral Charles Howard",
-            "Sir John Hawkins of Plymouth and Vice-Admiral Sir Francis Drake"
+            "John Hawkins and Francis Drake",
+            "William Shakespeare and James Burbage",
+            "Edmund Campion and Mary Stuart"
           ],
           "a": "Robert Dudley (Earl of Leicester) and Sir Francis Walsingham",
           "answer": "Robert Dudley (Earl of Leicester) and Sir Francis Walsingham",
@@ -12751,9 +12120,9 @@ export default {
           "question": "What happened under Parliament’s 1593 Act against Seditious Sectaries?",
           "options": [
             "Drove hundreds into Dutch exile and executed Barrow and Greenwood",
-            "Granted Separatist congregations full legal protection in London",
-            "Abolished Anglican bishops and replaced them with elected elders",
-            "Pardoned Henry Barrow and appointed Thomas Cartwright Bishop of York"
+            "All Puritans gained free seats in the Lords",
+            "Bishops were abolished across England",
+            "Grammar schools closed"
           ],
           "a": "Drove hundreds into Dutch exile and executed Barrow and Greenwood",
           "answer": "Drove hundreds into Dutch exile and executed Barrow and Greenwood",
@@ -12773,7 +12142,7 @@ export default {
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 10 (p. 23)",
           "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about the threat Puritanism posed to Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "question": "Q1. How convincing is Interpretation A about the Puritan threat to Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
           "source_stimuli": [
             {
               "label": "Interpretation A",
@@ -12784,33 +12153,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in highlighting sharp friction inside Elizabeth’s Church. Returning Geneva exiles opposed Catholic-looking surplices, causing Archbishop Matthew Parker to suspend thirty-seven London priests in 1566. Clashes deepened when MPs challenged the Prayer Book in 1571 and Archbishop Edmund Grindal bravely refused to ban clergy prophesyings in 1576, suffering suspension until 1583 while Presbyterians like Thomas Cartwright attacked bishops.</p><p>However, claiming \"unified Puritan radicals\" threatened Elizabeth’s Crown like Catholic plots is deeply unconvincing. Moderate Puritans—including Privy Councillors Walsingham and Leicester—accepted royal supremacy and prayed against Catholic Spain. Moreover, vulgar 1588–89 Martin Marprelate tracts alienated sober gentry from extreme Separatists. Once court patrons died (1588–90), Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries crushed radical dissent completely.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing in noting genuine friction between Puritan reformers and Elizabeth’s 1559 religious settlement. Early disputes over white surplice vestments saw Matthew Parker suspend thirty-seven London clergy in 1566; MPs like Peter Wentworth challenged royal Church control in Parliament; and Archbishop Edmund Grindal suffered six-year suspension after bravely defending clergy prophesyings in 1576. Radical Presbyterians and Separatists genuinely sought to dismantle royal bishops and parish rule.</p><p>However, Interpretation A seriously exaggerates in claiming unified Puritan revolutionaries put Elizabeth’s Crown \"on the brink of collapse.\" Unlike Catholic plotters backed by Pope Pius V and Spanish armies, loyal Puritans prayed for Elizabeth’s safety against Rome and refused armed rebellion. Puritans also split deeply: moderate gentry disgusted by the 1588–89 Marprelate Tracts refused to back radical Separatists like Henry Barrow. Once court allies Leicester (1588) and Walsingham (1590) died, Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries cleanly crushed Presbyterian organisation and contained dissent without destabilising Elizabeth’s reign.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because Puritans refused white surplice vestments under Matthew Parker in 1566, Archbishop Grindal defied Elizabeth over prophesyings in 1576, and Separatists broke away. However, Puritans were not united revolutionaries because most were loyal to Elizabeth and Archbishop Whitgift’s Three Articles cleanly stopped them.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in noting real religious clashes with Elizabeth’s 1559 Middle Way. Thirty-seven London clergy lost parishes in the 1566 Vestments Controversy, Archbishop Edmund Grindal suffered suspension until 1583 for defending preaching prophesyings, and radical Presbyterians and Separatists challenged bishops.</p><p>However, comparing unified Puritans to Catholic plotters pushing the Church to collapse is unconvincing. Unlike Catholic assassins, moderate Puritans like Walsingham and Leicester stayed deeply loyal, vulgar 1588–89 Marprelate Tracts disgusted sober MPs, and Archbishop John Whitgift’s 1583 Three Articles plus the 1593 Act cleanly broke radical networks.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in highlighting sharp friction inside Elizabeth’s Church. Returning Geneva exiles opposed Catholic-looking surplices, causing Archbishop Matthew Parker to suspend thirty-seven London priests in 1566. Clashes deepened when MPs challenged the Prayer Book in 1571 and Archbishop Edmund Grindal bravely refused to ban clergy prophesyings in 1576, suffering suspension until 1583 while Presbyterians like Thomas Cartwright attacked bishops.</p><p>However, claiming \"unified Puritan radicals\" threatened Elizabeth’s Crown like Catholic plots is deeply unconvincing. Moderate Puritans—including Privy Councillors Walsingham and Leicester—accepted royal supremacy and prayed against Catholic Spain. Moreover, vulgar 1588–89 Martin Marprelate tracts alienated sober gentry from extreme Separatists. Once court patrons died (1588–90), Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries crushed radical dissent completely.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says Puritans nearly overthrew Elizabeth like Catholic plots. That is wrong because most Puritans were loyal, did not plot to kill her, and John Whitgift stopped them.",
+            "tier_5m": "Interpretation A is convincing about sharp tensions over vestments, Archbishop Grindal’s 1577 suspension over prophesyings, and radical Presbyterian and Separatist challenges. However, it exaggerates because Puritans were never unified—moderates opposed Separatists and vulgar Marprelate Tracts—and Whitgift’s 1583 Three Articles plus the 1593 Act cleanly contained dissent without threatening Elizabeth’s throne.",
+            "tier_8m": "<p>Interpretation A is convincing in noting genuine friction between Puritan reformers and Elizabeth’s 1559 religious settlement. Early disputes over white surplice vestments saw Matthew Parker suspend thirty-seven London clergy in 1566; MPs like Peter Wentworth challenged royal Church control in Parliament; and Archbishop Edmund Grindal suffered six-year suspension after bravely defending clergy prophesyings in 1576. Radical Presbyterians and Separatists genuinely sought to dismantle royal bishops and parish rule.</p><p>However, Interpretation A seriously exaggerates in claiming unified Puritan revolutionaries put Elizabeth’s Crown \"on the brink of collapse.\" Unlike Catholic plotters backed by Pope Pius V and Spanish armies, loyal Puritans prayed for Elizabeth’s safety against Rome and refused armed rebellion. Puritans also split deeply: moderate gentry disgusted by the 1588–89 Marprelate Tracts refused to back radical Separatists like Henry Barrow. Once court allies Leicester (1588) and Walsingham (1590) died, Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries cleanly crushed Presbyterian organisation and contained dissent without destabilising Elizabeth’s reign.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -12826,37 +12174,16 @@ export default {
           "inWorkbook": true,
           "workbook_badge": "In Printed Pupil Workbook • Lesson 10 (p. 23)",
           "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Church settlement. [8 marks]",
+          "question": "Q2. Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Religious Settlement. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Archbishop John Whitgift’s appointment in 1583 was decisive in preserving Elizabeth’s 1559 Middle Way because it replaced Grindal’s seven-year suspension with iron discipline. Immediately banning unauthorised prophesyings, Elizabeth’s \"little black husband\" issued his uncompromising Three Articles—compelling every clergyman to swear agreement with royal supremacy, every word of the Prayer Book, and all Thirty-Nine Articles. Though three to four hundred ministers initially balked, suspensions forced wide conformity or drove stubborn radicals from official pulpits.</p><p>Equally important, Whitgift deployed the expanded Court of High Commission to interrogate suspects under oath, dismantling underground Midland Presbyterian networks despite Burghley’s unease. Once vulgar 1588–89 Marprelate tracts alienated moderate MPs and Puritan Council shields Leicester (1588) and Walsingham (1590) died, Whitgift backed Parliament’s 1593 Act against Seditious Sectaries—crushing Separatism and keeping Elizabeth’s settlement intact until 1603.</p>",
+          "model": "<p>Archbishop John Whitgift’s appointment in 1583 was decisive because it replaced Archbishop Grindal’s years of paralysis with iron-willed discipline backed wholeheartedly by Queen Elizabeth. Issuing his strict Three Articles immediately upon taking office, Whitgift compelled every parish clergyman to swear total conformity to Elizabeth’s royal supremacy, the Book of Common Prayer, and the Thirty-Nine Articles. By suspending between three and four hundred reluctant ministers unless they yielded, he stripped radical reformers of safe official pulpits.</p><p>Just as important, Whitgift deployed the expanded Court of High Commission to interrogate suspected clergy under oath, dismantling secret Presbyterian networks in Midland counties despite Lord Burghley’s unease. Following the 1588–89 Marprelate Tracts backlash and the deaths of Puritan Council patrons Leicester and Walsingham, Whitgift steered Parliament’s 1593 Act against Seditious Sectaries—crushing Separatism and ensuring Elizabeth’s 1559 Middle Way survived completely intact until 1603.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Archbishop John Whitgift was important because when he took over in 1583 he banned prophesyings and issued his strict Three Articles so clergy had to accept the Prayer Book. He also used the Court of High Commission to stop secret Presbyterian meetings and helped pass the 1593 law against Separatists.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Archbishop John Whitgift was important first because his 1583 appointment ended years of leniency under suspended Archbishop Grindal. Backed firmly by Elizabeth, Whitgift banned prophesyings immediately and issued his Three Articles, forcing clergy to swear full agreement with royal supremacy, the Prayer Book, and the Thirty-Nine Articles or face suspension.</p><p>Second, Whitgift broke underground radical networks through the expanded Court of High Commission, interrogating suspects under oath despite Burghley’s concern. After Leicester and Walsingham died and the Marprelate Tracts disgusted moderates, Whitgift helped steer the 1593 Act crushing Separatists and securing Elizabeth’s Church.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Archbishop John Whitgift’s appointment in 1583 was decisive in preserving Elizabeth’s 1559 Middle Way because it replaced Grindal’s seven-year suspension with iron discipline. Immediately banning unauthorised prophesyings, Elizabeth’s \"little black husband\" issued his uncompromising Three Articles—compelling every clergyman to swear agreement with royal supremacy, every word of the Prayer Book, and all Thirty-Nine Articles. Though three to four hundred ministers initially balked, suspensions forced wide conformity or drove stubborn radicals from official pulpits.</p><p>Equally important, Whitgift deployed the expanded Court of High Commission to interrogate suspects under oath, dismantling underground Midland Presbyterian networks despite Burghley’s unease. Once vulgar 1588–89 Marprelate tracts alienated moderate MPs and Puritan Council shields Leicester (1588) and Walsingham (1590) died, Whitgift backed Parliament’s 1593 Act against Seditious Sectaries—crushing Separatism and keeping Elizabeth’s settlement intact until 1603.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "John Whitgift was important because he became Archbishop in 1583, made priests sign his Three Articles, and stopped Puritans and Separatists from changing the Church.",
+            "tier_5m": "Archbishop John Whitgift was important first because his 1583 Three Articles forced hundreds of clergy to accept the Prayer Book and royal supremacy or lose parish posts. Second, backed solidly by Elizabeth after the deaths of Leicester and Walsingham, his High Commission courts and the 1593 Act dismantled Presbyterian networks cleanly.",
+            "tier_8m": "<p>Archbishop John Whitgift’s appointment in 1583 was decisive because it replaced Archbishop Grindal’s years of paralysis with iron-willed discipline backed wholeheartedly by Queen Elizabeth. Issuing his strict Three Articles immediately upon taking office, Whitgift compelled every parish clergyman to swear total conformity to Elizabeth’s royal supremacy, the Book of Common Prayer, and the Thirty-Nine Articles. By suspending between three and four hundred reluctant ministers unless they yielded, he stripped radical reformers of safe official pulpits.</p><p>Just as important, Whitgift deployed the expanded Court of High Commission to interrogate suspected clergy under oath, dismantling secret Presbyterian networks in Midland counties despite Lord Burghley’s unease. Following the 1588–89 Marprelate Tracts backlash and the deaths of Puritan Council patrons Leicester and Walsingham, Whitgift steered Parliament’s 1593 Act against Seditious Sectaries—crushing Separatism and ensuring Elizabeth’s 1559 Middle Way survived completely intact until 1603.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l10_q3",
@@ -12872,35 +12199,14 @@ export default {
           "provenance_pill": "Cause → Turning Point → Consequence",
           "question": "Q3. Write an account of how the Puritan challenge developed and declined during Elizabeth I’s reign. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>The Puritan challenge escalated from ceremonial protests into an organised Presbyterian push before being dismantled after 1583. Returning from Calvin’s Geneva hoping to strip Catholic relics from Elizabeth’s 1559 Church, clergy clashed with Archbishop Matthew Parker’s 1566 Book of Advertisements—losing thirty-seven London parishes over white surplices—while Thomas Cartwright urged replacing bishops with elders. Tensions reached the top of the Church in 1576 when Archbishop Edmund Grindal refused Elizabeth’s ban on prophesyings, leading to his suspension until 1583.</p><p>Appointing hardliner John Whitgift then reversed Puritan momentum decisively. His 1583 Three Articles and High Commission interrogations shattered Midland Presbyterian cells. When coarse 1588–89 Marprelate tracts repelled moderate gentry and patrons Leicester and Walsingham died (1588–90), Parliament’s 1593 Act executed Separatists Barrow and Greenwood, ending organised resistance.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>The Puritan challenge grew from early ceremonial protests into bold theological pressure before facing decisive containment after 1583. Returning from Calvin’s Geneva hoping to purify Elizabeth’s 1559 Middle Way, clergy clashed with Archbishop Matthew Parker over white surplices in 1566 while Puritan MPs demanded Prayer Book reform in 1571. Pressure reached the summit of the Church in 1576–77 when Archbishop Edmund Grindal bravely defended clergy prophesyings as essential preaching training—prompting Elizabeth to suspend him for six years while underground Presbyterian ideas spread.</p><p>Yet Elizabeth’s 1583 appointment of John Whitgift reversed Puritan momentum permanently. Requiring obedience to his Three Articles via High Commission courts broke Presbyterian cells across counties. When vulgar 1588–89 Marprelate pamphlets alienated moderate Puritan gentry—and patrons Leicester and Walsingham died by 1590—Parliament’s 1593 Act executed Separatist leaders and ensured Elizabeth’s Church survived unchallenged until 1603.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Early Puritans argued over priest robes in Matthew Parker’s 1566 Vestments Controversy, and in 1576 Archbishop Grindal refused to ban prophesyings so Elizabeth suspended him. After 1583, Archbishop John Whitgift used his Three Articles and High Commission courts, and the 1593 Act executed Separatists so the challenge died down.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Puritan opposition grew steadily from early disputes over worship into direct challenges to bishops and royal control. Returning from Calvin’s Geneva, priests fought Archbishop Matthew Parker’s 1566 Book of Advertisements over white surplices, while Thomas Cartwright demanded Presbyterian elders and Puritan MPs targeted the Prayer Book in 1571. Resistance peaked in 1576 when Archbishop Edmund Grindal defended clergy prophesyings, suffering suspension until 1583.</p><p>However, John Whitgift’s 1583 Three Articles and High Commission broke Presbyterian networks. Alienated by 1588–89 Marprelate pamphlets and losing patrons Leicester and Walsingham, radicals collapsed under Parliament’s 1593 Act against Seditious Sectaries.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>The Puritan challenge escalated from ceremonial protests into an organised Presbyterian push before being dismantled after 1583. Returning from Calvin’s Geneva hoping to strip Catholic relics from Elizabeth’s 1559 Church, clergy clashed with Archbishop Matthew Parker’s 1566 Book of Advertisements—losing thirty-seven London parishes over white surplices—while Thomas Cartwright urged replacing bishops with elders. Tensions reached the top of the Church in 1576 when Archbishop Edmund Grindal refused Elizabeth’s ban on prophesyings, leading to his suspension until 1583.</p><p>Appointing hardliner John Whitgift then reversed Puritan momentum decisively. His 1583 Three Articles and High Commission interrogations shattered Midland Presbyterian cells. When coarse 1588–89 Marprelate tracts repelled moderate gentry and patrons Leicester and Walsingham died (1588–90), Parliament’s 1593 Act executed Separatists Barrow and Greenwood, ending organised resistance.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "First Puritans objected to vestments under Matthew Parker in 1566. Then Elizabeth suspended Archbishop Grindal in 1577 over prophesyings. Finally Archbishop Whitgift used his Three Articles in 1583 and the 1593 Act to shut down the threat.",
+            "tier_5m": "Puritans returning from Geneva pushed beyond Elizabeth’s 1559 settlement in the 1566 Vestments Controversy and 1570s Parliament debates, peaking when Grindal defied the ban on prophesyings (1577). From 1583, Archbishop Whitgift’s Three Articles, backlash against the 1588–89 Marprelate Tracts, deaths of court patrons, and the 1593 Act contained Puritan resistance.",
+            "tier_8m": "<p>The Puritan challenge grew from early ceremonial protests into bold theological pressure before facing decisive containment after 1583. Returning from Calvin’s Geneva hoping to purify Elizabeth’s 1559 Middle Way, clergy clashed with Archbishop Matthew Parker over white surplices in 1566 while Puritan MPs demanded Prayer Book reform in 1571. Pressure reached the summit of the Church in 1576–77 when Archbishop Edmund Grindal bravely defended clergy prophesyings as essential preaching training—prompting Elizabeth to suspend him for six years while underground Presbyterian ideas spread.</p><p>Yet Elizabeth’s 1583 appointment of John Whitgift reversed Puritan momentum permanently. Requiring obedience to his Three Articles via High Commission courts broke Presbyterian cells across counties. When vulgar 1588–89 Marprelate pamphlets alienated moderate Puritan gentry—and patrons Leicester and Walsingham died by 1590—Parliament’s 1593 Act executed Separatist leaders and ensured Elizabeth’s Church survived unchallenged until 1603.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -13011,10 +12317,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Confusing Puritan reformers (vestments, bishops, prophesyings) with Catholic plotters seeking regicide.",
-            "correction": "Explain that moderate Puritans sought to purify the Church within Elizabeth’s rule, until Whitgift crushed Separatists."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -13053,7 +12355,7 @@ export default {
             "step": 1,
             "date": "1559–1568",
             "heading": "Geneva Exiles & Puritans",
-            "img": "/images/aqa_elizabethan_england/cinema/c22_geneva_bible_1560.jpg",
+            "img": "/images/aqa_elizabethan_england/l10_john_calvin_portrait.jpg",
             "mode": "contain",
             "stat": "1559 Exiles • Plain Bible Focus",
             "html": "Inspired by <strong>John Calvin</strong> in Geneva, strict <strong>Puritans</strong> wanted to cleanse Elizabeth’s Church of Catholic-style robes, organ music, and powerful <strong>bishops</strong>.",
@@ -13070,7 +12372,7 @@ export default {
             "step": 2,
             "date": "1563–1572",
             "heading": "Parker & Vestments Row",
-            "img": "/images/eee/kt1/banner_l2_kings_college_chapel_tudor.jpg",
+            "img": "/images/aqa_elizabethan_england/ki_matthew_parker.jpg",
             "mode": "contain",
             "stat": "1566 Book of Advertisements • 37 Sacked",
             "html": "When clergy refused Catholic-style white surplice <strong>vestments</strong>, Archbishop <strong>Matthew Parker</strong> backed the Queen’s 1566 uniform rules, sacking 37 London ministers.",
@@ -13087,7 +12389,7 @@ export default {
             "step": 3,
             "date": "1576–1583",
             "heading": "Grindal & 1576 Prophesyings",
-            "img": "/images/aqa_elizabethan_england/l10_latimer_preaching_woodcut.jpg",
+            "img": "/images/aqa_elizabethan_england/l10_archbishop_edmund_grindal.jpg",
             "mode": "contain",
             "stat": "1576–77 • Archbishop Suspended",
             "html": "Seeing clergy Bible-training meetings called <strong>prophesyings</strong> as dangerous gossip, Elizabeth clashed with Archbishop <strong>Edmund Grindal</strong> and suspended him for six years.",
@@ -13104,7 +12406,7 @@ export default {
             "step": 4,
             "date": "1583–1593",
             "heading": "Whitgift & 1583 Three Articles",
-            "img": "/images/aqa_elizabethan_england/cinema/c23_lambeth_palace_hollar.jpg",
+            "img": "/images/aqa_elizabethan_england/l10_archbishop_john_whitgift.jpg",
             "mode": "contain",
             "stat": "1583 Three Articles • ~300 Suspended",
             "html": "Appointed in 1583, Elizabeth’s loyal \"little black husband\" <strong>John Whitgift</strong> forced ministers to sign his strict <strong>Three Articles</strong> or face dismissal.",
@@ -13121,10 +12423,10 @@ export default {
             "step": 5,
             "date": "1588–1603",
             "heading": "Separatists & Puritan Limits",
-            "img": "/images/aqa_elizabethan_england/cinema/c24_st_pauls_cross_1616.jpg",
+            "img": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
             "mode": "caviglioli_svg",
             "stat": "Divided Ranks • 1593 Sedition Act",
-            "html": "Internal splits, unpopular Marprelate Tracts, deaths of noble protectors, and Whitgift’s crackdowns revealed the clear <strong>limits</strong> of the <strong>Puritan</strong> challenge.",
+            "html": "Internal splits, unpopular <strong>Marprelate Tracts</strong>, deaths of noble protectors, and Whitgift’s crackdowns revealed the clear <strong>limits</strong> of the Puritan challenge.",
             "spoken": "1588–1603. Separatists & Puritan Limits. Internal splits, unpopular Marprelate Tracts , deaths of noble protectors, and Whitgift’s crackdowns revealed the clear limits of the Puritan challenge.",
             "question": "Why did Puritans fail to topple Elizabeth’s settlement by 1593?",
             "svgConfig": {
@@ -13151,17 +12453,17 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "1563–1603",
-            "heading": "Big Judgement: Puritan Limits",
+            "heading": "AQA Paper 2B Exam & Judgement",
             "img": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Bishops Kept • Loyal Critics",
-            "html": "<strong>Archbishop Whitgift’s</strong> Three Articles, <strong>Marprelate</strong> backlash, and loyal Protestant restraint kept Elizabeth’s Church settlement intact against every <strong>Puritan</strong> challenge.",
-            "spoken": "Archbishop Whitgift’s Three Articles, Marprelate backlash, and loyal Protestant restraint kept Elizabeth’s Church settlement intact against every Puritan challenge.",
-            "question": "Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Church settlement. [8 marks]",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
+            "question": "Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Religious Settlement. [8 marks]",
             "svgConfig": {
               "type": "flow",
               "kicker": "AQA PAPER 2B EXAM SKILLS",
@@ -13215,8 +12517,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_10_visual_story.html",
-        "num": "10"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_10_visual_story.html"
       },
       "four_corners": {
         "prompt": "What BEST explains why Elizabeth I’s Church survived the Puritan challenge intact?",
@@ -13253,9 +12554,9 @@ export default {
       "prefix": "KT 3.3",
       "thematic_strand": "Dynastic Survival, Intelligence & Justice",
       "title": "KT 3.3: Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution",
-      "enquiry": "Why was Mary, Queen of Scots so dangerous to Elizabeth I—and why did execution take 19 years?",
-      "enquiryQuestion": "Why was Mary, Queen of Scots so dangerous to Elizabeth I—and why did execution take 19 years?",
-      "enquiry_question": "Why was Mary, Queen of Scots so dangerous to Elizabeth I—and why did execution take 19 years?",
+      "enquiry": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+      "enquiryQuestion": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+      "enquiry_question": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
       "specification_anchor": "3.2 Foreign and domestic troubles: Mary Queen of Scots: background, Elizabeth and Parliament’s treatment of Mary; the challenge posed by Mary; plots; execution and its impact.",
       "card_image": "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
       "card_position": "center center",
@@ -13516,9 +12817,7 @@ export default {
           "question": "Why does Source A explain why Elizabeth waited nineteen years before executing Mary, Queen of Scots?",
           "model_answer": "Source A proves Elizabeth feared setting a dangerous precedent that monarchs could legally be put to death, worried deeply about international scandal across Europe’s courts, and hesitated to kill her own royal cousin.",
           "context": "Parliament pleaded repeatedly in 1572 and 1586 for \"answer without answer\" while Elizabeth tried to stay clear of direct regicide.",
-          "discussion_prompt": "Did Elizabeth’s reluctance show weak indecisiveness or wise political caution about protecting monarchy itself?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_11_sA.mp3",
-          "studio_voice_label": "Elizabeth Explains Her Hesitatio…"
+          "discussion_prompt": "Did Elizabeth’s reluctance show weak indecisiveness or wise political caution about protecting monarchy itself?"
         },
         {
           "id": "aqa_elizabethan_england_l11_src_b",
@@ -13548,9 +12847,7 @@ export default {
           "question": "How useful is Source C as evidence of Mary’s guilt in 1586—and what caution should historians apply?",
           "model_answer": "Source C is crucial trial evidence because it appears to show Mary directly coordinating with \"the six gentlemen\" assigned to kill Elizabeth, though some historians note Walsingham’s decoder Phelippes added an entrapment postscript asking for their names.",
           "context": "Mary’s captured secretaries Nau and Curle confirmed under oath in London that she dictated the main letter itself.",
-          "discussion_prompt": "Did Walsingham’s secret beer-barrel sting cross the line from catching treason to encouraging it?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_11_sC.mp3",
-          "studio_voice_label": "Mary"
+          "discussion_prompt": "Did Walsingham’s secret beer-barrel sting cross the line from catching treason to encouraging it?"
         },
         {
           "id": "aqa_elizabethan_england_l11_src_d",
@@ -13564,9 +12861,7 @@ export default {
           "question": "What legal argument does Mary raise in Source D against the English court trying her?",
           "model_answer": "Mary argues that because she was an independent foreign queen who came seeking sanctuary rather than an English subject living freely under Tudor law, English judges held no legal right to put her on trial.",
           "context": "Allowed no defence lawyer or access to her captured private papers, Mary still held thirty-six noble judges off balance for two days.",
-          "discussion_prompt": "Why did Burghley’s 1585 Act make Mary’s claim of royal immunity legally irrelevant inside England?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_11_sD.mp3",
-          "studio_voice_label": "Mary"
+          "discussion_prompt": "Why did Burghley’s 1585 Act make Mary’s claim of royal immunity legally irrelevant inside England?"
         },
         {
           "id": "aqa_elizabethan_england_l11_src_e",
@@ -13718,9 +13013,9 @@ export default {
           "question": "Why did many European Catholics consider Mary, Queen of Scots England’s rightful heir?",
           "options": [
             "She was Henry VII’s great-granddaughter and Catholic, unlike Henry VIII’s \"illegitimate\" daughter Elizabeth",
-            "English MPs voted in 1559 to crown Mary immediately because Elizabeth refused to convert back to Catholicism",
-            "Pope Pius V conquered northern England in 1568 and signed a treaty placing Mary upon the English throne",
-            "Queen Elizabeth named Mary her official Tudor successor in 1568 after escaping Lochleven Castle safely"
+            "Parliament elected Mary in 1559",
+            "Mary conquered Dover in 1568",
+            "Elizabeth named Mary heir in her will"
           ],
           "a": "She was Henry VII’s great-granddaughter and Catholic, unlike Henry VIII’s \"illegitimate\" daughter Elizabeth",
           "answer": "She was Henry VII’s great-granddaughter and Catholic, unlike Henry VIII’s \"illegitimate\" daughter Elizabeth",
@@ -13748,9 +13043,9 @@ export default {
           "question": "How did Parliament’s desired treatment of Mary differ sharply from Queen Elizabeth’s?",
           "options": [
             "MPs urged quick execution while Elizabeth refused to execute a fellow anointed queen",
-            "MPs wanted to restore Mary to Edinburgh while Elizabeth demanded Mary stay at Whitehall",
-            "Elizabeth urged quick execution in 1568 while MPs preferred marrying Mary to Philip II",
-            "Parliament wanted Mary sent to France while Elizabeth planned to crown her as joint heir"
+            "MPs wanted to crown Mary immediately",
+            "Elizabeth wanted Mary freed in France",
+            "Parliament demanded Mary move to Whitehall"
           ],
           "a": "MPs urged quick execution while Elizabeth refused to execute a fellow anointed queen",
           "answer": "MPs urged quick execution while Elizabeth refused to execute a fellow anointed queen",
@@ -13763,9 +13058,9 @@ export default {
           "question": "How did Elizabeth solve the problem immediately after Mary arrived in 1568?",
           "options": [
             "Confined her in Midlands castles for nineteen years",
-            "Handed her straight over to Spanish court envoys",
-            "Executed her at Fotheringhay Castle back in 1569",
-            "Sent an English army to restore her in Edinburgh"
+            "Handed her straight to Philip II",
+            "Executed her at Fotheringhay in 1569",
+            "Restored her to Edinburgh by force"
           ],
           "a": "Confined her in Midlands castles for nineteen years",
           "answer": "Confined her in Midlands castles for nineteen years",
@@ -13793,9 +13088,9 @@ export default {
           "question": "What was the main plan of the 1571 Ridolfi Plot?",
           "options": [
             "Spanish troops from the Netherlands would invade, assassinate Elizabeth, and marry Mary to Norfolk",
-            "French troops from Scotland would march south on London, kidnap Burghley, and force Elizabeth to wed Anjou",
-            "Puritan gentry from East Anglia would seize Greenwich Palace, expel bishops, and crown Anthony Babington",
-            "Spanish galleons from Cadiz would rescue Mary from Dover and sail her back to Edinburgh without bloodshed"
+            "Protestants would invade Rome",
+            "Puritans would burn Hardwick Hall",
+            "Elizabeth would marry Philip II"
           ],
           "a": "Spanish troops from the Netherlands would invade, assassinate Elizabeth, and marry Mary to Norfolk",
           "answer": "Spanish troops from the Netherlands would invade, assassinate Elizabeth, and marry Mary to Norfolk",
@@ -13808,9 +13103,9 @@ export default {
           "question": "What happened after Burghley’s men exposed the Ridolfi Plot?",
           "options": [
             "The Duke of Norfolk was executed in 1572, while Elizabeth once again spared Mary",
-            "Both Mary Stuart and the Duke of Norfolk were pardoned by Elizabeth in 1572",
-            "Parliament executed Mary at Fotheringhay in 1572 while Norfolk escaped to Rome",
-            "Elizabeth banished Burghley from Whitehall and signed a treaty with Philip II"
+            "Both Mary and Norfolk were pardoned",
+            "Spain invaded Plymouth in 1572",
+            "Norfolk fled to Virginia"
           ],
           "a": "The Duke of Norfolk was executed in 1572, while Elizabeth once again spared Mary",
           "answer": "The Duke of Norfolk was executed in 1572, while Elizabeth once again spared Mary",
@@ -13823,9 +13118,9 @@ export default {
           "question": "Why did the 1571 Ridolfi Plot alarm Protestant MPs even though it failed?",
           "options": [
             "Linked Spanish invasion plans with England’s premier nobleman Norfolk",
-            "French warships successfully landed troops along the Essex coast in 1571",
-            "Puritan MPs deserted Whitehall and joined Catholic rebels inside Durham",
-            "Spanish agents captured Dover Castle and closed Antwerp’s wool cloth market"
+            "It destroyed London Bridge",
+            "It cut off Antwerp wool ships",
+            "It ended Parliament forever"
           ],
           "a": "Linked Spanish invasion plans with England’s premier nobleman Norfolk",
           "answer": "Linked Spanish invasion plans with England’s premier nobleman Norfolk",
@@ -13838,9 +13133,9 @@ export default {
           "question": "Which foreign Catholic army planned to land in Sussex under the 1583 Throckmorton Plot?",
           "options": [
             "A French army led by Mary’s cousin, the Duke of Guise",
-            "A Scottish clan army raised by James VI around Edinburgh",
-            "A Portuguese fleet dispatched directly from Lisbon",
-            "Spanish infantry marched overland through Antwerp"
+            "A Scottish clan army",
+            "An Ottoman fleet",
+            "Dutch rebels from Antwerp"
           ],
           "a": "A French army led by Mary’s cousin, the Duke of Guise",
           "answer": "A French army led by Mary’s cousin, the Duke of Guise",
@@ -13853,9 +13148,9 @@ export default {
           "question": "How did the 1583 Throckmorton Plot damage Spanish-English relations directly?",
           "options": [
             "Walsingham expelled Spanish Ambassador Mendoza from London after proving his plot links",
-            "Elizabeth surrendered Dover Castle to Philip II and paid him compensation for silver raids",
-            "Sir Francis Drake handed the Golden Hind over to Madrid in exchange for English captives",
-            "King Philip II closed every Spanish church and recalled all Jesuit missionaries from Douai"
+            "Elizabeth gifted Dover Castle to Philip II",
+            "Drake lost the Golden Hind",
+            "Pope Pius V pardoned Elizabeth"
           ],
           "a": "Walsingham expelled Spanish Ambassador Mendoza from London after proving his plot links",
           "answer": "Walsingham expelled Spanish Ambassador Mendoza from London after proving his plot links",
@@ -13868,9 +13163,9 @@ export default {
           "question": "Which shocking 1584 assassination overseas terrified Elizabeth’s Privy Council?",
           "options": [
             "The murder of Protestant Dutch leader William of Orange",
-            "The sudden execution of English spymaster Francis Walsingham",
-            "The assassination of French King Henry III in Antwerp",
-            "The burning of London’s Protestant parishes by Guise"
+            "The death of Lord Burghley",
+            "The execution of Henry Barrow",
+            "The burning of Calais"
           ],
           "a": "The murder of Protestant Dutch leader William of Orange",
           "answer": "The murder of Protestant Dutch leader William of Orange",
@@ -13883,9 +13178,9 @@ export default {
           "question": "What crucial legal change did Parliament’s 1584–85 Bond of Association enact?",
           "options": [
             "Anyone on whose behalf a plot aimed at Elizabeth faced death",
-            "Pardoned every Catholic noble linked to the Ridolfi Plot",
-            "Guaranteed Mary, Queen of Scots the English crown in 1585",
-            "Banned English MPs from debating religious laws in Parliament"
+            "Pardoned all Catholic prisoners",
+            "Abolished secret beer deliveries",
+            "Named Anthony Babington Lord Treasurer"
           ],
           "a": "Anyone on whose behalf a plot aimed at Elizabeth faced death",
           "answer": "Anyone on whose behalf a plot aimed at Elizabeth faced death",
@@ -13898,9 +13193,9 @@ export default {
           "question": "How did Walsingham secretly read Mary’s letters at Chartley Hall in 1586?",
           "options": [
             "Gilbert Gifford smuggled mail in beer barrels to Thomas Phelippes",
-            "Royal guards secretly searched Mary’s private oak chest every midnight",
-            "Mary mailed plain uncoded English letters openly via Burghley",
-            "Spanish sailors slipped inside Chartley Hall disguised as cooks"
+            "Carrier pigeons landed at Whitehall",
+            "Mary sent plain uncoded English scrolls",
+            "Guards stole Mary’s diaries nightly"
           ],
           "a": "Gilbert Gifford smuggled mail in beer barrels to Thomas Phelippes",
           "answer": "Gilbert Gifford smuggled mail in beer barrels to Thomas Phelippes",
@@ -13943,9 +13238,9 @@ export default {
           "question": "Why did Walsingham allow the Babington Plot to run briefly before arresting the plotters?",
           "options": [
             "Until Phelippes decoded Mary’s sheet, leaving signed proof of treason",
-            "Walsingham hoped Anthony Babington would attack Burghley before acting",
-            "Queen Elizabeth ordered her spies to join Mary’s Catholic rebellion",
-            "All beer deliveries to Chartley Hall stopped for three whole months"
+            "He forgot Babington’s London address",
+            "Elizabeth ordered him to help Babington",
+            "Chartley ran out of beer"
           ],
           "a": "Until Phelippes decoded Mary’s sheet, leaving signed proof of treason",
           "answer": "Until Phelippes decoded Mary’s sheet, leaving signed proof of treason",
@@ -13973,9 +13268,9 @@ export default {
           "question": "How did Elizabeth attempt to dodge European blame immediately after Mary’s execution on 8 February 1587?",
           "options": [
             "Claimed Burghley and clerk William Davison sent the signed warrant without her permission",
-            "Ordered three full days of public thanksgiving bonfires outside St Paul’s Cathedral in London",
-            "Sent English cavalry across the Scottish border to imprison young King James VI at once",
-            "Blamed Sir Francis Drake for forging the Great Seal while raiding ships at Cadiz harbour"
+            "Declared a three-day street festival",
+            "Invaded Scotland the next morning",
+            "Blamed Francis Drake for forged seals"
           ],
           "a": "Claimed Burghley and clerk William Davison sent the signed warrant without her permission",
           "answer": "Claimed Burghley and clerk William Davison sent the signed warrant without her permission",
@@ -14003,9 +13298,9 @@ export default {
           "question": "What was the main long-term impact of Mary’s execution at home and in Spain?",
           "options": [
             "English Catholics lost any native figurehead while Philip II launched the Armada",
-            "King James VI immediately declared war and marched Scottish troops south to York",
-            "English Catholics crowned Philip II at Durham while Spain cancelled naval plans",
-            "Peace broke out across Europe because Madrid accepted Elizabeth’s religious rule"
+            "Made England Catholic again",
+            "Sparked a northern rebellion in Norwich",
+            "Prevented the Spanish Armada completely"
           ],
           "a": "English Catholics lost any native figurehead while Philip II launched the Armada",
           "answer": "English Catholics lost any native figurehead while Philip II launched the Armada",
@@ -14036,33 +13331,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing in highlighting the severe dynastic danger Mary Stuart brought in May 1568 and Parliament’s relentless pressure for her death. As Henry VII’s great-granddaughter, captive Mary became a magnet for the 1569 Northern Rebellion and foreign invasion schemes, convincing Burghley and MPs by 1572 that Elizabeth remained unsafe while Mary lived.</p><p>However, claiming Elizabeth \"always planned\" Mary’s execution or merely \"pretended to hesitate\" is deeply unconvincing. Out of fear of murdering an anointed queen and sparking French or Scottish war, Elizabeth waited nineteen years—even vetoing Parliament’s bill against Mary after the 1571 Ridolfi Plot while executing Norfolk. Only after the 1583 Throckmorton Plot, the 1585 Bond of Association, and Walsingham’s 1586 beer-barrel trap proved Mary’s written Babington guilt did Elizabeth sign—still weeping and jailing William Davison in 1587.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing only in recognising the severe dynastic peril Mary brought with her in May 1568 and the fierce pressure Elizabeth’s Parliament exerted for her death. Because Catholic Europe considered Henry VII’s great-granddaughter Mary a more legitimate heir than Elizabeth, captive Mary naturally magnetised the 1569 Northern Rebellion and foreign invasion schemes—convincing Privy Councillors and MPs by 1572 and 1586 that Elizabeth could never be safe while Mary lived.</p><p>However, Interpretation A is deeply unconvincing in claiming Elizabeth \"always planned\" Mary’s execution and merely \"pretended to hesitate.\" Elizabeth waited nineteen long years despite furious pressure because she feared murdering an anointed queen would undermine divine monarchy everywhere and trigger French or Scottish war. After the 1571 Ridolfi Plot, Elizabeth allowed Norfolk’s execution yet firmly vetoed Parliament’s bill against Mary. Even after the 1583 Throckmorton Plot forced the 1584–85 Bond of Association—and Walsingham’s beer-barrel trap uncovered Mary’s own coded consent in the 1586 Babington Plot—Elizabeth agonised for four months before Burghley rushed the signed warrant to Fotheringhay, causing her to weep and jail clerk William Davison.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because Mary had a strong blood claim from Henry VII and MPs wanted her dead after plots like 1571. However, saying Elizabeth always wanted to kill Mary is wrong because she waited nineteen years and jailed clerk William Davison when Mary was executed in 1587.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in noting Mary’s dangerous Catholic claim to the throne from May 1568 and Parliament’s eagerness for her death. As Henry VII’s great-granddaughter, Mary attracted the 1569 Northern Rebellion and 1571 Ridolfi Plot, pushing MPs to demand her execution in 1572 and 1586.</p><p>However, claiming Elizabeth \"always planned\" her execution and only pretended to hesitate is unconvincing. Elizabeth kept Mary alive nineteen years to avoid setting a precedent for killing an anointed queen, vetoed Parliament’s 1572 bill, and acted only after Walsingham’s 1586 Babington sting provided written proof.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in highlighting the severe dynastic danger Mary Stuart brought in May 1568 and Parliament’s relentless pressure for her death. As Henry VII’s great-granddaughter, captive Mary became a magnet for the 1569 Northern Rebellion and foreign invasion schemes, convincing Burghley and MPs by 1572 that Elizabeth remained unsafe while Mary lived.</p><p>However, claiming Elizabeth \"always planned\" Mary’s execution or merely \"pretended to hesitate\" is deeply unconvincing. Out of fear of murdering an anointed queen and sparking French or Scottish war, Elizabeth waited nineteen years—even vetoing Parliament’s bill against Mary after the 1571 Ridolfi Plot while executing Norfolk. Only after the 1583 Throckmorton Plot, the 1585 Bond of Association, and Walsingham’s 1586 beer-barrel trap proved Mary’s written Babington guilt did Elizabeth sign—still weeping and jailing William Davison in 1587.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says Elizabeth always wanted to kill Mary since 1568. That is untrue because Elizabeth kept Mary alive for nineteen years, refused to kill her after the Ridolfi Plot, and panicked and jailed clerk Davison in 1587.",
+            "tier_5m": "Interpretation A is partly convincing in recognising that Mary posed a massive dynastic danger as a Catholic claimant since 1568, pushing Parliament and Privy Councillors to demand her death. However, it is unconvincing about Elizabeth wanting Mary dead all along: Elizabeth stalled execution for nineteen years out of horror at regicide, blocked bills after the 1571 Ridolfi Plot, and acted only after Walsingham trapped Mary in writing in the 1586 Babington Plot.",
+            "tier_8m": "<p>Interpretation A is convincing only in recognising the severe dynastic peril Mary brought with her in May 1568 and the fierce pressure Elizabeth’s Parliament exerted for her death. Because Catholic Europe considered Henry VII’s great-granddaughter Mary a more legitimate heir than Elizabeth, captive Mary naturally magnetised the 1569 Northern Rebellion and foreign invasion schemes—convincing Privy Councillors and MPs by 1572 and 1586 that Elizabeth could never be safe while Mary lived.</p><p>However, Interpretation A is deeply unconvincing in claiming Elizabeth \"always planned\" Mary’s execution and merely \"pretended to hesitate.\" Elizabeth waited nineteen long years despite furious pressure because she feared murdering an anointed queen would undermine divine monarchy everywhere and trigger French or Scottish war. After the 1571 Ridolfi Plot, Elizabeth allowed Norfolk’s execution yet firmly vetoed Parliament’s bill against Mary. Even after the 1583 Throckmorton Plot forced the 1584–85 Bond of Association—and Walsingham’s beer-barrel trap uncovered Mary’s own coded consent in the 1586 Babington Plot—Elizabeth agonised for four months before Burghley rushed the signed warrant to Fotheringhay, causing her to weep and jail clerk William Davison.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -14081,34 +13355,13 @@ export default {
           "question": "Q2. Explain what was important about Mary, Queen of Scots’s execution in 1587 for Elizabeth I. [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Mary, Queen of Scots’s execution at Fotheringhay on 8 February 1587 was decisively important for Elizabeth’s domestic security. For nineteen years, captive Mary had magnetised the 1569 Northern Rebellion alongside the Ridolfi (1571), Throckmorton (1583), and Babington (1586) assassination plots. Removing Elizabeth’s closest Catholic blood claimant—especially since Mary bequeathed her English claim to foreign King Philip II rather than Protestant James VI—deprived English Catholics of any native rival to rally behind.</p><p>Internationally, the execution reshaped European diplomacy with sharp consequences. By weeping publicly and jailing clerk William Davison for dispatching the warrant early, Elizabeth preserved crucial political distance—helping persuade Mary’s Protestant son James VI to maintain peaceful neutrality in Scotland. However, Catholic Europe viewed Mary’s red-robed death as martyrdom, hardening King Philip II’s resolve to launch the massive 1588 Spanish Armada.</p>",
+          "model": "<p>Domestically, Mary’s execution at Fotheringhay Castle on 8 February 1587 proved hugely stabilising for Elizabeth’s security. For nineteen years, every major Catholic conspiracy—the 1569 Northern Rebellion, 1571 Ridolfi Plot, 1583 Throckmorton Plot, and 1586 Babington Plot—revolved around replacing Protestant Elizabeth with her legitimate Catholic cousin. By removing Mary, Walsingham eliminated the sole figurehead English Catholics might willingly fight to crown. Crucially, because Mary bequeathed her English claim to foreign King Philip II of Spain rather than her Protestant son James VI, native Catholic nobles saw little desire to invite foreign conquest.</p><p>Internationally, the execution carried sharp diplomatic impact that Elizabeth carefully managed. By blaming clerk William Davison for dispatching the warrant early, Elizabeth gave Catholic kings polite cover. Most critically, Mary’s Protestant son James VI chose English cash pensions and peaceful succession over war in Scotland. Conversely, Pope Sixtus V and Philip II treated Mary’s red-velvet death as Catholic martyrdom—giving Spain final crusading momentum to launch the 1588 Armada.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Mary’s execution in 1587 was important because English Catholics no longer had a rival Catholic queen to replace Elizabeth after all the plots like Babington’s. Abroad, Scotland’s King James VI stayed peaceful, though Catholic King Philip II of Spain grew very angry and launched the Spanish Armada in 1588.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Mary’s execution at Fotheringhay in February 1587 was hugely important at home because it ended nineteen years of domestic replacement plots. Every major conspiracy—Ridolfi (1571), Throckmorton (1583), and Babington (1586)—aimed to crown Mary; her death, especially after she willed her claim to foreign Philip II, left English Catholics without a British figurehead.</p><p>Abroad, the execution brought mixed consequences. Elizabeth blamed clerk William Davison to calm kings, while Mary’s Protestant son James VI kept peaceful neutrality. Conversely, outraged Philip II used Mary’s execution as religious justification for launching the 1588 Spanish Armada.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Mary, Queen of Scots’s execution at Fotheringhay on 8 February 1587 was decisively important for Elizabeth’s domestic security. For nineteen years, captive Mary had magnetised the 1569 Northern Rebellion alongside the Ridolfi (1571), Throckmorton (1583), and Babington (1586) assassination plots. Removing Elizabeth’s closest Catholic blood claimant—especially since Mary bequeathed her English claim to foreign King Philip II rather than Protestant James VI—deprived English Catholics of any native rival to rally behind.</p><p>Internationally, the execution reshaped European diplomacy with sharp consequences. By weeping publicly and jailing clerk William Davison for dispatching the warrant early, Elizabeth preserved crucial political distance—helping persuade Mary’s Protestant son James VI to maintain peaceful neutrality in Scotland. However, Catholic Europe viewed Mary’s red-robed death as martyrdom, hardening King Philip II’s resolve to launch the massive 1588 Spanish Armada.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "Mary’s execution in 1587 was important because she could not lead any more Catholic plots against Elizabeth, though King Philip II of Spain grew very angry and launched the Armada.",
+            "tier_5m": "Mary’s 1587 execution was important at home because ending her life destroyed native Catholic plotters’ hopes of crowning a British Catholic queen, especially as she willed her claim to foreign Philip II. Abroad, despite outrage from Rome, Scotland’s James VI stayed quiet while King Philip II used Mary’s martyrdom as final religious justification for the 1588 Armada.",
+            "tier_8m": "<p>Domestically, Mary’s execution at Fotheringhay Castle on 8 February 1587 proved hugely stabilising for Elizabeth’s security. For nineteen years, every major Catholic conspiracy—the 1569 Northern Rebellion, 1571 Ridolfi Plot, 1583 Throckmorton Plot, and 1586 Babington Plot—revolved around replacing Protestant Elizabeth with her legitimate Catholic cousin. By removing Mary, Walsingham eliminated the sole figurehead English Catholics might willingly fight to crown. Crucially, because Mary bequeathed her English claim to foreign King Philip II of Spain rather than her Protestant son James VI, native Catholic nobles saw little desire to invite foreign conquest.</p><p>Internationally, the execution carried sharp diplomatic impact that Elizabeth carefully managed. By blaming clerk William Davison for dispatching the warrant early, Elizabeth gave Catholic kings polite cover. Most critically, Mary’s Protestant son James VI chose English cash pensions and peaceful succession over war in Scotland. Conversely, Pope Sixtus V and Philip II treated Mary’s red-velvet death as Catholic martyrdom—giving Spain final crusading momentum to launch the 1588 Armada.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l11_q3",
@@ -14124,35 +13377,14 @@ export default {
           "provenance_pill": "Cause → Turning Point → Consequence",
           "question": "Q3. Write an account of how plots involving Mary, Queen of Scots developed between 1568 and 1587. [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Between 1568 and 1587, conspiracies around Mary, Queen of Scots escalated in foreign backing until Sir Francis Walsingham trapped her beyond denial. Entering England in May 1568 as Henry VII’s Catholic great-granddaughter, Mary became the focal point of the 1571 Ridolfi Plot, uniting papal, Spanish, and Duke of Norfolk schemes—yet Elizabeth executed Norfolk while vetoing Parliament’s bill against Mary. Threats intensified in 1583 when Francis Throckmorton confessed linking Mary with French Guise invasion plans and Ambassador Mendoza, prompting the 1584–85 Bond of Association after William of Orange’s murder.</p><p>That Act stripped Mary’s immunity once Walsingham sprang his 1586 Chartley Hall trap. Using Gilbert Gifford’s beer-barrel post and codebreaker Thomas Phelippes, spies caught Mary’s July 1586 approval of Anthony Babington’s six assassins—securing her October trial conviction and Fotheringhay execution in February 1587.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>Between 1568 and 1587, conspiracies centred on Mary, Queen of Scots escalated steadily in foreign reach until spymaster Francis Walsingham dismantled them. Fleeing Scotland in May 1568, Catholic claimant Mary was held under Midlands guard while Elizabeth refused MPs’ execution calls. Within three years, the 1571 Ridolfi Plot combined Spanish invasion plans with Norfolk’s marriage scheme, costing Norfolk his life. Tensions sharpened further in 1583 when Francis Throckmorton coordinated French Guise invasion hopes with Spanish Ambassador Mendoza, leading terrified ministers after William of Orange’s murder to enact the 1584–85 Bond of Association removing Mary’s legal shield.</p><p>The decisive trap snapped shut in 1586 at Chartley Hall. Using double agent Gilbert Gifford’s beer-barrel smuggling sting and cryptographer Thomas Phelippes, Walsingham let Anthony Babington write proposing six assassins—catching Mary’s coded approval in July. Found guilty at Fotheringhay in October 1586, Mary died on 8 February 1587, ending domestic Catholic replacement plots while cementing Spain’s Armada crusade.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>After Mary fled to England in 1568, the 1571 Ridolfi Plot tried to marry her to the Duke of Norfolk with Spanish troops, and the 1583 Throckmorton Plot planned a French invasion. Finally Walsingham’s spies caught Mary’s coded letter in the 1586 Babington Plot, leading to her execution in 1587.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Mary Stuart’s arrival in May 1568 immediately turned her into the focus of Catholic plots against Elizabeth. First, the 1571 Ridolfi Plot planned six thousand Spanish troops and a marriage to the Duke of Norfolk, leading to Norfolk’s execution while Elizabeth spared Mary. In 1583, Francis Throckmorton linked Mary to French Duke of Guise invasion plans and Spanish Ambassador Mendoza.</p><p>After William of Orange’s 1584 assassination prompted the 1585 Bond of Association, Walsingham used beer-barrel smuggling and decoder Thomas Phelippes in 1586 to trap Mary endorsing the Babington Plot—leading to Fotheringhay execution in February 1587.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Between 1568 and 1587, conspiracies around Mary, Queen of Scots escalated in foreign backing until Sir Francis Walsingham trapped her beyond denial. Entering England in May 1568 as Henry VII’s Catholic great-granddaughter, Mary became the focal point of the 1571 Ridolfi Plot, uniting papal, Spanish, and Duke of Norfolk schemes—yet Elizabeth executed Norfolk while vetoing Parliament’s bill against Mary. Threats intensified in 1583 when Francis Throckmorton confessed linking Mary with French Guise invasion plans and Ambassador Mendoza, prompting the 1584–85 Bond of Association after William of Orange’s murder.</p><p>That Act stripped Mary’s immunity once Walsingham sprang his 1586 Chartley Hall trap. Using Gilbert Gifford’s beer-barrel post and codebreaker Thomas Phelippes, spies caught Mary’s July 1586 approval of Anthony Babington’s six assassins—securing her October trial conviction and Fotheringhay execution in February 1587.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "Mary fled to England in 1568 and triggered plots like the 1571 Ridolfi Plot and 1583 Throckmorton Plot. Finally Walsingham caught her in beer barrels in the 1586 Babington Plot, and she was executed at Fotheringhay in 1587.",
+            "tier_5m": "Mary’s 1568 arrival immediately turned her into a Catholic rival, escalating from the 1571 Ridolfi Plot (Duke of Norfolk) to the 1583 Throckmorton Plot (French Duke of Guise and Mendoza), prompting the 1584–85 Bond of Association. When Walsingham’s beer-barrel codebreakers trapped Mary endorsing Elizabeth’s murder in the 1586 Babington Plot, trial and 1587 Fotheringhay execution followed.",
+            "tier_8m": "<p>Between 1568 and 1587, conspiracies centred on Mary, Queen of Scots escalated steadily in foreign reach until spymaster Francis Walsingham dismantled them. Fleeing Scotland in May 1568, Catholic claimant Mary was held under Midlands guard while Elizabeth refused MPs’ execution calls. Within three years, the 1571 Ridolfi Plot combined Spanish invasion plans with Norfolk’s marriage scheme, costing Norfolk his life. Tensions sharpened further in 1583 when Francis Throckmorton coordinated French Guise invasion hopes with Spanish Ambassador Mendoza, leading terrified ministers after William of Orange’s murder to enact the 1584–85 Bond of Association removing Mary’s legal shield.</p><p>The decisive trap snapped shut in 1586 at Chartley Hall. Using double agent Gilbert Gifford’s beer-barrel smuggling sting and cryptographer Thomas Phelippes, Walsingham let Anthony Babington write proposing six assassins—catching Mary’s coded approval in July. Found guilty at Fotheringhay in October 1586, Mary died on 8 February 1587, ending domestic Catholic replacement plots while cementing Spain’s Armada crusade.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -14263,10 +13495,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Evaluating Mary Stuart purely at Fotheringhay 1587 without tracing 1569–86 Ridolfi/Throckmorton/Babington escalation.",
-            "correction": "Remember Q3 chronological lists cap at Level 2 (max 4/8)—link why each plot hardened Protestant fears."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -14305,7 +13533,7 @@ export default {
             "step": 1,
             "date": "1568",
             "heading": "1568 Arrival & Royal Dilemma",
-            "img": "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
+            "img": "/images/aqa_elizabethan_england/ki_mary_queen_of_scots.jpg",
             "mode": "contain",
             "stat": "16 May 1568 • 19 Years Captive",
             "html": "Mary’s dramatic <strong>background</strong> and strong <strong>dynastic</strong> blood claim in 1568 forced <strong>Elizabeth and Parliament</strong> into a tense deadlock.",
@@ -14322,7 +13550,7 @@ export default {
             "step": 2,
             "date": "1571",
             "heading": "1571 Ridolfi Plot & Norfolk",
-            "img": "/images/eee/kt1/carlisle_castle_1814_engraving.jpg",
+            "img": "/images/aqa_elizabethan_england/l11_duke_of_norfolk.jpg",
             "mode": "contain",
             "stat": "1571 Ridolfi Plot • Norfolk Executed",
             "html": "The 1571 <strong>Ridolfi Plot</strong> aimed to invade with Spanish troops and wed <strong>Mary, Queen of Scots</strong> to the <strong>Duke of Norfolk</strong>, forcing Norfolk’s execution.",
@@ -14339,7 +13567,7 @@ export default {
             "step": 3,
             "date": "1583–1585",
             "heading": "1583 Throckmorton & 1584 Bond",
-            "img": "/images/aqa_elizabethan_england/l12_el_escorial.jpg",
+            "img": "/images/aqa_elizabethan_england/l11_francis_throckmorton.jpg",
             "mode": "contain",
             "stat": "1583 Plot • 1584 Bond of Association",
             "html": "Exposing the 1583 <strong>Throckmorton Plot</strong> triggered England’s 1584 <strong>Bond of Association</strong>, closing the shield that had protected Mary Stuart from execution.",
@@ -14385,16 +13613,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "1568–1587",
-            "heading": "Big Judgement: 19-Year Dilemma",
-            "img": "/images/eee/kt2/fotheringhay_trial_diagram_1586.jpg",
+            "heading": "AQA Paper 2B Exam & Judgement",
+            "img": "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Plots Ended • Sparked 1588 War",
-            "html": "Executing <strong>Mary, Queen of Scots</strong> in 1587 removed the focus of domestic Catholic conspiracies, yet handed <strong>Philip II</strong> his final justification to launch the Armada.",
-            "spoken": "Executing Mary, Queen of Scots in 1587 removed the focus of domestic Catholic conspiracies, yet handed Philip II his final justification to launch the Armada.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about Mary, Queen of Scots’s execution in 1587 for Elizabeth I. [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -14449,8 +13677,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_11_visual_story.html",
-        "num": "11"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_11_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which factor mattered MOST in bringing about Mary, Queen of Scots’s 1587 execution?",
@@ -14527,12 +13754,12 @@ export default {
           "heading": "1587–July 1588: Philip II’s Invasion Plan & Drake’s Cadiz Raid (1587)",
           "date": "1587–July 1588",
           "title": "Philip II’s Invasion Plan & Drake’s Cadiz Raid (1587)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship <strong>Spanish Armada</strong> up the Channel to embark Parma’s seventeen thousand invasion troops marshalled at Dunkirk and Nieuwpoort for Kent. Yet in April 1587 Francis <strong>Drake’s raids</strong> struck <strong>Cadiz</strong> harbour. Burning thirty warships \"singed the King of Spain’s beard\" and delayed invasion for a full year.</p>\n<p><span class=\"para-ref\">[2.2]</span> Worse still, Drake destroyed heaps of seasoned oak barrel timber ashore, leaving 1588 Spanish water casks green and rotten. Seasick aristocrat <strong>Medina Sidonia</strong> inherited shaky naval <strong>leadership</strong> when Spain’s top admiral died. His tall boarding Spanish galleons now faced nimble <strong>English race-built galleons</strong> built by Matthew Baker for fast <strong>naval warfare</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship <strong>Spanish Armada</strong> up the Channel to embark Parma’s twenty-seven thousand Antwerp soldiers for Kent. Yet in April 1587 Francis <strong>Drake’s raids</strong> struck <strong>Cadiz</strong> harbour. Burning thirty warships \"singed the King of Spain’s beard\" and delayed invasion for a full year.</p>\n<p><span class=\"para-ref\">[2.2]</span> Worse still, Drake destroyed heaps of seasoned oak barrel timber ashore, leaving 1588 Spanish water casks green and rotten. Seasick aristocrat <strong>Medina Sidonia</strong> inherited shaky naval <strong>leadership</strong> when Spain’s top admiral died. His tall boarding Spanish galleons now faced nimble <strong>English race-built galleons</strong> built by Matthew Baker for fast <strong>naval warfare</strong>.</p>",
           "prose_hash": "40a5f1121220",
           "image": "/images/aqa_elizabethan_england/l12_drake_cadiz_1587.jpg",
           "image_alt": "Historical painting depicting English warships firing broadsides inside Spanish Cadiz harbour during Francis Drake’s 1587 surprise attack",
           "caption": "Francis Drake’s daring April 1587 strike on Cadiz harbour (\"singeing the King of Spain’s beard\"), destroying ships and vital timber for water casks (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship <strong>Spanish Armada</strong> up the Channel to embark Parma’s seventeen thousand invasion troops marshalled at Dunkirk and Nieuwpoort for Kent. Yet in April 1587 Francis <strong>Drake’s raids</strong> struck <strong>Cadiz</strong> harbour. Burning thirty warships \"singed the King of Spain’s beard\" and delayed invasion for a full year.</p>\n<p><span class=\"para-ref\">[2.2]</span> Worse still, Drake destroyed heaps of seasoned oak barrel timber ashore, leaving 1588 Spanish water casks green and rotten. Seasick aristocrat <strong>Medina Sidonia</strong> inherited shaky naval <strong>leadership</strong> when Spain’s top admiral died. His tall boarding Spanish galleons now faced nimble <strong>English race-built galleons</strong> built by Matthew Baker for fast <strong>naval warfare</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship <strong>Spanish Armada</strong> up the Channel to embark Parma’s twenty-seven thousand Antwerp soldiers for Kent. Yet in April 1587 Francis <strong>Drake’s raids</strong> struck <strong>Cadiz</strong> harbour. Burning thirty warships \"singed the King of Spain’s beard\" and delayed invasion for a full year.</p>\n<p><span class=\"para-ref\">[2.2]</span> Worse still, Drake destroyed heaps of seasoned oak barrel timber ashore, leaving 1588 Spanish water casks green and rotten. Seasick aristocrat <strong>Medina Sidonia</strong> inherited shaky naval <strong>leadership</strong> when Spain’s top admiral died. His tall boarding Spanish galleons now faced nimble <strong>English race-built galleons</strong> built by Matthew Baker for fast <strong>naval warfare</strong>.</p>"
         },
         {
           "id": "aqa_elizabethan_england_l12_b3",
@@ -14651,7 +13878,7 @@ export default {
           "level_4": "Drake’s 1587 raid on Cadiz destroyed 30 ships and seasoned barrel staves, delaying the Armada by a year and causing food to rot—leaving seasick Medina Sidonia’s heavy Spanish galleons facing sleek English race-built warships.",
           "spec_focus": "Cadiz 1587 • Singeing the King’s Beard • Medina Sidonia • race-built galleons",
           "heading": "How did Drake’s 1587 Cadiz raid and ship design aid England?",
-          "prose_hash": "3bbdb021cc"
+          "prose_hash": "732c4e73da"
         },
         {
           "step": 3,
@@ -14736,7 +13963,7 @@ export default {
             "summary": "Drake’s 1587 raid on Cadiz destroyed 30 ships and seasoned barrel staves, delaying the Armada by a year and causing food to rot—leaving seasick Medina Sidonia’s heavy Spanish galleons facing sleek English race-built warships.",
             "connective": "Sabotaged Spain’s food barrels and forced cautious, seasick Medina Sidonia into flawed Channel command.",
             "paraRef": "[2.1]–[2.2]",
-            "prose_hash": "3bbdb021cc"
+            "prose_hash": "732c4e73da"
           },
           {
             "step": 3,
@@ -14792,9 +14019,7 @@ export default {
           "question": "How does Source A reveal a major weakness inside Spain’s 1588 Armada plan?",
           "model_answer": "Source A proves Medina Sidonia was strictly forbidden to capture an English Channel port like Plymouth first and tied rigidly to meeting Parma’s blockaded Dunkirk army, leaving Spain nowhere safe to shelter once scattered.",
           "context": "Medina Sidonia warned Philip honestly beforehand that his ships lacked deep-water rendezvous harbours and good provisions.",
-          "discussion_prompt": "Why do historians blame Philip II’s micro-management from El Escorial more than Admiral Medina Sidonia himself?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_12_sA.mp3",
-          "studio_voice_label": "King Philip II’s Secret Instruct…"
+          "discussion_prompt": "Why do historians blame Philip II’s micro-management from El Escorial more than Admiral Medina Sidonia himself?"
         },
         {
           "id": "aqa_elizabethan_england_l12_src_b",
@@ -14824,9 +14049,7 @@ export default {
           "question": "How does Source C help historians weigh the different causes of Spain’s defeat?",
           "model_answer": "Source C weaves together Cadiz-damaged rotting supplies, faster English broadside reloading at Gravelines, and brutal northern Atlantic storms—confirming English skill and weather worked together to destroy the Armada.",
           "context": "Shipwrecked Captain Francisco de Cuéllar survived seven months hiding across western Ireland before reaching Spain via Scotland.",
-          "discussion_prompt": "Why is a survivor’s view from the losing Spanish side essential when testing proud English victory legends?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_12_sC.mp3",
-          "studio_voice_label": "Eyewitness Account from the Span…"
+          "discussion_prompt": "Why is a survivor’s view from the losing Spanish side essential when testing proud English victory legends?"
         },
         {
           "id": "aqa_elizabethan_england_l12_src_d",
@@ -14856,9 +14079,7 @@ export default {
           "question": "What surprising English weakness is revealed in Source E despite national celebrations afterwards?",
           "model_answer": "Source E exposes how dangerously close England’s fleet came to running out of gunpowder and cannonballs before Calais—forcing Howard and Drake into their risky midnight fireship gamble out of desperation as much as brilliance.",
           "context": "Many hungry English sailors actually died of typhus and food poisoning aboard port ships weeks after the victory parades.",
-          "discussion_prompt": "How do frontline dispatches like Source E overturn simple textbook claims that Elizabeth’s victory was inevitable?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_12_sE.mp3",
-          "studio_voice_label": "Lord Admiral Charles Howard Writ…"
+          "discussion_prompt": "How do frontline dispatches like Source E overturn simple textbook claims that Elizabeth’s victory was inevitable?"
         }
       ],
       "vocab": [
@@ -14994,9 +14215,9 @@ export default {
           "question": "Which August 1585 English treaty led King Philip II to regard England as openly at war with Spain?",
           "options": [
             "Treaty of Nonsuch (backing Dutch Protestant rebels with troops)",
-            "Act of Uniformity (enforcing the English Prayer Book in 1559)",
-            "Bond of Association (protecting Elizabeth after William’s murder)",
-            "Book of Advertisements (enforcing white surplices upon clergy)"
+            "Act of Uniformity",
+            "Bond of Association",
+            "1601 Poor Law"
           ],
           "a": "Treaty of Nonsuch (backing Dutch Protestant rebels with troops)",
           "answer": "Treaty of Nonsuch (backing Dutch Protestant rebels with troops)",
@@ -15024,9 +14245,9 @@ export default {
           "question": "Which long-running maritime actions angered King Philip II before 1585?",
           "options": [
             "English mariners shattered Spain’s monopoly and raided silver fleets",
-            "English merchants stopped exporting woollen cloth through Antwerp ports",
-            "Parliament voted in 1566 to end all trade links with Protestant Holland",
-            "Queen Elizabeth bought Portuguese spice fleets using German silver loans"
+            "Building Hardwick Hall",
+            "The 1566 Vestments Controversy",
+            "Founding Oxford colleges"
           ],
           "a": "English mariners shattered Spain’s monopoly and raided silver fleets",
           "answer": "English mariners shattered Spain’s monopoly and raided silver fleets",
@@ -15039,9 +14260,9 @@ export default {
           "question": "Why did King Philip II resent Elizabeth’s religious policies inside England?",
           "options": [
             "England persecuted priests while backing Dutch rebels",
-            "Elizabeth forced Spanish sailors to attend English services",
-            "Elizabeth imprisoned Puritan leaders inside Whitehall",
-            "Parliament outlawed Spanish worship inside London embassies"
+            "Suspension of Archbishop Grindal",
+            "Opening of the Globe Theatre",
+            "Norwich Census of the Poor"
           ],
           "a": "England persecuted priests while backing Dutch rebels",
           "answer": "England persecuted priests while backing Dutch rebels",
@@ -15054,9 +14275,9 @@ export default {
           "question": "What did Francis Drake destroy during his April 1587 raid on Cadiz (\"singeing the King’s beard\")?",
           "options": [
             "Thirty Spanish ships and heaps of seasoned barrel timber",
-            "Twenty-seven thousand Spanish troops stationed in Antwerp",
-            "Medina Sidonia’s winter headquarters outside Madrid",
-            "Twelve French warships anchored near Calais harbour"
+            "Parma’s army inside Antwerp",
+            "Medina Sidonia’s Palace in Madrid",
+            "Twenty English galleons"
           ],
           "a": "Thirty Spanish ships and heaps of seasoned barrel timber",
           "answer": "Thirty Spanish ships and heaps of seasoned barrel timber",
@@ -15069,9 +14290,9 @@ export default {
           "question": "Why did Spanish food and drinking water go rotten so rapidly aboard the 1588 Armada?",
           "options": [
             "Destroyed seasoned barrel timber left water casks green and rotten",
-            "English privateers poisoned freshwater wells around Lisbon before sailing",
-            "Medina Sidonia ordered crews to dump food supplies to lighten tall ships",
-            "Sudden Biscay gales cracked wooden cask hoops inside Corunna harbour"
+            "Drake poisoned Calais harbour",
+            "Spanish sailors threw wine overboard",
+            "Atlantic ice froze every cask"
           ],
           "a": "Destroyed seasoned barrel timber left water casks green and rotten",
           "answer": "Destroyed seasoned barrel timber left water casks green and rotten",
@@ -15084,9 +14305,9 @@ export default {
           "question": "How did Spanish warship tactics differ sharply from English tactics in 1588?",
           "options": [
             "Tall boarding Spanish galleons faced nimble English race-built galleons",
-            "Spanish crews relied on fast four-wheeled guns while English ships boarded",
-            "England tried ramming tall Spanish decks with wooden oared troop barges",
-            "Both fleets anchored outside Plymouth to settle battles with infantry"
+            "Spain used submarines",
+            "England tried boarding tall Spanish decks with pikes",
+            "Neither fleet carried artillery"
           ],
           "a": "Tall boarding Spanish galleons faced nimble English race-built galleons",
           "answer": "Tall boarding Spanish galleons faced nimble English race-built galleons",
@@ -15099,9 +14320,9 @@ export default {
           "question": "Why did Matthew Baker design low, swift English race-built galleons?",
           "options": [
             "For fast naval warfare against tall boarding galleons",
-            "To carry Parma’s heavy cavalry across to Dover beach",
-            "To outrun Ottoman galleys inside the Red Sea routes",
-            "To serve as giant slow floating castles for grappling"
+            "They fired steam shells",
+            "Spanish cannons used wooden balls",
+            "English crews had ten times more sailors"
           ],
           "a": "For fast naval warfare against tall boarding galleons",
           "answer": "For fast naval warfare against tall boarding galleons",
@@ -15114,9 +14335,9 @@ export default {
           "question": "Why did the Spanish Channel crescent prove tough to break between Plymouth and Portland?",
           "options": [
             "Heavy front-line ships shielded transports along the course",
-            "Warning beacons along Cornwall failed to alert Plymouth",
-            "Queen Elizabeth forbade Howard to fire until Dover Strait",
-            "Thick July fog hid all one hundred Spanish warships"
+            "English beacons failed to warn Plymouth",
+            "Queen Elizabeth forbade Howard to fire guns",
+            "Only ten English ships existed"
           ],
           "a": "Heavy front-line ships shielded transports along the course",
           "answer": "Heavy front-line ships shielded transports along the course",
@@ -15144,9 +14365,9 @@ export default {
           "question": "What prevented Parma’s soldiers from boarding the Armada off Calais on 6 August?",
           "options": [
             "Flat barges lay trapped behind Dutch gunboats without a deep port",
-            "Parma marched his army south towards Paris to assist the Duke of Guise",
-            "English cavalry landed in Flanders and destroyed Antwerp’s wooden docks",
-            "All twenty-seven thousand Spanish troops sailed home to Cadiz in July"
+            "Parma marched south to Paris instead",
+            "Elizabeth arrested Parma in Kent",
+            "The barges caught fire at Lisbon"
           ],
           "a": "Flat barges lay trapped behind Dutch gunboats without a deep port",
           "answer": "Flat barges lay trapped behind Dutch gunboats without a deep port",
@@ -15159,9 +14380,9 @@ export default {
           "question": "What decisive stroke broke the Spanish crescent at midnight on 7 August 1588?",
           "options": [
             "Eight blazing English fireships floated downwind into crowded Calais anchorage",
-            "Dutch gunboats stormed Calais harbour at dawn and captured Medina Sidonia’s flagship",
-            "Lord Howard boarded Spain’s largest galleon and forced twenty captains to surrender",
-            "Queen Elizabeth personally sailed across the Channel to negotiate peace off Dunkirk"
+            "A secret Dutch spy cut every Spanish sail",
+            "Queen Elizabeth led cavalry onto Dover beach",
+            "A volcano erupted near Dunkirk"
           ],
           "a": "Eight blazing English fireships floated downwind into crowded Calais anchorage",
           "answer": "Eight blazing English fireships floated downwind into crowded Calais anchorage",
@@ -15204,9 +14425,9 @@ export default {
           "question": "Why could the beaten Armada not turn south back down the Channel after Gravelines?",
           "options": [
             "Blocking gales forced crews northward round Scotland and Ireland",
-            "Medina Sidonia deliberately sailed north hoping to conquer Norway",
-            "Dutch warships formed an unbroken iron chain across Dover Strait",
-            "Scottish Catholic nobles invited the entire Armada into Edinburgh"
+            "London Bridge barred the sea",
+            "Medina Sidonia planned to conquer Norway",
+            "Scottish rebels invited them to Edinburgh"
           ],
           "a": "Blocking gales forced crews northward round Scotland and Ireland",
           "answer": "Blocking gales forced crews northward round Scotland and Ireland",
@@ -15219,9 +14440,9 @@ export default {
           "question": "Why did so many surviving Spanish ships smash onto Irish rocks during retreat?",
           "options": [
             "Anchors cut at Calais and inaccurate charts left hulls battering storms",
-            "English coastal artillery battered every fleeing ship from Donegal cliffs",
-            "Spanish sailors mutinied near Cork and grounded their ships deliberately",
-            "Medina Sidonia tried to land Parma’s missing barges on Galway’s beaches"
+            "English cannons fired from Donegal hills",
+            "Spanish sailors mutinied in Cork",
+            "Icebergs filled the North Sea"
           ],
           "a": "Anchors cut at Calais and inaccurate charts left hulls battering storms",
           "answer": "Anchors cut at Calais and inaccurate charts left hulls battering storms",
@@ -15234,9 +14455,9 @@ export default {
           "question": "Roughly how many of Spain’s 130 Armada vessels failed to make it home safely?",
           "options": [
             "Around half (roughly 60–65 ships lost)",
-            "Almost all (128 sank off Plymouth)",
-            "Very few (only 2 sank in sea fog)",
-            "One-tenth (about 12 lost at sea)"
+            "All 130 sank at Plymouth",
+            "Only 2 ships sank",
+            "Zero ships were lost"
           ],
           "a": "Around half (roughly 60–65 ships lost)",
           "answer": "Around half (roughly 60–65 ships lost)",
@@ -15279,9 +14500,9 @@ export default {
           "question": "Which balanced verdict best explains England’s 1588 victory?",
           "options": [
             "Superior tactics, fast warships, Calais fireships, Spanish errors, and storms combined",
-            "Northern Atlantic storms alone sank every Spanish ship before English captains left Plymouth",
-            "Spanish galleons carried zero gunpowder and surrendered peacefully off Cornwall on Day One",
-            "English land militia led by Robert Dudley defeated Parma’s troops in a pitched battle in Kent"
+            "Storms alone sank every ship before Howard sailed",
+            "Spain ran out of bullets on Day 1 at Lisbon",
+            "Land militia won a pitched battle at Kent"
           ],
           "a": "Superior tactics, fast warships, Calais fireships, Spanish errors, and storms combined",
           "answer": "Superior tactics, fast warships, Calais fireships, Spanish errors, and storms combined",
@@ -15312,33 +14533,12 @@ export default {
             }
           ],
           "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "AQA Paper 2B Q1 (8m • 10 mins): Never just quote/paraphrase Interpretation A or discuss author provenance (0 marks)! Test specific claims directly against own knowledge—one-sided or assertion-only answers cap at Level 2 (max 4/8).",
-          "model": "<p>Interpretation A is convincing regarding early English ammunition limits and the sheer destructive power of North Atlantic weather. Medina Sidonia’s tight Channel crescent lost only two stragglers while Howard and Drake ran short of gunpowder by 7 August, and violent gales round Scotland and western Ireland ultimately wrecked roughly half Spain’s 130 ships.</p><p>However, claiming England’s navy had \"very little to do\" with defeat is deeply unconvincing. First, Francis Drake’s April 1587 Cadiz raid destroyed thirty ships and seasoned barrel wood, leaving Spanish water and biscuit foul in 1588. Second, Howard and Drake’s midnight 7 August Calais fireships panicked captains into cutting anchors before Parma’s blockaded barges could sail. Third, fast race-built galleons with four-wheeled cannon carriages hammered damaged hulls at the 8 August Battle of Gravelines directly into fatal storms.</p>",
+          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+          "model": "<p>Interpretation A is convincing in pointing out genuine limits to English gunfire in the Channel and the devastating toll exacted by North Sea weather. Because Spanish captains maintained an unbroken seven-mile Channel crescent for a whole week—losing just two stragglers while Howard and Drake ran desperately short of gunpowder—storms round Scotland and Ireland undeniably sank far more Spanish ships than English artillery alone.</p><p>However, Interpretation A goes completely too far in claiming the English navy had \"very little to do\" with victory. First, Francis Drake’s April 1587 raid on Cadiz burned thirty vessels and seasoned barrel timber, forcing Spain to sail with green leaky casks and rotted rations. Second, it was Howard and Drake’s midnight 7 August Calais fireship attack that panicked captains into chopping priceless anchors, scattering the crescent before Parma’s blockaded Dunkirk barges could embark. Third, at the 8 August Battle of Gravelines, fast Matthew Baker race-built galleons using rapid four-wheeled cannon carriages hammered damaged Spanish hulls northward into lethal autumn storms with no anchors left to survive.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A is convincing because Spanish ships stayed in a tight crescent for a week while English gunpowder ran short, and violent Atlantic storms wrecked many ships round Scotland and Ireland. However, saying the navy did little is wrong because Drake raided Cadiz in 1587 and English fireships and Gravelines cannons scattered Spain.</p>",
-              "verdict": "Level 1 gives a brief assertion with limited contextual testing of Interpretation A."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing in noting that English gunfire initially struggled against Medina Sidonia’s tight Channel crescent and that northern gales destroyed dozens of Spanish ships. During a week of pursuit past Plymouth, England lost gunpowder while sinking just two stragglers before Scottish and Irish rocks sank half the fleet.</p><p>However, claiming the English navy did \"very little\" is unconvincing. Drake’s 1587 Cadiz raid burned thirty warships and barrel timber, while Howard and Drake’s 7 August Calais fireships broke the crescent before rapid four-wheeled English guns battered anchorless Spanish hulls at Gravelines.</p>",
-              "verdict": "Level 3 tests convincing and unconvincing claims with solid Elizabethan detail, needing sharper overall balance for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing regarding early English ammunition limits and the sheer destructive power of North Atlantic weather. Medina Sidonia’s tight Channel crescent lost only two stragglers while Howard and Drake ran short of gunpowder by 7 August, and violent gales round Scotland and western Ireland ultimately wrecked roughly half Spain’s 130 ships.</p><p>However, claiming England’s navy had \"very little to do\" with defeat is deeply unconvincing. First, Francis Drake’s April 1587 Cadiz raid destroyed thirty ships and seasoned barrel wood, leaving Spanish water and biscuit foul in 1588. Second, Howard and Drake’s midnight 7 August Calais fireships panicked captains into cutting anchors before Parma’s blockaded barges could sail. Third, fast race-built galleons with four-wheeled cannon carriages hammered damaged hulls at the 8 August Battle of Gravelines directly into fatal storms.</p>",
-              "verdict": "Level 4 sustained evaluation testing Interpretation A against precise 1558–1603 contextual knowledge with zero provenance."
-            }
+            "tier_2m": "Interpretation A says English ships did nothing and storms beat the Armada. That is wrong because Drake raided Cadiz in 1587, English fireships scattered Spain at Calais, and English cannons battered them at Gravelines.",
+            "tier_5m": "Interpretation A is partly convincing about Atlantic storms destroying dozens of ships round Scotland and Ireland, and English shortages of gunpowder off Calais. However, it seriously understates English naval brilliance: Drake’s 1587 Cadiz raid ruined Spanish water barrels, nimble race-built galleons and Calais fireships broke the crescent before rapid four-wheeled English guns crippled Spanish hulls at Gravelines.",
+            "tier_8m": "<p>Interpretation A is convincing in pointing out genuine limits to English gunfire in the Channel and the devastating toll exacted by North Sea weather. Because Spanish captains maintained an unbroken seven-mile Channel crescent for a whole week—losing just two stragglers while Howard and Drake ran desperately short of gunpowder—storms round Scotland and Ireland undeniably sank far more Spanish ships than English artillery alone.</p><p>However, Interpretation A goes completely too far in claiming the English navy had \"very little to do\" with victory. First, Francis Drake’s April 1587 raid on Cadiz burned thirty vessels and seasoned barrel timber, forcing Spain to sail with green leaky casks and rotted rations. Second, it was Howard and Drake’s midnight 7 August Calais fireship attack that panicked captains into chopping priceless anchors, scattering the crescent before Parma’s blockaded Dunkirk barges could embark. Third, at the 8 August Battle of Gravelines, fast Matthew Baker race-built galleons using rapid four-wheeled cannon carriages hammered damaged Spanish hulls northward into lethal autumn storms with no anchors left to survive.</p>"
           },
           "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period."
         },
@@ -15357,34 +14557,13 @@ export default {
           "question": "Q2. Explain what was important about naval tactics and technology in the defeat of the Spanish Armada (1588). [8 marks]",
           "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
           "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Superior English naval technology was vital because it countered Spain’s towering troop carriers cleanly. Designed by royal shipwright Matthew Baker, sleek race-built galleons carried longer keels and lower castles, giving Lord Admiral Howard and Francis Drake superior speed to stay upwind outside Spanish boarding range along the Channel. Inside gun decks, compact four-wheeled naval carriages reloaded three times faster than clumsy Spanish two-wheeled field carts, allowing English crews at Gravelines to hammer hulls mercilessly without risking hand-to-hand fighting.</p><p>Equally decisive were English tactics turning a week-long Channel stalemate into collapse. Seeing cannon fire fail to break Medina Sidonia’s crescent, Howard and Drake launched eight blazing Calais fireships on 7 August. Panicked captains cut vital anchors, scattering formations into 8 August Gravelines broadsides and driving crippled, anchorless ships north toward deadly Scottish and Irish storms.</p>",
+          "model": "<p>English naval technology proved decisive because it matched England’s defensive strategy while neutering Spain’s strengths. Redesigned by master shipwright Matthew Baker, sleek race-built galleons rode lower in the water with longer keels than Spain’s towering Mediterranean troop carriers. That agility let Lord Admiral Howard and Francis Drake stay comfortably upwind outside Spanish grappling reach throughout the Channel pursuit. Inside gun decks, compact four-wheeled naval carriages recoiled cleanly for fast reloading—allowing English crews at the 8 August Battle of Gravelines to shatter Spanish steering and hulls with vastly higher broadside fire rates.</p><p>Equally important were daring tactical decisions turning stalemate into collapse. Seeing Channel gunfire fail to crack Spain’s tight seven-mile crescent, Howard and Drake launched eight tar-packed fireships into crowded Calais anchorage on 7 August. Rather than risking explosions, Spanish captains chopped their vital anchors—delivering bruised, anchorless hulls into Gravelines’ broadsides and fatal Scottish storms.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Naval tactics and technology were important because Matthew Baker built fast race-built galleons with lower castles that outran tall Spanish ships. Also, four-wheeled cannon carriages reloaded much faster at the Battle of Gravelines, and sending eight blazing fireships at Calais forced Spanish captains to cut their anchors and scatter north.</p>",
-              "verdict": "Level 1 identifies simple consequences with little developed Elizabethan historical knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>English ship technology was vital because it negated Spain’s close-boarding advantage. Master shipwright Matthew Baker’s sleek race-built galleons had longer keels and lower castles, letting Howard and Drake stay safely upwind outside Spanish grappling reach. Meanwhile, compact four-wheeled cannon carriages recoiled for loading three times faster than Spain’s two-wheeled carts.</p><p>Tactically, daring decisions broke Spain’s unbroken Channel crescent. Seeing long-range gunfire fail off Plymouth and Portland, English commanders floated eight tar-filled fireships into Calais anchorage on 7 August—forcing anchorless Spanish ships into devastating Gravelines broadsides and fatal Scottish storms.</p>",
-              "verdict": "Level 3 explains two relevant consequences clearly, needing deeper linkage to the wider reign for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Sustained Consequence Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Superior English naval technology was vital because it countered Spain’s towering troop carriers cleanly. Designed by royal shipwright Matthew Baker, sleek race-built galleons carried longer keels and lower castles, giving Lord Admiral Howard and Francis Drake superior speed to stay upwind outside Spanish boarding range along the Channel. Inside gun decks, compact four-wheeled naval carriages reloaded three times faster than clumsy Spanish two-wheeled field carts, allowing English crews at Gravelines to hammer hulls mercilessly without risking hand-to-hand fighting.</p><p>Equally decisive were English tactics turning a week-long Channel stalemate into collapse. Seeing cannon fire fail to break Medina Sidonia’s crescent, Howard and Drake launched eight blazing Calais fireships on 7 August. Panicked captains cut vital anchors, scattering formations into 8 August Gravelines broadsides and driving crippled, anchorless ships north toward deadly Scottish and Irish storms.</p>",
-              "verdict": "Level 4 sustained analytical response explaining concrete consequences tied directly to wider Elizabethan England."
-            }
+            "tier_2m": "English tactics and technology were important because race-built galleons were faster than Spanish ships, their four-wheeled guns reloaded quicker at Gravelines, and fireships scared Spain out of Calais.",
+            "tier_5m": "Superior English technology—Matthew Baker’s swift race-built galleons and compact four-wheeled gun carriages—let Howard and Drake dodge Spanish boarding while firing rapid broadsides at Gravelines. Tactically, sending eight blazing fireships at Calais broke Spain’s tight Channel crescent and forced captains to cut anchors before storm retreat.",
+            "tier_8m": "<p>English naval technology proved decisive because it matched England’s defensive strategy while neutering Spain’s strengths. Redesigned by master shipwright Matthew Baker, sleek race-built galleons rode lower in the water with longer keels than Spain’s towering Mediterranean troop carriers. That agility let Lord Admiral Howard and Francis Drake stay comfortably upwind outside Spanish grappling reach throughout the Channel pursuit. Inside gun decks, compact four-wheeled naval carriages recoiled cleanly for fast reloading—allowing English crews at the 8 August Battle of Gravelines to shatter Spanish steering and hulls with vastly higher broadside fire rates.</p><p>Equally important were daring tactical decisions turning stalemate into collapse. Seeing Channel gunfire fail to crack Spain’s tight seven-mile crescent, Howard and Drake launched eight tar-packed fireships into crowded Calais anchorage on 7 August. Rather than risking explosions, Spanish captains chopped their vital anchors—delivering bruised, anchorless hulls into Gravelines’ broadsides and fatal Scottish storms.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m):Analyses immediate and broader political/social significance clearly."
+          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly."
         },
         {
           "id": "aqa_elizabethan_england_l12_q3",
@@ -15400,35 +14579,14 @@ export default {
           "provenance_pill": "Cause → Turning Point → Consequence",
           "question": "Q3. Write an account of the causes and events of the Spanish Armada campaign (1585–1588). [8 marks]",
           "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "AQA Paper 2B Q3 (8m • 10 mins): Bare chronological storytelling is capped at Level 2 (max 4/8)! Link cause, turning point, and outcome across each stage using exact terminology.",
-          "model": "<p>Interlocking rivalries over religion, Pacific privateering, and the Netherlands triggered open conflict when Spanish commander Parma captured Antwerp and Elizabeth signed the August 1585 Treaty of Nonsuch sending Leicester’s army to aid Dutch rebels. Enraged by Mary, Queen of Scots’s 1587 execution, Philip II ordered 130 vessels under Medina Sidonia to embark Parma’s seventeen thousand troops off Dunkirk—though Francis Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel wood, delaying invasion a year.</p><p>Entering the Channel on 29 July 1588, Spain’s tight crescent withstood a week of pursuit until anchoring off Calais on 6 August, where Dutch gunboats trapped Parma’s barges. Midnight Calais fireships on 7 August forced captains to cut anchors, letting fast English race-built galleons shatter hulls at Gravelines (8 August) while Elizabeth rallied Tilbury—before Atlantic storms wrecked half the fleeing fleet.</p>",
+          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+          "model": "<p>Long-building rivalry over Drake’s piracy, Catholic plotting, and Protestant survival erupted into open war when Elizabeth signed the August 1585 Treaty of Nonsuch sending Leicester’s soldiers to defend Dutch rebels against Philip II. Enraged further by Mary, Queen of Scots’s 1587 execution, Philip assembled 130 warships to ferry Parma’s Antwerp army across from Flanders—despite Francis Drake disrupting barrel supplies at Cadiz in April 1587.</p><p>Entering the Channel in late July 1588, Medina Sidonia’s tight seven-mile crescent withstood a week of Plymouth running gunfire until anchoring off Calais on 6 August, where Dutch blockades stranded Parma’s barges. At midnight on 7 August, Howard and Drake floated eight blazing fireships into Spain’s anchorage, forcing terrified captains to slash anchor cables. Next morning’s rapid English broadsides at Gravelines crippled fleeing vessels northward into fierce Scottish and Irish gales, destroying roughly half the Armada while sealing Elizabeth’s Protestant prestige.</p>",
           "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Open war started when Elizabeth signed the 1585 Treaty of Nonsuch to help Dutch Protestants, and Philip II launched a 130-ship Armada after Mary’s 1587 execution. After Drake raided Cadiz in 1587, the Armada sailed in July 1588 until Calais fireships, Gravelines battles, and northern storms destroyed half Spain’s fleet.</p>",
-              "verdict": "Level 1 outlines basic events with limited causal explanation across the sequence."
-            },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Long-running disputes over Drake’s piracy and religion erupted into open war in August 1585 when Elizabeth signed the Treaty of Nonsuch sending Robert Dudley to defend Dutch rebels. Outraged further by Mary, Queen of Scots’s 1587 execution, Philip II ordered 130 warships to collect Parma’s army from Flanders—though Drake’s 1587 Cadiz raid burned thirty ships and ruined barrel timber.</p><p>Sighted off Cornwall on 29 July 1588, Medina Sidonia’s tight crescent reached Calais on 6 August without meeting Parma’s blockaded barges. Midnight fireships on 7 August, rapid broadsides at Gravelines, and northern storms destroyed roughly half the fleet.</p>",
-              "verdict": "Level 3 sequences key events accurately, needing tighter causal escalation across stages for Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Complex Causal Sequence)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interlocking rivalries over religion, Pacific privateering, and the Netherlands triggered open conflict when Spanish commander Parma captured Antwerp and Elizabeth signed the August 1585 Treaty of Nonsuch sending Leicester’s army to aid Dutch rebels. Enraged by Mary, Queen of Scots’s 1587 execution, Philip II ordered 130 vessels under Medina Sidonia to embark Parma’s seventeen thousand troops off Dunkirk—though Francis Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel wood, delaying invasion a year.</p><p>Entering the Channel on 29 July 1588, Spain’s tight crescent withstood a week of pursuit until anchoring off Calais on 6 August, where Dutch gunboats trapped Parma’s barges. Midnight Calais fireships on 7 August forced captains to cut anchors, letting fast English race-built galleons shatter hulls at Gravelines (8 August) while Elizabeth rallied Tilbury—before Atlantic storms wrecked half the fleeing fleet.</p>",
-              "verdict": "Level 4 coherent causal narrative tracking how earlier stages triggered wider change or crisis."
-            }
+            "tier_2m": "War broke out after the 1585 Treaty of Nonsuch. Drake raided Cadiz in 1587, then in 1588 Spain sailed up the Channel in a crescent until Calais fireships, the Battle of Gravelines, and storms destroyed half the fleet.",
+            "tier_5m": "Anglo-Spanish tension over privateering, religion, and the 1585 Treaty of Nonsuch backing Dutch rebels escalated after Mary Stuart’s 1587 execution and Drake’s 1587 Cadiz raid. In July–August 1588, Medina Sidonia’s Channel crescent reached Calais before eight English fireships, Gravelines broadsides, and Atlantic storms wrecked roughly sixty ships.",
+            "tier_8m": "<p>Long-building rivalry over Drake’s piracy, Catholic plotting, and Protestant survival erupted into open war when Elizabeth signed the August 1585 Treaty of Nonsuch sending Leicester’s soldiers to defend Dutch rebels against Philip II. Enraged further by Mary, Queen of Scots’s 1587 execution, Philip assembled 130 warships to ferry Parma’s Antwerp army across from Flanders—despite Francis Drake disrupting barrel supplies at Cadiz in April 1587.</p><p>Entering the Channel in late July 1588, Medina Sidonia’s tight seven-mile crescent withstood a week of Plymouth running gunfire until anchoring off Calais on 6 August, where Dutch blockades stranded Parma’s barges. At midnight on 7 August, Howard and Drake floated eight blazing fireships into Spain’s anchorage, forcing terrified captains to slash anchor cables. Next morning’s rapid English broadsides at Gravelines crippled fleeing vessels northward into fierce Scottish and Irish gales, destroying roughly half the Armada while sealing Elizabeth’s Protestant prestige.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Sequence of accurate facts with simple links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
+          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change."
         }
       ],
       "teacher_notes": {
@@ -15539,10 +14697,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Mixing up Medina Sidonia’s Cadiz losses with Dunkirk/Nieuwpoort harbour problems or citing wrong Parma army size.",
-            "correction": "Anchor strictly to 17,000 Parma troops, shallow Dunkirk sandbanks, Calais fireships, and Gravelines."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -15615,7 +14769,7 @@ export default {
             "step": 3,
             "date": "July–7 Aug 1588",
             "heading": "Crescent & Calais Fireships",
-            "img": "/images/aqa_elizabethan_england/l12_pine_armada_crescent.jpg",
+            "img": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg",
             "mode": "contain",
             "stat": "29 July–7 Aug • 8 Fireships",
             "html": "Over the <strong>course</strong> of July–August, Spain’s <strong>Channel crescent</strong> held past Plymouth until eight midnight <strong>Calais fireships</strong> broke ranks.",
@@ -15649,7 +14803,7 @@ export default {
             "step": 5,
             "date": "1588–1604",
             "heading": "Why England Won 1588",
-            "img": "/images/aqa_elizabethan_england/cinema/c25_armada_medal_1588.jpg",
+            "img": "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
             "mode": "caviglioli_svg",
             "stat": "Tactics + Tech + Storms • 1588 Pride",
             "html": "Superior naval <strong>tactics and technology</strong>, Spanish errors, and gales won an <strong>English victory</strong> with lasting <strong>political</strong> and religious <strong>significance</strong>.",
@@ -15679,16 +14833,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
             "date": "1585–1588",
-            "heading": "Big Judgement: Armada Victory",
+            "heading": "AQA Paper 2B Exam & Judgement",
             "img": "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Tactics • Tech • Spanish Errors • Gales",
-            "html": "<strong>Cadiz</strong> sabotage, <strong>Calais fireships</strong>, rapid <strong>Gravelines</strong> broadsides, flawed Spanish coordination, and Atlantic storms saved Protestant England in 1588.",
-            "spoken": "Cadiz sabotage, Calais fireships, rapid Gravelines broadsides, flawed Spanish coordination, and Atlantic storms saved Protestant England in 1588.",
+            "stat": "8m Stems · Zero SPaG",
+            "html": "Apply Stages 1–5 evidence to <strong>Interpretation (Q1)</strong>, <strong>Importance (Q2)</strong>, and <strong>Narrative Account (Q3)</strong> answers.",
+            "spoken": "AQA Paper 2B Exam & Judgement. Apply Stages 1–5 evidence to Interpretation (Q1) , Importance (Q2) , and Narrative Account (Q3) answers.",
             "question": "Explain what was important about naval tactics and technology in the defeat of the Spanish Armada (1588). [8 marks]",
             "svgConfig": {
               "type": "flow",
@@ -15743,8 +14897,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_12_visual_story.html",
-        "num": "12"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_12_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which single cause explains MOST of England’s 1588 victory over the Spanish Armada?",
@@ -15766,35 +14919,7 @@ export default {
             "summary": "Atlantic gales smashed leaking anchorless galleons onto Scottish & Irish rocks."
           }
         ]
-      },
-      "extra_videos": [
-        {
-          "id": "hub_gallery_loutherbourg_gravelines_1588",
-          "type": "youtube",
-          "hub_original": true,
-          "url": "https://www.youtube.com/watch?v=ICcftICwHsk",
-          "title": "The Gallery: 1588 Sea Battle Painted in 1796?! — Defeat of the Spanish Armada",
-          "duration": "2:03",
-          "pathway": "Source Analysis",
-          "teacher_guidance": "Two-voice Hub Original tour of Philip James de Loutherbourg’s The Defeat of the Spanish Armada (1796), contrasting 1588 fireship and culverin tactics with the painting’s 1796 Georgian invasion-scare context.",
-          "viewing_task": "Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?",
-          "model_answer": "Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.",
-          "publish_at": "2027-02-28T18:00:00Z"
-        },
-        {
-          "id": "hub_gallery_armada_portrait",
-          "type": "youtube",
-          "hub_original": true,
-          "url": "https://www.youtube.com/watch?v=LzewxBAI4ek",
-          "title": "The Gallery: How Elizabeth I Turned a Storm Into Royal Propaganda — The Armada Portrait (1588)",
-          "duration": "1:52",
-          "pathway": "Source Analysis",
-          "teacher_guidance": "Two-voice Hub Original painting tour of the Armada Portrait (c. 1588), contrasting the twin background seascapes and Elizabeth’s hand resting over the Americas.",
-          "viewing_task": "Explain how the artist uses the two background windows and the globe to turn the defeat of the Spanish Armada into royal propaganda.",
-          "model_answer": "The sunlit left window shows calm English victory while the stormy right window shows Spanish ships wrecked by gales, portraying God’s favour as Elizabeth’s hand rests on the Americas to claim global imperial power.",
-          "publish_at": "2026-12-06T18:00:00Z"
-        }
-      ]
+      }
     },
     {
       "id": "lesson_13",
@@ -16114,9 +15239,7 @@ export default {
           "question": "How does Source A help explain the purpose of Robert Dudley’s changes at Kenilworth Castle?",
           "model_answer": "Source A demonstrates how Dudley combined huge luminous windows with dazzling water-lake pageants and generous hospitality to impress Elizabeth’s court, showcase Renaissance sophistication, and cement his prestige during the 1575 progress.",
           "context": "The nineteen-day stay reportedly cost Robert Dudley up to £1,000 a day—deeply straining his finances even as it thrilled Whitehall.",
-          "discussion_prompt": "Why did noblemen like Robert Dudley spend crippling fortunes building palaces like Leicester’s Building for a single royal visit?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_13_sA.mp3",
-          "studio_voice_label": "Robert Laneham’s Letter Describi…"
+          "discussion_prompt": "Why did noblemen like Robert Dudley spend crippling fortunes building palaces like Leicester’s Building for a single royal visit?"
         },
         {
           "id": "aqa_elizabethan_england_l13_src_b",
@@ -16162,9 +15285,7 @@ export default {
           "question": "What does Source D reveal about Elizabethan attitudes toward poverty at the 2029 Historic Environment site?",
           "model_answer": "Source D reveals the sharp Elizabethan line separating virtuous, settled elderly \"deserving poor\" deserving dignified shelter and weekly pay from wandering beggars barred completely from Cecil’s charity.",
           "context": "Just months later, Burghley’s Parliament incorporated this exact deserving-versus-idle principle into the national 1597–1601 Poor Law.",
-          "discussion_prompt": "Why did Lord Burghley insist every bedesman attend weekly Anglican parish prayers and wear blue Cecil livery coats?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_13_sD.mp3",
-          "studio_voice_label": "Lord Burghley’s 1597 Statutes fo…"
+          "discussion_prompt": "Why did Lord Burghley insist every bedesman attend weekly Anglican parish prayers and wear blue Cecil livery coats?"
         },
         {
           "id": "aqa_elizabethan_england_l13_src_e",
@@ -16178,9 +15299,7 @@ export default {
           "question": "How does Source E illustrate why private charities like Burghley’s Almshouses mattered so much in the 1590s?",
           "model_answer": "Source E shows that even hardworking lifelong craftsmen faced desperate cold and poverty once injury or old age struck during 1590s inflation, making secure almshouse shelter with guaranteed coins far superior to fragile begging.",
           "context": "Unlike cramped workhouses centuries later, Burghley’s Almshouses gave elderly residents private bedrooms, garden access, and community respect.",
-          "discussion_prompt": "How far could tiny twelve-man almshouses like Stamford’s solve national 1590s poverty without the 1601 Poor Law?",
-          "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_13_sE.mp3",
-          "studio_voice_label": "Anonymous Petition of a Stamford…"
+          "discussion_prompt": "How far could tiny twelve-man almshouses like Stamford’s solve national 1590s poverty without the 1601 Poor Law?"
         }
       ],
       "vocab": [
@@ -16316,9 +15435,9 @@ export default {
           "question": "How many marks is AQA Paper 2B Question 4 worth?",
           "options": [
             "Sixteen marks with zero extra SPaG marks",
-            "Twenty marks including four SPaG marks",
-            "Twelve marks across two short sources",
-            "Eight marks tested without any context"
+            "20 marks including 4 SPaG",
+            "8 marks only",
+            "40 marks"
           ],
           "a": "Sixteen marks with zero extra SPaG marks",
           "answer": "Sixteen marks with zero extra SPaG marks",
@@ -16331,9 +15450,9 @@ export default {
           "question": "Which core lenses must every strong Historic Environment essay examine?",
           "options": [
             "Location, function, layout, people connected with the site, and context",
-            "Memorised monarchs’ dates with zero mention of physical structure or layout",
-            "Modern visitor facilities, ticket prices, and local heritage restoration work",
-            "Source provenance, author bias, and comparisons with twentieth-century Europe"
+            "Memorised dates with zero mention of physical structure",
+            "Only modern tourist ticket prices",
+            "Other exam boards like Nazi Germany"
           ],
           "a": "Location, function, layout, people connected with the site, and context",
           "answer": "Location, function, layout, people connected with the site, and context",
@@ -16361,9 +15480,9 @@ export default {
           "question": "What social themes can architectural and terrain features reveal about Elizabethan England?",
           "options": [
             "Politics, wealth, religion, poverty, and warfare",
-            "Only one stated factor repeated three times",
-            "Medieval heraldry, Latin verse, and crowns",
-            "Modern heritage rules and museum ticket fees"
+            "Only one factor repeated three times",
+            "Ten unlinked sentences",
+            "Only weather alone"
           ],
           "a": "Politics, wealth, religion, poverty, and warfare",
           "answer": "Politics, wealth, religion, poverty, and warfare",
@@ -16391,9 +15510,9 @@ export default {
           "question": "How did Channel location and terrain favour England in 1588?",
           "options": [
             "English ports gave fast resupply while Parma sat trapped behind sandbanks",
-            "Steep Kent chalk cliffs concealed English warships from every Spanish lookout",
-            "Shallow Thames estuary bars blocked Spanish galleons from anchoring off Kent",
-            "England still controlled Calais harbour and refused Spanish ships fresh water"
+            "The Channel froze solid in August",
+            "Plymouth sat closer to Madrid than Lisbon",
+            "Calais was owned by England in 1588"
           ],
           "a": "English ports gave fast resupply while Parma sat trapped behind sandbanks",
           "answer": "English ports gave fast resupply while Parma sat trapped behind sandbanks",
@@ -16406,9 +15525,9 @@ export default {
           "question": "Which contrast in warship structure shaped 1588 naval warfare?",
           "options": [
             "Tall medieval boarding transports vs sleek race-built galleons",
-            "Low Spanish fighting galleasses vs broad English armed merchantmen",
-            "Light Spanish scouting caravels vs massive oared English galleys",
-            "Shallow Dutch river barges vs broad three-decked English carracks"
+            "Steam warships vs sailing rafts",
+            "Wooden English barges vs iron Spanish hulls",
+            "Smaller Spanish boats vs massive oar-galleys"
           ],
           "a": "Tall medieval boarding transports vs sleek race-built galleons",
           "answer": "Tall medieval boarding transports vs sleek race-built galleons",
@@ -16421,9 +15540,9 @@ export default {
           "question": "What combined after Calais fireships to defend England’s religion and independence?",
           "options": [
             "Fireships at Calais, Gravelines guns, and northern storms",
-            "Dutch infantry landings, Antwerp riots, and Portsmouth forts",
-            "Tilbury cavalry charges, Dover batteries, and French allies",
-            "Cadiz peace talks, Lisbon supply fleets, and winter freezes"
+            "Sank 100 ships instantly inside Calais",
+            "Killed King Philip II aboard ship",
+            "Drained the English Channel"
           ],
           "a": "Fireships at Calais, Gravelines guns, and northern storms",
           "answer": "Fireships at Calais, Gravelines guns, and northern storms",
@@ -16451,9 +15570,9 @@ export default {
           "question": "Which royal favourite spent years transforming Kenilworth Castle to impress Queen Elizabeth I?",
           "options": [
             "Robert Dudley, Earl of Leicester",
-            "William Cecil, First Lord Burghley",
-            "Robert Devereux, Second Earl of Essex",
-            "Sir Christopher Hatton, Lord Chancellor"
+            "Sir Robert Cecil",
+            "Sir Francis Drake",
+            "John Whitgift"
           ],
           "a": "Robert Dudley, Earl of Leicester",
           "answer": "Robert Dudley, Earl of Leicester",
@@ -16466,9 +15585,9 @@ export default {
           "question": "What fashion did four-storey Leicester’s Building reflect?",
           "options": [
             "Huge clear-glass windows reflecting peaceful Great Rebuilding fashions",
-            "Thick windowless keep walls with narrow arrow-slits built for siege warfare",
-            "Austere limestone almshouse wings designed strictly for elderly bedesmen",
-            "Low wooden timber-framed halls copied directly from London playhouses"
+            "Medieval arrow-slit fortification against cannons",
+            "Scottish stone barracks",
+            "Poor almshouse architecture"
           ],
           "a": "Huge clear-glass windows reflecting peaceful Great Rebuilding fashions",
           "answer": "Huge clear-glass windows reflecting peaceful Great Rebuilding fashions",
@@ -16481,9 +15600,9 @@ export default {
           "question": "How long did Elizabeth I’s 1575 visit to Kenilworth Castle last?",
           "options": [
             "Nineteen days in July 1575",
-            "Three months in summer 1575",
-            "Four days in October 1575",
-            "Six weeks in August 1575"
+            "One afternoon",
+            "Six months",
+            "Two hours"
           ],
           "a": "Nineteen days in July 1575",
           "answer": "Nineteen days in July 1575",
@@ -16526,9 +15645,9 @@ export default {
           "question": "How many elderly local \"bedesmen\" lived inside Lord Burghley’s Almshouses?",
           "options": [
             "Twelve plus a warden",
-            "Two hundred elders",
-            "Only two pensioners",
-            "Fifty-five men"
+            "Two hundred",
+            "Only two",
+            "Fifty-five"
           ],
           "a": "Twelve plus a warden",
           "answer": "Twelve plus a warden",
@@ -16541,9 +15660,9 @@ export default {
           "question": "What Tudor social value do Burghley’s 1597 Almshouse rules illustrate?",
           "options": [
             "Supported upright settled elders while barring wandering beggars",
-            "Handed silver coins freely to every wandering stranger",
-            "Punished elderly sick parishioners inside Houses of Correction",
-            "Ended private charitable endowments across English towns"
+            "Free money handed to every wandering stranger",
+            "Punishing elderly sick villagers in Houses of Correction",
+            "Ending private charity completely"
           ],
           "a": "Supported upright settled elders while barring wandering beggars",
           "answer": "Supported upright settled elders while barring wandering beggars",
@@ -16556,9 +15675,9 @@ export default {
           "question": "What can pupils explore inside the Historic Environment Studio below this lesson?",
           "options": [
             "2027, 2028, and 2029 site tours, maps, and 16-mark models",
-            "2024 and 2025 practice papers without maps or site tours",
-            "Only KS3 overview timelines with zero 16-mark model essays",
-            "General revision flashcards covering 1558–1569 politics only"
+            "Only inside Lesson 1",
+            "Only in KS3 workbooks",
+            "Nowhere—it is separate"
           ],
           "a": "2027, 2028, and 2029 site tours, maps, and 16-mark models",
           "answer": "2027, 2028, and 2029 site tours, maps, and 16-mark models",
@@ -16571,9 +15690,9 @@ export default {
           "question": "How must strong Q4 paragraphs use physical details like glass, stones, or ship hulls?",
           "options": [
             "Test historical statements using site-specific physical evidence",
-            "List memorised dates only without mentioning physical site fabric",
-            "Write a pure tourist guidebook describing modern visitor routes",
-            "Repeat the stated factor word-for-word in every short paragraph"
+            "Only clothing marks exist",
+            "Dates never count on Paper 2B",
+            "Parliament banned site descriptions"
           ],
           "a": "Test historical statements using site-specific physical evidence",
           "answer": "Test historical statements using site-specific physical evidence",
@@ -16586,9 +15705,9 @@ export default {
           "question": "To reach Level 4 on Paper 2B Question 4, how should you organise your comparison?",
           "options": [
             "Evaluate the stated factor first, then compare two alternatives",
-            "Write only a provenance evaluation as used on Paper 1 sources",
-            "Describe every room chronologically without judging significance",
-            "Agree with the stated factor immediately and omit alternative causes"
+            "Writing an irrelevant provenance paragraph",
+            "Comparing three poems only",
+            "Repeating one point"
           ],
           "a": "Evaluate the stated factor first, then compare two alternatives",
           "answer": "Evaluate the stated factor first, then compare two alternatives",
@@ -16601,9 +15720,9 @@ export default {
           "question": "Where does Lesson 13’s Interactive Studio direct pupils for Question 4 preparation?",
           "options": [
             "Explore 2027, 2028, and 2029 site tours, maps, and 16-mark models",
-            "Review only 1558–1569 parliamentary debates without site evidence",
-            "Memorise generic 16-mark essays on Weimar Germany and Medicine",
-            "Practise 2024 and 2025 source provenance grids without site maps"
+            "Both were destroyed by Spanish cannons",
+            "Both were built by William Shakespeare",
+            "Both sat inside London Tower"
           ],
           "a": "Explore 2027, 2028, and 2029 site tours, maps, and 16-mark models",
           "answer": "Explore 2027, 2028, and 2029 site tours, maps, and 16-mark models",
@@ -16623,35 +15742,14 @@ export default {
           "inWorkbook": false,
           "workbook_badge": "2027 Prescribed Site • 8p Pack Available",
           "provenance_pill": "2027 Exam Year Forecast",
-          "question": "Q4 (2027). 2027 Historic Environment (Q4): \"The main reason for the defeat of the Spanish Armada was superior English tactics and technology.\" How far does a study of the Spanish Armada support this statement? Explain your answer. You should refer to the Spanish Armada (1588) and your contextual knowledge. [16 marks]",
+          "question": "Q4 (2027). 2027 Historic Environment (Q4): \"The main reason for the defeat of the Spanish Armada was superior English tactics and technology.\" How far does a study of the Spanish Armada support this statement? [16 marks]",
           "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
-          "examiner_tip": "AQA Paper 2B Q4 (16m • 0 SPaG): Link physical features of the specified site directly to wider historical context, weigh alternative factors fairly, and sustain a clear verdict (avoid c1558–59 filler!).",
-          "model": "<p>A study of the 1588 Spanish Armada maritime corridor strongly supports the view that superior English tactics and naval technology proved decisive. Shaped by Atlantic privateering, Matthew Baker’s race-built galleons featured lower castles and longer keels than Spain’s towering floating fortresses built for close grappling. This design enabled Lord Charles Howard and Francis Drake to stay upwind along the Channel from Plymouth to Calais. Inside gun decks, compact four-wheeled naval carriages recoiled swiftly for rapid broadsides, outfiring Spanish two-wheeled field carts. Crucially, after Channel cannon fire failed to pierce Medina Sidonia’s seven-mile crescent, Howard and Drake floated eight tar-packed fireships downwind into crowded Calais on 7 August—panicking captains into slashing anchors so agile English ships could shatter scattered hulls at Gravelines on 8 August.</p><p>Nevertheless, English shipcraft interacted directly with fatal strategic and logistical flaws in Philip II’s blueprint. Forced to replace Spain’s deceased admiral with seasick Medina Sidonia, Philip relied on uniting his 130 warships with Parma’s seventeen thousand troops off Dunkirk. Yet shallow Flanders sandbanks lacked any deep port, leaving Parma’s flat barges trapped behind Dutch gunboats while English coastal ports gave Howard rapid resupply. Worse still, Drake’s April 1587 Cadiz raid had burned thirty ships and seasoned barrel oak, leaving Spanish crews drinking foul water from green casks.</p><p>Maritime geography and violent northern weather then completed the destruction begun at Gravelines. Blocking gales forced battered hulls northward round stormy Scotland and jagged unmapped western Ireland. Stripped of anchors off Calais and leaking from close-range English shot, dozens of vessels shattered on Irish rocks until only around sixty-seven limped back to Spain.</p><p>Ultimately, while northern storms claimed the highest sheer toll of wrecked ships, superior English warship design, Calais fireships, and Gravelines gunnery proved the decisive catalyst. Without English tactics breaking Spain’s crescent and stripping its anchors off Dunkirk’s sandbanks, an intact Armada would never have been driven helplessly into Atlantic gales.</p>",
+          "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
+          "model": "<p>A study of the 1588 Spanish Armada strongly supports the view that superior English tactics and ship technology turned potential disaster into victory. Driven by naval treasurer John Hawkins and master shipwright Matthew Baker, English race-built galleons rode lower with longer keels than towering Spanish troop transports, letting Lord Charles Howard and Francis Drake stay comfortably upwind outside boarding range along the narrow Channel. Inside gun decks, compact four-wheeled naval carriages reloaded far faster than clumsy Spanish two-wheeled field carts. Crucially, when eight days of Channel gunfire failed to crack Medina Sidonia’s seven-mile crescent, Howard and Drake’s midnight 7 August Calais fireship attack panicked captains into cutting anchors—allowing agile English crews to batter scattered hulls with rapid close-range broadsides at the 8 August Battle of Gravelines.</p><p>Nevertheless, English skill operated alongside severe Spanish planning and command flaws built into Philip II’s blueprint. Deprived of any deep Channel port and commanded by seasick Duke of Medina Sidonia after Drake’s 1587 Cadiz raid burned barrel timber—turning Spanish rations foul—the Armada depended impossibly on meeting the Duke of Parma’s 27,000 soldiers off shallow Dunkirk, where flat-bottomed barges lay penned behind Dutch gunboats.</p><p>Finally, Atlantic weather and maritime geography completed the ruin English cannons began. Pinned northward by fierce gales after Gravelines with almost zero anchors left, battered hulls smashed fatally onto unmapped Scottish and Irish rocks, sinking over half Spain’s 130 vessels. Overall, while storms inflicted the heaviest sheer ship losses, English naval tactics and Calais fireships proved the indispensable catalyst driving an intact Armada into fatal storm destruction.</p>",
           "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic",
-              "score": "4 / 16 marks",
-              "level": "Level 1 (Simple Description / Tour-Guide)",
-              "badge": "Grade 2–3",
-              "text": "<p>Superior English tactics and technology helped beat the Spanish Armada in 1588. English ships like race-built galleons were lower and faster than big Spanish warships, so Francis Drake and Lord Howard could sail around them without being boarded. They also had four-wheeled cannon carriages that reloaded much quicker than Spanish two-wheeled carts during the Battle of Gravelines. On 7 August 1588, the English sent eight burning fireships into Calais harbour, which frightened Spanish captains into cutting their anchor ropes and sailing away.</p><p>However, other things also mattered for Spain’s defeat. Philip II’s plan to meet the Duke of Parma’s troops at Dunkirk went wrong because Dutch boats blocked them, and big Atlantic storms round Scotland and Ireland sank lots of Spanish ships on rocks.</p>",
-              "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Elizabethan politics, culture, or conflict."
-            },
-            "tier_10m": {
-              "title": "10/16 Developing",
-              "score": "10 / 16 marks",
-              "level": "Level 2–3 (Structured Site Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Superior English tactics and warship technology played a huge part in defeating the Spanish Armada along the Channel corridor. Royal shipwright Matthew Baker designed sleek race-built galleons with longer keels and lower castles than Spain’s tall boarding transports, letting Howard and Drake hold the upwind position past Plymouth and Portland. Inside gun decks, compact four-wheeled naval carriages reloaded far faster than Spanish two-wheeled field carts. When eight days of Channel gunfire failed to crack Medina Sidonia’s tight crescent, Howard and Drake floated eight tar-packed fireships into Calais anchorage on 7 August 1588, forcing captains to chop anchor cables before suffering heavy broadsides at the Battle of Gravelines.</p><p>However, English skill was not the only cause of victory, because serious Spanish mistakes and marine geography also crippled the invasion. Philip II ordered Medina Sidonia to collect the Duke of Parma’s seventeen thousand soldiers from shallow Dunkirk sandbanks, which lacked a deep-water harbour and stayed trapped by Dutch gunboats. Furthermore, Drake’s 1587 Cadiz raid had destroyed seasoned barrel timber, leaving Spanish water casks green and food rotten aboard ships led by seasick Medina Sidonia.</p><p>Finally, Atlantic weather inflicted huge losses when gales pushed anchorless Spanish ships northward round rocky Scottish and Irish coasts, leaving only around sixty-seven vessels returning home. Overall, English ships, fireships, and bad storms combined to defeat Spain.</p>",
-              "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Elizabethan detail, needing deeper comparative judgement for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 Grade 9 ★",
-              "score": "16 / 16 marks",
-              "level": "Level 4 (Sustained Comparative Evaluation)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of the 1588 Spanish Armada maritime corridor strongly supports the view that superior English tactics and naval technology proved decisive. Shaped by Atlantic privateering, Matthew Baker’s race-built galleons featured lower castles and longer keels than Spain’s towering floating fortresses built for close grappling. This design enabled Lord Charles Howard and Francis Drake to stay upwind along the Channel from Plymouth to Calais. Inside gun decks, compact four-wheeled naval carriages recoiled swiftly for rapid broadsides, outfiring Spanish two-wheeled field carts. Crucially, after Channel cannon fire failed to pierce Medina Sidonia’s seven-mile crescent, Howard and Drake floated eight tar-packed fireships downwind into crowded Calais on 7 August—panicking captains into slashing anchors so agile English ships could shatter scattered hulls at Gravelines on 8 August.</p><p>Nevertheless, English shipcraft interacted directly with fatal strategic and logistical flaws in Philip II’s blueprint. Forced to replace Spain’s deceased admiral with seasick Medina Sidonia, Philip relied on uniting his 130 warships with Parma’s seventeen thousand troops off Dunkirk. Yet shallow Flanders sandbanks lacked any deep port, leaving Parma’s flat barges trapped behind Dutch gunboats while English coastal ports gave Howard rapid resupply. Worse still, Drake’s April 1587 Cadiz raid had burned thirty ships and seasoned barrel oak, leaving Spanish crews drinking foul water from green casks.</p><p>Maritime geography and violent northern weather then completed the destruction begun at Gravelines. Blocking gales forced battered hulls northward round stormy Scotland and jagged unmapped western Ireland. Stripped of anchors off Calais and leaking from close-range English shot, dozens of vessels shattered on Irish rocks until only around sixty-seven limped back to Spain.</p><p>Ultimately, while northern storms claimed the highest sheer toll of wrecked ships, superior English warship design, Calais fireships, and Gravelines gunnery proved the decisive catalyst. Without English tactics breaking Spain’s crescent and stripping its anchors off Dunkirk’s sandbanks, an intact Armada would never have been driven helplessly into Atlantic gales.</p>",
-              "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
-            }
+            "tier_4m": "English tactics and technology were important because English ships were faster and used fireships at Calais so Spanish ships sailed away and crashed in storms round Scotland.",
+            "tier_10m": "Superior English tactics and technology—such as swift race-built galleons, four-wheeled gun carriages, and midnight fireships at Calais—were crucial in breaking Spain’s tight crescent and battering ships at Gravelines. However, Spanish strategic flaws (Medina Sidonia unable to link with Parma’s blockaded Dunkirk barges and Cadiz barrel damage) alongside fierce Scottish and Irish storms also caused massive destruction.",
+            "tier_16m": "<p>A study of the 1588 Spanish Armada strongly supports the view that superior English tactics and ship technology turned potential disaster into victory. Driven by naval treasurer John Hawkins and master shipwright Matthew Baker, English race-built galleons rode lower with longer keels than towering Spanish troop transports, letting Lord Charles Howard and Francis Drake stay comfortably upwind outside boarding range along the narrow Channel. Inside gun decks, compact four-wheeled naval carriages reloaded far faster than clumsy Spanish two-wheeled field carts. Crucially, when eight days of Channel gunfire failed to crack Medina Sidonia’s seven-mile crescent, Howard and Drake’s midnight 7 August Calais fireship attack panicked captains into cutting anchors—allowing agile English crews to batter scattered hulls with rapid close-range broadsides at the 8 August Battle of Gravelines.</p><p>Nevertheless, English skill operated alongside severe Spanish planning and command flaws built into Philip II’s blueprint. Deprived of any deep Channel port and commanded by seasick Duke of Medina Sidonia after Drake’s 1587 Cadiz raid burned barrel timber—turning Spanish rations foul—the Armada depended impossibly on meeting the Duke of Parma’s 27,000 soldiers off shallow Dunkirk, where flat-bottomed barges lay penned behind Dutch gunboats.</p><p>Finally, Atlantic weather and maritime geography completed the ruin English cannons began. Pinned northward by fierce gales after Gravelines with almost zero anchors left, battered hulls smashed fatally onto unmapped Scottish and Irish rocks, sinking over half Spain’s 130 vessels. Overall, while storms inflicted the heaviest sheer ship losses, English naval tactics and Calais fireships proved the indispensable catalyst driving an intact Armada into fatal storm destruction.</p>"
           },
           "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted."
         },
@@ -16667,35 +15765,14 @@ export default {
           "inWorkbook": false,
           "workbook_badge": "2028 Prescribed Site • 8p Pack Available",
           "provenance_pill": "2028 Exam Year Forecast",
-          "question": "Q4 (2028). 2028 Historic Environment (Q4): \"The main reason for building changes at Kenilworth Castle was to display Robert Dudley’s wealth and ambition as a royal favourite.\" How far does a study of Kenilworth Castle support this statement? Explain your answer. You should refer to Kenilworth Castle and your contextual knowledge. [16 marks]",
+          "question": "Q4 (2028). 2028 Historic Environment (Q4): \"The main reason for building changes at Kenilworth Castle was to display Robert Dudley’s wealth and ambition as a royal favourite.\" How far does a study of Kenilworth Castle support this statement? [16 marks]",
           "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
-          "examiner_tip": "AQA Paper 2B Q4 (16m • 0 SPaG): Link physical features of the specified site directly to wider historical context, weigh alternative factors fairly, and sustain a clear verdict (avoid c1558–59 filler!).",
-          "model": "<p>A study of Kenilworth Castle in Warwickshire strongly confirms that Robert Dudley’s personal wealth and soaring ambition as royal favourite drove its dramatic transformation between 1563 and 1575. Gifted the medieval royal fortress in 1563 and created Earl of Leicester in 1564, Dudley commissioned master mason William Spicer to turn an austere Norman keep into a Renaissance pleasure complex worthy of Queen Elizabeth I—whom he still hoped to marry. Nowhere was that personal ambition clearer than Leicester’s Building: a towering four-storey red-sandstone block pierced by giant fragile clear-glass panes built expressly to house Elizabeth’s private chambers above formal Italianate gardens. During her nineteen-day July 1575 progress, Robert Laneham described torchlit floating islands across the broad mere, silver-trumpet Tritons, and flowing barrels of ale designed to prove Dudley’s devotion.</p><p>However, Dudley’s alterations equally reflected the wider cultural values and fashions of the Elizabethan Great Rebuilding. Because Tudor royal authority had curbed private baronial civil wars by the 1560s, wealthy peers and gentry nationwide—mirrored later at Bess of Hardwick’s glass-walled Hardwick Hall—abandoned cramped defensive stone walls and narrow arrow slits in favour of symmetry, bright fresh plaster chambers, and costly fragile window glass to advertise peaceful prosperity rather than siege readiness.</p><p>Strategic security and royal patronage in the Midlands also weighed heavily in Kenilworth’s retention of massive outer walls and its imposing new stone gatehouse. By planting her trusted lifelong favourite over Warwickshire’s formidable fortress and broad defensive mere, Elizabeth secured central England along key roads connecting Whitehall with northern counties and Mary, Queen of Scots’s nearby Midlands custody—turning noble hospitality into quiet political defence.</p><p>Overall, while Great Rebuilding fashions supplied Kenilworth’s glittering glass style and Midlands security explained why a fortress endured beside gardens, Robert Dudley’s personal hunger to win Elizabeth’s heart and outshine court rivals remained the decisive force. The towering proportions of Leicester’s Building and the 1575 water pageants were built around one audience: Queen Elizabeth herself.</p>",
+          "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
+          "model": "<p>A study of Kenilworth Castle in Warwickshire provides compelling proof that Robert Dudley’s personal wealth and soaring political ambition drove its transformation between 1563 and 1575. Elevated to Earl of Leicester in 1564 after Elizabeth gifted him the medieval royal castle, Dudley commissioned master mason William Spicer to turn an austere fortress into a palace worthy of winning Elizabeth’s favour—or even her hand in marriage. Nowhere was that personal ambition clearer than Leicester’s Building: a towering four-storey red-sandstone apartment block pierced by giant clear-glass windows designed solely to house Elizabeth’s private rooms high above formal Italianate privy gardens, culminating in nineteen days of allegorical masques, fireworks, and hospitality in July 1575 costing vast sums.</p><p>However, Dudley’s alterations also reflected the broader Elizabethan Great Rebuilding and changing elite fashions across England. Because Tudor royal supremacy had curbed private baronial civil wars by the 1560s, nobles everywhere—just like Bess of Hardwick at Hardwick Hall—abandoned narrow arrow slits in favour of bright long galleries, wide symmetrical window walls, and pleasure parks built for display rather than siege survival.</p><p>Furthermore, political loyalty and security weighed heavily: Elizabeth deliberately planted trusted Dudley over a central Midlands fortress guarding the route toward Mary, Queen of Scots’s captivity and the north. On balance, while national architectural fashion and Midlands governance shaped the site, Dudley’s urgent hunger to dazzle Queen Elizabeth remains the decisive explanation behind Kenilworth’s extraordinary buildings.</p>",
           "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic",
-              "score": "4 / 16 marks",
-              "level": "Level 1 (Simple Description / Tour-Guide)",
-              "badge": "Grade 2–3",
-              "text": "<p>Building changes at Kenilworth Castle in Warwickshire clearly showed Robert Dudley’s wealth and ambition as Queen Elizabeth’s favourite. Elizabeth gave the royal castle to Dudley in 1563 and made him Earl of Leicester in 1564. He hired William Spicer to change the old Norman keep and build Leicester’s Building, a tall four-storey sandstone block with massive clear glass windows just for the Queen’s rooms. He also built Italianate gardens and a new gatehouse. In July 1575, Elizabeth stayed for nineteen days with masques, fireworks, and pageants over the mere because Dudley still hoped to marry her.</p><p>However, other rich Tudor nobles also built big glass houses in the Great Rebuilding because England was more peaceful, and Elizabeth also wanted a loyal friend holding a strong Midlands castle.</p>",
-              "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Elizabethan politics, culture, or conflict."
-            },
-            "tier_10m": {
-              "title": "10/16 Developing",
-              "score": "10 / 16 marks",
-              "level": "Level 2–3 (Structured Site Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>A study of Kenilworth Castle strongly supports the view that Robert Dudley’s wealth and soaring ambition drove its transformation between 1563 and 1575. Gifted the medieval royal stronghold in 1563 and created Earl of Leicester in 1564, Dudley hired master mason William Spicer to convert an austere Norman fortress into a dazzling palace aimed at winning Elizabeth’s favour and hand in marriage. Most unmistakably, Leicester’s Building rose four red-sandstone storeys high with huge clear-glass windows solely to house Elizabeth’s private apartments overlooking formal Italianate gardens. During her nineteen-day July 1575 royal progress, Robert Laneham recorded torchlit floating islands, silver-trumpet Tritons, and endless barrels of ale staged at colossal expense to impress the Queen.</p><p>Yet wider Tudor cultural fashions during the Great Rebuilding also shaped Kenilworth’s layout. With internal baronial civil wars fading under Tudor rule, wealthy landowners across England—like Bess of Hardwick at Hardwick Hall—abandoned dark defensive arrow slits for symmetrical brick and stone mansions, bright long galleries, and fragile window walls showing off peaceful status.</p><p>Furthermore, strategic Midlands politics mattered too. Elizabeth trusted favourite Dudley to hold central Warwickshire’s formidable castle and broad mere along key northern routes near Mary, Queen of Scots’s Midlands captivity. Thus, while architectural fashion and political security influenced the site, Dudley’s ambition to dazzle Elizabeth drove Kenilworth’s remarkable rebuilding.</p>",
-              "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Elizabethan detail, needing deeper comparative judgement for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 Grade 9 ★",
-              "score": "16 / 16 marks",
-              "level": "Level 4 (Sustained Comparative Evaluation)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of Kenilworth Castle in Warwickshire strongly confirms that Robert Dudley’s personal wealth and soaring ambition as royal favourite drove its dramatic transformation between 1563 and 1575. Gifted the medieval royal fortress in 1563 and created Earl of Leicester in 1564, Dudley commissioned master mason William Spicer to turn an austere Norman keep into a Renaissance pleasure complex worthy of Queen Elizabeth I—whom he still hoped to marry. Nowhere was that personal ambition clearer than Leicester’s Building: a towering four-storey red-sandstone block pierced by giant fragile clear-glass panes built expressly to house Elizabeth’s private chambers above formal Italianate gardens. During her nineteen-day July 1575 progress, Robert Laneham described torchlit floating islands across the broad mere, silver-trumpet Tritons, and flowing barrels of ale designed to prove Dudley’s devotion.</p><p>However, Dudley’s alterations equally reflected the wider cultural values and fashions of the Elizabethan Great Rebuilding. Because Tudor royal authority had curbed private baronial civil wars by the 1560s, wealthy peers and gentry nationwide—mirrored later at Bess of Hardwick’s glass-walled Hardwick Hall—abandoned cramped defensive stone walls and narrow arrow slits in favour of symmetry, bright fresh plaster chambers, and costly fragile window glass to advertise peaceful prosperity rather than siege readiness.</p><p>Strategic security and royal patronage in the Midlands also weighed heavily in Kenilworth’s retention of massive outer walls and its imposing new stone gatehouse. By planting her trusted lifelong favourite over Warwickshire’s formidable fortress and broad defensive mere, Elizabeth secured central England along key roads connecting Whitehall with northern counties and Mary, Queen of Scots’s nearby Midlands custody—turning noble hospitality into quiet political defence.</p><p>Overall, while Great Rebuilding fashions supplied Kenilworth’s glittering glass style and Midlands security explained why a fortress endured beside gardens, Robert Dudley’s personal hunger to win Elizabeth’s heart and outshine court rivals remained the decisive force. The towering proportions of Leicester’s Building and the 1575 water pageants were built around one audience: Queen Elizabeth herself.</p>",
-              "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
-            }
+            "tier_4m": "Kenilworth Castle was changed by Robert Dudley who built Leicester’s Building with big glass windows so Queen Elizabeth I would like him and visit in 1575.",
+            "tier_10m": "Displaying Robert Dudley’s wealth and ambition strongly drove changes at Kenilworth Castle: after receiving it in 1563, he built towering four-storey glazed Leicester’s Building, a stone gatehouse, and lavish 1575 gardens costing up to £1,000 daily during Elizabeth’s 19-day stay. Yet wider Tudor Great Rebuilding fashions and political loyalty in the peaceful Midlands also shaped its transformation.",
+            "tier_16m": "<p>A study of Kenilworth Castle in Warwickshire provides compelling proof that Robert Dudley’s personal wealth and soaring political ambition drove its transformation between 1563 and 1575. Elevated to Earl of Leicester in 1564 after Elizabeth gifted him the medieval royal castle, Dudley commissioned master mason William Spicer to turn an austere fortress into a palace worthy of winning Elizabeth’s favour—or even her hand in marriage. Nowhere was that personal ambition clearer than Leicester’s Building: a towering four-storey red-sandstone apartment block pierced by giant clear-glass windows designed solely to house Elizabeth’s private rooms high above formal Italianate privy gardens, culminating in nineteen days of allegorical masques, fireworks, and hospitality in July 1575 costing vast sums.</p><p>However, Dudley’s alterations also reflected the broader Elizabethan Great Rebuilding and changing elite fashions across England. Because Tudor royal supremacy had curbed private baronial civil wars by the 1560s, nobles everywhere—just like Bess of Hardwick at Hardwick Hall—abandoned narrow arrow slits in favour of bright long galleries, wide symmetrical window walls, and pleasure parks built for display rather than siege survival.</p><p>Furthermore, political loyalty and security weighed heavily: Elizabeth deliberately planted trusted Dudley over a central Midlands fortress guarding the route toward Mary, Queen of Scots’s captivity and the north. On balance, while national architectural fashion and Midlands governance shaped the site, Dudley’s urgent hunger to dazzle Queen Elizabeth remains the decisive explanation behind Kenilworth’s extraordinary buildings.</p>"
           },
           "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted."
         },
@@ -16711,35 +15788,14 @@ export default {
           "inWorkbook": false,
           "workbook_badge": "2029 Prescribed Site • 8p Pack Available",
           "provenance_pill": "2029 Exam Year Forecast",
-          "question": "Q4 (2029). 2029 Historic Environment (Q4): \"Lord Burghley’s Almshouses were built mainly out of genuine Christian concern for the deserving poor.\" How far does a study of Lord Burghley’s Almshouses support this statement? Explain your answer. You should refer to Lord Burghley’s Almshouses and your contextual knowledge. [16 marks]",
+          "question": "Q4 (2029). 2029 Historic Environment (Q4): \"Lord Burghley’s Almshouses were built mainly out of genuine religious concern for the deserving poor.\" How far does a study of Lord Burghley’s Almshouses support this statement? [16 marks]",
           "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
-          "examiner_tip": "AQA Paper 2B Q4 (16m • 0 SPaG): Link physical features of the specified site directly to wider historical context, weigh alternative factors fairly, and sustain a clear verdict (avoid c1558–59 filler!).",
-          "model": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford strongly supports the view that sincere Christian charity toward the deserving poor underpinned its 1597 foundation. Surviving Henry VIII’s abbey closures beside the River Welland, the medieval hospice was rebuilt cleanly in golden Lincolnshire limestone at the height of four catastrophic 1594–97 harvests by aging Lord High Treasurer William Cecil. His orderly two-storey courtyard sheltered twelve local Stamford \"bedesmen\" aged over sixty alongside a warden. Replacing lost monastic relief, Cecil’s August 1597 ordinances guaranteed each settled, worn-out local craftsman a separate private chamber, warm hearth, blue wool livery coat every two years, and two shillings and fourpence weekly, requiring weekly common prayers at St Martin’s parish church in keeping with devout Protestant duty.</p><p>However, the almshouses’ strict regulations equally reflected deep Elizabethan fears of vagabondage and social disorder during wartime inflation. Cecil’s statutes explicitly excluded wandering strangers, drunkards, and passing beggars, restricting admissions strictly to settled Stamford elders of upright character. That physical boundary mirrored the exact three-tier welfare policy Cecil’s own Parliament was forging simultaneously in 1597 and the 1601 Poor Law: feeding helpless local \"impotent\" residents while deterring mobile \"sturdy beggars\".</p><p>Location and architectural layout also reveal potent Cecil family status and civic pride. Placed visibly beside Stamford’s busy River Welland bridge on London’s Great North Road—opposite grand Burghley House—the crisp golden limestone gables and matching blue Cecil livery coats proclaimed the dying statesman’s wealth, local patronage, and godly legacy to every northern traveller passing through Stamford.</p><p>On balance, while maintaining public order and displaying Cecil prestige strongly shaped who could enter and where the courtyard stood, genuine Christian compassion for Stamford’s settled elderly remained the driving foundation. Unlike punishing Houses of Correction, guaranteeing private stone chambers and steady pensions during brutal 1590s famine showed deliberate care for elderly neighbours’ dignity.</p>",
+          "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
+          "model": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford shows clear evidence of genuine Christian duty toward settled elderly villagers. Rebuilt cleanly in Lincolnshire limestone in 1597—right amid four catastrophic harvests (1594–97) and steep inflation—William Cecil’s endowment provided twelve local \"bedesmen\" aged over sixty with individual ground- and upper-floor chambers, warm beds, and guaranteed weekly pay of two shillings and fourpence plus blue cloth coats. In keeping with Protestant piety, Burghley’s ordinances required upright character and regular attendance at St Martin’s church, treating aged local craftworkers with far greater dignity than bare parish relief.</p><p>However, the almshouses equally reflected sharp Elizabethan fears of social disorder and vagabondage. Strict rules barred younger able-bodied wanderers, drunkards, and passing beggars completely—illustrating exact principles Cecil’s Parliament simultaneously enacted nationally in the 1597–1601 Poor Laws separating worthy settled elders from idle strangers.</p><p>Finally, location reveals intense family status and pride. Standing right beside Stamford’s busy River Welland bridge along the Great North Road opposite grand Burghley House, the neat Tudor gables served every northern traveller as a permanent stone monument to the dying Lord Treasurer’s piety and Cecil dynasty generosity. Thus, while fear of disorder and noble prestige powerfully shaped the site, sincere Christian compassion for Stamford’s deserving elderly poor remained its core purpose.</p>",
           "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic",
-              "score": "4 / 16 marks",
-              "level": "Level 1 (Simple Description / Tour-Guide)",
-              "badge": "Grade 2–3",
-              "text": "<p>Lord Burghley’s Almshouses in Stamford clearly show Christian concern for the deserving poor. Rebuilt in Lincolnshire limestone in 1597 by William Cecil during four years of bad harvests, the two-storey courtyard sheltered twelve settled old Stamford men aged over sixty plus a warden. Each man got his own room, a warm bed, a blue livery coat every two years, and two shillings and fourpence a week, instead of begging on cold roads. Burghley’s rules also expected them to attend prayers at St Martin’s church weekly.</p><p>However, Burghley also built the almshouses to stop social disorder because strict rules kept wandering beggars and drunkards out, and putting them by the busy Great North Road showed off the rich Cecil family’s name.</p>",
-              "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Elizabethan politics, culture, or conflict."
-            },
-            "tier_10m": {
-              "title": "10/16 Developing",
-              "score": "10 / 16 marks",
-              "level": "Level 2–3 (Structured Site Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford strongly supports the view that genuine Christian duty toward the deserving poor drove its 1597 rebuilding. Reconstructed in golden Lincolnshire limestone amid four devastating harvests between 1594 and 1597 and soaring bread prices, William Cecil’s orderly two-storey courtyard provided twelve settled Stamford \"bedesmen\" aged over sixty—such as elderly worn-out local masons past hard labour—with individual private chambers, warm hearths, blue Cecil wool livery coats every two years, and a guaranteed stipend of two shillings and fourpence weekly. Grounded in Protestant piety, Burghley’s 1597 statutes required weekly attendance at St Martin’s parish prayers, offering dignified shelter after medieval abbey hospitals had vanished.</p><p>However, the almshouses also reflected intense Elizabethan anxiety about social order, crime, and vagrancy. Burghley’s strict founding ordinances barred younger idle strangers, drunkards, and wandering beggars—mirroring the sharp legal distinction between helpless settled \"impotent\" elders and mobile rogues that Cecil’s government codified nationally in Parliament’s 1597 and 1601 Poor Laws.</p><p>Finally, the site’s prominent position beside Stamford’s busy River Welland bridge along London’s Great North Road reveals deliberate Cecil family pride. Facing grand Burghley House across the river, the neat limestone gables stood as a visible stone monument to the dying Lord High Treasurer’s civic generosity. Thus, genuine compassion, social order, and family status all shaped Stamford’s almshouses.</p>",
-              "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Elizabethan detail, needing deeper comparative judgement for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 Grade 9 ★",
-              "score": "16 / 16 marks",
-              "level": "Level 4 (Sustained Comparative Evaluation)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford strongly supports the view that sincere Christian charity toward the deserving poor underpinned its 1597 foundation. Surviving Henry VIII’s abbey closures beside the River Welland, the medieval hospice was rebuilt cleanly in golden Lincolnshire limestone at the height of four catastrophic 1594–97 harvests by aging Lord High Treasurer William Cecil. His orderly two-storey courtyard sheltered twelve local Stamford \"bedesmen\" aged over sixty alongside a warden. Replacing lost monastic relief, Cecil’s August 1597 ordinances guaranteed each settled, worn-out local craftsman a separate private chamber, warm hearth, blue wool livery coat every two years, and two shillings and fourpence weekly, requiring weekly common prayers at St Martin’s parish church in keeping with devout Protestant duty.</p><p>However, the almshouses’ strict regulations equally reflected deep Elizabethan fears of vagabondage and social disorder during wartime inflation. Cecil’s statutes explicitly excluded wandering strangers, drunkards, and passing beggars, restricting admissions strictly to settled Stamford elders of upright character. That physical boundary mirrored the exact three-tier welfare policy Cecil’s own Parliament was forging simultaneously in 1597 and the 1601 Poor Law: feeding helpless local \"impotent\" residents while deterring mobile \"sturdy beggars\".</p><p>Location and architectural layout also reveal potent Cecil family status and civic pride. Placed visibly beside Stamford’s busy River Welland bridge on London’s Great North Road—opposite grand Burghley House—the crisp golden limestone gables and matching blue Cecil livery coats proclaimed the dying statesman’s wealth, local patronage, and godly legacy to every northern traveller passing through Stamford.</p><p>On balance, while maintaining public order and displaying Cecil prestige strongly shaped who could enter and where the courtyard stood, genuine Christian compassion for Stamford’s settled elderly remained the driving foundation. Unlike punishing Houses of Correction, guaranteeing private stone chambers and steady pensions during brutal 1590s famine showed deliberate care for elderly neighbours’ dignity.</p>",
-              "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
-            }
+            "tier_4m": "Burghley’s Almshouses in Stamford were built in 1597 by William Cecil to give twelve old poor men warm bedrooms, coats, and weekly coins during bad harvests.",
+            "tier_10m": "Genuine Christian charity toward the deserving poor clearly shaped Burghley’s Almshouses: rebuilt in 1597 during terrible famine, it sheltered twelve settled townsmen over sixty with weekly stipends, warm stone chambers, and strict prayer rules. Yet preserving social order against vagrancy and displaying Cecil family prestige beside Stamford’s Great North Road also mattered greatly.",
+            "tier_16m": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford shows clear evidence of genuine Christian duty toward settled elderly villagers. Rebuilt cleanly in Lincolnshire limestone in 1597—right amid four catastrophic harvests (1594–97) and steep inflation—William Cecil’s endowment provided twelve local \"bedesmen\" aged over sixty with individual ground- and upper-floor chambers, warm beds, and guaranteed weekly pay of two shillings and fourpence plus blue cloth coats. In keeping with Protestant piety, Burghley’s ordinances required upright character and regular attendance at St Martin’s church, treating aged local craftworkers with far greater dignity than bare parish relief.</p><p>However, the almshouses equally reflected sharp Elizabethan fears of social disorder and vagabondage. Strict rules barred younger able-bodied wanderers, drunkards, and passing beggars completely—illustrating exact principles Cecil’s Parliament simultaneously enacted nationally in the 1597–1601 Poor Laws separating worthy settled elders from idle strangers.</p><p>Finally, location reveals intense family status and pride. Standing right beside Stamford’s busy River Welland bridge along the Great North Road opposite grand Burghley House, the neat Tudor gables served every northern traveller as a permanent stone monument to the dying Lord Treasurer’s piety and Cecil dynasty generosity. Thus, while fear of disorder and noble prestige powerfully shaped the site, sincere Christian compassion for Stamford’s deserving elderly poor remained its core purpose.</p>"
           },
           "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted."
         }
@@ -16852,10 +15908,6 @@ export default {
           {
             "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
             "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
-          },
-          {
-            "misconception": "Writing descriptive \"tour-guide\" Q4 site answers without weighing alternative historical factors.",
-            "correction": "Link every physical site feature (design, location, people) directly to wider Elizabethan politics, religion, or warfare."
           }
         ],
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
@@ -16875,8 +15927,8 @@ export default {
         "lessonCode": "KT 4.1",
         "ktBadge": "Part 4.1 • KT 4.1",
         "topicLabel": "Part 4 (KT4): The Historic Environment of Elizabethan England",
-        "datesBadge": "1563–1603",
-        "title": "Historic Environments: Armada, Kenilworth & Burghley’s Almshouses",
+        "datesBadge": "2027–2029 Exam Sites",
+        "title": "Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses",
         "spokenTitle": "KT 4.1: Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses. How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
         "enquiry": "How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
         "bridges": [
@@ -16896,9 +15948,9 @@ export default {
             "heading": "5 Historic Environment Lenses",
             "img": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Location • Function • Layout • People • Culture",
-            "html": "Read every historic environment through five lenses: <strong>location</strong>, intended <strong>function</strong>, physical <strong>layout</strong>, key <strong>people</strong>, and wider <strong>Elizabethan culture</strong>.",
-            "spoken": "Read every historic environment through five lenses: location, intended function, physical layout, key people, and wider Elizabethan culture.",
+            "stat": "16 Marks • 10% of Total GCSE",
+            "html": "Paper 2B Q4 tests <strong>location</strong>, physical <strong>layout</strong>, <strong>people connected with the site</strong>, and <strong>architectural</strong> features of the <strong>specified</strong> site using <strong>evidence</strong> for historical <strong>statements</strong>.",
+            "spoken": "2027–2029 Sites. 5 Historic Environment Lenses. Paper 2B Q4 tests location , physical layout , people connected with the site , and architectural features of the specified site using evidence for historical statements .",
             "question": "How do the five historic environment lenses unlock Paper 2B Question 4?",
             "svgConfig": {
               "type": "flow",
@@ -16927,13 +15979,13 @@ export default {
             "badge": "Stage 2",
             "num": 2,
             "step": 2,
-            "date": "July–Sept 1588",
-            "heading": "The Spanish Armada Corridor",
-            "img": "/images/aqa_elizabethan_england/cinema/c26_adams_armada_chart_1588.jpg",
+            "date": "2027 Site · July–Sept 1588",
+            "heading": "2027: The Spanish Armada",
+            "img": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
             "mode": "contain",
-            "stat": "Channel Ports • Flemish Shoals • Gales",
-            "html": "The <strong>1588 Spanish Armada</strong> sea corridor reveals how English ports, shallow <strong>Flemish sandbanks</strong>, and Atlantic storms shaped naval survival.",
-            "spoken": "The 1588 Spanish Armada sea corridor reveals how English ports, shallow Flemish sandbanks, and Atlantic storms shaped naval survival.",
+            "stat": "2027 Exam • Channel to Ireland",
+            "html": "The <strong>2027 Spanish Armada</strong> environment reveals how Channel <strong>terrain</strong>, Dunkirk sandbanks, and warship <strong>structure</strong> decided naval <strong>warfare</strong>.",
+            "spoken": "2027 Site · July–Sept 1588. 2027: The Spanish Armada. The 2027 Spanish Armada environment reveals how Channel terrain , Dunkirk sandbanks, and warship structure decided naval warfare .",
             "question": "How did coastal terrain and ship structure shape the 1588 Armada?",
             "image": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
             "alt": "Natural Earth cartographic map of the English Channel showing the July–August 1588 Armada approach past Lizard Point, Plymouth, Portland Bill, and Isle of Wight",
@@ -16944,13 +15996,13 @@ export default {
             "badge": "Stage 3",
             "num": 3,
             "step": 3,
-            "date": "1563–1575",
-            "heading": "Kenilworth Castle, Warwickshire",
+            "date": "2028 Site · 1563–1575",
+            "heading": "2028: Kenilworth Castle",
             "img": "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg",
             "mode": "contain",
-            "stat": "Leicester’s Building • 19-Day Progress",
-            "html": "<strong>Kenilworth Castle</strong> in Warwickshire showcases court <strong>patronage</strong>, Renaissance <strong>wealth</strong>, and Robert Dudley’s 1575 royal progress spectacle.",
-            "spoken": "Kenilworth Castle in Warwickshire showcases court patronage, Renaissance wealth, and Robert Dudley’s 1575 royal progress spectacle.",
+            "stat": "2028 Exam • 19-Day Progress (1575)",
+            "html": "The <strong>2028 Kenilworth Castle</strong> site reflects court <strong>politics</strong>, great <strong>wealth</strong>, and gentry <strong>fashions</strong> through Dudley’s glazed palace suites.",
+            "spoken": "2028 Site · 1563–1575. 2028: Kenilworth Castle. The 2028 Kenilworth Castle site reflects court politics , great wealth , and gentry fashions through Dudley’s glazed palace suites.",
             "question": "What does Kenilworth Castle reveal about patronage and court politics?",
             "image": "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg",
             "alt": "Tall red sandstone ruins of Leicester’s Building at Kenilworth Castle displaying giant Elizabethan mullioned window openings rising four storeys",
@@ -16961,13 +16013,13 @@ export default {
             "badge": "Stage 4",
             "num": 4,
             "step": 4,
-            "date": "1597–1603",
-            "heading": "Burghley’s Almshouses, Stamford",
-            "img": "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_historic.jpg",
+            "date": "2029 Site · 1597–1603",
+            "heading": "2029: Burghley’s Almshouses",
+            "img": "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg",
             "mode": "contain",
-            "stat": "River Welland • 13 Deserving Men",
-            "html": "<strong>Lord Burghley’s Almshouses</strong> in Stamford connect limestone architecture and strict ordinances to Tudor views of <strong>poverty</strong> and civic duty.",
-            "spoken": "Lord Burghley’s Almshouses in Stamford connect limestone architecture and strict ordinances to Tudor views of poverty and civic duty.",
+            "stat": "2029 Exam • 12 Bedesmen (1597)",
+            "html": "The <strong>2029 Burghley’s Almshouses</strong> study connects Stamford stonework to Tudor views of <strong>poverty</strong>, status, and the <strong>deserving poor</strong>.",
+            "spoken": "2029 Site · 1597–1603. 2029: Burghley’s Almshouses. The 2029 Burghley’s Almshouses study connects Stamford stonework to Tudor views of poverty , status, and the deserving poor .",
             "question": "How do Burghley’s Almshouses reflect attitudes to the deserving poor?",
             "image": "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg",
             "alt": "Limestone facade of Lord Burghley’s Almshouses beside Stamford bridge featuring gabled Tudor stone dormers and wrought-iron courtyard",
@@ -16978,13 +16030,13 @@ export default {
             "badge": "Stage 5",
             "num": 5,
             "step": 5,
-            "date": "1563–1603",
-            "heading": "Weighing Physical Site Evidence",
+            "date": "Exam Mastery",
+            "heading": "Q4 16-Mark Mastery & Studio",
             "img": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg",
             "mode": "contain",
-            "stat": "Site Proof • Multi-Causal Judgement",
-            "html": "Test major historical claims by weighing <strong>site-specific physical evidence</strong>—glass towers, coastal shoals, or almshouse rules—against wider Tudor context.",
-            "spoken": "Test major historical claims by weighing site-specific physical evidence—glass towers, coastal shoals, or almshouse rules—against wider Tudor context.",
+            "stat": "Level 4 Target • 3+ Balanced Factors",
+            "html": "Use <strong>site-specific</strong> physical <strong>evidence</strong> from the Interactive Studio below to evaluate <strong>16-mark</strong> Paper 2B Question 4 historical <strong>statements</strong>.",
+            "spoken": "Exam Mastery. Q4 16-Mark Mastery & Studio. Use site-specific physical evidence from the Interactive Studio below to evaluate 16-mark Paper 2B Question 4 historical statements .",
             "question": "How do you structure a Level 4 answer to Paper 2B Question 4?",
             "image": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg",
             "alt": "Natural Earth map tracing the battered 1588 Spanish Armada forced around rocky northern Scotland and western Ireland during September storms",
@@ -16992,16 +16044,16 @@ export default {
           },
           {
             "id": "c6",
-            "badge": "Verdict",
+            "badge": "Exam Link",
             "num": 6,
             "step": 6,
-            "date": "1563–1603",
-            "heading": "Big Judgement: Stone & Sea",
+            "date": "2027–2029 Exam Sites",
+            "heading": "AQA Paper 2B Q4 Site Mastery",
             "img": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Warfare • Patronage • Civic Duty",
-            "html": "Linking physical features of the <strong>Armada corridor</strong>, <strong>Kenilworth Castle</strong>, and <strong>Burghley’s Almshouses</strong> to Tudor context illuminates Elizabethan power in sea and stone.",
-            "spoken": "Linking physical features of the Armada corridor, Kenilworth Castle, and Burghley’s Almshouses to Tudor context illuminates Elizabethan power in sea and stone.",
+            "stat": "2027 · 2028 · 2029 Sites",
+            "html": "Evaluate 2027 Spanish Armada, 2028 Kenilworth Castle, and 2029 Burghley’s Almshouses across all 5 AQA lenses on <strong>Question 4 (16m)</strong>.",
+            "spoken": "AQA Paper 2B Q4 Site Mastery. Evaluate 2027 Spanish Armada, 2028 Kenilworth Castle, and 2029 Burghley’s Almshouses across all 5 AQA lenses on Question 4 (16m) .",
             "question": "2028 Historic Environment (Q4): \"The main reason for building changes at Kenilworth Castle was to display Robert Dudley’s wealth and ambition as a royal favourite.\" How far does a study of Kenilworth Castle support this statement? [16 marks]",
             "svgConfig": {
               "type": "flow",
@@ -17026,7 +16078,7 @@ export default {
             }
           }
         ],
-        "takeaway": "Top Level 4 Question 4 essays sustain direct evaluation of the stated factor (such as religion, patronage, tactics, or charity) using precise physical site details first, weigh two clear alternative factors second, and conclude how those factors interacted. Evaluate 16-mark Paper 2B Question 4 historical statements using the architectural and terrain features of your specified site and key people connected with it to show how physical remains reflect Elizabethan politics.",
+        "takeaway": "Top Level 4 Question 4 essays sustain direct evaluation of the stated factor (such as religion, patronage, tactics, or charity) using precise physical site details first, weigh two clear alternative factors second, and conclude how those factors interacted.",
         "spokenTakeaway": "Top Level 4 Question 4 essays sustain direct evaluation of the stated factor (such as religion, patronage, tactics, or charity) using precise physical site details first, weigh two clear alternative factors second, and conclude how those factors interacted.",
         "vocab": [
           {
@@ -17056,8 +16108,7 @@ export default {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_13_visual_story.html",
-        "num": "13"
+        "htmlUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_13_visual_story.html"
       },
       "four_corners": {
         "prompt": "Which lens unlocks the sharpest marks on AQA Paper 2B Question 4?",
@@ -17103,22 +16154,12 @@ export default {
             "shortLabel": "Burghley’s Almshouses"
           }
         ]
-      },
-      "extra_videos": [
-        {
-          "id": "hub_gallery_loutherbourg_gravelines_1588",
-          "type": "youtube",
-          "hub_original": true,
-          "url": "https://www.youtube.com/watch?v=ICcftICwHsk",
-          "title": "The Gallery: 1588 Sea Battle Painted in 1796?! — Defeat of the Spanish Armada",
-          "duration": "2:03",
-          "pathway": "Source Analysis",
-          "teacher_guidance": "Two-voice Hub Original tour of Philip James de Loutherbourg’s The Defeat of the Spanish Armada (1796), contrasting 1588 fireship and culverin tactics with the painting’s 1796 Georgian invasion-scare context.",
-          "viewing_task": "Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?",
-          "model_answer": "Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.",
-          "publish_at": "2027-02-28T18:00:00Z"
-        }
-      ]
+      }
     }
   ]
-};
+}
+;
+if (typeof window !== 'undefined') {
+  window.UNIT_DATA = unitData;
+}
+export default unitData;

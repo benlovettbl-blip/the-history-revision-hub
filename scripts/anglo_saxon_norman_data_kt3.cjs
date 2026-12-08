@@ -1868,7 +1868,7 @@ const KT3_LESSONS = [
     ],
     exam_practice: {
       q4a: {
-        question: 'Describe two features of Robert Curthose’s revolt against William I in Normandy (1077–80). [4 marks]',
+        question: 'Describe two features of Robert’s revolt against William I in Normandy (1077–80). [4 marks]',
         feature1_model:
           'One feature was dynastic resentment sparked by William’s refusal to share power and a family brawl at L’Aigle in 1077. Although recognised as heir to Normandy, Robert received zero independent castles or income and rebelled with young Norman nobles after brothers William Rufus and Henry dumped foul water on him.',
         feature2_model:

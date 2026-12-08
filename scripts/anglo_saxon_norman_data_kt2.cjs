@@ -1849,7 +1849,7 @@ const KT2_LESSONS = [
       },
       q4c: {
         question:
-          '‘Archbishop Lanfranc’s leadership was the main reason why the Revolt of the Earls failed in 1075.’ How far do you agree? Explain your answer. [16 marks]',
+          '‘Lanfranc’s leadership was the main reason why the Revolt of the Earls failed in 1075.’ How far do you agree? Explain your answer. [16 marks]',
         stimulus: ['Anglo-Saxon support for the King', 'The Danish fleet'],
         tier_l1:
           'I agree that Lanfranc’s leadership defeated the 1075 revolt because he listened to Waltheof’s confession, excommunicated Roger, and organised the castles while William stayed in Normandy. However, English people like Bishop Wulfstan also fought against the rebels, and the 200 Danish ships arrived far too late.',

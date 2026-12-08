@@ -89,7 +89,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
         "type": "16-Mark Evaluative Essay",
         "marks": 16,
         "targetMins": 24,
-        "questionText": "‘Duke William’s preparations and papal backing were the main reason why he was in such a strong position when he landed at Pevensey on 28 September 1066.’ How far do you agree? Explain your answer.",
+        "questionText": "‘William of Normandy’s preparations and papal backing were the main reason why he was in such a strong position when he invaded England in 1066.’ How far do you agree? Explain your answer.",
         "stimulus": [
           "Pope Alexander II’s papal banner",
           "The Battle of Stamford Bridge (25 September 1066)"
@@ -134,7 +134,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why England’s surviving leaders submitted to Duke William by December 1066 after the Battle of Hastings.",
+        "questionText": "Explain why the English earls submitted to William of Normandy in 1066 after the Battle of Hastings.",
         "stimulus": [
           "William’s march via Dover, Winchester, and Wallingford",
           "Weaknesses of English leadership in London"
@@ -304,7 +304,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why Earls Ralph de Gael, Roger de Breteuil, and Waltheof plotted the Revolt of the Earls in 1075.",
+        "questionText": "Explain why the Revolt of the Earls broke out in 1075.",
         "stimulus": [
           "Loss of land, wealth, and authority",
           "William’s absence in Normandy"
@@ -394,7 +394,7 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
         "type": "4-Mark Two Features",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of Bishop Odo of Bayeux’s career in Norman England before 1087.",
+        "questionText": "Describe two features of Bishop Odo’s career in Norman England before 1087.",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was Odo’s immense wealth and vice-regal power as William’s maternal half-brother. Rewarded with the strategic Earldom of Kent and estates across twenty-two shires worth over £3,000 a year—second only to the King—Odo served as co-regent in 1067, helped crush the 1075 revolt, and commissioned the Bayeux Tapestry.<br><br>A second feature was his ruthless land-grabbing and dramatic royal arrest in 1082. Forced by Archbishop Lanfranc at the 1076 Trial of Penenden Heath to return twenty-five stolen Canterbury manors, Odo was personally arrested by William in 1082 as secular ‘Earl of Kent’ for illegally recruiting royal knights toward Rome.",

@@ -21,10 +21,15 @@ const path = require('path');
 const { execSync } = require('child_process');
 const {
   renderStandardFrontCover,
-  renderStandardBackCover,
   renderVersoLessonQr,
   generateQrSvg,
 } = require('./render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./render_gcse_open_verso.cjs');
 
 const CENTREFOLD_TITLES = {
   1: {
@@ -182,59 +187,27 @@ function renderLessonSpread(lesson, leftPageNum, rightPageNum, booklet, totalPag
           <strong>Causal Linkers:</strong> <em>This directly caused... &bull; Consequently... &bull; This meant that... &bull; As a result, Elizabeth had to...</em>
         </div>`;
 
-  return `
-  <!-- ====================================================================
-       PAGE ${leftPageNum} (LEFT / VERSO): ${lesson.code} LESSON NOTES
-       ==================================================================== -->
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
+  const isWorkedPage2 = booklet.keyTopicNum === 1 && leftPageNum === 2;
+  const versoHtml = renderGcseOpenVerso({
+    unitId: 'eee',
+    lessonId: lesson.slug,
+    pageNum: leftPageNum,
+    totalPages,
+    code: lesson.code,
+    inquiryQuestion: lesson.enquiryQuestion,
+    subTitle: lesson.title,
+    textbookPages: String(lesson.textbookSpread || '').replace(/^Textbook\s+/i, ''),
+    hubUrl: lesson.qrUrl,
+    stages: lesson.stages,
+    spineMode: lesson.spineMode,
+    vocabBank: lesson.vocabBank,
+    workedCue: isWorkedPage2 ? '17 Nov 1558' : '',
+    workedNote: isWorkedPage2 ? 'Mary I died &rarr; Elizabeth (25) inh. &pound;300k debt, Calais lost &amp; French/Catholic threat' : '',
+    pageStyle: 'padding: 4mm 6mm;',
+    footerHtml: renderClassicFooter(leftPageNum, booklet, totalPages),
+  });
 
-      <!-- Verso Header with Textbook Page Badge + Verified Lesson QR -->
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px; flex-shrink: 0; gap: 8px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${lesson.code} &bull; ${isThematic ? `${lesson.stages.length}-STAGE ENQUIRY ROADMAP` : 'Enquiry Notes'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
-              ${lesson.textbookSpread}
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.3pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
-            ${lesson.enquiryQuestion}
-          </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.85pt; font-weight: 700; color: #000000; line-height: 1.14;">
-            ${lesson.title}
-          </div>
-        </div>
-        ${renderVersoLessonQr({
-          unitId: 'eee',
-          lessonId: lesson.slug,
-          hubUrl: lesson.qrUrl,
-          label: 'Audio &bull; Quiz',
-          sizeMm: 13.5,
-        })}
-      </div>
-
-      <!-- 5 Full-Width Chronological Stages -->
-      <div class="spine-notes-container" style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 3px; margin-bottom: 3px;">
-        ${stagesHtml}
-      </div>
-
-      <!-- Shuffled 2x5 Specification Vocabulary Checklist -->
-      <div class="vocab-bank-box" style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
-          <span>10 Core Terms</span>
-        </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
-          ${vocabItemsHtml}
-        </div>
-      </div>
-
-      ${renderClassicFooter(leftPageNum, booklet, totalPages)}
-    </div>
-  </div>
+  return versoHtml + `
 
   <!-- ====================================================================
        PAGE ${rightPageNum} (RIGHT / RECTO): ${lesson.code} EXAM PRACTICE
@@ -780,7 +753,7 @@ function buildEeeGoldenBookletHtml(booklet) {
   <title>Early Elizabethan England (${booklet.dateRange}) — Key Topic ${booklet.keyTopicNum} Pupil Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; }
     @page {
@@ -892,6 +865,13 @@ function buildEeeGoldenBookletHtml(booklet) {
       font-size: 10.8pt !important;
       letter-spacing: 1.8px;
     }
+    ${getGcseBackCoverCss()}
+    .page.gbc-page.gbc-margin-box {
+      width: 190mm;
+      height: 277mm;
+      max-height: 277mm;
+      padding: 0 !important;
+    }
   </style>
 </head>
 <body>
@@ -940,31 +920,54 @@ function buildEeeGoldenBookletHtml(booklet) {
   html += renderColdMiniMockSpread(booklet, 14, 15, totalPages);
 
   // PAGE 16: Outside Back Cover
-  html += renderStandardBackCover({
+  const EEE_ANCHOR_DATES = {
+    1: [
+      { date: '17 Nov 1558', event: 'Elizabeth Accedes; £300k Crown Debt' },
+      { date: 'May 1559', event: 'Acts of Supremacy & Uniformity Passed' },
+      { date: '1562–1566', event: 'Crucifix & Vestments Crises Test Church' },
+      { date: 'Feb–Jul 1567', event: 'Darnley Murder & Mary Forced to Abdicate' },
+      { date: 'Nov–Dec 1568', event: 'Genoese Loan Seized; York Inquiry Opens' },
+      { date: 'Autumn 1569', event: 'Norfolk Catholic Marriage Plot Collapses' },
+    ],
+    2: [
+      { date: 'Nov 1569–Jan 1570', event: 'Revolt of the Northern Earls Crushed' },
+      { date: '1570–1572', event: 'Papal Bull Regnans in Excelsis & Ridolfi Plot' },
+      { date: '1583–1584', event: 'Throckmorton Plot & Treaty of Joinville' },
+      { date: 'Aug 1585–1587', event: 'Treaty of Nonsuch; Dudley’s Dutch Campaign' },
+      { date: 'Jul 1586–Feb 1587', event: 'Babington Plot & Execution of Mary, Queen of Scots' },
+      { date: 'Jul–Aug 1588', event: 'Calais Fireships & Battle of Gravelines' },
+    ],
+    3: [
+      { date: '1563 & 1560s', event: 'Population Rise & Statute of Artificers' },
+      { date: '1572 & 1576', event: 'Vagabonds Act & Act for Relief of the Poor' },
+      { date: '1576', event: 'Rise of Permanent London Playhouses' },
+      { date: 'Dec 1577–Sep 1580', event: 'Francis Drake’s Circumnavigation' },
+      { date: '1585–Jun 1586', event: 'First Roanoke Colony Fails Under Ralph Lane' },
+      { date: '1587–Aug 1590', event: 'John White Returns to Abandoned ‘CROATOAN’' },
+    ],
+  };
+
+  html += renderGcseEditorialBackCover({
     unitId: 'eee',
+    examCode: 'Edexcel 1HI0/B4',
     keyTopicNum: booklet.keyTopicNum,
-    enquiries: buildBackCoverRows(booklet),
-    footerQuip: booklet.footerQuip,
-    totalPageCount: totalPages,
-    renderFooterStrip: (p, _q, tot) => renderClassicFooter(p, booklet, tot),
+    title: booklet.title,
+    marginBox: true,
+    lessons: booklet.lessons.map((l) => ({
+      ...l,
+      id: l.appLessonId,
+      subTitle: l.title,
+    })),
+    anchorDates: EEE_ANCHOR_DATES[booklet.keyTopicNum] || [],
+    examGuideKey: 'edexcel_p2_british',
+    totalPages,
+    footerHtml: renderClassicFooter(totalPages, booklet, totalPages),
   });
 
   html += `
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '7.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(2, Math.floor(availablePx / lineHPx));
-        el.innerHTML = Array(count)
-          .fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>')
-          .join('');
-      });
-    }
-    window.addEventListener('DOMContentLoaded', autoFillWritingLines);
-    if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseOpenVersoScript()}
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>

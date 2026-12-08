@@ -4213,7 +4213,7 @@ export default {
             "type": "4-mark",
             "marks": 4,
             "inWorkbook": true,
-            "question": "1(b). Explain one consequence of the setting up of Vigilance Committees in the 1850s. [4 marks]",
+            "question": "1(b). Explain one consequence of setting up vigilance committees in the 1850s. [4 marks]",
             "prompt": "State one consequence (breaking the Sydney Ducks gang OR undermining legal due process/lynching minorities) -> add San Francisco 1851/1856 detail -> explain the wider impact.",
             "examiner_tip": "Make sure Q1(b) analyses the IMPACT of Vigilance Committees rather than repeating why San Francisco was lawless in the first place! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
             "model": "One consequence of Vigilance Committees in the 1850s was that citizen mob rule suppressed criminal gangs while undermining legal due process across the West. Formed by 200 San Francisco merchants in 1851 and revived with 6,000 armed volunteers at Fort Gunnybags in 1856, vigilantes broke gangs like the Sydney Ducks by hanging eight men and banishing rivals. This meant other mining towns in Montana soon copied vigilante lynch law.",
@@ -8515,7 +8515,7 @@ export default {
             "type": "8-mark-importance",
             "marks": 8,
             "inWorkbook": false,
-            "question": "3. Explain the importance of Joseph McCoy for the development of the cattle industry. [8 marks]",
+            "question": "3. Explain the importance of McCoy for the development of the cattle industry. [8 marks]",
             "prompt": "Write two PEEL paragraphs: (1) Bypassing Texas fever quarantine via Abilene stockyards & Chisholm Trail marketing, and (2) Proving massive rail-to-Chicago beef profitability (\"Beef Bonanza\") that attracted eastern/foreign capital and inspired Dodge City.",
             "examiner_tip": "Focus specifically on what McCoy unlocked—connecting isolated southern cattle supply to northern railroad and meatpacking demand. June 2024+ Three-Aspects Rule: cover 3+ aspects of content to reach Level 3 (6–8/8; max 5/8 if <3 aspects); Paper 2 carries 0 SPaG marks.",
             "model": "First, Joseph McCoy was important for the development of the cattle industry because his creation of Abilene in 1867 solved the Texas fever quarantine deadlock blocking southern cattle from northern railroads. By building stockyards for 3,000 head, loading chutes, and the Drovers Hotel on the Kansas Pacific Railroad west of settled Kansas farms—and sending agents south to map the Chisholm Trail—McCoy gave Texas ranchers a safe, reliable railhead. Over 1.5 million cattle passed through Abilene by 1872. Therefore, McCoy was pivotal for the development of the cattle industry because Abilene bypassed quarantine barriers and opened lucrative northern rail markets to Texas cattlemen.<br><br>Second, McCoy was also important because Abilene proved the immense profitability of rail-shipped western beef, transforming ranching into a major capitalist industry. Seeing steers bought for $4 in Texas sell for $40 in Chicago drew millions of dollars in eastern and British investment (\"Beef Bonanza\"), spurred rival Kansas cow towns such as Ellsworth and Dodge City, and accelerated Chicago’s refrigerated meatpacking boom. As a result, McCoy’s enterprise transformed the development of the cattle industry from regional Texas herding into a nationwide commercial boom.",
@@ -8552,7 +8552,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Lesson 6",
             "workbook_source": "wb_fallback",
-            "question": "Explain one consequence of Joseph McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]",
+            "question": "Explain one consequence of McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]",
             "model": "<p>One consequence of Joseph McCoy building 3,000-head stockyards and the Drovers Hotel beside the Kansas Pacific Railroad at Abilene in 1867—just west of the Texas fever quarantine line—was the launch of the Long Drive boom along the Chisholm Trail. By giving Texas ranchers safe rail access to Chicago meatpackers where $4 Longhorns sold for $40, Abilene shipped over 1.5 million cattle east between 1867 and 1872 and sparked the Beef Bonanza.</p>",
             "model_tiers": {
               "tier_1m": {
@@ -11500,21 +11500,21 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Lesson 8",
             "workbook_source": "wb_fallback",
-            "question": "Explain one consequence of Custer’s 1874 expedition to the Black Hills (Pahá Sápa). [4 marks]",
-            "model": "<p>One consequence of Lt-Col. George Armstrong Custer’s 1874 military expedition confirming gold in sacred Pahá Sápa (the Black Hills) was an illegal gold rush that shattered the 1868 second Fort Laramie Treaty. Within months thousands of white miners invaded Lakota treaty land, and after Sioux leaders rejected Washington’s $6 million buyout offer, the government ordered all off-reservation bands in by 31 January 1876 or face military attack.</p>",
+            "question": "Explain one consequence of gold prospecting in 1874 for Indigenous peoples of the Plains. [4 marks]",
+            "model": "<p>One consequence of gold prospecting following Lt-Col. George Armstrong Custer’s 1874 military expedition confirming gold in sacred Pahá Sápa (the Black Hills) was an illegal gold rush that shattered the 1868 second Fort Laramie Treaty. Within months thousands of white miners invaded Lakota treaty land, and after Sioux leaders rejected Washington’s $6 million buyout offer, the government ordered all off-reservation bands in by 31 January 1876 or face military attack.</p>",
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Simple Statement",
                 "score": "1 / 4 Marks",
                 "level": "Level 1",
-                "text": "One consequence of Custer’s 1874 expedition to the Black Hills was that thousands of white gold miners entered Sioux land and caused war.",
+                "text": "One consequence of gold prospecting in 1874 in Pahá Sápa (the Black Hills) was that thousands of white gold miners entered Sioux land and caused war.",
                 "verdict": "AO1 (1 mark) • AO2 (0 marks). Simple general statement lacking treaty and ultimatum details."
               },
               "tier_2m": {
                 "title": "2/4 Supported Point",
                 "score": "2 / 4 Marks",
                 "level": "Level 1–2",
-                "text": "One consequence was that after Custer confirmed gold in Pahá Sápa in 1874, thousands of prospectors flooded onto the Great Sioux Reservation, breaking the 1868 Second Fort Laramie Treaty.",
+                "text": "One consequence was that after gold prospecting followed Custer’s 1874 survey in Pahá Sápa (the Black Hills), thousands of prospectors flooded onto the Great Sioux Reservation, breaking the 1868 Second Fort Laramie Treaty.",
                 "verdict": "AO1 (1 mark) • AO2 (1 mark). Accurate factual detail on the gold rush and broken treaty, needing explanation of the US ultimatum."
               },
               "tier_4m": {
@@ -11522,7 +11522,7 @@ export default {
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Consequence)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of Lt-Col. George Armstrong Custer’s 1874 military expedition confirming gold in sacred Pahá Sápa (the Black Hills) was an illegal gold rush that shattered the 1868 second Fort Laramie Treaty. Within months thousands of white miners invaded Lakota treaty land, and after Sioux leaders rejected Washington’s $6 million buyout offer, the government ordered all off-reservation bands in by 31 January 1876 or face military attack.</p>",
+                "text": "<p>One consequence of gold prospecting following Lt-Col. George Armstrong Custer’s 1874 military expedition confirming gold in sacred Pahá Sápa (the Black Hills) was an illegal gold rush that shattered the 1868 second Fort Laramie Treaty. Within months thousands of white miners invaded Lakota treaty land, and after Sioux leaders rejected Washington’s $6 million buyout offer, the government ordered all off-reservation bands in by 31 January 1876 or face military attack.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence linking Custer’s 1874 expedition to the 1875–76 ultimatum."
               }
             }

@@ -694,7 +694,7 @@ const KT3_LESSONS = [
     ],
     exam_practice: {
       q1: {
-        question: 'How convincing is Interpretation A about the threat Puritanism posed to Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]',
+        question: 'How convincing is Interpretation A about the Puritan threat to Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]',
         interpretation: {
           label: 'Interpretation A',
           author: 'Adapted from an ecclesiastical history of Tudor England (2016)',
@@ -708,7 +708,7 @@ const KT3_LESSONS = [
           '<p>Interpretation A is convincing in noting genuine friction between Puritan reformers and Elizabeth’s 1559 religious settlement. Early disputes over white surplice vestments saw Matthew Parker suspend thirty-seven London clergy in 1566; MPs like Peter Wentworth challenged royal Church control in Parliament; and Archbishop Edmund Grindal suffered six-year suspension after bravely defending clergy prophesyings in 1576. Radical Presbyterians and Separatists genuinely sought to dismantle royal bishops and parish rule.</p><p>However, Interpretation A seriously exaggerates in claiming unified Puritan revolutionaries put Elizabeth’s Crown "on the brink of collapse." Unlike Catholic plotters backed by Pope Pius V and Spanish armies, loyal Puritans prayed for Elizabeth’s safety against Rome and refused armed rebellion. Puritans also split deeply: moderate gentry disgusted by the 1588–89 Marprelate Tracts refused to back radical Separatists like Henry Barrow. Once court allies Leicester (1588) and Walsingham (1590) died, Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries cleanly crushed Presbyterian organisation and contained dissent without destabilising Elizabeth’s reign.</p>',
       },
       q2: {
-        question: 'Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Church settlement. [8 marks]',
+        question: 'Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Religious Settlement. [8 marks]',
         tier_l1:
           'John Whitgift was important because he became Archbishop in 1583, made priests sign his Three Articles, and stopped Puritans and Separatists from changing the Church.',
         tier_l2:

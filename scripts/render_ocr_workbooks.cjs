@@ -36,6 +36,12 @@ const pdfParse = require('pdf-parse');
 const { PDFDocument } = require('pdf-lib');
 const QRCode = require('qrcode');
 const { auditPageBudget } = require('./audit_page_budget.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
@@ -745,12 +751,12 @@ function renderFrontCover(booklet) {
   const guideHtml = guideCards
     .map(
       (g) => `
-      <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid ${g.color}; border-radius: 3px; padding: 2.5px 5.5px; background: #ffffff;">
+      <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid ${g.color}; border-radius: 3px; padding: 2px 5.5px; background: #ffffff;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
-          <strong style="font-size: 6.3pt; color: #0f172a; text-transform: uppercase;">${esc(g.head)}</strong>
-          <span style="font-size: 5.8pt; font-weight: 900; background: #f1f5f9; color: ${g.color}; padding: 0.5px 4px; border-radius: 2px;">${esc(g.badge)}</span>
+          <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">${esc(g.head)}</strong>
+          <span style="font-size: 7.5pt; font-weight: 900; background: #f1f5f9; color: ${g.color}; padding: 0.5px 4px; border-radius: 2px;">${esc(g.badge)}</span>
         </div>
-        <div style="font-size: 5.9pt; color: #334155; line-height: 1.16;">${esc(g.desc)}</div>
+        <div style="font-size: 7.5pt; color: #334155; line-height: 1.14;">${esc(g.desc)}</div>
       </div>`
     )
     .join('');
@@ -761,7 +767,7 @@ function renderFrontCover(booklet) {
       const cleanT = String(t.title || '').replace(/^\d+(?:\.\d+)?\s*/, '').trim();
       const headRow = `
         <tr style="background: #f1f5f9; border-bottom: 1px solid #cbd5e1; ${tIdx > 0 ? 'border-top: 1.2px solid #0f172a;' : ''}">
-          <td colspan="3" style="padding: 2px 7px; font-size: 6.6pt; font-weight: 900; text-transform: uppercase; color: #0f172a;">
+          <td colspan="3" style="padding: 1.8px 7px; font-size: 7.7pt; font-weight: 900; text-transform: uppercase; color: #0f172a; line-height: 1.14;">
             KT ${ktMeta.ktNum}.${tIdx + 1} &bull; ${esc(cleanT)}
           </td>
         </tr>`;
@@ -769,7 +775,7 @@ function renderFrontCover(booklet) {
         .map(
           (pt) => `
         <tr style="border-bottom: 0.8px solid #e2e8f0; background: #ffffff;">
-          <td style="padding: 2.2px 7px; font-size: 6.6pt; line-height: 1.15; color: #0f172a; border-right: 1px solid #cbd5e1;">${esc(pt)}</td>
+          <td style="padding: 1.8px 7px; font-size: 7.7pt; line-height: 1.14; color: #0f172a; border-right: 1px solid #cbd5e1;">${esc(pt)}</td>
           <td style="width: 13mm; text-align: center; border-right: 1px solid #cbd5e1;"><span class="chk-box"></span></td>
           <td style="width: 13mm; text-align: center;"><span class="chk-box"></span></td>
         </tr>`
@@ -781,19 +787,19 @@ function renderFrontCover(booklet) {
 
   return `
   <div class="page page-container recto-page" id="page-1" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; gap: 3px;">
+    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; gap: 2.5px;">
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-size: 10.5pt; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: #000000;">The History Department</span>
-          <span style="font-size: 7.0pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #0f172a;">The History Revision Hub &bull; GCSE Pupil Workbook</span>
+          <span style="font-size: 7.6pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #0f172a;">The History Revision Hub &bull; GCSE Pupil Workbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000000; padding-top: 1.5px;">
-          <span style="font-size: 6.4pt; font-weight: 800; text-transform: uppercase; color: #1e293b;">${esc(uCfg.paperHeaderLeft)}</span>
-          <span style="font-size: 6.5pt; font-weight: 900; color: #000000;">${esc(uCfg.paperHeaderRight)}</span>
+          <span style="font-size: 7.5pt; font-weight: 800; text-transform: uppercase; color: #1e293b;">${esc(uCfg.paperHeaderLeft)}</span>
+          <span style="font-size: 7.5pt; font-weight: 900; color: #000000;">${esc(uCfg.paperHeaderRight)}</span>
         </div>
       </div>
 
-      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 3.5px 12px; background: #ffffff;">
+      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 3px 12px; background: #ffffff;">
         <div style="display: grid; grid-template-columns: 2.2fr 1fr 1.2fr; gap: 14px; font-size: 7.6pt;">
           <div style="display: flex; align-items: baseline; gap: 5px;"><strong style="text-transform: uppercase; font-weight: 900;">Name:</strong><div style="flex: 1; border-bottom: 1.3px solid #000000; height: 13px;"></div></div>
           <div style="display: flex; align-items: baseline; gap: 5px;"><strong style="text-transform: uppercase; font-weight: 900;">Class:</strong><div style="flex: 1; border-bottom: 1.3px solid #000000; height: 13px;"></div></div>
@@ -801,72 +807,72 @@ function renderFrontCover(booklet) {
         </div>
       </div>
 
-      <div style="border: 1.6px solid ${uCfg.accent}; border-radius: 4px; padding: 4px 9px; background: ${uCfg.accent}; color: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+      <div style="border: 1.6px solid ${uCfg.accent}; border-radius: 4px; padding: 3.5px 9px; background: ${uCfg.accent}; color: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 7px; margin-bottom: 1.5px;">
-            <span style="background: ${uCfg.accentPop}; color: #ffffff; font-size: 6.6pt; font-weight: 900; padding: 1px 6px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.6px;">
+            <span style="background: ${uCfg.accentPop}; color: #ffffff; font-size: 7.5pt; font-weight: 900; padding: 1px 6px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.5px;">
               Key Topic ${ktMeta.ktNum} &bull; ${esc(ktMeta.dateRange)}
             </span>
-            <span style="font-size: 6.4pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
+            <span style="font-size: 7.5pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
               12-Page Booklet &bull; Notes, Centrefold &amp; Mini-Mock
             </span>
           </div>
-          <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.6pt; margin: 0; font-weight: 900; line-height: 1.14; color: #ffffff;">
+          <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.6pt; margin: 0; font-weight: 900; line-height: 1.12; color: #ffffff;">
             ${esc(ktMeta.title)}
           </h1>
-          <div style="font-family: 'Georgia', serif; font-size: 7.3pt; color: #e2e8f0; font-style: italic; line-height: 1.18; margin-top: 1px;">
+          <div style="font-family: 'Georgia', serif; font-size: 7.6pt; color: #e2e8f0; font-style: italic; line-height: 1.16; margin-top: 1px;">
             ${esc(ktMeta.subtitle)}
           </div>
         </div>
         <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2px 3px; border-radius: 3px; flex-shrink: 0;">
           <div style="width: 13mm; height: 13mm;">${hubQr}</div>
-          <span style="font-size: 4.7pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; Quiz Hub</span>
+          <span data-qr-caption style="font-size: 5.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; Quiz Hub</span>
         </div>
       </div>
 
-      <div style="border: 1.6px solid #0f172a; border-radius: 4px; overflow: hidden; background: #ffffff; display: grid; grid-template-columns: 1.08fr 0.92fr; height: 66mm; flex-shrink: 0;">
+      <div style="border: 1.6px solid #0f172a; border-radius: 4px; overflow: hidden; background: #ffffff; display: grid; grid-template-columns: 1.06fr 0.94fr; min-height: 55mm; flex-shrink: 0;">
         <div style="background: #0b1120; display: flex; flex-direction: column; justify-content: space-between; height: 100%; overflow: hidden; border-right: 1.5px solid #0f172a;">
-          <div style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 3px; overflow: hidden;">
+          <div style="height: 49mm; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 3px; overflow: hidden;">
             <img src="${coverB64}" alt="${esc(ktMeta.cover.title)}" class="archival-image" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;">
           </div>
-          <div style="background: #020617; color: #e2e8f0; padding: 2px 6px; font-size: 5.7pt; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #1e293b; flex-shrink: 0;">
+          <div style="background: #020617; color: #e2e8f0; padding: 2px 6px; font-size: 7.5pt; line-height: 1.15; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 3px; border-top: 1px solid #1e293b; flex-shrink: 0;">
             <span style="font-weight: 700;">${esc(ktMeta.cover.date)}</span>
             <span style="font-weight: 800; color: #94a3b8;">${esc(ktMeta.cover.repo)}</span>
           </div>
         </div>
-        <div style="padding: 4.5px 7.5px; display: flex; flex-direction: column; justify-content: space-between; background: #f8fafc; height: 100%;">
+        <div style="padding: 3.5px 6.5px; display: flex; flex-direction: column; justify-content: flex-start; gap: 3px; background: #f8fafc; height: 100%; box-sizing: border-box;">
           <div>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-              <span style="font-size: 5.9pt; font-weight: 900; text-transform: uppercase; color: ${uCfg.accentPop};">Cover Source Study</span>
-              <span style="font-size: 5.6pt; font-weight: 800; background: #e2e8f0; color: #0f172a; padding: 0.5px 4px; border-radius: 2px;">${esc(ktMeta.cover.date)}</span>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
+              <span style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: ${uCfg.accentPop};">Cover Source Study</span>
+              <span style="font-size: 7.5pt; font-weight: 800; background: #e2e8f0; color: #0f172a; padding: 0.5px 4px; border-radius: 2px;">${esc(ktMeta.cover.date)}</span>
             </div>
-            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.3pt; font-weight: 900; color: #0f172a; line-height: 1.14; margin-bottom: 2px;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.3pt; font-weight: 900; color: #0f172a; line-height: 1.12; margin-bottom: 1px;">
               ${esc(ktMeta.cover.title)}
             </div>
-            <div style="font-family: 'Georgia', serif; font-size: 6.4pt; color: #1e293b; line-height: 1.2; margin-bottom: 2.5px;">
+            <div style="font-family: 'Georgia', serif; font-size: 7.5pt; color: #1e293b; line-height: 1.14; margin-bottom: 2px;">
               ${esc(ktMeta.cover.caption)}
             </div>
-            <div style="border-top: 1px solid #cbd5e1; padding-top: 2px;">
-              <div style="font-size: 5.7pt; font-weight: 900; text-transform: uppercase; color: #0f172a; margin-bottom: 1px;">3 Details to Spot in This Source:</div>
+            <div style="border-top: 1px solid #cbd5e1; padding-top: 1.5px;">
+              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f172a; margin-bottom: 1px;">3 Details to Spot in This Source:</div>
               ${ktMeta.cover.clues
                 .map(
                   (c, idx) => `
-              <div style="font-size: 6.1pt; color: #1e293b; line-height: 1.16; margin-bottom: 1px; display: flex; gap: 3.5px;">
+              <div style="font-size: 7.5pt; color: #1e293b; line-height: 1.13; margin-bottom: 1px; display: flex; gap: 3.5px;">
                 <strong style="color: ${uCfg.accentPop}; flex-shrink: 0;">${idx + 1}.</strong><span>${esc(c)}</span>
               </div>`
                 )
                 .join('')}
             </div>
           </div>
-          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 3px solid ${uCfg.accentPop}; border-radius: 2px; padding: 2px 5px;">
-            <div style="font-size: 6.0pt; line-height: 1.16; color: #0f172a;">
-              <strong style="text-transform: uppercase; color: ${uCfg.accentPop}; font-size: 5.7pt;">Class Discussion:</strong> <em>${esc(ktMeta.cover.discussion)}</em>
+          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 3px solid ${uCfg.accentPop}; border-radius: 2px; padding: 2px 5px; margin-top: auto;">
+            <div style="font-size: 7.5pt; line-height: 1.14; color: #0f172a;">
+              <strong style="text-transform: uppercase; color: ${uCfg.accentPop}; font-size: 7.5pt;">Class Discussion:</strong> <em>${esc(ktMeta.cover.discussion)}</em>
             </div>
           </div>
         </div>
       </div>
 
-      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; flex-shrink: 0;">
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; flex-shrink: 0;">
         ${guideHtml}
       </div>
 
@@ -874,11 +880,11 @@ function renderFrontCover(booklet) {
         <table style="width: 100%; height: 100%; border-collapse: collapse;">
           <thead>
             <tr style="background: #0f172a; color: #ffffff; border-bottom: 1.5px solid #0f172a;">
-              <th style="padding: 2.5px 7px; text-align: left; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">
+              <th style="padding: 2px 7px; text-align: left; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">
                 Hub Topic Checklist &bull; Key Topic ${ktMeta.ktNum} (${esc(ktMeta.dateRange)})
               </th>
-              <th style="width: 13mm; padding: 2.5px 2px; text-align: center; font-size: 5.9pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">Taught</th>
-              <th style="width: 13mm; padding: 2.5px 2px; text-align: center; font-size: 5.9pt; font-weight: 900; text-transform: uppercase;">Revised</th>
+              <th style="width: 13mm; padding: 2px 2px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">Taught</th>
+              <th style="width: 13mm; padding: 2px 2px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Revised</th>
             </tr>
           </thead>
           <tbody>${plcRowsHtml}</tbody>
@@ -907,37 +913,31 @@ function renderPassageBox(src) {
 }
 
 function renderLessonSpread(lesson, booklet) {
-  const { uCfg } = booklet;
-  const lessonQr = generateQrSvg(`${HUB_BASE}/?view=lessons&unit=${uCfg.unitId}&lesson=${encodeURIComponent(lesson.slug)}`);
+  const { uCfg, ktMeta } = booklet;
+  const lessonUrl = `${HUB_BASE}/?view=lessons&unit=${uCfg.unitId}&lesson=${encodeURIComponent(lesson.slug)}`;
+  const rawWorked = ktMeta.ktNum === 1 && lesson.wbLeft === 2 ? String((lesson.stages && lesson.stages[0] && lesson.stages[0].workedExample) || uCfg.workedExampleKt1Stage1 || '') : '';
+  const colonIdx = rawWorked.indexOf(':');
+  const workedCue = rawWorked ? (colonIdx > 0 && colonIdx <= 24 ? rawWorked.slice(0, colonIdx).trim() : 'KT1 Model') : '';
+  const workedNote = rawWorked ? (colonIdx > 0 && colonIdx <= 24 ? rawWorked.slice(colonIdx + 1).trim() : rawWorked.trim()) : '';
 
-  const stagesHtml = lesson.stages
-    .map(
-      (st) => `
-      <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 2.5px; overflow: hidden; background: #ffffff;">
-        <div style="background: #f4f4f5; color: #000000; padding: 2px 6.5px; display: flex; align-items: baseline; gap: 5px; border-bottom: 1.1px solid #000000; flex-shrink: 0;">
-          <span style="background: #000000; color: #ffffff; font-size: 6.5pt; font-weight: 900; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">Stage ${st.step}</span>
-          ${st.date ? `<span style="font-size: 6.8pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(st.date)}</span><span style="font-weight: 900; font-size: 7pt;">&bull;</span>` : ''}
-          <span style="font-family: 'Georgia', serif; font-size: 7.6pt; font-weight: 700; color: #000000; line-height: 1.15; flex: 1; min-width: 0;">${esc(st.questionHeading)}</span>
-        </div>
-        ${
-          st.workedExample
-            ? `<div style="padding: 1.5px 6px; font-size: 6.1pt; line-height: 1.18; background: #f4f4f5; border-bottom: 0.9px dashed #000000; color: #000000; flex-shrink: 0;"><strong>Worked Shorthand Note:</strong> <em>${esc(st.workedExample)}</em></div>`
-            : ''
-        }
-        <div data-auto-lines data-line-height="8.5" style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: space-evenly; padding: 0 5px;"></div>
-      </div>`
-    )
-    .join('\n');
-
-  const vocabHtml = lesson.vocabBank
-    .map(
-      (term) => `
-      <div style="display: flex; align-items: center; gap: 3.5px; font-size: 6.0pt; font-weight: 700; color: #000000; line-height: 1.14; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
-        <span style="display: inline-block; width: 8px; height: 8px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-        <span style="overflow: hidden; text-overflow: ellipsis;">${esc(term)}</span>
-      </div>`
-    )
-    .join('\n');
+  const versoHtml = renderGcseOpenVerso({
+    unitId: uCfg.unitId,
+    lessonId: lesson.slug,
+    pageNum: lesson.wbLeft,
+    totalPages: 12,
+    code: lesson.code,
+    inquiryQuestion: lesson.inquiryQuestion,
+    subTitle: lesson.title,
+    textbookPages: lesson.textbookPages,
+    hubUrl: lessonUrl,
+    stages: lesson.stages,
+    spineMode: lesson.spineMode || 'chronological',
+    vocabBank: lesson.vocabBank,
+    workedCue,
+    workedNote,
+    pageStyle: 'padding: 4mm 6mm;',
+    footerHtml: renderFooter(lesson.wbLeft, booklet, 12),
+  });
 
   // Build Recto Exam Practice HTML (strictly content-neutral scaffolds, 8.5mm line pitch)
   let rectoBodyHtml = '';
@@ -1081,50 +1081,7 @@ function renderLessonSpread(lesson, booklet) {
       </div>`;
   }
 
-  return `
-  <!-- PAGE ${lesson.wbLeft}: VERSO ENQUIRY NOTES (${lesson.code}) -->
-  <div class="page page-container verso-page interior-monochrome" id="page-${lesson.wbLeft}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px; flex-shrink: 0; gap: 8px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px;">
-            <span style="font-size: 6.8pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${esc(lesson.code)} &bull; 5-Stage Enquiry Notes
-            </span>
-            <span style="font-size: 6.6pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
-              Textbook ${esc(lesson.textbookPages)}
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.8pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
-            ${esc(lesson.inquiryQuestion)}
-          </h2>
-          <div style="font-size: 6.6pt; font-weight: 700; color: #000000; line-height: 1.14;">
-            ${esc(lesson.title)}
-          </div>
-        </div>
-        <div style="display: flex; flex-direction: column; align-items: center; flex-shrink: 0;">
-          <div style="width: 12.5mm; height: 12.5mm; border: 1.1px solid #000000; padding: 1px; background: #ffffff;">${lessonQr}</div>
-          <span style="font-size: 4.6pt; font-weight: 900; text-transform: uppercase; margin-top: 1px;">Audio &bull; Quiz</span>
-        </div>
-      </div>
-
-      <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 3px; margin-bottom: 3px;">
-        ${stagesHtml}
-      </div>
-
-      <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-size: 5.9pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
-          <span>10 Core Terms</span>
-        </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
-          ${vocabHtml}
-        </div>
-      </div>
-
-      ${renderFooter(lesson.wbLeft, booklet, 12)}
-    </div>
-  </div>
+  return versoHtml + `
 
   <!-- PAGE ${lesson.wbRight}: RECTO OCR J198 EXAM PRACTICE (${lesson.code}) -->
   <div class="page page-container recto-page interior-monochrome" id="page-${lesson.wbRight}" style="padding: 4mm 6mm;">
@@ -1349,113 +1306,29 @@ function renderWorkoutAndMiniMockSpread(booklet) {
 
 function renderBackCover(booklet) {
   const { uCfg, ktMeta, lessons } = booklet;
-  const hubQr = generateQrSvg(`${HUB_BASE}/?view=lessons&unit=${uCfg.unitId}`);
-  const quizQr = generateQrSvg(`${HUB_BASE}/?view=arcade&unit=${uCfg.unitId}`);
-  const isPeriod = uCfg.studyType === 'period';
-  const mockDenom = isPeriod ? 25 : 20;
+  const allNodes = [...(booklet.centrefold.leftNodes || []), ...(booklet.centrefold.rightNodes || [])];
+  const anchorDates = allNodes.slice(0, 6).map((n) => ({
+    date: n.date,
+    event: n.title,
+  }));
 
-  const ledgerRows = lessons
-    .map((l) => {
-      const maxM = l.rectoMode === 'period_q1_q2' || l.rectoMode === 'period_q3' || l.rectoMode === 'depth_source_pair' ? 10 : 15;
-      return `
-        <tr style="border-bottom: 1px solid #cbd5e1;">
-          <td style="padding: 5px 7px; font-weight: 900; color: ${uCfg.accent}; white-space: nowrap; border-right: 1px solid #cbd5e1;">${esc(l.code)}<div style="font-size: 5.8pt; color: #64748b;">pp. ${l.wbLeft}–${l.wbRight}</div></td>
-          <td style="padding: 5px 7px; border-right: 1px solid #cbd5e1;"><div style="font-weight: 800; font-size: 7.4pt; color: #0f172a;">${esc(l.title)}</div><div style="font-family: 'Georgia', serif; font-style: italic; font-size: 6.5pt; color: #475569;">${esc(l.inquiryQuestion)}</div></td>
-          <td style="text-align: center; font-weight: 800; border-right: 1px solid #cbd5e1;">/ 5</td>
-          <td style="text-align: center; font-weight: 800; border-right: 1px solid #cbd5e1;">/ 10</td>
-          <td style="text-align: center; font-weight: 900; color: ${uCfg.accent};">/ ${maxM}</td>
-        </tr>`;
-    })
-    .join('\n');
-
-  return `
-  <!-- PAGE 12: FULL-COLOUR OUTSIDE BACK COVER -->
-  <div class="page page-container verso-page" id="page-12" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; gap: 4px;">
-      <div style="background: ${uCfg.accent}; color: #ffffff; padding: 6px 10px; border-radius: 4px; display: flex; justify-content: space-between; align-items: center;">
-        <div>
-          <div style="font-size: 6.4pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; color: #cbd5e1;">The History Revision Hub &bull; Assessment &amp; Revision Ledger</div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; margin: 1px 0 0 0; font-weight: 900;">Key Topic ${ktMeta.ktNum}: ${esc(ktMeta.title)}</h2>
-        </div>
-        <span style="background: ${uCfg.accentPop}; color: #ffffff; font-size: 6.8pt; font-weight: 900; padding: 2px 8px; border-radius: 3px; text-transform: uppercase;">${esc(ktMeta.dateRange)}</span>
-      </div>
-
-      <div style="border: 1.4px solid #0f172a; border-radius: 4px; overflow: hidden; background: #ffffff;">
-        <div style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; padding: 3.5px 8px; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; color: #0f172a;">
-          OCR GCSE (9–1) Ancient History Level Descriptors (20-Mark Essay Benchmark)
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(5, 1fr); font-size: 6.1pt; line-height: 1.2;">
-          <div style="padding: 4px 6px; border-right: 1px solid #cbd5e1;"><strong style="color:#64748b;display:block;">Level 1 (1–4m)</strong>Basic general assertions; minimal historical detail.</div>
-          <div style="padding: 4px 6px; border-right: 1px solid #cbd5e1;"><strong style="color:#475569;display:block;">Level 2 (5–8m)</strong>Simple narrative description; implicit relevance.</div>
-          <div style="padding: 4px 6px; border-right: 1px solid #cbd5e1;"><strong style="color:#0369a1;display:block;">Level 3 (9–12m)</strong>Sound factual support; mainly one-sided or asserted.</div>
-          <div style="padding: 4px 6px; border-right: 1px solid #cbd5e1;"><strong style="color:#0f766e;display:block;">Level 4 (13–16m)</strong>Balanced two-sided analysis + clear supported judgement.</div>
-          <div style="padding: 4px 6px; background: #f0fdf4;"><strong style="color:#065f46;display:block;">Level 5 (17–20m)</strong>Sustained clinching evaluation${isPeriod ? (uCfg.isTwoEraEssay ? ' across >= 2 eras' : ' + precise AO1/AO2') : ' + critical Set-Source AO3'}.</div>
-        </div>
-      </div>
-
-      <div style="border: 1.4px solid #0f172a; border-radius: 4px; overflow: hidden; background: #ffffff; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #0f172a; color: #ffffff; padding: 3.5px 8px; font-size: 6.9pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between;">
-          <span>Key Topic ${ktMeta.ktNum} Fast-Marking Progress Ledger</span>
-          <span>Target Grade: _____</span>
-        </div>
-        <table style="width: 100%; flex: 1; border-collapse: collapse; font-size: 7.0pt;">
-          <thead>
-            <tr style="background: #f8fafc; border-bottom: 1.2px solid #0f172a; font-size: 6.2pt; text-transform: uppercase;">
-              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #cbd5e1;">Enquiry</th>
-              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #cbd5e1;">Specification Topic &amp; Key Question</th>
-              <th style="width: 16mm; padding: 3.5px 3px; border-right: 1px solid #cbd5e1;">5 Stages</th>
-              <th style="width: 16mm; padding: 3.5px 3px; border-right: 1px solid #cbd5e1;">Vocab</th>
-              <th style="width: 19mm; padding: 3.5px 3px;">Exam Task</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${ledgerRows}
-            <tr style="border-bottom: 1px solid #cbd5e1; background: #f8fafc;">
-              <td style="padding: 4.5px 7px; font-weight: 900; border-right: 1px solid #cbd5e1;">KT ${ktMeta.ktNum}.W<div style="font-size:5.8pt;color:#64748b;">pp. 6–7, 10</div></td>
-              <td style="padding: 4.5px 7px; font-weight: 800; border-right: 1px solid #cbd5e1;">Centrefold Spine Canvas &amp; Consolidation Workout</td>
-              <td colspan="2" style="text-align: center; font-size: 6.3pt; font-weight: 700; border-right: 1px solid #cbd5e1;">Centrefold Checked &#9633;</td>
-              <td style="text-align: center; font-weight: 900;">/ 12</td>
-            </tr>
-            <tr style="background: #fef2f2;">
-              <td style="padding: 4.5px 7px; font-weight: 900; color: #991b1b; border-right: 1px solid #cbd5e1;">MOCK<div style="font-size:5.8pt;color:#64748b;">Page 11</div></td>
-              <td style="padding: 4.5px 7px; font-weight: 800; color: #991b1b; border-right: 1px solid #cbd5e1;">Closed-Book Evaluative Essay Mini-Mock</td>
-              <td colspan="2" style="text-align: center; font-size: 6.3pt; font-weight: 700; border-right: 1px solid #cbd5e1;">DIRT Completed &#9633;</td>
-              <td style="text-align: center; font-weight: 900; color: #991b1b;">/ ${mockDenom}</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div style="border: 1.4px solid #0f172a; border-radius: 4px; padding: 5px 9px; background: #ffffff;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
-          <strong style="font-size: 6.9pt; text-transform: uppercase; color: #0f172a;">Teacher / Peer Booklet Sign-Off &amp; Revision Priorities</strong>
-          <span style="font-size: 6.3pt; font-weight: 700; color: #475569;">Parent / Carer Initials: __________</span>
-        </div>
-        <div class="task-line" style="border-bottom-color: #64748b;"></div>
-        <div class="task-line" style="border-bottom-color: #64748b;"></div>
-        <div class="task-line" style="border-bottom-color: #64748b;"></div>
-      </div>
-
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-        <div style="border: 1.3px solid #0f172a; border-radius: 4px; padding: 4px 8px; display: flex; align-items: center; gap: 8px; background: #f8fafc;">
-          <div style="width: 14mm; height: 14mm; flex-shrink: 0; border: 1px solid #0f172a; padding: 1px; background: #ffffff;">${hubQr}</div>
-          <div>
-            <div style="font-size: 6.8pt; font-weight: 900; text-transform: uppercase; color: #0f172a;">Interactive Course Hub</div>
-            <div style="font-size: 6.0pt; color: #334155; line-height: 1.2;">Scan for Studio audio narration, Visual Story Sheets, primary sources, and interactive WAGOLLs.</div>
-          </div>
-        </div>
-        <div style="border: 1.3px solid #0f172a; border-radius: 4px; padding: 4px 8px; display: flex; align-items: center; gap: 8px; background: #f8fafc;">
-          <div style="width: 14mm; height: 14mm; flex-shrink: 0; border: 1px solid #0f172a; padding: 1px; background: #ffffff;">${quizQr}</div>
-          <div>
-            <div style="font-size: 6.8pt; font-weight: 900; text-transform: uppercase; color: #0f172a;">240-Question Quiz &amp; Arcade</div>
-            <div style="font-size: 6.0pt; color: #334155; line-height: 1.2;">Practise flashcards, gap-fills, Plenary Standoffs, and timed OCR retrieval drills on mobile or tablet.</div>
-          </div>
-        </div>
-      </div>
-
-      ${renderFooter(12, booklet, 12)}
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: uCfg.unitId,
+    examCode: `OCR ${uCfg.paperHeaderRight.split(' ')[0]}`,
+    keyTopicNum: ktMeta.ktNum,
+    title: ktMeta.title,
+    lessons: lessons.map((l) => ({
+      code: l.code,
+      subTitle: l.title,
+      enquiryQuestion: l.inquiryQuestion,
+      pages: `pp. ${l.wbLeft}&ndash;${l.wbRight}`,
+      id: l.slug,
+    })),
+    anchorDates,
+    examGuideKey: 'ocr_j198',
+    totalPages: 12,
+    footerHtml: renderFooter(12, booklet, 12),
+  });
 }
 
 function buildBookletHtml(unitId, ktId) {
@@ -1469,7 +1342,7 @@ function buildBookletHtml(unitId, ktId) {
   <title>${esc(uCfg.courseTitle)} — Key Topic ${ktMeta.ktNum} Pupil Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   <style>
     @page { size: A4 portrait; margin: 0; }
     *, *::before, *::after { box-sizing: border-box; }
@@ -1541,6 +1414,7 @@ function buildBookletHtml(unitId, ktId) {
       flex-shrink: 0;
     }
     .footer-page-num { font-weight: 900; }
+    ${getGcseBackCoverCss()}
   </style>
 </head>
 <body>
@@ -1553,20 +1427,8 @@ function buildBookletHtml(unitId, ktId) {
   ${renderBackCover(booklet)}
 
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(1, Math.floor(availablePx / lineHPx));
-        el.innerHTML = Array(count)
-          .fill('<div class="task-line" style="flex: 1; height: auto; min-height: 0; border-bottom: 1.1px solid #000000;"></div>')
-          .join('');
-      });
-    }
-    window.addEventListener('DOMContentLoaded', autoFillWritingLines);
-    if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseOpenVersoScript()}
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;
@@ -1606,6 +1468,7 @@ async function compileCourseWorkbooks(unitId, browser) {
     await page.evaluate(() => document.fonts.ready);
     await page.evaluate(() => {
       if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
+      if (typeof window.fillGcseBackCoverLines === 'function') window.fillGcseBackCoverLines();
     });
 
     const budget = await auditPageBudget(page, { pageSelector: '.page' });

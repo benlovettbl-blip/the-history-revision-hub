@@ -333,14 +333,14 @@ const KT3_LESSONS = [
     },
     exam_practice: {
       q4a: {
-        question: 'Describe two features of the Papal Interdict imposed on England between 1208 and 1213. [4 marks]',
+        question: 'Describe two features of the Interdict imposed on England between 1208 and 1213. [4 marks]',
         feature1_model:
           'One feature was the suspension of regular public worship across parishes. Church bells stayed silent, altar Mass stopped, and priests could no longer perform normal public weddings.',
         feature2_model:
           'A second feature was the restriction of burials and sacraments. Only dying confession and emergency infant baptism remained permitted, while ordinary corpses were buried silently outside consecrated churchyards.',
       },
       q4b: {
-        question: 'Explain why King John reconciled with Pope Innocent III in May 1213. [12 marks]',
+        question: 'Explain why King John reconciled with Innocent III in 1213. [12 marks]',
         stimulus: ['Fear of a French invasion by Philip II', 'The 1212 baronial assassination plot'],
         tier_l1:
           'John made peace because Philip II had ships ready to invade England with the Pope’s blessing. Also John’s own barons hated him and plotted to kill him in 1212.',
@@ -1113,7 +1113,7 @@ const KT3_LESSONS = [
     },
     exam_practice: {
       q4a: {
-        question: 'Describe two key provisions of Magna Carta sealed at Runnymede in June 1215. [4 marks]',
+        question: 'Describe two main provisions of Magna Carta at Runnymede in 1215. [4 marks]',
         feature1_model:
           'One provision limited royal financial extortion. Clause 2 capped a baron’s inheritance relief at £100, while Clause 12 banned collecting scutages or aids without the common counsel of the realm.',
         feature2_model:
@@ -1489,14 +1489,14 @@ const KT3_LESSONS = [
     },
     exam_practice: {
       q4a: {
-        question: 'Describe two problems facing Henry III’s supporters immediately after King John’s death in October 1216. [4 marks]',
+        question: 'Describe two problems of the succession at the time of King John’s death in 1216. [4 marks]',
         feature1_model:
           'One problem was the strength of French Prince Louis’s invasion. Louis held London, Westminster Abbey, and around two-thirds of English barons across wealthy eastern shires.',
         feature2_model:
           'A second problem was the king’s youth and lack of ceremony. Henry III was only nine years old, and royalists had to crown him quickly at Gloucester using his mother’s plain gold circlet without Westminster regalia.',
       },
       q4c: {
-        question: '‘King John’s death in October 1216 was the main reason why Prince Louis’s invasion of England failed.’ How far do you agree? [16 marks]',
+        question: '‘King John’s death in 1216 was the main reason why Prince Louis’s invasion of England failed.’ How far do you agree? [16 marks]',
         stimulus: ['John’s death removing baronial hatred', 'William Marshal’s role as Protector and the 1216 Magna Carta reissue'],
         tier_l1:
           'John died at Newark Castle in October 1216, so rebels did not hate little Henry III anymore. Also William Marshal reissued Magna Carta in November 1216 and won the Battle of Lincoln.',

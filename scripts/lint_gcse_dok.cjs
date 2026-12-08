@@ -32,6 +32,23 @@ const STRICT_EXAM_STEM_UNITS = new Set([
   'weimar_nazi_germany',
   'usa',
   'russia_soviet_union',
+  'cme_new',
+  'gcse_cold_war',
+  'anglo_saxon_norman',
+  'richard_and_john',
+  'american_west',
+  'aqa_germany',
+  'aqa_conflict_interwar',
+  'aqa_conflict_ww1',
+  'aqa_cold_war',
+  'aqa_health_people',
+  'aqa_elizabethan_england',
+  'aqa_america_opportunity',
+  'aqa_norman_england',
+  'ocr_persian_empire',
+  'ocr_alexander',
+  'ocr_foundations_of_rome',
+  'ocr_cleopatra',
 ]);
 const examArgs = [path.join(__dirname, 'audit_exam_question_spec_lock.cjs')];
 if (unitId) examArgs.push(unitId);

@@ -708,7 +708,7 @@ const KT2_LESSONS = [
     ],
     exam_practice: {
       q4: {
-        question: 'Describe two ways in which FDR tried to help unemployed Americans during the First and Second New Deal. [4 marks]',
+        question: 'Describe two ways in which FDR tried to help unemployed Americans during the New Deal. [4 marks]',
         feature1_model:
           'One way was through the Civilian Conservation Corps (CCC), which housed nearly three million jobless young men in forest camps and sent twenty-five dollars monthly back to their families.',
         feature2_model:

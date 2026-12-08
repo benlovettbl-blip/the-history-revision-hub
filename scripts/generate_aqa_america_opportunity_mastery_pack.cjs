@@ -49,7 +49,7 @@ const MOCK_PAPERS = [
     msId: 'aqa_america_opportunity_mock_1_markscheme',
     seriesLabel: 'Hub Summative Mock Paper 1',
     subtitle: '1920s Boom & Women, Great Depression (1929–32), Post-War America & Causes of the 1920s Boom',
-    interpTopic: 'the changing lives of women in the United States during the 1920s',
+    interpTopic: 'the changing lives of women in America during the 1920s',
     interpA: {
       label: 'Interpretation A',
       author: 'New York Magazine Feature (1926)',
@@ -63,17 +63,17 @@ const MOCK_PAPERS = [
       text: 'Flapper independence reached mainly affluent young women in northern cities. Most American wives lacked rural electricity, still shouldered heavy housework, earned roughly half of male factory wages, and found traditional churches and Black women’s exclusions virtually unchanged.',
     },
     q1: {
-      stem: 'How does Interpretation B differ from Interpretation A about the changing lives of women in the United States during the 1920s? Explain your answer based on what it says in Interpretations A and B.',
+      stem: 'How does Interpretation B differ from Interpretation A about the changing lives of women in America during the 1920s? Explain your answer based on what it says in Interpretations A and B.',
       model:
         '<p>Interpretation A presents 1920s American women as thoroughly liberated, claiming that shorter skirts, the vote, and electric appliances freed women to enter offices, drive, smoke, and enjoy “full equality with men”. By contrast, Interpretation B argues that change remained narrow and uneven, insisting that “flapper independence reached mainly affluent young women in northern cities”, while most women lacked rural electricity, earned half of male factory wages, continued heavy housework, and saw traditional attitudes and racial exclusions unchanged.</p>',
     },
     q2: {
-      stem: 'Why might the authors of Interpretations A and B have a different interpretation about the changing lives of women in the United States during the 1920s? Explain your answer using Interpretations A and B and your contextual knowledge.',
+      stem: 'Why might the authors of Interpretations A and B have a different interpretation about the changing lives of women in America during the 1920s? Explain your answer using Interpretations A and B and your contextual knowledge.',
       model:
         '<p>The two interpretations differ because of their contrasting audiences, dates, and sources of evidence. Interpretation A came from a commercial 1926 New York fashion magazine aimed at wealthier urban readers buying modern clothes, cosmetics, and electrical goods, giving it a strong motive to highlight glamorous city flappers while ignoring rural poverty. By contrast, Interpretation B was written in 2018 by an independent social historian with access to nationwide census pay statistics, rural surveys, and Black women’s records, enabling a balanced comparison across class, region, and race.</p>',
     },
     q3: {
-      stem: 'Which interpretation gives the more convincing opinion about the changing lives of women in the United States during the 1920s? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.',
+      stem: 'Which interpretation gives the more convincing opinion about the changing lives of women in America during the 1920s? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.',
       model:
         '<p>Interpretation A is convincing in capturing real breakthroughs experienced by middle-class urban women in the 1920s. Ratification of the Nineteenth Amendment (1920) granted women the national vote, female clerical workers and telephone operators surged from two million to over ten million employed women, and household ownership of irons and washing machines rose rapidly in electrified towns. Unmarried urban “flappers” cut their hair, drove Model T cars, danced the Charleston, and rejected strict chaperones.</p><p>Nevertheless, Interpretation B is substantially more convincing overall because it reflects the limits faced by the clear majority of women. Across southern and Midwest farms, over 80% of rural households lacked electricity in 1929, leaving women hauling water and scrubbing laundry by hand. Even working women rarely escaped lower-paid secretarial or textile mill jobs—earning around 55% of male wages—while state legislatures and unions remained male-dominated. Moreover, fundamentalist Bible Belt churches denounced flappers through groups like the Anti-Flirt Club, and southern Black women remained stripped of voting rights by poll taxes and restricted mainly to poorly paid domestic service. Therefore, Interpretation B provides the far more accurate nationwide assessment.</p>',
     },
@@ -91,7 +91,7 @@ const MOCK_PAPERS = [
     },
     q6: {
       tag: 'Part 1.1: Reasons for the 1920s Economic ‘Boom’',
-      stem: 'Which of the following was the more important reason for the 1920s economic ‘boom’ in the United States:',
+      stem: 'Which of the following was the more important reason for the 1920s economic ‘boom’ in America:',
       bullets: ['Republican government policies (low taxes, tariffs and laissez-faire)', 'Henry Ford’s mass production and new hire-purchase credit?'],
       model:
         '<p>Republican government policies created vital domestic protection and business confidence after 1920. Presidents Warren Harding and Calvin Coolidge followed laissez-faire principles summed up as “the business of America is business”, leaving corporations lightly regulated and weak against trade unions. Simultaneously, Treasury Secretary Andrew Mellon cut federal income and corporate taxes so wealthy investors poured capital into new factories, while the 1922 Fordney-McCumber Tariff raised import duties up to forty per cent—shielding American manufacturers from cheaper European competition and reserving the vast home market for US firms.</p><p>However, Henry Ford’s moving assembly line and hire-purchase credit directly drove the consumer demand that turned factories into booming engines. At Highland Park and River Rouge, Ford timed single repetitive tasks on moving belts, dropping Model T prices from $850 to $295 and turning out one car every ten seconds by 1925—supporting four million jobs across steel, rubber, glass, petrol, and road building. Alongside this, “buy now, pay later” hire purchase let ordinary households acquire cars, radios, and refrigerators with small deposits—buying roughly sixty percent of cars and eighty percent of radios on credit.</p><p>These two forces worked in tandem: Republican tax cuts and protective tariffs gave industrialists capital and domestic market space, yet goods would have piled up unsold without affordable mass-production prices and credit. Overall, Ford’s mass production and hire purchase were the more dynamic direct driver of the consumer ‘boom’, because falling prices and instalment buying turned luxury inventions into everyday purchases for millions.</p>',
@@ -103,7 +103,7 @@ const MOCK_PAPERS = [
     msId: 'aqa_america_opportunity_mock_2_markscheme',
     seriesLabel: 'Hub Summative Mock Paper 2',
     subtitle: 'Prohibition Debate (1920–33), 1920s Immigration Quotas, WWII Home Front & Civil Rights vs Black Power',
-    interpTopic: 'the impact of Prohibition on the United States between 1920 and 1933',
+    interpTopic: 'the impact of Prohibition on America between 1920 and 1933',
     interpA: {
       label: 'Interpretation A',
       author: 'Anti-Saloon League Speaker (1925)',
@@ -117,23 +117,23 @@ const MOCK_PAPERS = [
       text: 'Far from purifying America, Prohibition turned millions of citizens into routine lawbreakers. Only 1,500 poorly paid federal agents could not guard borders or 30,000 New York speakeasies, handing Al Capone’s violent Chicago Outfit immense bootlegging profits while corrupting police and mayors.',
     },
     q1: {
-      stem: 'How does Interpretation B differ from Interpretation A about the impact of Prohibition on the United States between 1920 and 1933? Explain your answer based on what it says in Interpretations A and B.',
+      stem: 'How does Interpretation B differ from Interpretation A about the impact of Prohibition on America between 1920 and 1933? Explain your answer based on what it says in Interpretations A and B.',
       model:
         '<p>Interpretation A argues that Prohibition brought clear social benefits, claiming alcohol use dropped, factory attendance improved, and working families enjoyed quieter streets and saved more money. By contrast, Interpretation B portrays Prohibition as a destructive failure that turned millions into lawbreakers, explaining that 1,500 poorly paid federal agents failed to police borders or 30,000 New York speakeasies—instead handing Al Capone’s gang vast profits while corrupting police and city officials.</p>',
     },
     q2: {
-      stem: 'Why might the authors of Interpretations A and B have a different interpretation about the impact of Prohibition on the United States between 1920 and 1933? Explain your answer using Interpretations A and B and your contextual knowledge.',
+      stem: 'Why might the authors of Interpretations A and B have a different interpretation about the impact of Prohibition on America between 1920 and 1933? Explain your answer using Interpretations A and B and your contextual knowledge.',
       model:
         '<p>They hold opposing views because of their contrasting dates, roles, and motives. Interpretation A was delivered in 1925 by a temperance campaigner from the Anti-Saloon League speaking to supportive church congregations; their goal was to defend the Eighteenth Amendment before disillusionment peaked with the 1929 St Valentine’s Day Massacre. Conversely, Interpretation B was written in 2020 by a modern academic historian with full hindsight of the 1933 Twenty-First Amendment repeal and access to government treasury and police corruption records.</p>',
     },
     q3: {
-      stem: 'Which interpretation gives the more convincing opinion about the impact of Prohibition on the United States between 1920 and 1933? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.',
+      stem: 'Which interpretation gives the more convincing opinion about the impact of Prohibition on America between 1920 and 1933? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.',
       model:
         '<p>Interpretation A has limited validity regarding early consumption trends and small rural communities. Immediately after the Volstead Act took effect in January 1920, recorded per-capita alcohol consumption initially dropped by roughly half, saloons closed across rural Bible Belt towns, and arrests for public drunkenness fell briefly in small towns where temperance beliefs were already strong.</p><p>However, Interpretation B is far more convincing overall because national enforcement collapsed rapidly in major cities and fuelled violent organised crime. Congress funded only around 1,500–3,000 federal dry agents on low salaries, inviting widespread bribery—as former agent George Remus demonstrated when quitting to become a millionaire bootlegger. Tens of thousands of illegal speakeasies operated openly from Manhattan to Chicago, while moonshiners poisoned thousands with toxic industrial alcohol. Most damagingly, criminal syndicates led by Al Capone’s Chicago Outfit earned $60 million annually from beer, bribed judges and Mayor “Big Bill” Thompson, and murdered over two hundred rivals—culminating in the 1929 St Valentine’s Day Massacre. Once the Great Depression struck, losing alcohol tax revenues became unaffordable, leading FDR and Congress to pass the 1933 Twenty-First Amendment—confirming Interpretation B’s verdict.</p>',
     },
     q4: {
       tag: 'Part 1.4: Immigration Restrictions in the 1920s',
-      stem: 'Describe two ways in which immigration to the United States was restricted during the 1920s.',
+      stem: 'Describe two ways in which immigration to America was restricted during the 1920s.',
       f1: 'One restriction was the 1921 Emergency Quota Act, which ended America’s nineteenth-century “Open Door” by capping annual arrivals from any country at just three percent of that nationality’s population living in the US in 1910.',
       f2: 'A second restriction was the 1924 National Origins Act, which tightened the cap to two percent based on the older 1890 census—deliberately slashing southern and eastern European visas while banning Asian immigration completely.',
     },
@@ -157,7 +157,7 @@ const MOCK_PAPERS = [
     msId: 'aqa_america_opportunity_mock_3_markscheme',
     seriesLabel: 'Hub Summative Mock Paper 3',
     subtitle: 'Great Society Evaluation (1964–68), Bonus Army & Dust Bowl, McCarthyism & New Deal vs WWII Recovery',
-    interpTopic: 'the success of President Lyndon B. Johnson’s Great Society reforms between 1964 and 1968',
+    interpTopic: 'the success of Lyndon B. Johnson’s Great Society reforms between 1964 and 1968',
     interpA: {
       label: 'Interpretation A',
       author: 'Former Great Society Official (1979 Memoir)',
@@ -171,23 +171,23 @@ const MOCK_PAPERS = [
       text: 'While Medicare endured, Great Society ambitions faltered quickly under soaring federal spending commitments and fierce conservative backlash. Federal anti-poverty funds never matched the scale of urban ghetto unemployment exposed by the 1968 Kerner Report, leaving deep inner-city poverty intact.',
     },
     q1: {
-      stem: 'How does Interpretation B differ from Interpretation A about the success of President Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer based on what it says in Interpretations A and B.',
+      stem: 'How does Interpretation B differ from Interpretation A about the success of Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer based on what it says in Interpretations A and B.',
       model:
         '<p>Interpretation A celebrates the Great Society as an enduring social triumph that fulfilled the New Deal, claiming Medicare and Medicaid gave healthcare dignity, Head Start prepared poor children for school, and poverty fell steeply. In contrast, Interpretation B argues that while Medicare lasted, Johnson’s reforms faltered under heavy budget pressures and conservative opposition, insisting that anti-poverty funding was too limited to cure urban ghetto unemployment exposed by the 1968 Kerner Report.</p>',
     },
     q2: {
-      stem: 'Why might the authors of Interpretations A and B have a different interpretation about the success of President Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer using Interpretations A and B and your contextual knowledge.',
+      stem: 'Why might the authors of Interpretations A and B have a different interpretation about the success of Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer using Interpretations A and B and your contextual knowledge.',
       model:
         '<p>Their interpretations diverge because of their contrasting backgrounds, dates, and sources. Interpretation A was written in 1979 by a former Great Society administrator from the Office of Economic Opportunity, who had personal pride and loyalty to LBJ’s War on Poverty and therefore focused on positive health and education programmes. Conversely, Interpretation B was written in 2021 by an independent political historian consulting long-term federal treasury budgets and the 1968 Kerner Commission findings to evaluate why inner-city poverty endured.</p>',
     },
     q3: {
-      stem: 'Which interpretation gives the more convincing opinion about the success of President Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.',
+      stem: 'Which interpretation gives the more convincing opinion about the success of Lyndon B. Johnson’s Great Society reforms between 1964 and 1968? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B.',
       model:
         '<p>Interpretation A is strongly supported by the legislative scale of Johnson’s 1964–68 reforms. Drawing on overwhelming 1964 election majorities, LBJ signed the Economic Opportunity Act creating Head Start preschools and Job Corps training, launched 1965 Medicare for over-65s and Medicaid for low-income families, increased federal school aid, and introduced urban housing grants—helping pull overall US poverty rates down from roughly 19% in 1964 to around 12% by 1969.</p><p>However, Interpretation B is more convincing overall because it captures why Johnson’s War on Poverty failed to transform entrenched urban inequality. As foreign defence commitments drained federal budgets after 1965, domestic anti-poverty programmes were starved of resources, while Republicans and southern Democrats blocked deeper structural jobs bills. Crucially, dead-end city unemployment and segregated housing persisted across northern cities such as Watts (1965) and Detroit (1967)—just as the 1968 Kerner Report warned that America was still moving toward “two societies, one black, one white—separate and unequal”. Therefore, Interpretation B gives the fuller assessment combining durable healthcare gains with unfinished urban limits.</p>',
     },
     q4: {
       tag: 'Part 3.4: The Women’s Movement (1963–1973)',
-      stem: 'Describe two achievements of the women’s movement in the United States between 1963 and 1973.',
+      stem: 'Describe two achievements of the women’s movement in America between 1963 and 1973.',
       f1: 'One achievement was winning major legal and educational protections against sex discrimination. After Betty Friedan and NOW campaigned publicly—including the 1970 Women’s Strike for Equality—Congress passed the 1972 Education Amendments (Title IX), banning sex discrimination in university admissions and athletics.',
       f2: 'A second achievement was constitutional progress culminating in January 1973. Congress passed the Equal Rights Amendment for state ratification in 1972, and in January 1973 the Supreme Court ruled in Roe v. Wade that women held a constitutional right to access safe, legal abortion.',
     },
@@ -199,7 +199,7 @@ const MOCK_PAPERS = [
     },
     q6: {
       tag: 'Part 2.2–2.4: Recovery From the Great Depression (1933–45)',
-      stem: 'Which of the following was the more important reason why the United States recovered from the Great Depression between 1933 and 1945:',
+      stem: 'Which of the following was the more important reason why America recovered from the Great Depression between 1933 and 1945:',
       bullets: ['Franklin D. Roosevelt’s New Deal Alphabet Agencies and reforms (1933–1939)', 'American industrial mobilisation for the Second World War (1939–1945)?'],
       model:
         '<p>FDR’s New Deal stabilised collapsing capitalism and restored hope to millions during the worst years of the slump. In his 1933 Hundred Days, the Emergency Banking Act and Fireside Chats halted bank panics and rescued customer savings, while the CCC gave 2.5 million young men forestry wages, TVA dams brought electricity to the Tennessee Valley, and the WPA employed 8.5 million building schools, roads, and murals. Alongside the 1935 Wagner Act protecting industrial unions and the Social Security Act introducing federal pensions, FDR cut joblessness from 25% in 1933 down toward 14% by 1937—showing federal relief halted starvation and prevented total social breakdown.</p><p>However, the New Deal did not end mass unemployment permanently; indeed, when FDR trimmed relief spending in 1937, the “Roosevelt Recession” pushed unemployment right back above ten million (19%) in 1938. Full recovery arrived only after war erupted in Europe in 1939 and the US joined in December 1941. Lend-Lease orders and the War Production Board pumped unprecedented federal billions into Detroit tanks, Willow Run bombers, and Pacific shipyards—lifting industrial output dramatically, wiping out unemployment altogether by 1943, and raising real farm and factory incomes across every region.</p><p>Both phases played distinct roles: New Deal banking, infrastructure, and union laws kept factories, farms, and workers afloat during the 1930s so America possessed a healthy industrial base when war came. Overall, however, Second World War industrial mobilisation was decisively more important in achieving complete economic recovery, because only massive wartime government spending finally eliminated mass unemployment where peacetime New Deal budgets had stalled in 1938.</p>',

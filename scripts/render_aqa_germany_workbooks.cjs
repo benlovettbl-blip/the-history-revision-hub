@@ -27,6 +27,12 @@ const { execSync } = require('child_process');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { renderVersoLessonQr, generateQrSvg } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
@@ -328,7 +334,7 @@ function renderClassicFooter(pageNum) {
   }
   return `
       <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left;">The History Revision Hub &bull; Golden-Template Pupil Workbook (Parts 1–3)</span>
+        <span class="footer-quip" style="text-align: left;">The History Revision Hub &bull; GCSE Pupil Workbook (Parts 1–3)</span>
         <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
       </div>`;
 }
@@ -360,14 +366,14 @@ function renderFrontCover() {
     if (row.partHeader) {
       return `
       <tr style="background: #eef2ff; border-bottom: 1px solid #94a3b8;">
-        <td colspan="3" style="padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.3px;">
+        <td colspan="3" style="padding: 1.8px 6px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.25px; line-height: 1.14;">
           ${esc(row.partHeader)}
         </td>
       </tr>`;
     }
     return `
       <tr style="border-bottom: 0.8px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 2.2px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; line-height: 1.15; color: #0f172a; border-right: 1px solid #cbd5e1;">
+        <td style="padding: 1.8px 6px; font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.16; color: #0f172a; border-right: 1px solid #cbd5e1;">
           <strong style="color: #1e3a5f;">Part ${row.code}</strong> &bull; ${esc(row.title)} <span style="color: #64748b; font-weight: 600;">(${row.pp})</span>
         </td>
         <td style="width: 13mm; text-align: center; vertical-align: middle; border-right: 1px solid #cbd5e1;">
@@ -380,58 +386,58 @@ function renderFrontCover() {
   }).join('');
 
   const qStrip = [
-    ['Q1 &bull; How Differ', '4m', '#0369a1', '#e0f2fe', 'Content comparison ONLY using Interp A &amp; B (zero provenance).'],
+    ['Q1 &bull; How Differ', '4m', '#0369a1', '#e0f2fe', 'Content comparison ONLY using Interp A &amp; B (0 provenance).'],
     ['Q2 &bull; Why Differ', '4m', '#0f766e', '#ccfbf1', 'Provenance ONLY: author, date, purpose, audience or hindsight.'],
     ['Q3 &bull; Convincing', '8m', '#1e3a5f', '#dbeafe', 'Test BOTH A &amp; B against own contextual knowledge + verdict.'],
-    ['Q4 &bull; Describe 2', '4m', '#b45309', '#fef3c7', 'Two separate problems/features with factual detail (2&times;2m).'],
-    ['Q5 &bull; In What Ways', '8m', '#7c2d12', '#ffedd5', 'Developed impact across groups or change over time.'],
-    ['Q6 &bull; Two Bullets', '12m', '#991b1b', '#fee2e2', 'Analyse BOTH printed bullets + link + decisive verdict (0 SPaG).'],
+    ['Q4 &bull; Describe 2', '4m', '#b45309', '#fef3c7', 'Two distinct problems/features with factual detail (2&times;2m).'],
+    ['Q5 &bull; In What Ways', '8m', '#7c2d12', '#ffedd5', 'Developed impact across social groups or change over time.'],
+    ['Q6 &bull; Two Bullets', '12m', '#991b1b', '#fee2e2', 'Analyse BOTH printed bullets + link + verdict (0 SPaG).'],
   ]
     .map(
       ([title, m, col, bg, desc]) => `
-      <div style="border: 1.1px solid #0f172a; border-top: 2.5px solid ${col}; border-radius: 3px; padding: 2.5px 5px; background: #ffffff;">
+      <div style="border: 1.1px solid #0f172a; border-top: 2.5px solid ${col}; border-radius: 3px; padding: 2px 5px; background: #ffffff;">
         <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; margin-bottom: 1px;">
-          <strong style="font-size: 6.2pt; color: #0f172a; text-transform: uppercase;">${title}</strong>
-          <span style="font-size: 5.7pt; font-weight: 900; background: ${bg}; color: ${col}; padding: 0.5px 3.5px; border-radius: 2px;">${m}</span>
+          <strong style="font-size: 7.5pt; color: #0f172a; text-transform: uppercase;">${title}</strong>
+          <span style="font-size: 7.5pt; font-weight: 900; background: ${bg}; color: ${col}; padding: 0.5px 3.5px; border-radius: 2px;">${m}</span>
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 5.7pt; color: #334155; line-height: 1.14;">${desc}</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.14;">${desc}</div>
       </div>`,
     )
     .join('');
 
   return `
-  <div class="page page-container front-cover-page" id="page-1" style="padding: 5mm 7mm; background: #ffffff;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 4.5px;">
+  <div class="page page-container front-cover-page" id="page-1" style="padding: 4.5mm 6.5mm; background: #ffffff;">
+    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 3.5px;">
       <!-- 1. Department & Exam Board Masthead -->
-      <div data-department-name="The History Department" style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2.5px solid #1e3a5f; padding-bottom: 3px; flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.5px;">
+      <div data-department-name="The History Department" style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2.5px solid #1e3a5f; padding-bottom: 2.5px; flex-shrink: 0;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.5px;">
           <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 800; color: #ffffff; background: #1e3a5f; padding: 1.5px 8px; border-radius: 2px; text-transform: uppercase;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #ffffff; background: #1e3a5f; padding: 1.5px 8px; border-radius: 2px; text-transform: uppercase;">
           AQA GCSE (9–1) History &bull; Paper 1A (8145/1A/B)
         </div>
       </div>
 
       <!-- 2. Main Hero Title & Pupil Identity Bar -->
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #ffffff; border-radius: 4px; padding: 7px 11px; flex-shrink: 0;">
+      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #ffffff; border-radius: 4px; padding: 5.5px 10px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;">
           <div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px; color: #fcd34d; margin-bottom: 2px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #fcd34d; margin-bottom: 1.5px;">
               PERIOD STUDY PUPIL WORKBOOK (32 PAGES &bull; ALL 12 ENQUIRIES)
             </div>
-            <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 18pt; font-weight: 900; margin: 0 0 2px 0; line-height: 1.08; color: #ffffff;">
+            <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 16.5pt; font-weight: 900; margin: 0 0 1.5px 0; line-height: 1.06; color: #ffffff;">
               Germany, 1890–1945: Democracy &amp; Dictatorship
             </h1>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #e2e8f0; font-weight: 500;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; color: #e2e8f0; font-weight: 500;">
               Kaiser Wilhelm II &bull; Weimar Republic &bull; Great Depression &bull; Nazi Dictatorship, Total War &amp; Resistance
             </div>
           </div>
-          <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 3px; border-radius: 3px; flex-shrink: 0;">
-            <div style="width: 14mm; height: 14mm;">${hubQr}</div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 4.9pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; App</span>
+          <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2.5px; border-radius: 3px; flex-shrink: 0;">
+            <div style="width: 13mm; height: 13mm;">${hubQr}</div>
+            <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; App</span>
           </div>
         </div>
-        <div style="display: grid; grid-template-columns: 1.4fr 0.9fr 0.7fr; gap: 8px; margin-top: 6px; padding-top: 5px; border-top: 1px solid rgba(255,255,255,0.28); font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 700;">
+        <div style="display: grid; grid-template-columns: 1.4fr 0.9fr 0.7fr; gap: 8px; margin-top: 4px; padding-top: 4px; border-top: 1px solid rgba(255,255,255,0.28); font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 700;">
           <div style="display: flex; align-items: baseline; gap: 5px;"><span>Name:</span><span class="line" style="flex: 1; border-bottom: 1.2px solid #ffffff; height: 10px; display: inline-block;"></span></div>
           <div style="display: flex; align-items: baseline; gap: 5px;"><span>Class:</span><span class="line" style="flex: 1; border-bottom: 1.2px solid #ffffff; height: 10px; display: inline-block;"></span></div>
           <div style="display: flex; align-items: baseline; gap: 5px;"><span>Target:</span><span class="line" style="flex: 1; border-bottom: 1.2px solid #ffffff; height: 10px; display: inline-block;"></span></div>
@@ -439,30 +445,30 @@ function renderFrontCover() {
       </div>
 
       <!-- 3. Balanced Multi-Perspective Documentary Cover Feature -->
-      <div style="display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 8px; border: 1.4px solid #0f172a; border-radius: 4px; padding: 6px; background: #f8fafc; flex-shrink: 0;">
+      <div style="display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 7px; border: 1.4px solid #0f172a; border-radius: 4px; padding: 5px; background: #f8fafc; flex-shrink: 0;">
         <div style="display: flex; flex-direction: column;">
-          <div style="height: 55mm; background: #0f172a; border-radius: 3px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+          <div style="height: 41mm; background: #0f172a; border-radius: 3px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
             <img src="${coverB64}" alt="Berlin citizens rallying in December 1918 under a banner supporting the Ebert-Scheidemann government against political terror" style="width: 100%; height: 100%; object-fit: contain;">
           </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 5.7pt; color: #334155; margin-top: 2.5px; line-height: 1.18;">
-            <strong>Archival Plate:</strong> Berlin Citizens’ Pro-Democracy Demonstration (December 1918, Public Domain) — banner reads <em>“For the Ebert-Scheidemann Government, Against Terror!”</em>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; margin-top: 2px; line-height: 1.15;">
+            <strong>Archival Plate:</strong> Berlin Pro-Democracy Rally (Dec 1918, Public Domain) — <em>“For Ebert-Scheidemann, Against Terror!”</em>
           </div>
         </div>
-        <div style="display: flex; flex-direction: column; justify-content: space-between; font-family: 'Inter', sans-serif;">
+        <div style="display: flex; flex-direction: column; justify-content: flex-start; gap: 5px; font-family: 'Inter', sans-serif;">
           <div>
-            <div style="font-size: 6.4pt; font-weight: 900; text-transform: uppercase; color: #b45309; letter-spacing: 0.4px; margin-bottom: 2px;">
-              Primary Evidence Pre-Flight &bull; 3 Details to Spot
+            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #b45309; letter-spacing: 0.3px; margin-bottom: 1.5px;">
+              Look Closely &bull; 3 Details to Spot
             </div>
-            <ul style="margin: 0 0 4px 0; padding-left: 13px; font-size: 6.5pt; line-height: 1.25; color: #0f172a;">
-              <li style="margin-bottom: 2px;">Ordinary Berlin men and women marching together in winter coats during Germany’s fragile 1918 transition from monarchy to republic.</li>
-              <li style="margin-bottom: 2px;">Placard rallying public backing for moderate socialist leaders Ebert and Scheidemann against street violence from political extremes.</li>
-              <li>Musicians on a decorated vehicle highlighting civic optimism just weeks before January 1919 democratic elections.</li>
+            <ul style="margin: 0; padding-left: 13px; font-size: 7.5pt; line-height: 1.18; color: #0f172a;">
+              <li style="margin-bottom: 1.5px;">Ordinary men and women marching during Germany’s fragile 1918 shift from monarchy to republic.</li>
+              <li style="margin-bottom: 1.5px;">Placard backing moderate leaders Ebert and Scheidemann against political street violence.</li>
+              <li>Musicians highlighting civic hope weeks before January 1919 democratic elections.</li>
             </ul>
           </div>
-          <div style="border: 1.2px solid #1e3a5f; border-left: 3.5px solid #b45309; background: #ffffff; border-radius: 3px; padding: 4px 6px;">
-            <div style="font-size: 6.0pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 1px;">Class Discussion Prompt</div>
-            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.4pt; font-weight: 700; font-style: italic; color: #0f172a; line-height: 1.22;">
-              Why did ordinary Germans embrace democratic reform in 1918–19, yet lose that democracy to dictatorship within fifteen years?
+          <div style="border: 1.2px solid #1e3a5f; border-left: 3.5px solid #b45309; background: #ffffff; border-radius: 3px; padding: 3.5px 6px;">
+            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 1px;">Class Discussion Prompt</div>
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.8pt; font-weight: 700; font-style: italic; color: #0f172a; line-height: 1.16;">
+              Why did ordinary Germans embrace democratic reform in 1918–19, yet lose that democracy within fifteen years?
             </div>
           </div>
         </div>
@@ -470,16 +476,16 @@ function renderFrontCover() {
 
       <!-- 4. Personal Learning Checklist (3 Parts of AQA 8145/1A/B) -->
       <div style="border: 1.3px solid #0f172a; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #1e3a5f; color: #ffffff; padding: 2.5px 7px; font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between; flex-shrink: 0;">
+        <div style="background: #1e3a5f; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between; flex-shrink: 0;">
           <span>AQA GCSE 8145/1A/B Personal Learning Checklist (1890–1945)</span>
           <span>Tick as You Master Each Part</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; flex: 1;">
           <thead>
-            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 6.0pt; text-transform: uppercase; color: #0f172a;">
-              <th style="padding: 2px 6px; text-align: left; border-right: 1px solid #cbd5e1;">Specification Part &amp; Mandatory Content</th>
-              <th style="padding: 2px; text-align: center; border-right: 1px solid #cbd5e1; width: 13mm;">Taught</th>
-              <th style="padding: 2px; text-align: center; width: 13mm;">Revised</th>
+            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase; color: #0f172a;">
+              <th style="padding: 1.5px 6px; text-align: left; border-right: 1px solid #cbd5e1;">Specification Part &amp; Mandatory Content</th>
+              <th style="padding: 1.5px; text-align: center; border-right: 1px solid #cbd5e1; width: 13mm;">Taught</th>
+              <th style="padding: 1.5px; text-align: center; width: 13mm;">Revised</th>
             </tr>
           </thead>
           <tbody>${plcRowsHtml}</tbody>
@@ -488,11 +494,11 @@ function renderFrontCover() {
 
       <!-- 5. 6-Cell AQA Paper 1 Section A (40 Marks • 60 Mins • 0 SPaG) Exam Guide Strip -->
       <div style="flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 2px; display: flex; justify-content: space-between;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 1.5px; display: flex; justify-content: space-between;">
           <span>AQA Paper 1 Section A (8145/1A/B) Exam Question Tariffs</span>
           <span>Total: 40 Marks &bull; 60 Minutes &bull; 0 SPaG Marks</span>
         </div>
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;">
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5px;">
           ${qStrip}
         </div>
       </div>
@@ -505,60 +511,31 @@ function renderFrontCover() {
 function renderLessonSpread(cfg) {
   const lessonUrl = `${HUB_BASE}/?view=lessons&unit=aqa_germany&lesson=${cfg.lessonId}`;
   const isThematic = cfg.spineMode === 'thematic';
-
-  const stagesHtml = cfg.stages
-    .map((st) => {
-      const pillText = isThematic ? st.theme || st.date : st.date;
-      const badgeHtml = pillText
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.3px 4.5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-        : '';
-
-      const workedStage1 =
-        cfg.leftPage === 2 && st.step === 1
-          ? `<div style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: flex-start; padding: 0 5px;">
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-style: italic; color: #334155;">
-                 <strong style="font-style: normal; color: #000000; margin-right: 4px;">[MODELLED STAGE 1 SHORTHAND]:</strong> 1890: Wilhelm II dismisses Bismarck &rarr; appoints Chancellor &amp; controls army/foreign policy
-               </div>
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-style: italic; color: #334155;">
-                 Reichstag elected by men 25+ &rarr; controls budgets &amp; laws; Prussian Junker elites dominate army &amp; Bundesrat
-               </div>
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000;"></div>
-             </div>`
-          : `<div data-auto-lines data-line-height="8.5" style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: flex-start; padding: 0 5px;"></div>`;
-
-      return `
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 2.5px; overflow: hidden; background: #ffffff;">
-          <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2.5px 7px; display: flex; align-items: baseline; gap: 5.5px; border-bottom: 1.2px solid #000000; flex-shrink: 0;">
-            <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-              Stage ${st.step}
-            </span>
-            ${badgeHtml}
-            ${pillText ? '<span style="font-weight: 900; font-size: 7.3pt; flex-shrink: 0;">&bull;</span>' : ''}
-            <span style="font-family: 'Georgia', serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.16; white-space: normal; flex: 1; min-width: 0;">
-              ${st.questionHeading}
-            </span>
-          </div>
-          ${workedStage1}
-        </div>`;
-    })
-    .join('\n');
-
-  const vocabItemsHtml = cfg.vocabBank
-    .slice(0, 10)
-    .map(
-      (term) => `
-      <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap;">
-        <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-        <span>${esc(term)}</span>
-      </div>`,
-    )
-    .join('\n');
-
   const isInterp = cfg.rectoMode.startsWith('interp_');
   const totalMarks = cfg.task1.marks + cfg.task2.marks;
   const totalMins = totalMarks === 16 ? 20 : 15;
+
+  const versoHtml = renderGcseOpenVerso({
+    unitId: 'aqa_germany',
+    lessonId: cfg.lessonId,
+    pageNum: cfg.leftPage,
+    totalPages: TOTAL_PAGES,
+    code: `${cfg.code} &bull; Enquiry ${String(cfg.num).padStart(2, '0')}`,
+    inquiryQuestion: cfg.inquiryQuestion,
+    subTitle: cfg.subTitle,
+    textbookPages: cfg.textbookPages,
+    hubUrl: lessonUrl,
+    stages: cfg.stages,
+    spineMode: cfg.spineMode,
+    vocabBank: cfg.vocabBank,
+    workedCue: cfg.leftPage === 2 ? '1890 Kaiser' : '',
+    workedNote:
+      cfg.leftPage === 2
+        ? 'Dismisses Bismarck &rarr; controls army &amp; policy; 25+ men elect Reichstag; Junkers control Bundesrat'
+        : '',
+    pageStyle: 'padding: 4mm 6mm;',
+    footerHtml: renderClassicFooter(cfg.leftPage),
+  });
 
   const interpStripHtml =
     isInterp && cfg.interpretations.length >= 2
@@ -620,52 +597,7 @@ function renderLessonSpread(cfg) {
         <strong>Bridge From Left Page:</strong> Draw evidence from Stages 1–5 &bull; <strong>Connectives:</strong> ${cfg.task2.connectives}
       </div>`;
 
-  return `
-  <div class="page page-container verso-page interior-monochrome" id="page-${cfg.leftPage}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px; flex-shrink: 0;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${cfg.code} &bull; Enquiry ${String(cfg.num).padStart(2, '0')} &bull; 5-Stage Chronological Spine
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
-              Textbook ${cfg.textbookPages}
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
-            ${esc(cfg.inquiryQuestion)}
-          </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 600; color: #000000; line-height: 1.14;">
-            ${esc(cfg.subTitle)}
-          </div>
-        </div>
-        ${renderVersoLessonQr({
-          unitId: 'aqa_germany',
-          lessonId: cfg.lessonId,
-          hubUrl: lessonUrl,
-          label: 'Audio &bull; Quiz',
-          sizeMm: 13.5,
-        })}
-      </div>
-
-      <div class="spine-notes-container" style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 3px; margin-bottom: 3px;">
-        ${stagesHtml}
-      </div>
-
-      <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
-          <span>10 Core Terms</span>
-        </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
-          ${vocabItemsHtml}
-        </div>
-      </div>
-
-      ${renderClassicFooter(cfg.leftPage)}
-    </div>
-  </div>
+  return versoHtml + `
 
   <div class="page page-container recto-page interior-monochrome" id="page-${cfg.rightPage}" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
@@ -1011,97 +943,24 @@ function renderColdMiniMockSpread() {
 }
 
 function renderBackCover(lessons) {
-  const hubQr = generateQrSvg(`${HUB_BASE}/?view=lessons&unit=aqa_germany`);
+  const allNodes = [...(CENTREFOLD_DATA.leftNodes || []), ...(CENTREFOLD_DATA.rightNodes || [])];
+  const anchorDates = [0, 2, 4, 6, 8, 11]
+    .filter((i) => i < allNodes.length)
+    .map((i) => ({ date: allNodes[i].date, event: allNodes[i].title }));
 
-  const rowsHtml = lessons
-    .map(
-      (l) => `
-      <tr style="border-bottom: 0.9px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 3px 5px; font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 900; color: #1e3a5f; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.code}</td>
-        <td style="padding: 3px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 700; color: #0f172a; border-right: 1px solid #cbd5e1;">${esc(l.subTitle)}</td>
-        <td style="padding: 3px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 700; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.pages}</td>
-        <td style="padding: 3px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.task1.codeLabel}: ___/${l.task1.marks}</td>
-        <td style="padding: 3px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.task2.codeLabel}: ___/${l.task2.marks}</td>
-        <td style="padding: 3px 4px; text-align: center; width: 12mm;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-      </tr>`,
-    )
-    .join('');
-
-  return `
-  <div class="page page-container back-cover-page" id="page-32" style="padding: 5mm 7mm; background: #ffffff;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 6px;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #ffffff; border-radius: 4px; padding: 7px 11px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
-        <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 800; color: #fcd34d; text-transform: uppercase; letter-spacing: 0.6px;">
-            PROGRESS TRACKER &amp; ASSESSMENT RECORD &bull; AQA 8145/1A/B
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.5pt; font-weight: 900; margin: 1px 0 0 0; color: #ffffff;">
-            Germany, 1890–1945: Course Mastery Log
-          </h2>
-        </div>
-        <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2.5px; border-radius: 3px;">
-          <div style="width: 13.5mm; height: 13.5mm;">${hubQr}</div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 4.8pt; font-weight: 900; color: #0f172a; text-transform: uppercase;">Revision Hub</span>
-        </div>
-      </div>
-
-      <div style="border: 1.4px solid #0f172a; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #1e3a5f; color: #ffffff; padding: 3px 7px; font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between;">
-          <span>All 12 Enquiries + Consolidation Workout &amp; Closed-Book Mini-Mock</span>
-          <span>Record Marks &amp; Tick Green-Pen DIRT</span>
-        </div>
-        <table style="width: 100%; border-collapse: collapse; flex: 1;">
-          <thead>
-            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 5.9pt; text-transform: uppercase; color: #0f172a;">
-              <th style="padding: 2.5px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Unit</th>
-              <th style="padding: 2.5px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Enquiry Title</th>
-              <th style="padding: 2.5px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Pages</th>
-              <th style="padding: 2.5px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 1</th>
-              <th style="padding: 2.5px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 2</th>
-              <th style="padding: 2.5px 4px; text-align: center;">DIRT</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${rowsHtml}
-            <tr style="border-bottom: 0.9px solid #cbd5e1; background: #f8fafc;">
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Workout</td>
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800; color: #0f172a; border-right: 1px solid #cbd5e1;">Master Chronology, Causation &amp; Q4/Q5 Drills</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 700; text-align: center; border-right: 1px solid #cbd5e1;">pp. 28–29</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; text-align: center; border-right: 1px solid #cbd5e1;">p. 28: ___/14</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; text-align: center; border-right: 1px solid #cbd5e1;">p. 29: ___/16</td>
-              <td style="padding: 3.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-            </tr>
-            <tr style="background: #fef3c7;">
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 900; color: #92400e; border-right: 1px solid #cbd5e1;">Mini-Mock</td>
-              <td style="padding: 3.5px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Closed-Book AQA Paper 1A Mini-Mock (Q1 + Q2 + Q6)</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">pp. 30–31</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Q1+Q2: ___/8</td>
-              <td style="padding: 3.5px 4px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1;">Q6: ___/12</td>
-              <td style="padding: 3.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div style="border: 1.3px solid #1e3a5f; border-radius: 4px; padding: 6px 9px; background: #f8fafc; flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 3px;">
-          Exam-Hall Golden Rules for AQA Paper 1 Section A (8145/1A/B &bull; 60 Minutes &bull; 40 Marks)
-        </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-family: 'Inter', sans-serif; font-size: 6.3pt; color: #0f172a; line-height: 1.28;">
-          <div><strong>1. Guard the Q1 / Q2 / Q3 Split:</strong> Q1 = content only; Q2 = provenance only; Q3 = own contextual knowledge testing BOTH interpretations.</div>
-          <div><strong>2. Watch the 1890–1945 Scope:</strong> Know Imperial Germany (1890–1918), Weimar (1919–33), AND wartime Nazi Germany right through Total War and May 1945.</div>
-          <div><strong>3. Q6 Two-Bullet Law (0 SPaG):</strong> Analyse BOTH printed bullets in depth, show how they interact, and sustain one decisive judgement.</div>
-          <div><strong>4. Digital Revision Companion:</strong> Scan the QR code for interactive Living Timelines, 5-Ring Mind Map, Visual Story Sheets, and 3× 40-mark Mocks.</div>
-        </div>
-      </div>
-
-      <div data-department-name="The History Department" style="text-align: center; font-family: 'Inter', sans-serif; font-size: 6.4pt; color: #475569; flex-shrink: 0;">
-        <strong style="color: #0f172a;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub</strong> (historyrevisionhub.co.uk) &bull; Independent Classroom Publication
-      </div>
-
-      ${renderClassicFooter(32)}
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: 'aqa_germany',
+    examCode: 'AQA 8145/1A/B',
+    kicker: 'Course Revision Record &bull; Progress, Feedback &amp; Home Study',
+    datesTitle: 'Course Chronology &bull; Six Anchor Dates to Know Cold',
+    hubLabel: 'Full Course Hub',
+    title: 'Germany, 1890–1945: Democracy & Dictatorship',
+    lessons: lessons.map((l) => ({ ...l, id: l.id || l.lessonId })),
+    anchorDates,
+    examGuideKey: 'aqa_p1a',
+    totalPages: TOTAL_PAGES,
+    footerHtml: renderClassicFooter(32),
+  });
 }
 
 function buildWorkbookData() {
@@ -1115,11 +974,12 @@ function buildWorkbookHtml() {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Germany, 1890–1945 (AQA 8145/1A/B) — 32-Page Golden-Template Pupil Workbook</title>
+  <title>Germany, 1890–1945 (AQA 8145/1A/B) — 32-Page GCSE Pupil Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   ${GOLDEN_STYLE}
+  <style>${getGcseBackCoverCss()}</style>
 </head>
 <body>
 `;
@@ -1135,20 +995,8 @@ function buildWorkbookHtml() {
 
   html += `
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(1, Math.floor(availablePx / lineHPx));
-        el.innerHTML = Array(count)
-          .fill('<div class="task-line" style="height: ' + lineHMm + 'mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>')
-          .join('');
-      });
-    }
-    window.addEventListener('DOMContentLoaded', autoFillWritingLines);
-    if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseOpenVersoScript()}
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;
@@ -1195,6 +1043,7 @@ async function compileWorkbook() {
     await page.evaluateHandle('document.fonts.ready');
     await page.evaluate(() => {
       if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
+      if (typeof window.fillGcseBackCoverLines === 'function') window.fillGcseBackCoverLines();
     });
 
     await page.pdf({

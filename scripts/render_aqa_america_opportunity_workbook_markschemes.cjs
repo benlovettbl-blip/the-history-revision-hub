@@ -248,7 +248,7 @@ async function run() {
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">America, 1920–1973: Opportunity and Inequality (AQA 8145/1A/D)</h1>
       <div style="font-size: 0.9rem; color: #e2e8f0;">
-        Matches 32-Page Golden-Template Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
+        Matches 32-Page GCSE Pupil Workbook Page-for-Page (Pages 1–32) &bull; All 12 Enquiries, Mind-Map Key, Workout &amp; Closed-Book Mini-Mock
       </div>
     </div>
     <div class="q-card" style="padding: 14px 18px;">

@@ -2626,6 +2626,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
 
 module.exports = {
   buildWesternFrontTwoPageWorkbook,
+  wfConfigs,
 };
 
 async function main() {

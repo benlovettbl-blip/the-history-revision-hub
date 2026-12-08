@@ -25,6 +25,12 @@ const { execSync } = require('child_process');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
 const { renderVersoLessonQr, generateQrSvg } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const HUB_BASE = 'https://historyrevisionhub.co.uk';
@@ -135,7 +141,7 @@ const WORKOUT_DATA = {
     sourceTitle: 'Divided Village on the Inner-German Border, Mödlareuth (July 1949)',
     provenance: 'Documentary photograph by Otto Donath in Mödlareuth on the Soviet–US zonal border, July 1949 (Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).',
     image: '/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg',
-    question: 'Source A supports Winston Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]',
+    question: 'Source A supports Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]',
     wagoll: '<p>Source A backs Churchill’s warning by showing a stark wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” beside a narrow village stream in Mödlareuth, separating barefoot children and a uniformed border policeman from a lone neighbour metres away on the opposite bank. From contextual knowledge, Churchill delivered his Fulton Iron Curtain speech on 5 March 1946 alongside Truman after Soviet forces backed rigged coalitions and police control across Poland, Romania, and Bulgaria, splitting Europe into rival blocs.</p>',
   },
   q1Drill2: {
@@ -165,11 +171,11 @@ const MINI_MOCK_DATA = {
     wagoll: '<p>Source A clearly proves cautious restraint at sea: an American P-3A Orion patrol plane and destroyer USS <em>Barry</em> track directly alongside the departing Soviet freighter <em>Metallurg Anosov</em>—whose canvas-covered missiles are lashed across its open decks—without firing a single shot. From contextual knowledge, during the thirteen days of October 1962 US bombers reached DEFCON 2, a U-2 was downed on Black Saturday, and Vasili Arkhipov narrowly vetoed a nuclear torpedo—pushing Kennedy and Khrushchev to strike a peaceful deal (public Soviet withdrawal plus secret US Jupiter removal from Turkey).</p>',
   },
   q3: {
-    stem: 'Write an account of how east German refugee losses led to an international crisis and the construction of the Berlin Wall in 1961. [8 marks]',
+    stem: 'Write an account of how East German refugee losses led to an international crisis and the construction of the Berlin Wall in 1961. [8 marks]',
     wagoll: '<p>Between 1949 and 1961, East Germany suffered a catastrophic refugee brain drain as around 2.7 million citizens—especially skilled young engineers, doctors, and teachers—walked across Berlin’s open sector border into Marshall-Aided West Berlin. Unable to compete with Western wages and freedom, East German leader Walter Ulbricht warned Moscow his communist state faced economic collapse.</p><p>Tension escalated into a superpower crisis at the June 1961 Vienna Summit, where Khrushchev renewed a six-month ultimatum demanding Western armies quit West Berlin. President Kennedy refused to retreat, increasing US defence funds and calling up 150,000 reservists—spooking over 30,000 more East Germans into fleeing west in July 1961 before the loophole closed.</p><p>Rather than risk war by cutting Western air routes again, Khrushchev authorised East German troops to string barbed wire overnight on 13 August 1961 and build the ninety-six-mile concrete Berlin Wall. Although Checkpoint Charlie saw US and Soviet tanks face off in October 1961, secret diplomacy defused gunfire while handing Moscow a permanent global propaganda defeat.</p>',
   },
   q4: {
-    stem: '“Economic problems in the USA and USSR were the main reason for Détente and SALT I in May 1972.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]',
+    stem: '“Economic problems in the USA and the Soviet Union were the main reason for Détente and SALT I in May 1972.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]',
     wagoll: '<p>Economic strain inside both superpowers was a powerful underlying driver behind Détente and the May 1972 SALT I agreements. By 1969, America’s costly Vietnam War had sparked inflation, budget deficits, and furious campus protests, persuading President Richard Nixon and Henry Kissinger that slowing missile spending was essential. Simultaneously, Soviet industry stagnated under heavy military budgets, leaving farms short of food and Brezhnev eager to buy American grain and import Western technology.</p><p>However, economic trouble alone could not produce agreement without crucial nuclear and geopolitical shifts. After accelerating ICBM construction post-Cuba, the USSR reached rough nuclear parity around 1969–70, allowing Moscow to bargain as an equal while both capitals feared ruinous new Anti-Ballistic Missile (ABM) races. Furthermore, traumatic near-misses during the 1962 Cuban Missile Crisis—producing the 1963 Hotline and Test Ban Treaty—had already proved uncontrolled brinkmanship threatened survival.</p><p>Decisive diplomacy unlocked the breakthrough in 1971–72. West German Chancellor Willy Brandt’s Ostpolitik settled eastern borders and produced the September 1971 Four-Power Berlin Agreement, cooling Europe’s oldest flashpoint. Above all, following violent 1969 Ussuri River border clashes between Soviet and Chinese troops, Nixon’s sensational February 1972 Beijing summit with Mao Zedong terrified Brezhnev with the nightmare of a US–China alignment—giving Nixon decisive leverage in Moscow three months later.</p><p>Overall, economic strain supplied the continuous shared incentive for Détente, while nuclear parity, Ostpolitik, and Nixon’s China card provided the critical timing that brought SALT I’s ICBM freeze and ABM Treaty into force in May 1972 despite continued Soviet human rights abuses against dissidents like Sakharov and Solzhenitsyn.</p>',
   },
 };
@@ -335,7 +341,7 @@ function renderClassicFooter(pageNum) {
   }
   return `
       <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left;">The History Revision Hub &bull; Golden-Template Pupil Workbook (Parts 1–3)</span>
+        <span class="footer-quip" style="text-align: left;">The History Revision Hub &bull; GCSE Pupil Workbook (Parts 1–3)</span>
         <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
       </div>`;
 }
@@ -367,14 +373,14 @@ function renderFrontCover() {
       if (row.partHeader) {
         return `
       <tr style="background: #eef2ff; border-bottom: 1px solid #94a3b8;">
-        <td colspan="3" style="padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.2px;">
+        <td colspan="3" style="padding: 1.8px 6px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.25px; line-height: 1.14;">
           ${esc(row.partHeader)}
         </td>
       </tr>`;
       }
       return `
       <tr style="border-bottom: 0.8px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 1.4px 6px; font-family: 'Inter', sans-serif; font-size: 7.55pt; line-height: 1.12; color: #0f172a; border-right: 1px solid #cbd5e1;">
+        <td style="padding: 1.8px 6px; font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.16; color: #0f172a; border-right: 1px solid #cbd5e1;">
           <strong style="color: #1e3a5f;">Part ${row.code}</strong> &bull; ${esc(row.title)} <span style="color: #64748b; font-weight: 600;">(${row.pp})</span>
         </td>
         <td style="width: 13mm; text-align: center; vertical-align: middle; border-right: 1px solid #cbd5e1;">
@@ -451,10 +457,10 @@ function renderFrontCover() {
             <strong>Archival Plate:</strong> Attlee, Truman, and Stalin at Cecilienhof Palace, Potsdam (Aug 1945, NARA / Public Domain).
           </div>
         </div>
-        <div style="display: flex; flex-direction: column; justify-content: space-between; font-family: 'Inter', sans-serif;">
+        <div style="display: flex; flex-direction: column; justify-content: flex-start; gap: 5px; font-family: 'Inter', sans-serif;">
           <div>
             <div style="font-size: 7.55pt; font-weight: 900; text-transform: uppercase; color: #b45309; letter-spacing: 0.3px; margin-bottom: 1.5px;">
-              Primary Evidence Pre-Flight &bull; 3 Details to Spot
+              Look Closely &bull; 3 Details to Spot
             </div>
             <ul style="margin: 0 0 3px 0; padding-left: 13px; font-size: 7.55pt; line-height: 1.16; color: #0f172a;">
               <li style="margin-bottom: 1.5px;">Roosevelt had died and Attlee replaced Churchill mid-Potsdam, leaving new leaders facing veteran dictator Stalin.</li>
@@ -538,55 +544,27 @@ function renderLessonSpread(cfg) {
   const lessonUrl = `${HUB_BASE}/?view=lessons&unit=aqa_cold_war&lesson=${cfg.lessonId}`;
   const isThematic = cfg.spineMode === 'thematic';
 
-  const stagesHtml = cfg.stages
-    .map((st) => {
-      const pillText = isThematic ? st.theme || st.date : st.date;
-      const badgeHtml = pillText
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.3px 4.5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-        : '';
-
-      const workedStage1 =
-        cfg.leftPage === 2 && st.step === 1
-          ? `<div style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: flex-start; padding: 0 5px;">
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-style: italic; color: #334155;">
-                 <strong style="font-style: normal; color: #000000; margin-right: 4px;">[MODELLED STAGE 1 SHORTHAND]:</strong> Apr 1945 River Elbe: Grand Alliance (1941&ndash;45) was marriage of convenience vs Hitler
-               </div>
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; display: flex; align-items: flex-end; padding-bottom: 1px; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-style: italic; color: #334155;">
-                 US/UK capitalism + elections vs Stalin one-party communism + 1918 intervention distrust
-               </div>
-               <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000;"></div>
-             </div>`
-          : `<div data-auto-lines data-line-height="8.5" style="display: flex; flex-direction: column; flex: 1; min-height: 0; justify-content: flex-start; padding: 0 5px;"></div>`;
-
-      return `
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 2.5px; overflow: hidden; background: #ffffff;">
-          <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2.5px 7px; display: flex; align-items: baseline; gap: 5.5px; border-bottom: 1.2px solid #000000; flex-shrink: 0;">
-            <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-              Stage ${st.step}
-            </span>
-            ${badgeHtml}
-            ${pillText ? '<span style="font-weight: 900; font-size: 7.3pt; flex-shrink: 0;">&bull;</span>' : ''}
-            <span style="font-family: 'Georgia', serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.16; white-space: normal; flex: 1; min-width: 0;">
-              ${st.questionHeading}
-            </span>
-          </div>
-          ${workedStage1}
-        </div>`;
-    })
-    .join('\n');
-
-  const vocabItemsHtml = cfg.vocabBank
-    .slice(0, 10)
-    .map(
-      (term) => `
-      <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap;">
-        <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-        <span>${esc(term)}</span>
-      </div>`,
-    )
-    .join('\n');
+  const versoHtml = renderGcseOpenVerso({
+    unitId: 'aqa_cold_war',
+    lessonId: cfg.lessonId,
+    pageNum: cfg.leftPage,
+    totalPages: TOTAL_PAGES,
+    code: `${cfg.code} &bull; Enquiry ${String(cfg.num).padStart(2, '0')}`,
+    inquiryQuestion: cfg.inquiryQuestion,
+    subTitle: cfg.subTitle,
+    textbookPages: cfg.textbookPages,
+    hubUrl: lessonUrl,
+    stages: cfg.stages,
+    spineMode: cfg.spineMode,
+    vocabBank: cfg.vocabBank,
+    workedCue: cfg.leftPage === 2 ? 'Apr 1945 Elbe' : '',
+    workedNote:
+      cfg.leftPage === 2
+        ? 'Grand Alliance (1941&ndash;45) was marriage of convenience vs Hitler; capitalism vs one-party communism'
+        : '',
+    pageStyle: 'padding: 4mm 6mm;',
+    footerHtml: renderClassicFooter(cfg.leftPage),
+  });
 
   const methodStripHtml = `
       <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #000000; background: #f4f4f5;">
@@ -721,52 +699,7 @@ function renderLessonSpread(cfg) {
       <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; margin: 1px 0 2px 0;"></div>`;
   }
 
-  return `
-  <div class="page page-container verso-page interior-monochrome" id="page-${cfg.leftPage}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px; flex-shrink: 0;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${cfg.code} &bull; Enquiry ${String(cfg.num).padStart(2, '0')} &bull; 5-Stage Chronological Spine
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
-              Textbook ${cfg.textbookPages}
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
-            ${esc(cfg.inquiryQuestion)}
-          </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 600; color: #000000; line-height: 1.14;">
-            ${esc(cfg.subTitle)}
-          </div>
-        </div>
-        ${renderVersoLessonQr({
-          unitId: 'aqa_cold_war',
-          lessonId: cfg.lessonId,
-          hubUrl: lessonUrl,
-          label: 'Audio &bull; Quiz',
-          sizeMm: 13.5,
-        })}
-      </div>
-
-      <div class="spine-notes-container" style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 3px; margin-bottom: 3px;">
-        ${stagesHtml}
-      </div>
-
-      <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
-          <span>10 Core Terms</span>
-        </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
-          ${vocabItemsHtml}
-        </div>
-      </div>
-
-      ${renderClassicFooter(cfg.leftPage)}
-    </div>
-  </div>
+  return versoHtml + `
 
   <div class="page page-container recto-page interior-monochrome" id="page-${cfg.rightPage}" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
@@ -1078,114 +1011,24 @@ function renderColdMiniMockSpread() {
 }
 
 function renderBackCover(lessons) {
-  const hubQr = generateQrSvg(`${HUB_BASE}/?view=lessons&unit=aqa_cold_war`);
-  const BACK_SHORT_TITLES = [
-    'Yalta, Potsdam (1945), Zones & Atom Bomb',
-    'Iron Curtain, Eastern Europe & Tito (1945–48)',
-    'Truman Doctrine, Marshall Plan & Cominform',
-    'Berlin Blockade, Airlift, Divided Germany & NATO',
-    'Mao’s 1949 China Revolution & Korean War',
-    'Dien Bien Phu, Geneva & Early Vietnam Role',
-    'Arms Race, Warsaw Pact & Space Race to Apollo',
-    'Khrushchev’s Thaw, Hungary 1956 & U-2 Crisis',
-    'Berlin Refugee Brain Drain & Berlin Wall (1961)',
-    'Castro, Bay of Pigs & Cuban Missile Crisis (1962)',
-    'Prague Spring (1968) & Brezhnev Doctrine',
-    'Soviet Dissidents, Ostpolitik, Détente & SALT I',
-  ];
+  const allNodes = [...(CENTREFOLD_DATA.leftNodes || []), ...(CENTREFOLD_DATA.rightNodes || [])];
+  const anchorDates = [0, 2, 4, 6, 8, 11]
+    .filter((i) => i < allNodes.length)
+    .map((i) => ({ date: allNodes[i].date, event: allNodes[i].title }));
 
-  const rowsHtml = lessons
-    .map((l, idx) => {
-      const t1Cell = l.task1 ? `${l.task1.codeLabel}: ___/${l.task1.marks}` : 'Full-Page';
-      const t2Cell = `${l.task2.codeLabel}: ___/${l.task2.marks}`;
-      const shortName = BACK_SHORT_TITLES[idx] || l.subTitle;
-      return `
-      <tr style="border-bottom: 0.9px solid #cbd5e1; background: #ffffff;">
-        <td style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 900; color: #1e3a5f; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.code}</td>
-        <td style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 700; color: #0f172a; border-right: 1px solid #cbd5e1; white-space: nowrap;">${esc(shortName)}</td>
-        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 700; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${l.pages}</td>
-        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${t1Cell}</td>
-        <td style="padding: 2px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; text-align: center; white-space: nowrap; border-right: 1px solid #cbd5e1;">${t2Cell}</td>
-        <td style="padding: 2px 4px; text-align: center; width: 11mm;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-      </tr>`;
-    })
-    .join('');
-
-  return `
-  <div class="page page-container back-cover-page" id="page-32" style="padding: 4.5mm 6.5mm; background: #ffffff;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 4.5px;">
-      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); color: #ffffff; border-radius: 4px; padding: 6px 10px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
-        <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; color: #fcd34d; text-transform: uppercase; letter-spacing: 0.4px;">
-            PROGRESS TRACKER &amp; ASSESSMENT RECORD &bull; AQA 8145/1B/C
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.0pt; font-weight: 900; margin: 1px 0 0 0; color: #ffffff;">
-            East and West Cold War, 1945–1972: Course Mastery Log
-          </h2>
-        </div>
-        <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2px; border-radius: 3px;">
-          <div style="width: 13mm; height: 13mm;">${hubQr}</div>
-          <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 5.2pt; font-weight: 900; color: #0f172a; text-transform: uppercase;">Revision Hub</span>
-        </div>
-      </div>
-
-      <div style="border: 1.4px solid #0f172a; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #1e3a5f; color: #ffffff; padding: 2.5px 7px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between; flex-shrink: 0;">
-          <span>All 12 Enquiries + Consolidation Workout &amp; Mini-Mock</span>
-          <span>Record Marks &amp; Tick Green-Pen DIRT</span>
-        </div>
-        <table style="width: 100%; border-collapse: collapse; flex: 1;">
-          <thead>
-            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 7.55pt; text-transform: uppercase; color: #0f172a;">
-              <th style="padding: 2px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Unit</th>
-              <th style="padding: 2px 5px; text-align: left; border-right: 1px solid #cbd5e1;">Enquiry Focus</th>
-              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Pages</th>
-              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 1</th>
-              <th style="padding: 2px 4px; text-align: center; border-right: 1px solid #cbd5e1;">Task 2</th>
-              <th style="padding: 2px 4px; text-align: center;">DIRT</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${rowsHtml}
-            <tr style="border-bottom: 0.9px solid #cbd5e1; background: #f8fafc;">
-              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Workout</td>
-              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 800; color: #0f172a; border-right: 1px solid #cbd5e1;">Chronology, Causation &amp; Q1 / Q3 Drills</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 700; text-align: center; border-right: 1px solid #cbd5e1; white-space: nowrap;">pp. 28–29</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; text-align: center; border-right: 1px solid #cbd5e1; white-space: nowrap;">p.28: ___/14</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; text-align: center; border-right: 1px solid #cbd5e1; white-space: nowrap;">p.29: ___/16</td>
-              <td style="padding: 2.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-            </tr>
-            <tr style="background: #fef3c7;">
-              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 900; color: #92400e; border-right: 1px solid #cbd5e1;">Mini-Mock</td>
-              <td style="padding: 2.5px 5px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 900; color: #0f172a; border-right: 1px solid #cbd5e1;">Closed-Book AQA 1B Mini-Mock (Q1+Q3+Q4)</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1; white-space: nowrap;">pp. 30–31</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1; white-space: nowrap;">Q1+Q3: ___/12</td>
-              <td style="padding: 2.5px 4px; font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 800; text-align: center; border-right: 1px solid #cbd5e1; white-space: nowrap;">Q4: ___/20</td>
-              <td style="padding: 2.5px 4px; text-align: center;"><span style="display: inline-block; width: 9px; height: 9px; border: 1.2px solid #0f172a; border-radius: 1.5px;"></span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div style="border: 1.3px solid #1e3a5f; border-radius: 4px; padding: 4.5px 8px; background: #f8fafc; flex-shrink: 0;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.55pt; font-weight: 900; text-transform: uppercase; color: #1e3a5f; margin-bottom: 2px;">
-          Exam-Hall Golden Rules &bull; AQA Paper 1B (8145/1B/C &bull; 60 Mins &bull; 44 Marks)
-        </div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; font-family: 'Inter', sans-serif; font-size: 7.55pt; color: #0f172a; line-height: 1.18;">
-          <div><strong>1. Cartoons (Q1 &amp; Q2):</strong> Never call cartoons “just biased”. Decode symbols and judge sources strictly at their date.</div>
-          <div><strong>2. Q2 Utility (12m):</strong> Cover Content + Provenance + Own Knowledge on BOTH B and C, plus a comparative verdict.</div>
-          <div><strong>3. Q3 &amp; Q4 (8m / 16+4):</strong> Trace 2–3 escalating phases for Q3; evaluate linked factors in depth + 4/4 SPaG terms for Q4.</div>
-          <div><strong>4. Anchor Dates (1945–72):</strong> Aug 45 Hiroshima &bull; Jun 48 Airlift &bull; Oct 49 China &bull; Aug 61 Wall &bull; Oct 62 Cuba &bull; Aug 68 Prague &bull; May 72 SALT I.</div>
-        </div>
-      </div>
-
-      <div data-department-name="The History Department" style="text-align: center; font-family: 'Inter', sans-serif; font-size: 7.55pt; color: #475569; flex-shrink: 0;">
-        <strong style="color: #0f172a;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub</strong> (historyrevisionhub.co.uk) &bull; Independent Publisher
-      </div>
-
-      ${renderClassicFooter(32)}
-    </div>
-  </div>`;
+  return renderGcseEditorialBackCover({
+    unitId: 'aqa_cold_war',
+    examCode: 'AQA 8145/1B/C',
+    kicker: 'Course Revision Record &bull; Progress, Feedback &amp; Home Study',
+    datesTitle: 'Course Chronology &bull; Six Anchor Dates to Know Cold',
+    hubLabel: 'Full Course Hub',
+    title: 'Conflict & Tension: East and West, 1945–1972',
+    lessons: lessons.map((l) => ({ ...l, id: l.id || l.lessonId })),
+    anchorDates,
+    examGuideKey: 'aqa_p1b',
+    totalPages: TOTAL_PAGES,
+    footerHtml: renderClassicFooter(32),
+  });
 }
 
 function buildWorkbookData() {
@@ -1199,11 +1042,12 @@ function buildWorkbookHtml() {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Conflict and Tension Between East and West, 1945–1972 (AQA 8145/1B/C) — 32-Page Golden-Template Pupil Workbook</title>
+  <title>Conflict and Tension Between East and West, 1945–1972 (AQA 8145/1B/C) — 32-Page GCSE Pupil Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   ${GOLDEN_STYLE}
+  <style>${getGcseBackCoverCss()}</style>
 </head>
 <body>
 `;
@@ -1219,20 +1063,8 @@ function buildWorkbookHtml() {
 
   html += `
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(1, Math.floor(availablePx / lineHPx));
-        el.innerHTML = Array(count)
-          .fill('<div class="task-line" style="height: ' + lineHMm + 'mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>')
-          .join('');
-      });
-    }
-    window.addEventListener('DOMContentLoaded', autoFillWritingLines);
-    if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseOpenVersoScript()}
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;
@@ -1279,6 +1111,7 @@ async function compileWorkbook() {
     await page.evaluateHandle('document.fonts.ready');
     await page.evaluate(() => {
       if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
+      if (typeof window.fillGcseBackCoverLines === 'function') window.fillGcseBackCoverLines();
     });
 
     await page.pdf({

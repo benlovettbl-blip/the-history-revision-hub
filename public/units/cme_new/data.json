@@ -2922,7 +2922,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "1. Explain one consequence of UN Resolution 181 (November 1947). [4 marks]",
+            "question": "1. Explain one consequence of UN Resolution 181 (1947). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
             "examiner_tip": "Do NOT describe the causes of UNSCOP—focus strictly on what UN Resolution 181 led to (Arab rejection, Jewish acceptance, and immediate civil war in Palestine). Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of UN Resolution 181 on 29 November 1947 was immediate communal civil war that culminated in the declaration of Israel and the 1948–49 Arab–Israeli War. Because the Jewish Agency accepted the UN partition plan while the Arab Higher Committee rejected losing over half of Palestine, bitter fighting erupted across mixed cities and culminated on 14–15 May 1948 in Israel’s proclamation of statehood and invasion by five Arab armies.",
@@ -2964,7 +2964,7 @@
               "acronym": "1 Consequence + Specific Detail + Impact • 5m",
               "button_label": "Sentence Starters",
               "sentence_starters": [
-                "One important consequence of UN Resolution 181 (November 1947) was...",
+                "One important consequence of UN Resolution 181 (1947) was...",
                 "Specifically, ...",
                 "Consequently, this led to..."
               ]
@@ -6809,7 +6809,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "1. Explain one consequence of the Israeli attack on Gaza in February 1955. [4 marks]",
+            "question": "1. Explain one consequence of the Israeli attack on Gaza in 1955. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
             "examiner_tip": "Focus on Egypt's response: Nasser's humiliation over 38 dead Egyptian soldiers in Gaza and his decision to sign the September 1955 Czech arms deal. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the Israeli attack on Gaza on 28 February 1955 was Egypt’s decisive pivot toward Soviet weaponry. After Operation Black Arrow killed 38 Egyptian soldiers and exposed Cairo’s military weakness, President Nasser bypassed Western arms conditions by signing the September 1955 Czech arms deal for 200 Soviet MiG-15 jets and 300 tanks.",
@@ -6851,7 +6851,7 @@
               "acronym": "1 Consequence + Specific Detail + Impact • 5m",
               "button_label": "Sentence Starters",
               "sentence_starters": [
-                "One important consequence of the Israeli attack on Gaza in February 1955 was...",
+                "One important consequence of the Israeli attack on Gaza in 1955 was...",
                 "Specifically, ...",
                 "Consequently, this led to..."
               ]
@@ -6862,10 +6862,10 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "1. Explain one consequence of the 1956 Suez Crisis for Britain and France as global powers. [4 marks]",
+            "question": "1. Explain one consequence of the Suez Crisis (1956) for Britain as a global power. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Keep your focus strictly on Britain and France in 1956—show how US financial pressure forced an Anglo-French withdrawal and ended their status as independent Middle East superpowers. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
-            "model": "One consequence of the 1956 Suez Crisis was the end of Britain and France’s status as independent global powers. When US President Eisenhower threatened to block IMF loans and collapse the British pound, London and Paris accepted a humiliating 6 November ceasefire, proving European empires could not act militarily without American approval.",
+            "examiner_tip": "Keep your focus strictly on Britain’s global standing in 1956—show how US financial pressure forced an Anglo-French withdrawal and ended Britain’s status as an independent Middle East superpower. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
+            "model": "One consequence of the 1956 Suez Crisis for Britain as a global power was the end of British—and French—status as independent world powers. When US President Eisenhower threatened to block IMF loans and collapse the British pound, London and Paris accepted a humiliating 6 November ceasefire, proving European empires could not act militarily without American approval.",
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Assertion",
@@ -6904,7 +6904,7 @@
               "acronym": "1 Consequence + Specific Detail + Impact • 5m",
               "button_label": "Sentence Starters",
               "sentence_starters": [
-                "One important consequence of the 1956 Suez Crisis for Britain and France as global powers was...",
+                "One important consequence of the Suez Crisis (1956) for Britain as a global power was...",
                 "Specifically, ...",
                 "Consequently, this led to..."
               ]
@@ -8544,7 +8544,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "1. Explain one consequence of Israel’s raid on Samu in November 1966. [4 marks]",
+            "question": "1. Explain one consequence of Israel’s raid on Samu (1966). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
             "examiner_tip": "Focus on November 1966 (not 1964): show how Israel's raid on Samu in the Jordanian West Bank sparked riots against King Hussein and pushed Jordan toward Nasser's military alliance. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of Israel’s raid on Samu on 13 November 1966 was violent West Bank unrest that pushed moderate King Hussein into Egypt’s military camp ahead of the Six-Day War. After 4,000 IDF troops flattened over 100 houses and killed 15 Jordanian soldiers, furious Palestinian riots destabilised Hussein’s monarchy and pressured him into signing the 30 May 1967 Joint Defence Pact with President Nasser.",
@@ -8586,7 +8586,7 @@
               "acronym": "1 Consequence + Specific Detail + Impact • 5m",
               "button_label": "Sentence Starters",
               "sentence_starters": [
-                "One important consequence of Israel’s raid on Samu in November 1966 was...",
+                "One important consequence of Israel’s raid on Samu (1966) was...",
                 "Specifically, ...",
                 "Consequently, this led to..."
               ]
@@ -8699,7 +8699,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock",
             "workbook_source": "capstone",
-            "question": "Explain one consequence of Britain’s decision to hand Palestine over to the United Nations (1947). [4 marks]",
+            "question": "Explain one consequence of Britain’s decision to hand Palestine over to the UN (1947). [4 marks]",
             "model": "<p>One consequence of Britain handing Palestine to the UN in February 1947 was the UN Partition Plan (Resolution 181, November 1947), which proposed dividing the land into separate Jewish and Arab states. While Zionist leaders accepted the plan as international recognition of statehood, Palestinian Arabs and neighbouring Arab states rejected partition as unfair, sparking fierce communal fighting and the 1948–49 Arab–Israeli War as soon as Britain withdrew.</p>",
             "model_tiers": {
               "tier_1m": {
@@ -10409,7 +10409,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "1. Explain one consequence of the outbreak of the Six-Day War (1967). [4 marks]",
+            "question": "1. Explain one consequence of the outbreak of the Six Day War (1967). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
             "examiner_tip": "Do NOT confuse the Six-Day War (June 1967) with the Yom Kippur War (October 1973)—focus on Israel's capture of Sinai, Gaza, East Jerusalem, the West Bank, and the Golan Heights. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of the outbreak of the Six-Day War in June 1967 was a decisive Israeli victory that tripled the territory under Israel’s control. After Operation Focus destroyed over 300 Egyptian aircraft on the ground on 5 June, IDF forces rapidly captured the Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem, and Golan Heights.",
@@ -10451,7 +10451,7 @@
               "acronym": "1 Consequence + Specific Detail + Impact • 5m",
               "button_label": "Sentence Starters",
               "sentence_starters": [
-                "One important consequence of the outbreak of the Six-Day War (1967) was...",
+                "One important consequence of the outbreak of the Six Day War (1967) was...",
                 "Specifically, ...",
                 "Consequently, this led to..."
               ]
@@ -10463,7 +10463,7 @@
             "tariff": "8 marks",
             "type": "8-mark-narrative",
             "marks": 8,
-            "question": "2. Write a narrative account analysing the key events leading up to and during the Six Day War in May–June 1967. [8 marks]",
+            "question": "2. Write a narrative account analysing the key events leading up to and during the Six Day War (1967). [8 marks]",
             "prompt": "Use the structure strip and causal connectives below to structure your response.",
             "model": "On 13 May 1967, a false Soviet intelligence warning alleging an Israeli troop buildup against Syria prompted Egyptian President Nasser to march 100,000 troops into Sinai and expel UNEF peacekeepers on 16 May. Escalating further, Nasser closed the Straits of Tiran to Israeli shipping on 22 May and signed a Joint Defence Pact with Jordan’s King Hussein on 30 May; when US President Lyndon B. Johnson failed to reopen Tiran by sea, Israel appointed Moshe Dayan Defence Minister to prepare a pre-emptive strike.<br><br>At 07:45 on 5 June 1967, the Israeli Air Force launched Operation Focus, flying beneath radar to crater Egyptian runways and destroy over 300 Egyptian aircraft on the ground within three hours. Shielded by total air supremacy between 5 and 8 June, Israeli armoured divisions under Tal, Yoffe, and Sharon routed Egyptian forces through the Mitla Pass to the Suez Canal, while Jordanian shelling of West Jerusalem triggered an Israeli counter-attack that captured East Jerusalem’s Old City and the West Bank by 7 June.<br><br>With Egypt and Jordan defeated, Dayan ordered a final assault on 9 June up the fortified Syrian Golan Heights, seizing Quneitra before a UN Security Council ceasefire took effect on 10 June 1967. In six days Israel tripled the territory under its control—occupying Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights—placing over one million Palestinians under military occupation.",
             "model_tiers": {
@@ -12125,7 +12125,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "1. Explain one consequence of the continued dispute over the Suez Canal after June 1967. [4 marks]",
+            "question": "1. Explain one consequence of the continued dispute over the Suez Canal after the 1967 war. [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
             "model": "One consequence of the continued dispute over the Suez Canal after June 1967 was the prolonged closure of the waterway, crippling Egypt’s economy. Blocked by sunken wrecks and naval mines along the new Israeli-held frontline, the canal remained shut to shipping for eight years, depriving Cairo of vital transit toll revenues.",
             "model_tiers": {
@@ -12166,7 +12166,7 @@
               "acronym": "1 Consequence + Specific Detail + Impact • 5m",
               "button_label": "Sentence Starters",
               "sentence_starters": [
-                "One important consequence of the continued dispute over the Suez Canal after June 1967 was...",
+                "One important consequence of the continued dispute over the Suez Canal after the 1967 war was...",
                 "Specifically, ...",
                 "Consequently, this led to..."
               ]
@@ -12178,7 +12178,7 @@
             "tariff": "8 marks",
             "type": "8-mark-importance",
             "marks": 8,
-            "question": "3. Explain the importance of UN Resolution 242 (November 1967) for Arab-Israeli relations after the Six Day War. [8 marks]",
+            "question": "3. Explain the importance of UN Resolution 242 (1967) for Arab-Israeli relations after the Six Day War. [8 marks]",
             "prompt": "Use the structure strip and causal connectives below to structure your response.",
             "model": "First, UN Security Council Resolution 242 (22 November 1967) was important because it established the enduring \"Land for Peace\" diplomatic framework for future Middle East negotiations. Passed unanimously after Arab leaders issued the Khartoum Summit’s uncompromising \"Three Noes\" (1 September 1967), British-drafted Resolution 242 linked Israeli military withdrawal from conquered territory to Arab recognition of every regional state’s right to live in peace within secure and recognised borders, creating the benchmark later used in Egyptian, Jordanian, and Palestinian peace talks. Therefore, UN Resolution 242 reshaped Arab-Israeli relations after the Six Day War by supplying the diplomatic framework around which all subsequent peace talks revolved.<br><br>Second, deliberate ambiguity in Resolution 242’s wording entrenched diplomatic deadlock with Arab states and alienated the PLO. Calling in English for withdrawal from \"territories occupied\" rather than \"the territories\" allowed Israel to argue for defensible border adjustments while building the Bar-Lev Line and Allon Plan settlements, whereas Arab governments demanded total pre-war withdrawal; meanwhile, referring to Palestinians merely as a \"refugee problem\" ignored Palestinian statehood, prompting the PLO to reject Resolution 242 and escalate armed struggle. Consequently, Resolution 242’s contested wording also prolonged deadlock in post-1967 Arab-Israeli relations and alienated Palestinian nationalists from diplomatic compromise.",
             "model_tiers": {
@@ -12209,8 +12209,8 @@
               "acronym": "2 PEEL Paragraphs Showing How X Changed Y • 12m",
               "button_label": "Starters & Word Bank",
               "sentence_starters": [
-                "First, UN Resolution 242 (November 1967) was important for Arab-Israeli relations after the Six Day War because...",
-                "Second, UN Resolution 242 (November 1967) also transformed Arab-Israeli relations after the Six Day War because..."
+                "First, UN Resolution 242 (1967) was important for Arab-Israeli relations after the Six Day War because...",
+                "Second, UN Resolution 242 (1967) also transformed Arab-Israeli relations after the Six Day War because..."
               ],
               "connectives_label": "Connectives",
               "connectives_bank": [
@@ -15742,21 +15742,21 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock",
             "workbook_source": "capstone",
-            "question": "Explain one consequence of the OAPEC oil embargo during the Yom Kippur War (1973). [4 marks]",
-            "model": "<p>One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 \"shuttle diplomacy\", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>",
+            "question": "Explain one consequence of the oil crisis following the Yom Kippur War (1973). [4 marks]",
+            "model": "<p>One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 \"shuttle diplomacy\", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>",
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Assertion",
                 "score": "1 / 4 Marks",
                 "level": "Level 1 Bottom (Assertion)",
-                "text": "One consequence of the OAPEC oil embargo was that petrol became expensive and Western countries had fuel shortages.",
+                "text": "One consequence of the 1973 oil crisis was that petrol became expensive and Western countries had fuel shortages.",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 0 (0 marks). Simple consequence statement lacking specific figures or diplomatic impact."
               },
               "tier_2m": {
                 "title": "2/4 Basic Knowledge",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 Top (Supported Statement)",
-                "text": "One consequence of the October 1973 OAPEC oil embargo was that world oil prices quadrupled, causing long petrol queues and inflation across America and Europe and pushing the USA to step up peace diplomacy.",
+                "text": "One consequence of the 1973 oil crisis (October 1973 OAPEC embargo) was that world oil prices quadrupled, causing long petrol queues and inflation across America and Europe and pushing the USA to step up peace diplomacy.",
                 "verdict": "AO2 Level 1 (1 mark) • AO1 Level 1 (1 mark). Accurate detail on economic impact, though diplomatic follow-up via Kissinger’s shuttle diplomacy is undeveloped."
               },
               "tier_4m": {
@@ -15764,7 +15764,7 @@
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of the October 1973 OAPEC oil embargo was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 \"shuttle diplomacy\", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>",
+                "text": "<p>One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 \"shuttle diplomacy\", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>",
                 "verdict": "AO1/AO2 (4/4 marks)."
               }
             }
@@ -22737,7 +22737,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "1. Explain one consequence of the assassination of Yitzhak Rabin on 4 November 1995. [4 marks]",
+            "question": "1. Explain one consequence of the assassination of Rabin (1995). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
             "examiner_tip": "Remember that Prime Minister Yitzhak Rabin was assassinated by an Israeli extremist (Yigal Amir), not a Palestinian militant; keep your consequence strictly within 1995 by explaining how Rabin's murder polarised Israeli society and stalled Oslo II momentum. Make sure your second consequence is genuinely distinct (do NOT repeat the same point in two different phrasings). Note: Paper 2 awards 0 SPaG marks.",
             "model": "One consequence of Yitzhak Rabin’s assassination on 4 November 1995 was profound political polarisation in Israel that stalled momentum behind Oslo II. After Jewish extremist Yigal Amir shot Rabin following a Tel Aviv peace rally, Israel lost the trusted war-hero Prime Minister capable of carrying public support for further West Bank redeployments.",
@@ -22779,7 +22779,7 @@
               "acronym": "1 Consequence + Specific Detail + Impact • 5m",
               "button_label": "Sentence Starters",
               "sentence_starters": [
-                "One important consequence of the assassination of Yitzhak Rabin on 4 November 1995 was...",
+                "One important consequence of the assassination of Rabin (1995) was...",
                 "Specifically, ...",
                 "Consequently, this led to..."
               ]
@@ -22791,7 +22791,7 @@
             "tariff": "8 marks",
             "type": "8-mark-narrative",
             "marks": 8,
-            "question": "2. Write a narrative account analysing attempts at a solution between Israel and the Palestinians in the years 1993–95. [8 marks]",
+            "question": "2. Write a narrative account analysing attempts at a solution between Israel and the PLO in the years 1993–95. [8 marks]",
             "stimulus": [
               "The Oslo Accords (1993)",
               "Oslo II (1995)"

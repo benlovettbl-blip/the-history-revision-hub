@@ -2649,7 +2649,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT1 Booklet)",
-            "question": "3. ‘Tostig’s harsh rule as Earl of Northumbria was the main reason for the rising against him in 1065.’ How far do you agree? Explain your answer. [16 marks]",
+            "question": "3. ‘Tostig’s harsh rule was the main reason for the rising against him in 1065.’ How far do you agree? Explain your answer. [16 marks]",
             "stimulus": [
               "Taxation in Northumbria",
               "Harold Godwinson’s ambitions"
@@ -5406,10 +5406,10 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of the March on London between October and December 1066. [4 marks]",
+            "question": "1(a)/(b). Describe two features of William of Normandy’s campaign leading to the submission of the earls in 1066. [4 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
-            "model": "<p>One feature of the March on London was seizing southern ports and the royal treasury before approaching the city. William punished Romney, took Dover and Canterbury, and secured England’s royal treasury at Winchester.</p><p>A second feature was encircling London to force surrender without storming London Bridge. Burning Southwark, crossing the Thames at Wallingford, and ravaging north to Berkhamsted cut food supplies until Edgar Aethling, Edwin, Morcar, and Ealdred submitted.</p>",
+            "model": "<p>One feature of William’s campaign to force submission was seizing southern ports and the royal treasury before approaching the city. William punished Romney, took Dover and Canterbury, and secured England’s royal treasury at Winchester.</p><p>A second feature was encircling London to force surrender without storming London Bridge. Burning Southwark, crossing the Thames at Wallingford, and ravaging north to Berkhamsted cut food supplies until Edgar Aethling, Edwin, Morcar, and Ealdred submitted.</p>",
             "scaffolding": {
               "acronym": "2 Distinct Features × (1m Feature + 1m Specific Fact) • 5 mins",
               "button_label": "Sentence Starters",
@@ -5425,7 +5425,7 @@ export default {
                 "title": "2/4 Unsupported Statements",
                 "score": "2 / 4 Marks",
                 "level": "AO1 (1 Mark Per Unsupported Feature)",
-                "text": "<p>One feature of the March on London was seizing strategic southern ports and the royal treasury before approaching the capital.</p><p>A second feature was systematic scorched-earth encirclement to intimidate London without a costly direct assault.</p>",
+                "text": "<p>One feature of William’s campaign to force submission was seizing strategic southern ports and the royal treasury before approaching the capital.</p><p>A second feature was systematic scorched-earth encirclement to intimidate London without a costly direct assault.</p>",
                 "verdict": "2/4 marks — Identifies two valid features clearly, needing concrete supporting detail on each feature for full 4/4 marks."
               },
               "tier_4m": {
@@ -5433,7 +5433,7 @@ export default {
                 "score": "4 / 4 Marks",
                 "level": "AO1 Full Marks (2 Supported Features)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One feature of the March on London was seizing southern ports and the royal treasury before approaching the city. William punished Romney, took Dover and Canterbury, and secured England’s royal treasury at Winchester.</p><p>A second feature was encircling London to force surrender without storming London Bridge. Burning Southwark, crossing the Thames at Wallingford, and ravaging north to Berkhamsted cut food supplies until Edgar Aethling, Edwin, Morcar, and Ealdred submitted.</p>",
+                "text": "<p>One feature of William’s campaign to force submission was seizing southern ports and the royal treasury before approaching the city. William punished Romney, took Dover and Canterbury, and secured England’s royal treasury at Winchester.</p><p>A second feature was encircling London to force surrender without storming London Bridge. Burning Southwark, crossing the Thames at Wallingford, and ravaging north to Berkhamsted cut food supplies until Edgar Aethling, Edwin, Morcar, and Ealdred submitted.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise October–December 1066 factual detail."
               }
             }
@@ -5559,7 +5559,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the Battle of Stamford Bridge (25 September 1066). [4 marks]",
+            "question": "Describe two features of the Battle of Stamford Bridge (1066). [4 marks]",
             "model": "<p>One feature of Stamford Bridge was Harold’s surprise forced march. Covering 185 miles from London to Yorkshire in five days, he caught Hardrada and Tostig lightly armed at the River Derwent without their heavy chainmail shirts.</p><p>A second feature was the destruction of the Viking force at steep English cost. Hardrada and Tostig were slain, barely 24 ships sailed home, yet scores of elite housecarls fell.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5635,7 +5635,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
             "workbook_source": "capstone",
-            "question": "Explain why William of Normandy won the Battle of Hastings on 14 October 1066. [12 marks]",
+            "question": "Explain why William of Normandy won the Battle of Hastings (1066). [12 marks]",
             "stimulus": [
               "Norman tactics and feigned retreats",
               "Harold’s leadership decisions"
@@ -11151,7 +11151,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT2 Booklet)",
-            "question": "3. ‘Archbishop Lanfranc’s leadership was the main reason why the Revolt of the Earls failed in 1075.’ How far do you agree? Explain your answer. [16 marks]",
+            "question": "3. ‘Lanfranc’s leadership was the main reason why the Revolt of the Earls failed in 1075.’ How far do you agree? Explain your answer. [16 marks]",
             "stimulus": [
               "Anglo-Saxon support for the King",
               "The Danish fleet"
@@ -16772,7 +16772,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of Robert Curthose’s revolt against William I in Normandy (1077–80). [4 marks]",
+            "question": "1(a)/(b). Describe two features of Robert’s revolt against William I in Normandy (1077–80). [4 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature was Robert’s anger over being denied power, sparked at L’Aigle in 1077. Recognised as Normandy’s heir yet given zero castles or income, he rebelled after William Rufus and Henry dumped foul water on him.</p><p>A second feature was French support and battle at Gerberoy in 1079. Sheltered by King Philip I and funded by Queen Matilda, Robert wounded and unhorsed William before peace in 1080.</p>",
@@ -16925,7 +16925,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the career of Bishop Odo of Bayeux in Norman England. [4 marks]",
+            "question": "Describe two features of the career of Bishop Odo in Norman England. [4 marks]",
             "model": "<p>One feature of Odo’s career was immense wealth and patronage. After supplying 100 ships for 1066, William’s half-brother became Earl of Kent across twenty-two shires, earning over £3,000 yearly and commissioning the Bayeux Tapestry, though Lanfranc forced him at Penenden Heath in 1076 to return Canterbury estates.</p><p>A second feature was his 1082 arrest for recruiting royal knights without permission and his 1088 banishment after leading rebellion against William Rufus.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -17001,7 +17001,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
             "workbook_source": "capstone",
-            "question": "Explain why relations between King William I and his eldest son Robert Curthose broke down between 1077 and 1080. [12 marks]",
+            "question": "Explain why relations between King William I and his son Robert broke down between 1077 and 1080. [12 marks]",
             "stimulus": [
               "William’s refusal to share power in Normandy",
               "the quarrel at L’Aigle and Siege of Gerberoy"

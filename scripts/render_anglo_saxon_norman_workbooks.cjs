@@ -23,10 +23,15 @@ const pdfParse = require('pdf-parse');
 const { PDFDocument } = require('pdf-lib');
 const {
   renderStandardFrontCover,
-  renderStandardBackCover,
   renderVersoLessonQr,
   generateQrSvg,
 } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
+const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 const { UNIT_SPEC_MAP } = require('./components/get_canonical_spec.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -232,7 +237,7 @@ const KT_METADATA = {
         wagoll: 'One feature of Godwin power was immense landed wealth and control of key earldoms. By 1065 Harold held Wessex, Tostig Northumbria, Gyrth East Anglia, and Leofwine the south-east Midlands, generating roughly £7,500 a year—more than King Edward’s own £6,000 estates.\n\nA second feature was military prestige and royal marriage ties. King Edward was married to Harold’s sister Edith of Wessex, while Harold’s victorious 1063 Welsh campaign against Gruffudd ap Llywelyn proved him England’s foremost military commander.',
       },
       drill2: {
-        question: 'Describe two features of the Battle of Stamford Bridge (25 September 1066). [4 marks]',
+        question: 'Describe two features of the Battle of Stamford Bridge (1066). [4 marks]',
         wagoll: 'One feature of Stamford Bridge was King Harold’s lightning surprise march. Covering 185 miles from London to Yorkshire in just five days, Harold caught Harald Hardrada and Tostig’s Norwegian army divided across the River Derwent without their mail shirts.\n\nA second feature was the decisive destruction of the Viking invasion at heavy cost to English troops. Hardrada and Tostig were both killed and only 24 of 300 longships sailed home, yet elite English housecarls suffered severe losses days before William landed.',
       },
     },
@@ -245,7 +250,7 @@ const KT_METADATA = {
       },
       q4b: {
         tariff: 'Question 2 &bull; Explain Why [12 Marks]',
-        stem: 'Explain why William of Normandy won the Battle of Hastings on 14 October 1066. [12 marks]',
+        stem: 'Explain why William of Normandy won the Battle of Hastings (1066). [12 marks]',
         stimulus: ['Norman tactics and feigned retreats', 'Harold’s leadership decisions'],
         wagoll: 'First, Duke William’s superior combined-arms army and disciplined afternoon feigned retreats broke a shield wall that frontal charges could not pierce. Unlike Harold’s all-infantry force fighting exclusively on foot, William deployed archers, heavy footmen, and ~2,000 stirruped knights flexibly. After halting morning panic on his Breton wing by lifting his helmet to show his face and cutting down isolated English pursuers, William ordered two deliberate afternoon feigned retreats that lured housecarls and fyrdmen off Senlac ridge onto open ground while high-angled arrows struck defenders around Harold.\n\nSecond, Harold’s strategic exhaustion and hasty command decisions left his army depleted before combat began. Forced to fight Gate Fulford (20 September) and march 185 miles in five days to win Stamford Bridge (25 September), Harold rushed back down from London and provoked battle on 14 October without waiting for northern levies or full southern fyrd reinforcements—leaving gaps filled by undisciplined militias who broke formation down the slope.\n\nFinally, William’s meticulous pre-battle preparation, pre-cut castles, and papal banner contrasted with catastrophic English command losses late in the day. Landing unopposed at Pevensey while winds finally turned, William rested his well-fed troops behind fortifications and raided Harold’s Wessex estates to force an impulsive march; once Gyrth, Leofwine, and Harold himself fell beneath their banners at dusk, leaderless English survivors fled.',
       },
@@ -416,7 +421,7 @@ const KT_METADATA = {
         wagoll: 'One feature of knight service was the fixed military quota owed conditionally by tenants-in-chief. In return for holding fiefs from the King, ~190 barons and senior churchmen had to equip and supply roughly 5,000 mounted, mail-clad knights upon royal summons.\n\nA second feature was forty days’ unpaid annual duty and castle-guard. Knights owed up to forty days’ military service a year—including garrisoning royal castles—funded either by living inside a baron’s household or holding sub-infeudated manors worked by peasant villeins.',
       },
       drill2: {
-        question: 'Describe two features of the career of Bishop Odo of Bayeux in Norman England. [4 marks]',
+        question: 'Describe two features of the career of Bishop Odo in Norman England. [4 marks]',
         wagoll: 'One feature of Odo’s career was immense wealth, patronage, and co-regency power. Appointed Earl of Kent after financing 100 invasion ships, William’s half-brother became England’s richest landholder after the King across 22 shires, commissioning the Bayeux Tapestry while provoking anger through ruthless land grabs.\n\nA second feature was his dramatic fall in 1082 and final exile in 1088. Imprisoned by William for five years as secular Earl of Kent for recruiting knights toward Rome, Odo led the failed 1088 rebellion against William Rufus and was banished from England forever.',
       },
     },
@@ -429,7 +434,7 @@ const KT_METADATA = {
       },
       q4b: {
         tariff: 'Question 4(b) &bull; Explain Why [12 Marks]',
-        stem: 'Explain why relations between King William I and his eldest son Robert Curthose broke down between 1077 and 1080. [12 marks]',
+        stem: 'Explain why relations between King William I and his son Robert broke down between 1077 and 1080. [12 marks]',
         stimulus: ['William’s refusal to share power in Normandy', 'the quarrel at L’Aigle and Siege of Gerberoy'],
         wagoll: 'First, William stubbornly refused to delegate real land, cash, or ducal authority even though Normandy barons had already recognised Robert Curthose as heir before 1066. Determined never to surrender power before death, William mocked his stocky eldest son as ‘Curthose’ (‘short-boots’) and kept him financially dependent on handouts, leaving Robert humiliated before his own young aristocratic companions.\n\nSecond, sibling rivalry with younger brothers William Rufus and Henry exploded into open rebellion after the 1077 prank at L’Aigle. When Rufus and Henry tipped dirty chamber-pot water onto Robert and his friends from an upper gallery and William failed to punish his dutiful younger sons severely, furious Robert tried to seize Rouen Castle and fled into exile across Flanders and France.\n\nFinally, foreign meddling by King Philip I of France and secret maternal funding from Queen Matilda escalated family anger into humiliating battlefield combat. Installed by Philip in the border fortress of Gerberoy to raid Normandy—while Matilda secretly sent silver behind William’s back—Robert unhorsed and wounded his own father in January 1079 before nobles and Matilda brokered an uneasy 1080 truce.',
       },
@@ -571,52 +576,27 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
   const totalRectoMarks = 4 + rx.marks;
   const totalRectoMins = rx.marks === 16 ? 29 : 23;
 
-  return `
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3px; flex-shrink: 0;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
-              ${cfg.code} &bull; 5-Stage Chronological Spine
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
-              Textbook ${cfg.textbookPages}
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
-            ${esc(cfg.inquiryQuestion)}
-          </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">
-            ${esc(cfg.subTitle)}
-          </div>
-        </div>
-        ${renderVersoLessonQr({
-          unitId: 'anglo_saxon_norman',
-          lessonId: cfg.lessonId,
-          hubUrl: lessonUrl,
-          label: 'Audio &bull; Quiz',
-          sizeMm: 13.5,
-        })}
-      </div>
+  const isWorkedPage2 = booklet.keyTopicNum === 1 && leftPageNum === 2;
+  const versoHtml = renderGcseOpenVerso({
+    unitId: 'anglo_saxon_norman',
+    lessonId: cfg.lessonId,
+    pageNum: leftPageNum,
+    totalPages,
+    code: cfg.code,
+    inquiryQuestion: cfg.inquiryQuestion,
+    subTitle: cfg.subTitle,
+    textbookPages: cfg.textbookPages,
+    hubUrl: lessonUrl,
+    stages: cfg.stages,
+    spineMode: cfg.spineMode,
+    vocabBank: cfg.vocabBank,
+    workedCue: isWorkedPage2 ? 'c1060' : '',
+    workedNote: isWorkedPage2 ? 'King &rarr; earls &rarr; ~4,500 thegns (5+ hides) &rarr; free ceorls &rarr; ~10% enslaved' : '',
+    pageStyle: 'padding: 4mm 6mm;',
+    footerHtml: renderClassicFooter(leftPageNum, booklet, totalPages),
+  });
 
-      <div class="spine-notes-container" style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 3px; margin-bottom: 3px;">
-        ${stagesHtml}
-      </div>
-
-      <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
-          <span>10 Core Terms</span>
-        </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
-          ${vocabItemsHtml}
-        </div>
-      </div>
-
-      ${renderClassicFooter(leftPageNum, booklet, totalPages)}
-    </div>
-  </div>
+  return versoHtml + `
 
   <div class="page page-container recto-page interior-monochrome" id="page-${rightPageNum}" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
@@ -717,7 +697,7 @@ function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, to
           ${esc(cf.titleLeft)}
         </h2>
         <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #000000; line-height: 1.2;">
-          <strong>REVISION MIND-MAP CANVAS (pp. 8–9):</strong> At the end of each lesson, use the app&rsquo;s <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Causes, Leaders &amp; Key Details to the left &bull; Direct Consequences to the right).
+          <strong>REVISION MIND-MAP CANVAS (pp. 8–9):</strong> At the end of each lesson, add 3&ndash;4 key terms from your notes and branch out your mind-map across the open page (Causes, Leaders &amp; Key Details to the left &bull; Direct Consequences to the right).
         </div>
       </div>
       <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
@@ -1023,16 +1003,32 @@ function buildBookletHtml(ktKey) {
       }),
     );
 
-    backCoverHtml = adaptEeeCoverHtmlToB1(
-      renderStandardBackCover({
-        unitId: 'eee',
-        keyTopicNum: booklet.keyTopicNum,
-        enquiries: backCoverRows,
-        footerQuip: booklet.runningFooterLeft,
-        totalPageCount: 16,
-        renderFooterStrip: (p, _q, tot) => renderClassicFooter(p, booklet, tot),
-      }),
-    );
+    const totalPages = 16;
+    const allCentrefold = [
+      ...(booklet.centrefold.leftBoxes || []),
+      ...(booklet.centrefold.rightBoxes || []),
+    ];
+    const anchorIndices = [0, 1, 3, 4, 6, 7].filter((i) => i < allCentrefold.length);
+    const anchorDates = anchorIndices.map((i) => ({
+      date: allCentrefold[i].date,
+      event: allCentrefold[i].title,
+    }));
+
+    backCoverHtml = renderGcseEditorialBackCover({
+      unitId: 'anglo_saxon_norman',
+      examCode: 'Edexcel 1HI0/B1',
+      keyTopicNum: booklet.keyTopicNum,
+      title: booklet.title,
+      lessons: lessons.map((l) => ({
+        ...l,
+        id: l.lessonId,
+        enquiryQuestion: l.inquiryQuestion,
+      })),
+      anchorDates,
+      examGuideKey: 'edexcel_p2_british',
+      totalPages,
+      footerHtml: renderClassicFooter(totalPages, booklet, totalPages),
+    });
   } finally {
     if (savedEeeSpec !== undefined) UNIT_SPEC_MAP.eee = savedEeeSpec;
   }
@@ -1044,8 +1040,9 @@ function buildBookletHtml(ktKey) {
   <title>Anglo-Saxon &amp; Norman England (${booklet.dateRange}) — Key Topic ${booklet.keyTopicNum} Pupil Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
   ${GOLDEN_STYLE}
+  <style>${getGcseBackCoverCss()}</style>
 </head>
 <body>
 `;
@@ -1062,20 +1059,8 @@ function buildBookletHtml(ktKey) {
 
   html += `
   <script>
-    function autoFillWritingLines() {
-      document.querySelectorAll('[data-auto-lines]').forEach(function (el) {
-        el.innerHTML = '';
-        var availablePx = el.clientHeight;
-        var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
-        var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(1, Math.floor(availablePx / lineHPx));
-        el.innerHTML = Array(count)
-          .fill('<div class="task-line" style="height: ' + lineHMm + 'mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>')
-          .join('');
-      });
-    }
-    window.addEventListener('DOMContentLoaded', autoFillWritingLines);
-    if (document.readyState !== 'loading') autoFillWritingLines();
+    ${getGcseOpenVersoScript()}
+    ${getGcseBackCoverCustomizerScript()}
   </script>
 </body>
 </html>`;
