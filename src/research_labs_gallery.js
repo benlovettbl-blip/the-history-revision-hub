@@ -18,12 +18,20 @@ import {
   LAB_CHANGELOG_NOTES,
   NEXT_EXPERIMENT_PROPOSALS,
   fetchLabPublicStats,
+  fetchLabStaffSummary,
   getSavedExperimentVote,
   isLabFeedbackAllowed,
   renderLabFeedbackStripHtml,
   bindLabFeedbackContainer,
   submitLabVote,
 } from './engine/lab_feedback_widget.js';
+import {
+  RESEARCH_LAB_STAGES,
+  RESEARCH_LAB_STAGE_MAP,
+  RESEARCH_LABS_REGISTRY,
+  getResearchLabByTabId,
+} from './data/research_labs_registry.js';
+import { hasVerifiedStaffSession, getStaffSyncAuthHeader } from './engine/staff_auth.js';
 
 const CAI_STORAGE_PREFIX = 'hh_cai_completed_v1_';
 const HCUT_STORAGE_PREFIX = 'hh_hcut_completed_v1_';
@@ -95,6 +103,186 @@ function escHtml(str) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
+}
+
+function renderStageBadgeHtml(stageId, countLabel = '') {
+  const st = RESEARCH_LAB_STAGE_MAP[stageId] || RESEARCH_LAB_STAGES[0];
+  const suffix = countLabel ? ` · ${countLabel}` : '';
+  return `<span class="hh-rlab-lab-badge ${escHtml(st.badgeClass)}" title="${escHtml(st.summary)}">Stage ${st.stepNum} · ${escHtml(st.label)}${escHtml(suffix)}</span>`;
+}
+
+function renderTabStageBadgeHtml(stageId, countText = '') {
+  const st = RESEARCH_LAB_STAGE_MAP[stageId] || RESEARCH_LAB_STAGES[0];
+  const suffix = countText ? ` · ${countText}` : '';
+  return `<span class="hh-rlab-lab-badge ${escHtml(st.badgeClass)}">${escHtml(st.shortLabel)}${escHtml(suffix)}</span>`;
+}
+
+function renderReviewFlagHtml(reviewFlag, compact = false) {
+  if (!reviewFlag) return '';
+  const text = compact ? reviewFlag.shortLabel || reviewFlag.label : reviewFlag.label;
+  return `<span class="hh-rlab-lab-badge ${escHtml(reviewFlag.cssClass || 'is-review')}">${escHtml(text)}</span>`;
+}
+
+function renderResearchLogDrawerHtml(labMeta, { compact = false } = {}) {
+  if (!labMeta || !labMeta.researchLog) return '';
+  const log = labMeta.researchLog;
+  const stageObj = RESEARCH_LAB_STAGE_MAP[labMeta.stage] || RESEARCH_LAB_STAGES[0];
+  const groundingHtml = (log.grounding || [])
+    .map((item) => `<li>${escHtml(item)}</li>`)
+    .join('');
+  const evolutionHtml = (log.evolution || [])
+    .map(
+      (ev) => `
+        <li>
+          <span class="hh-rlab-evo-ver">${escHtml(ev.version)} · ${escHtml(ev.date)}</span>
+          <span>${escHtml(ev.note)}</span>
+        </li>
+      `,
+    )
+    .join('');
+
+  if (compact) {
+    return `
+      <details class="hh-rlab-card-research">
+        <summary>
+          <span><i class="fa-solid fa-book-open" aria-hidden="true"></i> Research &amp; Build Log</span>
+          <span class="hh-rlab-research-hint">Why &amp; history</span>
+        </summary>
+        <div class="hh-rlab-card-research-body">
+          <p class="hh-rlab-research-hypo"><strong>Why we built this:</strong> ${escHtml(log.hypothesis)}</p>
+          ${
+            groundingHtml
+              ? `<div class="hh-rlab-research-block">
+                   <strong>Research grounding</strong>
+                   <ul>${groundingHtml}</ul>
+                 </div>`
+              : ''
+          }
+          ${
+            evolutionHtml
+              ? `<div class="hh-rlab-research-block">
+                   <strong>Build history</strong>
+                   <ul class="hh-rlab-evo-list">${evolutionHtml}</ul>
+                 </div>`
+              : ''
+          }
+        </div>
+      </details>
+    `;
+  }
+
+  return `
+    <details class="hh-rlab-research-drawer">
+      <summary>
+        <span class="hh-rlab-notes-summary-left">
+          <i class="fa-solid fa-microscope" aria-hidden="true"></i>
+          <strong>Research &amp; Build Log: ${escHtml(labMeta.title)}</strong>
+          ${renderStageBadgeHtml(labMeta.stage)}
+        </span>
+        <span class="hh-rlab-notes-hint">Read why &amp; version history</span>
+      </summary>
+      <div class="hh-rlab-research-drawer-body">
+        <div class="hh-rlab-research-col">
+          <h4>Why We Built This</h4>
+          <p>${escHtml(log.hypothesis)}</p>
+          <p class="hh-rlab-grad-rule"><strong>Graduation rule:</strong> ${escHtml(stageObj.graduationRule)}</p>
+        </div>
+        <div class="hh-rlab-research-col">
+          <h4>Pedagogical &amp; Research Grounding</h4>
+          <ul>${groundingHtml}</ul>
+        </div>
+        <div class="hh-rlab-research-col">
+          <h4>Evolution Over Time</h4>
+          <ul class="hh-rlab-evo-list">${evolutionHtml}</ul>
+        </div>
+      </div>
+    </details>
+  `;
+}
+
+function renderStaffTelemetryHtml(summaryData) {
+  if (!summaryData || !summaryData.ok) {
+    return '<p class="hh-rlab-staff-empty">Unable to load telemetry summary.</p>';
+  }
+  const byLabVerdict = summaryData.byLabVerdict || {};
+  const byLabTags = summaryData.byLabTags || {};
+  const byRole = summaryData.byRole || {};
+  const byViewport = summaryData.byViewport || {};
+  const topCases = Array.isArray(summaryData.topCases) ? summaryData.topCases : [];
+
+  const verdictOrder = [
+    ['works_well', 'Works well'],
+    ['needs_tweaks', 'Needs tweaks'],
+    ['unclear_what_to_do', 'Unclear'],
+    ['not_right_for_class', 'Not right'],
+  ];
+
+  const labIds = Object.keys(byLabVerdict);
+  const labRowsHtml =
+    labIds.length > 0
+      ? labIds
+          .map((lid) => {
+            const vMap = byLabVerdict[lid] || {};
+            const total = Object.values(vMap).reduce((a, b) => a + Number(b || 0), 0);
+            const verdictBadges = verdictOrder
+              .map(([vk, vLabel]) => {
+                const cnt = Number(vMap[vk] || 0);
+                return cnt > 0 ? `<span class="hh-rlab-tele-pill">${escHtml(vLabel)}: ${cnt}</span>` : '';
+              })
+              .filter(Boolean)
+              .join(' ');
+            const extraLegacy = Object.entries(vMap)
+              .filter(([k]) => !verdictOrder.some(([vk]) => vk === k))
+              .map(([k, cnt]) => `<span class="hh-rlab-tele-pill">${escHtml(k)}: ${Number(cnt)}</span>`)
+              .join(' ');
+            const topTagList = Object.entries(byLabTags[lid] || {})
+              .sort((a, b) => b[1] - a[1])
+              .slice(0, 4)
+              .map(([t, cnt]) => `${t.replace(/_/g, ' ')} (${cnt})`)
+              .join(', ');
+            return `
+              <div class="hh-rlab-tele-card">
+                <div class="hh-rlab-tele-head">
+                  <strong>${escHtml(lid)}</strong>
+                  <span>${total} signal${total === 1 ? '' : 's'}</span>
+                </div>
+                <div class="hh-rlab-tele-pills">${verdictBadges || extraLegacy || '<span class="hh-rlab-tele-muted">No verdicts yet</span>'}</div>
+                ${topTagList ? `<p class="hh-rlab-tele-tags">Top tags: ${escHtml(topTagList)}</p>` : ''}
+              </div>
+            `;
+          })
+          .join('')
+      : '<p class="hh-rlab-staff-empty">Zero tester signals logged in D1 yet.</p>';
+
+  const formatBucket = (obj) =>
+    Object.entries(obj)
+      .sort((a, b) => b[1] - a[1])
+      .map(([k, v]) => `${k}: ${v}`)
+      .join(' · ') || 'None yet';
+
+  const topCasesHtml =
+    topCases.length > 0
+      ? `<ul class="hh-rlab-tele-cases">${topCases
+          .slice(0, 10)
+          .map(
+            (c) =>
+              `<li><code>${escHtml(c.labId)}</code> · <strong>${escHtml(c.caseId)}</strong> — ${escHtml(c.verdict)} (${Number(c.count)})</li>`,
+          )
+          .join('')}</ul>`
+      : '<p class="hh-rlab-tele-muted">No case-level signals logged yet.</p>';
+
+  return `
+    <div class="hh-rlab-tele-meta-strip">
+      <span><strong>Total signals:</strong> ${Number(summaryData.totalSignals || 0).toLocaleString()}</span>
+      <span><strong>Roles:</strong> ${escHtml(formatBucket(byRole))}</span>
+      <span><strong>Viewports:</strong> ${escHtml(formatBucket(byViewport))}</span>
+    </div>
+    <div class="hh-rlab-tele-grid">${labRowsHtml}</div>
+    <div class="hh-rlab-tele-cases-wrap">
+      <strong>Top Case Signals</strong>
+      ${topCasesHtml}
+    </div>
+  `;
 }
 
 function getCompletionRecord(caseId, prefix = CAI_STORAGE_PREFIX) {
@@ -274,6 +462,7 @@ export async function renderResearchLabsGallery(options = {}) {
 
   let xarchFetchRequested = false;
   let liveLabStats = { totalSignals: 0, byLab: {}, votes: {} };
+  let staffSummaryState = { loading: false, error: '', data: null };
   const feedbackAllowed = isLabFeedbackAllowed();
 
   const hydrateLiveLabStats = () => {
@@ -782,67 +971,67 @@ export async function renderResearchLabsGallery(options = {}) {
           </div>
         `;
 
+    const activeLabMeta = isOverviewTab ? null : getResearchLabByTabId(filterState.activeLab);
+    const activeStageObj = activeLabMeta
+      ? RESEARCH_LAB_STAGE_MAP[activeLabMeta.stage] || RESEARCH_LAB_STAGES[0]
+      : null;
+
     const heroTitle = isOverviewTab
       ? 'History Research Labs'
-      : isXarchTab
-        ? 'Cross-Archive Explorer'
-        : isHcutTab
-          ? "The Historian's Cut"
-          : isEscapeTab
-            ? 'History Escape Rooms'
-            : isStoryTab
-              ? 'Interactive Story Prototypes'
-              : 'Evidence Audit';
+      : activeLabMeta?.title || 'Evidence Audit';
     const heroSubtitle = isOverviewTab
-      ? `An open pedagogical testbed where teachers, pupils, and enthusiasts try <strong>unproven ways of teaching history</strong> before they become part of the core curriculum. Zero logins — test any prototype, tap honest feedback on clarity, historical thinking, and tone, and vote on what we build next.`
-      : isXarchTab
-        ? `Trace recurring historical themes across centuries and eras. Pick any primary source from <strong>37 KS3 &amp; GCSE courses</strong> to compare its closest AI-matched echoes across history, track change over time, and audit whose voices are preserved — or missing — from the archive.`
-        : isHcutTab
-          ? `Reverse-engineer why two historians using the <strong>exact same archive</strong> still write different accounts. Sort what each historian puts front and centre, pinpoint the root of their disagreement, and test your verdict against counter-evidence.`
-          : isEscapeTab
-            ? `Archival puzzle rooms grounded in real museum documents, maps, and ciphers. Try a mission in class or solo and use <strong>Rate Prototype</strong> in the top bar to tell us where instructions or difficulty need adjusting.`
-            : isStoryTab
-              ? `Experimental dual-perspective chronicles and crisis simulations currently under <strong>active ethical and classroom review</strong>. We are testing whether interactive story formats handle complex, sensitive history with the seriousness and balance it deserves.`
-              : `Put AI-generated history on trial against primary sources. Cross-check every claim against real archival evidence — decide whether each claim is <strong>Supported</strong>, <strong>Contradicted</strong>, <strong>Overstated</strong>, or <strong>Beyond the Archive</strong>, and cite the exact sources that prove your verdict.`;
+      ? `An open pedagogical testbed where teachers, pupils, and enthusiasts try <strong>experimental ways of teaching history</strong> across three clear R&amp;D stages before they join the core Hub. Zero logins — inspect our research &amp; build logs, tap honest feedback, and vote on what we build next.`
+      : activeLabMeta?.heroSubtitle || '';
     const totalLabsCount = 3 + (escapeRoomsList.length > 0 ? 1 : 0) + (storySimsList.length > 0 ? 1 : 0);
     const heroProgress = isOverviewTab
-      ? `${totalLabsCount} Live Prototypes · Zero Logins`
+      ? `${totalLabsCount} Active Labs · 3 R&amp;D Stages`
       : isXarchTab
         ? `${xarchExploredCount} Cross-Era Pair${xarchExploredCount === 1 ? '' : 's'} Explored`
         : isHcutTab
           ? `${hcutCompletedCount} / ${allHcutCases.length} Investigations Completed`
           : isEscapeTab
-            ? `${escapeRoomsList.length} Escape Room Prototype${escapeRoomsList.length === 1 ? '' : 's'}`
+            ? `${escapeRoomsList.length} Escape Room${escapeRoomsList.length === 1 ? '' : 's'} in Trial`
             : isStoryTab
-              ? `${storySimsList.length} Story Prototype${storySimsList.length === 1 ? '' : 's'} Under Review`
+              ? `${storySimsList.length} Story Prototype${storySimsList.length === 1 ? '' : 's'} · Tone &amp; Ethics Review`
               : `${auditCompletedCount} / ${allCases.length} Audits Completed`;
 
-    const introBanner = isOverviewTab
-      ? `
-        <div class="hh-rlab-steps-strip" role="region" aria-label="How Research Labs works">
-          <div class="hh-rlab-step-item">
-            <span class="hh-rlab-step-num">1</span>
-            <div>
-              <strong>Try a 2-Min Prototype</strong>
-              <span>Pick any lab below — zero accounts or setup.</span>
-            </div>
-          </div>
-          <div class="hh-rlab-step-item">
-            <span class="hh-rlab-step-num">2</span>
-            <div>
-              <strong>Tap Honest Feedback</strong>
-              <span>Flag unclear steps, historical depth, or tone &amp; balance.</span>
-            </div>
-          </div>
-          <div class="hh-rlab-step-item">
-            <span class="hh-rlab-step-num">3</span>
-            <div>
-              <strong>Vote on What Ships Next</strong>
-              <span>Shape our R&amp;D roadmap right below the lab cards.</span>
-            </div>
-          </div>
+    const stageLegendHtml = `
+      <div class="hh-rlab-legend-wrap" role="region" aria-label="Research Labs 3-Stage R&amp;D Lifecycle">
+        <div class="hh-rlab-steps-strip">
+          ${RESEARCH_LAB_STAGES.map(
+            (st) => `
+              <div class="hh-rlab-step-item">
+                <span class="hh-rlab-step-num ${escHtml(st.badgeClass)}">${st.stepNum}</span>
+                <div>
+                  <strong>Stage ${st.stepNum} · ${escHtml(st.label)}</strong>
+                  <span>${escHtml(st.summary)}</span>
+                </div>
+              </div>
+            `,
+          ).join('')}
         </div>
-      `
+        <p class="hh-rlab-scope-note">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Looking for <strong>Siege Defense</strong>, <strong>Flashcards</strong>, <strong>Quiz Vault</strong>, or <strong>Historian's Viva</strong>? Proven revision games and retrieval drills live in the <strong>Games Hub</strong> and <strong>Lessons</strong> — Research Labs is strictly for experimental formats under active testing.</span>
+        </p>
+      </div>
+    `;
+
+    const testingCalloutHtml =
+      !isOverviewTab && activeLabMeta?.testingQuestion
+        ? `
+          <div class="hh-rlab-testing-box is-banner" role="note">
+            <span class="hh-rlab-testing-label">
+              <i class="fa-solid fa-crosshairs" aria-hidden="true"></i>
+              What we're testing right now
+            </span>
+            <p>${escHtml(activeLabMeta.testingQuestion)}</p>
+          </div>
+        `
+        : '';
+
+    const introBanner = isOverviewTab
+      ? stageLegendHtml
       : isXarchTab
         ? `
         <div class="hh-rlab-xarch-intro">
@@ -862,6 +1051,7 @@ export async function renderResearchLabsGallery(options = {}) {
               : ''
           }
         </div>
+        ${testingCalloutHtml}
       `
         : isHcutTab
           ? `
@@ -874,6 +1064,7 @@ export async function renderResearchLabsGallery(options = {}) {
             3. Pick your verdict and choose the strongest counter-evidence.
           </div>
         </div>
+        ${testingCalloutHtml}
       `
           : isStoryTab
             ? `
@@ -884,30 +1075,15 @@ export async function renderResearchLabsGallery(options = {}) {
             These prototypes carry zero XP or game points. While testing, open <em>Rate Prototype</em> in the top bar (or tap below) to tell us if the format feels respectful, balanced, and historically worthwhile.
           </div>
         </div>
+        ${testingCalloutHtml}
       `
-            : '';
+            : testingCalloutHtml;
 
     const xarchPoolBadge = filterState.xarchData ? xarchSources.length.toLocaleString() : '2,056';
-    const activeLabSlug = isOverviewTab
-      ? 'research-labs-hub'
-      : isXarchTab
-        ? 'cross-archive'
-        : isHcutTab
-          ? 'historians-cut'
-          : isEscapeTab
-            ? 'escape-rooms'
-            : isStoryTab
-              ? 'story-sims'
-              : 'evidence-audit';
-    const activeFeedbackProfile = isOverviewTab
-      ? 'hub'
-      : isEscapeTab || isStoryTab
-        ? 'prototype'
-        : 'analytical';
-    const activeFeedbackSensitive = Boolean(isStoryTab);
-    const activeFeedbackReviewNote = isStoryTab
-      ? 'We are testing whether interactive story formats handle Conflict in the Middle East with the seriousness and balance it deserves.'
-      : '';
+    const activeLabSlug = isOverviewTab ? 'research-labs-hub' : activeLabMeta?.labSlug || 'evidence-audit';
+    const activeFeedbackProfile = isOverviewTab ? 'hub' : activeLabMeta?.feedbackProfile || 'analytical';
+    const activeFeedbackSensitive = Boolean(activeLabMeta?.isSensitive);
+    const activeFeedbackReviewNote = activeLabMeta?.reviewNote || '';
     const savedVote = getSavedExperimentVote();
     const totalSignals = Number(liveLabStats?.totalSignals || 0);
     const votesMap = liveLabStats?.votes || {};
@@ -1031,135 +1207,135 @@ export async function renderResearchLabsGallery(options = {}) {
       escapeRoomsList.find((r) => r.id === 'elizabeth_mary_escape') || escapeRoomsList[0] || null;
     const featuredStoryItem = storySimsList[0] || null;
 
+    const labCountByTab = {
+      audit: String(allCases.length),
+      xarch: xarchPoolBadge,
+      escape: String(escapeRoomsList.length),
+      hcut: String(allHcutCases.length),
+      story: String(storySimsList.length),
+    };
+
+    const visibleRegistryLabs = RESEARCH_LABS_REGISTRY.filter((lab) => {
+      if (lab.tabId === 'escape') return escapeRoomsList.length > 0;
+      if (lab.tabId === 'story') return storySimsList.length > 0;
+      return true;
+    });
+
+    const buildOverviewActionsHtml = (lab) => {
+      if (lab.tabId === 'audit') {
+        return `
+          ${
+            featuredAuditCase
+              ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch="${escHtml(featuredAuditCase.id)}" data-rlab-unit="${escHtml(featuredAuditCase.unitId)}">
+                   Try Weimar 1919–23 <i class="fa-solid fa-play" aria-hidden="true"></i>
+                 </button>`
+              : ''
+          }
+          <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="audit">
+            Browse ${allCases.length}
+          </button>
+        `;
+      }
+      if (lab.tabId === 'hcut') {
+        return `
+          ${
+            featuredHcutCase
+              ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch-hcut="${escHtml(featuredHcutCase.id)}" data-rlab-unit="${escHtml(featuredHcutCase.unitId)}">
+                   Try Featured Case <i class="fa-solid fa-play" aria-hidden="true"></i>
+                 </button>`
+              : ''
+          }
+          <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="hcut">
+            Browse ${allHcutCases.length}
+          </button>
+        `;
+      }
+      if (lab.tabId === 'xarch') {
+        return `
+          <button type="button" class="hh-rlab-launch-btn" data-rlab-switch-tab="xarch">
+            Explore Archive <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </button>
+        `;
+      }
+      if (lab.tabId === 'escape') {
+        return `
+          ${
+            featuredEscapeItem
+              ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch-proto="${escHtml(featuredEscapeItem.id)}" data-rlab-proto-unit="${escHtml(featuredEscapeItem.defaultUnitId)}">
+                   Try ${escHtml(featuredEscapeItem.shortTitle)} <i class="fa-solid fa-play" aria-hidden="true"></i>
+                 </button>`
+              : ''
+          }
+          <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="escape">
+            All ${escapeRoomsList.length} Rooms
+          </button>
+        `;
+      }
+      if (lab.tabId === 'story') {
+        return `
+          ${
+            featuredStoryItem
+              ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch-proto="${escHtml(featuredStoryItem.id)}" data-rlab-proto-unit="${escHtml(featuredStoryItem.defaultUnitId)}">
+                   Open ${escHtml(featuredStoryItem.shortTitle)} <i class="fa-solid fa-play" aria-hidden="true"></i>
+                 </button>`
+              : ''
+          }
+          <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="story">
+            Review Details
+          </button>
+        `;
+      }
+      return '';
+    };
+
     const overviewHtml = isOverviewTab
       ? `
         <div class="hh-rlab-overview-grid" aria-label="Research Labs Prototypes">
-          <article class="hh-rlab-overview-card">
-            <div class="hh-rlab-overview-top">
-              <span class="hh-rlab-overview-icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
-              <span class="hh-rlab-lab-badge is-live-beta">Live Beta · ${allCases.length}</span>
-            </div>
-            <h2 class="hh-rlab-overview-title">Evidence Audit</h2>
-            <p class="hh-rlab-overview-desc">
-              Put AI-written history summaries on trial against real primary sources. Spot factual errors, sweeping claims, and missing voices.
-            </p>
-            <div class="hh-rlab-overview-actions">
-              ${
-                featuredAuditCase
-                  ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch="${escHtml(featuredAuditCase.id)}" data-rlab-unit="${escHtml(featuredAuditCase.unitId)}">
-                       Try Weimar 1919–23 <i class="fa-solid fa-play" aria-hidden="true"></i>
-                     </button>`
-                  : ''
-              }
-              <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="audit">
-                Browse ${allCases.length}
-              </button>
-            </div>
-          </article>
-
-          <article class="hh-rlab-overview-card">
-            <div class="hh-rlab-overview-top">
-              <span class="hh-rlab-overview-icon is-amber"><i class="fa-solid fa-scissors" aria-hidden="true"></i></span>
-              <span class="hh-rlab-lab-badge is-pilot">Pilot · ${allHcutCases.length}</span>
-            </div>
-            <h2 class="hh-rlab-overview-title">The Historian's Cut</h2>
-            <p class="hh-rlab-overview-desc">
-              See why two historians using the exact same archive reach opposite conclusions—without falling into "everyone is just biased."
-            </p>
-            <div class="hh-rlab-overview-actions">
-              ${
-                featuredHcutCase
-                  ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch-hcut="${escHtml(featuredHcutCase.id)}" data-rlab-unit="${escHtml(featuredHcutCase.unitId)}">
-                       Try Featured Case <i class="fa-solid fa-play" aria-hidden="true"></i>
-                     </button>`
-                  : ''
-              }
-              <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="hcut">
-                Browse ${allHcutCases.length}
-              </button>
-            </div>
-          </article>
-
-          <article class="hh-rlab-overview-card">
-            <div class="hh-rlab-overview-top">
-              <span class="hh-rlab-overview-icon is-sky"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
-              <span class="hh-rlab-lab-badge is-beta">Beta · ${xarchPoolBadge}</span>
-            </div>
-            <h2 class="hh-rlab-overview-title">Cross-Archive Explorer</h2>
-            <p class="hh-rlab-overview-desc">
-              Compare primary sources across different centuries side by side and audit whose voices are preserved—or left out.
-            </p>
-            <div class="hh-rlab-overview-actions">
-              <button type="button" class="hh-rlab-launch-btn" data-rlab-switch-tab="xarch">
-                Explore Archive <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-              </button>
-            </div>
-          </article>
-
-          ${
-            escapeRoomsList.length > 0
-              ? `<article class="hh-rlab-overview-card">
-                   <div class="hh-rlab-overview-top">
-                     <span class="hh-rlab-overview-icon is-gold"><i class="fa-solid fa-key" aria-hidden="true"></i></span>
-                     <span class="hh-rlab-lab-badge is-pilot">Prototype · ${escapeRoomsList.length}</span>
-                   </div>
-                   <h2 class="hh-rlab-overview-title">History Escape Rooms</h2>
-                   <p class="hh-rlab-overview-desc">
-                     Solve archival ciphers, tax vaults, and primary-source locks. Help us test pacing, puzzle clarity, and classroom fit.
-                   </p>
-                   <div class="hh-rlab-overview-actions">
-                     ${
-                       featuredEscapeItem
-                         ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch-proto="${escHtml(featuredEscapeItem.id)}" data-rlab-proto-unit="${escHtml(featuredEscapeItem.defaultUnitId)}">
-                              Try ${escHtml(featuredEscapeItem.shortTitle)} <i class="fa-solid fa-play" aria-hidden="true"></i>
-                            </button>`
-                         : ''
-                     }
-                     <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="escape">
-                       All ${escapeRoomsList.length} Rooms
-                     </button>
-                   </div>
-                 </article>`
-              : ''
-          }
-
-          ${
-            storySimsList.length > 0
-              ? `<article class="hh-rlab-overview-card is-review">
-                   <div class="hh-rlab-overview-top">
-                     <span class="hh-rlab-overview-icon is-rose"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i></span>
-                     <span class="hh-rlab-lab-badge is-review">Under Review · ${storySimsList.length}</span>
-                   </div>
-                   <h2 class="hh-rlab-overview-title">Interactive Story Prototypes</h2>
-                   <p class="hh-rlab-overview-desc">
-                     Dual-perspective chronicles like <em>Courtyard of Two Keys</em> (Conflict in the Middle East). Zero XP or points — tell us if the tone and balance work.
-                   </p>
-                   <div class="hh-rlab-overview-actions">
-                     ${
-                       featuredStoryItem
-                         ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch-proto="${escHtml(featuredStoryItem.id)}" data-rlab-proto-unit="${escHtml(featuredStoryItem.defaultUnitId)}">
-                              Open ${escHtml(featuredStoryItem.shortTitle)} <i class="fa-solid fa-play" aria-hidden="true"></i>
-                            </button>`
-                         : ''
-                     }
-                     <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="story">
-                       Review Details
-                     </button>
-                   </div>
-                 </article>`
-              : ''
-          }
+          ${visibleRegistryLabs
+            .map((lab) => {
+              const countStr = labCountByTab[lab.tabId] || '';
+              return `
+                <article class="hh-rlab-overview-card ${lab.reviewFlag ? 'is-review' : ''}">
+                  <div class="hh-rlab-overview-top">
+                    <span class="hh-rlab-overview-icon ${escHtml(lab.iconTone || '')}">
+                      <i class="fa-solid ${escHtml(lab.icon)}" aria-hidden="true"></i>
+                    </span>
+                    <div class="hh-rlab-overview-badges">
+                      ${renderStageBadgeHtml(lab.stage, countStr)}
+                      ${renderReviewFlagHtml(lab.reviewFlag, true)}
+                    </div>
+                  </div>
+                  <h2 class="hh-rlab-overview-title">${escHtml(lab.title)}</h2>
+                  <p class="hh-rlab-overview-desc">${escHtml(lab.overviewSummary)}</p>
+                  ${
+                    lab.testingQuestion
+                      ? `<div class="hh-rlab-testing-box is-compact">
+                           <span class="hh-rlab-testing-label">What we're testing:</span>
+                           <p>${escHtml(lab.testingQuestion)}</p>
+                         </div>`
+                      : ''
+                  }
+                  ${renderResearchLogDrawerHtml(lab, { compact: true })}
+                  <div class="hh-rlab-overview-actions">
+                    ${buildOverviewActionsHtml(lab)}
+                  </div>
+                </article>
+              `;
+            })
+            .join('')}
         </div>
       `
       : '';
 
-    const renderPrototypeCardsHtml = (items) =>
-      items.length > 0
+    const renderPrototypeCardsHtml = (items, labMeta) => {
+      const fallbackStageId = labMeta?.stage || 'trial';
+      const fallbackStageObj = RESEARCH_LAB_STAGE_MAP[fallbackStageId] || RESEARCH_LAB_STAGES[0];
+      return items.length > 0
         ? `
           <div class="hh-rlab-proto-grid">
             ${items
               .map((item) => {
-                const isUnderReview = item.id === 'cme_courtyard';
+                const isUnderReview = item.id === 'cme_courtyard' || Boolean(labMeta?.reviewFlag);
                 const coverUrl = item.coverImage ? getAssetUrl(item.coverImage) : '';
                 const tagsHtml = (item.boardTags || [])
                   .slice(0, 3)
@@ -1175,9 +1351,12 @@ export async function renderResearchLabsGallery(options = {}) {
                       }
                       <div class="hh-rlab-proto-scrim" aria-hidden="true"></div>
                       <div class="hh-rlab-proto-cover-top">
-                        <span class="hh-rlab-lab-badge ${isUnderReview ? 'is-review' : 'is-pilot'}">
-                          ${isUnderReview ? 'Under Ethical Review' : escHtml(item.categoryLabel || 'Prototype')}
-                        </span>
+                        <div class="hh-rlab-overview-badges">
+                          <span class="hh-rlab-lab-badge ${escHtml(fallbackStageObj.badgeClass)}">
+                            Stage ${fallbackStageObj.stepNum} · ${escHtml(fallbackStageObj.label)}
+                          </span>
+                          ${isUnderReview ? renderReviewFlagHtml(labMeta?.reviewFlag || { shortLabel: 'Ethics Review', cssClass: 'is-review' }, true) : ''}
+                        </div>
                         <span class="hh-rlab-proto-era">${escHtml(item.era)} · ${escHtml(item.playtime)}</span>
                       </div>
                       <h3 class="hh-rlab-proto-title">${escHtml(item.title)}</h3>
@@ -1214,6 +1393,7 @@ export async function renderResearchLabsGallery(options = {}) {
           </div>
         `
         : `<div class="hh-rlab-empty"><h3>No prototypes available</h3></div>`;
+    };
 
     const tabsHtml = isKs2Fenced
       ? ''
@@ -1229,71 +1409,70 @@ export async function renderResearchLabsGallery(options = {}) {
             <i class="fa-solid fa-flask-vial" aria-hidden="true"></i>
             <span>Overview</span>
           </button>
-          <button
-            type="button"
-            role="tab"
-            class="hh-rlab-lab-tab ${!isOverviewTab && !isHcutTab && !isXarchTab && !isEscapeTab && !isStoryTab ? 'is-active' : ''}"
-            aria-selected="${!isOverviewTab && !isHcutTab && !isXarchTab && !isEscapeTab && !isStoryTab}"
-            data-rlab-tab="audit"
-          >
-            <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-            <span>Evidence Audit</span>
-            <span class="hh-rlab-lab-badge is-live-beta">Live · ${allCases.length}</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            class="hh-rlab-lab-tab ${isHcutTab ? 'is-active' : ''}"
-            aria-selected="${isHcutTab}"
-            data-rlab-tab="hcut"
-          >
-            <i class="fa-solid fa-scissors" aria-hidden="true"></i>
-            <span>The Historian's Cut</span>
-            <span class="hh-rlab-lab-badge is-pilot">Pilot · ${allHcutCases.length}</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            class="hh-rlab-lab-tab ${isXarchTab ? 'is-active' : ''}"
-            aria-selected="${isXarchTab}"
-            data-rlab-tab="xarch"
-          >
-            <i class="fa-solid fa-compass" aria-hidden="true"></i>
-            <span>Cross-Archive Explorer</span>
-            <span class="hh-rlab-lab-badge is-beta">Beta · ${xarchPoolBadge}</span>
-          </button>
-          ${
-            escapeRoomsList.length > 0
-              ? `<button
-                   type="button"
-                   role="tab"
-                   class="hh-rlab-lab-tab ${isEscapeTab ? 'is-active' : ''}"
-                   aria-selected="${isEscapeTab}"
-                   data-rlab-tab="escape"
-                 >
-                   <i class="fa-solid fa-key" aria-hidden="true"></i>
-                   <span>Escape Rooms</span>
-                   <span class="hh-rlab-lab-badge is-pilot">Prototype · ${escapeRoomsList.length}</span>
-                 </button>`
-              : ''
-          }
-          ${
-            storySimsList.length > 0
-              ? `<button
-                   type="button"
-                   role="tab"
-                   class="hh-rlab-lab-tab ${isStoryTab ? 'is-active' : ''}"
-                   aria-selected="${isStoryTab}"
-                   data-rlab-tab="story"
-                 >
-                   <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
-                   <span>Story Prototypes</span>
-                   <span class="hh-rlab-lab-badge is-review">Review · ${storySimsList.length}</span>
-                 </button>`
-              : ''
-          }
+          ${visibleRegistryLabs
+            .map((lab) => {
+              const isActive = filterState.activeLab === lab.tabId;
+              const cnt = labCountByTab[lab.tabId] || '';
+              return `
+                <button
+                  type="button"
+                  role="tab"
+                  class="hh-rlab-lab-tab ${isActive ? 'is-active' : ''}"
+                  aria-selected="${isActive}"
+                  data-rlab-tab="${escHtml(lab.tabId)}"
+                >
+                  <i class="fa-solid ${escHtml(lab.icon)}" aria-hidden="true"></i>
+                  <span>${escHtml(lab.tabLabel)}</span>
+                  ${renderTabStageBadgeHtml(lab.stage, cnt)}
+                </button>
+              `;
+            })
+            .join('')}
         </div>
       `;
+
+    const staffAuthed = hasVerifiedStaffSession();
+    const staffTelemetrySectionHtml =
+      isOverviewTab && staffAuthed
+        ? `
+          <section class="hh-rlab-staff-section" aria-label="Staff R&amp;D Telemetry">
+            <details class="hh-rlab-staff-drawer" data-rlab-staff-drawer ${staffSummaryState.data ? 'open' : ''}>
+              <summary>
+                <span class="hh-rlab-notes-summary-left">
+                  <i class="fa-solid fa-chart-simple" aria-hidden="true"></i>
+                  <strong>Staff R&amp;D Telemetry · Live D1 Breakdown</strong>
+                  <span class="hh-rlab-notes-pill">Verified Staff Only</span>
+                </span>
+                <span class="hh-rlab-notes-hint">Inspect verdicts &amp; tags</span>
+              </summary>
+              <div class="hh-rlab-staff-body">
+                <div class="hh-rlab-staff-bar">
+                  <span>Zero-PII aggregate counts from Cloudflare D1 (<code>hrh-lab-feedback-db</code>).</span>
+                  <button
+                    type="button"
+                    class="hh-rlab-btn-secondary"
+                    data-rlab-load-staff-telemetry
+                    ${staffSummaryState.loading ? 'disabled' : ''}
+                  >
+                    <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+                    <span>${staffSummaryState.loading ? 'Loading…' : staffSummaryState.data ? 'Refresh Breakdown' : 'Load Live Breakdown'}</span>
+                  </button>
+                </div>
+                ${
+                  staffSummaryState.error
+                    ? `<p class="hh-rlab-staff-error" role="alert">${escHtml(staffSummaryState.error)}</p>`
+                    : staffSummaryState.data
+                      ? renderStaffTelemetryHtml(staffSummaryState.data)
+                      : '<p class="hh-rlab-tele-muted">Click "Load Live Breakdown" to inspect per-lab verdicts, tags, roles, and flagged cases.</p>'
+                }
+              </div>
+            </details>
+          </section>
+        `
+        : '';
+
+    const activeTabResearchLogHtml =
+      !isOverviewTab && activeLabMeta ? renderResearchLogDrawerHtml(activeLabMeta, { compact: false }) : '';
 
     const showCatalogFilters = !isOverviewTab && !isEscapeTab && !isStoryTab;
 
@@ -1309,8 +1488,10 @@ export async function renderResearchLabsGallery(options = {}) {
                 </span>
                 <span class="hh-rlab-public-pill">
                   <i class="fa-solid fa-globe" aria-hidden="true"></i>
-                  Public Beta · No Login Needed
+                  Zero Logins · Tap-Only Feedback
                 </span>
+                ${activeStageObj ? renderStageBadgeHtml(activeLabMeta.stage) : ''}
+                ${activeLabMeta?.reviewFlag ? renderReviewFlagHtml(activeLabMeta.reviewFlag, false) : ''}
                 <span class="hh-rlab-signals-badge" data-rlab-signals-badge ${totalSignals > 0 ? '' : 'hidden'}>
                   <i class="fa-solid fa-bolt" aria-hidden="true"></i>
                   <span data-rlab-signals-count>${totalSignals.toLocaleString()} tester signal${totalSignals === 1 ? '' : 's'} logged</span>
@@ -1362,10 +1543,10 @@ export async function renderResearchLabsGallery(options = {}) {
           isOverviewTab
             ? `${overviewHtml}${labNotesDrawerHtml}`
             : isEscapeTab
-              ? renderPrototypeCardsHtml(escapeRoomsList)
+              ? `${activeTabResearchLogHtml}${renderPrototypeCardsHtml(escapeRoomsList, activeLabMeta)}`
               : isStoryTab
-                ? renderPrototypeCardsHtml(storySimsList)
-                : `${labNotesDrawerHtml}`
+                ? `${activeTabResearchLogHtml}${renderPrototypeCardsHtml(storySimsList, activeLabMeta)}`
+                : `${activeTabResearchLogHtml}${labNotesDrawerHtml}`
         }
 
         ${
@@ -1442,11 +1623,33 @@ export async function renderResearchLabsGallery(options = {}) {
         }
 
         ${rdFooterHtml}
+
+        ${staffTelemetrySectionHtml}
       </section>
     `;
 
     // Bind events
     bindLabFeedbackContainer(container);
+
+    const loadStaffTelemetryBtn = container.querySelector('[data-rlab-load-staff-telemetry]');
+    if (loadStaffTelemetryBtn && staffAuthed) {
+      loadStaffTelemetryBtn.addEventListener('click', async () => {
+        if (staffSummaryState.loading) return;
+        staffSummaryState = { ...staffSummaryState, loading: true, error: '' };
+        renderView();
+        try {
+          const data = await fetchLabStaffSummary(getStaffSyncAuthHeader());
+          staffSummaryState = { loading: false, error: '', data };
+        } catch (err) {
+          staffSummaryState = {
+            loading: false,
+            error: err?.message || 'Unable to load staff R&D telemetry right now.',
+            data: staffSummaryState.data,
+          };
+        }
+        renderView();
+      });
+    }
 
     const shareHubBtn = container.querySelector('[data-rlab-share-hub]');
     if (shareHubBtn) {
@@ -1515,31 +1718,12 @@ export async function renderResearchLabsGallery(options = {}) {
       filterState.voice = 'ALL';
       filterState.query = '';
       filterState.xarchLimit = XARCH_PAGE_SIZE;
-      const labSlug =
-        nextLab === 'overview'
-          ? ''
-          : nextLab === 'hcut'
-            ? 'historians-cut'
-            : nextLab === 'xarch'
-              ? 'cross-archive'
-              : nextLab === 'escape'
-                ? 'escape-rooms'
-                : nextLab === 'story'
-                  ? 'story-sims'
-                  : 'evidence-audit';
+      const nextMeta = nextLab === 'overview' ? null : getResearchLabByTabId(nextLab);
+      const labSlug = nextMeta ? nextMeta.labSlug : '';
       if (typeof document !== 'undefined') {
-        document.title =
-          nextLab === 'overview'
-            ? 'History Research Labs — Open History R&D | The History Revision Hub'
-            : nextLab === 'hcut'
-              ? "Research Labs — The Historian's Cut | The History Revision Hub"
-              : nextLab === 'xarch'
-                ? 'Research Labs — Cross-Archive Explorer | The History Revision Hub'
-                : nextLab === 'escape'
-                  ? 'Research Labs — History Escape Rooms | The History Revision Hub'
-                  : nextLab === 'story'
-                    ? 'Research Labs — Interactive Story Prototypes | The History Revision Hub'
-                    : 'Research Labs — Evidence Audit | The History Revision Hub';
+        document.title = nextMeta
+          ? `Research Labs — ${nextMeta.title} | The History Revision Hub`
+          : 'History Research Labs — Open History R&D | The History Revision Hub';
       }
       if (typeof window !== 'undefined' && window.history?.replaceState) {
         try {

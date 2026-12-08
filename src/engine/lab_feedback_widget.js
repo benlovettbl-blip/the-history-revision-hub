@@ -9,6 +9,7 @@
 
 import './lab_feedback_widget.css';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from '../utils/ks2_mode.js';
+import { RESEARCH_LABS_GLOBAL_CHANGELOG } from '../data/research_labs_registry.js';
 
 export const LAB_VERDICTS = [
   { id: 'works_well', label: 'Works well', icon: 'fa-circle-check' },
@@ -131,12 +132,12 @@ export const NEXT_EXPERIMENT_PROPOSALS = [
       'Weigh incoming dispatches under time pressure in a 3-turn historical crisis and compare with the real decision.',
   },
   {
-    id: 'oral_viva_examiner',
+    id: 'examiner_marking_bench',
     badge: 'Proposed',
-    icon: 'fa-microphone-lines',
-    title: 'Live Historical Oral Viva',
+    icon: 'fa-pen-ruler',
+    title: 'Be the Examiner: Marking Bench',
     summary:
-      'Defend an interpretation aloud in 90 seconds against follow-up questioning grounded strictly in the archive.',
+      'Grade two anonymous GCSE paragraphs against real examiner level descriptors, spot the ceiling trap, and compare with the moderator verdict.',
   },
   {
     id: 'witness_timeline_clash',
@@ -148,28 +149,7 @@ export const NEXT_EXPERIMENT_PROPOSALS = [
   },
 ];
 
-export const LAB_CHANGELOG_NOTES = [
-  {
-    date: 'Dec 2026',
-    tag: 'Research Labs & Evidence Audit',
-    note: 'Unified Escape Rooms and R&D Labs into an Open R&D overview hub, simplified Evidence Audit Step 2 with Source A–E badges, and added tone & balance feedback tags.',
-  },
-  {
-    date: 'Dec 2026',
-    tag: 'Cross-Archive Explorer',
-    note: 'Added "Missing Voices" shelf balance audit and 2,056-source cross-era comparison drawer.',
-  },
-  {
-    date: 'Nov 2026',
-    tag: "The Historian's Cut",
-    note: 'Launched 3-step archive sorting pilot with counter-evidence challenge and mobile split tabs.',
-  },
-  {
-    date: 'Nov 2026',
-    tag: 'Evidence Audit',
-    note: 'Expanded Catch the AI fact-checking cases across 159 KS3 and GCSE enquiries with instant sharing.',
-  },
-];
+export const LAB_CHANGELOG_NOTES = RESEARCH_LABS_GLOBAL_CHANGELOG;
 
 const SENT_PREFIX = 'hh_rlab_fb_sent_v1_';
 const VOTE_STORAGE_KEY = 'hh_rlab_next_vote_v1';
@@ -340,6 +320,27 @@ export async function submitLabVote(proposalId) {
       byLab: cachedStats?.byLab || {},
       votes: json.votes,
     };
+  }
+  return json;
+}
+
+export async function fetchLabStaffSummary(staffPasskey) {
+  const cleanKey = String(staffPasskey || '').trim();
+  if (!cleanKey || /^digest:/i.test(cleanKey)) {
+    throw new Error('Verified staff passkey required');
+  }
+  const base = resolveLabFeedbackEndpoint();
+  const sep = base.includes('?') ? '&' : '?';
+  const res = await fetch(`${base}${sep}summary=staff`, {
+    method: 'GET',
+    headers: {
+      Accept: 'application/json',
+      'X-Staff-Auth': cleanKey,
+    },
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok || !json.ok) {
+    throw new Error(json.error || `HTTP ${res.status} loading staff R&D telemetry`);
   }
   return json;
 }

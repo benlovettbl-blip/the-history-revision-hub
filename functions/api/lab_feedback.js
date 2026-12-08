@@ -68,9 +68,15 @@ const VALID_PROPOSALS = new Set([
   'forgery_detector',
   'archival_map_diff',
   'diplomatic_crisis_sim',
+  'examiner_marking_bench',
   'oral_viva_examiner',
   'witness_timeline_clash',
 ]);
+
+const STAFF_SALT_PREFIX = 'hrh_staff_v1:';
+const DEFAULT_MASTER_ADMIN_DIGESTS = [
+  'cea62bd46e50344eeec9cca02019041921107f17ed1d4f269c5d50cd247d93c8',
+];
 
 const CASE_ID_REGEX = /^[a-zA-Z0-9_.:-]{0,120}$/;
 const MAX_BODY_BYTES = 2048;
@@ -91,10 +97,50 @@ function corsHeaders(extra = {}) {
     'Content-Type': 'application/json; charset=utf-8',
     'Access-Control-Allow-Origin': '*',
     'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-    'Access-Control-Allow-Headers': 'Content-Type',
+    'Access-Control-Allow-Headers': 'Content-Type, X-Staff-Auth',
     'Cache-Control': 'no-store',
     ...extra,
   };
+}
+
+async function sha256Hex(text) {
+  const bytes = new TextEncoder().encode(String(text || ''));
+  const digestBuf = await crypto.subtle.digest('SHA-256', bytes);
+  return Array.from(new Uint8Array(digestBuf))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('');
+}
+
+async function getAllowedStaffDigests(env) {
+  const set = new Set(DEFAULT_MASTER_ADMIN_DIGESTS);
+  const envStrings = [env?.MASTER_ADMIN_DIGESTS, env?.STAFF_PASSKEY_HASHES];
+  for (const raw of envStrings) {
+    if (raw && String(raw).trim()) {
+      for (const item of String(raw).split(',')) {
+        const clean = item.trim().toLowerCase();
+        if (/^[a-f0-9]{64}$/.test(clean)) set.add(clean);
+      }
+    }
+  }
+  if (env?.CHESS_TEACHER_PASSKEY && String(env.CHESS_TEACHER_PASSKEY).trim()) {
+    const teacherDigest = await sha256Hex(
+      STAFF_SALT_PREFIX + String(env.CHESS_TEACHER_PASSKEY).trim().toLowerCase(),
+    );
+    if (teacherDigest) set.add(teacherDigest);
+  }
+  return set;
+}
+
+async function verifyLabStaffPasskey(request, env) {
+  const rawAuth = String(
+    request.headers.get('X-Staff-Auth') || request.headers.get('x-teacher-passkey') || '',
+  ).trim();
+  if (!rawAuth || /^digest:/i.test(rawAuth)) {
+    return false;
+  }
+  const digest = await sha256Hex(STAFF_SALT_PREFIX + rawAuth.toLowerCase());
+  const allowed = await getAllowedStaffDigests(env);
+  return allowed.has(digest);
 }
 
 function jsonResponse(payload, status = 200) {
@@ -183,8 +229,130 @@ async function readAggregateStats(db) {
   };
 }
 
-async function handleGet(env) {
+async function readStaffSummaryStats(db) {
+  const base = await readAggregateStats(db);
+  if (!db) {
+    const byLabVerdict = {};
+    const byLabTags = {};
+    const byRole = {};
+    const byViewport = {};
+    const caseCounts = new Map();
+
+    for (const item of memoryFeedback) {
+      const lid = String(item.labId || 'research-labs-hub');
+      const v = String(item.verdict || '');
+      if (!byLabVerdict[lid]) byLabVerdict[lid] = {};
+      byLabVerdict[lid][v] = (byLabVerdict[lid][v] || 0) + 1;
+
+      if (!byLabTags[lid]) byLabTags[lid] = {};
+      for (const t of Array.isArray(item.tags) ? item.tags : []) {
+        byLabTags[lid][t] = (byLabTags[lid][t] || 0) + 1;
+      }
+
+      const role = String(item.role || 'unspecified');
+      byRole[role] = (byRole[role] || 0) + 1;
+
+      const vp = String(item.viewportClass || 'desktop');
+      byViewport[vp] = (byViewport[vp] || 0) + 1;
+
+      if (item.caseId) {
+        const key = `${lid}||${item.caseId}||${v}`;
+        caseCounts.set(key, (caseCounts.get(key) || 0) + 1);
+      }
+    }
+
+    const topCases = Array.from(caseCounts.entries())
+      .map(([key, count]) => {
+        const [labId, caseId, verdict] = key.split('||');
+        return { labId, caseId, verdict, count };
+      })
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 30);
+
+    return {
+      ...base,
+      byLabVerdict,
+      byLabTags,
+      byRole,
+      byViewport,
+      topCases,
+    };
+  }
+
+  const [verdictRows, roleRows, viewportRows, recentTagRows, topCaseRows] = await Promise.all([
+    db.prepare('SELECT lab_id, verdict, COUNT(*) AS cnt FROM lab_feedback_events GROUP BY lab_id, verdict').all(),
+    db.prepare('SELECT role, COUNT(*) AS cnt FROM lab_feedback_events GROUP BY role').all(),
+    db.prepare('SELECT viewport_class, COUNT(*) AS cnt FROM lab_feedback_events GROUP BY viewport_class').all(),
+    db.prepare('SELECT lab_id, tags FROM lab_feedback_events ORDER BY id DESC LIMIT 2000').all(),
+    db
+      .prepare(
+        "SELECT lab_id, case_id, verdict, COUNT(*) AS cnt FROM lab_feedback_events WHERE case_id != '' GROUP BY lab_id, case_id, verdict ORDER BY cnt DESC LIMIT 30",
+      )
+      .all(),
+  ]);
+
+  const byLabVerdict = {};
+  for (const row of verdictRows?.results || []) {
+    const lid = String(row.lab_id || '');
+    const v = String(row.verdict || '');
+    if (!byLabVerdict[lid]) byLabVerdict[lid] = {};
+    byLabVerdict[lid][v] = Number(row.cnt || 0);
+  }
+
+  const byRole = {};
+  for (const row of roleRows?.results || []) {
+    byRole[String(row.role || 'unspecified')] = Number(row.cnt || 0);
+  }
+
+  const byViewport = {};
+  for (const row of viewportRows?.results || []) {
+    byViewport[String(row.viewport_class || 'desktop')] = Number(row.cnt || 0);
+  }
+
+  const byLabTags = {};
+  for (const row of recentTagRows?.results || []) {
+    const lid = String(row.lab_id || '');
+    if (!byLabTags[lid]) byLabTags[lid] = {};
+    let parsed = [];
+    try {
+      const raw = JSON.parse(String(row.tags || '[]'));
+      if (Array.isArray(raw)) parsed = raw;
+    } catch (_) {}
+    for (const t of parsed) {
+      if (typeof t === 'string' && t) {
+        byLabTags[lid][t] = (byLabTags[lid][t] || 0) + 1;
+      }
+    }
+  }
+
+  const topCases = (topCaseRows?.results || []).map((row) => ({
+    labId: String(row.lab_id || ''),
+    caseId: String(row.case_id || ''),
+    verdict: String(row.verdict || ''),
+    count: Number(row.cnt || 0),
+  }));
+
+  return {
+    ...base,
+    byLabVerdict,
+    byLabTags,
+    byRole,
+    byViewport,
+    topCases,
+  };
+}
+
+async function handleGet(request, env) {
   try {
+    const url = new URL(request.url);
+    if (url.searchParams.get('summary') === 'staff') {
+      const authed = await verifyLabStaffPasskey(request, env);
+      if (!authed) {
+        return jsonResponse({ ok: false, error: 'Unauthorized: valid staff passkey required' }, 401);
+      }
+      const summary = await readStaffSummaryStats(env?.LAB_FEEDBACK_DB);
+      return jsonResponse(summary, 200);
+    }
     const stats = await readAggregateStats(env?.LAB_FEEDBACK_DB);
     return jsonResponse(stats, 200);
   } catch (err) {
@@ -315,7 +483,7 @@ export async function onRequest(context) {
     return new Response(null, { status: 204, headers: corsHeaders() });
   }
   if (request.method === 'GET') {
-    return handleGet(env);
+    return handleGet(request, env);
   }
   if (request.method === 'POST') {
     return handlePost(request, env);

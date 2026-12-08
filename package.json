@@ -115,7 +115,8 @@
     "audit:spec-lock:strict": "node scripts/audit_gcse_spec_word_lock.cjs --strict",
     "build:viva-manifests": "node scripts/build_viva_manifests.cjs",
     "checklist:sync": "node scripts/sync_upgrade_checklist_docx.cjs",
-    "checklist:done": "node scripts/sync_upgrade_checklist_docx.cjs --complete"
+    "checklist:done": "node scripts/sync_upgrade_checklist_docx.cjs --complete",
+    "labs:report": "node scripts/lab_feedback_report.cjs"
   },
   "keywords": [
     "education",

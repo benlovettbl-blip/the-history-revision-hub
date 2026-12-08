@@ -216,32 +216,38 @@
   background: rgba(255, 255, 255, 0.2);
 }
 
-.hh-rlab-lab-badge.is-pilot {
+.hh-rlab-lab-badge.is-pilot,
+.hh-rlab-lab-badge.is-stage-prototype {
   background: #fef3c7;
   color: #92400e;
 }
 
-.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-pilot {
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-pilot,
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-stage-prototype {
   background: #fbbf24;
   color: #1e1b4b;
 }
 
-.hh-rlab-lab-badge.is-live-beta {
+.hh-rlab-lab-badge.is-live-beta,
+.hh-rlab-lab-badge.is-stage-graduating {
   background: #d1fae5;
   color: #065f46;
 }
 
-.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-live-beta {
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-live-beta,
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-stage-graduating {
   background: #34d399;
   color: #064e3b;
 }
 
-.hh-rlab-lab-badge.is-beta {
+.hh-rlab-lab-badge.is-beta,
+.hh-rlab-lab-badge.is-stage-trial {
   background: #e0f2fe;
   color: #075985;
 }
 
-.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-beta {
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-beta,
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-stage-trial {
   background: #38bdf8;
   color: #082f49;
 }
@@ -256,12 +262,36 @@
   color: #4c0519;
 }
 
-/* Overview 3-step micro-strip & 5-card Lab Bench */
+/* Overview 3-Stage R&D Legend & Scope Note */
+.hh-rlab-legend-wrap {
+  margin-bottom: 18px;
+}
+
 .hh-rlab-steps-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
-  margin-bottom: 18px;
+  margin-bottom: 10px;
+}
+
+.hh-rlab-scope-note {
+  margin: 0;
+  padding: 9px 13px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  font-size: 0.79rem;
+  line-height: 1.45;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.hh-rlab-scope-note i {
+  margin-top: 2px;
+  color: #4f46e5;
+  flex-shrink: 0;
 }
 
 .hh-rlab-step-item {
@@ -303,9 +333,27 @@
   font-weight: 800;
 }
 
+.hh-rlab-step-num.is-stage-prototype {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #f59e0b;
+}
+
+.hh-rlab-step-num.is-stage-trial {
+  background: #e0f2fe;
+  color: #075985;
+  border: 1px solid #38bdf8;
+}
+
+.hh-rlab-step-num.is-stage-graduating {
+  background: #d1fae5;
+  color: #065f46;
+  border: 1px solid #10b981;
+}
+
 .hh-rlab-overview-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 16px;
   margin-bottom: 18px;
 }
@@ -340,6 +388,14 @@
   margin-bottom: 12px;
 }
 
+.hh-rlab-overview-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
 .hh-rlab-overview-icon {
   display: inline-flex;
   align-items: center;
@@ -350,6 +406,7 @@
   background: #eef2ff;
   color: #3730a3;
   font-size: 1rem;
+  flex-shrink: 0;
 }
 
 .hh-rlab-overview-icon.is-amber {
@@ -381,11 +438,203 @@
 }
 
 .hh-rlab-overview-desc {
-  margin: 0 0 16px;
+  margin: 0 0 10px;
   font-size: 0.85rem;
   line-height: 1.5;
   color: #475569;
-  flex: 1;
+}
+
+/* Testing Focus Callout & Progressive Research & Build Log */
+.hh-rlab-testing-box {
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 3px solid #4f46e5;
+  margin-bottom: 10px;
+}
+
+.hh-rlab-testing-box.is-banner {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  border-left: 4px solid #4f46e5;
+  padding: 11px 14px;
+  margin-bottom: 14px;
+}
+
+.hh-rlab-testing-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.69rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #3730a3;
+  margin-bottom: 2px;
+}
+
+.hh-rlab-testing-box p {
+  margin: 0;
+  font-size: 0.79rem;
+  line-height: 1.44;
+  color: #1e293b;
+}
+
+.hh-rlab-card-research {
+  margin-bottom: 14px;
+  border-radius: 9px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.hh-rlab-card-research > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  cursor: pointer;
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.hh-rlab-card-research > summary::-webkit-details-marker {
+  display: none;
+}
+
+.hh-rlab-card-research > summary i {
+  color: #4f46e5;
+  margin-right: 4px;
+}
+
+.hh-rlab-research-hint {
+  font-size: 0.71rem;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+.hh-rlab-card-research[open] .hh-rlab-research-hint {
+  display: none;
+}
+
+.hh-rlab-card-research-body {
+  padding: 8px 11px 10px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: #334155;
+}
+
+.hh-rlab-research-hypo {
+  margin: 0 0 8px;
+}
+
+.hh-rlab-research-block {
+  margin-top: 7px;
+}
+
+.hh-rlab-research-block strong {
+  display: block;
+  font-size: 0.71rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #4f46e5;
+  margin-bottom: 3px;
+}
+
+.hh-rlab-research-block ul,
+.hh-rlab-research-col ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.hh-rlab-research-block li,
+.hh-rlab-research-col li {
+  margin-bottom: 4px;
+}
+
+.hh-rlab-evo-list {
+  list-style: none;
+  padding-left: 0 !important;
+}
+
+.hh-rlab-evo-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding-left: 10px;
+  border-left: 2px solid #c7d2fe;
+  margin-bottom: 6px;
+}
+
+.hh-rlab-evo-ver {
+  font-size: 0.69rem;
+  font-weight: 800;
+  color: #3730a3;
+}
+
+.hh-rlab-research-drawer {
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.hh-rlab-research-drawer > summary {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #1e293b;
+}
+
+.hh-rlab-research-drawer > summary::-webkit-details-marker {
+  display: none;
+}
+
+.hh-rlab-research-drawer[open] .hh-rlab-notes-hint {
+  display: none;
+}
+
+.hh-rlab-research-drawer-body {
+  padding: 12px 16px 15px;
+  border-top: 1px solid #e2e8f0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  font-size: 0.81rem;
+  line-height: 1.48;
+  color: #334155;
+}
+
+.hh-rlab-research-col h4 {
+  margin: 0 0 6px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #3730a3;
+}
+
+.hh-rlab-research-col p {
+  margin: 0 0 8px;
+}
+
+.hh-rlab-grad-rule {
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-size: 0.77rem;
 }
 
 .hh-rlab-overview-actions {
@@ -1402,6 +1651,134 @@
   opacity: 0.85;
 }
 
+/* Staff R&D Telemetry Drawer (Verified Staff Only) */
+.hh-rlab-staff-section {
+  margin-top: 18px;
+}
+
+.hh-rlab-staff-drawer {
+  border-radius: 12px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.hh-rlab-staff-drawer > summary {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 16px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #1e293b;
+}
+
+.hh-rlab-staff-drawer > summary::-webkit-details-marker {
+  display: none;
+}
+
+.hh-rlab-staff-drawer[open] .hh-rlab-notes-hint {
+  display: none;
+}
+
+.hh-rlab-staff-body {
+  padding: 12px 16px 16px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.81rem;
+  color: #334155;
+}
+
+.hh-rlab-staff-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.hh-rlab-staff-error {
+  color: #b91c1c;
+  font-weight: 700;
+  margin: 0;
+}
+
+.hh-rlab-tele-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 12px;
+  font-size: 0.78rem;
+}
+
+.hh-rlab-tele-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.hh-rlab-tele-card {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.hh-rlab-tele-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 0.82rem;
+  color: #0f172a;
+}
+
+.hh-rlab-tele-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 6px;
+}
+
+.hh-rlab-tele-pill {
+  font-size: 0.71rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #e0e7ff;
+  color: #1e1b4b;
+}
+
+.hh-rlab-tele-tags,
+.hh-rlab-tele-muted,
+.hh-rlab-staff-empty {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.hh-rlab-tele-cases-wrap {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.hh-rlab-tele-cases {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 0.76rem;
+}
+
 @media (max-width: 768px) {
   .hh-rlab-page {
     padding: 12px 12px 96px;
@@ -1415,7 +1792,9 @@
     padding: 16px 14px;
   }
 
-  .hh-rlab-ballot-grid {
+  .hh-rlab-ballot-grid,
+  .hh-rlab-research-drawer-body,
+  .hh-rlab-tele-grid {
     grid-template-columns: 1fr;
   }
 

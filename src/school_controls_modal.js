@@ -282,7 +282,7 @@ export async function openSchoolControlsModal() {
             </label>
             <label style="display:flex;align-items:center;gap:9px;padding:9px 11px;border:1.5px solid #cbd5e1;border-radius:9px;cursor:pointer;font-size:0.84rem;font-weight:700;background:#f8fafc;">
               <input type="checkbox" id="hh-sc-escape-rooms" ${cfg.escapeRoomsEnabled !== false ? 'checked' : ''} style="width:17px;height:17px;accent-color:#2563eb;" />
-              <span>🧪 Research Labs Prototypes</span>
+              <span>🔐 Escape Rooms &amp; Story Prototypes</span>
             </label>
             <label style="display:flex;align-items:center;gap:9px;padding:9px 11px;border:1.5px solid #cbd5e1;border-radius:9px;cursor:pointer;font-size:0.84rem;font-weight:700;background:#f8fafc;">
               <input type="checkbox" id="hh-sc-chess-club" ${cfg.chessClubEnabled !== false ? 'checked' : ''} style="width:17px;height:17px;accent-color:#2563eb;" />
