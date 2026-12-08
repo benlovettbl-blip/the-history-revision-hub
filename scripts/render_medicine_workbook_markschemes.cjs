@@ -347,6 +347,7 @@ function renderWesternFrontBody() {
     const qbSec = cfg.q2bSecond || {};
     const q1a = (cfg.q1Features && cfg.q1Features.a && cfg.q1Features.a.q) || '';
     const q1b = (cfg.q1Features && cfg.q1Features.b && cfg.q1Features.b.q) || '';
+    const q1c = (cfg.q1Features && cfg.q1Features.c && cfg.q1Features.c.q) || '';
 
     out += `
     <div class="q-card">
@@ -381,10 +382,10 @@ function renderWesternFrontBody() {
 
       <div class="sub-q-block" style="margin-top: 12px;">
         <div class="sub-q-header">
-          <span>Page ${p3} &bull; Question 1: Describe Two Features (4 Marks in Exam; Extra Feature Drill Bank)</span>
+          <span>Page ${p3} &bull; Question 1: 3 &times; Describe One Feature [2 + 2 + 2 = 6 Marks]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Feature Drills Printed: (a) ${esc(q1a)} &bull; (b) ${esc(q1b)}</div>
+        <div class="stem-line">Feature Drills Printed: 1(a) ${esc(q1a)} &bull; 1(b) ${esc(q1b)}${q1c ? ` &bull; 1(c) ${esc(q1c)}` : ''}</div>
         <div class="model-box">
           <div class="wagoll-label">Verified Grade 9 Feature Models (2m per feature):</div>
           ${formatProseHtml(q1.model || '')}
@@ -396,21 +397,8 @@ function renderWesternFrontBody() {
           <span>Page ${p4} &bull; Question 2(b): Follow-Up Source Enquiries [2 &times; 4 = 8 Marks]</span>
           <span class="tariff-chip">4 Boxes &times; 1 Mark (AO3)</span>
         </div>
-        <div class="stem-line">${esc(cfg.examStem)}</div>
-        ${
-          qbData.detailPrompt
-            ? `<table class="level-table" style="margin-bottom: 10px;">
-                 <thead><tr><th style="width: 34%;">Printed Follow-Up Box (Source ${esc(qbData.sourceLetter || 'A')})</th><th>Expected Model Response [4 / 4 Marks]</th></tr></thead>
-                 <tbody>
-                   <tr><td><strong>1. Detail in Source to follow up [1m]</strong></td><td>${esc(stripTags(qbData.detailPrompt))}</td></tr>
-                   <tr><td><strong>2. Question I would ask [1m]</strong></td><td>${esc(stripTags(qbData.questionPrompt))}</td></tr>
-                   <tr><td><strong>3. Specific type of source I could use [1m]</strong></td><td>${esc(stripTags(qbData.sourceTypePrompt))}</td></tr>
-                   <tr><td><strong>4. How this might help answer my question [1m]</strong></td><td>${esc(stripTags(qbData.helpPrompt))}</td></tr>
-                 </tbody>
-               </table>`
-            : ''
-        }
-        ${qbSec.stem ? `<div class="stem-line" style="margin-top: 6px;">${esc(qbSec.stem)}</div>` : ''}
+        <div class="stem-line">2(b)(i) ${esc(q2b1.question || cfg.followUpC?.stem || '')}</div>
+        ${q2b2.question || cfg.followUpD?.stem ? `<div class="stem-line" style="margin-top: 6px;">2(b)(ii) ${esc(q2b2.question || cfg.followUpD?.stem || '')}</div>` : ''}
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Follow-Up Models (4 / 4 Marks each):</div>
           ${formatProseHtml(q2b1.model || '')}

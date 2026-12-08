@@ -119,57 +119,8 @@ const wfConfigs = [
       'How did the physical terrain and trench architecture of the British sector dictate medical evacuation and care?',
     specAnchor:
       'The British sector of the Western Front: theatre of war in Flanders and northern France; Ypres, Somme, Arras, Cambrai; trench system (frontline, support, reserve, communication trenches; saps); terrain, clay, water table, mud; underground systems at Arras (Thompson’s Cave).',
-    sourceIndex: 0,
-    sourceBadge: 'SOURCE A',
-    sourceSubtitle: 'Royal Flying Corps Aerial Reconnaissance • Loos–Hulluch Sector',
-    sourceDate: 'July 1917',
-    workbookSource: {
-      src: '/images/great_war_part2/gw2_l2_b1_aerial_trench_system_loos_1917.jpg',
-      caption:
-        'Royal Flying Corps vertical aerial reconnaissance photograph of the Loos–Hulluch sector (July 1917), clearly showing British lines (left), cratered No Man’s Land (centre), and parallel frontline, support, and reserve trenches cut into right-angled zig-zag bays (“traverses”) linked by communication trenches.',
-      provenance:
-        'Royal Flying Corps Vertical Aerial Reconnaissance Photograph, Loos–Hulluch Sector (July 1917), Imperial War Museums.',
-    },
-    secondarySource: {
-      badge: 'SOURCE B',
-      subtitle: 'Official RAMC Field Ambulance War Diary • Ypres Salient',
-      date: 'October 1917',
-      extract:
-        '“The state of the ground defies description. The communication trenches have ceased to exist, having been obliterated by continuous heavy shelling and turned into channels of liquid clay three to four feet deep. Relieving stretcher squads took six hours to convey a single severely wounded casualty over a distance of barely two miles from the frontline aid post to the dressing station. Four bearers carried the stretcher while two accompanied them with poles to haul the bearers out when they sank to their waists.”',
-      provenance:
-        'RAMC Field Ambulance War Diaries, Ypres Sector, The National Archives, Kew (WO 95), October 1917.',
-    },
-    q1Features: {
-      a: {
-        q: 'Describe one feature of the system of communication trenches on the Western Front.',
-        hint: 'Identify one specific feature of communication trenches and add a factual detail about its design or purpose.',
-      },
-      b: {
-        q: 'Describe one feature of the underground hospital at Arras.',
-        hint: 'Identify one physical feature of the underground hospital at Arras and explain its medical purpose.',
-      },
-    },
-    tariff: 'Question 2(a): Dual-Source Utility [8 marks &bull; 12 mins]',
-    examStem:
-      'Study Sources A and B. How useful are Sources A and B for an enquiry into the challenges of trench terrain and medical evacuation on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
-    provenanceClue:
-      'Compare an overhead military aerial reconnaissance photo of the Loos–Hulluch trench network (Source A, July 1917) with a frontline RAMC Field Ambulance war diary from the Ypres Salient (Source B, Oct 1917): what does each reveal about trench layout vs ground-level mud, and how typical were Ypres conditions of the wider British sector?',
-    structureStrip: [
-      {
-        col: '1. CONTENT & UTILITY',
-        text: 'Explain how the aerial photograph clearly shows the zig-zag traverse bays, three parallel trench lines, No Man’s Land craters, and winding communication trenches.',
-      },
-      {
-        col: '2. PROVENANCE & MOTIVE',
-        text: 'Evaluate Royal Flying Corps aerial reconnaissance: highly accurate for tactical mapping, but taken from high altitude so it cannot show ground-level mud depth or human strain.',
-      },
-      {
-        col: '3. CONTEXT & LIMITATIONS',
-        text: 'Cross-reference with knowledge of mud, water tables at Ypres, and the difficulty stretcher bearers faced turning sharp right-angle corners.',
-      },
-    ],
     connectives:
-      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source reveals... &bull; In terms of provenance, considering the author and date... &bull; However, the utility is limited because... &bull; Therefore...',
+      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
       'aerial reconnaissance &bull; zig-zag traverses &bull; communication trench &bull; Ypres Salient &bull; Messines Ridge &bull; water table &bull; duckboards &bull; parapet &bull; parados &bull; fire-step',
     timelineMission:
@@ -246,53 +197,8 @@ const wfConfigs = [
       'Why were environmental pathogens and vermin as dangerous to British troops as enemy artillery?',
     specAnchor:
       'Ill health arising from the trench environment: trench foot (pathology, gangrene, prevention, whale oil, sock inspection); trench fever (body lice, Pediculus humanus, delousing stations, Serbian barrels); shell shock (symptoms, NYDN, rest treatment); dysentery (water chlorination, chloride of lime, latrines); underground shelter conditions.',
-    sourceIndex: 0,
-    sourceBadge: 'SOURCE A',
-    sourceSubtitle: 'Contemporary Photographic Evidence • Somme Sector',
-    sourceDate: 'July 1916',
-    workbookSource: {
-      src: '/images/cheshire_regiment_trench_opt.jpg',
-      caption:
-        'Soldiers of the 1st Battalion, Cheshire Regiment occupying a captured German trench at Ovillers-la-Boisselle during the Battle of the Somme (July 1916). A sentry stands watch while exhausted infantrymen sleep huddled in waterproof groundsheets on the damp trench floor.',
-      provenance:
-        'Official British War Photographer Second Lieutenant Ernest Brooks • Imperial War Museum (IWM Q 3990), July 1916.',
-    },
-    q1Features: {
-      a: {
-        q: 'Describe one feature of the methods used to prevent trench foot on the Western Front.',
-        hint: 'Identify one routine used by soldiers and explain how it protected feet from wet mud.',
-      },
-      b: {
-        q: 'Describe one feature of the causes of trench fever among British troops.',
-        hint: 'Identify the creature that spread trench fever and explain how soldiers caught it.',
-      },
-    },
-    tariff: 'Question 2(b): 2&times; Follow-Up Enquiries [2&times;4 = 8 marks &bull; 10 mins]',
-    examStem:
-      'Study Source A. How could you follow up Source A to find out more about the living conditions and non-combat illnesses experienced by British soldiers in frontline trenches? [4 marks]',
-    q2bSecond: {
-      badge: 'SOURCE B',
-      subtitle: '2nd Battalion Routine Standing Orders • Trench Foot',
-      date: 'December 1915',
-      extract:
-        '“1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores. 2. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack. A dry pair must be put on every twenty-four hours under the supervision of a platoon officer.”',
-      provenance:
-        '2nd Battalion Routine Standing Orders on Trench Foot (Dec 1915), The National Archives, Kew (WO 95).',
-      stem: 'Study Source B. How could you follow up Source B to find out more about how effectively the British Army prevented trench foot on the Western Front? [4 marks]',
-    },
-    q2bData: {
-      sourceLetter: 'A',
-      detailPrompt:
-        'Soldiers huddled asleep on the damp trench floor wrapped in waterproof groundsheets.',
-      questionPrompt:
-        'What proportion of frontline infantry casualties were evacuated due to non-combat illnesses like trench fever and exhaustion rather than enemy action?',
-      sourceTypePrompt:
-        'RAMC Divisional Medical Officer monthly sickness returns and battalion casualty logs for the Somme sector in 1916.',
-      helpPrompt:
-        'This would provide official statistical data proving how many soldiers were incapacitated by trench living conditions, vermin, and exhaustion compared to battle wounds.',
-    },
     connectives:
-      'A key detail to follow up is... &bull; The question I would ask is... &bull; The specific historical source type needed is... &bull; This source would help answer my question because...',
+      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
       'trench foot &bull; whale oil &bull; buddy-system &bull; gangrene &bull; trench fever &bull; body lice (Pediculus humanus) &bull; delousing stations &bull; Serbian barrels &bull; shell shock &bull; NYDN &bull; dysentery &bull; chloride of lime',
     timelineMission:
@@ -371,57 +277,8 @@ const wfConfigs = [
       'How did high-explosive artillery trauma and chemical poison gas transform surgical treatment?',
     specAnchor:
       'Wounds, injuries and diseases: high-explosive artillery shells, shrapnel fragments; infection (gas gangrene, Clostridium welchii, tetanus); head trauma and the Brodie helmet; chemical gas attacks (chlorine, phosgene, mustard gas) and respirators.',
-    sourceIndex: 4, // Source E in JSON (PH Anti-Gas Helmet, Vickers Machine Gun Crew)
-    sourceBadge: 'SOURCE A',
-    sourceSubtitle: 'Official War Photograph • Machine Gun Corps',
-    sourceDate: 'July 1916',
-    workbookSource: {
-      src: '/images/british_ph_gas_helmet.jpg',
-      caption:
-        'British Vickers machine-gun crew wearing Phenate-Hexamine (PH) anti-gas helmets with glass eyepieces and exhalation valves near Ovillers during the Battle of the Somme (July 1916).',
-      provenance:
-        'Official British War Photographer Ernest Brooks • Imperial War Museum Photographic Archive (IWM Q 3995), July 1916.',
-    },
-    secondarySource: {
-      badge: 'SOURCE B',
-      subtitle: 'RAMC Medical Officer Account • Second Ypres',
-      date: '22 April 1915',
-      extract:
-        '“At 5 p.m. a strange, greenish-yellow vapour was seen creeping toward the Allied trenches near Langemarck. Within minutes, hundreds of soldiers staggered through our lines coughing violently, clutching their throats and tearing open their tunics in agony. Men collapsed on the roads in convulsions as their lungs rapidly filled with fluid. We had no anti-gas respirators of any kind. Medical officers desperately ordered men to tie handkerchiefs soaked in urine or bicarbonate of soda solution across their mouths and noses, but dozens suffocated before dawn.”',
-      provenance:
-        'Account by an RAMC Medical Officer at Second Ypres (22 April 1915), British Medical Journal / Wellcome Collection.',
-    },
-    q1Features: {
-      a: {
-        q: 'Describe one feature of the effects of poison gas attacks on soldiers on the Western Front.',
-        hint: 'Identify one specific type of gas and describe its physical effect on the human body.',
-      },
-      b: {
-        q: 'Describe one feature of the measures used to reduce head injuries on the Western Front.',
-        hint: 'Identify one physical feature of protective head equipment and explain how it protected the soldier.',
-      },
-    },
-    tariff: 'Question 2(a): Dual-Source Utility [8 marks &bull; 12 mins]',
-    examStem:
-      'Study Sources A and B. How useful are Sources A and B for an enquiry into the impact of poison gas attacks and British anti-gas protection on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
-    provenanceClue:
-      'Compare an official British War Office photograph (Source A, July 1916) with an eyewitness RAMC Medical Officer account of the first chlorine attack (Source B, April 1915): how do purpose and date affect what each source reveals about gas defences (and later threats like mustard gas)?',
-    structureStrip: [
-      {
-        col: '1. CONTENT & ARTIFACT UTILITY',
-        text: 'Explain how the PH hood protected against chlorine and phosgene, featuring glass eyepieces and an exhalation valve.',
-      },
-      {
-        col: '2. PROVENANCE & MOTIVE',
-        text: 'Evaluate the artifact: official War Office standard issue, demonstrating rapid British industrial response to chemical warfare.',
-      },
-      {
-        col: '3. CONTEXT & COMBAT LIMITS',
-        text: 'Cross-reference with knowledge: hot, suffocating, prone to fogging, and completely ineffective against mustard gas introduced in 1917.',
-      },
-    ],
     connectives:
-      'Source B is useful for investigating this topic because... &bull; Specifically, the source provides evidence that... &bull; In terms of provenance, considering the nature and purpose... &bull; However, the source is limited because... &bull; Consequently...',
+      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
       'high-explosive artillery &bull; shrapnel balls &bull; gas gangrene &bull; Clostridium welchii &bull; Brodie steel helmet &bull; chlorine gas (1915) &bull; phosgene &bull; mustard gas (1917) &bull; PH helmet &bull; Small Box Respirator (1916)',
     timelineMission:
@@ -499,46 +356,8 @@ const wfConfigs = [
       'How did the Chain of Evacuation move wounded soldiers from frontline trenches to hospitals?',
     specAnchor:
       'The work of the RAMC and FANY: the Chain of Evacuation (stretcher bearers, Regimental Aid Posts, Field Ambulances and Dressing Stations, Casualty Clearing Stations, Base Hospitals); triage systems; transport methods (motor ambulances, ambulance trains, canal barges).',
-    sourceIndex: 0,
-    sourceBadge: 'SOURCE A',
-    sourceSubtitle: 'Contemporary Photographic Evidence • Western Front',
-    sourceDate: 'August 1917',
-    q1Features: {
-      a: {
-        q: 'Describe one feature of a casualty clearing station on the Western Front.',
-        hint: 'Identify one category of casualty or facility at the CCS and explain how medical staff prioritised treatment.',
-      },
-      b: {
-        q: 'Describe one feature of the work of the RAMC and nurses on the Western Front.',
-        hint: 'Identify one role carried out by RAMC staff or nurses at Casualty Clearing Stations or Base Hospitals.',
-      },
-    },
-    tariff: 'Question 2(b): 2&times; Follow-Up Enquiries [2&times;4 = 8 marks &bull; 10 mins]',
-    examStem:
-      'Study Source A. How could you follow up Source A to find out more about the difficulties stretcher bearers faced evacuating casualties from the Western Front? [4 marks]',
-    q2bSecond: {
-      badge: 'SOURCE B',
-      subtitle: 'QAIMNS Surgical Sister’s Journal • No. 10 CCS, Remy Siding',
-      date: 'August 1917',
-      extract:
-        '“In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”',
-      provenance:
-        'Wartime nursing journal of a QAIMNS Sister at No. 10 Casualty Clearing Station, Remy Siding, Third Ypres (August 1917).',
-      stem: 'Study Source B. How could you follow up Source B to find out more about how treatment operated at a casualty clearing station? [4 marks]',
-    },
-    q2bData: {
-      sourceLetter: 'A',
-      detailPrompt:
-        'A team of six stretcher bearers struggling through deep, liquid mud to evacuate a wounded soldier on a wooden stretcher near Boesinghe.',
-      questionPrompt:
-        'What was the average time taken to evacuate a casualty from the frontline sap to the RAP and Dressing Station during the Third Battle of Ypres?',
-      sourceTypePrompt:
-        'RAMC Battalion Medical Officer war diaries and Field Ambulance stretcher bearer logs from the Ypres sector in autumn 1917.',
-      helpPrompt:
-        'This would reveal exact transport durations, bearer casualty rates, and whether delays caused fatal haemorrhagic shock.',
-    },
     connectives:
-      'A key detail to follow up is... &bull; The question I would ask is... &bull; The specific historical source type needed is... &bull; This source would help answer my question because...',
+      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
       'RAMC &bull; FANY &bull; Regimental Aid Post &bull; Advanced Dressing Station &bull; Casualty Clearing Station &bull; Base Hospital &bull; triage system &bull; motor ambulance &bull; hospital train &bull; canal barge',
     timelineMission:
@@ -615,58 +434,8 @@ const wfConfigs = [
       'Why were the Thomas Splint, debridement, and mobile X-rays decisive surgical breakthroughs?',
     specAnchor:
       'Medical advances on the Western Front: the Thomas Splint (Hugh Owen Thomas, Robert Jones) reducing compound femur mortality; wound debridement and delayed primary closure; the Carrel-Dakin antiseptic irrigation method; mobile X-ray units and radiology.',
-    sourceIndex: 0,
-    sourceBadge: 'SOURCE A',
-    sourceSubtitle: 'Contemporary Surgical Manual Diagram • RAMC Training',
-    sourceDate: 'c.1916',
-    workbookSource: {
-      src: '/images/thomas_splint_authentic.jpg',
-      objectFit: 'contain',
-      caption:
-        'Contemporary surgical training diagram illustrating the application of the Thomas Splint to a compound femur fracture: a padded iron groin ring anchors the hip while an orderly pulls the traction bandage taut along steel side-bars to keep the broken bone ends apart.',
-      provenance:
-        'RAMC Military Surgical Instruction Manual Illustration (after Sir Robert Jones, c.1916).',
-    },
-    secondarySource: {
-      badge: 'SOURCE B',
-      subtitle: 'Official Medical Report • Sir Robert Jones',
-      date: '1917',
-      extract:
-        '“In 1914 and 1915, fractured thigh bones (compound fractures of the femur) resulted in a mortality rate exceeding 80 per cent. The jagged bone ends, vibrating freely in transit over rutted roads, lacerated muscles and severed the femoral artery. Since the universal introduction of my late uncle Hugh Owen Thomas’s knee splint to field ambulances in 1916, every stretcher bearer is trained to apply the splint before moving a man. Today, the mortality rate for compound femur fractures stands at less than 20 per cent.”',
-      provenance:
-        'Official Report by Sir Robert Jones on the Thomas Splint (1917), British Medical Journal / RAMC Records.',
-    },
-    q1Features: {
-      a: {
-        q: 'Describe one feature of the Thomas splint used on the Western Front.',
-        hint: "Identify one part of the splint's design and explain how it supported the injured leg.",
-      },
-      b: {
-        q: 'Describe one feature of new techniques in the treatment of wounds and infection on the Western Front.',
-        hint: 'Identify one feature of how new surgical or antiseptic irrigation methods treated deep wounds.',
-      },
-    },
-    tariff: 'Question 2(a): Dual-Source Utility [8 marks &bull; 12 mins]',
-    examStem:
-      'Study Sources A and B. How useful are Sources A and B for an enquiry into the methods used to treat wounded soldiers with fractured limbs on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
-    provenanceClue:
-      'Compare an idealised RAMC training manual diagram (Source A, c.1916) with Sir Robert Jones’s official statistical report (Source B, 1917): why is Jones’s mortality data (80% to under 20%) so valuable, yet why might his personal pride in his uncle’s invention require careful evaluation?',
-    structureStrip: [
-      {
-        col: '1. CONTENT & UTILITY',
-        text: 'Explain how Source A illustrates the Thomas Splint: groin ring, steel framework, and traction cord pulling the leg taut to prevent bone grinding.',
-      },
-      {
-        col: '2. PROVENANCE & PURPOSE',
-        text: 'Evaluate the diagram: produced for RAMC surgical training manuals, clearly demonstrating correct mechanical application in controlled conditions.',
-      },
-      {
-        col: '3. CONTEXT & LIMITS',
-        text: 'Cross-reference with knowledge: Robert Jones Dec 1915, mortality cut from 80% to under 20%; diagram omits frontline mud and stretcher transport.',
-      },
-    ],
     connectives:
-      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source demonstrates that... &bull; In terms of provenance, considering the contemporary context... &bull; However, the utility is limited because... &bull; Therefore...',
+      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
       'Thomas Splint &bull; Hugh Owen Thomas &bull; Robert Jones &bull; compound fracture &bull; femoral artery &bull; mechanical traction &bull; wound debridement &bull; Carrel-Dakin solution &bull; delayed primary closure &bull; mobile X-ray unit',
     timelineMission:
@@ -745,54 +514,8 @@ const wfConfigs = [
       'How did Western Front casualties drive lifesaving breakthroughs in blood storage and specialist surgery?',
     specAnchor:
       'Medical advances on the Western Front: blood transfusions and storage (Landsteiner, Hustin, Rous and Turner, Captain Oswald Robertson and the Cambrai blood bank); specialised neurosurgery (Harvey Cushing); plastic and facial reconstruction (Harold Gillies, Queen’s Hospital Sidcup, tubed pedicle).',
-    sourceIndex: 2,
-    sourceBadge: 'SOURCE A',
-    sourceSubtitle: 'Primary Medical Artifact • Blood Transfusion Kit',
-    sourceDate: '1917',
-    workbookSource: {
-      src: '/images/robertson_blood_depot_1917.jpg',
-      objectFit: 'contain',
-      caption:
-        'Portable wooden blood transfusion and storage case used on the Western Front (1917), fitted with a graduated glass collection bottle, rubber stopper and delivery tubing, cannulae/needles, and printed War Office "Directions for Use" for citrated blood.',
-      provenance:
-        'British Army Medical Services Transfusion Kit • Science Museum / Wellcome Collection, London (c.1917).',
-    },
-    q1Features: {
-      a: {
-        q: 'Describe one feature of new surgical techniques in treating head injuries on the Western Front.',
-        hint: 'Identify one surgical technique used for brain injuries and explain how it improved patient survival.',
-      },
-      b: {
-        q: 'Describe one feature of experiments in surgery and medicine for facial injuries on the Western Front.',
-        hint: 'Identify one new surgical method and explain how it helped reconstruct facial injuries.',
-      },
-    },
-    tariff: 'Question 2(b): 2&times; Follow-Up Enquiries [2&times;4 = 8 marks &bull; 10 mins]',
-    examStem:
-      'Study Source A. How could you follow up Source A to find out more about the success of stored blood transfusions at the Battle of Cambrai in 1917? [4 marks]',
-    q2bSecond: {
-      badge: 'SOURCE B',
-      subtitle: 'War Diary of Major Harvey Cushing • CCS No. 46, Mendinghem',
-      date: 'August 1917',
-      extract:
-        '“At Casualty Clearing Station 46 near Ypres, the influx of head injuries during the Passchendaele offensive is continuous. Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent, largely because rough probing tore healthy brain tissue. By using an electromagnet to draw out metal fragments and operating under local anaesthetic, survival has improved dramatically.”',
-      provenance:
-        'Major Harvey Cushing, From a Surgeon’s Journal: 1915–1918 (CCS No. 46, Mendinghem, August 1917).',
-      stem: 'Study Source B. How could you follow up Source B to find out more about developments in brain surgery on the Western Front? [4 marks]',
-    },
-    q2bData: {
-      sourceLetter: 'A',
-      detailPrompt:
-        'Portable wooden blood transfusion kit containing a graduated glass bottle, tubing, and printed War Office instructions.',
-      questionPrompt:
-        'What percentage of severely shocked casualties survived after receiving stored blood transfusions at Cambrai?',
-      sourceTypePrompt:
-        'RAMC Third Army medical report and clinical case records authored by Captain Oswald Robertson in November 1917.',
-      helpPrompt:
-        'This would provide empirical survival data comparing outcomes of refrigerated citrated blood versus direct donor transfusions.',
-    },
     connectives:
-      'A key detail to follow up is... &bull; The question I would ask is... &bull; The specific historical source type needed is... &bull; This source would help answer my question because...',
+      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
       'Karl Landsteiner &bull; ABO blood groups &bull; sodium citrate (Hustin 1914) &bull; glucose preservative (Rous & Turner 1916) &bull; Oswald Robertson &bull; Battle of Cambrai (1917) &bull; blood depot &bull; Harvey Cushing &bull; silver clips &amp; surgical magnets &bull; Harold Gillies &bull; Queen’s Hospital Sidcup &bull; tubed pedicle graft',
     timelineMission:
@@ -863,211 +586,125 @@ const wfConfigs = [
 ];
 require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('edexcel_medicine', wfConfigs, { slice: [20, 26] });
 
-// Full 4-Page-Per-Lesson Paper 1 Section A Parity:
-// Every lesson (KT5.1–KT5.6) has:
-//   Page 1 (Verso): Exercise-book Notes
-//   Page 2 (Recto): Dual-Source Sources A & B Q2(a) Utility [8m]
-//   Page 3 (Verso): Q2(a) Continued + 3x Q1 Feature Drills (1a, 1b, 1c) [6m]
-//   Page 4 (Recto): 2x Official Edexcel Q2(b) Follow-Up Enquiries (Source C & Source D) [8m]
-const WF_LESSON_EXAM_EXTRAS = {
-  1: {
-    q1c: 'Describe one feature of the terrain and mud in the Ypres Salient.',
-    followUpC: {
-      badge: 'SOURCE C',
-      type: 'visual',
-      src: '/images/edexcel_medicine/kt5/med_kt5_l51_s2_chateau_wood_hurley_1917.jpg',
-      subtitle: 'Official Wartime Photograph • Chateau Wood, Ypres Salient',
-      date: '29 October 1917',
-      caption:
-        'Official photograph by Captain Frank Hurley at Chateau Wood during the Third Battle of Ypres (Passchendaele, 29 October 1917), showing troops filing along a narrow raised wooden duckboard track across waterlogged shell craters.',
-      provenance: 'Australian War Memorial / Imperial War Museum (AWM E01220 / IWM E(AUS) 1220), October 1917.',
-      stem: 'Study Source C. How could you follow up Source C to find out more about how waterlogged terrain affected the movement of troops and casualties at Ypres? [4 marks]',
-    },
-    followUpD: {
-      badge: 'SOURCE D',
-      type: 'written',
-      subtitle: 'British Army Medical Officer Account • Arras Underground Hospital',
-      date: 'April 1917',
-      extract:
-        '“Beneath the ruined city of Arras lies a subterranean city carved out of ancient chalk quarries by the New Zealand Tunnelling Company. Here, thirty feet below ground, safe from the heaviest German artillery, the RAMC has established Thompson’s Cave: 700 hospital beds in long chalk galleries, operating theatres with electric lighting, a mortuary, and piped water.”',
-      provenance: 'Account by a British Army Medical Officer at Arras (April 1917), Wellcome Collection / RAMC Historical Records.',
-      stem: 'Study Source D. How could you follow up Source D to find out more about the effectiveness of underground hospitals on the Western Front? [4 marks]',
-    },
-  },
-  2: {
-    q1c: 'Describe one feature of the ill health arising from the trench environment (including shell shock) on the Western Front.',
-    q2aSecondarySource: {
-      badge: 'SOURCE B',
-      subtitle: '2nd Battalion Routine Standing Orders • Trench Foot',
-      date: 'December 1915',
-      extract:
-        '“1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores. 2. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack. A dry pair must be put on every twenty-four hours under the supervision of a platoon officer.”',
-      provenance: '2nd Battalion Routine Standing Orders on Trench Foot (Dec 1915), The National Archives, Kew (WO 95).',
-    },
-    q2aStem:
-      'Study Sources A and B. How useful are Sources A and B for an enquiry into the causes and prevention of trench illnesses on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
-    q2aProvenanceClue:
-      'Compare an official war photograph of exhausted soldiers on a damp trench floor (Source A, July 1916) with formal Battalion Standing Orders on whale oil and dry socks (Source B, Dec 1915): what does each show about ideal army regulations vs harsh frontline reality?',
-    followUpC: {
-      badge: 'SOURCE C',
-      type: 'written',
-      subtitle: 'War Office Committee Report • Trench Fever',
-      date: 'February 1918',
-      extract:
-        '“Trench Fever (Pyrexia of Unknown Origin) has been responsible for the loss of more rifle strength than any other single disease on the Western Front. Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever, which causes severe headaches, high temperature, and agonising pain in the shins and back. Our laboratory investigations confirm it is transmitted by the body louse.”',
-      provenance: 'Report by the British War Office Committee on Trench Fever (Feb 1918), British Medical Journal.',
-      stem: 'Study Source C. How could you follow up Source C to find out more about how the British Army tackled trench fever and body lice? [4 marks]',
-    },
-    followUpD: {
-      badge: 'SOURCE D',
-      type: 'written',
-      subtitle: 'RAMC Medical Officer Case Notes • Shellshock (NYDN)',
-      date: '1917',
-      extract:
-        '“Private J. H., aged 21. Admitted to casualty post classified as NYDN (Not Yet Diagnosed, Nervous). The patient was subjected to forty-eight hours of ceaseless drumfire barrage in a dugout near Sanctuary Wood that was twice buried by high-explosive shell bursts. On arrival, he was incapable of speech, exhibited violent tremors of both hands, and flinched in terror at the slightest sound.”',
-      provenance: 'Medical Case Notes of an RAMC Medical Officer (1917), Wellcome Collection / RAMC Clinical Archives.',
-      stem: 'Study Source D. How could you follow up Source D to find out more about how British army doctors treated soldiers suffering from shell shock? [4 marks]',
-    },
-  },
-  3: {
-    q1c: 'Describe one feature of the causes of gas gangrene in battlefield wounds on the Western Front.',
-    followUpC: {
-      badge: 'SOURCE C',
-      type: 'written',
-      subtitle: 'RAMC Surgical Report • Wound Infections in Flanders',
-      date: '1916',
-      extract:
-        '“Flanders farmland is saturated with animal manure through centuries of intensive cultivation, containing dense spores of tetanus and anaerobic gas gangrene bacilli. When a shell splinter tears into a thigh or buttock, it drives fragments of mud-caked serge uniform deep into the lacerated muscle, where the bacteria multiply with terrifying speed.”',
-      provenance: 'RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222).',
-      stem: 'Study Source C. How could you follow up Source C to find out more about why gas gangrene was so difficult for RAMC surgeons to prevent? [4 marks]',
-    },
-    followUpD: {
-      badge: 'SOURCE D',
-      type: 'written',
-      subtitle: 'RAMC Consulting Surgeons’ Report • Steel Helmets',
-      date: '1916',
-      extract:
-        '“Prior to the general issue of the protective steel helmet in the spring of 1916, low-velocity shrapnel balls and jagged shell splinters striking the soft cloth service cap almost invariably fractured the skull and drove infected cloth and bone fragments into the brain. Since every frontline battalion was equipped with the Brodie steel helmet, fatal head wounds have fallen dramatically.”',
-      provenance: 'Report of RAMC Consulting Surgeons to the War Office Medical Department (1916).',
-      stem: 'Study Source D. How could you follow up Source D to find out more about attempts to reduce head injuries on the Western Front? [4 marks]',
-    },
-  },
-  4: {
-    q1c: 'Describe one feature of transport in the chain of evacuation (including motor ambulances) on the Western Front.',
-    q2aSecondarySource: {
-      badge: 'SOURCE B',
-      subtitle: 'Diary of Captain J. C. Dunn • Battalion Medical Officer (RAP)',
-      date: '1916',
-      extract:
-        '“The Regimental Aid Post was set up in a collapsed German dugout 200 yards behind the frontline trench. Throughout the bombardment, casualties poured in in an unending stream. My duty as Battalion Medical Officer is not to perform operations, but to execute rapid triage: stop severe arterial haemorrhage with tourniquets, dress wounds with sterile gauze, inject antitetanic serum, and administer morphine.”',
-      provenance: 'Captain J. C. Dunn, Medical Officer, 2nd Bn Royal Welch Fusiliers (1916), The War the Infantry Knew.',
-    },
-    q2aStem:
-      'Study Sources A and B. How useful are Sources A and B for an enquiry into the work of stretcher bearers and aid posts in the chain of evacuation? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
-    q2aProvenanceClue:
-      'Compare an official war photograph of stretcher bearers in Passchendaele mud (Source A, Aug 1917) with a Battalion Medical Officer’s personal diary from an RAP (Source B, 1916): what does each reveal about the first two stages of evacuation, and what later stages (ADS, CCS, Base Hospitals) do they omit?',
-    followUpC: {
-      badge: 'SOURCE C',
-      type: 'written',
-      subtitle: 'Surgical Sister’s Journal • No. 10 CCS, Remy Siding',
-      date: 'August 1917',
-      extract:
-        '“In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”',
-      provenance: 'Wartime nursing journal of a Surgical Sister at No. 10 Casualty Clearing Station, Third Ypres (August 1917).',
-      stem: 'Study Source C. How could you follow up Source C to find out more about how treatment operated at a casualty clearing station? [4 marks]',
-    },
-    followUpD: {
-      badge: 'SOURCE D',
-      type: 'written',
-      subtitle: 'Memoir of a FANY Ambulance Driver • Calais Sector',
-      date: '1917',
-      extract:
-        '“In the winter of 1916, our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais. The British military authorities had initially refused to allow women drivers near the front, claiming the work was too harrowing and dangerous for females. We drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”',
-      provenance: 'Memoir of an Ambulance Driver in the First Aid Nursing Yeomanry (FANY), Calais Sector (1917), IWM Documents.',
-      stem: 'Study Source D. How could you follow up Source D to find out more about the work of nurses and women ambulance volunteers in medical transport and care? [4 marks]',
-    },
-  },
-  5: {
-    q1c: 'Describe one feature of the mobile x-ray units used on the Western Front.',
-    followUpC: {
-      badge: 'SOURCE C',
-      type: 'visual',
-      src: '/images/edexcel_medicine/kt5/med_kt5_l55_s3_voiture_radiologique_exterior_1914.jpg',
-      subtitle: 'Contemporary Photograph • Mobile Field Radiography Van',
-      date: 'c.1915',
-      caption:
-        'Allied Mobile Field Radiography Van ("Voiture Radiologique" / "Petite Curie", 1914–15). Organised alongside six British Sector mobile X-ray lorries, these petrol-dynamo vans brought X-ray tubes and darkrooms directly to Casualty Clearing Stations to locate embedded shrapnel.',
-      provenance: 'Curie Institute Archive / Bibliothèque nationale de France / Wellcome Collection (c.1915).',
-      stem: 'Study Source C. How could you follow up Source C to find out more about how mobile X-ray units helped surgeons locate shrapnel before operating? [4 marks]',
-    },
-    followUpD: {
-      badge: 'SOURCE D',
-      type: 'written',
-      subtitle: 'Paper by Dr Alexis Carrel & Dr Henry Dakin • Wound Treatment',
-      date: '1916',
-      extract:
-        '“Traditional antiseptic treatment failed completely in war wounds because chemical agents like carbolic acid killed healthy white blood cells without reaching bacteria sheltered in deep muscle crevices. Our method involves two vital steps: first, complete surgical debridement of all dead muscle; second, continuous irrigation with sterilised sodium hypochlorite solution through rubber tubes.”',
-      provenance: 'Dr Alexis Carrel & Dr Henry Dakin, Paper on Wound Treatment (1916), The Lancet / British Medical Journal.',
-      stem: 'Study Source D. How could you follow up Source D to find out more about how effectively new techniques in the treatment of wounds and infection reduced fatal wound infections? [4 marks]',
-    },
-  },
-  6: {
-    q1c: 'Describe one feature of the creation of a blood bank for the Battle of Cambrai (1917).',
-    q2aSecondarySource: {
-      badge: 'SOURCE B',
-      subtitle: 'Report by Capt. Oswald Robertson • Stored Blood at Cambrai',
-      date: 'November 1917',
-      extract:
-        '“During the Battle of Cambrai in November 1917, we established an experimental ‘blood depot’ at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose to nourish the red blood cells, packed in insulated ice chests.”',
-      provenance: 'Captain Oswald H. Robertson, Report on Stored Blood Transfusions at Cambrai (BMJ, June 1918).',
-    },
-    q2aStem:
-      'Study Sources A and B. How useful are Sources A and B for an enquiry into the development of blood transfusions and blood storage on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
-    q2aProvenanceClue:
-      'Compare a surviving British Army blood transfusion kit (Source A, 1917) with Captain Oswald Robertson’s published medical report on his Cambrai blood depot (Source B, 1918): how does each prove the breakthrough in portable stored blood, and what earlier problems (clotting, blood groups) had to be solved first?',
-    followUpC: {
-      badge: 'SOURCE C',
-      type: 'written',
-      subtitle: 'War Diary of Major Harvey Cushing • CCS No. 46, Mendinghem',
-      date: 'August 1917',
-      extract:
-        '“At Casualty Clearing Station 46 near Ypres, the influx of head injuries during the Passchendaele offensive is continuous. Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent, largely because rough probing tore healthy brain tissue. By using an electromagnet to draw out metal fragments and operating under local anaesthetic, survival has improved dramatically.”',
-      provenance: 'Major Harvey Cushing, From a Surgeon’s Journal: 1915–1918 (CCS No. 46, Mendinghem, August 1917).',
-      stem: 'Study Source C. How could you follow up Source C to find out more about how new surgical techniques improved survival rates for brain injuries? [4 marks]',
-    },
-    followUpD: {
-      badge: 'SOURCE D',
-      type: 'written',
-      subtitle: 'Account by Sir Harold Gillies • Queen’s Hospital, Sidcup',
-      date: '1920',
-      extract:
-        '“The men who came to us from the front had faces shattered by bullet and shell fragments: noses blown away, jaws pulverised, eyelids burned off by chemical gas. At Queen’s Hospital in Sidcup, opened in 1917, we established an institution designed entirely for their rehabilitation, developing the ‘tubed pedicle’ skin graft to rebuild damaged features without tissue dying.”',
-      provenance: 'Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press, 1920).',
-      stem: 'Study Source D. How could you follow up Source D to find out more about the significance of the Western Front for experiments in surgery and medicine? [4 marks]',
-    },
-  },
-};
-
-wfConfigs.forEach((cfg) => {
-  const ex = WF_LESSON_EXAM_EXTRAS[cfg.lessonNum];
-  if (!ex) return;
-  if (ex.q1c) {
-    cfg.q1Features.c = { q: ex.q1c };
-  }
-  if (ex.q2aSecondarySource) {
-    cfg.secondarySource = ex.q2aSecondarySource;
-    cfg.tariff = 'Question 2(a): Dual-Source Utility [8 marks &bull; 12 mins]';
-    cfg.examStem = ex.q2aStem;
-    cfg.provenanceClue = ex.q2aProvenanceClue;
-    cfg.connectives =
-      'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...';
-  }
-  cfg.followUpC = ex.followUpC;
-  cfg.followUpD = ex.followUpD;
-});
-
 const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
 applyCanonicalStageOverrides('edexcel_medicine', wfConfigs);
+
+// ============================================================================
+// SINGLE SOURCE OF TRUTH: HYDRATE ALL 36 EXAM ITEMS & SOURCES FROM CANONICAL JSON
+// ============================================================================
+function cleanWfSourceHeader(title) {
+  let t = String(title || '')
+    .replace(/^Source\s+[A-E]\s*:\s*/i, '')
+    .replace(/\s*•\s*/g, ', ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (t && !/^From\b/i.test(t)) t = `From ${t}`;
+  if (t && !/[.?!]$/.test(t)) t += '.';
+  return t;
+}
+
+function hydrateWfExamFromCanonicalJson(configs) {
+  const jsonPath = path.resolve(__dirname, '../data/edexcel_medicine.json');
+  const unitJson = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+  const lessons = unitJson.lessons || [];
+
+  configs.forEach((cfg) => {
+    const lesson = lessons.find((l) => l.id === cfg.id);
+    if (!lesson) {
+      throw new Error(`Missing Western Front lesson ${cfg.id} in data/edexcel_medicine.json`);
+    }
+    const epQuestions = lesson.exam_practice?.questions || [];
+
+    // 1. Hydrate Q1(a), Q1(b), Q1(c)
+    const q1Obj = epQuestions.find((q) => /features/i.test(q.type || ''));
+    const rawQ1 = String(q1Obj?.question || '');
+    const q1Parts = {};
+    const q1Rx = /(?:^|\s+)1?\(([a-c])\)\s*([\s\S]*?)(?=\s+1?\([b-c]\)\s*|$)/gi;
+    let q1m;
+    while ((q1m = q1Rx.exec(rawQ1)) !== null) {
+      const letter = q1m[1].toLowerCase();
+      const text = q1m[2]
+        .replace(/\s*[\[(]\s*\d+\s*marks?\s*[\])]\.?/gi, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+      q1Parts[letter] = { q: text };
+    }
+    if (!q1Parts.a || !q1Parts.b || !q1Parts.c) {
+      throw new Error(
+        `Missing 3-part Q1(a)–(c) stems in data/edexcel_medicine.json for ${cfg.id}: "${rawQ1}"`,
+      );
+    }
+    cfg.q1Features = q1Parts;
+
+    // 2. Hydrate Q2(a) Dual-Source Utility [8m] (Source A visual + Source B written)
+    const q2aObj = epQuestions.find((q) => q.type === 'utility_8m');
+    if (!q2aObj) {
+      throw new Error(`Missing utility_8m Q2(a) in data/edexcel_medicine.json for ${cfg.id}`);
+    }
+    const q2aSources = q2aObj.sources || [];
+    const srcA = q2aSources.find((s) => s.image || s.type === 'visual');
+    const srcB = q2aSources.find((s) => s.type === 'written' && !s.image);
+    if (!srcA || !srcA.image) {
+      throw new Error(`Missing Q2(a) Visual Source A in data/edexcel_medicine.json for ${cfg.id}`);
+    }
+    if (!srcB) {
+      throw new Error(`Missing Q2(a) Written Source B in data/edexcel_medicine.json for ${cfg.id}`);
+    }
+
+    cfg.tariff = 'Question 2(a): Dual-Source Utility [8 marks &bull; 12 mins]';
+    cfg.examStem = q2aObj.question;
+    cfg.workbookSource = {
+      src: srcA.image,
+      objectFit: 'contain',
+      caption: srcA.caption || srcA.content || srcA.title || '',
+      provenance: srcA.provenance || '',
+    };
+    cfg.secondarySource = {
+      badge: 'SOURCE B',
+      headerLine: cleanWfSourceHeader(srcB.title),
+      extract: srcB.content || srcB.text || '',
+      provenance: srcB.provenance || '',
+    };
+
+    // 3. Hydrate 2x Q2(b) Follow-Up Enquiries (Source C & Source D)
+    const followUps = epQuestions.filter((q) => /follow_?up/i.test(q.type || ''));
+    if (followUps.length < 2) {
+      throw new Error(`Expected 2x follow_up_4m questions in data/edexcel_medicine.json for ${cfg.id}`);
+    }
+    const buildFollowUp = (fuObj, letter) => {
+      const stem = String(fuObj.question || '')
+        .replace(/^2\s*\(b\)\s*\(i{1,2}\)\s*/i, '')
+        .trim();
+      const s = (fuObj.sources || [])[0];
+      if (!s) {
+        throw new Error(`Missing Source ${letter} in ${cfg.id} follow-up`);
+      }
+      if (s.image || s.type === 'visual') {
+        return {
+          badge: `SOURCE ${letter}`,
+          type: 'visual',
+          src: s.image,
+          caption: s.caption || s.content || s.title || '',
+          provenance: s.provenance || '',
+          stem,
+        };
+      }
+      return {
+        badge: `SOURCE ${letter}`,
+        type: 'written',
+        headerLine: cleanWfSourceHeader(s.title),
+        extract: s.content || s.text || '',
+        provenance: s.provenance || '',
+        stem,
+      };
+    };
+
+    cfg.followUpC = buildFollowUp(followUps[0], 'C');
+    cfg.followUpD = buildFollowUp(followUps[1], 'D');
+  });
+}
+
+hydrateWfExamFromCanonicalJson(wfConfigs);
 
 // ============================================================================
 // HELPER: RENDER ENVIRONMENTAL INQUIRY SPINE PAGE (PAGE 1 OF LESSON)
@@ -1394,7 +1031,7 @@ function renderWfExamQuestionPage(cfg, pageNum, primarySource, b64Img) {
           <!-- Source B (Written — Edexcel Exam Paper Layout: Bold Source B + top provenance header + clean extract) -->
           <div style="border: 1.3px solid #000000; padding: 5px 8px; background: #ffffff; display: flex; flex-direction: column; gap: 4px;">
             <div style="font-family: 'Inter', sans-serif; font-size: 7.7pt; line-height: 1.28; color: #000000;">
-              <strong>Source B:</strong> From ${cfg.secondarySource.subtitle.replace(/\s*•\s*/g, ', ')} (${cfg.secondarySource.date}).
+              <strong>Source B:</strong> ${cfg.secondarySource.headerLine || `From ${cfg.secondarySource.subtitle.replace(/\s*•\s*/g, ', ')} (${cfg.secondarySource.date}).`}
             </div>
             <div style="font-family: 'Inter', sans-serif; font-size: 8.4pt; line-height: 1.35; color: #000000; font-weight: 400;">
               ${cfg.secondarySource.extract}
@@ -1547,7 +1184,7 @@ function renderWfExamSynthesisAndFeaturesPage(cfg, pageNum) {
     return `
           <div style="border: 1.3px solid #000000; padding: 5px 9px; background: #ffffff; margin-bottom: 5px; flex-shrink: 0;">
             <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; line-height: 1.28; color: #000000; margin-bottom: 3.5px;">
-              <strong>${labelClean}:</strong> From ${src.subtitle.replace(/\s*•\s*/g, ', ')} (${src.date}).
+              <strong>${labelClean}:</strong> ${src.headerLine || `From ${src.subtitle.replace(/\s*•\s*/g, ', ')} (${src.date}).`}
             </div>
             <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; line-height: 1.35; color: #000000; font-weight: 400;">
               ${src.extract}

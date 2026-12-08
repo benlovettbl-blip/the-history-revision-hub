@@ -783,6 +783,34 @@ async function runSync(preferDataJs = false) {
     }
   }
 
+  // Step 5a-hygiene: Global Exam Strip, Timer & Workbook-Order Hygiene Gate
+  const hygieneAuditPath = path.join(ROOT_DIR, 'scripts', 'audit_exam_strip_hygiene.cjs');
+  if (fs.existsSync(hygieneAuditPath)) {
+    console.log(`\n[Step 5a-hygiene/6] 🧹 Enforcing exam-strip, timer & workbook-order hygiene...`);
+    try {
+      execSync(`node scripts/audit_exam_strip_hygiene.cjs`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+    } catch (err) {
+      console.error(`❌ Fatal: Exam strip hygiene audit failed. Build aborted.`);
+      return false;
+    }
+  }
+
+  if (unitId === 'edexcel_medicine') {
+    console.log(`\n[Step 5a-wf/6] 🩺 Enforcing Western Front workbook-to-app parity...`);
+    try {
+      execSync(`node scripts/audit_western_front_workbook_parity.cjs`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+    } catch (err) {
+      console.error(`❌ Fatal: Western Front workbook parity audit failed. Build aborted.`);
+      return false;
+    }
+  }
+
   // Step 5b: Right-Hand Write-Up & Word-Bank Grounding Audit + Pedagogical Standards Audit
   if (unitId !== 'trip_ypres') {
     console.log(
