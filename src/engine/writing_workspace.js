@@ -723,6 +723,7 @@ export function createWritingWorkspaceController({
   let activeLeftTargetEl = null;
   let isHydratingQuestion = false;
   let openSeq = 0;
+  let pendingExportAction = null;
   let escBound = false;
   let lifecycleBound = false;
 
@@ -875,6 +876,7 @@ export function createWritingWorkspaceController({
             <i class="fa-solid fa-file-word"></i> Word (.doc)
           </button>
         </div>
+        <div class="hh-export-nudge" id="hh-dock-export-nudge" role="alert" hidden></div>
         <div class="hh-dock-export-footer-row">
           <button type="button" class="hh-dock-secondary-btn" id="hh-dock-btn-backup">
             <i class="fa-solid fa-download"></i> Save Portable Backup (.json)
@@ -1312,8 +1314,112 @@ export function createWritingWorkspaceController({
     if (exportBtn) exportBtn.classList.toggle('is-active', activeTab === 'export');
 
     if (activeTab === 'export') {
+      clearExportNudge();
       renderDockExportList();
+    } else {
+      clearExportNudge();
     }
+  }
+
+  function clearExportNudge() {
+    pendingExportAction = null;
+    const nudgeEl = dockEl?.querySelector('#hh-dock-export-nudge');
+    if (nudgeEl) {
+      nudgeEl.hidden = true;
+      nudgeEl.innerHTML = '';
+    }
+  }
+
+  function formatShortQLabel(rawLabel, fallbackIdx) {
+    const clean = String(rawLabel || '').replace(/\s*\([^)]*\)\s*/g, '').replace(/^Workbook\s+/i, '').trim();
+    return clean || `Question ${fallbackIdx + 1}`;
+  }
+
+  function findExportGaps() {
+    const qs = (getQuestions?.() || []).filter((q) => q.required !== false);
+    const states = qs.map((q, idx) => {
+      const saved = readSavedFieldsForQ(q);
+      const analysis = computeGuardrailsForQ(q, saved, []);
+      return {
+        q,
+        idx,
+        shortLabel: formatShortQLabel(q.questionLabel, idx),
+        answered: analysis.originalWords > 0,
+      };
+    });
+    const answeredCount = states.filter((s) => s.answered).length;
+    const lastAnsweredIdx = states.reduce((acc, s, i) => (s.answered ? i : acc), -1);
+    const skippedInterior = states.filter((s, i) => !s.answered && i < lastAnsweredIdx);
+    const missingAll = states.filter((s) => !s.answered);
+    return { answeredCount, skippedInterior, missingAll };
+  }
+
+  function runGuardedExport(kind, label, callback) {
+    if (!callback) return;
+    const { answeredCount, skippedInterior, missingAll } = findExportGaps();
+    // If nothing is answered yet, or everything required is answered, or pupil already confirmed this action -> export immediately
+    if (answeredCount === 0 || missingAll.length === 0 || pendingExportAction === kind) {
+      clearExportNudge();
+      callback('lesson');
+      return;
+    }
+
+    const nudgeEl = dockEl?.querySelector('#hh-dock-export-nudge');
+    if (!nudgeEl) {
+      callback('lesson');
+      return;
+    }
+
+    pendingExportAction = kind;
+    const hasInteriorSkip = skippedInterior.length > 0;
+    const highlightItems = hasInteriorSkip ? skippedInterior : missingAll;
+    const namesStr = highlightItems.map((item) => item.shortLabel).join(', ');
+    const headline = hasInteriorSkip
+      ? `Wait — you skipped ${namesStr}!`
+      : `Still ${missingAll.length} ${missingAll.length === 1 ? 'item' : 'items'} left to finish`;
+    const subtext = hasInteriorSkip
+      ? `Want to jump back and complete ${skippedInterior.length === 1 ? 'it' : 'them'} before exporting?`
+      : `Unfinished: ${namesStr}. Jump straight there, or export what you have so far.`;
+
+    nudgeEl.innerHTML = `
+      <div class="hh-export-nudge-head">
+        <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
+        <span>${escHtml(headline)}</span>
+      </div>
+      <p class="hh-export-nudge-copy">${escHtml(subtext)}</p>
+      <div class="hh-export-nudge-actions">
+        ${highlightItems
+          .slice(0, 3)
+          .map(
+            (item) => `
+          <button type="button" class="hh-export-nudge-jump" data-nudge-jump="${escHtml(item.q.questionId)}">
+            Jump to ${escHtml(item.shortLabel)}
+          </button>`,
+          )
+          .join('')}
+        <button type="button" class="hh-export-nudge-proceed" id="hh-dock-nudge-proceed">
+          ${escHtml(label)} anyway
+        </button>
+      </div>
+    `;
+    nudgeEl.hidden = false;
+
+    nudgeEl.querySelectorAll('[data-nudge-jump]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const targetId = btn.getAttribute('data-nudge-jump');
+        clearExportNudge();
+        if (targetId) openQuestion(targetId);
+      });
+    });
+
+    nudgeEl.querySelector('#hh-dock-nudge-proceed')?.addEventListener('click', () => {
+      clearExportNudge();
+      callback('lesson');
+    });
+
+    try {
+      nudgeEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } catch (_) {}
   }
 
   function wireDockInteractions() {
@@ -1380,9 +1486,15 @@ export function createWritingWorkspaceController({
     nIn?.addEventListener('input', syncMeta);
     cIn?.addEventListener('input', syncMeta);
 
-    dockEl.querySelector('#hh-dock-btn-print')?.addEventListener('click', () => onPrintExport?.('lesson'));
-    dockEl.querySelector('#hh-dock-btn-copy')?.addEventListener('click', () => onCopyExport?.('lesson'));
-    dockEl.querySelector('#hh-dock-btn-word')?.addEventListener('click', () => onWordExport?.('lesson'));
+    dockEl.querySelector('#hh-dock-btn-print')?.addEventListener('click', () =>
+      runGuardedExport('print', 'Print', onPrintExport),
+    );
+    dockEl.querySelector('#hh-dock-btn-copy')?.addEventListener('click', () =>
+      runGuardedExport('copy', 'Copy', onCopyExport),
+    );
+    dockEl.querySelector('#hh-dock-btn-word')?.addEventListener('click', () =>
+      runGuardedExport('word', 'Download Word', onWordExport),
+    );
     dockEl.querySelector('#hh-dock-btn-backup')?.addEventListener('click', () => onBackupJson?.());
     dockEl.querySelector('#hh-dock-disable-typing-btn')?.addEventListener('click', () => {
       onDisableTypingMode?.();
@@ -1440,6 +1552,7 @@ export function createWritingWorkspaceController({
     if (dockEl && !dockEl.hidden && activeQId && !isHydratingQuestion) {
       persistCurrentDraft();
     }
+    clearExportNudge();
 
     isHydratingQuestion = true;
     const seq = ++openSeq;
@@ -1564,6 +1677,7 @@ export function createWritingWorkspaceController({
     if (dockEl && !dockEl.hidden && activeQId && !isHydratingQuestion) {
       persistCurrentDraft();
     }
+    clearExportNudge();
     openSeq += 1;
     isHydratingQuestion = false;
     stopDictation?.();

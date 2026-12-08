@@ -28,6 +28,7 @@ let activeLessonSpotlightState = {
   highlightActive: true,
   showVisualPlate: true,
   peekedHintIndices: {},
+  revealedAnswersByStage: {},
   timerRemaining: 0,
   timerInterval: null,
   timerFinishedFlash: false,
@@ -699,6 +700,7 @@ export function registerActiveLessonStages(stages, meta = {}) {
   activeLessonSpotlightState.meta = meta || {};
   activeLessonSpotlightState.pedagogyMode = 'read';
   activeLessonSpotlightState.peekedHintIndices = {};
+  activeLessonSpotlightState.revealedAnswersByStage = {};
   if (meta && meta.unitId) {
     ensureUnitStageAnswersLoaded(meta.unitId);
   }
@@ -1307,11 +1309,11 @@ function renderRightPanelInnerHTML(stage, entry) {
           .map(
             (s, i) => `
           <div style="background: ${i === 2 ? 'rgba(245,158,11,0.09)' : 'rgba(255,255,255,0.05)'}; border: 1px solid ${i === 2 ? 'rgba(251,191,36,0.35)' : 'rgba(148,163,184,0.28)'}; border-left: 4px solid ${i === 0 ? '#38bdf8' : i === 1 ? '#a78bfa' : '#f59e0b'}; border-radius: 9px; padding: calc(11px * var(--srs-rp-scale, 1)) calc(14px * var(--srs-rp-scale, 1));">
-            <div style="font-size: calc(0.68rem * var(--srs-rp-scale, 1)); font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: ${i === 0 ? '#7dd3fc' : i === 1 ? '#c4b5fd' : '#fcd34d'}; margin-bottom: calc(5px * var(--srs-rp-scale, 1));">
+            <div style="font-size: calc(0.68rem * var(--srs-rp-scale, 1)); font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: ${i === 0 ? '#7dd3fc' : i === 1 ? '#c4b5fd' : '#fcd34d'}; margin-bottom: calc(5px * var(--srs-rp-scale, 1)); user-select: none; -webkit-user-select: none;">
               ${escHtml(s.badge)}
             </div>
             <div style="font-family: 'Inter', system-ui, -apple-system, sans-serif; font-style: normal; font-weight: 500; font-size: calc(0.98rem * var(--srs-rp-scale, 1)); color: #f8fafc; line-height: 1.5;">
-              &ldquo;${escHtml(s.stem)}&rdquo;
+              <span style="user-select: none; -webkit-user-select: none;">&ldquo;</span>${escHtml(s.stem)}<span style="user-select: none; -webkit-user-select: none;">&rdquo;</span>
             </div>
           </div>
         `,
@@ -1322,6 +1324,38 @@ function renderRightPanelInnerHTML(stage, entry) {
   }
 
   // Mode 4: 'answers' — Eye-Level Right-Hand Green-Pen Panel
+  const isStaffMode =
+    typeof document !== 'undefined' && document.body.classList.contains('staff-mode-active');
+  const revealKey = String(stage.stageNum ?? activeLessonSpotlightState.currentIndex);
+  const isAnswerRevealed =
+    isStaffMode || Boolean(activeLessonSpotlightState.revealedAnswersByStage?.[revealKey]);
+
+  if (!isAnswerRevealed) {
+    return `
+      <div class="srs-dock-inner" style="text-align: left; gap: 14px; justify-content: center;">
+        <div style="background: rgba(16, 185, 129, 0.10); border: 1px solid rgba(52, 211, 153, 0.38); border-left: 4px solid #10b981; border-radius: 11px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px;">
+          <div style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.07em; color: #6ee7b7;">
+            <i class="fa-solid fa-pen-clip"></i> Green-Pen Self-Check
+          </div>
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.18rem; font-weight: 700; color: #f8fafc; line-height: 1.3;">
+            Have you tried writing your own answer first?
+          </div>
+          <p style="margin: 0; font-size: 0.9rem; line-height: 1.5; color: #cbd5e1;">
+            Having a go from the passage or <strong style="color: #e2e8f0;">2. Hints</strong> before checking helps the history stick far better. Ready to tick and upgrade your work?
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px;">
+            <button type="button" id="srs-btn-reveal-answers" data-reveal-stage="${escHtml(revealKey)}" style="background: #10b981; color: #052e16; border: none; border-radius: 7px; padding: 9px 15px; font-size: 0.85rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;">
+              <i class="fa-solid fa-check-double"></i> <span>Yes — Reveal Green-Pen Check</span>
+            </button>
+            <button type="button" id="srs-btn-try-hints-first" style="background: rgba(255,255,255,0.08); color: #e2e8f0; border: 1px solid rgba(148,163,184,0.38); border-radius: 7px; padding: 9px 13px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+              <i class="fa-solid fa-magnifying-glass"></i> <span>Try 2. Hints First</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
   const passageItems = Array.isArray(entry.passage) ? entry.passage : [];
   const contextItems = Array.isArray(entry.context) ? entry.context : [];
   const watchOut = String(entry.watch_out || '').trim();
@@ -1456,6 +1490,27 @@ function updatePedagogyDockInPlace() {
       });
     };
   }
+
+  const revealBtn = dock.querySelector('#srs-btn-reveal-answers');
+  if (revealBtn) {
+    revealBtn.onclick = () => {
+      const k = revealBtn.getAttribute('data-reveal-stage') || String(stage.stageNum ?? activeLessonSpotlightState.currentIndex);
+      if (!activeLessonSpotlightState.revealedAnswersByStage) {
+        activeLessonSpotlightState.revealedAnswersByStage = {};
+      }
+      activeLessonSpotlightState.revealedAnswersByStage[k] = true;
+      updatePedagogyDockInPlace();
+    };
+  }
+
+  const tryHintsBtn = dock.querySelector('#srs-btn-try-hints-first');
+  if (tryHintsBtn) {
+    tryHintsBtn.onclick = () => {
+      activeLessonSpotlightState.pedagogyMode = 'hints';
+      updatePedagogyDockInPlace();
+    };
+  }
+
   autoFitPedagogyDock();
 }
 
@@ -1628,6 +1683,26 @@ export function renderActiveSpotlightStage() {
     };
   });
 
+  const initialRevealBtn = modal.querySelector('#srs-btn-reveal-answers');
+  if (initialRevealBtn) {
+    initialRevealBtn.onclick = () => {
+      const k = initialRevealBtn.getAttribute('data-reveal-stage') || String(stage.stageNum ?? activeLessonSpotlightState.currentIndex);
+      if (!activeLessonSpotlightState.revealedAnswersByStage) {
+        activeLessonSpotlightState.revealedAnswersByStage = {};
+      }
+      activeLessonSpotlightState.revealedAnswersByStage[k] = true;
+      updatePedagogyDockInPlace();
+    };
+  }
+
+  const initialTryHintsBtn = modal.querySelector('#srs-btn-try-hints-first');
+  if (initialTryHintsBtn) {
+    initialTryHintsBtn.onclick = () => {
+      activeLessonSpotlightState.pedagogyMode = 'hints';
+      updatePedagogyDockInPlace();
+    };
+  }
+
   const hlBtn = modal.querySelector('#srs-btn-hl-toggle');
   if (hlBtn) {
     hlBtn.onclick = () => {
@@ -1798,6 +1873,7 @@ export async function openStageReadingSpotlight(stageIndex = 0) {
   );
   activeLessonSpotlightState.pedagogyMode = 'read';
   activeLessonSpotlightState.peekedHintIndices = {};
+  activeLessonSpotlightState.revealedAnswersByStage = {};
 
   const existing = document.getElementById('stage-reading-spotlight-modal');
   if (existing) existing.remove();
