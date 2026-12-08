@@ -47,19 +47,10 @@
   font-style: normal;
 }
 
-.lf-shell.lf-ks2 {
+.lf-shell.lf-ks2,
+.lf-shell.lf-extra-support {
   --lf-tracking: 0.15em;
   --lf-hit-min: 48px;
-}
-
-.lf-shell.lf-extra-support {
-  --lf-bg: #fdf6e3;
-  --lf-card: #fffdf7;
-  --lf-card-alt: #f5ebd6;
-  --lf-tracking: 0.18em;
-  --lf-hit-min: 52px;
-  font-size: 20px;
-  line-height: 1.7;
 }
 
 .lf-shell.lf-spacing-wide {
@@ -282,63 +273,6 @@
   background: var(--lf-primary);
   color: #ffffff;
   border-color: var(--lf-primary-dark);
-}
-
-.lf-audio-btn--soundout {
-  border-color: var(--lf-amber);
-  background: var(--lf-amber-bg);
-  color: var(--lf-amber-ink);
-}
-
-.lf-audio-btn--soundout:hover {
-  background: #fde68a;
-}
-
-.lf-audio-btn--soundout.is-speaking {
-  background: var(--lf-amber);
-  color: #ffffff;
-  border-color: #b45309;
-}
-
-.lf-support-banner {
-  background: var(--lf-primary-soft);
-  border: 1.5px solid var(--lf-primary-border);
-  color: var(--lf-sapphire);
-  border-radius: 10px;
-  padding: 10px 14px;
-  font-size: 0.86rem;
-  font-weight: 700;
-  line-height: 1.45;
-  margin-bottom: 14px;
-}
-
-.lf-def-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.lf-hear-def-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 44px;
-  padding: 6px 12px;
-  border-radius: 9px;
-  border: 1.5px solid var(--lf-primary-border);
-  background: var(--lf-primary-soft);
-  color: var(--lf-primary-dark);
-  font-size: 0.84rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.lf-hear-def-btn.is-speaking {
-  background: var(--lf-primary);
-  color: #ffffff;
 }
 
 .lf-audio-hint {
