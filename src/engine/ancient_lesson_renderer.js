@@ -835,11 +835,35 @@ function renderOcrExamPracticeStationHtml(lesson, unitId, isDepth) {
             const badgeLbl =
               q.q_type_badge ||
               `${q.q_number ? `${q.q_number} • ` : ''}${q.marks || 5} Marks${q.spag_marks ? ` (+${q.spag_marks} SPaG)` : ''}`;
+            const wbTitle = String(
+              q.workbook_badge ||
+                (q.inWorkbook === true
+                  ? 'In Printed Workbook'
+                  : 'Digital Interactive Extension • Not in Printed Workbook'),
+            );
+            const isPrintedWb = q.inWorkbook === true;
+            const pgMatch = wbTitle.match(/Page\s+(\d+)/i);
+            const ktMatch = wbTitle.match(/Key Topic\s+(\d+)/i);
+            const originShort = isPrintedWb
+              ? ktMatch && pgMatch
+                ? `KT ${ktMatch[1]} • p. ${pgMatch[1]}`
+                : pgMatch
+                  ? `Workbook • p. ${pgMatch[1]}`
+                  : 'In Printed Workbook'
+              : /Mastery Exam Pack/i.test(wbTitle)
+                ? 'Mastery Pack + Extension'
+                : 'Digital Extension';
+            const originStyle = isPrintedWb
+              ? 'background:#dcfce7;color:#065f46;border:1px solid #86efac;'
+              : 'background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;';
 
             return `
               <details style="border:1.5px solid #cbd5e1;border-left:5px solid #9a3412;border-radius:12px;background:#ffffff;overflow:hidden;">
                 <summary style="padding:13px 16px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;background:#f8fafc;">
                   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                    <span title="${esc(wbTitle)}" style="${originStyle}font-size:0.72rem;font-weight:800;padding:4px 9px;border-radius:6px;white-space:nowrap;">
+                      ${esc(originShort)}
+                    </span>
                     <span style="background:#9a3412;color:#ffffff;font-size:0.74rem;font-weight:800;padding:4px 9px;border-radius:6px;white-space:nowrap;">
                       ${esc(badgeLbl)}
                     </span>

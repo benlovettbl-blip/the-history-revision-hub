@@ -715,7 +715,7 @@ function buildTextbookHtml(cfg) {
     }
 
     .masthead-title {
-      font-size: 7.0pt;
+      font-size: 7.5pt;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -725,7 +725,7 @@ function buildTextbookHtml(cfg) {
     .masthead-badge {
       background: rgba(255, 255, 255, 0.14);
       color: #f8fafc;
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 800;
       padding: 1.5px 6px;
       border-radius: 2px;
@@ -735,7 +735,7 @@ function buildTextbookHtml(cfg) {
 
     .cover-title-group {
       text-align: center;
-      padding: 1.8mm 0 1.4mm 0;
+      padding: 1.4mm 0 1.2mm 0;
       flex-shrink: 0;
     }
 
@@ -744,12 +744,12 @@ function buildTextbookHtml(cfg) {
       background: rgba(255, 255, 255, 0.15);
       color: #e2e8f0;
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       font-weight: 800;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.06em;
       padding: 1.5px 9px;
       border-radius: 12px;
-      margin-bottom: 1.2mm;
+      margin-bottom: 1mm;
       text-transform: uppercase;
     }
 
@@ -793,11 +793,11 @@ function buildTextbookHtml(cfg) {
 
     .cover-hero-img-box {
       width: 82mm;
-      height: 76mm;
+      height: 58mm;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 2mm;
+      padding: 1.8mm;
       background: #020617;
     }
 
@@ -812,11 +812,11 @@ function buildTextbookHtml(cfg) {
 
     .cover-hero-caption {
       font-family: var(--font-sans);
-      font-size: 5.5pt;
-      line-height: 1.24;
+      font-size: 7.5pt;
+      line-height: 1.18;
       color: #cbd5e1;
       background: #090f1f;
-      padding: 2mm 2.5mm;
+      padding: 1.5mm 2.2mm;
       border-top: 1px solid rgba(255, 255, 255, 0.14);
     }
 
@@ -825,7 +825,7 @@ function buildTextbookHtml(cfg) {
       color: #0f172a;
       border-left: 4px solid var(--tb-accent);
       border-radius: 4px;
-      padding: 3mm 3.8mm;
+      padding: 2.4mm 3.4mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -836,26 +836,26 @@ function buildTextbookHtml(cfg) {
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 1.2mm;
-      margin-bottom: 1.8mm;
+      padding-bottom: 1mm;
+      margin-bottom: 1.2mm;
       flex-shrink: 0;
     }
 
     .cover-synopsis-badge {
       font-family: var(--font-sans);
-      font-size: 6.4pt;
+      font-size: 7.5pt;
       font-weight: 900;
       color: var(--tb-navy);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
     }
 
     .cover-synopsis-tag {
       font-family: var(--font-sans);
-      font-size: 5.8pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: var(--tb-terracotta);
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
     }
 
     .cover-synopsis-body {
@@ -863,13 +863,13 @@ function buildTextbookHtml(cfg) {
       display: flex;
       flex-direction: column;
       justify-content: space-evenly;
-      gap: 1.8mm;
+      gap: 1.2mm;
     }
 
     .cover-synopsis-body p {
       font-family: var(--font-body);
-      font-size: 7.9pt;
-      line-height: 1.38;
+      font-size: 7.6pt;
+      line-height: 1.3;
       color: #1e293b;
       text-align: justify;
     }
@@ -885,12 +885,12 @@ function buildTextbookHtml(cfg) {
 
     .cover-toc-heading {
       font-family: var(--font-sans);
-      font-size: 6.5pt;
+      font-size: 7.5pt;
       font-weight: 900;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
       color: #e2e8f0;
-      margin-bottom: 1.6mm;
+      margin-bottom: 1.2mm;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -903,7 +903,7 @@ function buildTextbookHtml(cfg) {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       grid-template-rows: repeat(6, 1fr);
-      gap: 2mm 3mm;
+      gap: 1.4mm 2.6mm;
     }
 
     .cover-enq-card {
@@ -911,7 +911,7 @@ function buildTextbookHtml(cfg) {
       border: 1px solid rgba(255, 255, 255, 0.18);
       border-left: 3px solid #93c5fd;
       border-radius: 3px;
-      padding: 1.6mm 2.6mm;
+      padding: 1.2mm 2.2mm;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -921,39 +921,39 @@ function buildTextbookHtml(cfg) {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 0.4mm;
+      margin-bottom: 0.3mm;
     }
 
     .cec-code {
       font-family: var(--font-sans);
-      font-size: 6.0pt;
+      font-size: 7.5pt;
       font-weight: 900;
       color: #93c5fd;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
     }
 
     .cec-pages {
       font-family: var(--font-sans);
-      font-size: 5.8pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: #cbd5e1;
     }
 
     .cec-title {
       font-family: var(--font-sans);
-      font-size: 7.4pt;
+      font-size: 7.6pt;
       font-weight: 800;
       color: #ffffff;
-      line-height: 1.16;
-      margin-bottom: 0.4mm;
+      line-height: 1.13;
+      margin-bottom: 0.3mm;
     }
 
     .cec-eq {
       font-family: var(--font-body);
       font-style: italic;
-      font-size: 6.4pt;
+      font-size: 7.5pt;
       color: #e2e8f0;
-      line-height: 1.18;
+      line-height: 1.14;
     }
 
     .cover-footer {
@@ -961,12 +961,12 @@ function buildTextbookHtml(cfg) {
       justify-content: space-between;
       align-items: center;
       border-top: 1px solid rgba(255, 255, 255, 0.2);
-      padding-top: 1.4mm;
-      margin-top: 1.8mm;
+      padding-top: 1.2mm;
+      margin-top: 1.4mm;
       font-family: var(--font-sans);
-      font-size: 5.4pt;
+      font-size: 7.5pt;
       color: #cbd5e1;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.01em;
       flex-shrink: 0;
     }
 
@@ -1390,17 +1390,17 @@ function buildTextbookHtml(cfg) {
 
     .qtm-title-group p {
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       color: var(--tb-terracotta);
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
       margin-top: 1px;
     }
 
     .qtm-badge {
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: #ffffff;
       background: var(--tb-navy);
@@ -1413,13 +1413,13 @@ function buildTextbookHtml(cfg) {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
       border-left: 3px solid var(--tb-accent);
-      padding: 1.8mm 3.2mm;
+      padding: 1.3mm 2.8mm;
       border-radius: 2px;
       font-family: var(--font-sans);
-      font-size: 6.4pt;
-      line-height: 1.32;
+      font-size: 7.5pt;
+      line-height: 1.22;
       color: #334155;
-      margin-bottom: 2mm;
+      margin-bottom: 1.6mm;
       flex-shrink: 0;
     }
 
@@ -1429,7 +1429,7 @@ function buildTextbookHtml(cfg) {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       grid-template-rows: repeat(3, 1fr);
-      gap: 2.8mm 3.2mm;
+      gap: 2.0mm 2.8mm;
     }
 
     .quiz-card {
@@ -1437,7 +1437,7 @@ function buildTextbookHtml(cfg) {
       border: 1px solid #cbd5e1;
       border-top: 2.5px solid var(--tb-navy);
       border-radius: 3px;
-      padding: 2mm 3mm;
+      padding: 1.5mm 2.4mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -1448,20 +1448,20 @@ function buildTextbookHtml(cfg) {
       justify-content: space-between;
       align-items: baseline;
       border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 0.8mm;
-      margin-bottom: 1.2mm;
+      padding-bottom: 0.6mm;
+      margin-bottom: 0.8mm;
     }
 
     .quiz-card-title {
       font-family: var(--font-display);
-      font-size: 7.0pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: var(--tb-navy);
     }
 
     .quiz-card-range {
       font-family: var(--font-sans);
-      font-size: 5.5pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: #64748b;
     }
@@ -1472,7 +1472,7 @@ function buildTextbookHtml(cfg) {
       flex-direction: column;
       justify-content: space-between;
       flex: 1;
-      gap: 1px;
+      gap: 0.5px;
     }
 
     .quiz-q-item {
@@ -1480,8 +1480,8 @@ function buildTextbookHtml(cfg) {
       align-items: baseline;
       gap: 3px;
       font-family: var(--font-sans);
-      font-size: 6.1pt;
-      line-height: 1.18;
+      font-size: 7.5pt;
+      line-height: 1.12;
       color: #0f172a;
     }
 
@@ -1631,27 +1631,27 @@ function buildTextbookHtml(cfg) {
       const page = document.querySelector('#page-1');
       const footer = page ? page.querySelector('.cover-footer') : null;
       const synopsisPs = page ? Array.from(page.querySelectorAll('#cover-synopsis-body p')) : [];
+      const heroBox = page ? page.querySelector('.cover-hero-img-box') : null;
       const titles = page ? Array.from(page.querySelectorAll('.cec-title')) : [];
       const eqs = page ? Array.from(page.querySelectorAll('.cec-eq')) : [];
       const cards = page ? Array.from(page.querySelectorAll('.cover-enq-card')) : [];
       const grid = page ? page.querySelector('#cover-toc-grid') : null;
       if (!page || !footer || !grid) return;
 
-      let synFs = 7.9;
-      let titleFs = 7.4;
-      let eqFs = 6.4;
-      let padMm = 1.6;
+      let synFs = 7.6;
+      let heroH = 58;
+      let padMm = 1.2;
       let iter = 0;
 
       while ((page.scrollHeight > page.clientHeight || grid.getBoundingClientRect().bottom > footer.getBoundingClientRect().top - 4) && iter < 25) {
-        synFs = Math.max(6.6, synFs - 0.15);
-        titleFs = Math.max(6.4, titleFs - 0.12);
-        eqFs = Math.max(5.5, eqFs - 0.12);
-        padMm = Math.max(0.9, padMm - 0.1);
-        synopsisPs.forEach(p => { p.style.fontSize = synFs.toFixed(2) + 'pt'; p.style.lineHeight = '1.32'; });
-        titles.forEach(t => { t.style.fontSize = titleFs.toFixed(2) + 'pt'; });
-        eqs.forEach(e => { e.style.fontSize = eqFs.toFixed(2) + 'pt'; });
-        cards.forEach(c => { c.style.padding = padMm.toFixed(1) + 'mm 2.4mm'; });
+        synFs = Math.max(7.5, synFs - 0.05);
+        heroH = Math.max(42, heroH - 1.5);
+        padMm = Math.max(0.7, padMm - 0.08);
+        if (heroBox) heroBox.style.height = heroH.toFixed(1) + 'mm';
+        synopsisPs.forEach(p => { p.style.fontSize = synFs.toFixed(2) + 'pt'; p.style.lineHeight = '1.22'; });
+        titles.forEach(t => { t.style.fontSize = '7.5pt'; });
+        eqs.forEach(e => { e.style.fontSize = '7.5pt'; e.style.lineHeight = '1.12'; });
+        cards.forEach(c => { c.style.padding = padMm.toFixed(1) + 'mm 2.0mm'; });
         iter++;
       }
     }
@@ -1774,7 +1774,7 @@ function buildTextbookHtml(cfg) {
 
         const footerTop = footer.getBoundingClientRect().top;
         const getLowest = () => {
-          let low = prose.getBoundingClientRect().bottom;
+          let low = 0;
           paragraphs.forEach(p => { low = Math.max(low, p.getBoundingClientRect().bottom); });
           return low;
         };
@@ -1801,23 +1801,69 @@ function buildTextbookHtml(cfg) {
           apply(fs, lh, mb, bmb);
         }
 
-        // Scale UP typography & breathing room when generous clearance exists so footerGap <= 25px
+        // Scale UP typography & breathing room across column-balancing jumps so footerGap <= 22px
         if (footerTop - getLowest() > 18 && page.scrollHeight <= page.clientHeight) {
-          let best = { fs, lh, mb, bmb };
-          for (let step = 1; step <= 45; step++) {
-            const tFs = Math.min(13.8, fs + step * 0.08);
-            const tLh = Math.min(1.74, 1.58 + step * 0.004);
-            const tMb = Math.min(18.0, mb + step * 0.32);
-            const tBmb = Math.min(26.0, bmb + step * 0.45);
+          let best = { fs, lh, mb, bmb, gap: footerTop - getLowest() };
+          for (let step = 1; step <= 60; step++) {
+            const tFs = Math.min(14.8, fs + step * 0.08);
+            const tLh = Math.min(1.88, 1.58 + step * 0.005);
+            const tMb = Math.min(24.0, mb + step * 0.35);
+            const tBmb = Math.min(34.0, bmb + step * 0.45);
             apply(tFs, tLh, tMb, tBmb);
-            if (getLowest() <= footerTop - 8 && page.scrollHeight <= page.clientHeight && prose.scrollWidth <= prose.clientWidth + 2) {
-              best = { fs: tFs, lh: tLh, mb: tMb, bmb: tBmb };
-              if (footerTop - getLowest() <= 18) break;
-            } else {
+            const curGap = footerTop - getLowest();
+            if (curGap >= 6 && page.scrollHeight <= page.clientHeight && prose.scrollWidth <= prose.clientWidth + 2) {
+              if (curGap < best.gap) best = { fs: tFs, lh: tLh, mb: tMb, bmb: tBmb, gap: curGap };
+              if (curGap <= 18) break;
+            } else if (curGap < -35 || page.scrollHeight > page.clientHeight + 25) {
               break;
             }
           }
           apply(best.fs, best.lh, best.mb, best.bmb);
+
+          // Fine vertical fill pass: try mb, bmb, and lh independently in tiny increments
+          let curGap = footerTop - getLowest();
+          let fLh = best.lh, fMb = best.mb, fBmb = best.bmb;
+          for (let i = 0; i < 60 && curGap > 22; i++) {
+            let improved = false;
+            const cMb = Math.min(36.0, fMb + 0.35);
+            if (cMb > fMb) {
+              apply(best.fs, fLh, cMb, fBmb);
+              const g1 = footerTop - getLowest();
+              if (g1 >= 6 && g1 < curGap && page.scrollHeight <= page.clientHeight && prose.scrollWidth <= prose.clientWidth + 2) {
+                fMb = cMb; curGap = g1; improved = true;
+              } else { apply(best.fs, fLh, fMb, fBmb); }
+            }
+            if (curGap <= 22) break;
+            const cBmb = Math.min(48.0, fBmb + 0.5);
+            if (cBmb > fBmb) {
+              apply(best.fs, fLh, fMb, cBmb);
+              const g2 = footerTop - getLowest();
+              if (g2 >= 6 && g2 < curGap && page.scrollHeight <= page.clientHeight && prose.scrollWidth <= prose.clientWidth + 2) {
+                fBmb = cBmb; curGap = g2; improved = true;
+              } else { apply(best.fs, fLh, fMb, fBmb); }
+            }
+            if (curGap <= 22) break;
+            const cLh = Math.min(2.08, fLh + 0.008);
+            if (cLh > fLh) {
+              apply(best.fs, cLh, fMb, fBmb);
+              const g3 = footerTop - getLowest();
+              if (g3 >= 6 && g3 < curGap && page.scrollHeight <= page.clientHeight && prose.scrollWidth <= prose.clientWidth + 2) {
+                fLh = cLh; curGap = g3; improved = true;
+              } else { apply(best.fs, fLh, fMb, fBmb); }
+            }
+            if (!improved) break;
+          }
+          // Balance remaining single-line column-wrap margin cleanly between header and footer
+          curGap = footerTop - getLowest();
+          if (curGap > 22 && curGap <= 58) {
+            const padStep = Math.max(0, Math.floor(curGap - 18));
+            if (padStep > 0) {
+              prose.style.paddingTop = padStep + 'px';
+              if (footerTop - getLowest() < 6 || page.scrollHeight > page.clientHeight) {
+                prose.style.paddingTop = '0px';
+              }
+            }
+          }
         }
       });
     }
@@ -1832,13 +1878,13 @@ function buildTextbookHtml(cfg) {
       if (!grid || !footer || !items.length) return;
 
       const footerTop = footer.getBoundingClientRect().top;
-      let fs = 6.1, lh = 1.18, pad = 2.0, iter = 0;
-      while ((page.scrollHeight > page.clientHeight || grid.getBoundingClientRect().bottom > footerTop - 4) && iter < 20) {
-        fs = Math.max(5.3, fs - 0.1);
-        lh = Math.max(1.08, lh - 0.02);
-        pad = Math.max(1.2, pad - 0.12);
+      let fs = 7.5, lh = 1.12, pad = 1.5, iter = 0;
+      while ((page.scrollHeight > page.clientHeight || grid.getBoundingClientRect().bottom > footerTop - 4) && iter < 25) {
+        lh = Math.max(1.04, lh - 0.015);
+        pad = Math.max(0.8, pad - 0.1);
+        if (iter >= 8) fs = Math.max(6.2, fs - 0.1);
         items.forEach(it => { it.style.fontSize = fs.toFixed(2) + 'pt'; it.style.lineHeight = lh.toFixed(2); });
-        cards.forEach(c => { c.style.padding = pad.toFixed(1) + 'mm 2.6mm'; });
+        cards.forEach(c => { c.style.padding = pad.toFixed(1) + 'mm 2.2mm'; });
         iter++;
       }
     }

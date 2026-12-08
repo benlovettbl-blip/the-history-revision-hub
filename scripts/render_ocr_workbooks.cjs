@@ -896,19 +896,47 @@ function renderFrontCover(booklet) {
   </div>`;
 }
 
-function renderPassageBox(src) {
+function renderPassageBox(src, opts = {}) {
   if (!src) return '';
   const text = stripTags(src.content || src.text || '');
-  const trimmed = text.length > 520 ? text.slice(0, text.lastIndexOf(' ', 515)) + '…' : text;
+  const imgData = src.image ? getBase64Image(src.image) : '';
+  const compact = Boolean(opts.compact || text.length > 620);
+  const textFont = compact ? '6.6pt' : '7.2pt';
+  const textLh = compact ? '1.16' : '1.22';
+  const boxPad = compact ? '3px 6px' : '3.5px 7px';
+  const mb = opts.noOuterMargin ? '2px' : '3.5px';
+  const fallbackCap = !text && src.caption ? stripTags(src.caption) : '';
+  const bodyHtml = text
+    ? `<div style="font-family: 'Georgia', serif; font-size: ${textFont}; line-height: ${textLh}; color: #000000;">&ldquo;${esc(text)}&rdquo;</div>`
+    : fallbackCap
+      ? `<div style="font-family: 'Georgia', serif; font-size: ${textFont}; line-height: ${textLh}; color: #000000;">${esc(fallbackCap)}</div>`
+      : '';
+
+  if (imgData) {
+    const imgMaxH = opts.compact ? '21mm' : '27mm';
+    const imgMaxW = opts.compact ? '36mm' : '46mm';
+    return `
+      <div style="border: 1.3px solid #000000; border-left: 3.5px solid #000000; border-radius: 2.5px; padding: ${boxPad}; margin-bottom: ${mb}; background: #f4f4f5; flex-shrink: 0; display: flex; align-items: center; gap: 7px;">
+        <div style="background: #0f172a; padding: 2px; border-radius: 2px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;">
+          <img src="${imgData}" alt="${esc(src.title || 'Prescribed Source')}" class="archival-image" style="max-width: ${imgMaxW}; max-height: ${imgMaxH}; width: auto; height: auto; object-fit: contain; display: block;">
+        </div>
+        <div style="min-width: 0; flex: 1;">
+          <div style="font-size: 6.4pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 1px;">
+            ${esc(src.title || 'Prescribed Source')}
+          </div>
+          ${src.provenance ? `<div style="font-size: 6.0pt; font-style: italic; color: #000000; margin-bottom: 1.5px; line-height: 1.15;">${esc(stripTags(src.provenance))}</div>` : ''}
+          ${bodyHtml}
+        </div>
+      </div>`;
+  }
+
   return `
-    <div style="border: 1.3px solid #000000; border-left: 3.5px solid #000000; border-radius: 2.5px; padding: 3.5px 7px; margin-bottom: 3.5px; background: #f4f4f5; flex-shrink: 0;">
-      <div style="font-size: 6.5pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 1px;">
+    <div style="border: 1.3px solid #000000; border-left: 3.5px solid #000000; border-radius: 2.5px; padding: ${boxPad}; margin-bottom: ${mb}; background: #f4f4f5; flex-shrink: 0;">
+      <div style="font-size: 6.4pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 1px;">
         ${esc(src.title || 'Passage A')}
       </div>
-      ${src.provenance ? `<div style="font-size: 6.1pt; font-style: italic; color: #000000; margin-bottom: 2px;">${esc(stripTags(src.provenance))}</div>` : ''}
-      <div style="font-family: 'Georgia', serif; font-size: 7.4pt; line-height: 1.24; color: #000000;">
-        &ldquo;${esc(trimmed)}&rdquo;
-      </div>
+      ${src.provenance ? `<div style="font-size: 6.0pt; font-style: italic; color: #000000; margin-bottom: 1.5px;">${esc(stripTags(src.provenance))}</div>` : ''}
+      ${bodyHtml}
     </div>`;
 }
 
@@ -1027,18 +1055,30 @@ function renderLessonSpread(lesson, booklet) {
   } else if (lesson.rectoMode === 'depth_source_pair') {
     const qLearn = rqs[0] || {};
     const qAcc = rqs[1] || {};
-    const src = (qLearn.sources && qLearn.sources[0]) || (qAcc.sources && qAcc.sources[0]) || null;
+    const src1 = (qLearn.sources && qLearn.sources[0]) || (qAcc.sources && qAcc.sources[0]) || null;
+    const src2 = (qAcc.sources && qAcc.sources[0]) || null;
+    const srcKey = (s) =>
+      s ? `${stripTags(s.content || s.text || '').toLowerCase().replace(/\s+/g, ' ').trim()}|${s.image || ''}` : '';
+    const hasDistinctSecond = Boolean(src2 && srcKey(src2) !== srcKey(src1));
+    const ref1 = String(src1?.title || 'Passage A').split(':')[0].trim();
+    const ref2 = String(src2?.title || ref1).split(':')[0].trim();
+    const accMethod =
+      src2?.image && !stripTags(src2.content || src2.text || '')
+        ? `Test specific visual details in ${ref2} against the creator’s context, purpose, and wider historical facts.`
+        : `Test specific claims in ${ref2} against the ancient author’s sources, purpose, and wider historical facts.`;
+
     rectoMarksLabel = '10 Marks Total • 12 Minutes';
     rectoBodyHtml = `
-      ${renderPassageBox(src)}
+      ${hasDistinctSecond ? '' : renderPassageBox(src1)}
       <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 4px; margin-bottom: 3px;">
         <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; display: flex; flex-direction: column; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; flex-shrink: 0;">
             <strong style="font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">${esc(qLearn.q_number || 'Learn')} &bull; What Can We Learn? [5 Marks &bull; AO3]</strong>
             <span class="mark-pill">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 5</span>
           </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.1pt; font-weight: 800; line-height: 1.16; margin-bottom: 2px; flex-shrink: 0;">${esc(qLearn.question || '')}</div>
-          <div style="font-size: 6.0pt; border-top: 0.8px dashed #000000; padding-top: 1px; margin-bottom: 2px; flex-shrink: 0;"><strong>Method:</strong> Quote two short details from Passage A and state clearly what each reveals.</div>
+          ${hasDistinctSecond ? renderPassageBox(src1, { compact: true, noOuterMargin: true }) : ''}
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.0pt; font-weight: 800; line-height: 1.15; margin-bottom: 1.5px; flex-shrink: 0;">${esc(qLearn.question || '')}</div>
+          <div style="font-size: 6.0pt; border-top: 0.8px dashed #000000; padding-top: 1px; margin-bottom: 2px; flex-shrink: 0;"><strong>Method:</strong> Quote two short details from ${esc(ref1)} and state clearly what each reveals.</div>
           <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between;"></div>
         </div>
 
@@ -1047,8 +1087,9 @@ function renderLessonSpread(lesson, booklet) {
             <strong style="font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">${esc(qAcc.q_number || 'Accuracy')} &bull; Evaluate Source Accuracy [5 Marks &bull; AO3]</strong>
             <span class="mark-pill">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 5</span>
           </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.1pt; font-weight: 800; line-height: 1.16; margin-bottom: 2px; flex-shrink: 0;">${esc(qAcc.question || '')}</div>
-          <div style="font-size: 6.0pt; border-top: 0.8px dashed #000000; padding-top: 1px; margin-bottom: 2px; flex-shrink: 0;"><strong>Method:</strong> Test specific claims in the passage against the ancient author’s sources, purpose, and wider historical facts.</div>
+          ${hasDistinctSecond ? renderPassageBox(src2, { compact: true, noOuterMargin: true }) : ''}
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.0pt; font-weight: 800; line-height: 1.15; margin-bottom: 1.5px; flex-shrink: 0;">${esc(qAcc.question || '')}</div>
+          <div style="font-size: 6.0pt; border-top: 0.8px dashed #000000; padding-top: 1px; margin-bottom: 2px; flex-shrink: 0;"><strong>Method:</strong> ${esc(accMethod)}</div>
           <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between;"></div>
         </div>
       </div>`;
@@ -1483,13 +1524,12 @@ async function compileCourseWorkbooks(unitId, browser) {
     fs.writeFileSync(pubHtml, calibrated, 'utf8');
     fs.writeFileSync(srcHtml, calibrated, 'utf8');
 
-    // Render QA screenshots for KT1 of every course (Cover p.1, Verso p.2, Recto p.3, Recto Passage p.5, Centrefold pp.6-7, Workout/Mock pp.10-11, Back p.12)
-    if (ktId === 'KT1') {
-      const pageEls = await page.$$('.page');
-      for (const pNum of [1, 2, 3, 5, 6, 7, 10, 11, 12]) {
-        if (pageEls[pNum - 1]) {
-          await pageEls[pNum - 1].screenshot({ path: path.join(shotsDir, `${ktId}_p${String(pNum).padStart(2, '0')}.png`) });
-        }
+    // Render QA screenshots for KT1 (full set) + p.5/p.9 across KT2..KT4
+    const shotPages = ktId === 'KT1' ? [1, 2, 3, 5, 6, 7, 9, 10, 11, 12] : [5, 9];
+    const pageEls = await page.$$('.page');
+    for (const pNum of shotPages) {
+      if (pageEls[pNum - 1]) {
+        await pageEls[pNum - 1].screenshot({ path: path.join(shotsDir, `${ktId}_p${String(pNum).padStart(2, '0')}.png`) });
       }
     }
 

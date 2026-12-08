@@ -8995,6 +8995,28 @@ export function renderLesson(lesson) {
                 'This 8-mark source utility enquiry is provided as an interactive digital extension alongside the printed Key Topic workbook.',
             };
           }
+          if (
+            type.includes('interp_diff') ||
+            text.includes('give different views') ||
+            /\b3\s*\(\s*b\s*\)/i.test(text)
+          ) {
+            return { inWorkbook: true, label: qObj?.workbook_badge || `In Printed Workbook • Page 17${booklet}` };
+          }
+          if (
+            type.includes('interp_why') ||
+            text.includes('suggest one reason') ||
+            /\b3\s*\(\s*c\s*\)/i.test(text)
+          ) {
+            return { inWorkbook: true, label: qObj?.workbook_badge || `In Printed Workbook • Page 18${booklet}` };
+          }
+          if (
+            type.includes('verdict') ||
+            tariff.includes('16 mark') ||
+            text.includes('how far do you agree') ||
+            /\b3\s*\(\s*d\s*\)/i.test(text)
+          ) {
+            return { inWorkbook: true, label: qObj?.workbook_badge || `In Printed Workbook • Page 19${booklet}` };
+          }
           if (tariff.includes('4 mark') || type.includes('inference_4m')) {
             return { inWorkbook: true, label: `In Printed Workbook • Page ${endPg}${booklet}` };
           }
@@ -9037,6 +9059,34 @@ export function renderLesson(lesson) {
           'ks2_romans',
           'ks2_ww2',
         ];
+
+        if (String(unitId || '').startsWith('ocr_')) {
+          const isPeriod = unitId === 'ocr_persian_empire' || unitId === 'ocr_foundations_of_rome';
+          const posInKt = Math.max(0, (lNum - 1) % 3);
+          const qi = typeof qIdx === 'number' ? qIdx : 0;
+          let page = null;
+          if (isPeriod) {
+            if (posInKt === 0 && (qi === 0 || qi === 1)) page = 3;
+            else if (posInKt === 1 && qi === 2) page = 5;
+            else if (posInKt === 2 && qi === 3) page = 9;
+            else if (posInKt === 2 && qi === 4) page = 11;
+          } else {
+            if (posInKt === 0 && (qi === 0 || qi === 3)) page = 3;
+            else if (posInKt === 1 && (qi === 1 || qi === 2)) page = 5;
+            else if (posInKt === 2 && (qi === 2 || qi === 3)) page = 9;
+            else if (posInKt === 2 && qi === 4) page = 11;
+          }
+          if (page !== null) {
+            return {
+              inWorkbook: true,
+              label: `In Printed Workbook • Page ${page} (Key Topic ${ktNum} Booklet)`,
+            };
+          }
+          return {
+            inWorkbook: false,
+            label: 'Digital Interactive Extension • Not in Printed Workbook',
+          };
+        }
 
         if (WORKBOOK_PAGE_MAP?.[unitId] || unitsWithWorkbooks.includes(unitId)) {
           const anchor = getWorkbookPageAnchor(unitId, lessonId, Math.max(0, lNum - 1));

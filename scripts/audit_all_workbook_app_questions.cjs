@@ -60,7 +60,7 @@ function getActiveWorkbooks(dir) {
 
 function extractGenuineExamStems(html) {
   const body = html.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '');
-  const pages = body.split(/(?=<div[^>]+class="[^"]*page[^"]*")/i).slice(1);
+  const pages = body.split(/(?=<div[^>]+class="(?:[^"]*\s)?(?:wb-)?page(?:\s|"))/i).slice(1);
   const qs = [];
 
   const patterns = [
@@ -72,10 +72,15 @@ function extractGenuineExamStems(html) {
     /Write a narrative account analysing [^.?\[\n]{15,240}\./gi,
     /Give two things you can infer from Source [A-Z] [^.?\[\n]{10,200}[.?]/gi,
     /['"“][^'"”]{15,240}['"”]\s*How far do you agree[^?\n]{0,120}\?/gi,
+    /‘[^’]{15,240}’\s*How far do you agree[^?\n]{0,120}\?\s*\[20\s*marks[^\]]*\]/g,
     /How far do you agree with Interpretation \d[^?\n]{10,220}\?/gi,
     /How convincing is Interpretation [A-Z] [^?\n]{15,200}\?/gi,
     /How does Interpretation [A-Z] differ from Interpretation [A-Z] [^?\n]{10,200}\?/gi,
     /Why might the authors of Interpretations [A-Z] and [A-Z] have a different interpretation[^?\n]{0,180}\?/gi,
+    /\bOutline [^.\n]{15,240}\.\s*\[\d+\s*marks?\]/g,
+    /Using (?:details from )?(?:Passage|Source)\s+[A-Z][^?\n.]{15,260}[?.]/gi,
+    /What can we learn from (?:Passage|Source)\s+[A-Z][^?\n]{15,240}\?/gi,
+    /Explain (?:why|how) [^.?:\[\n]{15,220}[.?]\s*\[\d+\s*marks?(?:\s*\+\s*\d+\s*SPaG)?\]/gi,
   ];
 
   pages.forEach((p, idx) => {
