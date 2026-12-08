@@ -1,8 +1,23 @@
 /* Siege Defense v2 — Kingdom-Style Vector Graphics + House Cup Leaderboard */
+.arcade-shell.is-game-active:has(.sd-shell) {
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.arcade-shell.is-game-active:has(.sd-shell) .arcade-stage-panel {
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: max(16px, env(safe-area-inset-bottom, 0px));
+}
+
 .sd-shell {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
   width: 100%;
-  max-width: min(1680px, max(760px, calc((100dvh - 184px) * 16 / 9)));
+  max-width: min(1680px, max(500px, calc((100dvh - 248px) * 16 / 9)));
   margin: auto;
   background: #080e1c;
   border: 1.5px solid rgba(56, 189, 248, 0.28);
@@ -15,31 +30,38 @@
   -webkit-user-select: none;
 }
 
+@media (min-width: 933px) and (max-height: 740px) {
+  .sd-shell {
+    max-width: min(1680px, max(460px, calc((100dvh - 278px) * 16 / 9)));
+  }
+}
+
 .sd-hud {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 8px;
-  padding: 9px 14px;
+  gap: 6px;
+  padding: 7px 12px;
   background: linear-gradient(180deg, #121e36 0%, #0a1222 100%);
   border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  flex-shrink: 0;
 }
 
 .sd-hud-stats {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 7px;
+  gap: 5px;
 }
 
 .sd-pill {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 5px 10px;
+  gap: 4px;
+  padding: 4px 8px;
   border-radius: 999px;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 800;
   letter-spacing: 0.01em;
   background: rgba(15, 23, 42, 0.92);
@@ -165,9 +187,9 @@
   border: 1px solid rgba(148, 163, 184, 0.28);
   background: #1e293b;
   color: #f8fafc;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 800;
-  padding: 6px 11px;
+  padding: 5px 9px;
   border-radius: 8px;
   cursor: pointer;
   display: inline-flex;
@@ -267,10 +289,11 @@
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 8px;
-  padding: 10px 14px;
+  gap: 6px;
+  padding: 8px 12px;
   background: #0b1324;
   border-top: 1px solid rgba(148, 163, 184, 0.16);
+  flex-shrink: 0;
 }
 
 .sd-tower-shop {
@@ -395,7 +418,7 @@
   font-weight: 600;
 }
 
-/* Overlays (covers full .sd-shell on desktop, full 100dvh viewport on mobile) */
+/* Overlays (covers full .sd-shell on desktop, full 100dvh viewport on mobile/short screens) */
 .sd-overlay {
   position: absolute;
   inset: 0;
@@ -403,11 +426,12 @@
   background: rgba(5, 10, 22, 0.9);
   backdrop-filter: blur(7px);
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   padding: 14px;
   overflow-y: auto;
   overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 .sd-overlay.hidden {
@@ -417,10 +441,8 @@
 .sd-modal {
   width: 100%;
   max-width: 680px;
-  max-height: 94%;
-  overflow-y: auto;
-  scrollbar-gutter: stable;
-  overscroll-behavior: contain;
+  margin: auto;
+  flex-shrink: 0;
   background: linear-gradient(180deg, #131f38 0%, #0a1222 100%);
   border: 1.5px solid rgba(56, 189, 248, 0.38);
   border-radius: 16px;
@@ -881,6 +903,36 @@
     max-width: 100%;
     margin: 0 auto;
   }
+
+  .sd-overlay:not(.hidden) {
+    position: fixed;
+    top: 52px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10100;
+    padding: 10px 10px max(20px, env(safe-area-inset-bottom, 0px)) 10px;
+    align-items: flex-start;
+  }
+
+  .sd-modal {
+    margin: auto;
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+@media (min-width: 933px) and (max-height: 600px) {
+  .sd-overlay:not(.hidden) {
+    position: fixed;
+    top: 48px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10100;
+    padding: 10px 12px 18px 12px;
+    align-items: flex-start;
+  }
 }
 
 @media (max-width: 768px) {
@@ -962,19 +1014,7 @@
   .sd-tower-role {
     display: none;
   }
-  .sd-overlay:not(.hidden) {
-    position: fixed;
-    top: 56px;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    z-index: 10100;
-    height: calc(100dvh - 56px);
-    padding: 10px 10px max(12px, env(safe-area-inset-bottom)) 10px;
-    align-items: center;
-  }
   .sd-modal {
-    max-height: 100%;
     padding: 12px 14px;
     border-radius: 14px;
   }
@@ -1012,7 +1052,6 @@
   }
   .sd-modal.is-quiz-mode {
     height: auto;
-    max-height: 100%;
     padding: 14px 14px;
     gap: 10px;
   }
