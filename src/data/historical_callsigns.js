@@ -488,7 +488,21 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Domesday Scribe",
     "The Senlac Standard-Bearer",
     "The Wessex Burh Captain",
-    "The Lindisfarne Illuminator"
+    "The Lindisfarne Illuminator",
+    "The Fyrd Watchman",
+    "The Shield-Wall Captain",
+    "The Norman Archer",
+    "The Papal Envoy",
+    "The Tower Mason",
+    "The Feudal Baron",
+    "The Manor Reeve",
+    "The Shire Reeve",
+    "The Stamford Scout",
+    "The Pevensey Pilot",
+    "The Westminster Monk",
+    "The Border Warden",
+    "The Royal Castellan",
+    "The Royal Marshal"
   ],
   "aqa_norman_england": [
     "The Domesday Commissioner",
@@ -498,7 +512,20 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Domesday Scribe",
     "The Tower Mason",
     "The Senlac Standard-Bearer",
-    "The Westminster Monk"
+    "The Westminster Monk",
+    "The Feudal Baron",
+    "The Manor Reeve",
+    "The Shire Reeve",
+    "The Norman Archer",
+    "The Papal Envoy",
+    "The Royal Castellan",
+    "The Royal Marshal",
+    "The Border Warden",
+    "The Pevensey Pilot",
+    "The Abbey Illuminator",
+    "The Reliquary Keeper",
+    "The Exchequer Clerk",
+    "The Portchester Garrison"
   ],
   "first_british_empire": [
     "The Maritime Cartographer",
@@ -519,7 +546,19 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Hampton Court Steward",
     "The Tudor Spymaster",
     "The Parliamentary Clerk",
-    "The Exchequer Tally-Clerk"
+    "The Exchequer Tally-Clerk",
+    "The Privy Council Seal",
+    "The Whitehall Palace Steward",
+    "The Chancery Scribe",
+    "The Papal Envoy",
+    "The Cipher Secretary",
+    "The Nonsuch Palace Herald",
+    "The Tudor Apothecary",
+    "The Tudor Grammar Schoolmaster",
+    "The Act of Uniformity Scribe",
+    "The Exchequer Clerk",
+    "The Monastery Herbalist",
+    "The Abbey Illuminator"
   ],
   "richard_and_john": [
     "The Runnymede Witness",
@@ -527,7 +566,19 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Chancery Scribe",
     "The Royal Castellan",
     "The Cistercian Chronicler",
-    "The Canterbury Pilgrim"
+    "The Canterbury Pilgrim",
+    "The Feudal Baron",
+    "The Manor Reeve",
+    "The Shire Reeve",
+    "The Papal Envoy",
+    "The Tower Mason",
+    "The Abbey Illuminator",
+    "The Reliquary Keeper",
+    "The Royal Marshal",
+    "The Portchester Garrison",
+    "The Guildhall Alderman",
+    "The Exchequer Tally-Clerk",
+    "The Master Guild Weaver"
   ],
   "gcse_cold_war": [
     "The Berlin Airlift",
@@ -575,24 +626,91 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Prague Spring",
     "The Checkpoint Charlie Scout",
     "The Helsinki Accord Envoy",
-    "The Weimar Envoy"
+    "The Weimar Envoy",
+    "The Compiegne Armistice Envoy",
+    "The League of Nations Delegate",
+    "The Geneva Summit Envoy",
+    "The Ostpolitik Diplomat",
+    "The Gdansk Shipyard Delegate",
+    "The Velvet Revolution Chronicler",
+    "The Apollo Flight Director"
+  ],
+  "aqa_conflict_ww1": [
+    "The RAMC Field Medic",
+    "The Thomas Splint",
+    "The Western Front Sapper",
+    "The Ypres Tunneller",
+    "The Passchendaele Runner",
+    "The Vimy Ridge Mapper",
+    "The Arras Quarry Sapper",
+    "The Jutland Signaller",
+    "The Atlantic Convoy Escort",
+    "The Munitionette Inspector",
+    "The Land Army Ploughwoman",
+    "The Sopwith Camel Pilot",
+    "The Cambrai Tank Pioneer",
+    "The Casualty Clearing Nurse",
+    "The Somme Stretcher-Bearer",
+    "The FANY Ambulance Driver",
+    "The Regimental Aid Post",
+    "The Etaples Ambulance Train"
+  ],
+  "aqa_conflict_interwar": [
+    "The Compiegne Armistice Envoy",
+    "The League of Nations Delegate",
+    "The Kellogg-Briand Peace Envoy",
+    "The Dawes Plan Negotiator",
+    "The Weimar Envoy",
+    "The Treaty Negotiator",
+    "The Geneva Assembly Envoy",
+    "The Geneva Summit Envoy",
+    "The Berlin General Strike Printer",
+    "The Rentenmark Currency Clerk",
+    "The Weimar Constitution Scribe",
+    "The Weimar Parliamentary Deputy"
   ],
   "aqa_america_opportunity": [
     "The Freedom Rider",
     "The Oregon Trail Scout",
-    "Exoduster Pioneer"
+    "Exoduster Pioneer",
+    "The Pony Express Rider",
+    "The Transcontinental Surveyor",
+    "Homestead Sodbuster",
+    "The Apollo Flight Director",
+    "The Navajo Code Talker",
+    "The Marshall Planner",
+    "The Petition Organiser",
+    "The Courtroom Chronicler",
+    "The Pamphlet Publisher",
+    "The Boston Printer"
   ],
   "american_west": [
     "The Pony Express Rider",
     "The Oregon Trail Scout",
     "The Transcontinental Surveyor",
     "Exoduster Pioneer",
-    "Homestead Sodbuster"
+    "Homestead Sodbuster",
+    "The Maritime Cartographer",
+    "The Treaty Negotiator",
+    "The Petition Organiser",
+    "The Courtroom Chronicler",
+    "The Pamphlet Publisher",
+    "The Archival Detective"
   ],
   "usa": [
     "The Freedom Rider",
     "The Oregon Trail Scout",
-    "Exoduster Pioneer"
+    "Exoduster Pioneer",
+    "The Pony Express Rider",
+    "The Transcontinental Surveyor",
+    "Homestead Sodbuster",
+    "The Apollo Flight Director",
+    "The Navajo Code Talker",
+    "The Marshall Planner",
+    "The Petition Organiser",
+    "The Courtroom Chronicler",
+    "The Pamphlet Publisher",
+    "The Boston Printer"
   ],
   "crime_punishment": [
     "The Bow Street Runner",
@@ -600,7 +718,19 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Tolpuddle Martyr",
     "The Shire Reeve",
     "The Courtroom Chronicler",
-    "The Hansard Reporter"
+    "The Hansard Reporter",
+    "The Parish Poor-Law Overseer",
+    "The Great Plague Bill-Clerk",
+    "The Public Health Inspector",
+    "The Pamphlet Publisher",
+    "The Petition Organiser",
+    "The Suffragette Printer",
+    "The Parliamentary Clerk",
+    "The Jarrow Marcher",
+    "The Bryant and May Striker",
+    "The Clydeside Rent Striker",
+    "The Archival Detective",
+    "The Fyrd Watchman"
   ],
   "migrants_britain": [
     "The Empire Windrush Pioneer",
@@ -608,7 +738,19 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Lascars Maritime Steward",
     "The Flemish Clothier",
     "The Clean Air Campaigner",
-    "The NHS District Midwife"
+    "The NHS District Midwife",
+    "The Calais Wool Stapler",
+    "The Master Guild Weaver",
+    "The Guildhall Alderman",
+    "The Port Ledger Clerk",
+    "The Maritime Cartographer",
+    "The Abolitionist Envoy",
+    "The Petition Organiser",
+    "The Suffragette Printer",
+    "The Public Health Inspector",
+    "The H Division Detective",
+    "The Hansard Reporter",
+    "The Broad Street Mapper"
   ],
   "warfare_british_society": [
     "The Agincourt Longbowman",
@@ -620,7 +762,55 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Sopwith Camel Pilot",
     "The Spitfire Ferry Pilot",
     "The Normandy Pathfinder",
-    "The Blitz Air-Raid Warden"
+    "The Blitz Air-Raid Warden",
+    "The Norman Archer",
+    "The Fyrd Watchman",
+    "The Senlac Standard-Bearer",
+    "The Royal Castellan",
+    "The Royal Marshal",
+    "The Armada Fireship",
+    "The Tilbury Standard-Bearer",
+    "The Western Front Sapper",
+    "The Ypres Tunneller",
+    "The Passchendaele Runner",
+    "The Vimy Ridge Mapper",
+    "The Cambrai Tank Pioneer",
+    "The Somme Stretcher-Bearer",
+    "The Enigma Codebreaker",
+    "The Bletchley Park Analyst",
+    "The Dowding System Plotter",
+    "The Dunkirk Little Ship",
+    "The Mulberry Harbour Engineer",
+    "The Billeting Officer",
+    "The Atlantic Convoy Escort"
+  ],
+  "ocr_persian_empire": [
+    "The Persepolis Royal Envoy",
+    "The Athenian Trireme Trierarch",
+    "The Silk Road Envoy",
+    "The Maritime Cartographer",
+    "The Treaty Negotiator"
+  ],
+  "ocr_alexander": [
+    "The Athenian Trireme Trierarch",
+    "The Persepolis Royal Envoy",
+    "The Rosetta Hieroglyphist",
+    "The Silk Road Envoy",
+    "The Maritime Cartographer"
+  ],
+  "ocr_foundations_of_rome": [
+    "The Vindolanda Scribe",
+    "The Hadrians Wall Centurion",
+    "The Treaty Negotiator",
+    "The Courtroom Chronicler",
+    "The Chancery Scribe"
+  ],
+  "ocr_cleopatra": [
+    "The Rosetta Hieroglyphist",
+    "The Vindolanda Scribe",
+    "The Hadrians Wall Centurion",
+    "The Maritime Cartographer",
+    "The Treaty Negotiator"
   ],
   "ks2_ww2": [
     "The Enigma Codebreaker",
@@ -699,4 +889,56 @@ export function getCallsignsForUnit(unitId = '') {
   if (priority.length === 0) return MASTER_HISTORICAL_CALLSIGNS;
   const seen = new Set(priority);
   return [...priority, ...MASTER_HISTORICAL_CALLSIGNS.filter((c) => !seen.has(c))];
+}
+
+/**
+ * Returns Callsigns split into:
+ * - `recommended`: Callsigns matching the school's active GCSE/taught courses (with the currently open unit floated first).
+ * - `wider`: Remaining Callsigns from the full historical bank (so large schools never run out of handles).
+ * - `ordered`: `[...recommended, ...wider]`.
+ */
+export function getPrioritizedCallsigns({
+  unitId = '',
+  schoolCourseIds = [],
+  courseMatchedEnabled = true,
+} = {}) {
+  if (!courseMatchedEnabled || !Array.isArray(schoolCourseIds) || schoolCourseIds.length === 0) {
+    const ordered = getCallsignsForUnit(unitId);
+    return { recommended: [], wider: ordered, ordered };
+  }
+
+  const masterSet = new Set(MASTER_HISTORICAL_CALLSIGNS);
+  const recommended = [];
+  const seen = new Set();
+
+  const pushFromUnit = (id) => {
+    const list = ERA_PRIORITY_CALLSIGNS[id];
+    if (!Array.isArray(list)) return;
+    for (const cs of list) {
+      if (masterSet.has(cs) && !seen.has(cs)) {
+        seen.add(cs);
+        recommended.push(cs);
+      }
+    }
+  };
+
+  // If the pupil is currently inside one of the school's active units, float that unit's callsigns first
+  if (unitId && schoolCourseIds.includes(unitId)) {
+    pushFromUnit(unitId);
+  }
+  for (const cid of schoolCourseIds) {
+    pushFromUnit(cid);
+  }
+
+  if (recommended.length === 0) {
+    const ordered = getCallsignsForUnit(unitId);
+    return { recommended: [], wider: ordered, ordered };
+  }
+
+  const wider = MASTER_HISTORICAL_CALLSIGNS.filter((c) => !seen.has(c));
+  return {
+    recommended,
+    wider,
+    ordered: [...recommended, ...wider],
+  };
 }

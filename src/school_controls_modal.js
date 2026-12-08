@@ -204,6 +204,20 @@ export async function openSchoolControlsModal() {
     const allowedGameSet = Array.isArray(cfg.allowedGames)
       ? new Set(cfg.allowedGames)
       : new Set(ARCADE_GAME_CATALOG_META.map((g) => g.id));
+    const gcseCourses = CANONICAL_COURSES.filter((c) => c.group === 'gcse');
+    const callsignGcseSet = Array.isArray(cfg.callsignGcseUnits)
+      ? new Set(cfg.callsignGcseUnits)
+      : new Set(gcseCourses.filter((c) => enabledSet.has(c.id)).map((c) => c.id));
+    const callsignCoursesHtml = gcseCourses
+      .map(
+        (c) => `
+      <label style="display:flex;align-items:flex-start;gap:7px;padding:5px 7px;border-radius:7px;font-size:0.76rem;line-height:1.3;cursor:pointer;background:#ffffff;border:1px solid #e2e8f0;">
+        <input type="checkbox" class="hh-sc-callsign-unit-cb" value="${escHtml(c.id)}" ${callsignGcseSet.has(c.id) ? 'checked' : ''} style="margin-top:2px;width:15px;height:15px;accent-color:#7c3aed;flex-shrink:0;" />
+        <span><strong>${escHtml(c.badge)}:</strong> ${escHtml(c.title)}</span>
+      </label>
+    `,
+      )
+      .join('');
 
     const schoolSwitcherHtml =
       isSuper && modalState.schoolsList.length > 0
@@ -292,6 +306,32 @@ export async function openSchoolControlsModal() {
               <input type="checkbox" id="hh-sc-rankings" ${cfg.rankingsBannerEnabled !== false ? 'checked' : ''} style="width:17px;height:17px;accent-color:#2563eb;" />
               <span>🏆 Term Challenge &amp; Rankings</span>
             </label>
+            <label style="display:flex;align-items:center;gap:9px;padding:9px 11px;border:1.5px solid #ddd6fe;border-radius:9px;cursor:pointer;font-size:0.84rem;font-weight:700;background:#f5f3ff;">
+              <input type="checkbox" id="hh-sc-course-callsigns" ${cfg.courseMatchedCallsigns !== false ? 'checked' : ''} style="width:17px;height:17px;accent-color:#7c3aed;" />
+              <span>🎭 Course-Matched Callsigns</span>
+            </label>
+          </div>
+
+          <div id="hh-sc-callsigns-wrap" style="margin-bottom:12px;padding:11px 12px;border:1px solid #ddd6fe;border-radius:10px;background:#faf5ff;transition:opacity 0.15s;${cfg.courseMatchedCallsigns === false ? 'opacity:0.45;' : ''}">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+              <div>
+                <span style="font-size:0.8rem;font-weight:800;color:#5b21b6;">GCSE Courses Feeding Top Callsigns</span>
+                <span id="hh-sc-callsign-counter" style="margin-left:6px;font-size:0.72rem;font-weight:700;background:#ede9fe;color:#5b21b6;padding:2px 8px;border-radius:999px;"></span>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <button type="button" id="hh-sc-callsign-sync" style="padding:3px 9px;font-size:0.72rem;font-weight:700;background:#7c3aed;color:#ffffff;border:none;border-radius:6px;cursor:pointer;">Sync from Visible Courses</button>
+                <button type="button" id="hh-sc-callsign-none" style="padding:3px 9px;font-size:0.72rem;font-weight:700;background:#ffffff;color:#475569;border:1px solid #cbd5e1;border-radius:6px;cursor:pointer;">Clear</button>
+              </div>
+            </div>
+            <div style="font-size:0.74rem;color:#6b21a8;margin-bottom:8px;line-height:1.4;">
+              Pushes callsigns from your taught GCSE courses to the top of the pupil picker and Random Roll (wider bank stays available below so large schools never run out). Existing pupils keep their claimed callsigns.
+            </div>
+            <details>
+              <summary style="cursor:pointer;font-size:0.76rem;font-weight:700;color:#4c1d95;user-select:none;">Choose GCSE courses for callsigns…</summary>
+              <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px;margin-top:8px;">
+                ${callsignCoursesHtml}
+              </div>
+            </details>
           </div>
 
           <div id="hh-sc-games-grid-wrap" style="transition:opacity 0.15s;${cfg.gamesHubEnabled === false ? 'opacity:0.45;' : ''}">
@@ -534,6 +574,35 @@ export async function openSchoolControlsModal() {
       if (gamesWrap) gamesWrap.style.opacity = gamesHubCb.checked ? '1' : '0.45';
     });
 
+    const callsignsCb = overlay.querySelector('#hh-sc-course-callsigns');
+    const callsignsWrap = overlay.querySelector('#hh-sc-callsigns-wrap');
+    const updateCallsignCounter = () => {
+      const el = overlay.querySelector('#hh-sc-callsign-counter');
+      if (!el) return;
+      const checked = overlay.querySelectorAll('.hh-sc-callsign-unit-cb:checked').length;
+      el.textContent = checked > 0 ? `${checked} GCSE course${checked === 1 ? '' : 's'} active` : 'Auto-sync with visible courses';
+    };
+    callsignsCb?.addEventListener('change', () => {
+      if (callsignsWrap) callsignsWrap.style.opacity = callsignsCb.checked ? '1' : '0.45';
+    });
+    overlay.querySelector('#hh-sc-callsign-sync')?.addEventListener('click', () => {
+      const visibleChecked = new Set(
+        Array.from(overlay.querySelectorAll('.hh-sc-unit-cb:checked')).map((cb) => cb.value),
+      );
+      overlay.querySelectorAll('.hh-sc-callsign-unit-cb').forEach((cb) => {
+        cb.checked = visibleChecked.has(cb.value);
+      });
+      updateCallsignCounter();
+    });
+    overlay.querySelector('#hh-sc-callsign-none')?.addEventListener('click', () => {
+      overlay.querySelectorAll('.hh-sc-callsign-unit-cb').forEach((cb) => (cb.checked = false));
+      updateCallsignCounter();
+    });
+    overlay.querySelectorAll('.hh-sc-callsign-unit-cb').forEach((cb) => {
+      cb.addEventListener('change', updateCallsignCounter);
+    });
+    updateCallsignCounter();
+
     overlay.querySelector('#hh-sc-games-all')?.addEventListener('click', () => {
       overlay.querySelectorAll('.hh-sc-game-cb').forEach((cb) => (cb.checked = true));
     });
@@ -589,6 +658,13 @@ export async function openSchoolControlsModal() {
       const checkedGames = allGameCbs.filter((cb) => cb.checked).map((cb) => cb.value);
       const allowedGames = checkedGames.length === allGameCbs.length ? null : checkedGames;
 
+      const allCallsignCbs = Array.from(overlay.querySelectorAll('.hh-sc-callsign-unit-cb'));
+      const checkedCallsignUnits = allCallsignCbs.filter((cb) => cb.checked).map((cb) => cb.value);
+      const callsignGcseUnits =
+        checkedCallsignUnits.length === 0 || checkedCallsignUnits.length === allCallsignCbs.length
+          ? null
+          : checkedCallsignUnits;
+
       const patch = {
         schoolName: overlay.querySelector('#hh-sc-school-name')?.value?.trim() || 'The History Department',
         enabledUnits,
@@ -597,6 +673,8 @@ export async function openSchoolControlsModal() {
         escapeRoomsEnabled: Boolean(overlay.querySelector('#hh-sc-escape-rooms')?.checked),
         chessClubEnabled: Boolean(overlay.querySelector('#hh-sc-chess-club')?.checked),
         rankingsBannerEnabled: Boolean(overlay.querySelector('#hh-sc-rankings')?.checked),
+        courseMatchedCallsigns: Boolean(overlay.querySelector('#hh-sc-course-callsigns')?.checked),
+        callsignGcseUnits,
         requireAccessCode: Boolean(overlay.querySelector('#hh-sc-require-code')?.checked),
       };
 

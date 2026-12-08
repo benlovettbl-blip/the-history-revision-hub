@@ -58,6 +58,13 @@ export function normalizeSchoolSlug(raw) {
   return cleaned;
 }
 
+const DEFAULT_CALLSIGN_GCSE_UNITS = [
+  'edexcel_medicine',
+  'cme_new',
+  'eee',
+  'weimar_nazi_germany',
+];
+
 function buildDefaultConfig(slug = 'default') {
   if (slug === 'demo') {
     return {
@@ -69,6 +76,8 @@ function buildDefaultConfig(slug = 'default') {
       escapeRoomsEnabled: true,
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
+      courseMatchedCallsigns: true,
+      callsignGcseUnits: null,
       vivaEnabled: true,
       requireAccessCode: false,
       hasCustomStaffKey: false,
@@ -76,8 +85,9 @@ function buildDefaultConfig(slug = 'default') {
       updatedAt: 0,
     };
   }
+  const cleanSlug = slug || 'default';
   return {
-    slug: slug || 'default',
+    slug: cleanSlug,
     schoolName: 'The History Department',
     enabledUnits: null,
     gamesHubEnabled: true,
@@ -85,6 +95,8 @@ function buildDefaultConfig(slug = 'default') {
     escapeRoomsEnabled: true,
     chessClubEnabled: true,
     rankingsBannerEnabled: true,
+    courseMatchedCallsigns: true,
+    callsignGcseUnits: cleanSlug === 'default' ? [...DEFAULT_CALLSIGN_GCSE_UNITS] : null,
     vivaEnabled: true,
     requireAccessCode: false,
     hasCustomStaffKey: false,
@@ -115,6 +127,16 @@ function sanitizeClientConfig(raw, slug) {
       typeof raw.rankingsBannerEnabled === 'boolean'
         ? raw.rankingsBannerEnabled
         : base.rankingsBannerEnabled,
+    courseMatchedCallsigns:
+      typeof raw.courseMatchedCallsigns === 'boolean'
+        ? raw.courseMatchedCallsigns
+        : base.courseMatchedCallsigns,
+    callsignGcseUnits:
+      raw.callsignGcseUnits === null
+        ? null
+        : Array.isArray(raw.callsignGcseUnits)
+          ? raw.callsignGcseUnits.filter((u) => typeof u === 'string' && /^[a-z0-9_]+$/.test(u))
+          : base.callsignGcseUnits,
     vivaEnabled: raw.vivaEnabled !== false,
     requireAccessCode: Boolean(raw.requireAccessCode),
     hasCustomStaffKey: Boolean(raw.hasCustomStaffKey),
@@ -205,6 +227,26 @@ export function getSchoolConfigSource() {
 
 export function getActiveSchoolConfig() {
   return activeConfig || buildDefaultConfig(activeSlug);
+}
+
+/**
+ * Resolves whether course-matched callsign prioritisation is active for this school
+ * and which course IDs feed the top "Recommended for Your GCSE Courses" callsign group.
+ * - If `callsignGcseUnits` is explicitly configured (non-empty array), uses those units.
+ * - Otherwise, automatically feeds from the school's ticked `enabledUnits`.
+ */
+export function getCallsignCourseFilterConfig() {
+  const cfg = getActiveSchoolConfig();
+  if (cfg.courseMatchedCallsigns === false) {
+    return { enabled: false, courseIds: [] };
+  }
+  if (Array.isArray(cfg.callsignGcseUnits) && cfg.callsignGcseUnits.length > 0) {
+    return { enabled: true, courseIds: [...cfg.callsignGcseUnits] };
+  }
+  if (Array.isArray(cfg.enabledUnits) && cfg.enabledUnits.length > 0) {
+    return { enabled: true, courseIds: [...cfg.enabledUnits] };
+  }
+  return { enabled: true, courseIds: [] };
 }
 
 // ============================================================================
@@ -593,6 +635,12 @@ export async function saveSchoolConfig(slug, patch) {
     if (typeof patch?.chessClubEnabled === 'boolean') next.chessClubEnabled = patch.chessClubEnabled;
     if (typeof patch?.rankingsBannerEnabled === 'boolean') {
       next.rankingsBannerEnabled = patch.rankingsBannerEnabled;
+    }
+    if (typeof patch?.courseMatchedCallsigns === 'boolean') {
+      next.courseMatchedCallsigns = patch.courseMatchedCallsigns;
+    }
+    if (patch?.callsignGcseUnits === null || Array.isArray(patch?.callsignGcseUnits)) {
+      next.callsignGcseUnits = patch.callsignGcseUnits ? [...patch.callsignGcseUnits] : null;
     }
     if (typeof patch?.newStaffKey === 'string' && patch.newStaffKey.trim()) {
       if (patch.newStaffKey.trim().length < 4) {

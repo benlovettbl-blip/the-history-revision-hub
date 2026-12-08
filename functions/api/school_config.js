@@ -203,6 +203,13 @@ function getMasterAdminDigests(env) {
   return set;
 }
 
+const DEFAULT_CALLSIGN_GCSE_UNITS = [
+  'edexcel_medicine',
+  'cme_new',
+  'eee',
+  'weimar_nazi_germany',
+];
+
 function buildDefaultConfig(slug) {
   if (slug === 'demo') {
     return {
@@ -214,6 +221,8 @@ function buildDefaultConfig(slug) {
       escapeRoomsEnabled: true,
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
+      courseMatchedCallsigns: true,
+      callsignGcseUnits: null,
       vivaEnabled: true,
       requireAccessCode: false,
       accessCodeDigest: '',
@@ -221,8 +230,9 @@ function buildDefaultConfig(slug) {
       updatedAt: 0,
     };
   }
+  const cleanSlug = slug || 'default';
   return {
-    slug: slug || 'default',
+    slug: cleanSlug,
     schoolName: 'The History Department',
     enabledUnits: null,
     gamesHubEnabled: true,
@@ -230,6 +240,8 @@ function buildDefaultConfig(slug) {
     escapeRoomsEnabled: true,
     chessClubEnabled: true,
     rankingsBannerEnabled: true,
+    courseMatchedCallsigns: true,
+    callsignGcseUnits: cleanSlug === 'default' ? [...DEFAULT_CALLSIGN_GCSE_UNITS] : null,
     vivaEnabled: true,
     requireAccessCode: false,
     accessCodeDigest: '',
@@ -257,6 +269,16 @@ function normalizeRecord(raw, slug) {
       typeof raw.rankingsBannerEnabled === 'boolean'
         ? raw.rankingsBannerEnabled
         : base.rankingsBannerEnabled,
+    courseMatchedCallsigns:
+      typeof raw.courseMatchedCallsigns === 'boolean'
+        ? raw.courseMatchedCallsigns
+        : base.courseMatchedCallsigns,
+    callsignGcseUnits:
+      raw.callsignGcseUnits === null
+        ? null
+        : Array.isArray(raw.callsignGcseUnits)
+          ? raw.callsignGcseUnits.filter((id) => typeof id === 'string' && /^[a-z0-9_]+$/.test(id))
+          : base.callsignGcseUnits,
     vivaEnabled: raw.vivaEnabled !== false,
     requireAccessCode: Boolean(raw.requireAccessCode && raw.accessCodeDigest),
     accessCodeDigest: typeof raw.accessCodeDigest === 'string' ? raw.accessCodeDigest : '',
@@ -277,6 +299,8 @@ export function toPublicConfig(record) {
     escapeRoomsEnabled: record.escapeRoomsEnabled !== false,
     chessClubEnabled: record.chessClubEnabled !== false,
     rankingsBannerEnabled: record.rankingsBannerEnabled !== false,
+    courseMatchedCallsigns: record.courseMatchedCallsigns !== false,
+    callsignGcseUnits: Array.isArray(record.callsignGcseUnits) ? [...record.callsignGcseUnits] : null,
     vivaEnabled: record.vivaEnabled !== false,
     requireAccessCode: Boolean(record.requireAccessCode && record.accessCodeDigest),
     hasCustomStaffKey: Array.isArray(record.staffKeyDigests) && record.staffKeyDigests.length > 0,
@@ -392,6 +416,22 @@ async function applyConfigPatch(kv, currentRecord, patch, role) {
   }
   if (typeof patch.rankingsBannerEnabled === 'boolean') {
     next.rankingsBannerEnabled = patch.rankingsBannerEnabled;
+  }
+  if (typeof patch.courseMatchedCallsigns === 'boolean') {
+    next.courseMatchedCallsigns = patch.courseMatchedCallsigns;
+  }
+  if (patch.callsignGcseUnits === null) {
+    next.callsignGcseUnits = null;
+  } else if (Array.isArray(patch.callsignGcseUnits)) {
+    const deduped = [];
+    const seen = new Set();
+    for (const u of patch.callsignGcseUnits) {
+      if (typeof u === 'string' && /^[a-z0-9_]+$/.test(u) && !seen.has(u)) {
+        seen.add(u);
+        deduped.push(u);
+      }
+    }
+    next.callsignGcseUnits = deduped;
   }
   if (typeof patch.vivaEnabled === 'boolean') {
     next.vivaEnabled = patch.vivaEnabled;
@@ -610,6 +650,9 @@ export async function handleSchoolConfigRequest(request, env) {
           body?.chessClubEnabled !== undefined ? Boolean(body.chessClubEnabled) : true,
         rankingsBannerEnabled:
           body?.rankingsBannerEnabled !== undefined ? Boolean(body.rankingsBannerEnabled) : true,
+        courseMatchedCallsigns:
+          body?.courseMatchedCallsigns !== undefined ? Boolean(body.courseMatchedCallsigns) : true,
+        callsignGcseUnits: body?.callsignGcseUnits !== undefined ? body.callsignGcseUnits : null,
         ...(body?.staffKey ? { newStaffKey: body.staffKey } : {}),
         ...(body?.accessCode ? { newAccessCode: body.accessCode } : {}),
         requireAccessCode: Boolean(body?.requireAccessCode && body?.accessCode),

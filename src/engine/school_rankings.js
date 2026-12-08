@@ -11,7 +11,12 @@
  */
 
 import './school_rankings.css';
-import { MASTER_HISTORICAL_CALLSIGNS, getCallsignsForUnit } from '../data/historical_callsigns.js';
+import {
+  MASTER_HISTORICAL_CALLSIGNS,
+  getCallsignsForUnit,
+  getPrioritizedCallsigns,
+} from '../data/historical_callsigns.js';
+import { getCallsignCourseFilterConfig } from './school_config.js';
 import { getAssetUrl, resolveAudioUrl } from './assets.js';
 import {
   getScopedChessEndpoint,
@@ -79,7 +84,13 @@ export function getClaimedCallsignsMap() {
 
 export function getSelectableCallsigns(selectedCallsign = '', unitId = '', { mode = 'new' } = {}) {
   const activeUnitId = unitId || (typeof window !== 'undefined' ? window.currentUnitId || '' : '');
-  const ordered = getCallsignsForUnit(activeUnitId);
+  const courseFilter = getCallsignCourseFilterConfig();
+  const { recommended, wider, ordered } = getPrioritizedCallsigns({
+    unitId: activeUnitId,
+    schoolCourseIds: courseFilter.courseIds,
+    courseMatchedEnabled: courseFilter.enabled,
+  });
+  const recommendedSet = new Set(recommended.map((c) => c.toLowerCase()));
   const reservedSet = getReservedChessLowerSet();
   const claimedMap = getClaimedCallsignsMap();
   const windowOpen = isChessClaimWindowCurrentlyOpen();
@@ -87,6 +98,7 @@ export function getSelectableCallsigns(selectedCallsign = '', unitId = '', { mod
   const mySavedLower = String(loadUnifiedPupilPassport()?.callsign || '').trim().toLowerCase();
 
   // Returning Player mode: list claimed handles on the board first so pupils find themselves immediately
+  // (Never removes or restricts any pupil who has already claimed a callsign.)
   if (mode === 'login') {
     const claimedList = [];
     const seen = new Set();
@@ -103,12 +115,15 @@ export function getSelectableCallsigns(selectedCallsign = '', unitId = '', { mod
         seen.add(lower);
       }
     }
+    const freeAll = ordered.filter((cs) => !seen.has(cs.toLowerCase()));
     return {
       mode: 'login',
       windowOpen,
       claimed: claimedList,
       reserved: [],
-      free: ordered.filter((cs) => !seen.has(cs.toLowerCase())),
+      free: freeAll,
+      recommendedFree: freeAll.filter((cs) => recommendedSet.has(cs.toLowerCase())),
+      widerFree: freeAll.filter((cs) => !recommendedSet.has(cs.toLowerCase())),
       takenCount: claimedList.filter((c) => c.pinLocked).length,
       claimedMap,
     };
@@ -126,6 +141,10 @@ export function getSelectableCallsigns(selectedCallsign = '', unitId = '', { mod
   const takenCount = Array.from(claimedMap.values()).filter((c) => c.pinLocked).length;
 
   if (windowOpen) {
+    const freeAll = ordered.filter((cs) => {
+      const l = cs.toLowerCase();
+      return !reservedSet.has(l) && !isTakenByOther(l);
+    });
     return {
       mode: 'new',
       windowOpen: true,
@@ -134,25 +153,28 @@ export function getSelectableCallsigns(selectedCallsign = '', unitId = '', { mod
         const l = cs.toLowerCase();
         return reservedSet.has(l) && !isTakenByOther(l);
       }),
-      free: ordered.filter((cs) => {
-        const l = cs.toLowerCase();
-        return !reservedSet.has(l) && !isTakenByOther(l);
-      }),
+      free: freeAll,
+      recommendedFree: freeAll.filter((cs) => recommendedSet.has(cs.toLowerCase())),
+      widerFree: freeAll.filter((cs) => !recommendedSet.has(cs.toLowerCase())),
       takenCount,
       claimedMap,
     };
   }
+
+  const freeAll = ordered.filter((cs) => {
+    const l = cs.toLowerCase();
+    if (isTakenByOther(l)) return false;
+    return !reservedSet.has(l) || (l === mySavedLower && l === selLower);
+  });
 
   return {
     mode: 'new',
     windowOpen: false,
     claimed: [],
     reserved: [],
-    free: ordered.filter((cs) => {
-      const l = cs.toLowerCase();
-      if (isTakenByOther(l)) return false;
-      return !reservedSet.has(l) || (l === mySavedLower && l === selLower);
-    }),
+    free: freeAll,
+    recommendedFree: freeAll.filter((cs) => recommendedSet.has(cs.toLowerCase())),
+    widerFree: freeAll.filter((cs) => !recommendedSet.has(cs.toLowerCase())),
     takenCount,
     claimedMap,
   };
@@ -881,11 +903,8 @@ export function renderCallsignSelectOptionsHTML(
   unitId = '',
   { mode = 'new' } = {},
 ) {
-  const { windowOpen, claimed, reserved, free, takenCount } = getSelectableCallsigns(
-    selectedCallsign,
-    unitId,
-    { mode },
-  );
+  const { windowOpen, claimed, reserved, free, recommendedFree = [], widerFree = [], takenCount } =
+    getSelectableCallsigns(selectedCallsign, unitId, { mode });
   const q = String(filterQuery || '').trim().toLowerCase();
   const matchName = (cs) => !q || cs.toLowerCase().includes(q) || cs === selectedCallsign;
 
@@ -913,22 +932,48 @@ export function renderCallsignSelectOptionsHTML(
   // New Player mode: taken Callsigns are completely removed from the available list!
   const filteredReserved = reserved.filter(matchName);
   const filteredFree = free.filter(matchName);
+  const filteredRecommended = recommendedFree.filter(matchName);
+  const filteredWider = widerFree.filter(matchName);
 
   const optionHtml = (cs) =>
     `<option value="${escapeHtml(cs)}" ${cs === selectedCallsign ? 'selected' : ''}>${escapeHtml(cs)}</option>`;
 
   const takenNote = takenCount > 0 ? ` • ${takenCount} already taken` : '';
 
+  const buildFreeGroupsHtml = () => {
+    if (filteredRecommended.length > 0) {
+      const groups = [
+        `<optgroup label="⭐ Recommended for Your GCSE Courses (${filteredRecommended.length})">${filteredRecommended.map(optionHtml).join('')}</optgroup>`,
+      ];
+      if (filteredWider.length > 0) {
+        groups.push(
+          `<optgroup label="📜 Wider History Bank (${filteredWider.length})">${filteredWider.map(optionHtml).join('')}</optgroup>`,
+        );
+      }
+      return groups;
+    }
+    return [
+      `<optgroup label="📜 Available Historical Callsigns">${filteredFree.map(optionHtml).join('')}</optgroup>`,
+    ];
+  };
+
   if (windowOpen && filteredReserved.length > 0) {
     return [
       `<option value="" ${!selectedCallsign ? 'selected' : ''}>— Choose Available Callsign (${filteredReserved.length + filteredFree.length} free${takenNote}) —</option>`,
       `<optgroup label="♟️ Chess Club Roster — Claim Your PIN Now!">${filteredReserved.map(optionHtml).join('')}</optgroup>`,
-      `<optgroup label="📜 Available Historical Callsigns">${filteredFree.map(optionHtml).join('')}</optgroup>`,
+      ...buildFreeGroupsHtml(),
     ].join('');
   }
 
   if (filteredFree.length === 0 && q) {
     return `<option value="" selected>— No available Callsigns match "${escapeHtml(filterQuery.trim())}" —</option>`;
+  }
+
+  if (filteredRecommended.length > 0) {
+    return [
+      `<option value="" ${!selectedCallsign ? 'selected' : ''}>— Choose from ${filteredFree.length} Available Callsigns (${filteredRecommended.length} GCSE matched${takenNote}) —</option>`,
+      ...buildFreeGroupsHtml(),
+    ].join('');
   }
 
   return [
@@ -3970,8 +4015,13 @@ if (typeof window !== 'undefined') {
   window.wsrRollRandomCallsign = function (targetSelectId = 'wsr-inp-callsign') {
     const sel = document.getElementById(targetSelectId);
     if (!sel) return;
-    const { free } = getSelectableCallsigns('', '', { mode: 'new' });
-    const pool = free.length > 0 ? free : MASTER_HISTORICAL_CALLSIGNS;
+    const { recommendedFree = [], free } = getSelectableCallsigns('', '', { mode: 'new' });
+    const pool =
+      recommendedFree.length > 0
+        ? recommendedFree
+        : free.length > 0
+          ? free
+          : MASTER_HISTORICAL_CALLSIGNS;
     const pick = pool[Math.floor(Math.random() * pool.length)];
     sel.innerHTML = renderCallsignSelectOptionsHTML(pick, '', '', { mode: 'new' });
     sel.value = pick;
