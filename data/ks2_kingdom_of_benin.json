@@ -2184,82 +2184,29 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive Craft Explorer",
-            "title": "Lost-Wax Brass Casting in 3 Steps on Igun Street",
-            "default_index": 0,
-            "caption": "Tap each step to see how Igun Street sculptors turned soft yellow beeswax into shining royal brass.",
-            "items": [
+            "discussion_prompt": "Which step needed the steadiest hands on Igun Street, and why?",
+            "placement": "stage",
+            "layout": "matrix",
+            "title": "Lost-Wax Brass Casting in Three Steps",
+            "eyebrow": "Royal Craft Guide",
+            "cards": [
               {
-                "tab_label": "1. Sculpt Beeswax",
-                "title": "Carving Every Bead in Warm Yellow Beeswax",
-                "dates": "Step 1 • Weeks of Fine Carving",
-                "badge": "Wax Model",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Inner Core",
-                    "value": "Shape a fire-proof sandy clay core roughly matching the head or plaque"
-                  },
-                  {
-                    "label": "Beeswax Coat",
-                    "value": "Lay sheets of soft yellow beeswax smoothly over the dry clay core"
-                  },
-                  {
-                    "label": "Tiny Details",
-                    "value": "Carve every coral bead, leopard spot, and river leaf with bone tools"
-                  }
-                ],
-                "takeaway": "Every tiny mark carved into the soft beeswax would appear identically in solid golden brass!"
+                "badge": "Step 1",
+                "summary": "Sculptors shaped a clay core, added yellow wax, and carved beads with bone tools.",
+                "title": "Carve the Beeswax"
               },
               {
-                "tab_label": "2. Melt Out Wax",
-                "title": "Packing Fine Red Clay and Draining the Wax (\"Lost Wax\")",
-                "dates": "Step 2 • Sun-Drying and Heating",
-                "badge": "Hollow Mould",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Outer Clay Shell",
-                    "value": "Press ultra-fine wet mud and thicker red clay tightly over the wax"
-                  },
-                  {
-                    "label": "Pouring Spouts",
-                    "value": "Leave narrow wax channels so trapped air can escape safely"
-                  },
-                  {
-                    "label": "Why \"Lost Wax\"?",
-                    "value": "Heat the dry mould upside down so melted beeswax trickles right out!"
-                  }
-                ],
-                "takeaway": "Draining the melted wax left an exact, wafer-thin hollow space waiting inside the baked clay shell."
+                "badge": "Step 2",
+                "summary": "Workers packed wet clay round the wax and heated it until beeswax drained out.",
+                "title": "Drain the Mould"
               },
               {
-                "tab_label": "3. Pour Liquid Brass",
-                "title": "Roaring Bellows, Glowing Crucibles and Cracking the Clay",
-                "dates": "Step 3 • Over 1,000°C Furnace Heat",
-                "badge": "Unique Cast",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Charcoal Furnace",
-                    "value": "Pump goat-skin bellows until brass melts orange-white in a clay crucible"
-                  },
-                  {
-                    "label": "Steady Pour",
-                    "value": "Lift the glowing crucible with iron tongs and fill the hot clay mould"
-                  },
-                  {
-                    "label": "One of a Kind",
-                    "value": "Once cool, crack the outer clay off and file the golden brass bright!"
-                  }
-                ],
-                "takeaway": "Because the clay mould was broken open every time, every single Benin sculpture is completely unique!"
+                "badge": "Step 3",
+                "summary": "Charcoal furnaces melted brass inside a crucible, then casters cracked the cool clay open.",
+                "title": "Pour Liquid Brass"
               }
-            ]
+            ],
+            "prose_hash": "7608faf2c45d"
           }
         },
         {
@@ -4202,82 +4149,29 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive Trade Explorer",
-            "title": "Benin’s Global Trade Web (c. AD 1485–1700)",
-            "default_index": 0,
-            "caption": "Tap each tab to see how the Oba turned rainforest harvests into global trade wealth and golden palace art.",
-            "items": [
+            "discussion_prompt": "How did ocean trade help Igun Street artists cast more palace plaques?",
+            "sides": {
+              "a": "What Benin Sold",
+              "b": "What Ships Brought"
+            },
+            "rows": [
               {
-                "tab_label": "1. Benin Exports",
-                "title": "Spicy Pepper, Striped Cotton Cloth and Carved Ivory",
-                "dates": "Loaded at Gwato River Port",
-                "badge": "What Benin Sold",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Benin Pepper",
-                    "value": "80 chests gathered in days for 1553 ships — prized across Tudor Europe!"
-                  },
-                  {
-                    "label": "Woven Cotton Cloth",
-                    "value": "Strong blue-and-white Edo textiles traded along the West African coast"
-                  },
-                  {
-                    "label": "Export Ivory",
-                    "value": "Intricate carved ivory saltcellars and spoons made specially for foreign buyers"
-                  }
-                ],
-                "takeaway": "Every foreign ship had to wait at Gwato port for the Oba’s officials to agree fair royal prices first!"
+                "a": "Fiery pepper, striped cotton cloth, leopard pelts, and carved ivory saltcellars.",
+                "b": "Glossy white cowrie shells and heavy chests of horseshoe-shaped brass manillas.",
+                "criterion": "Goods"
               },
               {
-                "tab_label": "2. Brass Manillas",
-                "title": "Melting European Bracelets Into African Masterpieces",
-                "dates": "Thousands Imported Per Ship",
-                "badge": "Fuel for Art",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "What Were They?",
-                    "value": "Heavy curved horseshoe bracelets cast from brass and copper in Europe"
-                  },
-                  {
-                    "label": "Why Wanted?",
-                    "value": "Gave Benin huge fresh supplies of metal without slow overland desert mules"
-                  },
-                  {
-                    "label": "Igun Street Boom",
-                    "value": "Melted in clay crucibles to cast hundreds of new palace pillar plaques!"
-                  }
-                ],
-                "takeaway": "Benin already knew lost-wax casting—imported brass manillas simply multiplied the scale of royal art!"
-              },
-              {
-                "tab_label": "3. Cowrie Currency",
-                "title": "Glossy White Ocean Shells in Bustling Edo Markets",
-                "dates": "Indian Ocean to West Africa",
-                "badge": "Market Money",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Where From?",
-                    "value": "Small white Monetaria moneta shells gathered in the Maldives (Indian Ocean)"
-                  },
-                  {
-                    "label": "Why Useful?",
-                    "value": "Durable, impossible to counterfeit, and easy to count on strings of 40!"
-                  },
-                  {
-                    "label": "Everyday Use",
-                    "value": "Used by Edo families to buy yams, fish, palm oil, and pots at market"
-                  }
-                ],
-                "takeaway": "Tiny Indian Ocean shells carried on European ships linked Benin’s village markets to global ocean trade!"
+                "a": "Early in the 1500s, the Oba banned selling male Edo citizens.",
+                "b": "Cowries served as market coins, while melted manillas made palace plaques.",
+                "criterion": "Impact"
               }
-            ]
+            ],
+            "title": "What Benin Sold and Bought",
+            "layout": "clash",
+            "eyebrow": "Global Trade Exchange",
+            "placement": "stage",
+            "outcome": "Fresh brass manillas sparked a golden boom in Benin palace plaques.",
+            "prose_hash": "3c4b191b4d33"
           }
         },
         {

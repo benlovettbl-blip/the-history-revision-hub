@@ -486,40 +486,30 @@ export default {
           "level_4": "Between February and July 1945, Germany surrendered, Roosevelt died and was replaced by tough anti-communist President Harry Truman, while Stalin broke his Yalta promise by imposing a communist government on Poland.",
           "prose_hash": "aa6262384f",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Five Months That Changed History",
-            "title": "What Changed Between Yalta (Feb 1945) and Potsdam (Jul 1945)?",
-            "default_index": 0,
-            "caption": "Step through the three huge shifts that turned wary allies into cold rivals by July 1945.",
-            "steps": [
+            "discussion_prompt": "Which shift damaged Allied trust most by July 1945: losing Hitler as a common enemy or replacing Roosevelt with Truman?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Hitler Defeated",
-                "date": "May 1945",
-                "badge": "Common Enemy Gone",
-                "color": "#b91c1c",
-                "title": "Germany Surrendered on 8 May 1945",
-                "prose": "Without a shared Nazi enemy to force cooperation, old suspicions between West and East surfaced immediately.",
-                "so_what": "Once survival was guaranteed, wartime compromises lost their urgency."
+                "date": "8 May 1945",
+                "detail": "Hitler’s defeat removed the shared enemy that had forced the Grand Alliance to cooperate.",
+                "title": "Nazi Germany Surrendered"
               },
               {
-                "tab_label": "2. New US & UK Leaders",
                 "date": "Apr–Jul 1945",
-                "badge": "Truman & Attlee",
-                "color": "#1d4ed8",
-                "title": "Truman Replaced Roosevelt; Attlee Replaced Churchill",
-                "prose": "Roosevelt died in April 1945, leaving inexperienced President Harry Truman determined to stand firm against Stalin. Mid-conference, Clement Attlee defeated Churchill in Britain’s election.",
-                "so_what": "Personal trust vanished overnight as Truman took a blunt, uncompromising tone."
+                "detail": "Truman replaced Roosevelt after his death, while Clement Attlee defeated Churchill mid-conference.",
+                "title": "New Western Leaders"
               },
               {
-                "tab_label": "3. Red Army Control",
-                "date": "Spring 1945",
-                "badge": "Poland Broken",
-                "color": "#b45309",
-                "title": "Soviet Troops Occupied Eastern Europe",
-                "prose": "Stalin arrested non-communist Polish leaders and installed a pro-Soviet government in Warsaw, ignoring his Yalta pledge for free elections.",
-                "so_what": "Truman viewed Stalin as an aggressive dictator breaking written wartime promises."
+                "date": "July 1945",
+                "detail": "Soviet troops occupied Poland, Hungary, and eastern Germany, while Stalin arrested Polish democrats.",
+                "title": "Red Army Leverage"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Five Months Between Summits",
+            "title": "What Changed Between Yalta and Potsdam (1945)?",
+            "placement": "stage",
+            "continuity_anchor": "Deep ideological rivalry between capitalism and communism—and Stalin’s demand for friendly Polish neighbours—remained unchanged.",
+            "prose_hash": "aa6262384f3d"
           }
         },
         {
@@ -1918,40 +1908,31 @@ export default {
           "level_4": "Backed by Red Army garrisons, Stalin achieved Soviet expansion in Eastern Europe through \"salami tactics\"—using coalition governments, secret police arrests, censorship, and rigged elections to crush rivals in Poland, Romania, Bulgaria, and Hungary.",
           "prose_hash": "0329ac7c95",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Hungarian Leader Mátyás Rákosi’s Method",
-            "title": "How \"Salami Tactics\" Built Soviet Satellite States (1945–48)",
-            "default_index": 0,
-            "caption": "Follow the four repeatable steps Stalin used to replace multi-party coalitions with one-party communist control.",
-            "steps": [
+            "discussion_prompt": "Why was seizing the police and radio more effective than staging a violent revolution overnight?",
+            "nodes": [
               {
-                "tab_label": "1. Red Army & Ministries",
-                "date": "1945",
-                "badge": "Control the Police",
-                "color": "#b91c1c",
-                "title": "Join Coalitions While Seizing Interior Ministries",
-                "prose": "Local communists joined broad anti-Nazi coalitions but insisted on running the police, army, and radio under Red Army protection.",
-                "so_what": "Controlling the police let communists arrest opponents legally."
+                "date": "Step 1",
+                "title": "Join Coalitions & Seize Force",
+                "detail": "Under Red Army occupation, local communists entered coalitions while grabbing police, army, and radio control.",
+                "hinge": "Controlling state security let communists silence rivals from inside government."
               },
               {
-                "tab_label": "2. Slice Opponents",
-                "date": "1946–47",
-                "badge": "Arrest & Exile",
-                "color": "#b45309",
-                "title": "Brand Non-Communists as \"Fascist Traitors\"",
-                "prose": "Rival peasant and socialist parties were accused of treason, banned, or driven into exile one slice at a time—just like slicing salami.",
-                "so_what": "Moderate politicians could not unite before each group fell."
+                "date": "Step 2",
+                "title": "Slice Away Rival Leaders",
+                "detail": "In Romania and Bulgaria, monarchs were ousted and opposition leaders executed piece by piece.",
+                "hinge": "Eliminating moderate leaders left remaining parties unable to resist election rigging."
               },
               {
-                "tab_label": "3. Rigged Polls",
-                "date": "1947–48",
-                "badge": "One-Party Rule",
-                "color": "#7c2d12",
-                "title": "Stage Rigged Single-List Elections",
-                "prose": "By 1947 in Poland and Hungary, intimidated voters faced single communist-dominated lists, sealing total Soviet loyalty.",
-                "so_what": "Moscow gained an obedient protective buffer zone across Eastern Europe."
+                "date": "Jan–Late 1947",
+                "title": "Rig Polls for One-Party Rule",
+                "detail": "Polish forces jailed Peasant Party campaigners before an eighty per cent landslide; Hungary followed."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Rákosi’s Method (1945–1947)",
+            "title": "How Salami Tactics Built Soviet Satellite States",
+            "placement": "stage",
+            "prose_hash": "0329ac7c95dc"
           }
         },
         {
@@ -3415,40 +3396,34 @@ export default {
           "level_4": "Denouncing the Marshall Plan as \"dollar imperialism\", Stalin forbade Eastern European states from accepting US dollars and launched Cominform (1947) to police communist loyalty plus Comecon (1949) to bind Eastern economies to Moscow.",
           "prose_hash": "4c87b9c87d",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Two Rival Blocs Take Shape",
-            "title": "Comparing US Containment vs Soviet Retaliation (1947–1949)",
-            "default_index": 0,
-            "caption": "Step through how American dollars and Soviet counter-organisations split Europe into rival economic and political systems.",
-            "steps": [
+            "discussion_prompt": "Did the Marshall Plan protect Western democracy, or did it deliberately provoke Stalin’s Cominform and Comecon retaliation?",
+            "layout": "clash",
+            "eyebrow": "Two Rival Blocs (1947–1949)",
+            "rows": [
               {
-                "tab_label": "1. US Offer & Soviet Refusal",
-                "date": "Jul 1947",
-                "badge": "Dollar Imperialism",
-                "color": "#b45309",
-                "title": "Why Stalin Rejected Marshall Aid for Eastern Europe",
-                "prose": "Marshall Aid was officially offered to all European states, but required opening financial books to US inspection. Stalin walked out of Paris talks and ordered Poland and Czechoslovakia to refuse dollars.",
-                "so_what": "Acceptance would have weakened Moscow’s political grip over its buffer zone."
+                "a": "Truman Doctrine pledged support for free nations resisting armed minorities or outside pressures.",
+                "b": "Cominform (Sep 1947) enforced Kremlin obedience and urged French and Italian workers to strike.",
+                "criterion": "Political Shield"
               },
               {
-                "tab_label": "2. Cominform (Sep 1947)",
-                "date": "Sep 1947",
-                "badge": "Political Control",
-                "color": "#b91c1c",
-                "title": "Communist Information Bureau Policed Obedience",
-                "prose": "Created in September 1947, Cominform united European communist parties under Kremlin orders, demanding strikes against Marshall Aid in France and Italy and strict loyalty in Eastern Europe.",
-                "so_what": "Left-wing parties in Europe split permanently along Cold War lines."
+                "a": "Marshall Plan sent $13.3 billion to sixteen Western states, slashing local communist support.",
+                "b": "Comecon (Jan 1949) bound Eastern satellites to trade mainly with the Soviet Union.",
+                "criterion": "Economic Tie"
               },
               {
-                "tab_label": "3. Comecon (Jan 1949)",
-                "date": "Jan 1949",
-                "badge": "Economic Bloc",
-                "color": "#7c2d12",
-                "title": "Council for Mutual Economic Assistance",
-                "prose": "Founded in January 1949, Comecon tied Eastern European trade, banks, and five-year plans to Soviet raw materials and Moscow’s priorities.",
-                "so_what": "Europe now had two separate economic worlds facing across the Iron Curtain."
+                "a": "Feared poverty in Europe would invite Soviet takeover without US recovery aid.",
+                "b": "Rejected 'dollar imperialism' and barred Poland and Czechoslovakia from taking American grants.",
+                "criterion": "Core Suspicion"
               }
-            ]
+            ],
+            "sides": {
+              "a": "US Containment (1947)",
+              "b": "Soviet Retaliation (1947–1949)"
+            },
+            "outcome": "Europe split into two hostile political and economic spheres.",
+            "title": "US Containment vs Soviet Retaliation",
+            "placement": "stage",
+            "prose_hash": "4c87b9c87da0"
           }
         },
         {
@@ -4832,40 +4807,34 @@ export default {
           "level_4": "Because legal air corridors protected Allied flights and Truman stationed nuclear-capable B-29 bombers in Britain, Stalin dared not shoot planes down—leaving the world cheering Allied pilots rescuing West Berliners.",
           "prose_hash": "605b2001b0",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Crisis Calculation (1948–49)",
-            "title": "Why the Berlin Airlift Beat the Blockade Without Sparking War",
-            "default_index": 0,
-            "caption": "Step through how Truman turned a Soviet trap into a devastating Western propaganda triumph.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Legal Air Corridors",
-                "date": "1945 Rules",
-                "badge": "Legal Shield",
-                "color": "#1d4ed8",
-                "title": "Allies Held Written Air Access Rights",
-                "prose": "Written 1945 treaties guaranteed three 20-mile-wide air corridors to Berlin, so flying food and coal kept the West strictly inside international law.",
-                "so_what": "Stalin could not close the sky without committing open military aggression."
+                "badge": "Legal Corridors",
+                "summary": "Written 1945 rules guaranteed three twenty-mile air corridors; shooting cargo planes meant open aggression.",
+                "title": "1945 Treaties Protected the Skies"
               },
               {
-                "tab_label": "2. B-29 Deterrence",
-                "date": "Jul 1948",
+                "badge": "Air Scale",
+                "summary": "US and RAF crews flew over 277,000 flights, delivering 2.3 million tons of coal and food.",
+                "title": "Round-the-Clock Allied Supply"
+              },
+              {
                 "badge": "Nuclear Shadow",
-                "color": "#b91c1c",
-                "title": "Truman Deployed B-29 Bombers to Britain",
-                "prose": "In July 1948, Truman quietly moved sixty nuclear-capable B-29 bombers to British airfields—signalling America would not retreat.",
-                "so_what": "Because the USSR did not yet have an atom bomb until August 1949, Stalin avoided shooting."
+                "summary": "In July 1948, Truman deployed nuclear-capable B-29 bombers to Britain, signalling America would not retreat.",
+                "title": "B-29 Bombers in Britain"
               },
               {
-                "tab_label": "3. Propaganda Triumph",
-                "date": "Winter 1948–49",
-                "badge": "Candy Bombers",
-                "color": "#0f766e",
-                "title": "West Berliners Refused Soviet Food Offers",
-                "prose": "Despite freezing four-hour electricity rations, West Berliners endured bravely and loved pilots like Gail Halvorsen dropping miniature candy parachutes.",
-                "so_what": "Stalin looked cruel trying to starve civilians while the West looked heroic."
+                "badge": "Civilian Resolve",
+                "summary": "West Berliners endured four-hour power rations while pilots like Gail Halvorsen dropped chocolate to children.",
+                "title": "Endurance & Global Sympathy"
               }
-            ]
+            ],
+            "discussion_prompt": "Was Stalin defeated more by Allied cargo planes or by the political cost of shooting them down?",
+            "layout": "matrix",
+            "eyebrow": "Why Stalin Backed Down",
+            "title": "Four Reasons the Berlin Airlift Defeated the Blockade",
+            "placement": "stage",
+            "prose_hash": "605b2001b09f"
           }
         },
         {
@@ -7553,40 +7522,31 @@ export default {
           "level_4": "Although Ho Chi Minh’s Viet Minh fought French colonial rule for Vietnamese independence, Mao’s 1949 victory and the Korean War convinced Washington of the Domino Theory—leading Eisenhower to pay nearly 80 per cent of France’s war costs by 1954.",
           "prose_hash": "5b04369b1f",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Why Washington Cared About Vietnam",
-            "title": "How Anticolonial Revolt Became a Cold War Domino Test",
-            "default_index": 0,
-            "caption": "Step through how Ho Chi Minh’s independence struggle got tangled into US Cold War containment.",
-            "steps": [
+            "discussion_prompt": "Why did Mao’s 1949 victory change how Washington judged Ho Chi Minh’s independence movement?",
+            "nodes": [
               {
-                "tab_label": "1. French Empire & Ho Chi Minh",
-                "date": "1945–46",
-                "badge": "Colonial War",
-                "color": "#b45309",
-                "title": "Ho Chi Minh Declared Independence in 1945",
-                "prose": "After Japan’s 1945 defeat, nationalist and communist leader Ho Chi Minh declared Vietnam independent, yet France tried to reconquer its Indochina colony.",
-                "so_what": "Ho’s Viet Minh guerrillas fought an eight-year war against French occupation."
+                "date": "1945",
+                "title": "Independence Sparks Colonial War",
+                "detail": "After Japan surrendered, Ho Chi Minh declared independence, sparking a guerrilla war against returning French troops.",
+                "hinge": "Initially reluctant to back colonialism, Washington watched Asia’s wider balance shift."
               },
               {
-                "tab_label": "2. China 1949 & Korea 1950",
-                "date": "1949–50",
-                "badge": "Mao Aids Viet Minh",
-                "color": "#b91c1c",
-                "title": "Communist China Supplied the Viet Minh",
-                "prose": "Once Mao won China in 1949, Chinese artillery and rifles crossed the border to arm Ho Chi Minh, turning France’s colonial fight into a Cold War front.",
-                "so_what": "Washington stopped seeing Ho as a nationalist and saw only communist expansion."
+                "date": "1949–1950",
+                "title": "China Arms the Viet Minh",
+                "detail": "Following Mao’s 1949 revolution and Korea, Communist China supplied weapons to Ho’s Viet Minh fighters.",
+                "hinge": "Chinese backing turned a colonial struggle into a perceived communist advance."
               },
               {
-                "tab_label": "3. Eisenhower’s Dominoes",
-                "date": "1953–54",
-                "badge": "80% US Funding",
-                "color": "#1d4ed8",
-                "title": "The \"Falling Domino\" Principle",
-                "prose": "President Dwight Eisenhower warned in 1954 that if Vietnam fell to communism, Laos, Cambodia, Thailand, and Malaya would topple like a row of dominoes.",
-                "so_what": "America paid almost 80% of France’s war bills before Dien Bien Phu fell."
+                "date": "By 1954",
+                "title": "Domino Theory & US Bills",
+                "detail": "Eisenhower warned neighbouring states would fall like dominoes, pushing Washington to pay nearly eighty per cent."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Path to US Funding",
+            "title": "How Indochina Became a Cold War Domino Test",
+            "placement": "stage",
+            "prose_hash": "5b04369b1fd9"
           }
         },
         {
@@ -7661,40 +7621,34 @@ export default {
           "level_4": "Fighting a guerrilla war from underground tunnels and blending into villages, the Vietcong treated US troops like France’s earlier colonial occupiers, trapping subsequent presidents in escalating war by 1965–68.",
           "prose_hash": "62ad25b07b",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Why Technology Failed Against Guerrillas",
-            "title": "How the Vietcong Outlasted Growing US Involvement",
-            "default_index": 0,
-            "caption": "Step through the three contrasts that made Vietnam so hard for Washington to win.",
-            "steps": [
+            "discussion_prompt": "Did US involvement fail primarily because of Vietcong tunnel tactics or because of Saigon’s political unpopularity?",
+            "layout": "clash",
+            "eyebrow": "Asymmetric Conflict (to Nov 1963)",
+            "rows": [
               {
-                "tab_label": "1. Guerrilla Tunnels",
-                "date": "Tactics",
-                "badge": "Hit & Vanish",
-                "color": "#0f766e",
-                "title": "Ambushes, Booby Traps & Underground Networks",
-                "prose": "Rather than fighting open set-piece battles like Korea, Vietcong fighters struck patrols unexpectedly and vanished into vast underground tunnel complexes.",
-                "so_what": "Superior American helicopters and artillery rarely found fixed targets."
+                "a": "Avoided open battles, using ambushes, bamboo punji traps, and underground tunnel complexes.",
+                "b": "Used helicopters, defoliants, and Green Berets against an enemy that vanished underground.",
+                "criterion": "Battle Tactics"
               },
               {
-                "tab_label": "2. Hearts & Minds",
-                "date": "Politics",
-                "badge": "Nationalism",
-                "color": "#b45309",
-                "title": "Foreign Troops Looked Like New Colonialists",
-                "prose": "Many Vietnamese peasants saw US-backed rulers in Saigon as corrupt successors to French rule, while Vietcong cadres promised land redistribution.",
-                "so_what": "Forced village relocations and bombing often created new Vietcong recruits."
+                "a": "Supplied along the Ho Chi Minh Trail, winning sympathy after reversed land reforms.",
+                "b": "Diem’s Strategic Hamlets, corruption, and raids made Americans look like new colonialists.",
+                "criterion": "Rural Support"
               },
               {
-                "tab_label": "3. Escalation Cycle",
-                "date": "1963–65+",
-                "badge": "No Easy Exit",
-                "color": "#b91c1c",
-                "title": "Each Setback Pulled More US Troops In",
-                "prose": "After Kennedy’s assassination in 1963, President Johnson faced South Vietnam’s collapse and deployed hundreds of thousands of US combat troops from 1965.",
-                "so_what": "America’s Asian containment trap drained domestic unity and Cold War focus."
+                "a": "Fought on home soil, echoing the Viet Minh victory over France.",
+                "b": "US personnel grew from 900 under Eisenhower to 16,300 under Kennedy by November 1963.",
+                "criterion": "Escalation Trap"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Vietcong Guerrillas",
+              "b": "US & Saigon Forces"
+            },
+            "outcome": "Modern firepower trapped Washington inside a deepening guerrilla conflict.",
+            "title": "Why Guerrilla War Trapped US Power in Vietnam",
+            "placement": "post_stage_5",
+            "prose_hash": "1554ec4035c5"
           }
         }
       ],
@@ -8979,40 +8933,30 @@ export default {
           "level_4": "Intercontinental ballistic missiles (ICBMs) could strike across continents in thirty minutes, while US Polaris submarines hid nuclear missiles under Arctic ice—creating Mutually Assured Destruction (MAD), where neither side could survive launching first.",
           "prose_hash": "0396cbd602",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "From Bombers to Unstoppable Missiles",
-            "title": "How ICBMs and Polaris Submarines Created Nuclear Balance (MAD)",
-            "default_index": 0,
-            "caption": "Step through how missile technology changed warning times and deterrence by the 1960s.",
-            "steps": [
+            "discussion_prompt": "Did hidden Polaris submarines make the world safer through deterrence, or more dangerous by lowering reaction times?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Soviet ICBMs (1957)",
+                "date": "Mid-1950s",
+                "detail": "Nuclear delivery relied on slow bombers taking hours to cross oceans.",
+                "title": "Slow Ocean Bombers"
+              },
+              {
                 "date": "Aug 1957",
-                "badge": "30-Min Flight",
-                "color": "#b91c1c",
-                "title": "Intercontinental Ballistic Missiles Shrank Geography",
-                "prose": "In August 1957, the USSR tested the R-7—the world’s first ICBM—able to carry nuclear warheads 5,000 miles from Soviet soil to US cities in under thirty minutes.",
-                "so_what": "Slow bomber planes no longer gave hours of radar warning."
+                "detail": "The USSR tested the first Intercontinental Ballistic Missile, crossing the globe in thirty minutes.",
+                "title": "Soviet ICBMs Shrink Warning"
               },
               {
-                "tab_label": "2. US Polaris Submarines (1960)",
                 "date": "1960",
-                "badge": "Hidden At Sea",
-                "color": "#1d4ed8",
-                "title": "Polaris Missiles Guaranteed Second-Strike Revenge",
-                "prose": "America deployed nuclear-powered submarines armed with Polaris ballistic missiles able to hide underwater for months and launch unseen.",
-                "so_what": "Even a surprise Soviet attack could never destroy America’s ability to strike back."
-              },
-              {
-                "tab_label": "3. MAD Deterrence",
-                "date": "1960s",
-                "badge": "Balance of Terror",
-                "color": "#0f766e",
-                "title": "Mutually Assured Destruction (MAD)",
-                "prose": "With thousands of ICBMs and submarine missiles on hair-trigger alert, both superpowers knew nuclear war meant guaranteed suicide.",
-                "so_what": "MAD prevented direct superpower war—yet made crises like Cuba terrifying."
+                "detail": "America deployed land rockets and hidden Polaris submarine missiles, guaranteeing second-strike nuclear retaliation.",
+                "title": "Minuteman & Polaris Submarines"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Missile Technology & MAD",
+            "title": "From Slow Bombers to Mutually Assured Destruction",
+            "placement": "stage",
+            "continuity_anchor": "Despite faster missiles, nuclear deterrence held: neither side could strike first without Mutually Assured Destruction (MAD).",
+            "prose_hash": "0396cbd60273"
           }
         },
         {
@@ -11665,40 +11609,34 @@ export default {
           "level_4": "Between 1949 and 1961, roughly 2.7 million East Germans—mostly young doctors, engineers, and teachers—escaped through West Berlin’s open subway border, creating a catastrophic economic brain drain that humiliated East German leader Walter Ulbricht.",
           "prose_hash": "3e8a18978c",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Why Berlin Blew Apart in 1961",
-            "title": "How the Refugee Crisis Threatened East Germany’s Survival",
-            "default_index": 0,
-            "caption": "Step through the three pressures that turned West Berlin into a Cold War escape hatch.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Prosperity Gap",
-                "date": "1950s",
-                "badge": "Marshall Aid Boom",
-                "color": "#1d4ed8",
-                "title": "Two Berlins Exposed Communist Shortages",
-                "prose": "Marshall Aid rebuilt West Berlin into a bright showcase of full shops, higher wages, and free speech, while East Germany faced rationing and secret-police fear.",
-                "so_what": "Ordinary Berliners compared both systems daily just by crossing a street."
+                "badge": "Western Pull",
+                "summary": "West Berlin gleamed with neon shops, higher wages, and political freedom in plain sight.",
+                "title": "Marshall Aid Showcase"
               },
               {
-                "tab_label": "2. Open Loophole",
-                "date": "1952–1961",
-                "badge": "2.7m Escapees",
-                "color": "#b91c1c",
-                "title": "The Only Unfenced Border in Europe",
-                "prose": "Although the USSR barbed-wired East Germany’s main countryside border in 1952, Berlin’s streets and underground trains stayed open between sectors.",
-                "so_what": "Anyone in East Germany could buy a train ticket to East Berlin and walk west."
+                "badge": "Eastern Push",
+                "summary": "East Berliners faced food shortages and heavy-handed Stasi secret-police surveillance every day.",
+                "title": "Shortages & Stasi Fear"
               },
               {
-                "tab_label": "3. Economic Panic",
-                "date": "1961",
+                "badge": "Open Loophole",
+                "summary": "With countryside borders fenced in 1952, Berlin’s streets stayed the sole escape hatch west.",
+                "title": "Unfenced Subway & Streets"
+              },
+              {
                 "badge": "Brain Drain",
-                "color": "#0f766e",
-                "title": "Skilled Workers Fled in Record Numbers",
-                "prose": "Almost half of all defectors were under twenty-five, stripping East Germany of engineers, doctors, and factory managers.",
-                "so_what": "East German ruler Walter Ulbricht warned Moscow that his state would collapse unless the loophole closed."
+                "summary": "Half of East Germany’s doctors and young engineers left, prompting Ulbricht to warn of collapse.",
+                "title": "2.7 Million Fled West"
               }
-            ]
+            ],
+            "discussion_prompt": "Which threatened Ulbricht’s regime more by summer 1961: losing skilled workers or daily street-level comparisons with West Berlin?",
+            "layout": "matrix",
+            "eyebrow": "Berlin Before the Wall (1949–1961)",
+            "title": "Four Pressures Driving East Germany’s Refugee Crisis",
+            "placement": "stage",
+            "prose_hash": "3e8a18978c51"
           }
         },
         {
@@ -14521,40 +14459,29 @@ export default {
           "level_4": "Although President Johnson cancelled summit talks briefly, America accepted Moscow’s European sphere because of Vietnam and MAD; meanwhile Romania, Yugoslavia, China, and Western European communist parties fiercely condemned Brezhnev, shattering communist unity.",
           "prose_hash": "51b2b8b659",
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Did crushing the Prague Spring actually weaken Soviet security more than allowing Dubček’s reforms would have done?",
+            "layout": "ripple",
             "eyebrow": "Aftermath of August 1968",
-            "title": "How the Prague Invasion Reshaped Both Blocs by 1972",
-            "default_index": 0,
-            "caption": "Explore why Western silence and communist outrage produced surprising Cold War shifts.",
-            "steps": [
+            "title": "How the Prague Invasion Reshaped Global Cold War Relations",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. US Restraint",
-                "date": "Aug 1968",
-                "badge": "No NATO Action",
-                "color": "#1d4ed8",
-                "title": "Washington Condemned Yet Accepted Soviet Sphere",
-                "prose": "Bogged down in Vietnam and fearful of nuclear war, President Johnson protested loudly yet ruled out military rescue, quietly reassuring Moscow NATO would stay out.",
-                "so_what": "Once again, Eastern Europeans saw no Western military rescue would arrive."
+                "detail": "Bogged down in Vietnam, President Johnson denounced the invasion at the UN but avoided military action.",
+                "horizon": "Immediate (1968)",
+                "title": "Western Condemnation Without Force"
               },
               {
-                "tab_label": "2. Communist Split",
-                "date": "1968–1969",
-                "badge": "Mao & Ceaușescu Rage",
-                "color": "#b91c1c",
-                "title": "Brezhnev Shattered World Communist Unity",
-                "prose": "Romania’s Nicolae Ceaușescu, Yugoslavia’s Tito, and Western European communist parties condemned the invasion, while Mao’s China feared Brezhnev’s doctrine aimed at Beijing next.",
-                "so_what": "Fearing a Soviet attack under the Brezhnev Doctrine helped push Mao to talk with Nixon by 1972."
+                "detail": "Romania’s Ceaușescu, Yugoslavia’s Tito, and Italian and French communists publicly broke with Moscow’s control.",
+                "horizon": "Medium-Term (1968–1969)",
+                "title": "Communist Movement Fractured"
               },
               {
-                "tab_label": "3. Strange Opening",
-                "date": "1969–1972",
-                "badge": "Realism Ahead",
-                "color": "#0f766e",
-                "title": "Stability Breeds Interest in Détente",
-                "prose": "Paradoxically, once Brezhnev felt secure about Eastern Europe’s borders—and worried about China—he looked more willingly toward arms talks with Washington.",
-                "so_what": "The Brezhnev Doctrine froze Eastern reform yet indirectly prepared Moscow for 1972 Détente."
+                "detail": "Fearing Brezhnev’s invasion doctrine might target Beijing next, Mao’s China drew closer to the USA.",
+                "horizon": "Long-Term (by 1972)",
+                "title": "China Turned Toward Washington"
               }
-            ]
+            ],
+            "prose_hash": "e63ddddf743c"
           }
         }
       ],
@@ -15912,40 +15839,34 @@ export default {
           "level_4": "West German Chancellor Willy Brandt’s Ostpolitik accepted post-war borders with Poland and East Germany—leading to the 1971 Berlin access agreement—while USSR-US nuclear parity convinced both leaders that endless missile spending bought zero extra security.",
           "prose_hash": "5ddb100aa4",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Building the Road to Moscow",
-            "title": "How European Diplomacy and Nuclear Maths Made SALT I Possible",
-            "default_index": 0,
-            "caption": "Step through three breakthroughs between 1969 and 1972 that paved the way for Détente.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Nuclear Parity",
-                "date": "1969–1971",
-                "badge": "Mutual Sufficiency",
-                "color": "#b91c1c",
-                "title": "Neither Side Could Win an Arms Race",
-                "prose": "By 1970 the USSR matched American missile numbers. Further nuclear spending drained both budgets without making either superpower safer.",
-                "so_what": "For the first time, Moscow negotiated as an equal nuclear superpower."
+                "badge": "Ostpolitik (1969)",
+                "summary": "West German Chancellor Willy Brandt signed treaties with Moscow and Poland accepting post-1945 borders.",
+                "title": "Brandt’s Eastern Treaties"
               },
               {
-                "tab_label": "2. Brandt’s Ostpolitik",
-                "date": "1969–1972",
-                "badge": "Eastern Treaties",
-                "color": "#0f766e",
-                "title": "West Germany Accepted Post-War Frontiers",
-                "prose": "West German Chancellor Willy Brandt signed friendly treaties with Moscow, Warsaw, and East Berlin, trading recognition of 1945 borders for calmer family visits.",
-                "so_what": "Europe’s oldest territorial dispute cooled dramatically before 1972."
+                "badge": "Berlin (Sep 1971)",
+                "summary": "The Four-Power deal secured Western access into West Berlin, easing long-standing German tensions.",
+                "title": "Four-Power Berlin Agreement"
               },
               {
-                "tab_label": "3. Berlin Agreement",
-                "date": "Sep 1971",
-                "badge": "Access Secured",
-                "color": "#1d4ed8",
-                "title": "Four Powers Guaranteed West Berlin Routes",
-                "prose": "In September 1971, the USA, USSR, Britain, and France signed the Quadripartite Agreement securing Western road, rail, and air transit into West Berlin.",
-                "so_what": "With Berlin finally calm, Nixon and Brezhnev could safely focus on SALT I."
+                "badge": "Shared Planet",
+                "summary": "Apollo 8’s 1968 photograph of a blue Earth reminded leaders and citizens of shared vulnerability.",
+                "title": "Apollo 8’s Fragile Earth"
+              },
+              {
+                "badge": "Parity Maths",
+                "summary": "Nuclear parity meant costly anti-ballistic missile shields threatened a ruinous race, making mutual caps attractive.",
+                "title": "Avoiding an ABM Race"
               }
-            ]
+            ],
+            "discussion_prompt": "Could superpower arms talks have succeeded in 1972 without Willy Brandt first settling Germany’s post-1945 borders?",
+            "layout": "matrix",
+            "eyebrow": "Building European Calm (1968–1972)",
+            "title": "Four Breakthroughs Behind Ostpolitik and Nuclear Parity",
+            "placement": "stage",
+            "prose_hash": "5ddb100aa4dd"
           }
         },
         {

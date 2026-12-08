@@ -1271,73 +1271,33 @@
             }
           ],
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "KS2 Interactive Balance Explorer",
-            "title": "Athens vs Sparta: Comparing Votes, Childhood and Women's Lives",
-            "default_index": 0,
-            "caption": "Tap each civic lens to compare how sea-trading democratic Athens and landlocked warrior Sparta organised daily life.",
-            "eras": [
+            "discussion_prompt": "Which city-state would you rather grow up in, and why?",
+            "sides": {
+              "a": "Sea-Trading Athens",
+              "b": "Warrior Sparta"
+            },
+            "rows": [
               {
-                "year": "1. Who Ruled?",
-                "headline": "Who Ruled and Voted? Citizen Assembly vs Two Kings",
-                "color": "#0284c7",
-                "summary": "In Athens, adult male citizens climbed the Pnyx hill to debate and vote directly on laws and chose 500-person juries, though women, enslaved people, and metics were shut out. Sparta rejected speeches, placing power in two army kings and a council of older nobles.",
-                "pillars": [
-                  {
-                    "actor": "Athens: Direct Citizen Votes",
-                    "share": 75,
-                    "status": "Male Citizens Debate and Vote on the Pnyx",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Sparta: Two Kings and Elders",
-                    "share": 25,
-                    "status": "Strict Obedience Without Citizen Debates",
-                    "color": "#ef4444"
-                  }
-                ]
+                "a": "Male citizens climbed the Pnyx hill to vote on every law.",
+                "b": "Two army kings and older nobles ruled with strict obedience.",
+                "criterion": "Who Ruled"
               },
               {
-                "year": "2. Childhood",
-                "headline": "Childhood and Education: Private Tutors vs Age-7 Agoge",
-                "color": "#d97706",
-                "summary": "Wealthy Athenian boys studied reading, geometry, poetry, music, and sport with tutors while girls learned spinning and weaving indoors. In Sparta, seven-year-old boys entered barefoot agoge barracks to sleep on river reeds, while Spartan girls ran, wrestled, and threw javelins outdoors!",
-                "pillars": [
-                  {
-                    "actor": "Athens: Books, Music and Weaving",
-                    "share": 50,
-                    "status": "Boys Study Arts; Girls Stay Indoors",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Sparta: Agoge Drills and Athletics",
-                    "share": 50,
-                    "status": "Barefoot Boy Soldiers and Athletic Girls",
-                    "color": "#f59e0b"
-                  }
-                ]
+                "a": "Wealthy boys learned reading and music; girls wove indoors.",
+                "b": "Seven-year-old boys entered harsh agoge barracks; girls trained outdoors.",
+                "criterion": "Childhood"
               },
               {
-                "year": "3. Women's Lives",
-                "headline": "Women's Rights and Daily Life: Indoors vs Landowners",
-                "color": "#16a34a",
-                "summary": "Athenian women lived mostly indoors under male guardians and could neither vote nor run estates freely. Because Spartan husbands lived away in army barracks, confident Spartan women managed farms, owned land themselves, and spoke openly in public!",
-                "pillars": [
-                  {
-                    "actor": "Athens: Kept Mostly Indoors",
-                    "share": 20,
-                    "status": "Supervised at Home by Male Guardians",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Sparta: Confident Landowners",
-                    "share": 80,
-                    "status": "Ran Farms, Owned Land and Spoke Freely",
-                    "color": "#22c55e"
-                  }
-                ]
+                "a": "Women stayed mostly indoors under male guardians and could not vote.",
+                "b": "Women ran farms, owned land, and spoke openly in public.",
+                "criterion": "Women's Lives"
               }
-            ]
+            ],
+            "title": "Athens vs Sparta: Daily Life",
+            "layout": "clash",
+            "eyebrow": "Comparing Two Worlds",
+            "placement": "post_stage_5",
+            "prose_hash": "e20e9c5a102e"
           }
         }
       ],
@@ -4200,82 +4160,29 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Athens's Three Great Philosophers: Socrates, Plato and Aristotle",
-            "default_index": 0,
-            "caption": "Tap each thinker to trace how questioning in the Agora grew into Athens's famous garden schools and early science.",
-            "items": [
+            "discussion_prompt": "Which philosopher's way of learning sounds best to try in class?",
+            "placement": "stage",
+            "layout": "matrix",
+            "title": "Athens's Philosophers: Socrates, Plato and Aristotle",
+            "eyebrow": "Three Great Thinkers",
+            "cards": [
               {
-                "tab_label": "1. Socrates",
-                "title": "Barefoot Socrates: Sharp Questions in the Agora",
-                "dates": "c. 470–399 BC • Athens",
-                "badge": "Question Everything",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Word Meaning",
-                    "value": "Philosopher Means Lover of Wisdom"
-                  },
-                  {
-                    "label": "Daily Habit",
-                    "value": "Asked Sharp Questions Barefoot in the Agora"
-                  },
-                  {
-                    "label": "399 BC Trial",
-                    "value": "Drank Poison Rather Than Stop Questioning"
-                  }
-                ],
-                "takeaway": "Barefoot Socrates walked Athens's Agora every day asking citizens sharp questions to test their own beliefs, even when jurors condemned him in 399 BC."
+                "badge": "Ask Questions",
+                "summary": "Barefoot Socrates asked sharp questions daily, drinking poison in 399 BC rather than stop.",
+                "title": "Socrates in the Agora"
               },
               {
-                "tab_label": "2. Plato",
-                "title": "Plato: Founder of the Shady Academy Garden School",
-                "dates": "c. 428–348 BC • Pupil of Socrates",
                 "badge": "The Academy",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Famous Teacher",
-                    "value": "Loyal Student Who Recorded Socrates's Talks"
-                  },
-                  {
-                    "label": "Athens School",
-                    "value": "Opened a Shady Garden Called the Academy"
-                  },
-                  {
-                    "label": "Big Questions",
-                    "value": "Explored Justice, Truth and Wise Leadership"
-                  }
-                ],
-                "takeaway": "Inspired by his teacher Socrates, Plato opened a peaceful garden school in Athens called the Academy where students debated fairness and truth."
+                "summary": "Socrates's pupil Plato opened a shady garden school in Athens called the Academy.",
+                "title": "Plato's Garden School"
               },
               {
-                "tab_label": "3. Aristotle",
-                "title": "Aristotle: Observing Nature at the Lyceum School",
-                "dates": "384–322 BC • Roots of Science",
-                "badge": "Observe and Sort",
-                "color": "#16a34a",
-                "bg_color": "rgba(22, 163, 74, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Athens School",
-                    "value": "Taught Thinkers at the Lyceum School"
-                  },
-                  {
-                    "label": "Method",
-                    "value": "Observed, Measured and Sorted Real Facts"
-                  },
-                  {
-                    "label": "Scientific Legacy",
-                    "value": "Grouped Hundreds of Plants and Animals"
-                  }
-                ],
-                "takeaway": "At his Lyceum school, Aristotle studied the natural world by observing, measuring, and grouping hundreds of plants and animals, laying roots for science."
+                "badge": "Lyceum Science",
+                "summary": "Aristotle observed, measured, and sorted hundreds of plants and animals at his Lyceum school.",
+                "title": "Aristotle Studies Nature"
               }
-            ]
+            ],
+            "prose_hash": "e54f5e108679"
           }
         },
         {

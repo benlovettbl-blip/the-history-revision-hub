@@ -302,73 +302,33 @@
             }
           ],
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "KS2 Interactive Balance Explorer",
-            "title": "Two Worlds Around AD 900: Abbasid Baghdad vs Anglo-Saxon Britain",
-            "default_index": 0,
-            "caption": "Tap each lens above to compare everyday urban scale, books, and public life in Baghdad and Anglo-Saxon Britain around AD 900.",
-            "eras": [
+            "discussion_prompt": "What would amaze an Anglo-Saxon visitor stepping into Baghdad in AD 900?",
+            "sides": {
+              "a": "Baghdad",
+              "b": "Anglo-Saxon Britain"
+            },
+            "rows": [
               {
-                "year": "City Size and Population",
-                "headline": "World Metropolis vs Small Timber Towns",
-                "color": "#0284c7",
-                "summary": "By AD 900, nearly one million citizens lived in and around Baghdad's brick quarters, while major Anglo-Saxon burhs like London or Winchester held just 5,000 to 10,000 residents.",
-                "pillars": [
-                  {
-                    "actor": "Abbasid Baghdad (c. AD 900)",
-                    "share": 92,
-                    "status": "Nearly 1,000,000 residents across brick quarters and suburbs",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Anglo-Saxon Kingdoms (c. AD 900)",
-                    "share": 8,
-                    "status": "5,000 to 10,000 people in leading timber towns like Winchester",
-                    "color": "#f59e0b"
-                  }
-                ]
+                "a": "Nearly one million people lived across bustling Baghdad.",
+                "b": "London and Winchester held only 5,000 to 10,000 people.",
+                "criterion": "City Size"
               },
               {
-                "year": "Books, Paper and Libraries",
-                "headline": "Rag-Paper Book Markets vs Rare Calfskin Scrolls",
-                "color": "#0d9488",
-                "summary": "Water-powered rag paper mills supplied over 100 Baghdad bookshops and grand libraries, whereas Anglo-Saxon scribes painstakingly scraped costly calfskin parchment in small monasteries.",
-                "pillars": [
-                  {
-                    "actor": "Abbasid Baghdad (c. AD 900)",
-                    "share": 90,
-                    "status": "Cheap cotton-rag paper, House of Wisdom, and 100+ bookshops",
-                    "color": "#14b8a6"
-                  },
-                  {
-                    "actor": "Anglo-Saxon Kingdoms (c. AD 900)",
-                    "share": 10,
-                    "status": "Rare hand-copied calfskin parchment kept inside monasteries",
-                    "color": "#f59e0b"
-                  }
-                ]
+                "a": "Families walked down paved streets beside cool canals.",
+                "b": "Most British families lived in smoky thatched timber huts.",
+                "criterion": "Streets and Homes"
               },
               {
-                "year": "Hospitals and Street Lighting",
-                "headline": "Paved Canal Streets and Bathhouses vs Smoky Muddy Lanes",
-                "color": "#7c3aed",
-                "summary": "Baghdad families walked paved streets beside canals, steamed hammam bathhouses, oil lamps, and free bimaristan wards, while most Britons lived along unlit muddy lanes in smoky thatched huts.",
-                "pillars": [
-                  {
-                    "actor": "Abbasid Baghdad (c. AD 900)",
-                    "share": 88,
-                    "status": "Paved streets, canal gardens, bathhouses, lamps, and free wards",
-                    "color": "#a855f7"
-                  },
-                  {
-                    "actor": "Anglo-Saxon Kingdoms (c. AD 900)",
-                    "share": 12,
-                    "status": "Unlit muddy village lanes, open hearths, and thatched timber huts",
-                    "color": "#f59e0b"
-                  }
-                ]
+                "a": "Busy markets, bathhouses, gardens, and grand libraries filled the city.",
+                "b": "Tiny English towns sat beside muddy village lanes.",
+                "criterion": "Daily Surroundings"
               }
-            ]
+            ],
+            "title": "Baghdad and Anglo-Saxon Britain in AD 900",
+            "layout": "clash",
+            "eyebrow": "Two Worlds Compared",
+            "placement": "stage",
+            "prose_hash": "7cfee3fcd191"
           }
         }
       ],
@@ -2226,82 +2186,29 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Golden Age Pioneers: Maths, Star Navigation and Hospital Science",
-            "default_index": 0,
-            "caption": "Explore how three Golden Age thinkers tested evidence to transform everyday numbers, sea navigation, optics, and hospital care.",
-            "items": [
+            "discussion_prompt": "Which of these three inventions would help you most on a long journey?",
+            "placement": "stage",
+            "layout": "matrix",
+            "title": "Numbers, Star Maps and Water Clocks",
+            "eyebrow": "Three Clever Inventions",
+            "cards": [
               {
-                "tab_label": "1. Al-Khwarizmi",
-                "title": "Muhammad ibn Musa al-Khwarizmi",
-                "dates": "c. AD 780–850 • Baghdad",
-                "badge": "Maths Pioneer",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Number Breakthrough",
-                    "value": "Championed Hindu-Arabic digits 0 to 9 and place-value zero (sifr)"
-                  },
-                  {
-                    "label": "Famous Book",
-                    "value": "Kitab al-Jabr, using balanced squares to solve unknown numbers"
-                  },
-                  {
-                    "label": "Words We Use Today",
-                    "value": "Gave English both algebra and algorithm for maths and computers"
-                  }
-                ],
-                "takeaway": "Replacing clumsy Roman numerals with 0 to 9 let merchants, builders, and astronomers calculate giant numbers swiftly on paper."
+                "badge": "Maths and Zero",
+                "summary": "He backed numerals 0 to 9 and zero, giving us algebra and algorithm.",
+                "title": "Muhammad al-Khwarizmi"
               },
               {
-                "tab_label": "2. Mariam al-Asturlabi",
-                "title": "Mariam al-Asturlabi",
-                "dates": "10th Century AD • Aleppo",
-                "badge": "Star Engineer",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Precision Craft",
-                    "value": "Designed finely engraved brass astrolabes with rotating star plates"
-                  },
-                  {
-                    "label": "How It Worked",
-                    "value": "Measured the height of the sun or bright stars above the horizon"
-                  },
-                  {
-                    "label": "Everyday Uses",
-                    "value": "Checked prayer times, steered Indian Ocean dhows, and found Mecca"
-                  }
-                ],
-                "takeaway": "Hand-crafted brass astrolabes worked like pocket star computers for sailors crossing wide oceans and travellers crossing deserts."
+                "badge": "Star Mapping",
+                "summary": "She crafted brass astrolabes to map stars, check prayer times, and sail seas.",
+                "title": "Mariam al-Asturlabi"
               },
               {
-                "tab_label": "3. Ibn al-Haytham and Al-Razi",
-                "title": "Ibn al-Haytham and Chief Doctor Al-Razi",
-                "dates": "9th–11th Century AD • Iraq and Cairo",
-                "badge": "Optics and Medicine",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Light Experiment",
-                    "value": "Ibn al-Haytham's dark pinhole room proved light enters our eyes in straight lines"
-                  },
-                  {
-                    "label": "Hospital Test",
-                    "value": "Al-Razi hung fresh meat across Baghdad to pick the cleanest air for a hospital"
-                  },
-                  {
-                    "label": "Patient Care",
-                    "value": "Free bimaristans offered clean wards, pharmacies, and careful bedside notes"
-                  }
-                ],
-                "takeaway": "Instead of trusting ancient Greek guesses, Golden Age scientists ran practical experiments that inspired modern cameras and clean hospitals."
+                "badge": "Water Clocks",
+                "summary": "He built the Elephant Water Clock, clashing brass cymbals every half hour.",
+                "title": "Engineer al-Jazari"
               }
-            ]
+            ],
+            "prose_hash": "1ad3f7348fd2"
           }
         },
         {

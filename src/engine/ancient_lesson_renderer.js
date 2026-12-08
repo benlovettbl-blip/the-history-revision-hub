@@ -42,6 +42,10 @@ import {
   preloadUnitSourceTours,
   openSourceTour,
 } from './source_tour_engine.js';
+import {
+  renderVisualOrganiserDrawerHTML,
+  bindVisualOrganiser,
+} from './visual_organiser_engine.js';
 
 export const OCR_GCSE_CANONICAL_UNITS = [
   'ocr_persian_empire',
@@ -241,6 +245,9 @@ function ensureAncientLessonStyles() {
     }
     .ocr-beat-grid.is-reversed {
       grid-template-columns: minmax(300px, 1fr) minmax(0, 1.18fr);
+    }
+    .ocr-beat-grid.is-full-width {
+      grid-template-columns: minmax(0, 1fr);
     }
     .ocr-beat-station .btn-stage-spotlight,
     .ocr-beat-station [data-action="open-stage-spotlight"] {
@@ -450,88 +457,7 @@ function ensureAncientLessonStyles() {
 }
 
 function renderVisualAnchorHtml(block, unitId, beatIdx, lessonId = '') {
-  const cw = block.concept_widget || null;
-  const stepperSteps = Array.isArray(cw?.steps) ? cw.steps : null;
-
-  if (stepperSteps && stepperSteps.length > 0) {
-    const widgetBadge = block.widget_badge || cw.eyebrow || 'Step-by-Step Mechanism';
-    const widgetTitle = cw.title || '';
-    const widgetCap = block.caption || cw.caption || '';
-    const stepDomId = `ocr-stepper-${beatIdx}`;
-    const total = stepperSteps.length;
-    const isMapWidget = /geography|map|frontier|campaign/i.test(`${widgetBadge} ${widgetTitle}`);
-
-    return `
-      <div id="${stepDomId}" data-active-step="0" data-show-all="0" style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:14px;padding:15px 16px;box-shadow:0 4px 12px rgba(15,23,42,0.05);">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
-          <span style="font-size:0.73rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:#9a3412;">
-            <i class="fa-solid fa-layer-group"></i> ${esc(widgetBadge)}
-          </span>
-          <div style="display:flex;gap:6px;align-items:center;">
-            ${
-              isMapWidget
-                ? `<button type="button" onclick="window.openOcrAncientAtlas && window.openOcrAncientAtlas('${esc(unitId)}', 'KT1')" style="background:#0284c7;border:none;color:#ffffff;border-radius:7px;padding:4px 9px;font-size:0.74rem;font-weight:800;cursor:pointer;">
-                    <i class="fa-solid fa-map-location-dot"></i> Atlas ↗
-                  </button>`
-                : ''
-            }
-            <button type="button" id="${stepDomId}-all-btn" onclick="window.ocrToggleStepperAll('${stepDomId}')" style="background:#f8fafc;border:1px solid #94a3b8;color:#0f172a;border-radius:7px;padding:4px 10px;font-size:0.75rem;font-weight:800;cursor:pointer;">
-              Show All (${total})
-            </button>
-          </div>
-        </div>
-
-        ${widgetTitle ? `<div style="font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:800;color:#0f172a;margin-bottom:10px;line-height:1.3;">${esc(widgetTitle)}</div>` : ''}
-
-        <div class="ocr-stepper-cards-stack" style="display:grid;grid-template-columns:minmax(0,1fr);gap:10px;">
-          ${stepperSteps
-            .map(
-              (st, idx) => `
-            <div class="ocr-stepper-card" data-step-idx="${idx}" aria-hidden="${idx === 0 ? 'false' : 'true'}"${idx === 0 ? '' : ' inert'} onclick="window.ocrAdvanceStepperCard('${stepDomId}', event)" style="display:flex;flex-direction:column;grid-area:1/1;visibility:${idx === 0 ? 'visible' : 'hidden'};opacity:${idx === 0 ? '1' : '0'};pointer-events:${idx === 0 ? 'auto' : 'none'};z-index:${idx === 0 ? '1' : '0'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:15px 17px;cursor:pointer;transition:border-color 0.15s ease,opacity 0.15s ease;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
-                <span style="background:#ffedd5;color:#9a3412;font-size:0.72rem;font-weight:800;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">
-                  Step ${idx + 1} of ${total}${st.kicker ? ` • ${esc(st.kicker)}` : ''}
-                </span>
-                <span class="ocr-stepper-tap-hint" style="font-size:0.72rem;color:#64748b;font-weight:700;">Tap card for next ▸</span>
-              </div>
-              <div style="font-size:1.03rem;font-weight:800;color:#0f172a;margin-bottom:6px;line-height:1.35;">
-                ${esc(st.heading || '')}
-              </div>
-              <p style="margin:0;font-size:0.96rem;line-height:1.62;color:#1e293b;">
-                ${esc(st.body || '')}
-              </p>
-            </div>
-          `,
-            )
-            .join('')}
-        </div>
-
-        <div id="${stepDomId}-nav" style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px;padding-top:9px;border-top:1px solid #f1f5f9;">
-          <button type="button" onclick="window.ocrSetStepperIdx('${stepDomId}', -1, true)" style="background:#f8fafc;border:1px solid #cbd5e1;color:#334155;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
-            ◀ Prev
-          </button>
-          <div style="display:flex;gap:6px;align-items:center;">
-            ${stepperSteps
-              .map(
-                (_, idx) => `
-              <button type="button" class="ocr-stepper-pill" data-pill-idx="${idx}" onclick="window.ocrSetStepperIdx('${stepDomId}', ${idx}, false)" style="width:28px;height:28px;border-radius:999px;border:1.5px solid ${idx === 0 ? '#ea580c' : '#cbd5e1'};background:${idx === 0 ? '#ea580c' : '#ffffff'};color:${idx === 0 ? '#ffffff' : '#334155'};font-size:0.78rem;font-weight:800;cursor:pointer;">
-                ${idx + 1}
-              </button>
-            `,
-              )
-              .join('')}
-          </div>
-          <button type="button" onclick="window.ocrSetStepperIdx('${stepDomId}', 1, true)" style="background:#9a3412;border:1px solid #9a3412;color:#ffffff;border-radius:7px;padding:5px 11px;font-size:0.78rem;font-weight:800;cursor:pointer;">
-            Next ▶
-          </button>
-        </div>
-
-        ${widgetCap ? `<div style="margin-top:9px;font-size:0.86rem;line-height:1.48;color:#475569;">${esc(widgetCap)}</div>` : ''}
-      </div>
-    `;
-  }
-
-  const widgetSvg = block.concept_widget_svg || cw?.svg || '';
+  const widgetSvg = !block.concept_widget ? (block.concept_widget_svg || '') : '';
   if (widgetSvg) {
     const widgetBadge =
       block.widget_badge || block.concept_widget?.eyebrow || 'Classical Schematic & Mechanism';
@@ -1132,6 +1058,10 @@ export function renderAncientLesson(lesson, unitData, unitId) {
         </div>`
       : '';
 
+  const voBindQueue = [];
+  const postStage5Organisers = [];
+  const lessonSlug = String(lid || `ocr_l_${(window.currentLessonIndex || 0) + 1}`).replace(/[^a-zA-Z0-9_-]/g, '-');
+
   const html = `
     <div class="ocr-ancient-shell" id="ocr-lesson-root">
       <!-- Classical Hero Header -->
@@ -1293,6 +1223,25 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             ? stg.theme || spStg.theme || stg.date || spStg.date || ''
             : '';
           const beatDate = !isThematic ? stg.date || spStg.date || '' : '';
+          const hasCw = Boolean(
+            block.concept_widget &&
+              typeof block.concept_widget === 'object' &&
+              (block.concept_widget.type || block.concept_widget.layout),
+          );
+          let blockOrganiserDrawerHtml = '';
+          if (hasCw) {
+            if (block.concept_widget.placement === 'post_stage_5') {
+              postStage5Organisers.push({ cw: block.concept_widget, bIdx });
+            } else {
+              const voId = `hh-vo-${lessonSlug}-${bIdx}`;
+              blockOrganiserDrawerHtml = renderVisualOrganiserDrawerHTML(block.concept_widget, {
+                id: voId,
+                isKs2: false,
+                isPostStage5: false,
+              });
+              voBindQueue.push({ id: voId, cw: block.concept_widget });
+            }
+          }
 
           return `
             <article class="ocr-beat-station" id="narrative-block-${beatNum}" data-stage-num="${beatNum}">
@@ -1315,8 +1264,8 @@ export function renderAncientLesson(lesson, unitData, unitId) {
                 </div>
               </div>
 
-              <div class="ocr-beat-grid ${isReversed ? 'is-reversed' : ''}">
-                ${isReversed ? `${visualHtml}<div>${proseHtml}</div>` : `<div>${proseHtml}</div>${visualHtml}`}
+              <div class="ocr-beat-grid ${!visualHtml ? 'is-full-width' : isReversed ? 'is-reversed' : ''}">
+                ${visualHtml ? (isReversed ? `${visualHtml}<div>${proseHtml}</div>` : `<div>${proseHtml}</div>${visualHtml}`) : `<div>${proseHtml}</div>`}
               </div>
 
               ${
@@ -1359,6 +1308,8 @@ export function renderAncientLesson(lesson, unitData, unitId) {
                   : ''
               }
 
+              ${blockOrganiserDrawerHtml}
+
               ${
                 stg.question
                   ? `
@@ -1381,6 +1332,24 @@ export function renderAncientLesson(lesson, unitData, unitId) {
         })
         .join('')}
 
+      ${
+        postStage5Organisers.length > 0
+          ? `<section class="hh-vo-big-picture-stack">
+              ${postStage5Organisers
+                .map(({ cw, bIdx }) => {
+                  const voId = `hh-vo-${lessonSlug}-post-${bIdx}`;
+                  voBindQueue.push({ id: voId, cw });
+                  return renderVisualOrganiserDrawerHTML(cw, {
+                    id: voId,
+                    isKs2: false,
+                    isPostStage5: true,
+                  });
+                })
+                .join('')}
+            </section>`
+          : ''
+      }
+
       <!-- OCR J198 Exam Station -->
       ${renderOcrExamPracticeStationHtml(lesson, unitId, isDepth)}
 
@@ -1390,6 +1359,13 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   `;
 
   contentArea.innerHTML = html;
+
+  voBindQueue.forEach(({ id, cw }) => {
+    try {
+      const el = document.getElementById(id);
+      if (el) bindVisualOrganiser(el, cw, { isKs2: false });
+    } catch (_) {}
+  });
 
   // Bind interactive controllers
   try {

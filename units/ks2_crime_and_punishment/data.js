@@ -1240,82 +1240,28 @@ window.UNIT_DATA = {
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Anglo-Saxon Community Justice Kit: Tithings, Hue and Cry, and Wergild",
-            "default_index": 0,
-            "caption": "Tap each tab to see how small Anglo-Saxon villages kept the peace without a single police station or prison cell.",
-            "items": [
+            "discussion_prompt": "Was paying silver wergild fairer than blood feuds, even though nobles cost much more?",
+            "bars": [
               {
-                "tab_label": "1. Ten-Man Tithing",
-                "title": "Neighbours Answering for Neighbours",
-                "dates": "From Age 12 • Every Village",
-                "badge": "Prevention",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Who Joined?",
-                    "value": "Every male villager aged twelve and older joined ten local neighbours"
-                  },
-                  {
-                    "label": "Shared Duty",
-                    "value": "If one member broke the law, the other nine had to bring him to court"
-                  },
-                  {
-                    "label": "Penalty for Hiding",
-                    "value": "If the suspect escaped, the whole tithing had to pay a silver fine"
-                  }
-                ],
-                "takeaway": "Because nine neighbours risked paying for your mistake, tithings stopped lots of village trouble before it even started!"
+                "color": "#b45309",
+                "detail": "Kings fixed this high silver person-price to stop deadly family blood feuds.",
+                "label": "Noble Thane",
+                "percent": 100,
+                "value_label": "1,200 shillings"
               },
               {
-                "tab_label": "2. Hue and Cry",
-                "title": "Drop Your Plough and Chase Together!",
-                "dates": "Instant Village Alarm • Day or Night",
-                "badge": "Detection",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Raising the Alarm",
-                    "value": "Victims or witnesses shouted loudly and blew a curved cow-horn"
-                  },
-                  {
-                    "label": "Legal Rule",
-                    "value": "Every villager within earshot had to stop work immediately and run"
-                  },
-                  {
-                    "label": "Ignoring the Horn",
-                    "value": "Anyone who stayed lazily indoors faced a fine at the Hundred Court"
-                  }
-                ],
-                "takeaway": "On muddy village tracks, a lone thief running on foot could rarely outrun an entire village chasing together."
-              },
-              {
-                "tab_label": "3. Silver Wergild",
-                "title": "Paying the \"Person-Price\" to Stop Blood Feuds",
-                "dates": "c. AD 600–1066 • Royal Law Codes",
-                "badge": "Compensation",
                 "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Noble Thane",
-                    "value": "1,200 shillings — six times the price of an ordinary free farmer"
-                  },
-                  {
-                    "label": "Free Ceorl Farmer",
-                    "value": "200 shillings — paid in silver coins or cattle to the injured family"
-                  },
-                  {
-                    "label": "Enslaved Thrall",
-                    "value": "Zero wergild paid to kin — only compensation paid to their master"
-                  }
-                ],
-                "takeaway": "Agreed silver compensation healed village quarrels peacefully, though social rank still made nobles worth far more than farmers."
+                "detail": "A free farmer was worth six times less silver than a noble thane.",
+                "label": "Free Ceorl Farmer",
+                "percent": 17,
+                "value_label": "200 shillings"
               }
-            ]
+            ],
+            "placement": "stage",
+            "layout": "scale",
+            "eyebrow": "Anglo-Saxon Silver Wergild",
+            "title": "How Much Was a Life Worth in Silver?",
+            "prose_hash": "6a352a04af74"
           }
         },
         {
@@ -5172,82 +5118,30 @@ window.UNIT_DATA = {
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Synoptic 2,000-Year Explorer",
-            "title": "2,000 Years of Catching Criminals: From Curse Tablets to 1984 DNA",
-            "default_index": 0,
-            "caption": "Tap each era to compare how Britain moved from community chases and superstition to unarmed Bobbies and DNA science!",
-            "items": [
+            "discussion_prompt": "How did science make catching criminals fairer than relying only on street patrols?",
+            "continuity_anchor": "From 1829 to today, police worked to prevent crime and guard communities fairly.",
+            "shift_nodes": [
               {
-                "tab_label": "1. AD 43–1800: Neighbours",
-                "title": "No Police Force for Nearly 1,800 Years!",
-                "dates": "Roman, Saxon, Medieval and Tudor-Georgian",
-                "badge": "Community Duty",
-                "color": "#b45309",
-                "bg_color": "rgba(180, 83, 9, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Who Chased Thieves?",
-                    "value": "Victims themselves, 10-person Saxon tithings, Hue and Cry, or parish constables"
-                  },
-                  {
-                    "label": "How Guilt Was Tested",
-                    "value": "Witness oaths, Bath curses, hot-iron ordeals (until 1215), then 12-person juries"
-                  },
-                  {
-                    "label": "Big Weakness",
-                    "value": "Worked in tiny villages—collapsed inside booming industrial cities like London!"
-                  }
-                ],
-                "takeaway": "Without detectives or science, rulers often leaned on harsh public deterrence because catching criminals was so uncertain."
+                "date": "1829",
+                "detail": "Sir Robert Peel’s 1,000 Bobbies walked street beats with wooden truncheons and rattles.",
+                "title": "Unarmed Street Bobbies"
               },
               {
-                "tab_label": "2. 1829–1901: Peelers",
-                "title": "Uniformed Prevention and Fingerprints",
-                "dates": "Victorian and Edwardian Breakthroughs",
-                "badge": "Prevention",
-                "color": "#1d4ed8",
-                "bg_color": "rgba(29, 78, 216, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1829 Metropolitan Police",
-                    "value": "Sir Robert Peel’s 1,000 blue-coated Bobbies patrolled beats without guns"
-                  },
-                  {
-                    "label": "1856 County & Borough Act",
-                    "value": "Required every county and town across Britain to run a professional police force"
-                  },
-                  {
-                    "label": "1901 Fingerprint Bureau",
-                    "value": "Scotland Yard matched unique fingertip loops, arches, and whorls at crime scenes"
-                  }
-                ],
-                "takeaway": "Certainty of being spotted or traced by fingerprints deterred crime far better than 220 Bloody Code hanging laws!"
+                "date": "1901–1937",
+                "detail": "Scotland Yard matched fingertip marks, while 999 calls linked citizens to patrol cars.",
+                "title": "Fingerprints and 999 Calls"
               },
               {
-                "tab_label": "3. 1984–Today: DNA & Cyber",
-                "title": "Microscopic Genetics and Digital Detectives",
-                "dates": "Leicester 1984 to Modern Britain",
-                "badge": "Forensic Science",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1984 DNA Profiling",
-                    "value": "Sir Alec Jeffreys in Leicester read unique genetic code from tiny cells"
-                  },
-                  {
-                    "label": "Double Justice",
-                    "value": "Cleared an innocent teenager in its very first murder case before catching the culprit!"
-                  },
-                  {
-                    "label": "21st-Century Crime",
-                    "value": "Police combine neighbourhood patrols and CCTV with digital cyber-crime specialists"
-                  }
-                ],
-                "takeaway": "Modern forensics fulfils Magna Carta’s fair-trial promise by replacing guesswork with reliable scientific evidence."
+                "date": "1984–Today",
+                "detail": "Sir Alec Jeffreys discovered DNA profiling, clearing an innocent teenager before catching the culprit.",
+                "title": "DNA and Cyber Teams"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Policing and Forensics (1829–Present)",
+            "title": "From Wooden Rattles to 1984 DNA Detectives",
+            "prose_hash": "8ca6301c5352"
           }
         }
       ],

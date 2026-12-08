@@ -1335,100 +1335,34 @@ window.UNIT_DATA = {
           "theme": "Emergence of Non-Violent Direct Action",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Over one million Black Americans served during the **Second World War**, fighting Nazi fascism abroad inside segregated US army units. Black newspapers championed the **Double V Campaign**, demanding victory over fascism abroad and victory over discrimination at home. Black veterans returned home determined to fight racism in America after risking their lives for democracy overseas.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Pressured by civil rights leaders, President Harry S. **Truman** signed Executive Order 9981 in July 1948 to desegregate the US Armed Forces. Yet presidential orders covered federal troops alone and left Southern state Jim Crow laws untouched across schools, buses, and polling booths. The decisive battle against segregation now shifted into the nation's public classrooms.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Movement Toolkit",
-            "title": "Challenging Jim Crow (1945–60): Legal Litigation ↔ Economic Boycotts ↔ Direct Action",
-            "default_index": 0,
-            "caption": "Slide or click across the three complementary civil rights strategies forged between the Second World War Double V Campaign and 1960.",
-            "stops": [
+            "cards": [
               {
-                "short_label": "1. Legal Litigation",
-                "label": "Federal Courtroom Litigation (NAACP & LDF)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "summary": "Led by Thurgood Marshall and the NAACP Legal Defense Fund, challenging Jim Crow statutes under the 14th and 15th Amendments in federal courts.",
-                "traits": [
-                  {
-                    "category": "Constitutional Shield",
-                    "glyph": "law",
-                    "value": "14th & 15th Amendments"
-                  },
-                  {
-                    "category": "Key Strategist",
-                    "glyph": "leader",
-                    "value": "Thurgood Marshall (LDF)"
-                  },
-                  {
-                    "category": "1950 Precedents",
-                    "glyph": "language",
-                    "value": "Sweatt & McLaurin Rulings"
-                  },
-                  {
-                    "category": "Limitation",
-                    "glyph": "people",
-                    "value": "Weak Local Southern Enforcement"
-                  }
-                ]
+                "badge": "The Legal Barrier",
+                "summary": "The 1896 Plessy ruling backed segregated facilities, while poll taxes and literacy tests blocked voting.",
+                "title": "Plessy & Jim Crow"
               },
               {
-                "short_label": "2. Economic Boycotts",
-                "label": "Grassroots Economic Boycotts (WPC, MIA & SCLC)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Mobilised working-class Black consumers and church congregations to starve segregated transit companies and white merchants of revenue.",
-                "traits": [
-                  {
-                    "category": "Organising Hub",
-                    "glyph": "church",
-                    "value": "Southern Black Churches"
-                  },
-                  {
-                    "category": "Key Groups",
-                    "glyph": "people",
-                    "value": "WPC, MIA (1955) & SCLC (1957)"
-                  },
-                  {
-                    "category": "Financial Leverage",
-                    "glyph": "law",
-                    "value": "Withholding Rider & Shopper Cash"
-                  },
-                  {
-                    "category": "Core Ethos",
-                    "glyph": "leader",
-                    "value": "Disciplined Christian Non-Violence"
-                  }
-                ]
+                "badge": "Federal Courts",
+                "summary": "Thurgood Marshall used the 14th Amendment to win university rulings in Sweatt and McLaurin (1950).",
+                "title": "NAACP Legal Defence"
               },
               {
-                "short_label": "3. Direct Action",
-                "label": "Veteran Militancy & Non-Violent Direct Action (CORE)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Energised by returning WWII veterans (\"Double V Campaign\") and pioneered by CORE activists physically testing segregation laws in public spaces.",
-                "traits": [
-                  {
-                    "category": "Wartime Catalyst",
-                    "glyph": "leader",
-                    "value": "WWII \"Double V\" Veterans"
-                  },
-                  {
-                    "category": "1948 Federal Gain",
-                    "glyph": "law",
-                    "value": "Truman Executive Order 9981"
-                  },
-                  {
-                    "category": "1947 Pioneer Test",
-                    "glyph": "people",
-                    "value": "CORE Journey of Reconciliation"
-                  },
-                  {
-                    "category": "Next Wave (1960)",
-                    "glyph": "clothes",
-                    "value": "Youth Lunch-Counter Sit-Ins"
-                  }
-                ]
+                "badge": "Direct Action",
+                "summary": "Returning Black veterans demanded equality at home while CORE tested interstate buses in 1947.",
+                "title": "CORE & Double V"
+              },
+              {
+                "badge": "Presidential Order",
+                "summary": "In July 1948 Truman desegregated the US Armed Forces, leaving Southern schools and buses untouched.",
+                "title": "Executive Order 9981"
               }
-            ]
+            ],
+            "discussion_prompt": "Which early pressure — court lawsuits, direct action, or military desegregation — weakened Jim Crow most?",
+            "layout": "matrix",
+            "eyebrow": "Early Civil Rights Toolkit",
+            "title": "Challenging Jim Crow Before Brown (1945–1954)",
+            "placement": "post_stage_5",
+            "prose_hash": "57a08bcffa8f"
           }
         }
       ],
@@ -3116,105 +3050,37 @@ window.UNIT_DATA = {
           "theme": "The Lost Year in Little Rock",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Even with army guards outside, the nine pupils suffered daily kicks, insults, and threats inside Central High School. In September 1958, Faubus struck back and closed all Little Rock high schools for **The Lost Year**. Nearly four thousand teenagers missed classes while white officials tried to lease closed public school buildings to **segregated private academies**.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> NAACP lawyers challenged this ploy before Earl Warren and the Supreme Court. In Cooper v. Aaron (September 1958), the justices ruled that state officials could not nullify federal desegregation orders, forcing Little Rock schools to reopen integrated in 1959. Yet across the Deep South, classroom doors remained barred wherever ordinary citizens had not yet mobilised on the streets.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Constitutional Sequence",
-            "title": "School Desegregation Crisis (1954–59): From Brown I to Cooper v. Aaron",
-            "default_index": 0,
-            "caption": "Click each stage to trace how landmark Supreme Court rulings collided with Southern Massive Resistance across the 1950s.",
-            "items": [
+            "discussion_prompt": "Did Brown succeed through court rulings alone, or only with federal troops?",
+            "nodes": [
               {
-                "tab_label": "1. Brown I (1954)",
-                "title": "Brown v. Board of Education (Brown I)",
-                "dates": "17 May 1954",
-                "badge": "9–0 Unanimous Ruling",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Lead Counsel",
-                    "value": "Thurgood Marshall (NAACP)"
-                  },
-                  {
-                    "label": "Social Evidence",
-                    "value": "Clark Psychological Doll Tests"
-                  },
-                  {
-                    "label": "Precedent Overturned",
-                    "value": "Plessy (1896) in Education"
-                  }
-                ],
-                "takeaway": "Chief Justice Earl Warren ruled unanimously under the 14th Amendment that \"separate educational facilities are inherently unequal\"."
+                "date": "17 May 1954",
+                "title": "Brown v. Board (Brown I)",
+                "detail": "Warren's 9–0 Court verdict overturned Plessy in education as inherently unequal.",
+                "hinge": "Brown II (1955) set no firm compliance deadline."
               },
               {
-                "tab_label": "2. Brown II (1955–56)",
-                "title": "Brown II & Southern Massive Resistance",
-                "dates": "May 1955 – March 1956",
-                "badge": "\"All Deliberate Speed\"",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Fatal Omission",
-                    "value": "No Fixed Deadline Set"
-                  },
-                  {
-                    "label": "March 1956",
-                    "value": "101 Sign Southern Manifesto"
-                  },
-                  {
-                    "label": "1957 Reality",
-                    "value": "<2% Deep South Pupils Integrated"
-                  }
-                ],
-                "takeaway": "Lacking a strict compliance timetable, Brown II emboldened Senator Harry Byrd’s Massive Resistance and White Citizens’ Councils to stall integration."
+                "date": "1955–1957",
+                "title": "Southern Massive Resistance",
+                "detail": "101 congressmen signed the Southern Manifesto; under two percent integrated by 1957.",
+                "hinge": "Defiance peaked when Governor Orval Faubus blocked Central High."
               },
               {
-                "tab_label": "3. Little Rock (1957)",
-                "title": "Executive Order 10730 & 101st Airborne",
-                "dates": "4–25 September 1957",
-                "badge": "Federal Troops Sent",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "State Defiance",
-                    "value": "Faubus Sends National Guard"
-                  },
-                  {
-                    "label": "Global Shock",
-                    "value": "Mob Jeers Elizabeth Eckford"
-                  },
-                  {
-                    "label": "24 Sept 1957",
-                    "value": "1,000 101st Airborne Troops"
-                  }
-                ],
-                "takeaway": "Facing open state defiance and Cold War propaganda damage, Eisenhower federalised the Arkansas Guard and escorted the Little Rock Nine into Central High."
+                "date": "Sept 1957",
+                "title": "Little Rock & 101st Airborne",
+                "detail": "After mobs threatened Elizabeth Eckford, Eisenhower sent 1,000 101st Airborne paratroopers.",
+                "hinge": "Faubus struck back by closing Little Rock high schools."
               },
               {
-                "tab_label": "4. Lost Year (1958–59)",
-                "title": "\"The Lost Year\" & Cooper v. Aaron",
-                "dates": "Sept 1958 – Aug 1959",
-                "badge": "Schools Reopened 1959",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Faubus Tactic",
-                    "value": "Closes All 4 Public High Schools"
-                  },
-                  {
-                    "label": "Pupils Locked Out",
-                    "value": "~4,000 Little Rock Teenagers"
-                  },
-                  {
-                    "label": "Supreme Court",
-                    "value": "Cooper v. Aaron (Sept 1958)"
-                  }
-                ],
-                "takeaway": "When Faubus closed Little Rock’s public schools to lease them as segregated private academies, Cooper v. Aaron barred state nullification and forced integrated reopening in 1959."
+                "date": "1958–1959",
+                "title": "Lost Year & Cooper v. Aaron",
+                "detail": "Cooper v. Aaron (1958) barred state nullification, reopening integrated schools in 1959."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Constitutional Chain",
+            "title": "School Desegregation Crisis (1954–1959)",
+            "placement": "post_stage_5",
+            "prose_hash": "6793501a44b1"
           }
         }
       ],
@@ -4897,105 +4763,34 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Federal court orders reached Montgomery on 20 December 1956, ending the 381-day boycott in triumph. Next morning, Dr King, pastor Ralph Abernathy, and veteran union organiser **E.D. Nixon** boarded a city bus and sat quietly in the front rows. Their success established **non-violent direct action** across the South and elevated **Martin Luther King Jr.** nationally.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Furious Klansmen retaliated with sniper fire and explosives, dynamiting Black churches in January 1957 after earlier bombing King's family home. Gunmen also fired into moving buses after dark, forcing city officials to suspend **night transit service** for weeks. Montgomery's Black commuters stood firm, yet the blasts showed how violently extremists would fight to defend white supremacy.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Causal Synthesis",
-            "title": "Why the 381-Day Montgomery Bus Boycott Succeeded (1955–56)",
-            "default_index": 0,
-            "caption": "Click each of the four interlocking pillars to see how grassroots action and federal litigation combined to defeat transit segregation.",
-            "items": [
+            "discussion_prompt": "Was economic boycott pressure or the Browder v. Gayle court ruling more decisive?",
+            "layout": "ripple",
+            "eyebrow": "Staged Impact",
+            "title": "How the Montgomery Bus Boycott Worked (1955–1956)",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. Carpool Logistics",
-                "title": "Grassroots Carpool & Pedestrian Solidarity",
-                "dates": "Dec 1955 – Dec 1956",
-                "badge": "300-Car Fleet",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Overnight Launch",
-                    "value": "WPC Prints 35,000 Flyers"
-                  },
-                  {
-                    "label": "Transit Network",
-                    "value": "300 Cars & 48 Dispatch Stops"
-                  },
-                  {
-                    "label": "Duration",
-                    "value": "381 Days in All Weather"
-                  }
-                ],
-                "takeaway": "Jo Ann Robinson’s Women’s Political Council, Black cab drivers charging 10¢ bus fares, and volunteer carpools enabled 40,000 Black commuters to sustain the boycott for over a year."
+                "detail": "Parks' December 1955 arrest prompted 52,000 WPC leaflets, the MIA, and Martin Luther King's leadership.",
+                "horizon": "Immediate Spark",
+                "title": "Rosa Parks & WPC Flyers"
               },
               {
-                "tab_label": "2. MIA & MLK",
-                "title": "MIA Organisation, Black Churches & MLK Oratory",
-                "dates": "Founded 5 Dec 1955",
-                "badge": "SCLC Founded Jan 1957",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "MIA President",
-                    "value": "Dr Martin Luther King Jr. (Age 26)"
-                  },
-                  {
-                    "label": "Funding Spine",
-                    "value": "Weekly Black Church Collections"
-                  },
-                  {
-                    "label": "Moral Strategy",
-                    "value": "Disciplined Non-Violence"
-                  }
-                ],
-                "takeaway": "Uniting factions through stirring church mass meetings, King kept protesters strictly non-violent even when white extremists bombed his home and Black churches."
+                "detail": "A 300-carpool network helped 40,000 Black riders boycott buses, cutting transit revenue by sixty-five percent.",
+                "horizon": "Sustained Attrition",
+                "title": "381-Day Carpool Pressure"
               },
               {
-                "tab_label": "3. Economic Pressure",
-                "title": "Severe Economic Attrition on Transit & Business",
-                "dates": "1955–1956",
-                "badge": "65% Revenue Lost",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Black Ridership",
-                    "value": "~75% of Pre-Boycott Riders"
-                  },
-                  {
-                    "label": "Transit Company",
-                    "value": "~65% Fare Revenue Slump"
-                  },
-                  {
-                    "label": "Downtown Stores",
-                    "value": "Heavy White Merchant Losses"
-                  }
-                ],
-                "takeaway": "Empty municipal buses bled Montgomery City Lines financially and fractured white downtown business support, though city officials still refused to yield voluntarily."
+                "detail": "City leaders refused talks, so the NAACP won a November 1956 Supreme Court ban.",
+                "horizon": "Constitutional Ruling",
+                "title": "Browder v. Gayle Victory"
               },
               {
-                "tab_label": "4. Browder v. Gayle",
-                "title": "NAACP Federal Lawsuit: Browder v. Gayle",
-                "dates": "June – 20 Dec 1956",
-                "badge": "Supreme Court Victory",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "5 June 1956",
-                    "value": "Federal District Court Rules 2–1"
-                  },
-                  {
-                    "label": "13 Nov 1956",
-                    "value": "U.S. Supreme Court Upholds"
-                  },
-                  {
-                    "label": "21 Dec 1956",
-                    "value": "Integrated Buses Roll"
-                  }
-                ],
-                "takeaway": "Because economic pressure alone did not force the city council to repeal Jim Crow ordinances, the NAACP’s 14th Amendment victory in Browder v. Gayle delivered the binding legal mandate."
+                "detail": "Buses integrated on 21 December 1956; King formed the SCLC as Klansmen bombed churches.",
+                "horizon": "Longer Legacy",
+                "title": "SCLC Founded Amid Backlash"
               }
-            ]
+            ],
+            "prose_hash": "d0b786cac3ed"
           }
         }
       ],
@@ -7204,100 +6999,34 @@ window.UNIT_DATA = {
           "isReversed": true,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Courtroom impunity emboldened a violent **Ku Klux Klan** revival alongside respectable **White Citizens' Councils** across the Deep South. Armed Klansmen beat civil rights activists, burned fiery crosses on lawns, and planted dynamite beneath Black homes and churches. Night riders kept terrorising families while sympathetic local sheriffs ignored clues and shielded white suspects from arrest.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Nowhere was Klan bombing worse than in industrial Birmingham, Alabama, during the late 1950s. Between 1947 and 1965, Klansmen set off over fifty explosive devices in Black neighbourhoods, earning the city the grim nickname \"Bombingham\". On Christmas Day 1956, dynamite wrecked the parsonage of courageous Birmingham pastor Fred Shuttlesworth, exposing the urgent need for federal protection.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Resistance Typology",
-            "title": "How the White South Resisted Integration (1954–60)",
-            "default_index": 0,
-            "caption": "Slide or click to compare respectable \"uptown\" economic retaliation, violent Ku Klux Klan dynamite terror, and Southern Senate obstruction.",
-            "stops": [
+            "discussion_prompt": "Which layer — economic intimidation, biased courts, or Klan violence — trapped Black Southerners most?",
+            "right_flow": "Violent Impunity",
+            "layout": "pyramid",
+            "eyebrow": "Layers of Segregationist Power",
+            "left_flow": "Respectable Pressure",
+            "tiers": [
               {
-                "short_label": "1. Citizens’ Councils",
-                "label": "White Citizens’ Councils (\"The Uptown Klan\")",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Founded in July 1954 by plantation manager Robert B. Patterson in Indianola, Mississippi; united bankers, planters, judges, and editors in economic warfare.",
-                "traits": [
-                  {
-                    "category": "Membership",
-                    "glyph": "leader",
-                    "value": "60,000+ MS Civic Elites (1956)"
-                  },
-                  {
-                    "category": "Economic Weapon",
-                    "glyph": "law",
-                    "value": "Job Sackings & Evictions"
-                  },
-                  {
-                    "category": "Financial Squeeze",
-                    "glyph": "people",
-                    "value": "Bank Loans & Credit Denied"
-                  },
-                  {
-                    "category": "Electoral Impact",
-                    "glyph": "language",
-                    "value": "Purged County Voter Rolls"
-                  }
-                ]
+                "rank": "Tier 1",
+                "title": "White Citizens' Councils",
+                "role": "Bankers, planters, and judges sacked Black activists, denied credit, and purged voter rolls.",
+                "badge": "Economic Control"
               },
               {
-                "short_label": "2. KKK Terror",
-                "label": "Ku Klux Klan Resurgence & \"Bombingham\" Terror",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Violent white supremacist paramilitaries waged dynamite campaigns, beatings, and lynchings while local sheriffs and all-white juries shielded perpetrators.",
-                "traits": [
-                  {
-                    "category": "Primary Weapon",
-                    "glyph": "people",
-                    "value": "Dynamite Bombings & Arson"
-                  },
-                  {
-                    "category": "Epicentre",
-                    "glyph": "church",
-                    "value": "50+ Blasts in \"Bombingham\""
-                  },
-                  {
-                    "category": "25 Dec 1956 Target",
-                    "glyph": "leader",
-                    "value": "Rev. Fred Shuttlesworth’s Home"
-                  },
-                  {
-                    "category": "Local Impunity",
-                    "glyph": "law",
-                    "value": "All-White Jury Acquittals"
-                  }
-                ]
+                "rank": "Tier 2",
+                "title": "All-White Juries & Sheriffs",
+                "role": "Sheriffs ignored clues, and Sumner jurors cleared Emmett Till's killers in sixty-seven minutes.",
+                "badge": "Legal Shield"
               },
               {
-                "short_label": "3. Senate Obstruction",
-                "label": "Congressional Filibusters & Statutory Gutting",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "summary": "Southern committee chairs and senators used the Southern Manifesto, marathon filibusters, and jury-trial amendments to weaken federal civil rights bills.",
-                "traits": [
-                  {
-                    "category": "1956 Charter",
-                    "glyph": "language",
-                    "value": "Southern Manifesto (101 MPs)"
-                  },
-                  {
-                    "category": "1957 Filibuster",
-                    "glyph": "leader",
-                    "value": "Strom Thurmond (24h 18m)"
-                  },
-                  {
-                    "category": "Fatal Loophole",
-                    "glyph": "law",
-                    "value": "White Jury Trials for Contempt"
-                  },
-                  {
-                    "category": "1960 Voter Gain",
-                    "glyph": "people",
-                    "value": "<3% New Black Voters Added"
-                  }
-                ]
+                "rank": "Tier 3",
+                "title": "Ku Klux Klan Terror",
+                "role": "Vigilantes murdered Emmett Till and planted fifty-plus bombs in 'Bombingham', hitting Fred Shuttlesworth's home.",
+                "badge": "Dynamite & Murder"
               }
-            ]
+            ],
+            "title": "How White Supremacy Blocked Integration (1954–1956)",
+            "placement": "stage",
+            "prose_hash": "d3c5cbcff87f"
           }
         },
         {
@@ -9731,105 +9460,35 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> SNCC volunteers led by Diane Nash refused to let Klan terror halt their non-violent campaign. Over four hundred Freedom Riders rode into Jackson, filling Mississippi jails to test whether Southern interstate bus terminals were actually integrated. Pressed by Attorney General Robert Kennedy, the Interstate Commerce Commission (ICC) ordered all interstate buses and rail terminals to remove Jim Crow signs from November 1961.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> That order forced the federal government to actively enforce desegregation rulings across Southern travel facilities. In October 1962, segregationist Governor Ross Barnett blocked Air Force veteran **James Meredith** from enrolling at the University of Mississippi. After white campus riots erupted, Kennedy sent troops to secure Meredith's admission, proving non-violent disruption could compel federal action.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Direct-Action Chain",
-            "title": "How Peaceful Direct Action Forced Federal Intervention (1960–62)",
-            "default_index": 2,
-            "caption": "Click each milestone to trace how student sit-ins and the 1961 Freedom Rides compelled reluctant federal officials to enforce desegregation across the Deep South.",
-            "items": [
+            "discussion_prompt": "Did student protesters or federal officials do more to break Southern segregation by 1962?",
+            "shift_nodes": [
               {
-                "tab_label": "1. 1960 Sit-Ins",
-                "title": "Greensboro & Southern Lunch Counter Sit-Ins",
-                "dates": "Feb – Aug 1960",
-                "badge": "100+ Cities Integrated",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Catalyst",
-                    "value": "Greensboro Four (1 Feb 1960)"
-                  },
-                  {
-                    "label": "Participation",
-                    "value": "70,000+ Student Protesters"
-                  },
-                  {
-                    "label": "Economic Lever",
-                    "value": "Downtown Store Boycotts"
-                  }
-                ],
-                "takeaway": "Disciplined non-violent sit-ins hit retail profits directly, desegregating lunch counters across more than 100 southern cities within months."
+                "date": "Feb–Aug 1960",
+                "detail": "Greensboro's four students sparked 70,000 protesters, integrating counters in over 100 Southern towns.",
+                "title": "Lunch Counter Sit-Ins"
               },
               {
-                "tab_label": "2. SNCC Founded",
-                "title": "Ella Baker & Grassroots Student Organising",
-                "dates": "April 1960 (Shaw Univ.)",
-                "badge": "Bottom-Up Democracy",
-                "color": "#0ea5e9",
-                "bg_color": "rgba(14, 165, 233, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Key Mentor",
-                    "value": "Ella Baker (Raleigh, NC)"
-                  },
-                  {
-                    "label": "Structure",
-                    "value": "Grassroots Field Secretaries"
-                  },
-                  {
-                    "label": "Core Tactics",
-                    "value": "Sit-Ins, Rides & Voter Drives"
-                  }
-                ],
-                "takeaway": "Rejecting cautious top-down leadership, SNCC trained full-time young organisers to work inside the most dangerous rural counties of Mississippi and Alabama."
+                "date": "Apr 1960",
+                "detail": "200 delegates formed SNCC for grassroots organising in dangerous rural Deep South counties.",
+                "title": "Ella Baker & SNCC"
               },
               {
-                "tab_label": "3. ICC Order (1961)",
-                "title": "Freedom Rides & ICC Order Docket MC-C-3358",
-                "dates": "May – 1 Nov 1961",
-                "badge": "Signs Ordered Down",
-                "color": "#16a34a",
-                "bg_color": "rgba(22, 163, 74, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Legal Test",
-                    "value": "Boynton v. Virginia (1960)"
-                  },
-                  {
-                    "label": "Federal Escort",
-                    "value": "600 US Marshals Sent by RFK"
-                  },
-                  {
-                    "label": "ICC Mandate",
-                    "value": "Terminals Desegregated Nov 61"
-                  }
-                ],
-                "takeaway": "Over 400 resilient Freedom Riders turned Cold War embarrassment into binding federal enforcement when the ICC outlawed all \"White\" and \"Colored\" terminal signs."
+                "date": "May–Nov 1961",
+                "detail": "After the Anniston firebomb and Montgomery beatings, the ICC banned Jim Crow terminal signs.",
+                "title": "Freedom Rides & ICC"
               },
               {
-                "tab_label": "4. Ole Miss (1962)",
-                "title": "Enforcing Federal Court Orders at University of Mississippi",
-                "dates": "Sept – Oct 1962",
-                "badge": "Federal Supremacy",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Student",
-                    "value": "USAF Veteran James Meredith"
-                  },
-                  {
-                    "label": "State Defiance",
-                    "value": "Gov. Ross Barnett Blocks Entry"
-                  },
-                  {
-                    "label": "JFK Response",
-                    "value": "US Marshals & Federal Troops"
-                  }
-                ],
-                "takeaway": "Just as in Montgomery, segregationist defiance at Oxford in October 1962 left President Kennedy no choice but to use federal marshals and troops to uphold federal law."
+                "date": "Oct 1962",
+                "detail": "When Governor Ross Barnett defied court orders, Kennedy sent troops to enrol Meredith.",
+                "title": "James Meredith at Ole Miss"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Change & Federal Pattern",
+            "title": "From Sit-Ins to Federal Troops (1960–1962)",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Across 1960–1962, presidents enforced civil rights only after non-violent disruption exposed mob violence.",
+            "prose_hash": "9a899ff5c9e9"
           }
         }
       ],
@@ -11424,82 +11083,31 @@ window.UNIT_DATA = {
           "isReversed": true,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After **John F. Kennedy** was assassinated in Dallas in November 1963, **President Lyndon B. Johnson** urged lawmakers to pass the stalled civil rights bill in Kennedy's memory. Backed by civil rights lobbyists and moderate northern Republicans, Johnson used relentless Senate persuasion. After fifty-four days, bipartisan allies finally broke the longest Southern filibuster in Senate history.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Signed on 2 July 1964, the **Civil Rights Act (1964)** outlawed Southern **Jim Crow** segregation in public accommodations such as hotels, restaurants, and theatres. It also gave federal officials power to desegregate schools and created the **Equal Employment Opportunity Commission (EEOC)**. Yet that same Freedom Summer, the Ku Klux Klan Mississippi murders of three voter-registration volunteers proved Southern ballot boxes remained closed.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Statutory Comparison",
-            "title": "Dismantling De Jure Segregation: The 1964, 1965 & 1968 Acts",
-            "default_index": 0,
-            "caption": "Click through the three landmark federal laws enacted under President Lyndon B. Johnson to compare their protest catalysts, legal powers, and real-world limits.",
-            "items": [
+            "discussion_prompt": "Why did the 1964 Civil Rights Act still leave Black Southerners needing another campaign?",
+            "nodes": [
               {
-                "tab_label": "1. Civil Rights (1964)",
-                "title": "The Civil Rights Act of 1964 (Pub. L. 88-352)",
-                "dates": "Signed 2 July 1964",
-                "badge": "Jim Crow Facilities Outlawed",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Protest Catalysts",
-                    "value": "Birmingham & March on Wash."
-                  },
-                  {
-                    "label": "Title II Power",
-                    "value": "Banned Public Segregation"
-                  },
-                  {
-                    "label": "Title VII Power",
-                    "value": "Created EEOC (Fair Hiring)"
-                  }
-                ],
-                "takeaway": "After LBJ broke a 54-day southern Senate filibuster, the 1964 Act legally abolished Jim Crow hotels, restaurants, and theatres—but left southern Black voters disenfranchised."
+                "date": "Apr–May 1963",
+                "title": "Project C & Children's Crusade",
+                "detail": "Bull Connor's dogs and fire hoses against marching pupils sparked global outrage and Kennedy's bill.",
+                "hinge": "Civil rights groups united behind a massive Washington rally to press Congress."
               },
               {
-                "tab_label": "2. Voting Rights (1965)",
-                "title": "The Voting Rights Act of 1965 (Pub. L. 89-110)",
-                "dates": "Signed 6 August 1965",
-                "badge": "Federal Ballot Enforcement",
-                "color": "#16a34a",
-                "bg_color": "rgba(22, 163, 74, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Protest Catalyst",
-                    "value": "Selma \"Bloody Sunday\" (Mar 65)"
-                  },
-                  {
-                    "label": "Secs. 4–5 Power",
-                    "value": "Banned Literacy Tests + Preclearance"
-                  },
-                  {
-                    "label": "Mississippi Surge",
-                    "value": "6.7% (1964) → 59.8% (1968)"
-                  }
-                ],
-                "takeaway": "Deploying federal voting examiners directly into discriminatory counties doubled Black registration across the Deep South and elected thousands of Black officials."
+                "date": "28 Aug 1963",
+                "title": "March on Washington",
+                "detail": "250,000 marchers heard John Lewis and King's 'I Have a Dream' at Lincoln Memorial.",
+                "hinge": "Following Kennedy's November assassination, President Johnson demanded passage in his memory."
               },
               {
-                "tab_label": "3. Fair Housing (1968)",
-                "title": "The Civil Rights Act of 1968 (Fair Housing Act)",
-                "dates": "Signed 11 April 1968",
-                "badge": "Housing Discrimination Ban",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Catalysts",
-                    "value": "Chicago 1966 & MLK Murder"
-                  },
-                  {
-                    "label": "Title VIII Power",
-                    "value": "Outlawed Housing & Loan Bias"
-                  },
-                  {
-                    "label": "Key Limitation",
-                    "value": "Weak Enforcement Left Ghettos"
-                  }
-                ],
-                "takeaway": "Passed days after Dr King’s assassination, the Act outlawed racial discrimination in property sales and rentals, though northern de facto poverty and residential segregation persisted."
+                "date": "2 July 1964",
+                "title": "Civil Rights Act (1964)",
+                "detail": "Breaking a 54-day filibuster, the Act banned public segregation, yet Freedom Summer proved voting blocked."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Causal Breakthrough",
+            "title": "From Birmingham Protests to the 1964 Act",
+            "placement": "stage",
+            "prose_hash": "d37a87e42e88"
           }
         },
         {
@@ -13275,100 +12883,39 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across nearly fifty American cities, the **Black Panther Party** organised practical community \"Survival\" schemes that reached far beyond armed patrols. Their **Free Breakfast for Children Program** fed twenty thousand hungry Black and poor schoolchildren before lessons every morning. Local chapters also staffed free medical clinics, tested families for sickle-cell anaemia, and gave out winter coats.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even so, FBI Director **J. Edgar Hoover** branded the Panthers the gravest internal threat to national security. Under COINTELPRO — a secret FBI counter-intelligence programme — federal agents planted informants, sent forged letters to stir gang feuds, and coordinated armed police raids. State repression peaked in December 1969, when Chicago police shot twenty-one-year-old Illinois Panther leader Fred Hampton dead during a pre-dawn raid.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Movement Spectrum",
-            "title": "Integration vs. Black Power & Revolutionary Survival (1960–69)",
-            "default_index": 2,
-            "caption": "Slide across the three wings of the 1960s freedom struggle to compare their core goals, view of non-violence, membership rules, and state response.",
-            "stops": [
+            "discussion_prompt": "Why did Black Power appeal more to northern youth than King's non-violent strategy?",
+            "layout": "clash",
+            "eyebrow": "Competing Strategies",
+            "rows": [
               {
-                "short_label": "1. MLK Integration",
-                "label": "SCLC Non-Violent Integration (Dr Martin Luther King Jr.)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "summary": "Pursued full constitutional integration, interracial coalition-building, and federal civil rights laws through disciplined Christian non-violence.",
-                "traits": [
-                  {
-                    "category": "Core Goal",
-                    "glyph": "law",
-                    "value": "Integrated Equal Society"
-                  },
-                  {
-                    "category": "Tactics",
-                    "glyph": "people",
-                    "value": "Strict Non-Violent Marches"
-                  },
-                  {
-                    "category": "Coalition",
-                    "glyph": "leader",
-                    "value": "Interracial & White Liberals"
-                  },
-                  {
-                    "category": "Key Wins",
-                    "glyph": "language",
-                    "value": "1964 & 1965 Federal Acts"
-                  }
-                ]
+                "a": "Full constitutional integration and equal rights within American society.",
+                "b": "Black nationalism, separatism, and community control against white racism.",
+                "criterion": "Core Aim"
               },
               {
-                "short_label": "2. SNCC Black Power",
-                "label": "SNCC & Stokely Carmichael: \"Black Power\" (1966–68)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Disillusioned by beatings and northern poverty, younger activists rejected integrationist compromise for Black political control and cultural pride.",
-                "traits": [
-                  {
-                    "category": "Core Goal",
-                    "glyph": "leader",
-                    "value": "Black Community Control"
-                  },
-                  {
-                    "category": "Tactics",
-                    "glyph": "law",
-                    "value": "self-defence & Black Blocs"
-                  },
-                  {
-                    "category": "Membership",
-                    "glyph": "people",
-                    "value": "Black-Led Only (Post-1966)"
-                  },
-                  {
-                    "category": "Identity",
-                    "glyph": "clothes",
-                    "value": "\"Black Is Beautiful\" Pride"
-                  }
-                ]
+                "a": "Strict non-violent marches even when facing brutal attacks.",
+                "b": "Self-defence 'by any means necessary'; Panthers patrolled Oakland armed.",
+                "criterion": "Self-Defence"
               },
               {
-                "short_label": "3. Black Panthers",
-                "label": "Black Panther Party: self-defence & Survival (1966–69)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.22)",
-                "summary": "Paired armed Oakland police patrols and the socialist Ten-Point Programme with daily inner-city mutual aid—targeted ruthlessly by FBI COINTELPRO.",
-                "traits": [
-                  {
-                    "category": "Police Patrols",
-                    "glyph": "law",
-                    "value": "Armed \"Copwatching\" & Berets"
-                  },
-                  {
-                    "category": "Manifesto",
-                    "glyph": "language",
-                    "value": "Oct 1966 Ten-Point Programme"
-                  },
-                  {
-                    "category": "Survival Aid",
-                    "glyph": "people",
-                    "value": "Free Breakfasts & Clinics"
-                  },
-                  {
-                    "category": "State Reaction",
-                    "glyph": "leader",
-                    "value": "FBI COINTELPRO Raids (1969)"
-                  }
-                ]
+                "a": "Broad interracial coalition uniting Black and white citizens.",
+                "b": "Black-led movement; Carmichael's 1966 'Black Power' rally split moderates.",
+                "criterion": "Alliances"
+              },
+              {
+                "a": "Targeted Southern laws and rallies; Malcolm called marches defenceless.",
+                "b": "Panther free breakfasts fed 20,000; Hoover's FBI targeted leaders via COINTELPRO.",
+                "criterion": "Action & State"
               }
-            ]
+            ],
+            "sides": {
+              "a": "King & Non-Violent Integration",
+              "b": "Malcolm X, Black Power & Panthers"
+            },
+            "outcome": "Both strands reshaped Black identity, though FBI raids killed Fred Hampton in December 1969.",
+            "title": "Integration vs. Black Power & Self-Defence (1963–1969)",
+            "placement": "post_stage_5",
+            "prose_hash": "63b63b76587c"
           },
           "image_alt": "Original 1970 Black Panther Party poster advertising the Revolutionary People's Constitutional Convention at the Lincoln Memorial in Washington, D.C.",
           "caption": "Black Panther Party broadside advertising the Revolutionary People's Constitutional Convention in Washington, D.C., 19 June 1970 (Public Domain, published without copyright notice). Alongside armed self-defence patrols, the Panthers built community survival programmes and nationwide political coalitions."
@@ -15093,105 +14640,34 @@ window.UNIT_DATA = {
           "isReversed": true,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Shaken by burning cities across the industrial North, President Johnson appointed Illinois Governor Otto Kerner to chair the **Kerner Commission** on civil disorders. Published in February 1968, the **Kerner Report (1968)** dismissed conservative claims of secret plots and delivered a stark warning. America, the eleven commissioners concluded, was \"moving toward two societies, one Black, one white — separate and unequal\".</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Crucially, the inquiry blamed **white institutional racism** — segregated slum housing, underfunded ghetto schools, chronic Black unemployment, and harsh white policing — for driving urban despair. Kerner urged billions of dollars in federal spending on inner-city jobs and public homes. Johnson shelved those costly recommendations because federal financial resources were focused on the war in **Vietnam**.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Inquiry Breakdown",
-            "title": "Why Cities Burned (1965–68): The Kerner Commission Diagnosis",
-            "default_index": 3,
-            "caption": "Click through the three structural ghetto grievances and the landmark February 1968 Kerner Report verdict to understand why northern and western cities erupted.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Slum Housing",
-                "title": "De Facto Segregation, Redlining & Overcrowded Ghettos",
-                "dates": "Northern & Western Cities",
-                "badge": "Residential Trap",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Mechanism",
-                    "value": "Bank Redlining & Covenants"
-                  },
-                  {
-                    "label": "Living Conditions",
-                    "value": "Rat-Infested Slum Tenements"
-                  },
-                  {
-                    "label": "1964/65 Laws",
-                    "value": "Left Northern Ghettos Untouched"
-                  }
-                ],
-                "takeaway": "Southern laws abolishing \"Whites Only\" signs did nothing for millions of northern Black families trapped by discriminatory mortgages and white flight in decaying inner cities."
+                "badge": "Ghetto Conditions",
+                "summary": "Beyond Southern Jim Crow, Black families faced overcrowded slums, underfunded schools, and Daley's shelved promises.",
+                "title": "Slum Housing & Schools"
               },
               {
-                "tab_label": "2. Joblessness",
-                "title": "Deindustrialisation, Youth Unemployment & Underfunded Schools",
-                "dates": "1965–1968 Urban Crisis",
-                "badge": "Double White Jobless Rate",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Black Unemployment",
-                    "value": "2x White National Rate"
-                  },
-                  {
-                    "label": "Ghetto Youth",
-                    "value": "30%+ Black Teen Joblessness"
-                  },
-                  {
-                    "label": "Federal Budget",
-                    "value": "Drained by Vietnam War"
-                  }
-                ],
-                "takeaway": "As factory jobs moved to white suburbs and Vietnam swallowed Great Society funds, inner-city Black youth faced chronic poverty and underfunded schools."
+                "badge": "Economic Trap",
+                "summary": "Voting rights left northern poverty untouched, trapping Black city residents in chronic joblessness.",
+                "title": "Chronic Black Unemployment"
               },
               {
-                "tab_label": "3. Police Sparks",
-                "title": "Aggressive Policing as the Immediate Riot Catalyst",
-                "dates": "Watts (65) • Newark & Detroit (67)",
-                "badge": "Trigger in Every Major Riot",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Watts (Aug 1965)",
-                    "value": "Marquette Frye Traffic Arrest"
-                  },
-                  {
-                    "label": "Newark (Jul 1967)",
-                    "value": "Beating of Cab Driver John Smith"
-                  },
-                  {
-                    "label": "Detroit (Jul 1967)",
-                    "value": "12th St. Blind-Pig Police Raid"
-                  }
-                ],
-                "takeaway": "Overwhelmingly white municipal police forces were viewed as occupying armies; routine arrests or beatings repeatedly ignited years of pent-up anger."
+                "badge": "Police Sparks",
+                "summary": "Harsh policing triggered Watts (1965) and 150+ cities in 1967, forcing federal tanks into Detroit.",
+                "title": "Watts, Newark & Detroit"
               },
               {
-                "tab_label": "4. Kerner Verdict",
-                "title": "1968 Kerner Report: \"Two Societies, Separate and Unequal\"",
-                "dates": "29 February 1968",
-                "badge": "White Racism Blamed",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Chair",
-                    "value": "Gov. Otto Kerner (11 Members)"
-                  },
-                  {
-                    "label": "Root Cause Named",
-                    "value": "White Institutional Racism"
-                  },
-                  {
-                    "label": "LBJ Response",
-                    "value": "Shelved Over Cost & Backlash"
-                  }
-                ],
-                "takeaway": "Rejecting conspiracy theories, the presidential commission warned America was splitting into \"two societies, one black, one white\"—but LBJ ignored its costly job and housing proposals."
+                "badge": "Feb 1968 Report",
+                "summary": "Otto Kerner blamed white institutional racism for 'two societies', but Vietnam drained federal funds.",
+                "title": "Kerner Verdict Shelved"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did southern civil rights laws fail to stop urban rebellions in the North?",
+            "layout": "matrix",
+            "eyebrow": "Structural Causes",
+            "title": "Why Northern & Western Cities Burned (1965–1968)",
+            "placement": "stage",
+            "prose_hash": "37cd8e7bad0d"
           }
         },
         {
@@ -17537,82 +17013,30 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Convinced Diem's repression was ruining the anti-communist war effort, President **John F. Kennedy** let US Ambassador Henry Cabot Lodge Jr. open quiet contacts with discontented South Vietnamese officers. Through secret cables, Washington signalled that American military funding would continue if the overthrow of Diem went ahead.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 1 November 1963, **ARVN generals** and CIA operatives stayed in close touch as rebel soldiers seized Saigon radio stations and besieged the palace. Next morning, troops captured and shot Ngo Dinh **Diem** and his brother Nhu dead inside an armoured carrier. Rather than bringing order, Diem's murder plunged South Vietnam into years of catastrophic political instability. Three weeks later, Kennedy himself was assassinated.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Escalation Audit",
-            "title": "Deepening the US Commitment in South Vietnam (1954–1963)",
-            "default_index": 0,
-            "caption": "Click each phase to trace how Cold War containment drew Washington from Eisenhower’s financial subsidies to Kennedy’s 16,000 advisers and the November 1963 Saigon coup.",
-            "items": [
+            "discussion_prompt": "Did US backing for Diem stabilise South Vietnam or deepen Washington's trap?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Eisenhower (1954–60)",
-                "title": "Domino Theory & Backing Diem",
-                "dates": "April 1954 – January 1961",
-                "badge": "$1.6bn Aid & ~900 Advisers",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Core Doctrine",
-                    "value": "April 1954 Domino Theory"
-                  },
-                  {
-                    "label": "US Aid & MAAG",
-                    "value": "~$1.6bn Aid; ~900 Advisers"
-                  },
-                  {
-                    "label": "1956 Elections",
-                    "value": "Blocked with US Support"
-                  }
-                ],
-                "takeaway": "Fearing Ho Chi Minh would win nationwide elections under the 1954 Geneva Accords, Eisenhower bankrolled Ngo Dinh Diem’s Republic of Vietnam and founded SEATO."
+                "date": "1954–1956",
+                "detail": "Eisenhower backed Diem and cancelled 1956 elections after Dien Bien Phu to block communism.",
+                "title": "Geneva & Domino Theory"
               },
               {
-                "tab_label": "2. Kennedy (1961–63)",
-                "title": "Counter-Insurgency & Strategic Hamlets",
-                "dates": "January 1961 – August 1963",
-                "badge": "16,300 US Advisers",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Troop Surge",
-                    "value": "900 → 16,300 US Advisers"
-                  },
-                  {
-                    "label": "1962 Policy",
-                    "value": "Strategic Hamlet Program"
-                  },
-                  {
-                    "label": "June 1963 Shock",
-                    "value": "Thich Quang Duc Protest"
-                  }
-                ],
-                "takeaway": "Kennedy expanded US helicopter, Green Beret, and defoliation support while avoiding combat troops, but forced peasant relocations and Buddhist repression wrecked Saigon’s legitimacy."
+                "date": "1960–1962",
+                "detail": "Diem's repression spurred the NLF (Vietcong), while Kennedy's Strategic Hamlets drove peasants to guerrillas.",
+                "title": "Vietcong & Strategic Hamlets"
               },
               {
-                "tab_label": "3. Nov 1963 Coup",
-                "title": "Cable 243 & Overthrow of Diem",
-                "dates": "24 August – 2 November 1963",
-                "badge": "Diem Overthrown",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "US Green Light",
-                    "value": "Cable 243 (24 Aug 1963)"
-                  },
-                  {
-                    "label": "1–2 Nov 1963",
-                    "value": "ARVN Coup Kills Diem & Nhu"
-                  },
-                  {
-                    "label": "Aftermath",
-                    "value": "Revolving-Door Saigon Juntas"
-                  }
-                ],
-                "takeaway": "By signalling via Ambassador Henry Cabot Lodge Jr. that Washington would not oppose a coup, the US became tied even more tightly to unstable successor juntas—three weeks before JFK’s own assassination."
+                "date": "1963",
+                "detail": "Advisers topped 16,000; Thích Quảng Đức's protest and US secret cables preceded Diem's murder.",
+                "title": "Buddhist Crisis & Coup"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Escalating Commitment",
+            "title": "How Washington Tied Itself to Saigon (1954–1963)",
+            "placement": "post_stage_5",
+            "continuity_anchor": "From 1954 to 1963, both presidents funded an unpopular Saigon regime rather than risk a communist victory.",
+            "prose_hash": "4979725ce739"
           }
         }
       ],
@@ -19141,82 +18565,35 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After Diem's murder in November 1963, rival generals in Saigon toppled one another repeatedly, installing ten different military governments inside eighteen months. Ambitious officers schemed for cabinet posts in the capital instead of fighting insurgents in the provinces. Newly sworn-in President **Lyndon B. Johnson** now confronted the imminent collapse of the South Vietnamese government and army under communist pressure.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> South Vietnam's regular army suffered chronic **ARVN desertions**, losing tens of thousands of poorly paid conscripts every year. Amid this leadership vacuum, the increasing threat of the **Vietcong** spread rapidly across the Mekong Delta and central lowlands. By late 1964, communist guerrillas taxed and controlled roughly forty percent of South Vietnam's rural villages.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Causal Escalation Chain",
-            "title": "Why Johnson Americanised the War (Nov 1963 – Mar 1965)",
-            "default_index": 0,
-            "caption": "Click through the three linked crises that pushed President Lyndon B. Johnson from advisory aid to strategic bombing and ground combat troops.",
-            "items": [
+            "discussion_prompt": "Was the Tonkin Resolution or ARVN weakness more responsible for pulling 536,000 US troops into Vietnam?",
+            "layout": "scale",
+            "eyebrow": "Military Surge",
+            "title": "From Advisers to Full War: US Troops in Vietnam (1965–1968)",
+            "placement": "post_stage_5",
+            "bars": [
               {
-                "tab_label": "1. ARVN Collapse (1964)",
-                "title": "Saigon Coups, Binh Gia & VC Gains",
-                "dates": "November 1963 – December 1964",
-                "badge": "~40% Rural VC Control",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Saigon Politics",
-                    "value": "10 Cabinets in 18 Months"
-                  },
-                  {
-                    "label": "ARVN Weakness",
-                    "value": "Mass Desertions & Binh Gia Loss"
-                  },
-                  {
-                    "label": "Countryside",
-                    "value": "~40%+ Villages Under Vietcong"
-                  }
-                ],
-                "takeaway": "Chronic coup-plotting in Saigon and heavy ARVN defeats convinced Secretary of Defence McNamara and General Westmoreland that South Vietnam would collapse without direct US intervention."
-              },
-              {
-                "tab_label": "2. Tonkin Resolution",
-                "title": "USS Maddox & Congressional \"blank cheque\"",
-                "dates": "2–10 August 1964",
-                "badge": "House 416–0 • Senate 88–2",
                 "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "2 & 4 Aug 1964",
-                    "value": "Maddox Skirmish & Disputed Blips"
-                  },
-                  {
-                    "label": "7 Aug 1964",
-                    "value": "Pub. L. 88-408 Enacted"
-                  },
-                  {
-                    "label": "Power Granted",
-                    "value": "\"All Necessary Measures\""
-                  }
-                ],
-                "takeaway": "Acting on disputed 4 August radar and sonar reports, Johnson won near-unanimous authority to wage undeclared war across Southeast Asia while neutralising Barry Goldwater in the 1964 election."
+                "detail": "First combat troops landed to guard Rolling Thunder bases after Vietcong sappers mortared Pleiku.",
+                "label": "8 Mar 1965: Da Nang",
+                "percent": 2,
+                "value_label": "3,500 Marines"
               },
               {
-                "tab_label": "3. Pleiku to Da Nang",
-                "title": "Rolling Thunder & First Combat Marines",
-                "dates": "7 February – 8 March 1965",
-                "badge": "3,500 Marines Ashore",
+                "color": "#f59e0b",
+                "detail": "Using 1964 Gulf of Tonkin Resolution powers, Johnson approved General Westmoreland's offensive operations.",
+                "label": "End of 1965: Ground Sweeps",
+                "percent": 34,
+                "value_label": "184,000+ Troops"
+              },
+              {
                 "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "7 Feb 1965",
-                    "value": "Pleiku Raid (8 Americans Killed)"
-                  },
-                  {
-                    "label": "2 Mar 1965",
-                    "value": "Operation Rolling Thunder Begins"
-                  },
-                  {
-                    "label": "8 Mar 1965",
-                    "value": "9th MEB Lands at Da Nang"
-                  }
-                ],
-                "takeaway": "Vietcong mortar attacks on US airfields at Pleiku triggered sustained bombing of North Vietnam, which in turn required 3,500 Marines to guard Da Nang—opening the path to 536,000 troops by 1968."
+                "detail": "Troop numbers surged as ten Saigon coups and forty percent Vietcong village control threatened collapse.",
+                "label": "By 1968: Full Escalation",
+                "percent": 100,
+                "value_label": "536,000+ Troops"
               }
-            ]
+            ],
+            "prose_hash": "a4f38b761eec"
           }
         },
         {
@@ -21008,82 +20385,34 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Outmatched by American jets, helicopters, and heavy artillery, North Vietnamese commander General Vo Nguyen Giap and Southern insurgents waged patient **guerrilla warfare**. Avoiding set-piece battles where US firepower would crush them, **Vietcong** guerrilla tactics relied on plain peasant clothes without uniforms. Daytime rice farmers became night fighters who ambushed patrols and melted back into nearby villages.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Insurgents neutralised US air strikes and **napalm** by \"hanging on US belt buckles\". By keeping firefights within metres of US infantrymen, guerrillas stopped American pilots dropping bombs near their own soldiers. Following Ho Chi Minh's strict code to respect peasants and help with harvests, guerrillas turned the southern jungle into an exhausting war without front lines.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Asymmetric Warfare Comparison",
-            "title": "Why Firepower Failed: Vietcong Guerrilla Doctrine vs US Attrition",
-            "default_index": 0,
-            "caption": "Compare how Vietcong close-quarters guerrilla tactics and peasant logistics neutralised General Westmoreland’s high-technology war of attrition.",
-            "items": [
+            "discussion_prompt": "Did US firepower fail mainly because of Vietcong tactics or American methods against villagers?",
+            "layout": "clash",
+            "eyebrow": "Asymmetric Warfare Clash",
+            "rows": [
               {
-                "tab_label": "1. VC Guerrilla Doctrine",
-                "title": "\"Hanging onto American Belts\"",
-                "dates": "Giap & NLF Asymmetric Strategy",
-                "badge": "Neutralised US Airpower",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Engagement Rule",
-                    "value": "Close-Range Ambush & Vanish"
-                  },
-                  {
-                    "label": "Uniforms",
-                    "value": "None — Blended into Villages"
-                  },
-                  {
-                    "label": "Peasant Code",
-                    "value": "Respect & Land Reform Appeals"
-                  }
-                ],
-                "takeaway": "Refusing pitched battles, guerrillas struck US patrols at point-blank range so American commanders could not call in artillery or napalm without hitting their own troops."
+                "a": "Wore peasant clothes, ambushed patrols, and hung onto US belt buckles against air strikes.",
+                "b": "Westmoreland launched Huey Search and Destroy sweeps judged by daily enemy body counts.",
+                "criterion": "Combat Tactics"
               },
               {
-                "tab_label": "2. Tunnels & Trail",
-                "title": "Subterranean Bunkers & Jungle Lifelines",
-                "dates": "Cu Chi (250 km) & Ho Chi Minh Trail",
-                "badge": "11% US Deaths via Traps",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Cu Chi Network",
-                    "value": "250 km Multi-Tier Tunnels"
-                  },
-                  {
-                    "label": "Booby Traps",
-                    "value": "Punji Stakes & Bouncing Betties"
-                  },
-                  {
-                    "label": "Supply Spine",
-                    "value": "Laos/Cambodia Trail + 30k Repair Crew"
-                  }
-                ],
-                "takeaway": "Bomb-proof underground hospitals and concealed punji traps bled US morale daily, while bicycle porters and night trucks kept Soviet and Chinese arms flowing south."
+                "a": "Built 250-kilometre Cu Chi tunnels and moved weapons down the Ho Chi Minh Trail.",
+                "b": "Dropped heavy bombs, napalm, and 20 million gallons of Agent Orange on forests and crops.",
+                "criterion": "Supply and Firepower"
               },
               {
-                "tab_label": "3. US Attrition Trap",
-                "title": "Search & Destroy, Defoliants & Body Counts",
-                "dates": "MACV Strategy (1965–1968)",
-                "badge": "Hearts & Minds Lost",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Air Mobility",
-                    "value": "UH-1 Huey \"Search & Destroy\""
-                  },
-                  {
-                    "label": "Chemical War",
-                    "value": "20m Gal Agent Orange & Napalm"
-                  },
-                  {
-                    "label": "Progress Metric",
-                    "value": "Inflated Enemy \"Body Count\""
-                  }
-                ],
-                "takeaway": "Measuring success by corpses rather than secure villages led to \"Zippo raids\", free-fire civilian casualties, and poisoned crops—driving angry rural peasants into Vietcong ranks."
+                "a": "Followed Ho Chi Minh's code to respect peasants and help villagers with harvests.",
+                "b": "Burned thatched homes on Zippo missions, driving grieving rural survivors to the Vietcong.",
+                "criterion": "Village Relations"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Vietcong Guerrilla Tactics",
+              "b": "US War of Attrition"
+            },
+            "outcome": "US firepower alienated villagers while guerrillas waged an exhausting war without front lines.",
+            "title": "Vietcong Guerrilla Tactics vs US Attrition",
+            "placement": "post_stage_5",
+            "prose_hash": "27bd427630e3"
           }
         },
         {
@@ -23467,105 +22796,35 @@ window.UNIT_DATA = {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Stunned by anti-war challenger Eugene McCarthy's strong vote in the New Hampshire primary, a weary **President Lyndon B. Johnson** addressed the nation on 31 March 1968. Ordering a partial bombing halt above the 20th parallel to invite peace talks, he shocked viewers worldwide. In his closing lines, Johnson announced he would neither seek nor accept re-election as president.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Republican **Richard Nixon** won the November 1968 election promising **\"Peace with Honour\"**. Speaking on Guam in July 1969, he set out the **Nixon Doctrine**, warning Asian allies they must supply their own ground troops backed by US weapons and air power. Phased withdrawal of US troops cut American forces from 543,000 in early 1969 to fewer than 156,000 soldiers by late 1971.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Policy Architecture (1969–1972)",
-            "title": "Nixon’s \"Peace with Honour\" Strategy & Its Contradictions",
-            "default_index": 0,
-            "caption": "Explore the four pillars of President Richard Nixon and Henry Kissinger’s strategy to withdraw US ground forces without admitting defeat.",
-            "items": [
+            "discussion_prompt": "Did Vietnamisation genuinely prepare South Vietnam to defend itself, or merely disguise an American withdrawal?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Nixon Doctrine (1969)",
-                "title": "The Guam / Nixon Doctrine",
-                "dates": "25 July 1969",
-                "badge": "Allies Fight Ground Wars",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "US Pledge",
-                    "value": "Nuclear Shield & Aid Kept"
-                  },
-                  {
-                    "label": "Key Shift",
-                    "value": "Asian Allies Supply Manpower"
-                  },
-                  {
-                    "label": "Domestic Goal",
-                    "value": "Defuse US Anti-War Anger"
-                  }
-                ],
-                "takeaway": "Announced at Guam in July 1969, Nixon ended open-ended commitments of US infantry in Asia while promising financial and air backing to anti-communist allies."
+                "date": "July 1969",
+                "detail": "At Guam, Nixon told Asian allies to fight ground wars with US weapons and air power.",
+                "title": "The Nixon Doctrine"
               },
               {
-                "tab_label": "2. Vietnamisation",
-                "title": "Phased US Pullout & ARVN Buildup",
-                "dates": "June 1969 – December 1972",
-                "badge": "543,000 → 24,000 US Troops",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "US Peak (Early 1969)",
-                    "value": "543,000 Troops in Vietnam"
-                  },
-                  {
-                    "label": "ARVN Expansion",
-                    "value": "Built Up to ~1 Million Men"
-                  },
-                  {
-                    "label": "Fatal Flaw",
-                    "value": "Corrupt Officers & US Air Reliance"
-                  }
-                ],
-                "takeaway": "Handing combat duties to an expanded ARVN allowed steady American troop withdrawals, but Saigon’s conscript army remained crippled by patronage, desertion, and dependence on US airpower."
+                "date": "1969–1971",
+                "detail": "ARVN grew past one million men, yet corruption persisted as Nixon secretly bombed neutral Cambodia.",
+                "title": "Vietnamisation and Secret Bombing"
               },
               {
-                "tab_label": "3. Secret Escalation",
-                "title": "Operation Menu & \"Madman Theory\"",
-                "dates": "March 1969 – June 1970",
-                "badge": "Cambodia Bombed & Invaded",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Mar 1969",
-                    "value": "Operation Menu Secret B-52 Raids"
-                  },
-                  {
-                    "label": "Coercion Tactic",
-                    "value": "Nuclear \"Madman\" Bluff"
-                  },
-                  {
-                    "label": "Apr–Jun 1970",
-                    "value": "US–ARVN Cambodian Incursion"
-                  }
-                ],
-                "takeaway": "While withdrawing troops publicly, Nixon widened the war into neutral Cambodia to bomb Hanoi’s sanctuaries and coerce concessions—igniting explosive US campus protests in May 1970."
+                "date": "1970–1971",
+                "detail": "Joint raids into Cambodia and a panicked Laos retreat exposed ARVN desertions despite 30,000 US troops.",
+                "title": "Cambodia and Laos Setbacks"
               },
               {
-                "tab_label": "4. Laos & Morale Crisis",
-                "title": "Lam Son 719 Rout & US Fragging",
-                "dates": "February 1971 – August 1972",
-                "badge": "800+ Fragging Probes",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Feb–Mar 1971",
-                    "value": "ARVN Routed in Laos (Lam Son 719)"
-                  },
-                  {
-                    "label": "GI Morale",
-                    "value": "Search-and-Evade, Drugs & Fragging"
-                  },
-                  {
-                    "label": "Private Aim",
-                    "value": "Kissinger’s \"Decent Interval\""
-                  }
-                ],
-                "takeaway": "ARVN’s chaotic retreat from Laos exposed Vietnamisation’s failure, while remaining US draftees refused risky patrols (\"fragging\" officers) as nobody wished to be the last American killed."
+                "date": "1969–1972",
+                "detail": "Draftees turned to heroin, combat refusals, and over 800 fragging attacks as US troops fell from 543,000.",
+                "title": "Conscript Morale Unravels"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Policy Shifts (1969–1972)",
+            "title": "Nixon’s ‘Peace with Honour’ Strategy",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Throughout phased withdrawals, Washington still relied on heavy bombing—even hitting Hanoi in 1972—to shield Saigon.",
+            "prose_hash": "546244e7923c"
           }
         },
         {
@@ -25892,128 +25151,43 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Vietnam became history's first **Living Room War** because uncensored TV and media coverage of the war reached ninety percent of American households by the late 1960s. Carrying lightweight colour film cameras, reporters flew aboard combat helicopters alongside young conscript infantrymen. Evening bulletins showed wounded soldiers, burning thatched villages, and zipped body bags during family dinner.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Nightly network broadcasts widened the **credibility gap** between upbeat Pentagon press briefings and bloody jungle stalemate. High-profile figures fuelled growing opposition to the conflict, above all world heavyweight boxing champion **Muhammad Ali**. In April 1967, Ali refused military induction on religious and moral grounds, losing his world boxing title and inspiring anti-war youth across America.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Opposition Matrix",
-            "title": "Catalysts of Anti-War Opposition: TV Media, Draft Inequity, My Lai, Kent State & Pentagon Papers",
-            "default_index": 0,
-            "caption": "Click each catalyst to trace how uncensored nightly television, class-skewed conscription, war-crime revelations, campus shootings, and leaked Pentagon files turned millions of Americans against the war.",
-            "items": [
+            "discussion_prompt": "Which event did most to turn Americans against the war: My Lai, Kent State, or the Pentagon Papers?",
+            "nodes": [
               {
-                "tab_label": "1. Living Room War",
-                "title": "Uncensored TV & The 'Credibility Gap'",
-                "dates": "1965–1968 Nightly News",
-                "badge": "90% of US Homes",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Broadcast Reach",
-                    "value": "90% of Households with TV"
-                  },
-                  {
-                    "label": "Major Networks",
-                    "value": "CBS, NBC & ABC Colour Film"
-                  },
-                  {
-                    "label": "Political Effect",
-                    "value": "Exposed Washington Credibility Gap"
-                  }
-                ],
-                "takeaway": "Lightweight 16mm colour cameras brought wounded conscripts, body bags, and burning villages into American dining rooms every evening, shattering faith in upbeat Pentagon victory briefings."
+                "date": "1967–1968",
+                "title": "Living Room War",
+                "detail": "Uncensored TV reached 90% of homes while Muhammad Ali refused military induction.",
+                "hinge": "Anger over who fought deepened protests."
               },
               {
-                "tab_label": "2. Draft Inequity",
-                "title": "Selective Service & Working-Class Burden",
-                "dates": "1964–1973 Conscription",
-                "badge": "2m+ Men Drafted",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Class Loophole",
-                    "value": "College & Medical Deferments"
-                  },
-                  {
-                    "label": "Combat Burden",
-                    "value": "Working-Class, Black & Hispanic Youth"
-                  },
-                  {
-                    "label": "Defiance",
-                    "value": "Card Burnings, Ali & 30,000+ to Canada"
-                  }
-                ],
-                "takeaway": "Affluent youths delayed call-up through university deferments while working-class and minority conscripts bore jungle combat—fuelling campus draft-card burnings and Muhammad Ali’s refusal of induction."
+                "date": "1964–1973",
+                "title": "Unfair Draft System",
+                "detail": "Wealthy students took deferments while working-class and Black youths bore front-line deaths.",
+                "hinge": "Atrocity revelations soon shocked millions of readers."
               },
               {
-                "tab_label": "3. My Lai (1968/69)",
-                "title": "Exposure of the My Lai Massacre",
-                "dates": "16 Mar 1968 • Exposed Nov 1969",
-                "badge": "500+ Villagers Killed",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Perpetrators",
-                    "value": "Lt. William Calley & Charlie Co."
-                  },
-                  {
-                    "label": "Cover-Up Broken",
-                    "value": "Ron Ridenhour & Seymour Hersh"
-                  },
-                  {
-                    "label": "Visual Shock",
-                    "value": "Haeberle Colour Photos in Press"
-                  }
-                ],
-                "takeaway": "Covered up by the Army for twenty months after Charlie Company murdered over 500 unarmed women, children, and elderly villagers at Son My, November 1969 press revelations horrified middle America."
+                "date": "Nov 1969",
+                "title": "My Lai Exposed",
+                "detail": "Seymour Hersh revealed 347 to 504 unarmed villagers murdered by Charlie Company.",
+                "hinge": "Expanding the war triggered campus shootings."
               },
               {
-                "tab_label": "4. Kent State (1970)",
-                "title": "Cambodian Incursion & Kent State Shootings",
-                "dates": "30 Apr – 4 May 1970",
-                "badge": "4 Students Killed",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Trigger",
-                    "value": "Nixon’s 30 Apr Cambodia Invasion"
-                  },
-                  {
-                    "label": "4 May Volley",
-                    "value": "67 Guard Rounds: 4 Dead, 9 Wounded"
-                  },
-                  {
-                    "label": "Campus Fallout",
-                    "value": "400+ Universities Shut by Strike"
-                  }
-                ],
-                "takeaway": "Four days after Nixon widened the war into neutral Cambodia, Ohio National Guardsmen fired into an unarmed Kent State crowd—sparking the largest nationwide student strike in US history."
+                "date": "May 1970",
+                "title": "Kent State Shootings",
+                "detail": "Guardsmen killed four students, prompting two million students to strike across 400 campuses.",
+                "hinge": "Classified files soon exposed official deceit."
               },
               {
-                "tab_label": "5. Pentagon Papers",
-                "title": "Daniel Ellsberg & The Pentagon Papers Leak",
-                "dates": "June 1971",
-                "badge": "7,000 Top-Secret Pages",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Whistleblower",
-                    "value": "Military Analyst Daniel Ellsberg"
-                  },
-                  {
-                    "label": "Core Proof",
-                    "value": "Secret Escalation (Truman to LBJ)"
-                  },
-                  {
-                    "label": "Supreme Court",
-                    "value": "NY Times Co. v. US Defeats Gag"
-                  }
-                ],
-                "takeaway": "Leaked to The New York Times, the Department of Defence’s own secret history proved successive presidents had systematically deceived voters about Vietnam, cementing public distrust of executive power."
+                "date": "June 1971",
+                "title": "Pentagon Papers Leak",
+                "detail": "Daniel Ellsberg leaked 7,000 pages proving four presidents had misled Congress and voters."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Opposition Catalysts",
+            "title": "How Anti-War Opposition Grew (1967–1971)",
+            "placement": "post_stage_5",
+            "prose_hash": "cbe9dd00e2a1"
           }
         },
         {
@@ -28275,100 +27449,42 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Despite noisy student marches on television, opinion polls before 1968 showed broad support for the war rooted in Cold War **anti-communism**. Millions of older voters felt a deep **fear of communism**, vividly remembering appeasement at Munich, Pearl Harbor, and Korea. To these patriotic citizens, halting communist expansion in Vietnam kept Southeast Asia free.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Powerful veterans' organisations such as the American Legion and conservative campus chapters of **Young Americans for Freedom (YAF)** held flag rallies backing US soldiers overseas. Once in the White House, President Nixon drew directly on these traditional values. He sought to appeal to moderate Americans for support for his Vietnamisation policy against anti-war protesters.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Domestic Divide (1968–1972)",
-            "title": "Divided America 1968–72: Radical 'Doves' ↔ Nixon's 'Silent Majority' ↔ Pro-War 'Hawks'",
-            "default_index": 1,
-            "caption": "Slide across the three camps to compare why millions of patriotic and suburban voters backed Richard Nixon against visible campus anti-war protests.",
-            "stops": [
+            "discussion_prompt": "Did Nixon's 1972 landslide prove Americans supported the Vietnam War, or simply wanted a gradual exit?",
+            "layout": "scale",
+            "eyebrow": "Domestic Mandate (1969–1972)",
+            "title": "How Strong Was Support for Nixon's War Policy?",
+            "placement": "post_stage_5",
+            "bars": [
               {
-                "short_label": "1. Anti-War 'Doves'",
-                "label": "Campus Radicals & Liberal 'Doves'",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56,189,248,0.2)",
-                "summary": "University activists, civil rights leaders, disillusioned VVAW veterans, and Senate doves (Fulbright, Church, McGovern) demanding rapid US withdrawal.",
-                "traits": [
-                  {
-                    "category": "Coalition",
-                    "glyph": "people",
-                    "value": "Students, VVAW & Senate Doves"
-                  },
-                  {
-                    "category": "Core Argument",
-                    "glyph": "language",
-                    "value": "Immoral War & Credibility Gap"
-                  },
-                  {
-                    "category": "Action",
-                    "glyph": "law",
-                    "value": "Mass Marches & Senate Aid Cutoffs"
-                  },
-                  {
-                    "category": "1972 Ticket",
-                    "glyph": "leader",
-                    "value": "George McGovern (17 EVs)"
-                  }
-                ]
-              },
-              {
-                "short_label": "2. 'Silent Majority'",
-                "label": "Nixon’s 'Silent Majority' (Nov 1969)",
                 "color": "#f59e0b",
-                "bg_color": "rgba(245,158,11,0.22)",
-                "summary": "Suburban taxpayers and working families of 'Middle America' who wanted US casualties reduced via Vietnamisation—not humiliated by unilateral surrender or flag-burning.",
-                "traits": [
-                  {
-                    "category": "Coalition",
-                    "glyph": "people",
-                    "value": "Suburban & Working 'Middle America'"
-                  },
-                  {
-                    "category": "Core Argument",
-                    "glyph": "language",
-                    "value": "'Peace with Honour' & Gradual Exit"
-                  },
-                  {
-                    "category": "Civic Values",
-                    "glyph": "law",
-                    "value": "Law, Order, Taxes & Respect for Flag"
-                  },
-                  {
-                    "category": "1972 Verdict",
-                    "glyph": "leader",
-                    "value": "Nixon 49-State Landslide (520 EVs)"
-                  }
-                ]
+                "detail": "Polls backed Nixon's 3 November 1969 appeal to suburban and working families for 'peace with honour'.",
+                "label": "Silent Majority Speech Approval",
+                "percent": 77,
+                "value_label": "77%"
               },
               {
-                "short_label": "3. Pro-War 'Hawks'",
-                "label": "Cold War 'Hawks' & NYC Hard Hats",
+                "color": "#38bdf8",
+                "detail": "Voters rewarded Vietnamisation and Beijing and Moscow summits over McGovern's immediate withdrawal plan.",
+                "label": "Nixon 1972 Popular Vote",
+                "percent": 61,
+                "value_label": "~61%"
+              },
+              {
+                "color": "#10b981",
+                "detail": "Hawks, the American Legion, and NYC hard hats backed Nixon across forty-nine states.",
+                "label": "States Won by Nixon (1972)",
+                "percent": 98,
+                "value_label": "49 of 50"
+              },
+              {
                 "color": "#ef4444",
-                "bg_color": "rgba(239,68,68,0.2)",
-                "summary": "Southern and Midwestern Congressional hawks, veterans’ leagues (VFW, American Legion), and union construction workers demanding military resolve against communism.",
-                "traits": [
-                  {
-                    "category": "Coalition",
-                    "glyph": "people",
-                    "value": "Congressional Hawks, VFW & Hard Hats"
-                  },
-                  {
-                    "category": "Core Argument",
-                    "glyph": "language",
-                    "value": "Contain Communism & Domino Theory"
-                  },
-                  {
-                    "category": "Street Flashpoint",
-                    "glyph": "law",
-                    "value": "8 May 1970 Wall St Hard Hat Clash"
-                  },
-                  {
-                    "category": "Red Line",
-                    "glyph": "leader",
-                    "value": "Zero First US Military Defeat"
-                  }
-                ]
+                "detail": "Despite noisy campus protests, McGovern carried only Massachusetts and the federal capital.",
+                "label": "States Won by McGovern (1972)",
+                "percent": 2,
+                "value_label": "1 + Capital"
               }
-            ]
+            ],
+            "prose_hash": "09644f00a3ea"
           }
         },
         {
@@ -30196,82 +29312,34 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Deepening Watergate scandals and revelations of secret Cambodian bombings soon spurred lawmakers on Capitol Hill to curb unchecked presidential war-making. In November 1973, both houses of Congress passed the landmark **War Powers Act**. Under its strict constitutional terms, any president had to notify Congress within 48 hours of sending US armed forces into hostilities abroad.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Unless Congress voted formal approval, all US combat forces had to be withdrawn within sixty days. President Nixon vetoed the measure as an unconstitutional handicap, but lawmakers enacted it into federal law by passing a **congressional veto override**. Nine years after handing Johnson a blank cheque at Tonkin, Congress locked the legal door against re-entering Vietnam.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Exit & Constitutional Shift",
-            "title": "Jan 1973 Paris Peace Accords, Watergate Paralysis & Nov 1973 War Powers Act",
-            "default_index": 2,
-            "caption": "Click each 1973–74 milestone to see how US exit terms, executive scandal, and congressional rebellion dismantled the Cold War \"Imperial Presidency.\"",
-            "items": [
+            "discussion_prompt": "Did the Paris Peace Accords achieve 'peace with honour', or merely delay South Vietnam's defeat?",
+            "layout": "ripple",
+            "eyebrow": "Exit and Constitutional Impact",
+            "title": "Ripples of the 1973 Paris Peace Accords",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Paris Accords",
-                "title": "Paris Peace Accords Signed",
-                "dates": "27 January 1973",
-                "badge": "60-Day US Exit",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "US Withdrawal",
-                    "value": "All Troops Out by 29 Mar 1973"
-                  },
-                  {
-                    "label": "POW Return",
-                    "value": "591 US POWs Freed (Op. Homecoming)"
-                  },
-                  {
-                    "label": "Hidden Flaw",
-                    "value": "~150,000 NVA Troops Left in South"
-                  }
-                ],
-                "takeaway": "The Hotel Majestic treaty achieved Nixon’s immediate priority—bringing US troops and POWs home—while leaving North Vietnamese divisions in place across South Vietnam for a \"decent interval.\""
+                "detail": "Troops left within 60 days and 591 POWs returned, yet 150,000 Northern troops stayed.",
+                "horizon": "Immediate (Jan–Mar 1973)",
+                "title": "US Exit and POW Return"
               },
               {
-                "tab_label": "2. Watergate Paralysis",
-                "title": "Watergate Scandal & Aid Cutoffs",
-                "dates": "1973–1974",
-                "badge": "Executive Crippled",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Aug 1973 Law",
-                    "value": "Case–Church Bans Indochina Bombing"
-                  },
-                  {
-                    "label": "Aug 1974 Crisis",
-                    "value": "Nixon Resigns Over Watergate"
-                  },
-                  {
-                    "label": "ARVN Impact",
-                    "value": "Aid Halved; Acute Shell & Fuel Shortage"
-                  }
-                ],
-                "takeaway": "Paralysed by the Watergate cover-up and Nixon’s resignation, Washington could never deliver Nixon’s secret pledge to resume B-52 strikes if Hanoi broke the ceasefire."
+                "detail": "Nixon and Kissinger privately accepted a 'decent interval', leaving Thieu without direct US backing.",
+                "horizon": "Short-Term (1973–1974)",
+                "title": "Saigon Left Exposed"
               },
               {
-                "tab_label": "3. War Powers Act",
-                "title": "War Powers Resolution (Pub. L. 93-148)",
-                "dates": "7 November 1973",
-                "badge": "Veto Overridden",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Reporting Rule",
-                    "value": "Notify Congress Within 48 Hours"
-                  },
-                  {
-                    "label": "Time Limit",
-                    "value": "Withdraw Troops in 60–90 Days"
-                  },
-                  {
-                    "label": "Legacy",
-                    "value": "Reversed 1964 Tonkin Blank Cheque"
-                  }
-                ],
-                "takeaway": "Overriding Nixon’s veto by two-thirds majorities in both Houses, Congress reclaimed constitutional war-making oversight so no president could unilaterally fight another Vietnam."
+                "detail": "Amid Watergate, Congress overrode Nixon's veto: 48-hour notice and a 60-day combat limit.",
+                "horizon": "Constitutional (Nov 1973)",
+                "title": "The War Powers Act"
+              },
+              {
+                "detail": "War caused 58,220 deaths, 300,000 wounded, $168 billion spent, inflation, PTSD, and Great Society cuts.",
+                "horizon": "Long-Term Domestic Cost",
+                "title": "Human and Economic Toll"
               }
-            ]
+            ],
+            "prose_hash": "d8fb60e11042"
           }
         }
       ],
@@ -32030,105 +31098,34 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Ultimately, growing opposition to the war across the USA shattered **domestic consensus** on the home front. Living-room television footage, **high inflation and deficits**, and moral disgust after My Lai and Kent State turned citizens against the Vietnam war. Mounting tolls of **58,220 American military deaths** and over 300,000 wounded destroyed political willingness to keep fighting.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In response, Congress slashed **military funding** for Saigon and barred any return of US combat forces after 1973. Scarred for a generation by the \"Vietnam Syndrome\", America emerged from Saigon's fall distrustful of presidential promises and reluctant to send ground troops abroad.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Synoptic Exam Factor Weigh-Up",
-            "title": "Why Did the USA Fail in Vietnam? Weighing the Four Core Exam Factors",
-            "default_index": 0,
-            "caption": "Click each factor to compare military, political, and domestic explanations for US defeat—essential for 12-mark \"Explain why\" and 16-mark \"How far do you agree\" Edexcel essays.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. VC/NVA Strategy",
-                "title": "1. Vietcong/NVA Strategy & Popular Commitment",
-                "dates": "1954–1975",
-                "badge": " >1m Losses Endured",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Motivation",
-                    "value": "National Independence vs Foreign Rule"
-                  },
-                  {
-                    "label": "Guerrilla Warfare",
-                    "value": "Cu Chi Tunnels, Booby Traps & Ambush"
-                  },
-                  {
-                    "label": "Lifeline",
-                    "value": "Ho Chi Minh Trail + Soviet/Chinese Aid"
-                  }
-                ],
-                "takeaway": "Driven by Ho Chi Minh’s nationalist cause on home soil, communist fighters avoided pitched battles, won peasant backing, and sustained supply flows that outlasted American political will."
+                "badge": "Factor 1",
+                "summary": "Endured over one million killed; used tunnels, traps, and Russian and Chinese Trail supplies.",
+                "title": "Vietnamese Nationalism and Tactics"
               },
               {
-                "tab_label": "2. US Tactics",
-                "title": "2. Flawed US Military Tactics",
-                "dates": "1965–1972",
-                "badge": "Counter-Productive Force",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Air & Defoliants",
-                    "value": "Rolling Thunder, Napalm & Agent Orange"
-                  },
-                  {
-                    "label": "Ground Attrition",
-                    "value": "Search & Destroy / Body-Count Metrics"
-                  },
-                  {
-                    "label": "Conscript Flaw",
-                    "value": "12-Month Tours Eroded Morale & Skill"
-                  }
-                ],
-                "takeaway": "Conventional industrial bombing could not sever jungle trails, while indiscriminate search-and-destroy raids and atrocities like My Lai drove grieving Vietnamese villagers toward the Vietcong."
+                "badge": "Factor 2",
+                "summary": "Agent Orange, napalm, and Search and Destroy burned hamlets, alienating peasants while 12-month tours eroded morale.",
+                "title": "Flawed US Tactics"
               },
               {
-                "tab_label": "3. Saigon Regimes",
-                "title": "3. Weakness of Saigon Regimes",
-                "dates": "1955–1975",
-                "badge": "Chronic Illegitimacy",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Political Base",
-                    "value": "Narrow Urban Elite (Diem to Thieu)"
-                  },
-                  {
-                    "label": "ARVN Corruption",
-                    "value": "Stolen US Aid, Bribery & Desertion"
-                  },
-                  {
-                    "label": "Final Test",
-                    "value": "Rapid Collapse in Spring 1975"
-                  }
-                ],
-                "takeaway": "Viewed by many rural southerners as corrupt foreign-backed juntas, Saigon’s governments failed to build democratic legitimacy or self-reliant armed forces despite Vietnamisation."
+                "badge": "Factor 3",
+                "summary": "ARVN corruption, black-market aid theft, and weak legitimacy caused collapse in the 1975 Convoy of Tears.",
+                "title": "Saigon Regime Weakness"
               },
               {
-                "tab_label": "4. US Home Front",
-                "title": "4. US Media, Protest & Political Costs",
-                "dates": "1967–1975",
-                "badge": "58,220 US Dead",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Human & Financial Toll",
-                    "value": "58,220 Dead, 300k+ Wounded, ~$168bn"
-                  },
-                  {
-                    "label": "Credibility Shocks",
-                    "value": "Tet, My Lai, Kent State & Pentagon Papers"
-                  },
-                  {
-                    "label": "Political Result",
-                    "value": "Aid Cutoffs, War Powers & Vietnam Syndrome"
-                  }
-                ],
-                "takeaway": "Nightly TV combat footage, draft resistance, and mounting casualties shattered America’s domestic consensus—compelling Nixon to withdraw and Congress to cut off Saigon’s lifeline."
+                "badge": "Factor 4",
+                "summary": "Living-room TV, My Lai, Kent State, and 58,220 deaths pushed Congress to cut Saigon's aid.",
+                "title": "US Home Front Collapse"
               }
-            ]
+            ],
+            "discussion_prompt": "Which factor mattered most in US defeat: Vietnamese resilience, flawed US tactics, Saigon corruption, or domestic opposition?",
+            "layout": "matrix",
+            "eyebrow": "Synoptic Causal Analysis",
+            "title": "Why Did the USA Fail in Vietnam?",
+            "placement": "post_stage_5",
+            "prose_hash": "96a32b38bb3c"
           }
         }
       ],

@@ -768,103 +768,34 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet two deep structural weaknesses undermined stability from the start. **Proportional Representation** allocated seats strictly by vote share, so it allowed small fringe parties to multiply, causing unstable coalition governments. Worse still, **Article 48** was a constitutional clause allowing the President to bypass the Reichstag and rule by **emergency decree**, giving future authoritarians a legal shortcut to dictatorship.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Constitutional Audit",
-            "title": "The 1919 Weimar Constitution: Democratic Strengths ↔ Structural Flaws",
-            "default_index": 0,
-            "caption": "Slide or click to compare how the August 1919 Weimar Constitution combined sweeping democratic rights with proportional coalition fragility and Presidential emergency decrees.",
-            "stops": [
+            "discussion_prompt": "Did Proportional Representation or Article 48 pose the greater threat to Weimar democracy’s survival?",
+            "right_flow": "Article 48 decrees override below",
+            "layout": "pyramid",
+            "eyebrow": "Constitutional Hierarchy",
+            "left_flow": "Universal votes flow upward",
+            "tiers": [
               {
-                "short_label": "1. Democratic Rights",
-                "label": "Progressive Democratic Strengths (Art. 1, 22 & 109)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Created one of the world’s freest democracies, guaranteeing equal votes for men and women aged twenty and over alongside entrenched civil liberties.",
-                "traits": [
-                  {
-                    "category": "Franchise",
-                    "glyph": "people",
-                    "value": "Men & Women Aged 20+"
-                  },
-                  {
-                    "category": "Sovereignty",
-                    "glyph": "leader",
-                    "value": "Elected 7-Year President"
-                  },
-                  {
-                    "category": "Civil Rights",
-                    "glyph": "language",
-                    "value": "Free Speech & Worship"
-                  },
-                  {
-                    "category": "Federalism",
-                    "glyph": "law",
-                    "value": "18 States in Reichsrat"
-                  }
-                ],
-                "takeaway": "Even at birth, Weimar gave Germans genuine social rights and universal suffrage unmatched in imperial Europe."
+                "rank": "Top",
+                "title": "Reich President (7-Year Term)",
+                "role": "Directly elected head of state who could bypass parliament and rule by emergency decree.",
+                "badge": "Article 48"
               },
               {
-                "short_label": "2. PR Coalitions",
-                "label": "Proportional Representation Instability (Art. 22)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Awarding one Reichstag seat per 60,000 votes gave fringe extremist parties parliamentary seats and prevented any single party winning a majority.",
-                "traits": [
-                  {
-                    "category": "Seat Formula",
-                    "glyph": "law",
-                    "value": "1 Seat per 60,000 Votes"
-                  },
-                  {
-                    "category": "Cabinets",
-                    "glyph": "people",
-                    "value": "Fragile Multi-Party Coalitions"
-                  },
-                  {
-                    "category": "Extremists",
-                    "glyph": "leader",
-                    "value": "Small Radical Parties Seated"
-                  },
-                  {
-                    "category": "Turnover",
-                    "glyph": "language",
-                    "value": "Frequent Cabinet Collapses"
-                  }
-                ],
-                "takeaway": "Proportional representation fractured the Reichstag across tiny parties, leaving 20 short-lived coalitions between 1919 and 1933."
+                "rank": "Middle",
+                "title": "Reichstag Deputies & Coalitions",
+                "role": "Passed national laws and taxes, but seat allocation by vote share multiplied fringe parties.",
+                "badge": "Proportional Representation"
               },
               {
-                "short_label": "3. Article 48 Power",
-                "label": "Article 48 Presidential Emergency Decree",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Allowed the Reich President to bypass parliament, suspend fundamental civil rights, and rule directly by emergency decree during crises.",
-                "traits": [
-                  {
-                    "category": "Lawmaking",
-                    "glyph": "leader",
-                    "value": "Rule Without Reichstag"
-                  },
-                  {
-                    "category": "Liberties",
-                    "glyph": "law",
-                    "value": "Suspends Civil Rights"
-                  },
-                  {
-                    "category": "Enforcement",
-                    "glyph": "people",
-                    "value": "Deploys Armed Forces"
-                  },
-                  {
-                    "category": "Fatal Risk",
-                    "glyph": "language",
-                    "value": "Legal Route to Dictatorship"
-                  }
-                ],
-                "takeaway": "Article 48 normalised rule-by-decree after 1930 and gave Hindenburg and Hitler a constitutional weapon to destroy democracy in 1933."
+                "rank": "Base",
+                "title": "Citizens Aged 20 & Over",
+                "role": "Guaranteed secret ballots, free speech, press freedom, and religious equality for citizens aged twenty and over.",
+                "badge": "Universal Suffrage"
               }
-            ]
+            ],
+            "title": "The August 1919 Weimar Constitution",
+            "placement": "stage",
+            "prose_hash": "c642170d288f"
           }
         }
       ],
@@ -2699,73 +2630,34 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In August 1921, Organisation Consul gunmen shot dead finance reformer **Matthias Erzberger** in the Black Forest for signing the 1918 Armistice. In June 1922, assassins ambushed Jewish Foreign Minister **Walther Rathenau** in his open car in Berlin with submachine guns and a grenade. Left-wing rebels were executed harshly, whereas biased imperial judges gave right-wing killers light prison terms.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Threat Comparison",
-            "title": "Political Violence (1919–22): Left-Wing Risings ↔ Right-Wing Putsches & Terror",
-            "default_index": 1,
-            "caption": "Slide or click to compare left-wing Communist uprisings with right-wing paramilitary coups, Organisation Consul assassinations, and judicial bias.",
-            "stops": [
+            "discussion_prompt": "Why did the army and courts treat left-wing revolutionaries far more harshly than right-wing assassins?",
+            "layout": "clash",
+            "eyebrow": "Threat Comparison (1919–1922)",
+            "rows": [
               {
-                "short_label": "1. Left-Wing Threat",
-                "label": "Extreme Left: Spartacists & Communist Risings (1919–20)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Led by Rosa Luxemburg, Karl Liebknecht, and the KPD, seeking a Soviet-style council republic; crushed ruthlessly by the army and Freikorps.",
-                "traits": [
-                  {
-                    "category": "Key Risings",
-                    "glyph": "people",
-                    "value": "1919 Spartacists & Ruhr Army"
-                  },
-                  {
-                    "category": "Core Goal",
-                    "glyph": "leader",
-                    "value": "Workers’ Council Republic"
-                  },
-                  {
-                    "category": "State Response",
-                    "glyph": "law",
-                    "value": "Crushed by Freikorps"
-                  },
-                  {
-                    "category": "1919–22 Murders",
-                    "glyph": "language",
-                    "value": "22 Murders (10 Executed)"
-                  }
-                ],
-                "takeaway": "Left-wing Spartacist and Ruhr revolts were crushed decisively with machine guns, leaving the KPD and SPD permanently divided."
+                "a": "January 1919 Berlin general strike; armed workers seized newspapers and stations.",
+                "b": "March 1920 Kapp Putsch (5,000 brigadiers) and over 350 assassinations.",
+                "criterion": "Flashpoints"
               },
               {
-                "short_label": "2. Right-Wing Threat",
-                "label": "Extreme Right: Kapp Putsch, Freikorps & Assassinations (1920–22)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "summary": "Nationalist paramilitaries and Organisation Consul gunmen sought authoritarian rule; shielded by a sympathetic army and conservative judges.",
-                "traits": [
-                  {
-                    "category": "Key Coup",
-                    "glyph": "leader",
-                    "value": "March 1920 Kapp Putsch"
-                  },
-                  {
-                    "category": "Army Stance",
-                    "glyph": "people",
-                    "value": "Refused to Fire on Rebels"
-                  },
-                  {
-                    "category": "High-Profile Victims",
-                    "glyph": "language",
-                    "value": "Erzberger & Rathenau Killed"
-                  },
-                  {
-                    "category": "1919–22 Murders",
-                    "glyph": "law",
-                    "value": "354 Murders (0 Executed)"
-                  }
-                ],
-                "takeaway": "By sparing Freikorps leaders and Organisation Consul gunmen, nationalist judges left Weimar vulnerable to a deadlier right-wing backlash."
+                "a": "Rosa Luxemburg and Karl Liebknecht led the communist Spartacist League.",
+                "b": "Wolfgang Kapp, General Lüttwitz, and Organisation Consul gunmen killed Erzberger and Rathenau.",
+                "criterion": "Key Figures"
+              },
+              {
+                "a": "Crushed by Freikorps; leaders murdered and rebels executed harshly.",
+                "b": "Seeckt’s army refused to fire; biased judges gave light sentences.",
+                "criterion": "Army & Courts"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Extreme Left (Spartacists)",
+              "b": "Extreme Right (Freikorps & Terror)"
+            },
+            "outcome": "Workers’ General Strike defeated Kapp in four days, but biased courts left right-wing threats intact.",
+            "title": "Left-Wing Risings vs Right-Wing Coups and Terror",
+            "placement": "stage",
+            "prose_hash": "31a4bc10ef9a"
           }
         },
         {
@@ -4810,82 +4702,37 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Crucially, the Dawes settlement brought French troops out of the Ruhr by 1925 and unlocked an influx of **American loans** totalling **800 million gold marks**. Over the next five years, Wall Street loans and investment worth nearly three billion dollars modernised German coalmines, chemical works, railways, and housing. Yet building recovery on short-term American credit left Germany dangerously exposed.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Economic Mechanism",
-            "title": "Wall Street Gold & Reparations: The US-Loan Cycle (1924–29)",
-            "default_index": 0,
-            "caption": "Click each stage to trace how American loans under the 1924 Dawes Plan and 1929 Young Plan fuelled Weimar recovery while creating fatal vulnerability.",
-            "items": [
+            "discussion_prompt": "Was accepting short-term American loans a clever lifeline or a dangerous gamble for Weimar Germany?",
+            "nodes": [
               {
-                "tab_label": "1. Dawes Plan (1924)",
-                "title": "The Dawes Plan Restructuring",
-                "dates": "August 1924",
-                "badge": "800m Gold Mark Loan",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Annual Bill",
-                    "value": "1bn Marks Sliding Scale"
-                  },
-                  {
-                    "label": "US Capital",
-                    "value": "800m Gold Mark Loan"
-                  },
-                  {
-                    "label": "Ruhr Result",
-                    "value": "French Troops Withdrawn"
-                  }
-                ],
-                "takeaway": "Stresemann and US banker Charles Dawes scaled annual reparations to German industrial capacity and unlocked $200 million (800m marks) in Wall Street loans."
+                "date": "Nov 1923",
+                "title": "Currency Stabilised",
+                "detail": "Stresemann ended Ruhr passive resistance and launched the Rentenmark to halt hyperinflation.",
+                "hinge": "Restored confidence for Allied talks"
               },
               {
-                "tab_label": "2. US Loan Cycle",
-                "title": "Circular Transatlantic Cash Flow",
-                "dates": "1924–1928",
-                "badge": "Industrial Boom",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Step 1",
-                    "value": "US Banks Lend to Germany"
-                  },
-                  {
-                    "label": "Step 2",
-                    "value": "Germany Pays Reparations"
-                  },
-                  {
-                    "label": "Step 3",
-                    "value": "Allies Repay US War Loans"
-                  }
-                ],
-                "takeaway": "Nearly $3 billion in American loans modernised German factories, railways, and municipal housing, pushing industrial output past pre-1914 levels by 1928."
+                "date": "1924",
+                "title": "Dawes Plan Agreed",
+                "detail": "Annual reparations dropped to one billion marks, rising only as German industry grew.",
+                "hinge": "Convinced American banks to lend"
               },
               {
-                "tab_label": "3. Young Plan & Risk (1929)",
-                "title": "The Young Plan & \"Dancing on a Volcano\"",
-                "dates": "August–October 1929",
-                "badge": "£2bn Reparations Cap",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Total Cut",
-                    "value": "£6.6bn Cut to £2bn"
-                  },
-                  {
-                    "label": "Schedule",
-                    "value": "59 Years (Until 1988)"
-                  },
-                  {
-                    "label": "Hidden Flaw",
-                    "value": "Short-Term US Recall Risk"
-                  }
-                ],
-                "takeaway": "Although the Young Plan slashed total reparations by two-thirds, Stresemann warned Germany was \"dancing on a volcano\" if Wall Street ever recalled its short-term loans."
+                "date": "1924–1925",
+                "title": "800m Gold Marks & Ruhr Exit",
+                "detail": "An 800-million-mark US loan restarted payments and secured French troop withdrawal.",
+                "hinge": "Triggered wider Wall Street investment"
+              },
+              {
+                "date": "1924–1929",
+                "title": "Modernisation on Short Credit",
+                "detail": "Nearly three billion dollars modernised coalmines, railways, and housing, leaving Germany exposed."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Economic Mechanism (1923–1929)",
+            "title": "How the Dawes Plan Unlocked Wall Street Loans",
+            "placement": "stage",
+            "prose_hash": "8136840378fe"
           }
         },
         {
@@ -6938,73 +6785,34 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet Berlin’s daring cabaret clubs, open nightlife, and modernist galleries provoked bitter anger across conservative small towns, churches, and nationalist groups. Traditionalists denounced Weimar culture as un-German, decadent, and morally degenerate, branding modernism ‘Cultural Bolshevism’. That deep cultural divide alienated millions of rural and middle-class Germans from the Republic long before the Depression struck.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Cultural Fault Line",
-            "title": "Weimar Culture Wars (1924–29): Avant-Garde Modernism ↔ Conservative Backlash",
-            "default_index": 0,
-            "caption": "Slide or click to compare metropolitan Weimar artistic experimentation after the abolition of censorship with traditionalist nationalist outrage.",
-            "stops": [
+            "discussion_prompt": "Why did Weimar’s artistic freedom weaken rather than strengthen popular loyalty to the Republic?",
+            "layout": "clash",
+            "eyebrow": "Cultural Divide (1924–1929)",
+            "rows": [
               {
-                "short_label": "1. Weimar Modernism",
-                "label": "Metropolitan Avant-Garde & Modernism (Berlin & Dessau)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "summary": "Freed from Imperial censorship, artists, architects, and filmmakers pioneered bold social realism, functionalist design, and cabaret culture.",
-                "traits": [
-                  {
-                    "category": "Visual Art",
-                    "glyph": "language",
-                    "value": "Neue Sachlichkeit (Dix & Grosz)"
-                  },
-                  {
-                    "category": "Architecture",
-                    "glyph": "church",
-                    "value": "Bauhaus Steel & Glass"
-                  },
-                  {
-                    "category": "Cinema",
-                    "glyph": "people",
-                    "value": "UFA Metropolis & Caligari"
-                  },
-                  {
-                    "category": "City Life",
-                    "glyph": "clothes",
-                    "value": "Cabaret & Urban \"New Woman\""
-                  }
-                ],
-                "takeaway": "Berlin cabaret, Bauhaus architecture, and Otto Dix paintings turned Weimar into a global beacon of cultural experiment."
+                "a": "Gropius’s Bauhaus steel-and-glass design; Dix and Grosz’s cold Neue Sachlichkeit realism.",
+                "b": "Condemned modernist galleries as un-German, decadent, and morally degenerate.",
+                "criterion": "Art & Design"
               },
               {
-                "short_label": "2. Conservative Backlash",
-                "label": "Traditionalist & Nationalist Backlash (Kulturbolschewismus)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Rural communities, churches, the DNVP, and the NSDAP condemned Berlin modernism as un-German moral decay (\"Cultural Bolshevism\").",
-                "traits": [
-                  {
-                    "category": "Slur Used",
-                    "glyph": "language",
-                    "value": "\"Cultural Bolshevism\""
-                  },
-                  {
-                    "category": "Aesthetic Ideal",
-                    "glyph": "church",
-                    "value": "Traditional Rural Heritage"
-                  },
-                  {
-                    "category": "Strongholds",
-                    "glyph": "people",
-                    "value": "Churches, Countryside & DNVP"
-                  },
-                  {
-                    "category": "Gender Ideal",
-                    "glyph": "clothes",
-                    "value": "Traditional Mother & Family"
-                  }
-                ],
-                "takeaway": "Conservative outrage over \"Cultural Bolshevism\" handed Nazi and DNVP propagandists an easy moral weapon against the Republic."
+                "a": "UFA classics like Metropolis (1927), Berlin cabarets, and the Bubikopf ‘New Woman’.",
+                "b": "Small towns, churches, and nationalists branded city nightlife ‘Cultural Bolshevism’.",
+                "criterion": "Cinema & Life"
+              },
+              {
+                "a": "Ended imperial censorship and reshaped architecture and global cinema.",
+                "b": "Male unions resented ‘double-earners’; rural and middle-class Germans turned away.",
+                "criterion": "Social Impact"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Metropolitan Avant-Garde",
+              "b": "Traditionalist Critics"
+            },
+            "outcome": "Cultural brilliance in big cities deepened bitterness across conservative towns before 1929.",
+            "title": "Weimar Modernism vs Conservative Backlash",
+            "placement": "post_stage_5",
+            "prose_hash": "a55949e1e0c1"
           }
         }
       ],
@@ -8946,103 +8754,29 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Crucially, **Point 4** placed racial **anti-Semitism** at the heart of party doctrine, declaring that no person of Jewish blood could remain a German citizen. Non-citizens were to lose voting rights and face expulsion during food shortages. Blaming Jewish scapegoats alongside foreign banks let the young party court angry ex-soldiers, anxious shopkeepers, and nationalist workers together.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Manifesto Breakdown",
-            "title": "Inside the Feb 1920 25-Point Programme: Three Strands of Appeal",
-            "default_index": 0,
-            "caption": "Click or slide across the three strands unveiled at Munich’s Hofbräuhaus on 24 February 1920 to see how Hitler and Drexler fused nationalist fury, populist economic promises, and racial anti-Semitism.",
-            "stops": [
+            "cards": [
               {
-                "short_label": "1. Nationalism (Pts 1–3)",
-                "label": "Pan-German Nationalism & Lebensraum (Points 1–3)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37,99,235,0.2)",
-                "summary": "Targeted bitter anger over the 1919 defeat, demanding the destruction of Versailles, union of all ethnic Germans, and expansionist territory.",
-                "traits": [
-                  {
-                    "category": "Peace Treaties",
-                    "glyph": "law",
-                    "value": "Scrap Versailles (Pt 2)"
-                  },
-                  {
-                    "category": "Borders",
-                    "glyph": "leader",
-                    "value": "Greater Germany Union"
-                  },
-                  {
-                    "category": "Territory",
-                    "glyph": "people",
-                    "value": "Land & Colonies (Pt 3)"
-                  },
-                  {
-                    "category": "Armed Forces",
-                    "glyph": "clothes",
-                    "value": "National Conscript Army"
-                  }
-                ],
-                "takeaway": "Demanding the scrap of Versailles united angry veterans, conservatives, and middle-class nationalists behind Nazi meetings."
+                "badge": "Nationalist",
+                "summary": "Demanded revoking the Treaty of Versailles and uniting all Germans, rallying angry ex-soldiers.",
+                "title": "Anti-Versailles Grievances"
               },
               {
-                "short_label": "2. \"Socialist\" Planks",
-                "label": "Anti-Capitalist Populist Rhetoric (Points 11–17)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245,158,11,0.2)",
-                "summary": "Designed to lure working-class voters and struggling small shopkeepers away from trade unions and left-wing parties.",
-                "traits": [
-                  {
-                    "category": "Finance",
-                    "glyph": "law",
-                    "value": "End Unearned Income"
-                  },
-                  {
-                    "category": "Big Business",
-                    "glyph": "leader",
-                    "value": "Nationalise Big Trusts"
-                  },
-                  {
-                    "category": "Heavy Industry",
-                    "glyph": "people",
-                    "value": "Share Factory Profits"
-                  },
-                  {
-                    "category": "Welfare & Shops",
-                    "glyph": "language",
-                    "value": "Expanded Old-Age Pensions"
-                  }
-                ],
-                "takeaway": "Blending anti-capitalist shopkeeper slogans with nationalist pride widened Hitler’s audience across Bavaria’s lower-middle class."
+                "badge": "Populist",
+                "summary": "Promised old-age pensions and state profit-sharing in giant industries to attract workers and shopkeepers.",
+                "title": "Economic Pledges"
               },
               {
-                "short_label": "3. Racial Exclusion",
-                "label": "Racial Anti-Semitism & Central Power (Points 4–8, 23, 25)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "Defined German citizenship strictly by \"German blood\", scapegoating Jewish citizens and demanding authoritarian state control.",
-                "traits": [
-                  {
-                    "category": "Citizenship",
-                    "glyph": "people",
-                    "value": "German Blood Only (Pt 4)"
-                  },
-                  {
-                    "category": "Jewish Rights",
-                    "glyph": "law",
-                    "value": "Stripped of Citizenship"
-                  },
-                  {
-                    "category": "Food Crises",
-                    "glyph": "clothes",
-                    "value": "Deport Non-Citizens (Pt 7)"
-                  },
-                  {
-                    "category": "Press & State",
-                    "glyph": "leader",
-                    "value": "Censored Press & Strong Reich"
-                  }
-                ],
-                "takeaway": "Point 4 baked racial antisemitism into NSDAP membership rules from February 1920, long before Hitler seized national power."
+                "badge": "Racial",
+                "summary": "Barred Jewish people from citizenship, stripping voting rights and threatening expulsion during food shortages.",
+                "title": "Point 4 Exclusion"
               }
-            ]
+            ],
+            "discussion_prompt": "How did combining nationalist pride with anti-Jewish scapegoating widen the party’s appeal in 1920?",
+            "layout": "matrix",
+            "eyebrow": "Manifesto Analysis (Feb 1920)",
+            "title": "Three Appeals of the Twenty-Five Point Programme",
+            "placement": "stage",
+            "prose_hash": "e852d6af4386"
           }
         },
         {
@@ -11627,103 +11361,35 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even during those lean years, however, Hitler built a tight national election machine divided into thirty-five regional districts, each run by a loyal **Gauleiter**. Paid party membership climbed past 100,000 activists, especially among debt-hit northern farmers. When Wall Street crashed in October 1929, the NSDAP stood uniquely ready to exploit national despair.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Organisational Paradox",
-            "title": "The \"Lean Years\" Paradox (1924–28): Strong Machine vs. 2.6% Vote",
-            "default_index": 1,
-            "caption": "Compare the NSDAP’s chaotic 1924 ban, its nationwide reorganisation after 1925, and why Weimar economic recovery still starved the Nazis of votes in May 1928.",
-            "stops": [
+            "discussion_prompt": "Were the 1924–1928 Lean Years a period of Nazi failure or quiet preparation?",
+            "shift_nodes": [
               {
-                "short_label": "1. 1924 Ban & Split",
-                "label": "Post-Putsch Ban & Factional Chaos (1924)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239,68,68,0.2)",
-                "summary": "With Hitler imprisoned at Landsberg and the NSDAP banned nationwide, rival northern and southern nationalist factions splintered.",
-                "traits": [
-                  {
-                    "category": "Party Status",
-                    "glyph": "law",
-                    "value": "NSDAP Banned After Coup"
-                  },
-                  {
-                    "category": "Strategy",
-                    "glyph": "leader",
-                    "value": "Failed Armed Revolt"
-                  },
-                  {
-                    "category": "Internal Unity",
-                    "glyph": "people",
-                    "value": "Rival Splinter Groups"
-                  },
-                  {
-                    "category": "Dec 1924 Reichstag",
-                    "glyph": "language",
-                    "value": "Fell to 14 Seats (3.0%)"
-                  }
-                ],
-                "takeaway": "Rebuilding from a crushed Bavarian splinter group proved the Nazi Party needed nationwide leadership before any Depression struck."
+                "date": "Nov 1923",
+                "detail": "Police crushed the Munich Putsch, killing sixteen stormtroopers and ending street-revolt plans.",
+                "title": "Armed Coup Fails"
               },
               {
-                "short_label": "2. Rebuilt Machine",
-                "label": "Nationwide Party Reorganisation (1925–28)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245,158,11,0.2)",
-                "summary": "Re-founded in February 1925 and unified at Bamberg (1926), the NSDAP built a disciplined 35-Gau national structure ready for crisis.",
-                "traits": [
-                  {
-                    "category": "Regional Network",
-                    "glyph": "leader",
-                    "value": "35 Gaue & Gauleiter"
-                  },
-                  {
-                    "category": "Elite & Youth Wings",
-                    "glyph": "clothes",
-                    "value": "SS Bodyguard & Hitler Youth"
-                  },
-                  {
-                    "category": "Propaganda Chief",
-                    "glyph": "language",
-                    "value": "Goebbels in Berlin (1926)"
-                  },
-                  {
-                    "category": "Party Membership",
-                    "glyph": "people",
-                    "value": "100,000+ Card Members"
-                  }
-                ],
-                "takeaway": "Hitler’s Gauleiter network, SS bodyguard, and Bamberg leadership principle created a disciplined shadow state by 1926."
+                "date": "1924",
+                "detail": "Hitler turned his treason trial into publicity and vowed to seek legal elections.",
+                "title": "Trial & Mein Kampf"
               },
               {
-                "short_label": "3. May 1928 Slump",
-                "label": "Electoral Wilderness in Stresemann’s Prosperity (May 1928)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56,189,248,0.22)",
-                "summary": "Dawes Plan loans, rising wages, and Locarno stability kept urban voters loyal to moderate Weimar parties like the SPD.",
-                "traits": [
-                  {
-                    "category": "Nazi Vote Share",
-                    "glyph": "law",
-                    "value": "Just 2.6% (810,000 Votes)"
-                  },
-                  {
-                    "category": "Reichstag Seats",
-                    "glyph": "leader",
-                    "value": "12 Seats (vs SPD 153)"
-                  },
-                  {
-                    "category": "Voter Mood",
-                    "glyph": "people",
-                    "value": "Moderate Stability Preferred"
-                  },
-                  {
-                    "category": "Tactical Shift",
-                    "glyph": "language",
-                    "value": "Pivoted to Rural Farmers"
-                  }
-                ],
-                "takeaway": "Economic recovery under Stresemann kept extremism marginal at 2.6%, proving the NSDAP needed crisis to break through."
+                "date": "1925–1926",
+                "detail": "Formed the SS, crushed Strasser’s left wing at Bamberg, and appointed Goebbels.",
+                "title": "Party Rebuilt & United"
+              },
+              {
+                "date": "May 1928",
+                "detail": "Prosperity capped the Nazis at 12 seats, yet 100,000 members manned 35 districts.",
+                "title": "2.6% Vote, 35 Districts"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Strategy Shift (1923–1929)",
+            "title": "From Armed Putsch to National Election Machine",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Throughout 1923–1929, Aryan supremacy, anti-Semitism, Lebensraum, and total Führerprinzip obedience remained unchanged.",
+            "prose_hash": "402a66951522"
           }
         }
       ],
@@ -13526,105 +13192,29 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> President Hindenburg appointed Centre Party economist **Heinrich Brüning** as Chancellor. Determined to balance budgets, Brüning cut government wages, raised taxes, and slashed jobless benefits, earning bitter hatred as the **‘Hunger Chancellor’**. When MPs rejected his harsh cuts, Brüning bypassed parliament and governed through **Article 48** emergency presidential decrees.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Economic & Constitutional Chain",
-            "title": "From Slump to Presidential Rule under Brüning (1929–32)",
-            "default_index": 2,
-            "caption": "Click through each stage of the Great Depression to see how mass joblessness and Heinrich Brüning’s harsh spending cuts wrecked parliamentary democracy.",
-            "items": [
+            "discussion_prompt": "Did Brüning’s spending cuts or Article 48 decrees do more damage to Weimar democracy?",
+            "layout": "ripple",
+            "eyebrow": "Depression Ripples (1929–1932)",
+            "title": "From Wall Street Crash to Article 48 Rule",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Loans Recalled",
-                "title": "US Credit Freeze & Banking Collapse",
-                "dates": "Oct 1929 – July 1931",
-                "badge": "Output Down 40%",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Root Vulnerability",
-                    "value": "Short-Term US Loans"
-                  },
-                  {
-                    "label": "Business Failures",
-                    "value": "50,000+ Bankruptcies"
-                  },
-                  {
-                    "label": "Industrial Slump",
-                    "value": "Factory Output -40%"
-                  }
-                ],
-                "takeaway": "Fulfilling Stresemann’s warning that Germany was \"dancing on a volcano\", recalled US loans drained German banks and froze factory production."
+                "detail": "Recalled Dawes loans triggered bank failures, 50,000 bankruptcies, and a forty percent output drop.",
+                "horizon": "Immediate Shock",
+                "title": "US Loans Recalled (Oct 1929)"
               },
               {
-                "tab_label": "2. 6 Million Jobless",
-                "title": "Mass Unemployment & Urban Destitution",
-                "dates": "1930 – Winter 1932",
-                "badge": "6.1m Registered Jobless",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Registered Jobless",
-                    "value": "6 Million Workers"
-                  },
-                  {
-                    "label": "Coalition Collapse",
-                    "value": "Müller Cabinet Splits (Mar 30)"
-                  },
-                  {
-                    "label": "Social Impact",
-                    "value": "Dole Queues & Evictions"
-                  }
-                ],
-                "takeaway": "When the SPD-led Grand Coalition split over unemployment insurance in March 1930, Weimar lost its last working parliamentary majority."
+                "detail": "Joblessness surged from 1.3 million to six million, splitting the Grand Coalition in March 1930.",
+                "horizon": "Social Crisis",
+                "title": "Six Million Unemployed"
               },
               {
-                "tab_label": "3. \"Hunger Chancellor\"",
-                "title": "Heinrich Brüning’s Harsh Spending Cuts",
-                "dates": "March 1930 – May 1932",
-                "badge": "Wages & Dole Cut",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Public-Sector Pay",
-                    "value": "Slashed by up to 25%"
-                  },
-                  {
-                    "label": "Welfare & Taxes",
-                    "value": "Dole Cut • Taxes Raised"
-                  },
-                  {
-                    "label": "Public Nickname",
-                    "value": "\"The Hunger Chancellor\""
-                  }
-                ],
-                "takeaway": "Fearing another 1923 hyperinflation, Brüning cut government spending and benefits simultaneously—deepening poverty and alienating working- and middle-class voters."
-              },
-              {
-                "tab_label": "4. Article 48 Rule",
-                "title": "Sidelining the Reichstag by Presidential Decree",
-                "dates": "1930–1932",
-                "badge": "66 Decrees in 1932",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Emergency Decrees",
-                    "value": "5 (1930) → 44 (31) → 66 (32)"
-                  },
-                  {
-                    "label": "Reichstag Sitting Days",
-                    "value": "94 (1930) → Just 13 (1932)"
-                  },
-                  {
-                    "label": "Constitutional Effect",
-                    "value": "Democracy Bypassed"
-                  }
-                ],
-                "takeaway": "Relying on President Hindenburg’s Article 48 decrees normalised authoritarian rule from above well before January 1933."
+                "detail": "The ‘Hunger Chancellor’ cut wages and benefits, bypassing parliament through presidential emergency decrees.",
+                "horizon": "Political Fallout",
+                "title": "Brüning & Article 48"
               }
-            ]
+            ],
+            "prose_hash": "cb65a48790f7"
           }
         },
         {
@@ -13813,103 +13403,42 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Hitler had already won **13.4 million votes** against Hindenburg in the spring 1932 presidential race, yet Hindenburg still refused to make the ‘vulgar corporal’ Chancellor in July. Because Nazis and Communists together held over half of Reichstag seats, no democratic majority could govern—leaving Weimar’s survival to backroom intrigue.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Reichstag Breakthrough",
-            "title": "Nazi Electoral Surge: From Fringe to Largest Party (1928–July 1932)",
-            "default_index": 2,
-            "caption": "Slide across the three watershed Reichstag elections to trace how the Great Depression transformed the NSDAP from 12 seats into a 230-seat parliamentary giant.",
-            "stops": [
+            "discussion_prompt": "If Hitler had 230 seats in July 1932, why could he still not govern alone?",
+            "layout": "scale",
+            "eyebrow": "Reichstag Seat Surge",
+            "title": "From 12 Seats to Largest Party (1930–1932)",
+            "placement": "stage",
+            "bars": [
               {
-                "short_label": "1. May 1928 (2.6%)",
-                "label": "May 1928 Reichstag Election: Fringe Party",
                 "color": "#64748b",
-                "bg_color": "rgba(100,116,139,0.2)",
-                "summary": "During Weimar economic stability, extremists were marginalised while moderate coalition parties dominated parliament.",
-                "traits": [
-                  {
-                    "category": "NSDAP Votes",
-                    "glyph": "people",
-                    "value": "810,000 Votes (2.6%)"
-                  },
-                  {
-                    "category": "NSDAP Seats",
-                    "glyph": "leader",
-                    "value": "12 Reichstag Seats"
-                  },
-                  {
-                    "category": "KPD Strength",
-                    "glyph": "law",
-                    "value": "54 Communist Seats"
-                  },
-                  {
-                    "category": "Government",
-                    "glyph": "language",
-                    "value": "SPD-Led Grand Coalition"
-                  }
-                ],
-                "takeaway": "The 12-seat May 1928 result shows prosperous Weimar voters largely ignored Hitler before the Wall Street Crash."
+                "detail": "Tiny fringe presence before the Great Depression hit German employment.",
+                "label": "Pre-1930 NSDAP",
+                "percent": 5,
+                "value_label": "12 seats"
               },
               {
-                "short_label": "2. Sept 1930 (18.3%)",
-                "label": "September 1930 Election: Second-Largest Party",
                 "color": "#f59e0b",
-                "bg_color": "rgba(245,158,11,0.2)",
-                "summary": "Brüning’s decision to call snap elections amid rising unemployment handed the Nazis a ninefold jump in Reichstag seats.",
-                "traits": [
-                  {
-                    "category": "NSDAP Votes",
-                    "glyph": "people",
-                    "value": "6.4 Million Votes (18.3%)"
-                  },
-                  {
-                    "category": "NSDAP Seats",
-                    "glyph": "leader",
-                    "value": "107 Reichstag Seats"
-                  },
-                  {
-                    "category": "KPD Strength",
-                    "glyph": "law",
-                    "value": "77 Communist Seats"
-                  },
-                  {
-                    "category": "Government",
-                    "glyph": "language",
-                    "value": "Brüning Rules via Art. 48"
-                  }
-                ],
-                "takeaway": "spending cuts cuts and rising joblessness turned the Nazis into a protest magnet, jumping from 12 to 107 seats in September 1930."
+                "detail": "Ninefold jump amid Brüning’s cuts, mass joblessness, and Goebbels’ rallies.",
+                "label": "Sept 1930 NSDAP",
+                "percent": 47,
+                "value_label": "107 seats"
               },
               {
-                "short_label": "3. July 1932 (37.3%)",
-                "label": "July 1932 Election: Largest Party in the Reichstag",
+                "color": "#3b82f6",
+                "detail": "Nearly six million votes; combined with Nazis, blocked any democratic majority.",
+                "label": "1932 KPD (Communists)",
+                "percent": 43,
+                "value_label": "100 seats"
+              },
+              {
                 "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.22)",
-                "summary": "With 6 million unemployed, the Nazis became the largest party—and alongside the KPD held an anti-democratic majority that paralysed parliament.",
-                "traits": [
-                  {
-                    "category": "NSDAP Votes",
-                    "glyph": "people",
-                    "value": "13.7 Million Votes (37.3%)"
-                  },
-                  {
-                    "category": "NSDAP Seats",
-                    "glyph": "leader",
-                    "value": "230 Reichstag Seats"
-                  },
-                  {
-                    "category": "KPD Strength",
-                    "glyph": "law",
-                    "value": "89 Communist Seats"
-                  },
-                  {
-                    "category": "Hindenburg’s Reply",
-                    "glyph": "language",
-                    "value": "Refuses \"Vulgar Corporal\""
-                  }
-                ],
-                "takeaway": "Controlling 230 seats gave Hitler parliamentary blocking power, forcing Hindenburg’s conservative circle into backstairs talks."
+                "detail": "Largest Reichstag party after Hitler won 13.4 million presidential votes.",
+                "label": "July 1932 NSDAP",
+                "percent": 100,
+                "value_label": "230 seats (37.3%)"
               }
-            ]
+            ],
+            "prose_hash": "8a436d47ca88"
           }
         }
       ],
@@ -16259,105 +15788,34 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To calm Hindenburg’s distrust, Papen stressed that Nazis would fill only **three of eleven** cabinet ministers: Hitler, Wilhelm Frick, and Hermann Göring. By arguing that eight conservative cabinet ministers would outnumber and box in three Nazis, Papen won Hindenburg over. He boasted privately that conservatives would ‘push Hitler into a corner until he squeaks’.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Backstairs Intrigue",
-            "title": "The Four Key Players of January 1933: Who Put Hitler in Power?",
-            "default_index": 1,
-            "caption": "Click each conservative or Nazi figure to compare their motives, miscalculations, and role in the January 1933 palace conspiracy.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Hindenburg",
-                "title": "President Paul von Hindenburg",
-                "dates": "85-Year-Old Reich President",
-                "badge": "Constitutional Gatekeeper",
-                "color": "#64748b",
-                "bg_color": "rgba(100, 116, 139, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Constitutional Power",
-                    "value": "Appoints Chancellor & Art. 48"
-                  },
-                  {
-                    "label": "View of Hitler",
-                    "value": "Despised \"Bohemian Corporal\""
-                  },
-                  {
-                    "label": "Palace Circle",
-                    "value": "Swayed by Son Oskar & Papen"
-                  }
-                ],
-                "takeaway": "Reluctant to appoint Hitler in August and November 1932, the ageing Field Marshal finally yielded on 30 January 1933 when promised a conservative-dominated cabinet."
+                "badge": "President",
+                "summary": "Eighty-four-year-old gatekeeper swayed by son Oskar and Otto Meissner once conservatives outnumbered Nazis.",
+                "title": "Paul von Hindenburg"
               },
               {
-                "tab_label": "2. Von Papen",
-                "title": "Franz von Papen",
-                "dates": "Chancellor (Jun–Nov 32) • Vice-Chancellor",
-                "badge": "\"Squeeze Him Until He Squeaks\"",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Secret Pact",
-                    "value": "Schröder Villa (4 Jan 1933)"
-                  },
-                  {
-                    "label": "Cabinet Safeguard",
-                    "value": "Only 3 Nazis vs 8 Conservatives"
-                  },
-                  {
-                    "label": "Fatal Boast",
-                    "value": "\"Hired Him\" for Two Months"
-                  }
-                ],
-                "takeaway": "Blinded by aristocratic arrogance and thirst for revenge against Schleicher, Papen convinced Hindenburg that conservative ministers could tame Hitler as a figurehead."
+                "badge": "Schemer",
+                "summary": "Met Hitler at Schröder’s villa (4 January 1933), boasting eight conservatives would squeeze three Nazis.",
+                "title": "Franz von Papen"
               },
               {
-                "tab_label": "3. Von Schleicher",
-                "title": "General Kurt von Schleicher",
-                "dates": "Chancellor (2 Dec 1932 – 28 Jan 1933)",
-                "badge": "Outmanoeuvred General",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Failed Gambit",
-                    "value": "Offered Strasser Vice-Post"
-                  },
-                  {
-                    "label": "Elite Backlash",
-                    "value": "Junker Fury Over Estates"
-                  },
-                  {
-                    "label": "28 Jan Downfall",
-                    "value": "Denied Emergency Powers"
-                  }
-                ],
-                "takeaway": "Once Hindenburg refused Schleicher emergency powers to dissolve the Reichstag on 28 January 1933, Schleicher resigned—clearing the path for Papen’s deal."
+                "badge": "Outmanoeuvred",
+                "summary": "Failed to split the NSDAP via Strasser, angered Junker landowners, and resigned 28 January.",
+                "title": "Kurt von Schleicher"
               },
               {
-                "tab_label": "4. Adolf Hitler",
-                "title": "Adolf Hitler",
-                "dates": "Sworn in 30 January 1933",
-                "badge": "All-or-Nothing Gamble",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Nov 1932 Setback",
-                    "value": "Down 34 Seats to 196 MPs"
-                  },
-                  {
-                    "label": "Negotiating Stance",
-                    "value": "Refused Vice-Chancellorship"
-                  },
-                  {
-                    "label": "Key Nazi Posts",
-                    "value": "Chancellor, Interior & Prussia"
-                  }
-                ],
-                "takeaway": "Even after losing 2 million votes in November 1932, Hitler’s refusal to accept second place—paired with Frick and Göring controlling police powers—turned legal appointment into dictatorship."
+                "badge": "Uncompromising",
+                "summary": "Despite dropping to 196 MPs in November 1932, demanded Chancellorship alongside Frick and Göring.",
+                "title": "Adolf Hitler"
               }
-            ]
+            ],
+            "discussion_prompt": "Whose miscalculation mattered most in January 1933: Papen’s arrogance, Schleicher’s isolation, or Hindenburg’s distrust?",
+            "layout": "matrix",
+            "eyebrow": "Backstairs Intrigue (1932–Jan 1933)",
+            "title": "Four Key Players in the January 1933 Deal",
+            "placement": "stage",
+            "prose_hash": "b3ea6ebb2689"
           }
         },
         {
@@ -18564,105 +18022,37 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Backed by 50,000 SA stormtroopers sworn in as auxiliary police, officers arrested **over four thousand** Communist officials and anti-Nazi journalists within forty-eight hours. Emergency terror soon paved the way for the banning of other parties and trade unions. SA squads smashed union offices in **May 1933**, and a July law banned all other political parties, making Germany a **one-party state**.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Constitutional Breakdown",
-            "title": "From Chancellor to Absolute Führer: 4 Steps of Gleichschaltung (1933–34)",
-            "default_index": 0,
-            "caption": "Click through the four legal and violent turning points that dismantled the Weimar Constitution between February 1933 and August 1934.",
-            "items": [
+            "discussion_prompt": "Which step—the Enabling Act or the Night of the Long Knives—sealed Hitler’s absolute power?",
+            "nodes": [
               {
-                "tab_label": "1. Fire Decree (Feb 1933)",
-                "title": "Reichstag Fire Emergency Decree",
-                "dates": "28 February 1933",
-                "badge": "Civil Rights Suspended",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Legal Basis",
-                    "value": "Article 48 Decree"
-                  },
-                  {
-                    "label": "Liberties Ended",
-                    "value": "Speech, Press & Post"
-                  },
-                  {
-                    "label": "Immediate Arrests",
-                    "value": "4,000+ Communists"
-                  }
-                ],
-                "takeaway": "Signed by Hindenburg the morning after the Reichstag Fire, the decree suspended habeas corpus and allowed police and 50,000 SA auxiliaries to jail opponents without trial."
+                "date": "28 Feb 1933",
+                "title": "Reichstag Fire Decree",
+                "detail": "Article 48 suspended civil liberties; 50,000 SA auxiliaries helped arrest over 4,000 opponents.",
+                "hinge": "Paved way for Enabling Act"
               },
               {
-                "tab_label": "2. Enabling Act (Mar 1933)",
-                "title": "The Enabling Act at Kroll Opera",
-                "dates": "23–24 March 1933",
-                "badge": "444 to 94 Votes",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "March Election",
-                    "value": "43.9% Nazi Vote"
-                  },
-                  {
-                    "label": "Key Deal",
-                    "value": "Catholic Centre Backed"
-                  },
-                  {
-                    "label": "Sole Opposition",
-                    "value": "94 SPD Deputies"
-                  }
-                ],
-                "takeaway": "With Communist deputies locked up and SA stormtroopers intimidating the Kroll Opera House, parliament handed Hitler’s cabinet four years to make laws without Reichstag consent."
+                "date": "23 Mar 1933",
+                "title": "Enabling Act & Party Bans",
+                "detail": "Passed 444–94 at the Kroll Opera House, ending parliament before banning unions and rivals.",
+                "hinge": "Left Röhm’s SA as last threat"
               },
               {
-                "tab_label": "3. Gleichschaltung (May–Jul)",
-                "title": "Trade Unions & Rival Parties Crushed",
-                "dates": "2 May – 14 July 1933",
-                "badge": "One-Party State",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "2 May 1933",
-                    "value": "Trade Unions Seized"
-                  },
-                  {
-                    "label": "14 July 1933",
-                    "value": "Rival Parties Banned"
-                  },
-                  {
-                    "label": "Jan 1934",
-                    "value": "Länder Abolished"
-                  }
-                ],
-                "takeaway": "SA squads raided union offices and strikes were outlawed, regional state parliaments (Länder) were abolished, and Germany legally became a single-party dictatorship."
+                "date": "30 Jun 1934",
+                "title": "Night of the Long Knives",
+                "detail": "SS purged Röhm, Strasser, Schleicher, and roughly 400 rivals to secure regular army loyalty.",
+                "hinge": "Removed barrier before Hindenburg’s death"
               },
               {
-                "tab_label": "4. Purge & Oath (Jun–Aug 1934)",
-                "title": "Night of the Long Knives & Army Oath",
-                "dates": "30 June – 2 August 1934",
-                "badge": "Supreme Führer",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "30 June 1934",
-                    "value": "Röhm & ~400 Purged"
-                  },
-                  {
-                    "label": "2 August 1934",
-                    "value": "Hindenburg Dies (86)"
-                  },
-                  {
-                    "label": "Military Pledge",
-                    "value": "Personal Führer Oath"
-                  }
-                ],
-                "takeaway": "Purging Ernst Röhm’s radical SA won the regular army’s loyalty; hours after Hindenburg’s death, Hitler merged President and Chancellor and bound every soldier by personal oath."
+                "date": "2 Aug 1934",
+                "title": "Führer & Army Oath",
+                "detail": "On Hindenburg’s death, Hitler merged both offices and bound soldiers by personal oath."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Dictatorship Timeline (1933–1934)",
+            "title": "Four Steps from Chancellor to Absolute Führer",
+            "placement": "post_stage_5",
+            "prose_hash": "9e7eef40c8df"
           }
         },
         {
@@ -20346,105 +19736,37 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> After the ordinary Supreme Court acquitted three Communists in the Reichstag Fire trial, Hitler created the **People’s Court (<em>Volksgerichtshof</em>)** in April 1934 for political treason. Presided over by loyal Nazi judges such as **Otto Thierack** from 1936, trials were held in secret without juries or independent defence counsel, handing down harsh treason sentences.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Legal Breakdown",
-            "title": "Nazifying the Courts: How Law Became a Weapon of Terror (1933–39)",
-            "default_index": 0,
-            "caption": "Explore the four institutional changes that destroyed judicial independence and turned German courts into instruments of Nazi control.",
-            "items": [
+            "discussion_prompt": "Why did Hitler keep courtrooms open instead of letting the Gestapo handle every political case?",
+            "nodes": [
               {
-                "tab_label": "1. Lawyers’ League",
-                "title": "National Socialist League for the Maintenance of the Law",
-                "dates": "1933 onwards",
-                "badge": "Judges Coordinated",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Membership",
-                    "value": "Compulsory for Judges"
-                  },
-                  {
-                    "label": "Purges",
-                    "value": "Jewish & Democratic Jurists"
-                  },
-                  {
-                    "label": "Core Rule",
-                    "value": "Führer’s Will Above Law"
-                  }
-                ],
-                "takeaway": "Every judge and lawyer had to join the Nazi legal league, wear swastika insignia on courtroom robes, and judge cases according to Nazi racial and political goals."
+                "date": "1933",
+                "title": "Guilds Closed & Magistrates Purged",
+                "detail": "Free lawyers’ guilds were shut down, while Jewish and democratic magistrates were dismissed.",
+                "hinge": "Remaining jurists faced compulsory state alignment."
               },
               {
-                "tab_label": "2. Juries Abolished",
-                "title": "End of Trial by Jury & Judicial Safeguards",
-                "dates": "1933–1934",
-                "badge": "Zero Fair Trial",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Lay Juries",
-                    "value": "Abolished Nationwide"
-                  },
-                  {
-                    "label": "Acquitted Suspects",
-                    "value": "Re-Arrested by Gestapo"
-                  },
-                  {
-                    "label": "Sentence Review",
-                    "value": "Hitler Could Harshen"
-                  }
-                ],
-                "takeaway": "Independent lay juries were scrapped so state-vetted Nazi judges decided verdicts alone, while defendants acquitted in court could still be seized at the door by the Gestapo."
+                "date": "1933",
+                "title": "Nazi League for the Law",
+                "detail": "Judges and lawyers had to join and enforce Nazi racial policy above written statutes.",
+                "hinge": "Yet the Supreme Court still dared to acquit three Communists."
               },
               {
-                "tab_label": "3. People’s Court",
-                "title": "The Volksgerichtshof (People’s Court)",
-                "dates": "Established 24 April 1934",
-                "badge": "No Right of Appeal",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Bench Make-Up",
-                    "value": "2 Judges + 5 Nazis/SS"
-                  },
-                  {
-                    "label": "Jurisdiction",
-                    "value": "Political Treason Cases"
-                  },
-                  {
-                    "label": "Appeals",
-                    "value": "Strictly Forbidden"
-                  }
-                ],
-                "takeaway": "Created in Berlin after the Reichstag Fire trial embarrassed the regime, the People’s Court tried political opponents in secret or staged show trials with zero right of appeal."
+                "date": "April 1934",
+                "title": "Hitler Creates the People’s Court",
+                "detail": "Furious after the Reichstag Fire trial acquittals, Hitler set up a special treason court.",
+                "hinge": "Loyal Nazi jurists soon stripped away remaining safeguards."
               },
               {
-                "tab_label": "4. Capital Terror",
-                "title": "Otto Thierack & Expansion of the Death Penalty",
-                "dates": "1933–1939",
-                "badge": "Expanded Capital Crimes",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "1933 Death Crimes",
-                    "value": "3 Offences"
-                  },
-                  {
-                    "label": "People's Court",
-                    "value": "Secret Death Verdicts"
-                  },
-                  {
-                    "label": "Targeted Acts",
-                    "value": "Treason & Foreign Radio"
-                  }
-                ],
-                "takeaway": "Fanatical jurists such as Otto Thierack turned courtrooms into ideological theatres, punishing treason, illegal underground printing, and tuning into foreign radio with harsh prison or death sentences."
+                "date": "From 1936",
+                "title": "Secret Trials Under Otto Thierack",
+                "detail": "Presided over by Nazi judges, secret trials without juries or independent defence handed out harsh sentences."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Legal Coordination",
+            "title": "How the Nazis Destroyed Judicial Independence",
+            "placement": "stage",
+            "prose_hash": "1cf2a1efa1a8"
           }
         },
         {
@@ -22407,73 +21729,39 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Approved painters had to show heroic Aryan soldiers and peasant families, while Goebbels mocked confiscated modern canvases in Munich’s 1937 **Degenerate Art** exhibition. Jazz music and Bauhaus glass flats were replaced by Speer’s **monumental neoclassical architecture**. Pre-war German culture grew imposing in stone yet stripped of creative freedom.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Cultural Contrast",
-            "title": "Nazi Cultural Censorship: Banned \"Degenerate\" Arts ↔ Reich Chamber Approved Culture",
-            "default_index": 0,
-            "caption": "Slide or click to contrast the Weimar modernist works purged by Nazi censors with the state-approved art and architecture promoted by Goebbels and Speer.",
-            "stops": [
+            "discussion_prompt": "Why did the Nazis mock modern art in public exhibitions instead of simply locking it away?",
+            "layout": "clash",
+            "eyebrow": "Cultural Control",
+            "rows": [
               {
-                "short_label": "1. Banned \"Degenerate\" Culture",
-                "label": "Censored \"Degenerate\" Culture (Entartete Kunst)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Condemned as \"un-German\", Jewish, or Weimar decadence; purged through May 1933 student book burnings and mocked in the 1937 Munich Degenerate Art exhibition.",
-                "traits": [
-                  {
-                    "category": "Literature",
-                    "glyph": "language",
-                    "value": "20,000 Books Burned (Einstein, Marx)"
-                  },
-                  {
-                    "category": "Visual Art",
-                    "glyph": "people",
-                    "value": "Expressionism (Otto Dix & Klee)"
-                  },
-                  {
-                    "category": "Design",
-                    "glyph": "church",
-                    "value": "Bauhaus Modernist Architecture"
-                  },
-                  {
-                    "category": "Music",
-                    "glyph": "law",
-                    "value": "American Jazz & Mendelssohn Banned"
-                  }
-                ],
-                "takeaway": "Public book burnings and banned \"Degenerate Art\" shows warned writers and artists that independent criticism meant career ruin."
+                "a": "20,000 books by Einstein, Freud, Marx, and Remarque burned on 10 May 1933.",
+                "b": "Chamber-vetted writing praising German heritage and erasing Jewish or communist voices.",
+                "criterion": "Literature"
               },
               {
-                "short_label": "2. Reich Chamber Approved Culture",
-                "label": "Reich Chamber Approved Nazi Culture",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Enforced through compulsory Reich Chamber of Culture membership to glorify Aryan family life, military sacrifice, and eternal Reich power.",
-                "traits": [
-                  {
-                    "category": "Control",
-                    "glyph": "law",
-                    "value": "7-Branch Reich Chamber Vetting"
-                  },
-                  {
-                    "category": "Visual Art",
-                    "glyph": "people",
-                    "value": "Heroic Aryan Soldiers & Peasants"
-                  },
-                  {
-                    "category": "Architecture",
-                    "glyph": "church",
-                    "value": "Speer’s Neoclassical Stone Giants"
-                  },
-                  {
-                    "category": "Music & Film",
-                    "glyph": "leader",
-                    "value": "Wagner, Marches & Riefenstahl"
-                  }
-                ],
-                "takeaway": "Forced Reich Chamber membership meant radio, cinema, painting, and press all amplified the same state-approved heroic myths."
+                "a": "Confiscated modern paintings mocked at Munich’s 1937 Degenerate Art exhibition.",
+                "b": "Approved paintings glorifying heroic Aryan soldiers and sturdy peasant families.",
+                "criterion": "Visual Art"
+              },
+              {
+                "a": "Modern Bauhaus glass flats rejected as unwanted Weimar modernism.",
+                "b": "Albert Speer’s monumental neoclassical stone buildings projecting state power.",
+                "criterion": "Architecture"
+              },
+              {
+                "a": "Jazz music condemned alongside modern art and independent ideas.",
+                "b": "Imposing stone culture stripped of independent creative freedom.",
+                "criterion": "Music & Freedom"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Purged Weimar Culture",
+              "b": "Approved Nazi Culture"
+            },
+            "outcome": "Goebbels erased Weimar’s vibrant arts, leaving imposing architecture without creative freedom.",
+            "title": "Weimar Modernism vs State-Approved Nazi Culture",
+            "placement": "stage",
+            "prose_hash": "fb43ff424729"
           }
         }
       ],
@@ -24420,103 +23708,40 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Even citizens who disliked Nazi thuggery rarely risked open treason when SS camps and Gestapo informers punished dissent ruthlessly. Most everyday discontent stayed quiet **Passive Resistance**: everyday grumbling and public silence, anti-Nazi jokes, or dodging the ‘Heil Hitler’ salute. People voiced complaints only indoors once snooping **Block Wardens** were safely out of earshot.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Opposition Spectrum",
-            "title": "Pre-War Responses to Nazi Rule (1933–39): Active Resistance ↔ Dissent ↔ Non-Conformity",
-            "default_index": 0,
-            "caption": "Slide across the three tiers of pre-war German opposition to compare aims, methods, and why open revolt remained rare between 1933 and 1939.",
-            "stops": [
+            "discussion_prompt": "Why did church and youth defiance survive longer than underground socialist and communist cells?",
+            "right_flow": "Direct challenge to regime",
+            "layout": "pyramid",
+            "eyebrow": "Responses to Nazi Rule",
+            "left_flow": "Smaller numbers, highest risk",
+            "tiers": [
               {
-                "short_label": "1. Active Resistance",
-                "label": "Active Political Resistance (1933–39)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Underground socialist and communist networks sought to expose and undermine the dictatorship despite mass Gestapo arrests and SPD–KPD divisions.",
-                "traits": [
-                  {
-                    "category": "Groups",
-                    "glyph": "people",
-                    "value": "Exiled SPD (Sopade) & KPD Cells"
-                  },
-                  {
-                    "category": "Print",
-                    "glyph": "language",
-                    "value": "Prague Papers & Tarnschriften"
-                  },
-                  {
-                    "category": "Workplace",
-                    "glyph": "clothes",
-                    "value": "Factory Slow-Downs & Leaflets"
-                  },
-                  {
-                    "category": "State Action",
-                    "glyph": "law",
-                    "value": "Gestapo Informers & Camps"
-                  }
-                ],
-                "takeaway": "High-risk SPD and KPD leaflets proved total totalitarian control failed, even though Gestapo informants shattered cells quickly."
+                "rank": "Tier 1 • Fewest",
+                "title": "Underground Political Resistance",
+                "role": "Sopade couriers, SPD, and Communist cells ran factory slow-downs, sabotage, and secret leaflets.",
+                "badge": "Sabotage"
               },
               {
-                "short_label": "2. Open Pulpit Dissent",
-                "label": "Open Institutional Church Dissent (1934–39)",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "summary": "Protestant and Catholic clergy resisted Nazi interference in Christian doctrine, church youth groups, and racial policy rather than plotting armed overthrow.",
-                "traits": [
-                  {
-                    "category": "Protestant",
-                    "glyph": "church",
-                    "value": "Niemöller’s Confessing Church"
-                  },
-                  {
-                    "category": "Seminaries",
-                    "glyph": "language",
-                    "value": "Bonhoeffer at Finkenwalde"
-                  },
-                  {
-                    "category": "Catholic",
-                    "glyph": "leader",
-                    "value": "1937 Mit Brennender Sorge"
-                  },
-                  {
-                    "category": "State Action",
-                    "glyph": "law",
-                    "value": "800+ Pastors Arrested"
-                  }
-                ],
-                "takeaway": "Clerical protest saved church independence in places, yet rarely challenged Nazi foreign policy or early anti-Jewish decrees directly."
+                "rank": "Tier 2 • Targeted",
+                "title": "Open Pulpit Dissent",
+                "role": "Niemöller’s Confessing Church and Pius XI’s 1937 encyclical defended faith against Nazi interference.",
+                "badge": "Churches"
               },
               {
-                "short_label": "3. Youth & Private Grumbling",
-                "label": "Youth Non-Conformity & Everyday Grumbling (1936–39)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "summary": "Teenage subcultures rejected compulsory Hitler Youth drill while millions of adults mixed outward conformity with private jokes and grumbling.",
-                "traits": [
-                  {
-                    "category": "Working-Class",
-                    "glyph": "people",
-                    "value": "Edelweiss Pirates (Camping & Songs)"
-                  },
-                  {
-                    "category": "Middle-Class",
-                    "glyph": "clothes",
-                    "value": "Swing Youth (Jazz & English Style)"
-                  },
-                  {
-                    "category": "Everyday",
-                    "glyph": "language",
-                    "value": "Anti-Nazi Jokes & Silent Refusal"
-                  },
-                  {
-                    "category": "Surveillance",
-                    "glyph": "law",
-                    "value": "Local Block Wardens Watching"
-                  }
-                ],
-                "takeaway": "Edelweiss Pirates and Swing Youth demonstrated that thousands of young Germans quietly rejected Nazi regimentation."
+                "rank": "Tier 3 • Subcultures",
+                "title": "Youth Non-Conformity",
+                "role": "Edelweiss Pirates ambushed patrols while Swing Youth danced to banned Jazz and welcomed Jews.",
+                "badge": "1936–1939"
+              },
+              {
+                "rank": "Tier 4 • Majority",
+                "title": "Conformity & Private Grumbling",
+                "role": "Many welcomed jobs and pride; critics limited complaints to indoor jokes and dodging salutes.",
+                "badge": "Everyday"
               }
-            ]
+            ],
+            "title": "Conformity, Dissent and Resistance (1933–1939)",
+            "placement": "post_stage_5",
+            "prose_hash": "0bb12c9e6c53"
           }
         },
         {
@@ -27023,103 +26248,35 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Marriage-loan wives were allowed back into paid jobs in 1937 to fill factory benches. Next, the regime introduced a **Compulsory Duty Year**—a policy forcing young women to work on farms or in factories and domestic service. Overall female employment went up, rising from **11.6 million to 14.6 million** by 1939, proving rearmament outweighed domestic ideology.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Policy Shift (1919–1939)",
-            "title": "Women in Germany: Weimar Emancipation ↔ Nazi Domesticity ↔ Rearmament U-Turn",
-            "default_index": 2,
-            "caption": "Slide across the three eras to see how Four-Year Plan labour shortages forced the Nazis to reverse their own 1933 ban on married women working.",
-            "stops": [
+            "discussion_prompt": "Does the rise in female employment by 1939 prove the Nazis abandoned their core beliefs about women?",
+            "shift_nodes": [
               {
-                "short_label": "1. Weimar (1919–32)",
-                "label": "Weimar 'New Woman' (1919–32)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56,189,248,0.2)",
-                "summary": "Equal voting rights under Article 109, 100,000 female teachers and 3,000 doctors, alongside urban cultural independence.",
-                "traits": [
-                  {
-                    "category": "Politics",
-                    "glyph": "law",
-                    "value": "Vote at 20 & ~10% Reichstag"
-                  },
-                  {
-                    "category": "Professions",
-                    "glyph": "leader",
-                    "value": "Civil Service, Law & Medicine"
-                  },
-                  {
-                    "category": "Birth Rate",
-                    "glyph": "people",
-                    "value": "Fell from 2m to ~1m/yr"
-                  },
-                  {
-                    "category": "Nazi View",
-                    "glyph": "flag",
-                    "value": "Condemned as 'Decadent'"
-                  }
-                ],
-                "takeaway": "Weimar’s constitutional freedoms transformed urban women’s public lives, fuelling traditional conservative anxiety across rural Germany."
+                "date": "1933",
+                "detail": "Thousands of female doctors, teachers, and civil servants were sacked; university intake capped at 10%.",
+                "title": "Professions Purged & Uni Cap"
               },
               {
-                "short_label": "2. Early Nazi (1933–36)",
-                "label": "Kinder, Küche, Kirche (1933–36)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245,158,11,0.2)",
-                "summary": "Professional women purged from law, medicine, and civil service; 1,000-mark Marriage Loans required brides to leave paid jobs.",
-                "traits": [
-                  {
-                    "category": "Professions",
-                    "glyph": "law",
-                    "value": "Judges/Doctors Sacked; 10% Uni Cap"
-                  },
-                  {
-                    "category": "Incentives",
-                    "glyph": "coin",
-                    "value": "1,000 RM Loan (25% off/child)"
-                  },
-                  {
-                    "category": "Organisation",
-                    "glyph": "people",
-                    "value": "6m in NS-Frauenschaft"
-                  },
-                  {
-                    "category": "Eugenics",
-                    "glyph": "shield",
-                    "value": "1933 Sterilisation & 1935 Health Law"
-                  }
-                ],
-                "takeaway": "Marriage loans and the \"Kinder, Küche, Kirche\" ideal pushed middle-class women from professions back toward home and motherhood."
+                "date": "From 1936",
+                "detail": "Göring’s rapid military rearmament created acute labour shortages across German industry.",
+                "title": "Four-Year Plan Shortages"
               },
               {
-                "short_label": "3. Rearmament (1937–39)",
-                "label": "Four-Year Plan Reversal (1937–39)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239,68,68,0.2)",
-                "summary": "Conscription and munitions factories created acute labour shortages, forcing the regime to pull women back into factories and farms.",
-                "traits": [
-                  {
-                    "category": "1937 Rule Change",
-                    "glyph": "coin",
-                    "value": "Marriage-Loan Wives Allowed to Work"
-                  },
-                  {
-                    "category": "1938 Pflichtjahr",
-                    "glyph": "flag",
-                    "value": "Compulsory 1-Yr Farm/Domestic Duty"
-                  },
-                  {
-                    "category": "Female Workforce",
-                    "glyph": "people",
-                    "value": "Rose from 11.6m to 14.6m (37%)"
-                  },
-                  {
-                    "category": "Contradiction",
-                    "glyph": "scale",
-                    "value": "Ideology Bowed to War Economy"
-                  }
-                ],
-                "takeaway": "World War Two preparations reversed early Nazi ideology as munitions factories desperately recalled millions of women to work."
+                "date": "1937",
+                "detail": "Wives on marriage loans were allowed back into paid work to fill factory benches.",
+                "title": "Marriage-Loan Rule Reversed"
+              },
+              {
+                "date": "By 1939",
+                "detail": "A Compulsory Duty Year lifted overall female employment from 11.6 million to 14.6 million.",
+                "title": "Duty Year & 14.6m Workers"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Policy U-Turn",
+            "title": "From Workplace Purges to War Factories (1933–1939)",
+            "placement": "stage",
+            "continuity_anchor": "Women’s choices stayed tied to Nazi state goals—first freed for unemployed men, then conscripted for war.",
+            "prose_hash": "0bfff25427c0"
           }
         }
       ],
@@ -28819,105 +27976,34 @@
           "act": 5,
           "act_title": "Stage 5: Indoctrinating the Curriculum & Elite Schools",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Curriculum Audit",
-            "title": "Rewriting the German School Timetable (1933–1939)",
-            "default_index": 0,
-            "caption": "Click each subject to see how Bernhard Rust’s Education Ministry redesigned lessons to prepare children for racial hierarchy and war.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Eugenics & Biology",
-                "title": "Racial Science (Rassenkunde) & Eugenics",
-                "dates": "Compulsory from Sept 1933",
-                "badge": "Core Ideological Pillar",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Key Content",
-                    "value": "Hereditary Laws & Skull Calipers"
-                  },
-                  {
-                    "label": "Racial Ranking",
-                    "value": "Aryan 'Herrenvolk' vs 'Untermenschen'"
-                  },
-                  {
-                    "label": "Marriage Rule",
-                    "value": "Shun 'Racial Defilement'"
-                  }
-                ],
-                "takeaway": "Pupils were taught Social Darwinism and Nuremberg racial charts as 'scientific fact' to justify forced sterilisation and antisemitic exclusion."
+                "badge": "Racial Biology",
+                "summary": "Compulsory lessons taught pupils to measure skulls with callipers and absorb racial pride.",
+                "title": "Skull Measurements & Race"
               },
               {
-                "tab_label": "2. History & Geography",
-                "title": "Nationalist Myth & Lebensraum",
-                "dates": "Ministry Approved Textbooks",
-                "badge": "Grievance & Expansion",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "History Focus",
-                    "value": "1918 'Stab-in-the-Back' & Versailles"
-                  },
-                  {
-                    "label": "Geography Focus",
-                    "value": "Lost 1919 Lands & Eastern Lebensraum"
-                  },
-                  {
-                    "label": "Hero Cult",
-                    "value": "Hitler Cast as National Saviour"
-                  }
-                ],
-                "takeaway": "History framed German survival as an existential racial struggle, while Geography mapped Eastern Europe as rightful living space for German farmers."
+                "badge": "History",
+                "summary": "Rewritten textbooks framed history as struggle against Jewish enemies and praised eastern expansion.",
+                "title": "Struggle & Living Space"
               },
               {
-                "tab_label": "3. Maths & Science",
-                "title": "Weaponised Arithmetic & Applied Physics",
-                "dates": "1935–1939 Syllabuses",
-                "badge": "War & Eugenic Sums",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Maths Word Problems",
-                    "value": "Cost of Asylums vs Marriage Loans"
-                  },
-                  {
-                    "label": "Ballistics",
-                    "value": "Bomber Fuel, Range & Shell Angles"
-                  },
-                  {
-                    "label": "Chemistry",
-                    "value": "Poison Gas, Air-Raid & Synthetics"
-                  }
-                ],
-                "takeaway": "Even neutral calculation exercises conditioned pupils to view disabled citizens as a financial burden ('60,000 RM') and modern warfare as routine."
+                "badge": "Maths & PE",
+                "summary": "PE doubled to 15%; maths set bombing trajectory sums and costs of disabled care.",
+                "title": "Bombs, Budgets & 15% Sport"
               },
               {
-                "tab_label": "4. PE & Napolas",
-                "title": "15% Physical Timetable & Elite Cadet Schools",
-                "dates": "Napolas & Adolf Hitler Schools",
-                "badge": "Future Commanders",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "PE Allocation",
-                    "value": "Doubled to 5 Hours / 15% of Week"
-                  },
-                  {
-                    "label": "Boys vs Girls",
-                    "value": "Boxing/Rifles vs Domestic Cookery"
-                  },
-                  {
-                    "label": "Elite Boarding",
-                    "value": "SS-Backed Napolas Cadet Academies"
-                  }
-                ],
-                "takeaway": "Hitler demanded 'strong and nimble' bodies before intellectual study; failing PE could bar graduation, while Napolas groomed ruthless future SS and army leaders."
+                "badge": "Napolas",
+                "summary": "SS-supervised academies trained handpicked boys as ruthless future military and party commanders.",
+                "title": "Elite SS Boarding Schools"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Nazi educators alter mathematics and physical education alongside history and biology?",
+            "layout": "matrix",
+            "eyebrow": "Nazified Schooling",
+            "title": "Bernhard Rust’s Rewritten Curriculum (1933–1939)",
+            "placement": "stage",
+            "prose_hash": "d5cb36da15be"
           }
         }
       ],
@@ -30635,105 +29721,42 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet **Nazi** claims of ‘full employment’ relied heavily on **invisible unemployment** hidden by statistical tricks. **Jews and Women** pushed out of civil service, legal, medical, and teaching jobs were excluded from jobless counts. Poorly paid RAD recruits, part-time workers counted as full-time, and concentration camp prisoners were omitted too.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Statistical Reality Check",
-            "title": "Unmasking 'Invisible Unemployment' & Worker Living Standards (1933–39)",
-            "default_index": 0,
-            "caption": "Official registered unemployment plunged from 6.0m (Jan 1933) to 302,000 (Jan 1939)—click each card to examine what official statistics concealed.",
-            "items": [
+            "discussion_prompt": "How much of Hitler’s fall in unemployment came from real jobs versus statistical tricks?",
+            "layout": "scale",
+            "eyebrow": "Invisible Unemployment",
+            "title": "Rearmament, Conscription and Official Job Figures",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Excluded Groups",
-                "title": "Purged Jews & Married Women Erased from Counts",
-                "dates": "1933–1938 Registers",
-                "badge": "Statistical Manipulation",
                 "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Civil Service & Law",
-                    "value": "Jews Sacked & Uncounted"
-                  },
-                  {
-                    "label": "Marriage Loans",
-                    "value": "hundreds of thousands of Women Left Jobs"
-                  },
-                  {
-                    "label": "Part-Time Rule",
-                    "value": "1 Hour/Week Counted as 'Employed'"
-                  }
-                ],
-                "takeaway": "Hundreds of thousands of dismissed Jewish professionals and married women pushed out of work were simply deleted from official jobless registers."
+                "detail": "Registered unemployed workers when Hitler took office in January 1933.",
+                "label": "Jobless (Jan 1933)",
+                "percent": 100,
+                "value_label": "Over 6 million"
               },
               {
-                "tab_label": "2. Conscription & RAD",
-                "title": "Drafting Young Men Off the Labour Market",
-                "dates": "Mar & Jul 1935 Laws",
-                "badge": "1.9 Million Absorbed",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Wehrmacht (1939)",
-                    "value": "1.4 Million Conscripts"
-                  },
-                  {
-                    "label": "RAD Barracks",
-                    "value": "400,000+ Men Aged 18–25"
-                  },
-                  {
-                    "label": "Concentration Camps",
-                    "value": "Prisoners Omitted from Totals"
-                  }
-                ],
-                "takeaway": "Restoring military conscription in March 1935 and compulsory RAD service in July 1935 removed nearly two million young men from civilian job queues."
-              },
-              {
-                "tab_label": "3. Rearmament Boom",
-                "title": "Deficit Arms Spending & Mefo Bills",
-                "dates": "3.5bn RM (1933) → 26bn RM (1938)",
-                "badge": "War-Driven Jobs",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Arms Budget",
-                    "value": "7x Surge to 26bn Marks (1938)"
-                  },
-                  {
-                    "label": "Winners",
-                    "value": "Krupp, IG Farben & Aircraft Workers"
-                  },
-                  {
-                    "label": "Losers",
-                    "value": "Small Consumer Shops Squeezed"
-                  }
-                ],
-                "takeaway": "Genuine job creation came overwhelmingly from heavy rearmament (coal, steel, chemicals, Luftwaffe plants) rather than civilian consumer prosperity."
-              },
-              {
-                "tab_label": "4. Wages & Hours",
-                "title": "Longer Hours, Frozen Pay Rates & Zero Volkswagens",
-                "dates": "1933–1939 Workplace Reality",
-                "badge": "Lost Freedom",
                 "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Working Week",
-                    "value": "43 hrs (1933) → 49 hrs (1939)"
-                  },
-                  {
-                    "label": "Bargaining Rights",
-                    "value": "Strikes Banned & Arbeitsbuch Tied"
-                  },
-                  {
-                    "label": "KdF Cars Delivered",
-                    "value": "0 Civilian Cars (336,000 Savers)"
-                  }
-                ],
-                "takeaway": "Take-home pay rose mainly through overtime while hourly rates stayed frozen near Depression levels, food prices climbed, and 0 savers ever received a Volkswagen."
+                "detail": "Excluded purged Jews, women, poorly paid RAD recruits, part-timers, and prisoners.",
+                "label": "Official Jobless (1939)",
+                "percent": 5,
+                "value_label": "Under 300,000"
+              },
+              {
+                "color": "#94a3b8",
+                "detail": "Versailles limit in 1933, when state arms spending stood at 1.9 billion marks.",
+                "label": "Army Strength (1933)",
+                "percent": 2,
+                "value_label": "100,000"
+              },
+              {
+                "color": "#f59e0b",
+                "detail": "Created by 1935 conscription as 1938 arms spending surged to 26 billion marks.",
+                "label": "Army Conscripts (1939)",
+                "percent": 23,
+                "value_label": "1.4 million"
               }
-            ]
+            ],
+            "prose_hash": "1cddde3fd8a4"
           }
         },
         {
@@ -32826,103 +31849,34 @@
           "act": 1,
           "act_title": "Stage 1: Aryan Supremacy & The April Anti-Jewish Boycott",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Cumulative Radicalisation (1933–1939)",
-            "title": "Escalation of Anti-Jewish Persecution: Exclusion → Stripped Rights → State Terror",
-            "default_index": 0,
-            "caption": "Slide across the three pre-war turning points to trace how persecution escalated from economic boycotts to legal statelessness and violent pogroms.",
-            "stops": [
+            "discussion_prompt": "How did laws like the Nuremberg decrees prepare German society to accept open violence in 1938?",
+            "layout": "ripple",
+            "eyebrow": "Escalating Persecution",
+            "title": "From Boycotts to State Terror (1933–1939)",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "short_label": "1. Early Purges (1933)",
-                "label": "Boycott & Professional Purges (1933)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245,158,11,0.2)",
-                "summary": "SA intimidation outside Jewish shops on 1 April 1933 followed six days later by statutory dismissal from state jobs.",
-                "traits": [
-                  {
-                    "category": "1 Apr 1933",
-                    "glyph": "flag",
-                    "value": "SA Nationwide 1-Day Shop Boycott"
-                  },
-                  {
-                    "category": "7 Apr 1933",
-                    "glyph": "law",
-                    "value": "Civil Service Act ('Aryan Paragraph')"
-                  },
-                  {
-                    "category": "Professions",
-                    "glyph": "leader",
-                    "value": "Jewish Judges, Teachers & Doctors Barred"
-                  },
-                  {
-                    "category": "Public Space",
-                    "glyph": "people",
-                    "value": "Local Council Park & Pool Bans"
-                  }
-                ],
-                "takeaway": "1933 street boycotts and civil-service purges signalled that antisemitic hatred was now official government policy."
+                "detail": "SA shop boycotts and Civil Service dismissals struck Jews; 400,000 disabled people faced forced sterilisation.",
+                "horizon": "1933 • Early Purges",
+                "title": "Boycotts, Dismissals & Sterilisation"
               },
               {
-                "short_label": "2. Nuremberg Laws (1935)",
-                "label": "Legal Codification at Nuremberg (Sept 1935)",
-                "color": "#a855f7",
-                "bg_color": "rgba(168,85,247,0.2)",
-                "summary": "Persecution enshrined into Reich constitutional law, defining Jewishness by grandparent ancestry rather than religious belief.",
-                "traits": [
-                  {
-                    "category": "Citizenship Law",
-                    "glyph": "law",
-                    "value": "Stripped of Reich Citizenship & Vote"
-                  },
-                  {
-                    "category": "Blood Law",
-                    "glyph": "shield",
-                    "value": "Marriage & Sex with Aryans Criminalised"
-                  },
-                  {
-                    "category": "Ancestry Rule",
-                    "glyph": "people",
-                    "value": "3–4 Jewish Grandparents = 'Full Jew'"
-                  },
-                  {
-                    "category": "1936 Pause",
-                    "glyph": "flag",
-                    "value": "Signs Temporarily Hidden for Berlin Olympics"
-                  }
-                ],
-                "takeaway": "The 1935 Nuremberg Laws stripped Jewish citizens of legal protection, turning racism into systematic constitutional bureaucracy."
+                "detail": "30,000 Roma faced internment; Paragraph 175 convicted nearly 50,000 gay men, sending up to 15,000 to camps.",
+                "horizon": "1933–1935 • Minorities",
+                "title": "Roma, Slavs & Gay Men Targeted"
               },
               {
-                "short_label": "3. Terror & Flight (1938–39)",
-                "label": "Aryanisation, Kristallnacht & Forced Flight (1938–39)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239,68,68,0.22)",
-                "summary": "Compulsory property registration and 'J' passports culminated in nationwide synagogue burnings, mass camp arrests, and forced emigration.",
-                "traits": [
-                  {
-                    "category": "9–10 Nov 1938",
-                    "glyph": "flag",
-                    "value": "Kristallnacht: Synagogues Burned, 91 Killed"
-                  },
-                  {
-                    "category": "Mass Internment",
-                    "glyph": "shield",
-                    "value": "30,000 Men Sent to Dachau/Buchenwald/Sachsenhausen"
-                  },
-                  {
-                    "category": "Economic Ruin",
-                    "glyph": "coin",
-                    "value": "1bn RM Collective Fine & Forced Aryanisation"
-                  },
-                  {
-                    "category": "Forced Exodus",
-                    "glyph": "people",
-                    "value": "Heydrich Emigration Office; >250,000 Flee by Sept 1939"
-                  }
-                ],
-                "takeaway": "By 1938 Kristallnacht crossed from economic exclusion into coordinated SS arson, mass camp arrests, and state-extorted fines."
+                "detail": "Jews lost German citizenship and voting rights, while marriage or sex with Aryans became illegal.",
+                "horizon": "Sept 1935 • Legal Exclusion",
+                "title": "The Nuremberg Racial Laws"
+              },
+              {
+                "detail": "Over 1,000 synagogues burned and 30,000 men were jailed; Aryanisation and fines drove half to flee.",
+                "horizon": "1938–1939 • Violent Terror",
+                "title": "Kristallnacht, Fines & Forced Flight"
               }
-            ]
+            ],
+            "prose_hash": "82c40c754779"
           }
         },
         {

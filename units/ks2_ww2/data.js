@@ -234,70 +234,29 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<span class=\"para-ref\">[1.5]</span> On **1 September 1939**, Britain switched off its lights under strict **Blackout** rules. Streetlights went dark, and car headlamps wore narrow slotted hoods. Families hung thick black curtains so German night bombers could not spot cities below.<br><br><span class=\"para-ref\">[1.6]</span> Councils painted white stripes along kerbs, trees, and lampposts to guide pedestrians in pitch-dark streets. Over 1.4 million volunteer **ARP wardens** patrolled in black steel helmets painted with a white \"W\". Whenever light shone out, they called, <em>\"Put that light out!\"</em>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "KS2 Interactive Home Front Inspector",
-            "title": "1 September 1939: How Families & Wardens Blacked Out Every Street",
-            "default_index": 0,
-            "caption": "Click or slide across the three defences to inspect how ordinary British streets hid from night bombers.",
-            "stops": [
+            "discussion_prompt": "Why might walking to a friend's house during the Blackout feel tricky?",
+            "placement": "stage",
+            "layout": "matrix",
+            "title": "1 September 1939: How Britain Blacked Out",
+            "eyebrow": "Home Front Defences",
+            "cards": [
               {
-                "short_label": "1. Blackout Windows",
-                "label": "Thick Black Curtains & Criss-Cross Window Tape",
-                "color": "#1d4ed8",
-                "bg_color": "rgba(29, 78, 216, 0.16)",
-                "summary": "Every window and skylight had to be covered from sunset so not a single chink of light guided enemy bombers overhead.",
-                "traits": [
-                  {
-                    "icon": "shield",
-                    "category": "Heavy Curtains",
-                    "value": "Blocked indoor lamplight from shining into the night sky"
-                  },
-                  {
-                    "icon": "home",
-                    "category": "Gummed Paper Tape",
-                    "value": "Stopped glass panes shattering into sharp flying splinters"
-                  }
-                ]
+                "badge": "Inside Homes",
+                "summary": "Families covered windows so German night bombers could not spot cities.",
+                "title": "Thick Black Curtains"
               },
               {
-                "short_label": "2. Pitch-Dark Streets",
-                "label": "Dimmed Headlights & White-Striped Pavements",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.16)",
-                "summary": "Council workers switched off streetlamps, fitted hooded slits over car headlights, and painted white stripes at street level.",
-                "traits": [
-                  {
-                    "icon": "road",
-                    "category": "White Kerbs & Trees",
-                    "value": "Guided pedestrians safely along pitch-black pavements"
-                  },
-                  {
-                    "icon": "car",
-                    "category": "Slotted Headlamps",
-                    "value": "Pointed a dim beam downwards so pilots above saw nothing"
-                  }
-                ]
+                "badge": "On Streets",
+                "summary": "Streetlights went dark, headlamps wore hoods, and kerbs had white stripes.",
+                "title": "Dark Roads and White Stripes"
               },
               {
-                "short_label": "3. 1.4M ARP Wardens",
-                "label": "Volunteer Air Raid Wardens on Night Patrol",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.16)",
-                "summary": "Over 1.4 million local ARP volunteers wore steel helmets marked W, blew whistles, and called \"Put that light out!\"",
-                "traits": [
-                  {
-                    "icon": "users",
-                    "category": "Neighbourhood Patrol",
-                    "value": "Checked every street’s curtains and guided families to shelter"
-                  },
-                  {
-                    "icon": "bell",
-                    "category": "Warning Signals",
-                    "value": "Wailing siren = Take Cover • Wooden rattle = Gas Alert"
-                  }
-                ]
+                "badge": "On Patrol",
+                "summary": "Volunteers in steel helmets with a white 'W' called, 'Put that light out!'",
+                "title": "1.4 Million ARP Wardens"
               }
-            ]
+            ],
+            "prose_hash": "10604c0d44ea"
           }
         }
       ],
@@ -4769,70 +4728,33 @@ window.UNIT_DATA = {
           "isReversed": true,
           "content": "<span class=\"para-ref\">[6.3]</span> Across Britain, officials gave out **over 2 million** corrugated steel **Anderson shelters**. Poorer families with gardens received them free. Families dug a pit **3 feet deep** and piled 15 inches of soil on top to block blasts.<br><br><span class=\"para-ref\">[6.4]</span> Millions of city families had no garden. From 1941, families without gardens received an indoor **Morrison shelter** — a strong steel-mesh indoor table cage. Families ate meals on top of it like a dining table by day and slept inside at night.",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "KS2 Shelter Engineering Explorer",
-            "title": "Three Ways British Families Sheltered During the Blitz (1940–41)",
-            "default_index": 0,
-            "caption": "Compare how families with gardens, families without gardens, and inner-city Londoners stayed safe during night raids.",
-            "stops": [
+            "discussion_prompt": "Which shelter would you rather sleep inside during an air raid, and why?",
+            "sides": {
+              "a": "Anderson Shelter",
+              "b": "Morrison Shelter"
+            },
+            "rows": [
               {
-                "short_label": "1. Anderson Shelter",
-                "label": "Garden Anderson Shelter (From 1939)",
-                "color": "#15803d",
-                "bg_color": "rgba(21, 128, 61, 0.16)",
-                "summary": "Six curved corrugated steel sheets bolted together, sunk 3 feet into the back garden and covered with 15 inches of soil.",
-                "traits": [
-                  {
-                    "icon": "shield",
-                    "category": "Blast Protection",
-                    "value": "Thick earth cushioned shockwaves and stopped sharp shrapnel"
-                  },
-                  {
-                    "icon": "snowflake",
-                    "category": "Night Conditions",
-                    "value": "Cold and damp in winter—families brought blankets and flasks"
-                  }
-                ]
+                "a": "Over 2 million given free to poorer garden homes.",
+                "b": "From 1941, given to city families without gardens.",
+                "criterion": "Who Got It"
               },
               {
-                "short_label": "2. Morrison Cage",
-                "label": "Indoor Steel Morrison Table Shelter (From 1941)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.16)",
-                "summary": "Designed for terraced houses and flats with no garden—a heavy steel-topped cage that doubled as a kitchen table by day.",
-                "traits": [
-                  {
-                    "icon": "home",
-                    "category": "Ceiling Collapse Shield",
-                    "value": "Thick steel roof and wire-mesh sides protected sleepers indoors"
-                  },
-                  {
-                    "icon": "users",
-                    "category": "Warmth Indoors",
-                    "value": "Warmer and drier than a muddy winter garden shelter"
-                  }
-                ]
+                "a": "Corrugated steel sunk 3 feet deep under soil.",
+                "b": "A strong steel-mesh cage inside the house.",
+                "criterion": "How It Looked"
               },
               {
-                "short_label": "3. Tube Platforms",
-                "label": "Deep London Underground Stations",
-                "color": "#b45309",
-                "bg_color": "rgba(180, 83, 9, 0.16)",
-                "summary": "Up to 177,000 Londoners sheltered nightly on deep Underground platforms fitted with triple-tier bunks and WVS tea stalls.",
-                "traits": [
-                  {
-                    "icon": "train",
-                    "category": "Deep Below Streets",
-                    "value": "Tens of feet of London clay muffled bomb blasts overhead"
-                  },
-                  {
-                    "icon": "heart",
-                    "category": "Community Spirit",
-                    "value": "Singing, first-aid posts, and hot sweet tea kept spirits high"
-                  }
-                ]
+                "a": "15 inches of soil on top blocked blasts.",
+                "b": "Families ate on top and slept inside at night.",
+                "criterion": "Day & Night"
               }
-            ]
+            ],
+            "title": "Garden Anderson vs Indoor Morrison Shelters",
+            "layout": "clash",
+            "eyebrow": "Blitz Shelter Choices",
+            "placement": "stage",
+            "prose_hash": "c1312e1210ef"
           }
         },
         {
@@ -5746,70 +5668,29 @@ window.UNIT_DATA = {
           "isReversed": true,
           "content": "<span class=\"para-ref\">[7.3]</span> Everyone received a paper **ration book** filled with **coupons** for local shops. Shopkeepers snipped a coupon each week. One adult's weekly ration allowed one fresh egg, 50g of butter, and two rashers of bacon. Families also received 50g of cheese and tinned Spam.<br><br><span class=\"para-ref\">[7.4]</span> Expectant mothers and young children received green books for extra free milk, cod liver oil, and concentrated orange juice. Wasting food became a crime, and inspectors caught cheats trading illegally on the **Black Market**.",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "KS2 Wartime Kitchen Explorer",
-            "title": "Fair Shares for All: Ration Books vs Unrationed Allotments",
-            "default_index": 0,
-            "caption": "Explore how weekly ration coupons and 1.4 million allotments kept rich and poor children healthy.",
-            "stops": [
+            "discussion_prompt": "Why did eating less sugar and more garden vegetables help wartime children?",
+            "placement": "post_stage_5",
+            "layout": "ripple",
+            "eyebrow": "Fair Shares for All",
+            "title": "How Wartime Rationing Changed Food and Health",
+            "bands": [
               {
-                "short_label": "1. Adult Ration Book",
-                "label": "Buff Ration Book: Typical Adult Weekly Share",
-                "color": "#b45309",
-                "bg_color": "rgba(180, 83, 9, 0.16)",
-                "summary": "Every shopper registered with local grocers who snipped or stamped coupons—money alone could not buy extra bacon or sugar.",
-                "traits": [
-                  {
-                    "icon": "scale-balanced",
-                    "category": "Weekly Fats & Meat",
-                    "value": "1 fresh egg, 2oz butter, 2oz cheese, and 4oz bacon (~4 rashers)"
-                  },
-                  {
-                    "icon": "utensils",
-                    "category": "Store-Cupboard Swap",
-                    "value": "8oz sugar, 2oz tea, plus tins of dried egg powder for baking"
-                  }
-                ]
+                "detail": "With over 70% of food imported, U-boat attacks led to Fair Shares rationing.",
+                "horizon": "January 1940",
+                "title": "U-Boats Trigger Rationing"
               },
               {
-                "short_label": "2. Green Priority Book",
-                "label": "Extra Milk & Vitamins for Mothers and Toddlers",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.16)",
-                "summary": "Expectant mothers and children under five received green ration books guaranteeing extra milk, eggs, and vitamins.",
-                "traits": [
-                  {
-                    "icon": "heart",
-                    "category": "Growing Stronger",
-                    "value": "Daily milk, concentrated orange juice, and cod liver oil"
-                  },
-                  {
-                    "icon": "award",
-                    "category": "Surprise Result",
-                    "value": "British children grew taller and healthier than in the 1930s!"
-                  }
-                ]
+                "detail": "Adults got small weekly rations, while mothers and young children received green books.",
+                "horizon": "Weekly Shops",
+                "title": "Coupons and Green Books"
               },
               {
-                "short_label": "3. Dig for Victory",
-                "label": "1.4 Million Unrationed Vegetable Allotments",
-                "color": "#15803d",
-                "bg_color": "rgba(21, 128, 61, 0.16)",
-                "summary": "Home-grown potatoes, carrots, cabbages, and swedes were never rationed—saving vital cargo space on Atlantic ships.",
-                "traits": [
-                  {
-                    "icon": "seedling",
-                    "category": "Every Spare Patch",
-                    "value": "Lawns, railway banks, school fields, and the Tower of London moat"
-                  },
-                  {
-                    "icon": "carrot",
-                    "category": "Lord Woolton Pie",
-                    "value": "Root vegetables & oatmeal pastry replaced rationed beef"
-                  }
-                ]
+                "detail": "1.4 million allotments grew fresh vegetables, helping children grow taller and healthier.",
+                "horizon": "By 1943–1945",
+                "title": "Dig for Victory"
               }
-            ]
+            ],
+            "prose_hash": "f37875cd8f68"
           }
         },
         {
@@ -7610,70 +7491,31 @@ window.UNIT_DATA = {
           "isReversed": false,
           "content": "<span class=\"para-ref\">[9.1]</span> German commanders and U-boat captains sent secret orders as Morse code beeps over radio waves. British listeners heard every beep, yet the portable German **Enigma machine** scrambled every message into nonsense.<br><br><span class=\"para-ref\">[9.2]</span> Inside each Enigma sat spinning wired wheels (**rotors**) and an electrical plugboard. Pressing one letter lit up a completely different letter each time. Spinning rotors and a plugboard created over 158 million million million settings, changed at **midnight every night**.",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "KS2 Station X Codebreaker Explorer",
-            "title": "From German Enigma Signal to Bletchley Park \"Ultra\" Warning",
-            "default_index": 0,
-            "caption": "Step through how Enigma scrambled every letter—and how 10,000 staff at Bletchley Park cracked it.",
-            "stops": [
+            "discussion_prompt": "How would you feel keeping a huge secret like Bletchley Park until the 1970s?",
+            "placement": "post_stage_5",
+            "layout": "domino",
+            "nodes": [
               {
-                "short_label": "1. Enigma Scrambler",
-                "label": "Spinning Rotors & Plugboard Wires",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.16)",
-                "summary": "Pressing one letter key sent electricity through three spinning wheels and plugboard cables so a different bulb lit up every time.",
-                "traits": [
-                  {
-                    "icon": "gears",
-                    "category": "Moving Wheels",
-                    "value": "Pressing A three times in a row lit up three different letters!"
-                  },
-                  {
-                    "icon": "clock",
-                    "category": "Midnight Reset",
-                    "value": "158 million million million settings—reset every 24 hours"
-                  }
-                ]
+                "date": "Step 1",
+                "title": "Enigma Scrambled Codes",
+                "detail": "Spinning rotors and a plugboard created over 158 million million million settings.",
+                "hinge": "Too many settings to check by hand"
               },
               {
-                "short_label": "2. Turing’s Bombe",
-                "label": "Alan Turing & Gordon Welchman’s Bombe Machine",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.16)",
-                "summary": "Building on Polish maths clues, spinning Bombe drums tested wheel positions at high speed using predictable German weather words.",
-                "traits": [
-                  {
-                    "icon": "bolt",
-                    "category": "High-Speed Logic",
-                    "value": "Ruled out thousands of wrong Enigma settings before breakfast"
-                  },
-                  {
-                    "icon": "users",
-                    "category": "Team Effort",
-                    "value": "75% of Bletchley Park’s 10,000 workers were women (Wrens & clerks)"
-                  }
-                ]
+                "date": "Step 2",
+                "title": "The Electric Bombe",
+                "detail": "Alan Turing and Gordon Welchman built the Bombe to rule out wrong settings.",
+                "hinge": "Around 7,500 women ran secret shifts"
               },
               {
-                "short_label": "3. Ultra & Secrecy",
-                "label": "Saving Atlantic Ships & Keeping Silent for 30 Years",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.16)",
-                "summary": "Decoded \"Ultra\" warnings steered Allied food convoys away from U-boat wolf packs and shortened the war by up to two years.",
-                "traits": [
-                  {
-                    "icon": "ship",
-                    "category": "Lifesaving Warnings",
-                    "value": "Helped merchant ships bring wheat and fuel safely to Britain"
-                  },
-                  {
-                    "icon": "lock",
-                    "category": "Official Secrets Act",
-                    "value": "Workers never breathed a word—even to parents—until the 1970s"
-                  }
-                ]
+                "date": "Step 3",
+                "title": "Ultra Saved Lives",
+                "detail": "Ultra steered ships past U-boats, shortening the war by at least two years."
               }
-            ]
+            ],
+            "eyebrow": "Station X Codebreakers",
+            "title": "From Enigma Signals to Ultra Warnings",
+            "prose_hash": "8ff63ee6aba1"
           }
         },
         {

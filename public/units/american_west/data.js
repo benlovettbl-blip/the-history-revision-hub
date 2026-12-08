@@ -427,105 +427,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> On the treeless grasslands, ways of life and means of survival on the Plains depended almost wholly on vast migrating herds of **buffalo**, known to the Lakota as *Tatanka*. Warrior societies policed communal summer hunts closely so lone riders could not startle the herd before mounted hunters rode alongside on swift horses.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Women processed every part of the animal with zero waste. That left behind only the **heart** on the prairie out of spiritual respect to renew the herd. **Rawhide** formed tough shields and moccasin soles, tanned hides became warm robes and tent covers, sinews stitched clothing, dried **pemmican** stored winter protein, and dried dung fuelled campfires.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> On the treeless grasslands, ways of life and means of survival on the Plains depended almost wholly on vast migrating herds of **buffalo**, known to the Lakota as *Tatanka*. Warrior societies policed communal summer hunts closely so lone riders could not startle the herd before mounted hunters rode alongside on swift horses.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Women processed every part of the animal with zero waste. That left behind only the **heart** on the prairie out of spiritual respect to renew the herd. **Rawhide** formed tough shields and moccasin soles, tanned hides became warm robes and tent covers, sinews stitched clothing, dried **pemmican** stored winter protein, and dried dung fuelled campfires.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Material Culture Dossier",
-            "title": "Means of Survival on the Plains: Every Part of the Buffalo (Tatanka)",
-            "default_index": 0,
-            "caption": "Click each tab to trace how Indigenous women and hunters turned one animal into shelter, food, tools, and spiritual renewal across the Great Plains.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Shelter & Warmth",
-                "title": "Tanned Hides & Rawhide (Tipi Covers, Robes & Shields)",
-                "dates": "10–20 Hides Per Family Tipi",
-                "badge": "Shelter & Clothing",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Tanned Hides",
-                    "value": "Waterproof Tipi Covers & Winter Robes"
-                  },
-                  {
-                    "label": "Untanned Rawhide",
-                    "value": "Tough War Shields, Parfleche Bags & Soles"
-                  },
-                  {
-                    "label": "Hair & Beard",
-                    "value": "Stuffing for Saddles, Pillows & Rope"
-                  }
-                ],
-                "takeaway": "Tanned buffalo hides formed breathable summer shelter and insulated winter robes, while hardened rawhide deflected arrows and stones."
+                "badge": "Communal Hunt",
+                "summary": "Warrior societies prevented lone riders startling herds before mounted hunters rode alongside on swift horses.",
+                "title": "Policed Summer Hunts"
               },
               {
-                "tab_label": "2. Food & Fuel",
-                "title": "Pemmican, Roasted Meat & Buffalo Chips",
-                "dates": "Year-Round Prairie Nutrition",
-                "badge": "Zero Timber Needed",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Pemmican",
-                    "value": "Dried Meat Pound-Mixed with Berries & Fat"
-                  },
-                  {
-                    "label": "Bladder & Stomach",
-                    "value": "Water Pouches & Stone-Boiling Cooking Pots"
-                  },
-                  {
-                    "label": "Dried Dung (\"Chips\")",
-                    "value": "Smokeless Fuel on Treeless Grasslands"
-                  }
-                ],
-                "takeaway": "Preserved pemmican sustained bands through freezing winters, while dried dung solved the absence of firewood on the open Plains."
+                "badge": "Food & Fuel",
+                "summary": "Women dried pemmican for winter protein and burned dried buffalo dung across treeless grasslands.",
+                "title": "Pemmican & Buffalo Dung"
               },
               {
-                "tab_label": "3. Tools & Weapons",
-                "title": "Bones, Sinews, Horns & Hooves",
-                "dates": "Everyday Craft & Hunting Gear",
-                "badge": "Complete Recycling",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Tendon Sinews",
-                    "value": "High-Tension Bowstrings & Sewing Thread"
-                  },
-                  {
-                    "label": "Ribs & Shoulder Blades",
-                    "value": "Knives, Awls, Scrapers & Winter Sleds"
-                  },
-                  {
-                    "label": "Horns & Hooves",
-                    "value": "Spoons, Ladles & Boiled Hide Glue"
-                  }
-                ],
-                "takeaway": "Before iron trade goods, buffalo bone, horn, and sinew supplied virtually every needle, scraper, bowstring, and glue pot in camp."
+                "badge": "Shelter & Gear",
+                "summary": "Tanned hides made robes and tent covers; rawhide formed shields and soles; sinews stitched clothing.",
+                "title": "Hides, Rawhide & Sinews"
               },
               {
-                "tab_label": "4. Sacred Renewal",
-                "title": "The Uncut Heart & Skull Altar",
-                "dates": "Spiritual Reciprocity",
-                "badge": "Wakan Tanka",
-                "color": "#7c2d12",
-                "bg_color": "rgba(124,45,18,0.2)",
-                "metrics": [
-                  {
-                    "label": "Buffalo Heart",
-                    "value": "Left on the Plain to Give New Life to Herd"
-                  },
-                  {
-                    "label": "Painted Skulls",
-                    "value": "Sacred Altars in Sun Dance Ceremonies"
-                  },
-                  {
-                    "label": "Core Principle",
-                    "value": "Kinship with Nature, Never Wasteful Slaughter"
-                  }
-                ],
-                "takeaway": "Leaving the heart on the ground symbolised gratitude and spiritual balance—making later white commercial hide-hunting deeply sacrilegious."
+                "badge": "Spiritual Renewal",
+                "summary": "Zero waste except leaving the buffalo heart on the prairie out of respect to renew herds.",
+                "title": "The Heart Left Behind"
               }
-            ]
+            ],
+            "discussion_prompt": "Which stage of the buffalo hunt depended most on strict cooperation across the whole band?",
+            "layout": "matrix",
+            "eyebrow": "Means of Survival on the Plains",
+            "title": "How Every Part of the Buffalo Sustained Plains Life",
+            "placement": "stage",
+            "prose_hash": "c6d8bd0dbb5b"
           }
         },
         {
@@ -555,71 +484,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Indigenous **beliefs about land** and **nature** rested on spiritual kinship rather than private ownership. Lakota families revered Wakan Tanka, the Great Spirit, believing every rock, eagle, river, and plant shared one sacred circle of life. Young people fasted alone on a vision quest to seek a guardian spirit, while summer Sun Dance ceremonies renewed tribal harmony.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Because human beings came from Mother Earth and returned to her at death, no person could buy, fence, or plough sacred soil as private property. High valleys such as **Pahá Sápa**, called the **Black Hills** by white Americans, were revered by the Lakota as the sacred spiritual centre where creation began. Mining gold or farming soil there was completely unthinkable.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Indigenous **beliefs about land** and **nature** rested on spiritual kinship rather than private ownership. Lakota families revered Wakan Tanka, the Great Spirit, believing every rock, eagle, river, and plant shared one sacred circle of life. Young people fasted alone on a vision quest to seek a guardian spirit, while summer Sun Dance ceremonies renewed tribal harmony.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Because human beings came from Mother Earth and returned to her at death, no person could buy, fence, or plough sacred soil as private property. High valleys such as **Pahá Sápa**, called the **Black Hills** by white Americans, were revered by the Lakota as the sacred spiritual centre where creation began. Mining gold or farming soil there was completely unthinkable.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Worldview Comparison",
-            "title": "Clash of Worldviews: Sacred Stewardship vs Private Property",
-            "default_index": 0,
-            "caption": "Slide between Indigenous Plains spirituality and 19th-century Euro-American settler beliefs to see why treaties over land and farming repeatedly broke down.",
-            "stops": [
+            "discussion_prompt": "Why did fencing or ploughing soil look sacrilegious to Lakota families rather than simply impractical?",
+            "layout": "clash",
+            "eyebrow": "Competing Beliefs About Land",
+            "rows": [
               {
-                "short_label": "1. Indigenous Kinship",
-                "label": "Indigenous Peoples of the Plains: Sacred Circle of Nature",
-                "color": "#7c2d12",
-                "bg_color": "rgba(124,45,18,0.2)",
-                "summary": "Humans belong to Mother Earth alongside all living creatures under Wakan Tanka; land cannot be owned, fenced, or ploughed for private profit.",
-                "traits": [
-                  {
-                    "category": "View of Land",
-                    "glyph": "law",
-                    "value": "Sacred Mother — Never Private Property"
-                  },
-                  {
-                    "category": "Sacred Landscape",
-                    "glyph": "people",
-                    "value": "Pahá Sápa (Black Hills) Spiritual Heart"
-                  },
-                  {
-                    "category": "Farming & Mining",
-                    "glyph": "language",
-                    "value": "Tearing or Digging Wounds the Earth"
-                  },
-                  {
-                    "category": "Wealth Measure",
-                    "glyph": "leader",
-                    "value": "Horses & Generosity Shared with Band"
-                  }
-                ]
+                "a": "Wakan Tanka united rocks, rivers, eagles, and plants in one sacred circle.",
+                "b": "Land was treated as private property to be bought, fenced, or ploughed.",
+                "criterion": "Source of Value"
               },
               {
-                "short_label": "2. White Settler View",
-                "label": "White American Settlers: Manifest Destiny & Private Deeds",
-                "color": "#1d4ed8",
-                "bg_color": "rgba(29,78,216,0.2)",
-                "summary": "Grounded in Manifest Destiny and capitalist law; land existed to be surveyed into individual plots, fenced, ploughed, and mined for profit.",
-                "traits": [
-                  {
-                    "category": "View of Land",
-                    "glyph": "law",
-                    "value": "160-Acre Deeds Bought, Sold & Fenced"
-                  },
-                  {
-                    "category": "Unfarmed Prairie",
-                    "glyph": "people",
-                    "value": "Judged \"Wasted\" Wilderness"
-                  },
-                  {
-                    "category": "Farming & Mining",
-                    "glyph": "language",
-                    "value": "God-Given Duty to Plough & Extract Gold"
-                  },
-                  {
-                    "category": "Wealth Measure",
-                    "glyph": "leader",
-                    "value": "Private Capital, Timber & Fenced Crops"
-                  }
-                ]
+                "a": "Vision quests and Sun Dance ceremonies renewed harmony with Mother Earth.",
+                "b": "White Americans sought to mine gold and farm open plains soil.",
+                "criterion": "Human Duty"
+              },
+              {
+                "a": "Revered by the Lakota as the sacred spiritual centre where creation began.",
+                "b": "Known as the Black Hills and targeted for mining and farming.",
+                "criterion": "Pahá Sápa"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Plains Spiritual Kinship",
+              "b": "White American Ownership"
+            },
+            "outcome": "Both groups held incompatible ideas about whether land could be owned, mined, or fenced.",
+            "title": "Sacred Circle of Life vs Private Land Ownership",
+            "placement": "stage",
+            "prose_hash": "5ca5f7b323b2"
           }
         },
         {
@@ -1869,82 +1761,29 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> To overcome arid Salt Lake soil, Brigham Young abolished private water rights and dug communal **irrigation ditches** from mountain streams. He also allocated farm plots by family size and created the **Perpetual Emigrating Fund** to bring poor European converts west. Even after the 1848 Mexican Cession placed Utah inside the USA, Young governed Utah Territory as a thriving religious community.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Meanwhile, James Marshall’s January 1848 discovery of **gold nuggets** at Sutter’s Mill sparked the **California Gold Rush of 1849**. Around 100,000 Forty-Niners surged into California from eastern states, Europe, Latin America, and China. This wave swelled California’s non-Indigenous population to 300,000 by 1855, hastening 1850 statehood, and boosting wagon traffic across Indigenous Plains homelands.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> To overcome arid Salt Lake soil, Brigham Young abolished private water rights and dug communal **irrigation ditches** from mountain streams. He also allocated farm plots by family size and created the **Perpetual Emigrating Fund** to bring poor European converts west. Even after the 1848 Mexican Cession placed Utah inside the USA, Young governed Utah Territory as a thriving religious community.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Meanwhile, James Marshall’s January 1848 discovery of **gold nuggets** at Sutter’s Mill sparked the **California Gold Rush of 1849**. Around 100,000 Forty-Niners surged into California from eastern states, Europe, Latin America, and China. This wave swelled California’s non-Indigenous population to 300,000 by 1855, hastening 1850 statehood, and boosting wagon traffic across Indigenous Plains homelands.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Migration Case-Study Deck",
-            "title": "Early Migration Contrasted: Donner Party vs Mormon Pioneers vs Forty-Niners",
-            "default_index": 0,
-            "caption": "Compare leadership, motives, and outcomes across the three defining overland movements of 1846–49.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Donner Party (1846–47)",
-                "title": "The Donner Party: Untested Shortcut & Sierra Disaster",
-                "dates": "May 1846 – Feb 1847",
-                "badge": "46 of 87 Survived",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "metrics": [
-                  {
-                    "label": "Fatal Mistake",
-                    "value": "Left Trail for Unverified Hastings Cutoff"
-                  },
-                  {
-                    "label": "Delay Cost",
-                    "value": "Lost ~1 Month Crossing Wasatch & Salt Desert"
-                  },
-                  {
-                    "label": "Outcome",
-                    "value": "Snowbound at Donner Pass; Starvation & Cannibalism"
-                  }
-                ],
-                "takeaway": "Proved that late departure, weak leadership, and unmapped shortcuts turned the Sierra Nevada winter into a death trap."
+                "badge": "1846–47 • Tragedy",
+                "summary": "Left late, took the unverified Hastings Cutoff, lost a month; nearly half of eighty-one died.",
+                "title": "The Donner Party"
               },
               {
-                "tab_label": "2. Mormon Exodus (1846–47)",
-                "title": "Brigham Young’s Disciplined Trek to the Great Salt Lake",
-                "dates": "1846–47 • Nauvoo to Utah",
-                "badge": "Organised Triumph",
-                "color": "#7e22ce",
-                "bg_color": "rgba(126,34,206,0.2)",
-                "metrics": [
-                  {
-                    "label": "Preparation",
-                    "value": "Winter Quarters Training & Advance Pioneer Band"
-                  },
-                  {
-                    "label": "Salt Lake System",
-                    "value": "Church Land Allocation & Communal Irrigation"
-                  },
-                  {
-                    "label": "Expansion",
-                    "value": "Perpetual Emigrating Fund Brought 30,000+ Converts"
-                  }
-                ],
-                "takeaway": "Unified religious authority under Brigham Young solved both overland travel and arid desert farming in Utah."
+                "badge": "1846–47 • Disciplined",
+                "summary": "Brigham Young drilled wagon captains at Winter Quarters and built communal Salt Lake irrigation.",
+                "title": "Mormon Pioneers"
               },
               {
-                "tab_label": "3. 1849 Gold Rush",
-                "title": "The California Gold Rush & Global Forty-Niners",
-                "dates": "Jan 1848 Discovery → 1849 Surge",
-                "badge": "100,000+ Migrants in 1849",
-                "color": "#ca8a04",
-                "bg_color": "rgba(202,138,4,0.2)",
-                "metrics": [
-                  {
-                    "label": "Spark",
-                    "value": "James Marshall Finds Gold at Sutter’s Mill (1848)"
-                  },
-                  {
-                    "label": "Scale",
-                    "value": "California Enters Union as Free State (1850)"
-                  },
-                  {
-                    "label": "Impact on Plains",
-                    "value": "Heavy Trail Traffic Disrupts Buffalo & Grass"
-                  }
-                ],
-                "takeaway": "Transformed westward migration from steady family trickles into a mass continental rush demanding federal forts and treaties."
+                "badge": "1848–50 • Mass Rush",
+                "summary": "Sutter’s Mill gold drew 100,000 Forty-Niners in 1849, hastening statehood and heavy Plains traffic.",
+                "title": "California Forty-Niners"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Brigham Young’s migration succeed where the Donner Party collapsed on almost the same route?",
+            "layout": "matrix",
+            "eyebrow": "Overland Migration Compared (1846–50)",
+            "title": "Three Overland Journeys: Leadership, Organisation & Outcomes",
+            "placement": "stage",
+            "prose_hash": "07c0ebc1b8ff"
           }
         },
         {
@@ -1959,70 +1798,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Despite mass migration to coastal Oregon, California, and sheltered Utah valleys. The development and problems of early settlement left the open Great Plains largely unfarmed before 1862. Pioneers crossing Nebraska and Kansas encountered **low rainfall**, scorching droughts, violent hailstorms, and a near-total **shortage of timber** for houses, fences, and fuel.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath tough, tangled prairie **sod** roots that snapped eastern cast-iron ploughs, water lay deep underground beyond hand-dug wells. Meanwhile, summer **grasshopper swarms** and prairie fires could devour an entire harvest in hours. Until railroads, windmills, and barbed wire arrived after the Civil War, white wagon trains treated the Plains merely as a corridor to cross rather than a homeland.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Despite mass migration to coastal Oregon, California, and sheltered Utah valleys. The development and problems of early settlement left the open Great Plains largely unfarmed before 1862. Pioneers crossing Nebraska and Kansas encountered **low rainfall**, scorching droughts, violent hailstorms, and a near-total **shortage of timber** for houses, fences, and fuel.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath tough, tangled prairie **sod** roots that snapped eastern cast-iron ploughs, water lay deep underground beyond hand-dug wells. Meanwhile, summer **grasshopper swarms** and prairie fires could devour an entire harvest in hours. Until railroads, windmills, and barbed wire arrived after the Civil War, white wagon trains treated the Plains merely as a corridor to cross rather than a homeland.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Environmental Barrier Check",
-            "title": "Coastal Valleys vs Open Great Plains: Why Early Migrants Passed Straight Through (1836–60)",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Which Plains obstacle—lack of timber, tough sod, or drought—did early farming families struggle most to solve?",
+            "layout": "clash",
+            "eyebrow": "Destinations vs Corridor (1836–60)",
+            "rows": [
               {
-                "short_label": "1. Oregon & California",
-                "label": "Pacific Valleys (Willamette & Sacramento): Pull Destination",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Reliable rain, dense forests for log cabins and fences, navigable rivers, and 1849 gold fields drew early migrants all the way to the Pacific.",
-                "traits": [
-                  {
-                    "category": "Water & Rain",
-                    "glyph": "people",
-                    "value": "Abundant Rivers & Mild Rain"
-                  },
-                  {
-                    "category": "Building Timber",
-                    "glyph": "law",
-                    "value": "Thick Forests for Homes & Fences"
-                  },
-                  {
-                    "category": "Soil Ploughing",
-                    "glyph": "language",
-                    "value": "Familiar Loam Suited Eastern Ploughs"
-                  },
-                  {
-                    "category": "Market Access",
-                    "glyph": "leader",
-                    "value": "Pacific Ports & Mining Camps"
-                  }
-                ]
+                "a": "Fertile Oregon farmland and sheltered Utah irrigation drew permanent settlements.",
+                "b": "Low rainfall, scorching droughts, and violent hailstorms punished open-prairie crops.",
+                "criterion": "Land & Rain"
               },
               {
-                "short_label": "2. Open Great Plains",
-                "label": "The Great Plains Before 1862: Environmental Obstacles",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "summary": "Lack of rain, no trees for fencing or fuel, iron-breaking prairie sod, and locust swarms deterred individual family homesteading before 1862.",
-                "traits": [
-                  {
-                    "category": "Water & Rain",
-                    "glyph": "people",
-                    "value": "Under 38cm Rain & Deep Water Table"
-                  },
-                  {
-                    "category": "Building Timber",
-                    "glyph": "law",
-                    "value": "Treeless — No Wood for Cabins or Fences"
-                  },
-                  {
-                    "category": "Soil Ploughing",
-                    "glyph": "language",
-                    "value": "Tangled Sod Roots Snapped Iron Ploughs"
-                  },
-                  {
-                    "category": "Crop Hazards",
-                    "glyph": "leader",
-                    "value": "Prairie Fires, Hail & Grasshopper Plagues"
-                  }
-                ]
+                "a": "Early migrants bought 160-acre Oregon plots or panned California gold.",
+                "b": "Tangled sod snapped cast-iron ploughs and deep water defeated hand-dug wells.",
+                "criterion": "Soil & Water"
+              },
+              {
+                "a": "Pioneers endured a five-month trail to reach Pacific and valley destinations.",
+                "b": "Timber was scarce for fuel or fences; fires and grasshoppers wrecked harvests.",
+                "criterion": "Timber & Hazards"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Oregon, California & Utah",
+              "b": "Open Great Plains"
+            },
+            "outcome": "Before 1862, settlers treated the Great Plains merely as a corridor to cross.",
+            "title": "Why Early Pioneers Crossed the Plains Instead of Settling",
+            "placement": "stage",
+            "prose_hash": "e25ace079547"
           }
         }
       ],
@@ -3288,82 +3091,40 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Early western territories lacked the legal infrastructure to police vast distances. When Washington organised a new territory, the President appointed just **three federal judges** and **one US Marshal** to cover hundreds of thousands of square kilometres. Prisoners waited months in flimsy wooden lockups for a circuit judge to arrive on horseback, while witnesses moved on to new strikes.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> County **sheriffs** and town marshals were poorly paid, often earning fees by collecting taxes rather than chasing dangerous gangs, and several frontier officials took bribes from saloon bosses. Because slow **horseback communication** left mountain camps weeks from state capitals, criminals easily escaped across county lines before a sheriff’s posse could even muster.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Early western territories lacked the legal infrastructure to police vast distances. When Washington organised a new territory, the President appointed just **three federal judges** and **one US Marshal** to cover hundreds of thousands of square kilometres. Prisoners waited months in flimsy wooden lockups for a circuit judge to arrive on horseback, while witnesses moved on to new strikes.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> County **sheriffs** and town marshals were poorly paid, often earning fees by collecting taxes rather than chasing dangerous gangs, and several frontier officials took bribes from saloon bosses. Because slow **horseback communication** left mountain camps weeks from state capitals, criminals easily escaped across county lines before a sheriff’s posse could even muster.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Lawlessness Diagnostic",
-            "title": "Why Official Law & Order Failed in Early Settlements (c1848–60)",
-            "default_index": 0,
-            "caption": "Click each structural weakness to see why crime outran federal courts and county sheriffs across California and early frontier territories.",
-            "items": [
+            "discussion_prompt": "Was frontier lawlessness caused more by underfunded federal justice or by sudden boomtown populations?",
+            "right_flow": "Faster Criminal Escape",
+            "layout": "pyramid",
+            "eyebrow": "Weak Frontier Justice (c1848–60)",
+            "left_flow": "Thinner Legal Reach",
+            "tiers": [
               {
-                "tab_label": "1. Vast Geography",
-                "title": "Vast Unpoliced Distances & Slow Travel",
-                "dates": "1 US Marshal Per Entire Territory",
-                "badge": "Geographic Gap",
-                "color": "#1d4ed8",
-                "bg_color": "rgba(29,78,216,0.2)",
-                "metrics": [
-                  {
-                    "label": "Federal Staffing",
-                    "value": "1 US Marshal + 3 Circuit Judges Per Territory"
-                  },
-                  {
-                    "label": "Transport Speed",
-                    "value": "Horseback & Stagecoach Across Mountain Passes"
-                  },
-                  {
-                    "label": "Escape Route",
-                    "value": "Outlaws Vanished Into Canyons Before Posse Formed"
-                  }
-                ],
-                "takeaway": "Tiny federal staffing could not police scattered camps spread across territories larger than Great Britain."
+                "rank": "Tier 1",
+                "title": "Federal Appointees",
+                "role": "Expected to cover hundreds of thousands of square kilometres per territory.",
+                "badge": "3 Judges, 1 Marshal"
               },
               {
-                "tab_label": "2. Boomtown Demographics",
-                "title": "Instant Male Boomtowns, Guns & Saloons",
-                "dates": "San Francisco: 1,000 (1848) → 36,000 (1852)",
-                "badge": "Social Instability",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Population Mix",
-                    "value": "Armed Young Men Far From Family Restraints"
-                  },
-                  {
-                    "label": "Flashpoints",
-                    "value": "Alcohol, Gambling Debt & Claim Jumping"
-                  },
-                  {
-                    "label": "Scapegoating",
-                    "value": "Racist Attacks on Chinese & Mexican Miners"
-                  }
-                ],
-                "takeaway": "Every man carried Colt revolvers or Bowie knives for self-defence, turning saloon quarrels into fatal gunfights."
+                "rank": "Tier 2",
+                "title": "County Sheriffs & Marshals",
+                "role": "Earned tax-collection fees; some accepted bribes from powerful saloon bosses.",
+                "badge": "Low Pay"
               },
               {
-                "tab_label": "3. Weak & Corrupt Courts",
-                "title": "Underpaid Sheriffs, Intimidated Juries & Bribery",
-                "dates": "No Jails • Bought Verdicts",
-                "badge": "Institutional Failure",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "metrics": [
-                  {
-                    "label": "Low Pay",
-                    "value": "Lawmen Paid Per Arrest or Tax Commission"
-                  },
-                  {
-                    "label": "Gang Influence",
-                    "value": "San Francisco \"Sydney Ducks\" Intimidated Juries"
-                  },
-                  {
-                    "label": "Public Reaction",
-                    "value": "Citizens Lost Faith in Legal Trials → Vigilantes"
-                  }
-                ],
-                "takeaway": "When gang members walked free from bribed or frightened courts, merchants took punishment into their own hands."
+                "rank": "Tier 3",
+                "title": "Flimsy Lockups & Trails",
+                "role": "Witnesses moved on while slow horseback travel let suspects cross county lines.",
+                "badge": "Months of Delay"
+              },
+              {
+                "rank": "Tier 4",
+                "title": "Isolated Mining Camps",
+                "role": "Unmarried armed men clashed over whisky, claim jumping, and scapegoated minorities.",
+                "badge": "Armed Crowds"
               }
-            ]
+            ],
+            "title": "Why Official Law Could Not Police Early Boomtowns",
+            "placement": "stage",
+            "prose_hash": "34faf8b58bf0"
           }
         },
         {
@@ -3408,60 +3169,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Gradually, growing family populations, churches, schools, and expanding business investment strengthened demand for lawful courts across California and Oregon. Completion of the **transcontinental telegraph** in October 1861 allowed governors and **US Marshals** to wire wanted descriptions instantly across thousands of kilometres, ending weeks of communication delay.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even so, attempts to tackle lawlessness before 1862 achieved only partial success. Miners’ courts and **vigilance committees** suppressed notorious gangs like the Sydney Ducks. However, vigilantes acted above the law, denied suspects legal **due process**, and frequently lynched innocent Mexican and Chinese residents. True federal authority remained thin across the interior West when the Civil War broke out.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Gradually, growing family populations, churches, schools, and expanding business investment strengthened demand for lawful courts across California and Oregon. Completion of the **transcontinental telegraph** in October 1861 allowed governors and **US Marshals** to wire wanted descriptions instantly across thousands of kilometres, ending weeks of communication delay.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even so, attempts to tackle lawlessness before 1862 achieved only partial success. Miners’ courts and **vigilance committees** suppressed notorious gangs like the Sydney Ducks. However, vigilantes acted above the law, denied suspects legal **due process**, and frequently lynched innocent Mexican and Chinese residents. True federal authority remained thin across the interior West when the Civil War broke out.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Judgement Scale",
-            "title": "Evaluating Vigilance Committees: Civic Self-Defence or Mob Tyranny?",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Did San Francisco’s 1851 and 1856 vigilance committees strengthen frontier order or undermine the rule of law?",
+            "layout": "clash",
+            "eyebrow": "Evaluating Frontier Vigilantes (1851–61)",
+            "rows": [
               {
-                "short_label": "1. Merchant Defence View",
-                "label": "Case That Vigilantes Reduced Gang Crime (1851 & 1856)",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "summary": "When San Francisco lacked jails and corrupt courts freed arsonists like the Sydney Ducks, organised citizen committees restored temporary commercial stability.",
-                "traits": [
-                  {
-                    "category": "Written Rules",
-                    "glyph": "law",
-                    "value": "Published Constitution & Witness Hearings"
-                  },
-                  {
-                    "category": "Short-Term Impact",
-                    "glyph": "people",
-                    "value": "Broke Sydney Ducks Gang & Cut Arson"
-                  },
-                  {
-                    "category": "Restraint Claim",
-                    "glyph": "leader",
-                    "value": "Disbanded Voluntarily Once Order Returned"
-                  }
-                ]
+                "a": "San Francisco merchants arrested ninety suspects in 1851, breaking Sydney Ducks gang terror.",
+                "b": "Six thousand armed volunteers at Fort Gunnybags in 1856 acted outside legal courts.",
+                "criterion": "Gang Terror"
               },
               {
-                "short_label": "2. Rule-of-Law Critique",
-                "label": "Case That Vigilantes Replaced Crime With Illegal Lynching",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "Operating outside US constitutional law, vigilantes acted as judge, jury, and executioner—targeting political rivals and ethnic minorities without appeal.",
-                "traits": [
-                  {
-                    "category": "Legal Status",
-                    "glyph": "law",
-                    "value": "Illegal — Defied State Governor & Courts"
-                  },
-                  {
-                    "category": "No Fair Trial",
-                    "glyph": "people",
-                    "value": "Zero Right of Appeal Before Hanging"
-                  },
-                  {
-                    "category": "Racial Bias",
-                    "glyph": "language",
-                    "value": "Chinese & Mexican Miners Disproportionately Targeted"
-                  }
-                ]
+                "a": "Expelled corrupt officials who had freed arsonists and murderers across booming cities.",
+                "b": "Denied suspects due process and trampled constitutional rights to a fair trial.",
+                "criterion": "Corrupt Courts"
+              },
+              {
+                "a": "Supporters argued swift punishments deterred robbery until telegraph links and courts matured.",
+                "b": "Vigilantes and miners’ courts discriminated against and lynched innocent Mexican and Chinese residents.",
+                "criterion": "Minority Impact"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Case for Suppressing Crime",
+              "b": "Case Against Illegal Justice"
+            },
+            "outcome": "Vigilantes curbed gang violence temporarily, yet left federal authority thin and justice deeply unequal.",
+            "title": "Vigilance Committees: Restoring Order or Abandoning Law?",
+            "placement": "stage",
+            "prose_hash": "736c673ad392"
           }
         }
       ],
@@ -4696,82 +4431,35 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In February 1851, Congress passed **The Indian Appropriations Act (1851)**, signalling a decisive shift from one vast Indian Country toward bounded **reservations**. Congress voted **$100,000** to concentrate Indigenous nations already displaced in Indian Territory (modern Oklahoma) and Minnesota onto defined land parcels supervised by federal Indian agents.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Washington officials argued that confining bands inside smaller reservations protected them from white settlers while opening surplus prairie to migration. Inside reservation borders, government schools and farms aimed to **assimilate** Indigenous families into Christian farmers. Meanwhile, hunting grounds shrank sharply and communities grew dependent on **federal rations**.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In February 1851, Congress passed **The Indian Appropriations Act (1851)**, signalling a decisive shift from one vast Indian Country toward bounded **reservations**. Congress voted **$100,000** to concentrate Indigenous nations already displaced in Indian Territory (modern Oklahoma) and Minnesota onto defined land parcels supervised by federal Indian agents.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Washington officials argued that confining bands inside smaller reservations protected them from white settlers while opening surplus prairie to migration. Inside reservation borders, government schools and farms aimed to **assimilate** Indigenous families into Christian farmers. Meanwhile, hunting grounds shrank sharply and communities grew dependent on **federal rations**.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Policy Shift Dossier",
-            "title": "Two Pivotal Laws of 1851: Appropriations Act (Feb) & Fort Laramie Treaty (Sept)",
-            "default_index": 0,
-            "caption": "Distinguish the two 1851 measures clearly for Paper 2 exams—and trace how both pushed Plains nations toward fixed boundaries and dependency.",
-            "items": [
+            "discussion_prompt": "Did the two 1851 measures protect Indigenous nations from migrants or trap them into dependence?",
+            "shift_nodes": [
               {
-                "tab_label": "1. 1834 Frontier",
-                "title": "Indian Trade & Intercourse Act (1834): The Broken Barrier",
-                "dates": "1834–1848",
-                "badge": "One Giant Border",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Promise",
-                    "value": "Permanent Indian Frontier Along 95th Meridian"
-                  },
-                  {
-                    "label": "What Changed",
-                    "value": "1846 Oregon + 1848 Mexican Cession + 1849 Gold"
-                  },
-                  {
-                    "label": "Contradiction",
-                    "value": "US Government Backed Trails Cutting Straight Across"
-                  }
-                ],
-                "takeaway": "Once the USA owned the Pacific coast, the 1834 \"Permanent\" frontier became a highway corridor."
+                "date": "1834",
+                "detail": "Intercourse Act promised unceded Plains territory west of the 95th meridian forever.",
+                "title": "Permanent Indian Frontier"
               },
               {
-                "tab_label": "2. Appropriations Act",
-                "title": "Indian Appropriations Act (February 1851)",
-                "dates": "27 February 1851 • Act of Congress",
-                "badge": "Reservation Blueprint",
-                "color": "#7e22ce",
-                "bg_color": "rgba(126,34,206,0.2)",
-                "metrics": [
-                  {
-                    "label": "Federal Funding",
-                    "value": "$100,000 Voted to Create Fixed Reservations"
-                  },
-                  {
-                    "label": "Target Zones",
-                    "value": "Indian Territory (Oklahoma) & Minnesota"
-                  },
-                  {
-                    "label": "Long-Term Goal",
-                    "value": "Concentrate Bands & Assimilate Into Farmers"
-                  }
-                ],
-                "takeaway": "Established the legal and financial template for reservations that later engulfed the entire Great Plains."
+                "date": "1846–48",
+                "detail": "Oregon, Texas, and the Mexican Cession turned the Plains into a migration corridor.",
+                "title": "Pacific Expansion"
               },
               {
-                "tab_label": "3. Fort Laramie (1851)",
-                "title": "First Fort Laramie Treaty (17 September 1851)",
-                "dates": "Horse Creek Council • 10,000 Present",
-                "badge": "Corridors & Boundaries",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Indigenous Pledge",
-                    "value": "End Inter-Tribal War; Safe Migrant Passage; Allow Forts/Roads"
-                  },
-                  {
-                    "label": "US Pledge",
-                    "value": "Protect Against Settler Crime + $50,000/yr Annuities (Cut 50→10 yrs)"
-                  },
-                  {
-                    "label": "Fatal Flaw",
-                    "value": "Fixed Map Borders + Appointed \"Head Chiefs\" Ignored Band Reality"
-                  }
-                ],
-                "takeaway": "Mapped fixed national territories for the first time, laying the legal groundwork for future land seizures."
+                "date": "Feb 1851",
+                "detail": "Congress voted $100,000 for supervised reservations in Oklahoma and Minnesota.",
+                "title": "Indian Appropriations Act"
+              },
+              {
+                "date": "Sept 1851",
+                "detail": "Mapped fixed borders, allowed forts and roads, and promised annuities for safe passage.",
+                "title": "First Fort Laramie Treaty"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "US Plains Policy Shifts (1834–51)",
+            "title": "From Permanent Frontier to Reservations & Treaty Corridors",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Throughout every policy shift, Washington expected Plains nations to surrender open land and assimilate into settled farmers.",
+            "prose_hash": "aeb3ad53096a"
           }
         },
         {
@@ -4801,60 +4489,37 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> From the outset, cultural misunderstandings undermined the 1851 treaty. Written solely in **English** with poor translation, the Fort Laramie treaty required each nation to name one supreme **head chief**, such as Conquering Bear for the Lakota. Yet consensus bands and independent **warrior societies** never obeyed a single ruler. Fixed map borders also ignored how bands crossed boundaries to hunt buffalo.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Neither side upheld the bargain for long. Young warriors continued traditional horse raids on rival nations, corrupt agents delayed **annuity rations**. Meanwhile, Washington failed to stop **100,000 Pike’s Peak gold prospectors** invading Cheyenne and Arapaho treaty land in Colorado in 1858–59. Far from protecting Indigenous homelands, 1851 opened Plains corridors to military forts, annuities dependency, and broken treaties.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> From the outset, cultural misunderstandings undermined the 1851 treaty. Written solely in **English** with poor translation, the Fort Laramie treaty required each nation to name one supreme **head chief**, such as Conquering Bear for the Lakota. Yet consensus bands and independent **warrior societies** never obeyed a single ruler. Fixed map borders also ignored how bands crossed boundaries to hunt buffalo.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Neither side upheld the bargain for long. Young warriors continued traditional horse raids on rival nations, corrupt agents delayed **annuity rations**. Meanwhile, Washington failed to stop **100,000 Pike’s Peak gold prospectors** invading Cheyenne and Arapaho treaty land in Colorado in 1858–59. Far from protecting Indigenous homelands, 1851 opened Plains corridors to military forts, annuities dependency, and broken treaties.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Treaty Post-Mortem",
-            "title": "Why the First Fort Laramie Treaty (1851) Collapsed Within a Decade",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Was the 1851 treaty doomed from the Horse Creek council or destroyed later by the 1858–59 gold rush?",
+            "nodes": [
               {
-                "short_label": "1. Structural Design Flaws",
-                "label": "Built-In Cultural & Translation Flaws at Horse Creek (1851)",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "summary": "Written in English, the treaty imposed European concepts—fixed map borders and a single \"head chief\"—onto consensus nomadic bands.",
-                "traits": [
-                  {
-                    "category": "Language Gap",
-                    "glyph": "language",
-                    "value": "English Text Poorly Translated Across Many Nations"
-                  },
-                  {
-                    "category": "Leadership Myth",
-                    "glyph": "leader",
-                    "value": "One \"Head Chief\" Could Not Bind Warrior Societies"
-                  },
-                  {
-                    "category": "Map Lines",
-                    "glyph": "law",
-                    "value": "Hunters Still Crossed Borders Chasing Buffalo"
-                  }
-                ]
+                "date": "Sept 1851",
+                "title": "Flawed Treaty Terms",
+                "detail": "English text, poor translation, and one appointed head chief clashed with consensus bands.",
+                "hinge": "Forced nomadic hunters inside rigid map lines"
               },
               {
-                "short_label": "2. US Breaches (1852–59)",
-                "label": "Broken Federal Promises & the 1858–59 Colorado Gold Rush",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "The Senate cut annuities from 50 to 10 years, US soldiers triggered skirmishes like the 1854 Grattan Affair, and prospectors flooded Cheyenne land in 1858–59.",
-                "traits": [
-                  {
-                    "category": "Senate Cut",
-                    "glyph": "law",
-                    "value": "$50,000 Annuities Slashed From 50 Years to 10"
-                  },
-                  {
-                    "category": "Army Forts",
-                    "glyph": "leader",
-                    "value": "Permanent US Garrisons Stationed Inside Plains"
-                  },
-                  {
-                    "category": "1858–59 Breach",
-                    "glyph": "people",
-                    "value": "100,000 Pike’s Peak Miners Invaded Cheyenne Land"
-                  }
-                ]
+                "date": "Senate Vote",
+                "title": "Unilateral Annuity Cut",
+                "detail": "Without Indigenous consent, the US Senate slashed $50,000 annuities from fifty years to ten.",
+                "hinge": "Undermined trust before rations even arrived"
+              },
+              {
+                "date": "On the Plains",
+                "title": "Raids & Delayed Rations",
+                "detail": "Warrior societies ignored Conquering Bear, raided rivals, and crossed borders while agents delayed rations.",
+                "hinge": "Left both sides claiming treaty betrayal"
+              },
+              {
+                "date": "1858–59",
+                "title": "Pike’s Peak Gold Rush",
+                "detail": "Washington failed to stop 100,000 prospectors invading Cheyenne and Arapaho treaty land in Colorado."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Treaty Breakdown Chain (1851–59)",
+            "title": "How the First Fort Laramie Treaty Unravelled",
+            "placement": "stage",
+            "prose_hash": "c2d074fa3ece"
           }
         }
       ],
@@ -6185,82 +5850,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm, Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm, Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Problem-Solution Matrix",
-            "title": "Solving the Five Great Plains Farming Obstacles (1862–76)",
-            "default_index": 0,
-            "caption": "Match each classic Plains farming barrier from Key Topic 1 to the 1860s–70s federal law, industrial invention, or farming method that overcame it.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Tough Sod & Soil",
-                "title": "Problem: Tangled Sod -> Solution: Steel Sod-Buster Plough",
-                "dates": "John Deere & James Oliver (1868)",
-                "badge": "Factory Technology",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Old Barrier",
-                    "value": "Cast-Iron Ploughs Snapped in Thick Prairie Roots"
-                  },
-                  {
-                    "label": "New Tech",
-                    "value": "Self-Scouring Chilled-Steel \"Sod-Buster\" Plough"
-                  },
-                  {
-                    "label": "Delivery",
-                    "value": "Shipped Cheaply West From Eastern Factories by Rail"
-                  }
-                ],
-                "takeaway": "Heavy chilled-steel ploughshares sliced cleanly through matted prairie sod to turn virgin grassland into cropland."
+                "badge": "Tough Sod",
+                "summary": "John Deere and James Oliver refined heavy steel ploughs that sliced tangled roots without snapping.",
+                "title": "Steel Sod-Buster Ploughs"
               },
               {
-                "tab_label": "2. Deep Water & Drought",
-                "title": "Problem: Low Rain -> Solution: Windmills & Dry Farming",
-                "dates": "Halladay Self-Governing Windmill (1854–70s)",
-                "badge": "Water Engineering",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Deep Wells",
-                    "value": "Wind-Powered Pumps Drew Water From 30–100m Deep"
-                  },
-                  {
-                    "label": "New Crop",
-                    "value": "Hardy \"Turkey Red\" Winter Wheat Brought by Mennonites"
-                  },
-                  {
-                    "label": "New Method",
-                    "value": "Dry Farming — Ploughing After Rain to Trap Moisture"
-                  }
-                ],
-                "takeaway": "Self-governing windmills harnessed constant Plains gales to pump deep groundwater for families, livestock, and gardens."
+                "badge": "Deep Water",
+                "summary": "Daniel Halladay’s wind pumps raised deep groundwater while dry farming trapped precious soil moisture.",
+                "title": "Halladay Windmills & Dry Farming"
               },
               {
-                "tab_label": "3. Zero Timber & Cattle",
-                "title": "Problem: No Wood Fences -> Solution: Barbed Wire (1874)",
-                "dates": "Joseph Glidden Patent (Nov 1874)",
-                "badge": "Cheap Enclosure",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Housing Fix",
-                    "value": "Sod Houses + 1873 Timber Culture Act (160 Extra Acres)"
-                  },
-                  {
-                    "label": "Fencing Fix",
-                    "value": "Glidden’s Twisted Steel Barbed Wire (Mass-Produced)"
-                  },
-                  {
-                    "label": "Impact",
-                    "value": "Protected Crops From Roaming Open-Range Cattle"
-                  }
-                ],
-                "takeaway": "Cheap barbed wire fenced crops at a fraction of timber cost—sparking bitter clashes with open-range cattlemen."
+                "badge": "Zero Timber",
+                "summary": "Families built sod houses, burned buffalo chips, and fenced Longhorns out with Glidden’s 1874 wire.",
+                "title": "Sod Houses & Barbed Wire"
+              },
+              {
+                "badge": "Harsh Climate",
+                "summary": "Mennonites brought winter-hardy Turkey Red wheat, while the 1873 Timber Culture Act backed windbreaks.",
+                "title": "Turkey Red Wheat & Trees"
               }
-            ]
+            ],
+            "discussion_prompt": "Which breakthrough mattered most for survival on a dry homestead: barbed wire, windmills, or Turkey Red wheat?",
+            "layout": "matrix",
+            "eyebrow": "Prairie Farming Solutions (1862–76)",
+            "title": "How Laws, Inventions & New Crops Tamed Plains Farming",
+            "placement": "post_stage_5",
+            "prose_hash": "e12033665710"
           }
         },
         {
@@ -6290,60 +5907,35 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Although the Homestead Act symbolised free democratic land, **railroads** proved even more decisive in settling the Plains. Railroad land bureaus advertised across Germany, Scandinavia, and Britain as \"gardens of the West\". Land agents attracted buyers by offering credit loans, seed corn, and swift rail passage that spared families the lethal five-month wagon trail. More settlers actually bought **railroad land** near stations than claimed remote free homesteads.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Railroads simultaneously hauled eastern **windmills**, **barbed wire**, and timber in while shipping western grain and cattle out to Chicago markets. Even though over half of early homesteaders abandoned dry plots before \"proving up\", rails and wire permanently turned open buffalo prairie into fenced American farmland.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Although the Homestead Act symbolised free democratic land, **railroads** proved even more decisive in settling the Plains. Railroad land bureaus advertised across Germany, Scandinavia, and Britain as \"gardens of the West\". Land agents attracted buyers by offering credit loans, seed corn, and swift rail passage that spared families the lethal five-month wagon trail. More settlers actually bought **railroad land** near stations than claimed remote free homesteads.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Railroads simultaneously hauled eastern **windmills**, **barbed wire**, and timber in while shipping western grain and cattle out to Chicago markets. Even though over half of early homesteaders abandoned dry plots before \"proving up\", rails and wire permanently turned open buffalo prairie into fenced American farmland.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Significance Comparison",
-            "title": "What Drove Plains Settlement More (1862–76): The Homestead Act or the Railroads?",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Why did more families buy railroad land near stations than claim free Homestead Act plots?",
+            "layout": "scale",
+            "eyebrow": "Comparing Settlement Drivers (1862–76)",
+            "title": "Railroads vs the Homestead Act: Measuring Plains Impact",
+            "placement": "stage",
+            "bars": [
               {
-                "short_label": "1. Homestead Act (1862)",
-                "label": "The Homestead Act (1862) + Timber Culture Act (1873)",
-                "color": "#1d4ed8",
-                "bg_color": "rgba(29,78,216,0.2)",
-                "summary": "Offered 160 free acres ($10 fee) to ordinary families, women, and freedpeople—yet 60% failed to \"prove up\" without rail access or capital.",
-                "traits": [
-                  {
-                    "category": "Pull Appeal",
-                    "glyph": "people",
-                    "value": "160 Acres (+160 via 1873 Timber Culture Act)"
-                  },
-                  {
-                    "category": "Inclusivity",
-                    "glyph": "law",
-                    "value": "Open to Women, Immigrants & Freedpeople"
-                  },
-                  {
-                    "category": "Key Weakness",
-                    "glyph": "leader",
-                    "value": "Speculator Fraud & 160 Acres Too Dry Alone"
-                  }
-                ]
+                "color": "#059669",
+                "detail": "Companies sold vast grants on credit, hauling European buyers and farming tools west.",
+                "label": "Railroad Land Sales",
+                "percent": 100,
+                "value_label": "200 million acres"
               },
               {
-                "short_label": "2. Railroad Network",
-                "label": "Pacific Railroad Act (1862) & Spread of the Railroad Network",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Sold 200m acres on credit, recruited European migrants, delivered windmills/barbed wire, and connected Plains crops to eastern city markets.",
-                "traits": [
-                  {
-                    "category": "Migration Speed",
-                    "glyph": "people",
-                    "value": "Days by Train vs 5 Months by Ox Wagon"
-                  },
-                  {
-                    "category": "Supply Lifeline",
-                    "glyph": "law",
-                    "value": "Brought Timber, Steel Ploughs & Barbed Wire"
-                  },
-                  {
-                    "category": "Economic Engine",
-                    "glyph": "leader",
-                    "value": "Shipped Grain & Beef Profitably to Eastern Cities"
-                  }
-                ]
+                "color": "#1d4ed8",
+                "detail": "Free 160-acre claims settled Nebraska and Kansas, though dummy claimants abused prime riverfront plots.",
+                "label": "Homestead Land Settled (by 1876)",
+                "percent": 3,
+                "value_label": "6 million acres"
+              },
+              {
+                "color": "#dc2626",
+                "detail": "Over half of early claimants left dry 160-acre plots before completing five-year ownership.",
+                "label": "Homesteads Abandoned Early",
+                "percent": 55,
+                "value_label": "Over 50% failed"
               }
-            ]
+            ],
+            "prose_hash": "7dcc368cd83b"
           }
         }
       ],
@@ -7566,82 +7158,29 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Moving cattle from seasonal trail drives toward **changes in ranching**, entrepreneur **John Iliff** proved herds could be bred and fattened year-round directly on the northern **open range**. Buying exhausted trail cattle cheaply in Colorado from 1861, Iliff grazed 26,000 steers across unfenced public grassland along the South Platte River without needing long drives from Texas.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Iliff won lucrative contracts supplying **Denver** mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies. Meanwhile, crossbreeding tough Longhorns with meatier **Hereford** bulls. Backed by eastern and Scottish **cattle barons** and new refrigerated railroad cars in the 1870s, vast open-range ranches spread across Wyoming, Montana, and Colorado as buffalo herds shrank.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Moving cattle from seasonal trail drives toward **changes in ranching**, entrepreneur **John Iliff** proved herds could be bred and fattened year-round directly on the northern **open range**. Buying exhausted trail cattle cheaply in Colorado from 1861, Iliff grazed 26,000 steers across unfenced public grassland along the South Platte River without needing long drives from Texas.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Iliff won lucrative contracts supplying **Denver** mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies. Meanwhile, crossbreeding tough Longhorns with meatier **Hereford** bulls. Backed by eastern and Scottish **cattle barons** and new refrigerated railroad cars in the 1870s, vast open-range ranches spread across Wyoming, Montana, and Colorado as buffalo herds shrank.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Cattle Pioneers Dossier",
-            "title": "Three Architects of the Cattle Boom: Goodnight, McCoy & Iliff (1866–76)",
-            "default_index": 0,
-            "caption": "Compare each entrepreneur’s specific geographic route, innovation, and market for Paper 2 Q1 and Q3 questions.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Goodnight & Loving",
-                "title": "Charles Goodnight & Oliver Loving (1866)",
-                "dates": "Goodnight-Loving Trail • Chuckwagon",
-                "badge": "Western Army & Reservation Market",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Route Blazed",
-                    "value": "Texas -> Fort Sumner (NM) -> Colorado & Wyoming"
-                  },
-                  {
-                    "label": "Key Customers",
-                    "value": "US Army Forts & Starving Reservation Agencies"
-                  },
-                  {
-                    "label": "Trail Invention",
-                    "value": "1866 Chuckwagon Mobile Kitchen & Medicine Box"
-                  }
-                ],
-                "takeaway": "Opened profitable western mountain and government reservation markets while avoiding Missouri quarantine mobs."
+                "badge": "1866 • Western Trail",
+                "summary": "Blazed the Goodnight-Loving Trail across New Mexico, inventing the chuckwagon to supply US Army forts and Fort Sumner reservations.",
+                "title": "Charles Goodnight and Oliver Loving"
               },
               {
-                "tab_label": "2. Joseph McCoy",
-                "title": "Joseph G. McCoy & Abilene, Kansas (1867)",
-                "dates": "Chisholm Trail -> Kansas Pacific RR",
-                "badge": "First Cow Town",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Strategic Spot",
-                    "value": "Abilene Lay West of Kansas Quarantine Line"
-                  },
-                  {
-                    "label": "Infrastructure",
-                    "value": "3,000-Head Stockyards, Loading Chutes & Hotel"
-                  },
-                  {
-                    "label": "Volume Shipped",
-                    "value": "35,000 (1867) -> 1.5m+ Cattle by 1872 to Chicago"
-                  }
-                ],
-                "takeaway": "Connected southern Texas herds via the Chisholm Trail directly to northern railcars and Chicago meatpackers."
+                "badge": "1867–72 • First Cow Town",
+                "summary": "Built 3,000-head stockyards west of the quarantine line on the Kansas Pacific Railroad, shipping over 1.5 million cattle east.",
+                "title": "Joseph McCoy at Abilene"
               },
               {
-                "tab_label": "3. John Iliff",
-                "title": "John Wesley Iliff: Denver’s \"Cattle King of the Plains\"",
-                "dates": "1861–78 • Colorado Open Range",
-                "badge": "Plains Ranching Model",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Innovation",
-                    "value": "Fattened Herds Year-Round on Open Plains Grass"
-                  },
-                  {
-                    "label": "Crossbreeding",
-                    "value": "Crossed Hardy Longhorns With Meaty Herefords"
-                  },
-                  {
-                    "label": "Direct Contracts",
-                    "value": "Miners, Union Pacific Crews & Sioux Reservations"
-                  }
-                ],
-                "takeaway": "Eliminated costly 1,500km trail drives from Texas and pioneered open-range Plains ranching."
+                "badge": "1861–70s • Plains Ranching",
+                "summary": "Grazed 26,000 steers year-round on South Platte grassland, crossbreeding Longhorns with Herefords for miners, rail crews, and Lakota agencies.",
+                "title": "John Iliff in Colorado"
               }
-            ]
+            ],
+            "discussion_prompt": "Which pioneer did more to create a lasting Plains cattle industry: McCoy linking Texas trails to railheads, or Iliff proving cattle could winter on northern grass?",
+            "layout": "matrix",
+            "eyebrow": "Cattle Boom Pioneers",
+            "title": "Three Architects of the Beef Bonanza (1861–1870s)",
+            "placement": "stage",
+            "prose_hash": "4b1c422f8e68"
           }
         },
         {
@@ -7671,60 +7210,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> As Kansas and Nebraska filled with farms after 1870, relations between ranchers and homesteaders deteriorated sharply over water, grass, and disease. Wealthy **cattle barons** bought narrow strips of land along streams to monopolise water across thousands of acres of surrounding public **open range**. They also accused nearby smallholders, nicknamed \"nesters\", of **cattle rustling** unbranded calves.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Homesteaders retaliated by stringing Glidden’s **barbed wire** across cattle trails, blocking herds from creeks, and persuading Kansas lawmakers to push the **Texas fever quarantine line** steadily westward. This ended up forcing cattle drives from Abilene to Ellsworth and **Dodge City** by 1876. Angry cowboys cut homesteaders’ wire fences at night, foreshadowing violent range wars.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> As Kansas and Nebraska filled with farms after 1870, relations between ranchers and homesteaders deteriorated sharply over water, grass, and disease. Wealthy **cattle barons** bought narrow strips of land along streams to monopolise water across thousands of acres of surrounding public **open range**. They also accused nearby smallholders, nicknamed \"nesters\", of **cattle rustling** unbranded calves.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Homesteaders retaliated by stringing Glidden’s **barbed wire** across cattle trails, blocking herds from creeks, and persuading Kansas lawmakers to push the **Texas fever quarantine line** steadily westward. This ended up forcing cattle drives from Abilene to Ellsworth and **Dodge City** by 1876. Angry cowboys cut homesteaders’ wire fences at night, foreshadowing violent range wars.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Frontier Rivalry",
-            "title": "Ranchers vs Homesteaders (\"Nesters\"): Why Two Visions of the Plains Clashed",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Was conflict between ranchers and homesteaders mainly caused by competing needs for water, or by fear of Texas fever?",
+            "layout": "clash",
+            "eyebrow": "Plains Land Rivalry",
+            "rows": [
               {
-                "short_label": "1. Open-Range Ranchers",
-                "label": "Cattle Barons & Trail Drovers: Unfenced Grass & Water Access",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "summary": "Depended on free grazing across vast unfenced public domain and unobstructed trail access to streams and railheads.",
-                "traits": [
-                  {
-                    "category": "Land Strategy",
-                    "glyph": "law",
-                    "value": "Buy Stream Frontage -> Control Miles of Range"
-                  },
-                  {
-                    "category": "Grievance 1",
-                    "glyph": "people",
-                    "value": "Homestead Barbed Wire Blocked Water & Trails"
-                  },
-                  {
-                    "category": "Grievance 2",
-                    "glyph": "leader",
-                    "value": "Accused Smallholders of Rustling Calves (\"Mavericks\")"
-                  }
-                ]
+                "a": "Bought narrow stream strips to monopolise water across thousands of open-range acres.",
+                "b": "Strung Glidden’s barbed wire across trails, blocking thirsty herds from local creeks.",
+                "criterion": "Water and Land"
               },
               {
-                "short_label": "2. Plains Homesteaders",
-                "label": "Homestead Farmers: Fenced Crops & Quarantine Protection",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Needed barbed-wire fences and state quarantine laws to stop Longhorn herds trampling wheat fields and infecting dairy cows with Texas fever.",
-                "traits": [
-                  {
-                    "category": "Land Strategy",
-                    "glyph": "law",
-                    "value": "Surveyed 160–320 Acre Fenced Family Plots"
-                  },
-                  {
-                    "category": "Grievance 1",
-                    "glyph": "people",
-                    "value": "Longhorn Ticks Killed Farm Stock With Texas Fever"
-                  },
-                  {
-                    "category": "Grievance 2",
-                    "glyph": "leader",
-                    "value": "Cattle Barons Used Intimidation & Dummy Claims"
-                  }
-                ]
+                "a": "Drove hardy Longhorns north and accused smallholders of rustling unbranded calves.",
+                "b": "Backed westward Texas fever quarantine lines because Longhorn ticks killed farm stock.",
+                "criterion": "Disease and Stock"
+              },
+              {
+                "a": "Sent cowboys out at night to cut homesteaders’ barbed-wire fences.",
+                "b": "Pushed cattle drives out of Abilene to Ellsworth and Dodge City by 1876.",
+                "criterion": "Direct Retaliation"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Open-Range Cattle Barons",
+              "b": "Plains Homesteaders (\"Nesters\")"
+            },
+            "outcome": "Fence-cutting and quarantine disputes across Kansas and Nebraska foreshadowed violent range wars.",
+            "title": "Cattle Barons vs Homesteaders: Why Tension Escalated After 1870",
+            "placement": "stage",
+            "prose_hash": "31515a0ea4f8"
           }
         }
       ],
@@ -9061,105 +8574,40 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Across the 1870s, the roles of law officers and increases in federal government influence steadily narrowed lawless spaces. Newer cow towns like **Dodge City** learned from Abilene’s mistakes. Officials drew a strict **\"Dead Line\"** along the Santa Fe tracks banning guns on the respectable north side. At the same time, they taxed southern saloons to pay professional deputies such as Wyatt Earp and Bat Masterson.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Simultaneously, Washington expanded **federal government influence** over unorganised territories where outlaws hid from state police. From 1875, Federal Judge Isaac Parker at Fort Smith commissioned 200 **US Deputy Marshals** to police Indian Territory. Most famous among them was formerly enslaved African American lawman Bass Reeves, who spoke Creek, Cherokee, and Seminole and arrested over 3,000 felons.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Across the 1870s, the roles of law officers and increases in federal government influence steadily narrowed lawless spaces. Newer cow towns like **Dodge City** learned from Abilene’s mistakes. Officials drew a strict **\"Dead Line\"** along the Santa Fe tracks banning guns on the respectable north side. At the same time, they taxed southern saloons to pay professional deputies such as Wyatt Earp and Bat Masterson.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Simultaneously, Washington expanded **federal government influence** over unorganised territories where outlaws hid from state police. From 1875, Federal Judge Isaac Parker at Fort Smith commissioned 200 **US Deputy Marshals** to police Indian Territory. Most famous among them was formerly enslaved African American lawman Bass Reeves, who spoke Creek, Cherokee, and Seminole and arrested over 3,000 felons.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Law-Officer Comparison",
-            "title": "Four Contrasting Approaches to Frontier Policing (1870–76)",
-            "default_index": 0,
-            "caption": "Compare methods, authority, and effectiveness across municipal marshals, private detectives, and federal deputy marshals.",
-            "items": [
+            "discussion_prompt": "Why did federal deputy marshals and town gun bans prove more effective than hiring famous gunfighters like Wild Bill Hickok?",
+            "right_flow": "Fewer Safe Havens",
+            "layout": "pyramid",
+            "eyebrow": "Hierarchy of Frontier Policing",
+            "left_flow": "Wider Jurisdiction",
+            "tiers": [
               {
-                "tab_label": "1. Thomas Smith (1870)",
-                "title": "Marshal Thomas \"Bear River\" Smith (Abilene, 1870)",
-                "dates": "June–Nov 1870 • Gun-Check Checkpoints",
-                "badge": "Professional Restraint",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Tactic",
-                    "value": "Disarmed Cowboys at Hotels/Stables; Used Fists Not Guns"
-                  },
-                  {
-                    "label": "Effectiveness",
-                    "value": "Zero Shootings in Abilene Summer 1870"
-                  },
-                  {
-                    "label": "Fate",
-                    "value": "Murdered Serving Rural Murder Warrant (Nov 1870)"
-                  }
-                ],
-                "takeaway": "Proved calm disarmament and gun ordinances kept peace far better than saloon gunplay."
+                "rank": "Federal",
+                "title": "Judge Parker and 200 US Deputy Marshals (1875+)",
+                "role": "From Fort Smith, Bass Reeves spoke three Indigenous languages and arrested over 3,000 felons.",
+                "badge": "Indian Territory"
               },
               {
-                "tab_label": "2. Wild Bill Hickok (1871)",
-                "title": "Marshal James Butler \"Wild Bill\" Hickok (Abilene, 1871)",
-                "dates": "April–Dec 1871 • $150/Month",
-                "badge": "Gunfighter Reputation",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Tactic",
-                    "value": "Relied on Fearsome Gunfighter Reputation From Alamo Saloon"
-                  },
-                  {
-                    "label": "Failure",
-                    "value": "Killed Phil Coe & Accidentally Shot Deputy Mike Williams"
-                  },
-                  {
-                    "label": "Outcome",
-                    "value": "Sacked Dec 1871; Abilene Banned Cattle Drives (1872)"
-                  }
-                ],
-                "takeaway": "Hiring famous gunfighters often escalated feuds with Texas drovers instead of delivering impartial policing."
+                "rank": "Private",
+                "title": "Pinkerton National Detective Agency",
+                "role": "Railroads hired agents using telegraphs across state lines, though an 1875 Missouri raid angered locals.",
+                "badge": "Cross-State"
               },
               {
-                "tab_label": "3. Pinkerton Agency",
-                "title": "Allan Pinkerton’s Private Detective Agency",
-                "dates": "Hired by Railroads & Express Firms",
-                "badge": "Cross-State Pursuit",
-                "color": "#4338ca",
-                "bg_color": "rgba(67,56,202,0.2)",
-                "metrics": [
-                  {
-                    "label": "Advantage",
-                    "value": "Crossed County/State Borders Using Telegraph & Mugshots"
-                  },
-                  {
-                    "label": "Targets",
-                    "value": "Reno Gang & James-Younger Train Robbers"
-                  },
-                  {
-                    "label": "Weakness",
-                    "value": "Private Corporate Agents; 1875 Raid Won Sympathy for Jesse James"
-                  }
-                ],
-                "takeaway": "Bridged jurisdictional gaps for wealthy railroads, yet lacked public accountability."
+                "rank": "Municipal",
+                "title": "Cow-Town Marshals and Gun Bans (1870–76)",
+                "role": "Smith used fists; Hickok shot his own deputy; Dodge City funded Wyatt Earp via saloon taxes.",
+                "badge": "Town Limits"
               },
               {
-                "tab_label": "4. Marshal Bass Reeves",
-                "title": "US Deputy Marshal Bass Reeves (Federal Court, 1875+)",
-                "dates": "32 Years Service • 3,000+ Arrests",
-                "badge": "Federal Jurisdiction",
-                "color": "#1d4ed8",
-                "bg_color": "rgba(29,78,216,0.2)",
-                "metrics": [
-                  {
-                    "label": "Jurisdiction",
-                    "value": "190,000 sq km Across Indian Territory Under Judge Parker"
-                  },
-                  {
-                    "label": "Skills",
-                    "value": "Disguises, Tracking & Fluency in 5 Indigenous Languages"
-                  },
-                  {
-                    "label": "Significance",
-                    "value": "Closed Outlaw Sanctuary Through Federal Warrants"
-                  }
-                ],
-                "takeaway": "Demonstrated how federal courts and skilled deputy marshals extended national rule of law."
+                "rank": "County",
+                "title": "Local County Sheriffs",
+                "role": "Lacked authority beyond county lines against mobile train robbers like the James-Younger Gang.",
+                "badge": "Single County"
               }
-            ]
+            ],
+            "title": "Expanding Reach of Law Officers and Federal Power (1866–1875+)",
+            "placement": "stage",
+            "prose_hash": "cec25bde54dd"
           }
         },
         {
@@ -9174,60 +8622,30 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Ultimately, demographic change did more to tame Kansas cow towns than hired gunfighters. Soon **homesteader families**, shopkeepers, churches, and women’s temperance groups outnumbered seasonal drovers around Abilene and Wichita. Taxpaying voters elected councils that closed cattle yards, enforced **firearm bans**, and funded permanent brick courthouses.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Nevertheless, law enforcement remained fragile wherever boomtown wealth outpaced civic institutions or lawmen themselves took partisan sides. Low salaries still tempted deputies into saloon protection rackets, and vigilante lynchings persisted, such as hanging captured **Reno Gang** members in 1868. Fierce economic rivalries in New Mexico, Arizona, and Wyoming soon dragged sheriffs directly into range feuds.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Ultimately, demographic change did more to tame Kansas cow towns than hired gunfighters. Soon **homesteader families**, shopkeepers, churches, and women’s temperance groups outnumbered seasonal drovers around Abilene and Wichita. Taxpaying voters elected councils that closed cattle yards, enforced **firearm bans**, and funded permanent brick courthouses.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Nevertheless, law enforcement remained fragile wherever boomtown wealth outpaced civic institutions or lawmen themselves took partisan sides. Low salaries still tempted deputies into saloon protection rackets, and vigilante lynchings persisted, such as hanging captured **Reno Gang** members in 1868. Fierce economic rivalries in New Mexico, Arizona, and Wyoming soon dragged sheriffs directly into range feuds.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Change-Over-Time Check",
-            "title": "What Tamed Frontier Cow Towns by 1876: Law Officers or Settled Families?",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Which changed cow towns more permanently by 1876: tougher marshals with gun bans, or taxpaying families voting out cattle drives?",
+            "shift_nodes": [
               {
-                "short_label": "1. Lawmen & Federal Reach",
-                "label": "Gun Ordinances, Town Marshals & Federal Deputy Marshals",
-                "color": "#1d4ed8",
-                "bg_color": "rgba(29,78,216,0.2)",
-                "summary": "Check-your-gun laws (Smith in Abilene, Dodge City’s Dead Line), telegraph links, and federal courts at Fort Smith curbed street shootouts.",
-                "traits": [
-                  {
-                    "category": "Municipal Rule",
-                    "glyph": "law",
-                    "value": "Gun-Check Ordinances & Saloon Licences"
-                  },
-                  {
-                    "category": "Cross-Border",
-                    "glyph": "leader",
-                    "value": "US Deputy Marshals (Bass Reeves) & Telegraph"
-                  },
-                  {
-                    "category": "Ongoing Flaw",
-                    "glyph": "people",
-                    "value": "Gunfighter Marshals (Hickok) Could Spark Feuds"
-                  }
-                ]
+                "date": "Late 1860s",
+                "detail": "End-of-track \"Hell on Wheels\" camps and seasonal drovers with Colt revolvers overwhelmed early towns before permanent courts existed.",
+                "title": "Transient Saloon Boomtowns"
               },
               {
-                "short_label": "2. Family Settlement",
-                "label": "Homestead Families, Churches, Rail Links & Civic Voters",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Permanent taxpaying families ended the transient cowboy economy—voting in 1872 to ban Texas cattle drives from Abilene altogether.",
-                "traits": [
-                  {
-                    "category": "Economic Shift",
-                    "glyph": "people",
-                    "value": "Fenced Wheat Farms Replaced Open Cattle Yards"
-                  },
-                  {
-                    "category": "Voter Power",
-                    "glyph": "law",
-                    "value": "1872 Abilene Taxpayers Banned Cattle Drives"
-                  },
-                  {
-                    "category": "Civic Institutions",
-                    "glyph": "language",
-                    "value": "Schools, Brick Jails & Regular County Courts"
-                  }
-                ]
+                "date": "1870–1875",
+                "detail": "Abilene and Dodge City restricted firearms and taxed saloons for deputies, while Fort Smith federal marshals policed Indian Territory.",
+                "title": "Gun Bans and Federal Reach"
+              },
+              {
+                "date": "1872 Onwards",
+                "detail": "Homesteaders, shopkeepers, churches, and temperance groups elected councils that banned cattle drives and built brick courthouses.",
+                "title": "Settled Families Outvoted Drovers"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Frontier Order Over Time",
+            "title": "How Wild Cow Towns Settled — and Why Lawlessness Persisted",
+            "placement": "post_stage_5",
+            "continuity_anchor": "What stayed fragile: low deputy pay still fed saloon rackets, vigilante lynchings continued, and economic rivalries soon dragged sheriffs into range wars.",
+            "prose_hash": "0186f9d1f0c6"
           }
         }
       ],
@@ -10520,82 +9938,37 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **Colorado**, the 1858–59 Pike’s Peak gold rush flooded Cheyenne and Arapaho treaty lands. That pressure forced chiefs in the **1861 Treaty of Fort Wise** to accept a tiny, arid reservation around Big Sandy Creek, called Sand Creek. Rejecting that treaty, Dog Soldier warriors raided stagecoaches for food in 1864. This prompted Territorial Governor John Evans to raise volunteer militia under Methodist preacher Colonel John Chivington.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeking peace after meeting US officers at Camp Weld, Cheyenne chief **Black Kettle** camped under promised army protection at Sand Creek. Above his lodge flew a large **US Stars and Stripes** alongside a white truce flag. At dawn on 29 November 1864, during the **Sand Creek Massacre (1864)**, Chivington’s 700 troops attacked even though Captain Silas Soule bravely refused orders to fire. Militia killed and mutilated over 150 people, mostly women, children, and elders. Outraged Dog Soldiers spread word across the Plains that white peace promises meant death.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **Colorado**, the 1858–59 Pike’s Peak gold rush flooded Cheyenne and Arapaho treaty lands. That pressure forced chiefs in the **1861 Treaty of Fort Wise** to accept a tiny, arid reservation around Big Sandy Creek, called Sand Creek. Rejecting that treaty, Dog Soldier warriors raided stagecoaches for food in 1864. This prompted Territorial Governor John Evans to raise volunteer militia under Methodist preacher Colonel John Chivington.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeking peace after meeting US officers at Camp Weld, Cheyenne chief **Black Kettle** camped under promised army protection at Sand Creek. Above his lodge flew a large **US Stars and Stripes** alongside a white truce flag. At dawn on 29 November 1864, during the **Sand Creek Massacre (1864)**, Chivington’s 700 troops attacked even though Captain Silas Soule bravely refused orders to fire. Militia killed and mutilated over 150 people, mostly women, children, and elders. Outraged Dog Soldiers spread word across the Plains that white peace promises meant death.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Conflict Comparison",
-            "title": "Three Plains Wars of the 1860s: Causes, Course & Consequences",
-            "default_index": 0,
-            "caption": "Compare the specific trigger, Indigenous leadership, and outcome of each 1862–68 conflict on the Edexcel Option P3 specification.",
-            "items": [
+            "discussion_prompt": "Why did Red Cloud’s coalition win terms in 1868 when Little Crow and Black Kettle faced defeat?",
+            "nodes": [
               {
-                "tab_label": "1. Little Crow (1862)",
-                "title": "Little Crow’s War (Minnesota, August–September 1862)",
-                "dates": "Santee Dakota Sioux • Chief Little Crow",
-                "badge": "Reservation Starvation",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "metrics": [
-                  {
-                    "label": "Root Trigger",
-                    "value": "Crop Failure + Late Annuities + \"Let Them Eat Grass\""
-                  },
-                  {
-                    "label": "Military Course",
-                    "value": "Agency & Fort Ridgely Attacks Defeated by US Army"
-                  },
-                  {
-                    "label": "Harsh Outcome",
-                    "value": "38 Hanged at Mankato; Dakota Expelled to Crow Creek"
-                  }
-                ],
-                "takeaway": "Proved reservation ration corruption drove desperate uprisings—met with mass execution and forcible removal."
+                "date": "1862",
+                "title": "Little Crow’s War",
+                "detail": "Starvation and withheld annuities triggered Dakota raids; troops hanged 38 at Mankato.",
+                "hinge": "Exposed deadly reservation corruption."
               },
               {
-                "tab_label": "2. Sand Creek (1864)",
-                "title": "The Sand Creek Massacre / Big Sandy Creek (29 Nov 1864)",
-                "dates": "Southern Cheyenne & Arapaho • Chief Black Kettle",
-                "badge": "Truce Camp Massacred",
-                "color": "#991b1b",
-                "bg_color": "rgba(153,27,27,0.2)",
-                "metrics": [
-                  {
-                    "label": "Root Trigger",
-                    "value": "Colorado Gold Rush -> 1861 Fort Wise Treaty Dispute"
-                  },
-                  {
-                    "label": "Atrocity",
-                    "value": "Chivington Attacked Camp Under US & White Flags (150+ Killed)"
-                  },
-                  {
-                    "label": "Consequence",
-                    "value": "Congress Condemned Chivington; Dog Soldiers Retaliated Across Plains"
-                  }
-                ],
-                "takeaway": "Shattered faith in peaceful negotiation like Black Kettle’s, convincing young warriors only armed resistance worked."
+                "date": "1864",
+                "title": "Sand Creek Massacre",
+                "detail": "Chivington’s 700 troops killed 150+ under truce flags at Black Kettle’s camp.",
+                "hinge": "Proved peace flags offered no safety."
               },
               {
-                "tab_label": "3. Red Cloud (1866–68)",
-                "title": "Red Cloud’s War Along the Bozeman Trail (1866–68)",
-                "dates": "Lakota, Cheyenne & Arapaho • Red Cloud & Crazy Horse",
-                "badge": "Indigenous Victory",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Root Trigger",
-                    "value": "Bozeman Trail + US Army Forts Built Through Lakota Land"
-                  },
-                  {
-                    "label": "Key Battle",
-                    "value": "Fetterman’s Trap (21 Dec 1866) — 81 US Soldiers Killed"
-                  },
-                  {
-                    "label": "Outcome",
-                    "value": "US Abandoned Forts -> 2nd Fort Laramie Treaty (1868)"
-                  }
-                ],
-                "takeaway": "Disciplined winter siege warfare and multi-nation unity forced Washington to concede Lakota treaty demands."
+                "date": "1866–68",
+                "title": "Red Cloud’s War",
+                "detail": "Red Cloud’s 3,000 warriors and Crazy Horse’s trap killed Fetterman’s 81 soldiers.",
+                "hinge": "Besieged forts forced Washington to retreat."
+              },
+              {
+                "date": "1868",
+                "title": "Second Fort Laramie Treaty",
+                "detail": "The US burned Bozeman forts and recognised the Great Sioux Reservation including Pahá Sápa."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "1860s Plains Wars",
+            "title": "How Three 1860s Conflicts Escalated Resistance",
+            "placement": "post_stage_5",
+            "prose_hash": "c0dc8e0546db"
           }
         },
         {
@@ -10625,60 +9998,29 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shocked by Sand Creek, Fetterman, and agency corruption, President Ulysses S. Grant announced his **1869 Peace Policy**. Grant appointed Seneca Indigenous general **Ely Parker** as Commissioner of Indian Affairs and replaced corrupt agents with **Quaker** missionaries. Yet Grant warned that any bands outside reservation boundaries would be treated as military \"hostiles\" by the US Army. Then in 1871, Congress ended recognising Indigenous nations as independent treaty-making powers.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Worse still, in summer **1874** Lieutenant-Colonel **George Armstrong Custer** led a 1,000-man military expedition straight into sacred **Pahá Sápa** (the Black Hills) to survey railroad routes and confirm gold. Within months thousands of white miners flooded Lakota treaty land, Washington’s offer to buy or lease the Hills for $6 million was rejected. In December 1875 all off-reservation bands were ordered in by 31 January 1876 or face military attack.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shocked by Sand Creek, Fetterman, and agency corruption, President Ulysses S. Grant announced his **1869 Peace Policy**. Grant appointed Seneca Indigenous general **Ely Parker** as Commissioner of Indian Affairs and replaced corrupt agents with **Quaker** missionaries. Yet Grant warned that any bands outside reservation boundaries would be treated as military \"hostiles\" by the US Army. Then in 1871, Congress ended recognising Indigenous nations as independent treaty-making powers.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Worse still, in summer **1874** Lieutenant-Colonel **George Armstrong Custer** led a 1,000-man military expedition straight into sacred **Pahá Sápa** (the Black Hills) to survey railroad routes and confirm gold. Within months thousands of white miners flooded Lakota treaty land, Washington’s offer to buy or lease the Hills for $6 million was rejected. In December 1875 all off-reservation bands were ordered in by 31 January 1876 or face military attack.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Turning-Point Check",
-            "title": "The Second Fort Laramie Treaty (1868): Lakota Triumph or Temporary Truce?",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Was the 1868 treaty doomed by Lakota divisions from the start, or destroyed by the 1874 Black Hills gold rush?",
+            "layout": "ripple",
+            "eyebrow": "From Truce to War Ultimatum",
+            "title": "How the 1868 Fort Laramie Triumph Unravelled by 1875",
+            "placement": "stage",
+            "bands": [
               {
-                "short_label": "1. 1868 Lakota Victory",
-                "label": "Why 1868 Looked Like Red Cloud’s Supreme Victory",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "For the only time in US history, an Indigenous coalition forced Washington to abandon military forts and concede every territorial demand.",
-                "traits": [
-                  {
-                    "category": "Bozeman Forts",
-                    "glyph": "leader",
-                    "value": "US Army Abandoned & Burned All 3 Forts"
-                  },
-                  {
-                    "category": "Sacred Homeland",
-                    "glyph": "law",
-                    "value": "Great Sioux Reservation Included Pahá Sápa"
-                  },
-                  {
-                    "category": "White Exclusion",
-                    "glyph": "people",
-                    "value": "No White Entry Without 75% Male Sioux Consent"
-                  }
-                ]
+                "detail": "Washington abandoned Bozeman forts and recognised Pahá Sápa inside the Great Sioux Reservation, though Sitting Bull and Crazy Horse refused to sign.",
+                "horizon": "1868 • Immediate",
+                "title": "Forts Burned, Lakota Divided"
               },
               {
-                "short_label": "2. Seeds of 1876 War",
-                "label": "Why 1868–75 Divided the Lakota & Triggered Little Bighorn",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "Reservation clauses split Red Cloud from Sitting Bull/Crazy Horse, Congress ended treaty-making (1871), and Custer’s 1874 gold expedition breached Pahá Sápa.",
-                "traits": [
-                  {
-                    "category": "Lakota Split",
-                    "glyph": "people",
-                    "value": "Sitting Bull & Crazy Horse Refused Reservation Life"
-                  },
-                  {
-                    "category": "1871 Shift",
-                    "glyph": "law",
-                    "value": "Indian Appropriations Act Ended Sovereign Treaties"
-                  },
-                  {
-                    "category": "1874 Breach",
-                    "glyph": "leader",
-                    "value": "Custer’s Black Hills Gold Rush Broke 1868 Pledge"
-                  }
-                ]
+                "detail": "Grant appointed Quaker agents yet branded off-reservation bands military \"hostiles\"; in 1871 Congress ended sovereign treaty-making with Indigenous nations.",
+                "horizon": "1869–71 • Medium-Term",
+                "title": "Peace Policy and Treaty Abolition"
+              },
+              {
+                "detail": "Custer’s 1874 expedition sparked a gold rush; after a $6 million buy-out failed, Washington ordered bands onto reservations by January 1876.",
+                "horizon": "1874–75 • Long-Term",
+                "title": "Black Hills Gold and Ultimatum"
               }
-            ]
+            ],
+            "prose_hash": "83522c579203"
           }
         }
       ],
@@ -12046,60 +11388,30 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Surviving ranchers survived only through sweeping changes in the nature of ranching. Instead of turning tens of thousands of lean Longhorns loose on unfenced public domain. Cattlemen enclosed smaller, privately owned **fenced ranches** with barbed wire and pumped reliable water into troughs using **steel windmills** across divided pastures.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Selective breeding replaced tough Longhorns with fewer, higher-quality **Hereford** and Aberdeen Angus cattle that produced tender beef yet needed winter shelter and harvested **hay** stored in barns. For cowboys, romantic trail-driving vanished completely: fewer salaried hands lived in bunkhouses mowing summer hayfields, de-horning pedigree calves, and riding fence lines with wire-stretchers and pliers.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Surviving ranchers survived only through sweeping changes in the nature of ranching. Instead of turning tens of thousands of lean Longhorns loose on unfenced public domain. Cattlemen enclosed smaller, privately owned **fenced ranches** with barbed wire and pumped reliable water into troughs using **steel windmills** across divided pastures.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Selective breeding replaced tough Longhorns with fewer, higher-quality **Hereford** and Aberdeen Angus cattle that produced tender beef yet needed winter shelter and harvested **hay** stored in barns. For cowboys, romantic trail-driving vanished completely: fewer salaried hands lived in bunkhouses mowing summer hayfields, de-horning pedigree calves, and riding fence lines with wire-stretchers and pliers.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Industry Shift",
-            "title": "Before vs After the 1886–87 \"Great Die-Up\": How Ranching Rebuilt Itself",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Why did the 1886–87 winter force ranchers to abandon Longhorns and open-range grazing rather than simply restocking?",
+            "shift_nodes": [
               {
-                "short_label": "1. Open Range (1868–85)",
-                "label": "The Open-Range Boom: High Volume, Zero Fences & Fatal Risk",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "summary": "Huge herds of Longhorns grazed unfenced public grassland all winter without hay—collapsing when overstocking met the -55°C blizzards of 1886–87.",
-                "traits": [
-                  {
-                    "category": "Herd Size & Breed",
-                    "glyph": "people",
-                    "value": "Tens of Thousands of Lean Longhorns"
-                  },
-                  {
-                    "category": "Winter Care",
-                    "glyph": "law",
-                    "value": "Fended for Themselves on Open Snow"
-                  },
-                  {
-                    "category": "1886–87 Result",
-                    "glyph": "leader",
-                    "value": "Mass Starvation & Investor Bankruptcies"
-                  }
-                ]
+                "date": "1880–1886",
+                "detail": "Eastern and British investors overstocked northern pastures, eroding grass before a scorching 1886 summer drought withered streams.",
+                "title": "Overstocking and Drought"
               },
               {
-                "short_label": "2. Closed Range (1887+)",
-                "label": "Fenced Scientific Ranching: Quality Beef, Windmills & Hay",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Smaller barbed-wire pastures allowed controlled Hereford/Angus breeding, windmill troughs, and stored winter hay—ending long trail drives forever.",
-                "traits": [
-                  {
-                    "category": "Herd Size & Breed",
-                    "glyph": "people",
-                    "value": "Smaller Pedigree Hereford & Angus Herds"
-                  },
-                  {
-                    "category": "Winter Care",
-                    "glyph": "law",
-                    "value": "Fenced Paddocks, Windmills & Stored Hay"
-                  },
-                  {
-                    "category": "Cowboy Role",
-                    "glyph": "leader",
-                    "value": "Mowing Hay, Branding & Mending Barbed Wire"
-                  }
-                ]
+                "date": "1886–1887",
+                "detail": "Blizzards at -55°C buried grass in ice, wiping out 15% to 50% of northern herds and bankrupting open-range barons.",
+                "title": "The \"Great Die-Up\" Collapse"
+              },
+              {
+                "date": "Post-1887",
+                "detail": "Survivors bred pedigree Hereford and Angus stock inside barbed-wire paddocks with steel windmills, stored hay, and salaried bunkhouse hands.",
+                "title": "Smaller Fenced Ranches"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Cattle Industry Restructuring",
+            "title": "From Open-Range Boom to Fenced Ranching (1880–1887+)",
+            "placement": "stage",
+            "continuity_anchor": "What endured: cattle ranching remained central to the Plains economy, and cowboys still tended herds, even as long trail drives ended.",
+            "prose_hash": "f2c955310c94"
           }
         },
         {
@@ -12129,81 +11441,35 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the late 1880s, land-hungry white lobbyists called Boomers pressured Washington to open unassigned lands inside **Indian Territory**. Those central tracts had already been stripped from Native nations and prepared for allotment. At noon on 22 April **1889**, cannon fire launched the first Oklahoma Land Run as 50,000 settlers raced to stake 160-acre claims. Many clashed with illegal \"Sooners\" who had sneaked across the line early.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even larger runs followed, culminating on 16 September 1893 in the Oklahoma Land Rush of 1893, when **100,000 settlers** stampeded across eight million acres of the Cherokee Outlet. Already in **1890**, the US Census Bureau had announced that continuous white settlement meant a frontier line no longer existed, marking the official closure of the \"Indian Frontier\".</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the late 1880s, land-hungry white lobbyists called Boomers pressured Washington to open unassigned lands inside **Indian Territory**. Those central tracts had already been stripped from Native nations and prepared for allotment. At noon on 22 April **1889**, cannon fire launched the first Oklahoma Land Run as 50,000 settlers raced to stake 160-acre claims. Many clashed with illegal \"Sooners\" who had sneaked across the line early.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even larger runs followed, culminating on 16 September 1893 in the Oklahoma Land Rush of 1893, when **100,000 settlers** stampeded across eight million acres of the Cherokee Outlet. Already in **1890**, the US Census Bureau had announced that continuous white settlement meant a frontier line no longer existed, marking the official closure of the \"Indian Frontier\".</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Settlement Finale",
-            "title": "Closing the Plains Frontier (1879–93): Exodusters, Land Runs & the 1890 Census",
-            "default_index": 0,
-            "items": [
+            "discussion_prompt": "How did the 1879 Exodusters’ reasons for settling the Plains differ from those of the 1889–93 Oklahoma Land Rushers?",
+            "layout": "scale",
+            "eyebrow": "Closing the Plains Frontier",
+            "title": "Scale of Mass Settlement Waves (1879–1893)",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Exodusters (1879)",
-                "title": "Benjamin \"Pap\" Singleton & the 1879 Kansas Exodus",
-                "dates": "40,000+ Black Migrants • Nicodemus",
-                "badge": "Fleeing Jim Crow Terror",
                 "color": "#7e22ce",
-                "bg_color": "rgba(126,34,206,0.2)",
-                "metrics": [
-                  {
-                    "label": "Push Factors",
-                    "value": "1877 End of Reconstruction, KKK & Sharecropping"
-                  },
-                  {
-                    "label": "Pull Factors",
-                    "value": "Homestead Act, Pap Singleton & John Brown’s Free-State Legacy"
-                  },
-                  {
-                    "label": "Outcome",
-                    "value": "43,000 Black Residents in Kansas by 1880 Census"
-                  }
-                ],
-                "takeaway": "Carved out self-governing Black towns like Nicodemus despite poverty, arid uplands, and hostility."
+                "detail": "Fleeing Reconstruction’s end and Ku Klux Klan terror, Black families steamed to Kansas, building enduring towns like Nicodemus.",
+                "label": "1879 Exoduster Migration",
+                "percent": 40,
+                "value_label": "40,000+ migrants"
               },
               {
-                "tab_label": "2. 1890 Census",
-                "title": "Closure of the \"Indian Frontier\" (1890 US Census)",
-                "dates": "1834 Permanent Line -> Gone by 1890",
-                "badge": "Symbolic Milestone",
-                "color": "#0f172a",
-                "bg_color": "rgba(15,23,42,0.2)",
-                "metrics": [
-                  {
-                    "label": "Census Verdict",
-                    "value": "Settlement Too Dense (>2/sq mile) for Any Frontier Line"
-                  },
-                  {
-                    "label": "Turner Thesis",
-                    "value": "Frederick Jackson Turner (1893) Announced Era Ended"
-                  },
-                  {
-                    "label": "Indigenous Reality",
-                    "value": "Unceded Country Reduced to Shrinking Reservation Islands"
-                  }
-                ],
-                "takeaway": "Signalled the complete cartographic erasure of the 1834 Permanent Indian Frontier."
-              },
-              {
-                "tab_label": "3. Oklahoma (1893)",
-                "title": "The Oklahoma Land Rush of 1893 (Cherokee Outlet)",
-                "dates": "22 Apr 1889 (2m Acres) -> 16 Sept 1893 (8m Acres)",
-                "badge": "Largest US Land Run",
                 "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Legal Mechanism",
-                    "value": "1887 Dawes Act \"Surplus\" Seized From Five Nations"
-                  },
-                  {
-                    "label": "1893 Scale",
-                    "value": "100,000 Racers Chasing 42,000 160-Acre Claims"
-                  },
-                  {
-                    "label": "Disputes",
-                    "value": "\"Boomers\" vs Law-Breaking \"Sooners\" Hiding Ahead"
-                  }
-                ],
-                "takeaway": "Turned the very heart of former Indian Territory into white homestead counties overnight."
+                "detail": "Raced at cannon fire for 160-acre unassigned claims inside Indian Territory, clashing with illegal \"Sooners\".",
+                "label": "April 1889 Oklahoma Run",
+                "percent": 50,
+                "value_label": "50,000 settlers"
+              },
+              {
+                "color": "#0f172a",
+                "detail": "Stamped across eight million acres? No, stampeded across eight million acres three years after the 1890 Census declared the frontier line closed.",
+                "label": "September 1893 Cherokee Outlet",
+                "percent": 100,
+                "value_label": "100,000 settlers"
               }
-            ]
+            ],
+            "prose_hash": "2c9b19a7fdb7"
           }
         }
       ],
@@ -13442,81 +12708,29 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Raising a $100,000 war chest, WSGA barons hired twenty-two **Texas gunmen** at $5 a day plus a $50 bonus for every person killed on a **seventy-name death list**. Carried north from Cheyenne aboard a secret **Union Pacific** train that cut telegraph wires along the route. The fifty \"Invaders\" surrounded the KC Ranch on 9 April 1892.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Small rancher **Nate Champion** and Nick Ray held off fifty gunmen all day while Champion coolly wrote a diary inside the bullet-splintered cabin. Although the Invaders burned the cabin and shot Champion dead, that day-long delay let a passing rider warn Buffalo. Sheriff **Red Angus** swiftly raised a **300-man citizen posse** that besieged the Invaders inside the TA Ranch. That continued until President Benjamin Harrison sent the US Cavalry to rescue the trapped cattle barons.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Raising a $100,000 war chest, WSGA barons hired twenty-two **Texas gunmen** at $5 a day plus a $50 bonus for every person killed on a **seventy-name death list**. Carried north from Cheyenne aboard a secret **Union Pacific** train that cut telegraph wires along the route. The fifty \"Invaders\" surrounded the KC Ranch on 9 April 1892.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Small rancher **Nate Champion** and Nick Ray held off fifty gunmen all day while Champion coolly wrote a diary inside the bullet-splintered cabin. Although the Invaders burned the cabin and shot Champion dead, that day-long delay let a passing rider warn Buffalo. Sheriff **Red Angus** swiftly raised a **300-man citizen posse** that besieged the Invaders inside the TA Ranch. That continued until President Benjamin Harrison sent the US Cavalry to rescue the trapped cattle barons.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Case-Study Comparison",
-            "title": "Three Late-Frontier Law & Conflict Flashpoints (1878–92)",
-            "default_index": 0,
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Billy the Kid (1878–81)",
-                "title": "Lincoln County War (New Mexico): Billy the Kid & Pat Garrett",
-                "dates": "1878–July 1881 • Murphy-Dolan vs Tunstall",
-                "badge": "Corrupt Monopoly Ring",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Root Conflict",
-                    "value": "\"The House\" Cattle/Store Monopoly Killed John Tunstall"
-                  },
-                  {
-                    "label": "Law Failure",
-                    "value": "Sheriff Brady Worked for Dolan; Kid’s Regulators Retaliated"
-                  },
-                  {
-                    "label": "Resolution",
-                    "value": "Gov. Wallace Amnesty Failed; Sheriff Pat Garrett Shot Kid (1881)"
-                  }
-                ],
-                "takeaway": "Showed how corrupt political rings turned teenage ranch hands into folk-hero outlaws among poor Hispanic settlers."
+                "badge": "New Mexico • 1878–81",
+                "summary": "Murphy and Dolan’s Sheriff Brady killed rival John Tunstall; Billy the Kid’s Regulators retaliated until Sheriff Pat Garrett shot him.",
+                "title": "Lincoln County War"
               },
               {
-                "tab_label": "2. OK Corral (Oct 1881)",
-                "title": "Tombstone, Arizona: The Earps vs Clantons & McLaurys",
-                "dates": "26 October 1881 • 30 Seconds",
-                "badge": "Partisan Lawmen",
-                "color": "#4338ca",
-                "bg_color": "rgba(67,56,202,0.2)",
-                "metrics": [
-                  {
-                    "label": "Root Conflict",
-                    "value": "Northern Mine Businessmen (Earps) vs Rural Ranchers (Cowboys)"
-                  },
-                  {
-                    "label": "Trigger",
-                    "value": "Enforcing Tombstone Gun Ban Near OK Corral (3 Killed)"
-                  },
-                  {
-                    "label": "Aftermath",
-                    "value": "Morgan Earp Murdered -> Wyatt Earp’s Illegal Vendetta Ride"
-                  }
-                ],
-                "takeaway": "When marshals acted as an armed political faction, enforcing gun laws ignited blood feuds rather than order."
+                "badge": "Arizona • Oct 1881",
+                "summary": "Mine-backed Earps clashed with Sheriff Behan’s Cowboy allies over Tombstone’s gun ban, killing three and sparking Wyatt’s illegal vendetta.",
+                "title": "Gunfight at the OK Corral"
               },
               {
-                "tab_label": "3. Johnson County (1892)",
-                "title": "The Johnson County War (Wyoming, April 1892)",
-                "dates": "WSGA Cattle Barons vs Small Ranchers & Homesteaders",
-                "badge": "Full-Scale Range War",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "metrics": [
-                  {
-                    "label": "Escalation",
-                    "value": "1889 Lynching of Ella Watson -> 1892 70-Name Hit List & 22 Texans"
-                  },
-                  {
-                    "label": "Turning Point",
-                    "value": "Nate Champion’s Stand at KC Ranch -> Red Angus’s 300-Man Posse"
-                  },
-                  {
-                    "label": "Corrupt Ending",
-                    "value": "US Cavalry Saved Invaders; Barons Bankrupted County to Walk Free"
-                  }
-                ],
-                "takeaway": "Exposed wealthy cattle barons hiring assassins—yet ultimately broke the WSGA’s political stranglehold."
+                "badge": "Wyoming • 1889–92",
+                "summary": "After lynching Ella Watson, WSGA barons hired 22 Texas gunmen; Nate Champion’s stand let Red Angus’s 300-man posse besiege them.",
+                "title": "Johnson County Invasion"
               }
-            ]
+            ],
+            "discussion_prompt": "What common pattern linked the Lincoln County War, Tombstone’s OK Corral, and the Johnson County invasion?",
+            "layout": "matrix",
+            "eyebrow": "Late-Frontier Flashpoints",
+            "title": "Three Factional Conflicts That Divided Frontier Law (1878–1892)",
+            "placement": "stage",
+            "prose_hash": "71acba109a20"
           }
         },
         {
@@ -13531,60 +12745,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the courtroom aftermath of the **Johnson County War**, WSGA wealth defeated formal justice one final time. Powerful Wyoming politicians moved the Invaders’ murder trial to friendly **Cheyenne** and paid Texas witnesses to leave the state. Lawyers also dragged out legal delays until small Johnson County ran out of tax money to house fifty prisoners. This ended up allowing every cattle baron and hired gunman to **walk free without conviction**.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Nevertheless, nationwide newspaper outrage over **Ella Watson**’s lynching and **Nate Champion**’s heroic last diary broke the cattle barons’ moral authority forever. Across Wyoming, Arizona, and New Mexico by 1895, fenced family farms, rail-connected courts, and revulsion against hired gunfighters meant wealthy cattle rings could no longer rule the West at gunpoint.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the courtroom aftermath of the **Johnson County War**, WSGA wealth defeated formal justice one final time. Powerful Wyoming politicians moved the Invaders’ murder trial to friendly **Cheyenne** and paid Texas witnesses to leave the state. Lawyers also dragged out legal delays until small Johnson County ran out of tax money to house fifty prisoners. This ended up allowing every cattle baron and hired gunman to **walk free without conviction**.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Nevertheless, nationwide newspaper outrage over **Ella Watson**’s lynching and **Nate Champion**’s heroic last diary broke the cattle barons’ moral authority forever. Across Wyoming, Arizona, and New Mexico by 1895, fenced family farms, rail-connected courts, and revulsion against hired gunfighters meant wealthy cattle rings could no longer rule the West at gunpoint.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Evaluation",
-            "title": "Did Law Officers like Wyatt Earp & WSGA Posse Leaders Uphold or Subvert the Law?",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "In late-frontier territories, was law enforcement broken more by individual outlaws or by wealthy political rings?",
+            "layout": "clash",
+            "eyebrow": "Evaluating Frontier Justice",
+            "rows": [
               {
-                "short_label": "1. Upholding Order Claim",
-                "label": "Official Claim: Disarming Rustlers & Enforcing Town Ordinances",
-                "color": "#1d4ed8",
-                "bg_color": "rgba(29,78,216,0.2)",
-                "summary": "Pat Garrett ended Lincoln County violence legally, Virgil Earp enforced Tombstone’s gun ordinance, and Sheriff Red Angus defended Johnson County citizens.",
-                "traits": [
-                  {
-                    "category": "Pat Garrett (1881)",
-                    "glyph": "leader",
-                    "value": "Tracked Billy the Kid Under Legal Warrant"
-                  },
-                  {
-                    "category": "Judge Spicer Ruling",
-                    "glyph": "law",
-                    "value": "Cleared Earps Over Initial OK Corral Disarmament"
-                  },
-                  {
-                    "category": "Sheriff Red Angus",
-                    "glyph": "people",
-                    "value": "Mobilised Lawful Posse Against WSGA Invaders"
-                  }
-                ]
+                "a": "Sheriff Pat Garrett tracked and shot Billy the Kid in 1881.",
+                "b": "Corrupt Sheriff Brady served Murphy and Dolan’s monopoly, ordering rival John Tunstall’s murder.",
+                "criterion": "Lincoln County"
               },
               {
-                "short_label": "2. Faction & Wealth Bias",
-                "label": "Historical Reality: Partisan Gunmen & Bought Courtroom Escape",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "Sheriff Brady worked for Dolan, Wyatt Earp rode an illegal vendetta killing suspects without trial, and WSGA barons used Senate ties to escape murder charges.",
-                "traits": [
-                  {
-                    "category": "Wyatt Earp (1882)",
-                    "glyph": "leader",
-                    "value": "Vendetta Ride Shot Rivals Outside Legal Trial"
-                  },
-                  {
-                    "category": "1889 Lynching",
-                    "glyph": "people",
-                    "value": "Ella Watson Hanged Without Trial Over Land"
-                  },
-                  {
-                    "category": "1892 Court Farce",
-                    "glyph": "law",
-                    "value": "WSGA Barons Bankrupted Prosecution to Walk Free"
-                  }
-                ]
+                "a": "Town Marshal Virgil Earp marched to enforce Tombstone’s gun ban at OK Corral.",
+                "b": "Sheriff Behan backed Cowboy rustlers, while Wyatt Earp later rode an illegal vendetta.",
+                "criterion": "Tombstone"
+              },
+              {
+                "a": "Sheriff Red Angus raised a 300-man citizen posse to besiege the armed Invaders.",
+                "b": "Barons lynched Ella Watson, hired 22 gunmen, and escaped trial in friendly Cheyenne.",
+                "criterion": "Johnson County"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Upholding Lawful Order",
+              "b": "Faction and Wealth Bias"
+            },
+            "outcome": "Outrage over Watson and Champion broke the barons’ authority by 1895.",
+            "title": "Did Late-Frontier Lawmen Uphold or Subvert the Law?",
+            "placement": "post_stage_5",
+            "prose_hash": "c268c04b1e0e"
           }
         }
       ],
@@ -14865,81 +14053,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> News of Custer’s defeat arrived during America’s July 1876 centenary celebrations, making the Battle of the Little Bighorn (1876) and its impact a catastrophic turning point against Plains nations. White public outrage ended eastern sympathy for Grant’s Peace Policy overnight. Congress funded **2,500 extra cavalrymen**, built two new Yellowstone forts, and placed reservation agencies under direct military rule.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> General Nelson Miles hunted Lakota and Cheyenne bands relentlessly through freezing **winter campaigns** after their large summer camp broke up to find food. Under a brutal **\"sell or starve\"** ultimatum cutting off agency rations in **1877**. Congress seized sacred Pahá Sápa (the Black Hills) and Powder River lands. Crazy Horse surrendered in May 1877 and was bayoneted during arrest that September. Meanwhile, Sitting Bull fled into Canada until hunger forced his return in 1881.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> News of Custer’s defeat arrived during America’s July 1876 centenary celebrations, making the Battle of the Little Bighorn (1876) and its impact a catastrophic turning point against Plains nations. White public outrage ended eastern sympathy for Grant’s Peace Policy overnight. Congress funded **2,500 extra cavalrymen**, built two new Yellowstone forts, and placed reservation agencies under direct military rule.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> General Nelson Miles hunted Lakota and Cheyenne bands relentlessly through freezing **winter campaigns** after their large summer camp broke up to find food. Under a brutal **\"sell or starve\"** ultimatum cutting off agency rations in **1877**. Congress seized sacred Pahá Sápa (the Black Hills) and Powder River lands. Crazy Horse surrendered in May 1877 and was bayoneted during arrest that September. Meanwhile, Sitting Bull fled into Canada until hunger forced his return in 1881.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Tactical & Strategic Analysis",
-            "title": "Little Bighorn / Greasy Grass (1876): Why Custer Lost — And Why the Lakota Suffered",
-            "default_index": 0,
-            "items": [
+            "discussion_prompt": "Why did a decisive Plains military victory accelerate the destruction of Lakota and Cheyenne independence?",
+            "layout": "ripple",
+            "eyebrow": "Staged Consequences (1876–81)",
+            "title": "How Victory at Little Bighorn Triggered Dispossession",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Lakota Strength",
-                "title": "Indigenous Unity, Leadership & Superior Firepower",
-                "dates": "2,000 Warriors • Sitting Bull, Crazy Horse & Gall",
-                "badge": "Decisive Advantage",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Rosebud Prelude",
-                    "value": "Crazy Horse Halted Crook’s Column (17 June 1876)"
-                  },
-                  {
-                    "label": "Battle Tactics",
-                    "value": "Gall Repelled Reno; Crazy Horse Outflanked Custer"
-                  },
-                  {
-                    "label": "Weapons Edge",
-                    "value": "Repeating Winchesters vs Jamming Single-Shot Carbines"
-                  }
-                ],
-                "takeaway": "Never confuse Little Bighorn as \"just Custer’s mistakes\"—Lakota and Cheyenne numbers, morale, and tactics won the battle."
+                "detail": "Defeat during America’s centenary ended eastern sympathy; Congress funded 2,500 cavalrymen and two Yellowstone forts.",
+                "horizon": "July 1876",
+                "title": "Centenary Outrage Ends Peace Policy"
               },
               {
-                "tab_label": "2. Custer’s Blunders",
-                "title": "Custer’s Rash Decisions on 25 June 1876",
-                "dates": "Attacked 1 Day Early • Divided 600 Men Into 3",
-                "badge": "Command Failure",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Refused Support",
-                    "value": "Declined Gatling Guns & 4 Extra 2nd Cavalry Troops"
-                  },
-                  {
-                    "label": "Ignored Scouts",
-                    "value": "Dismissed Crow Warnings of 2,000+ Warriors Ahead"
-                  },
-                  {
-                    "label": "Divided Force",
-                    "value": "Split Into Reno, Benteen & 210 Men Out of Support Range"
-                  }
-                ],
-                "takeaway": "Fearing the village would scatter before Gibbon arrived, Custer threw away superiority in coordination."
+                "detail": "Agencies faced direct military rule while General Nelson Miles hunted dispersing bands in freezing winter campaigns.",
+                "horizon": "Winter 1876–77",
+                "title": "Military Rule and Winter Pursuit"
               },
               {
-                "tab_label": "3. Backlash (1876–81)",
-                "title": "Why Tactical Victory Triggered Total Dispossession",
-                "dates": "1877 Black Hills Act (\"Sell or Starve\")",
-                "badge": "Strategic Reversal",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "metrics": [
-                  {
-                    "label": "US Escalation",
-                    "value": "+2,500 Cavalry, New Forts & Relentless Winter War"
-                  },
-                  {
-                    "label": "Land Seizure",
-                    "value": "1877 Act Took Pahá Sápa & Unceded Hunting Grounds"
-                  },
-                  {
-                    "label": "Leaders’ Fate",
-                    "value": "Crazy Horse Killed (1877); Sitting Bull Surrendered (1881)"
-                  }
-                ],
-                "takeaway": "Shocking America on its 100th birthday unleashed overwhelming industrial war that crushed free Plains life."
+                "detail": "Cutting agency rations forced a brutal ultimatum, letting Congress seize Pahá Sápa and Powder River lands.",
+                "horizon": "1877",
+                "title": "‘Sell or Starve’ Seizes Pahá Sápa"
+              },
+              {
+                "detail": "Crazy Horse surrendered in May 1877 and was bayoneted; hunger forced Sitting Bull back in 1881.",
+                "horizon": "1877–81",
+                "title": "Defeat of Plains Leadership"
               }
-            ]
+            ],
+            "prose_hash": "104f0c3d5ded"
           }
         },
         {
@@ -16207,104 +15348,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Indigenous peoples\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Indigenous peoples\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Destruction-of-Way-of-Life Matrix",
-            "title": "Four Mechanisms Destroying Indigenous Plains Ways of Life (1871–95)",
-            "default_index": 0,
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Buffalo Gone (1883)",
-                "title": "Economic Destruction: Extermination of the Buffalo",
-                "dates": "1871 Tanning Tech -> Northern Herd Gone 1883",
-                "badge": "Starvation Lever",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Commercial Driver",
-                    "value": "$3 Factory Leather Belts + Sharps .50 Rifles + Rails"
-                  },
-                  {
-                    "label": "Army Backing",
-                    "value": "Sheridan/Sherman Backed Killing \"Indians’ Commissary\""
-                  },
-                  {
-                    "label": "Impact",
-                    "value": "Destroyed Tipis, Pemmican, Trade & Sun Dance Skulls"
-                  }
-                ],
-                "takeaway": "Eliminated nomadic self-sufficiency completely, leaving reservation rations the only alternative to starvation."
+                "badge": "Economic • 1871–83",
+                "summary": "Sharps .50-calibre rifles, $3 hide demand, and railroads cut 25 million buffalo to a few hundred.",
+                "title": "Extermination of the Buffalo"
               },
               {
-                "tab_label": "2. Political & Legal",
-                "title": "Political Destruction: Agency Police & Courts (1883)",
-                "dates": "1871 End of Treaties -> 1883 Indian Courts",
-                "badge": "Chiefs Bypassed",
-                "color": "#4338ca",
-                "bg_color": "rgba(67,56,202,0.2)",
-                "metrics": [
-                  {
-                    "label": "Chiefs Sidelined",
-                    "value": "Rations Issued Directly to Families, Never via Chiefs"
-                  },
-                  {
-                    "label": "Internal Policing",
-                    "value": "Indian Agency Police & Courts of Indian Offences"
-                  },
-                  {
-                    "label": "1885 Major Crimes",
-                    "value": "Federal Courts Took Jurisdiction Over Tribal Law"
-                  }
-                ],
-                "takeaway": "Dismantled traditional band consensus, warrior societies, and chiefly generosity."
+                "badge": "Political • 1883",
+                "summary": "Agents gave rations directly to families while Agency Police and 1883 Courts enforced strict obedience.",
+                "title": "Bypassing Chiefs and Councils"
               },
               {
-                "tab_label": "3. Cultural Assault",
-                "title": "Spiritual & Youth Assault: Ceremonial Bans & Carlisle",
-                "dates": "1879 Carlisle School • 1883 Sun Dance Ban",
-                "badge": "Forced Assimilation",
-                "color": "#7e22ce",
-                "bg_color": "rgba(126,34,206,0.2)",
-                "metrics": [
-                  {
-                    "label": "Religious Ban",
-                    "value": "Sun Dance, Feasts & Medicine Men Criminalised"
-                  },
-                  {
-                    "label": "Boarding Schools",
-                    "value": "Hair Cut, Native Languages Punished, Uniforms"
-                  },
-                  {
-                    "label": "Human Cost",
-                    "value": "Children Alienated From Both White & Tribal Worlds"
-                  }
-                ],
-                "takeaway": "Sought to sever intergenerational transmission of language, spirituality, and identity."
+                "badge": "Cultural • 1879–83",
+                "summary": "The 1883 Code banned the Sun Dance while Pratt’s Carlisle school punished native languages.",
+                "title": "Ceremony Bans and Boarding Schools"
               },
               {
-                "tab_label": "4. Dawes Act (1887)",
-                "title": "Territorial Breakup: The Dawes General Allotment Act",
-                "dates": "8 February 1887 • 160-Acre Individual Plots",
-                "badge": "Half of Land Lost",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "metrics": [
-                  {
-                    "label": "Stated Aim",
-                    "value": "Assimilate Families Into Self-Supporting US Citizens"
-                  },
-                  {
-                    "label": "Hidden Catch",
-                    "value": "\"Surplus\" Tribal Land Sold Off (e.g. Oklahoma Runs)"
-                  },
-                  {
-                    "label": "Outcome by 1900",
-                    "value": "Indigenous Land Plunged From 138m Acres to ~78m"
-                  }
-                ],
-                "takeaway": "Replaced communal nationhood with impoverished fragments while transferring tens of millions of acres to white buyers."
+                "badge": "Territorial • 1887",
+                "summary": "Breaking reservations into 160-acre private plots sold ‘surplus’ land, cutting holdings from 138 million acres.",
+                "title": "The Dawes Act Breakup"
               }
-            ]
+            ],
+            "discussion_prompt": "Which mechanism—economic starvation, policing, boarding schools, or land allotment—most fatally undermined Plains sovereignty?",
+            "layout": "matrix",
+            "eyebrow": "Mechanisms of Destruction (1871–87)",
+            "title": "Four Forces Breaking Plains Ways of Life",
+            "placement": "stage",
+            "prose_hash": "4b4ee961dc66"
           }
         },
         {
@@ -16319,60 +15390,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By **1895**, sixty years of expansion had transformed the Great Plains beyond recognition. Sovereign Lakota, Cheyenne, Crow, Arapaho, and Comanche bands had once followed twenty-five million buffalo across unfenced grasslands. Now steel rails, barbed-wire ranches, wheat farms, and Oklahoma towns spanned the continent while Indigenous survivors endured deep poverty on fragmented reservations.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even amid the destruction of nomadic hunting and communal landholding, however, assimilation never erased **Indigenous peoples of the Plains**. Elders passed down oral histories, songs, and sacred ceremonies in secret while boarding-school graduates like Sarah Winnemucca, Zitkála-Šá, and Luther Standing Bear used written English to expose injustice nationwide. Sovereign tribal nations preserved the memory of Pahá Sápa and their ancestors for future generations.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By **1895**, sixty years of expansion had transformed the Great Plains beyond recognition. Sovereign Lakota, Cheyenne, Crow, Arapaho, and Comanche bands had once followed twenty-five million buffalo across unfenced grasslands. Now steel rails, barbed-wire ranches, wheat farms, and Oklahoma towns spanned the continent while Indigenous survivors endured deep poverty on fragmented reservations.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even amid the destruction of nomadic hunting and communal landholding, however, assimilation never erased **Indigenous peoples of the Plains**. Elders passed down oral histories, songs, and sacred ceremonies in secret while boarding-school graduates like Sarah Winnemucca, Zitkála-Šá, and Luther Standing Bear used written English to expose injustice nationwide. Sovereign tribal nations preserved the memory of Pahá Sápa and their ancestors for future generations.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Synoptic Course Synthesis (c1835–c1895)",
-            "title": "Evaluating the Dawes Act (1887): Assimilation Idealism vs Land-Grab Reality",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Were eastern reformers naive, or equally responsible alongside land-hungry westerners for breaking up reservations?",
+            "layout": "clash",
+            "eyebrow": "Dawes Act Evaluation (1887–1900)",
+            "rows": [
               {
-                "short_label": "1. Reformers’ Intention",
-                "label": "Senator Henry Dawes & Reformers: Individual Farms & Citizenship",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "summary": "Eastern reformers believed communal reservations trapped Native families in agency dependency and that 160-acre private deeds would turn them into equal US citizens.",
-                "traits": [
-                  {
-                    "category": "Model Used",
-                    "glyph": "law",
-                    "value": "1862 Homestead Act Applied to Native Families"
-                  },
-                  {
-                    "category": "Legal Promise",
-                    "glyph": "people",
-                    "value": "US Citizenship After 25-Year Trust Period"
-                  },
-                  {
-                    "category": "Fatal Blind Spot",
-                    "glyph": "language",
-                    "value": "Ignored Sacred Communal Land & Arid Soil"
-                  }
-                ]
+                "a": "‘Friends of the Indians’ argued 160-acre family plots would end communal reservation poverty.",
+                "b": "Stony, un-irrigated 160-acre plots failed without capital, forcing destitute families to sell cheaply.",
+                "criterion": "Private Plots"
               },
               {
-                "short_label": "2. Lived Consequence",
-                "label": "Historical Outcome (1887–1900): Massive Dispossession & Poverty",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "Western speculators backed the Act to grab millions of \"surplus\" acres (including Oklahoma), leaving families on dry 160-acre plots too poor to farm.",
-                "traits": [
-                  {
-                    "category": "Land Loss",
-                    "glyph": "law",
-                    "value": "Lost ~50% of 138m Acres Within 13 Years"
-                  },
-                  {
-                    "category": "Farm Viability",
-                    "glyph": "people",
-                    "value": "160 Dry Acres Failed Without Machinery Capital"
-                  },
-                  {
-                    "category": "Social Impact",
-                    "glyph": "leader",
-                    "value": "Broke Communal Mutual Aid Across Bands"
-                  }
-                ]
+                "a": "Promised a ‘Homestead Act’ granting US citizenship after twenty-five years.",
+                "b": "Westerners bought ‘surplus’ land; Indigenous holdings plunged from 138 million acres to under half.",
+                "criterion": "Surplus Land"
+              },
+              {
+                "a": "Required leaving tribal allegiance behind to assimilate into American citizenship.",
+                "b": "Elders kept ceremonies secret while writers like Zitkála-Šá exposed injustice nationwide.",
+                "criterion": "Identity"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Eastern Reformers’ Aims",
+              "b": "Western Interests and Reality"
+            },
+            "outcome": "By 1895, fragmented reservations faced deep poverty, yet sovereign nations preserved Pahá Sápa’s memory.",
+            "title": "Assimilation Idealism vs Lived Dispossession",
+            "placement": "stage",
+            "prose_hash": "fc98b21de824"
           }
         }
       ],

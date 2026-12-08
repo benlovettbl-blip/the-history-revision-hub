@@ -2305,91 +2305,31 @@ window.UNIT_DATA = {
             }
           ],
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "KS2 Interactive Balance Explorer",
-            "title": "Boudicca's Rebellion Seesaw: From Peaceful Ally to Watling Street (AD 60–61)",
-            "default_index": 0,
-            "caption": "Tap each date to watch the balance of control swing across south-east Britain during Queen Boudicca's uprising.",
-            "eras": [
+            "discussion_prompt": "Why did Rome win at Watling Street after losing three towns?",
+            "placement": "post_stage_5",
+            "layout": "domino",
+            "nodes": [
               {
-                "year": "Before AD 60",
-                "headline": "Peaceful Iceni Alliance",
-                "color": "#0284c7",
-                "summary": "King Prasutagus of the Iceni stayed a peaceful ally of Rome in East Anglia and left half his wealth to Emperor Nero and half to his two daughters.",
-                "pillars": [
-                  {
-                    "actor": "Roman Army and Officials",
-                    "share": 45,
-                    "status": "Rules southern province towns in peace",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Queen Boudicca and the Iceni",
-                    "share": 40,
-                    "status": "Friendly ally kingdom in East Anglia",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "Trinovantes and Neighbouring Tribes",
-                    "share": 15,
-                    "status": "Paying Roman taxes quietly",
-                    "color": "#10b981"
-                  }
-                ]
+                "date": "AD 60",
+                "title": "A Broken Roman Promise",
+                "detail": "Officials seized Iceni lands, flogged Boudicca, and mistreated her daughters.",
+                "hinge": "Angry tribes united while Rome's governor was in Anglesey."
               },
               {
-                "year": "Summer AD 60",
-                "headline": "Three Roman Towns Burn",
-                "color": "#d97706",
-                "summary": "After greedy officials broke Rome's promise and mistreated Boudicca's family while Governor Suetonius Paulinus was away in Anglesey, rebel tribes burned Colchester, London, and St Albans.",
-                "pillars": [
-                  {
-                    "actor": "Roman Army and Officials",
-                    "share": 15,
-                    "status": "Legions far away in Anglesey as towns burn",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Queen Boudicca and the Iceni",
-                    "share": 55,
-                    "status": "Leads huge chariot army across the south-east",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "Trinovantes and Neighbouring Tribes",
-                    "share": 30,
-                    "status": "Unite with Boudicca against Roman rule",
-                    "color": "#10b981"
-                  }
-                ]
+                "date": "Next (AD 60)",
+                "title": "Three Towns Burn",
+                "detail": "Rebels torched Colchester, London, and St Albans into red clay.",
+                "hinge": "Suetonius Paulinus marched 10,000 legionaries down Watling Street."
               },
               {
-                "year": "AD 61",
-                "headline": "Showdown at Watling Street",
-                "color": "#dc2626",
-                "summary": "Suetonius Paulinus chose a narrow wooded valley where 10,000 disciplined legionaries fought in tight wedges, pinning rebels against their own wagons and securing Roman rule.",
-                "pillars": [
-                  {
-                    "actor": "Roman Army and Officials",
-                    "share": 80,
-                    "status": "Wins battle and rebuilds Londinium inside stone walls",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Queen Boudicca and the Iceni",
-                    "share": 10,
-                    "status": "Defeated against the ring of wooden wagons",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "Trinovantes and Neighbouring Tribes",
-                    "share": 10,
-                    "status": "Forced to surrender under tighter Roman control",
-                    "color": "#10b981"
-                  }
-                ]
+                "date": "AD 61",
+                "title": "Battle of Watling Street",
+                "detail": "Tight Roman wedges pinned Britons against their wooden wagons and won."
               }
-            ]
+            ],
+            "eyebrow": "Rebellion Chain",
+            "title": "Boudicca's Fight Against Rome",
+            "prose_hash": "6024f8984a7d"
           }
         }
       ],
@@ -4346,82 +4286,30 @@ window.UNIT_DATA = {
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Did Everyone Live Like a Roman? Towns, Villas, and Roundhouses",
-            "default_index": 0,
-            "caption": "Tap each tab to compare bustling Roman towns, grand country villas, and everyday life for most British farming families.",
-            "items": [
+            "discussion_prompt": "Why did Roman life change rich towns more than countryside villages?",
+            "continuity_anchor": "Nearly nine out of ten Britons kept farming in thatched roundhouses and speaking Celtic.",
+            "shift_nodes": [
               {
-                "tab_label": "1. Forum and Baths",
-                "title": "Walled Roman Towns and Bathhouses",
-                "dates": "Towns Like Londinium and Aquae Sulis",
-                "badge": "Urban Roman Life",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Buildings and Layout",
-                    "value": "Straight grid streets around an open market forum, basilica town hall, and stone amphitheatre."
-                  },
-                  {
-                    "label": "Water and Heating",
-                    "value": "Stone aqueducts, lead pipes, sewers, and steamy public baths heated by hypocaust furnaces."
-                  },
-                  {
-                    "label": "Daily Habits",
-                    "value": "Townsfolk exercised, chatted at the baths, scraped off olive oil with a bronze strigil, and used Latin."
-                  }
-                ],
-                "takeaway": "New walled Roman towns brought stone highways, fresh spring water, and lively marketplaces to Britain."
+                "date": "Roads",
+                "detail": "Surveyors used a groma to build 10,000 miles of drained stone roads.",
+                "title": "Straight Stone Highways"
               },
               {
-                "tab_label": "2. Wealthy Villa",
-                "title": "Grand Stone Country Villas",
-                "dates": "Estates Like Fishbourne Palace",
-                "badge": "Rich Elite Homes",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Buildings and Layout",
-                    "value": "Large stone country mansions with tiled roofs, painted walls, and peaceful garden courtyards."
-                  },
-                  {
-                    "label": "Floors and Comforts",
-                    "value": "Colourful mosaic floors made from thousands of tiny stone tesserae cubes above warm hypocaust pilae."
-                  },
-                  {
-                    "label": "Daily Habits",
-                    "value": "Rich landowners hosted banquets with grapes, cherries, walnuts, and salty garum fish sauce."
-                  }
-                ],
-                "takeaway": "Wealthy Roman and British leaders showed off their status by building cosy stone villas in the peaceful south."
+                "date": "Towns",
+                "detail": "Walled towns offered markets, aqueducts, sewers, and warm hypocaust bathhouses like Bath.",
+                "title": "Forums and Steam Baths"
               },
               {
-                "tab_label": "3. Country Roundhouses",
-                "title": "Celtic Farming Villages",
-                "dates": "Almost Nine Out of Ten Britons",
-                "badge": "Everyday Continuity",
-                "color": "#16a34a",
-                "bg_color": "rgba(22, 163, 74, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Buildings and Layout",
-                    "value": "Circular wattle-and-daub roundhouses topped with tall cone thatched roofs and no chimney."
-                  },
-                  {
-                    "label": "Water and Heating",
-                    "value": "A crackling central hearth fire warmed the family while rising woodsmoke cured meat in the rafters."
-                  },
-                  {
-                    "label": "Daily Habits",
-                    "value": "Families spoke Celtic, wove wool cloaks, and farmed wheat fields while paying Roman taxes."
-                  }
-                ],
-                "takeaway": "Even under Roman rule, almost nine out of ten Britons carried on farming in traditional thatched roundhouses."
+                "date": "Villas",
+                "detail": "Rich homes like Fishbourne Palace had mosaic floors and foods like grapes.",
+                "title": "Grand Stone Estates"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Change and Continuity",
+            "title": "Did Everyone Live Like a Roman?",
+            "prose_hash": "b86fb833d1e6"
           }
         }
       ],

@@ -6081,105 +6081,40 @@
           ],
           "theme_heading": "University-Trained Physicians: Theory Over Practice",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Care Hierarchy",
-            "title": "The Medieval Medical Marketplace: Comparing England’s 4 Care Providers (c1250–c1500)",
-            "default_index": 0,
-            "caption": "Click each provider to compare training, cost, methods, and who could afford them in medieval England.",
-            "items": [
+            "discussion_prompt": "Why could medieval England's best-educated physicians reach so few ordinary people during illness?",
+            "right_flow": "Wider public access",
+            "layout": "pyramid",
+            "eyebrow": "Medieval Care Hierarchy",
+            "left_flow": "Higher fees & status",
+            "tiers": [
               {
-                "tab_label": "1. Physician",
-                "title": "University-Trained Physician",
-                "dates": "7–10 Years Latin Study (Oxford, Cambridge, Paris)",
-                "badge": "Elite & Expensive",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Training",
-                    "value": "Claudius Galen & Astrology"
-                  },
-                  {
-                    "label": "Core Method",
-                    "value": "Uroscopy Chart & Astrology"
-                  },
-                  {
-                    "label": "Patients",
-                    "value": "Royalty, Nobility & Wealthy Clergy"
-                  }
-                ],
-                "takeaway": "Fewer than 100 university physicians practised across 14th-century England; they diagnosed humours from a distance and left hands-on cutting or mixing to lower trades."
+                "rank": "1",
+                "title": "University Physicians",
+                "role": "Studied Latin and astrology up to ten years; diagnosed nobles via uroscopy and star charts.",
+                "badge": "<100 in England"
               },
               {
-                "tab_label": "2. Apothecary",
-                "title": "Guild Apothecary & Spicer",
-                "dates": "7-Year Urban Guild Apprenticeship",
-                "badge": "Herbal & Compound Drugs",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Training",
-                    "value": "Practical Shop Apprenticeship"
-                  },
-                  {
-                    "label": "Core Stock",
-                    "value": "Simples, Purgatives & Theriac"
-                  },
-                  {
-                    "label": "Patients",
-                    "value": "Town Merchants & Craftspeople"
-                  }
-                ],
-                "takeaway": "Cheaper than physicians, apothecaries mixed herbal remedies from manuals like Materia Medica alongside exotic spices, amulets, and sometimes toxic compounds."
+                "rank": "2",
+                "title": "Guild Apothecaries",
+                "role": "Apprenticed in guilds to mix affordable herbal simples, purgatives, and spices for urban merchants.",
+                "badge": "Town Retail"
               },
               {
-                "tab_label": "3. Barber-Surgeon",
-                "title": "Craft Barber-Surgeon",
-                "dates": "Guild Apprenticeship (No University Degree)",
-                "badge": "Hands-On Minor Surgery",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Training",
-                    "value": "By Watching & Wound Charts"
-                  },
-                  {
-                    "label": "Core Tasks",
-                    "value": "Bloodletting, Teeth & Splints"
-                  },
-                  {
-                    "label": "Patients",
-                    "value": "Townspeople & Soldiers"
-                  }
-                ],
-                "takeaway": "Advertising with red-and-white striped poles, barber-surgeons performed phlebotomy, pulled teeth, lanced boils, and stitched surface wounds without anaesthetics."
+                "rank": "3",
+                "title": "Barber-Surgeons",
+                "role": "Pulled teeth, let blood, and amputated without anaesthetics; carried low prestige for handling blood.",
+                "badge": "Hands-On Craft"
               },
               {
-                "tab_label": "4. Hospital & Home",
-                "title": "Wise Women & Monastic Hospitals",
-                "dates": "Over 1,100 Monastic Hospitals by 1500",
-                "badge": "\"Care Not Cure\"",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Rural Majority",
-                    "value": "Mothers, Midwives & Wise Women"
-                  },
-                  {
-                    "label": "Hospital Rule",
-                    "value": "Warm Bed, Clean Linen & Mass"
-                  },
-                  {
-                    "label": "Excluded",
-                    "value": "Leper, Plague & Pregnant Cases"
-                  }
-                ],
-                "takeaway": "Over 90% of villagers relied on unpaid female household healers, while church-run hospitals prioritised spiritual prayer and hospitality rather than medical cures."
+                "rank": "4",
+                "title": "Monastic Hospitals & Women Healers",
+                "role": "Over 1,100 monasteries offered clean beds and prayer; women nursed over ninety percent in villages.",
+                "badge": "Care Not Cure"
               }
-            ]
+            ],
+            "title": "England's Medical Care Providers (c1250–c1500)",
+            "placement": "post_stage_5",
+            "prose_hash": "513acb17e1a1"
           }
         },
         {
@@ -9906,105 +9841,34 @@
             "<p><span class=\"para-ref\">[3.2]</span> Crucially, the work of the Royal Society rested on its famous Latin motto, **<em>Nullius in Verba</em>**, meaning 'Take nobody's word for it'. Fellows insisted that physical proof had to replace blind trust in ancient Galen or Aristotle. Every medical or chemical claim now had to be demonstrated openly before witnesses through **repeatable experiments**.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Factor Analysis",
-            "title": "Engines of the Medical Renaissance: Four Communication & Science Catalysts",
-            "default_index": 2,
-            "caption": "Click each catalyst to examine how communication, institutions, and technology weakened Church control over medical ideas after 1500.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Printing (c1440)",
-                "title": "Gutenberg’s Movable-Type Printing Press",
-                "dates": "Mainz c.1440 → Westminster 1476",
-                "badge": "Communication Factor",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Breakthrough",
-                    "value": "Fast, Exact Mass Reproduction"
-                  },
-                  {
-                    "label": "Church Impact",
-                    "value": "Ended Monastic Scriptoria Monopoly"
-                  },
-                  {
-                    "label": "Medical Proof",
-                    "value": "Spread Vesalius (1543) & Harvey (1628)"
-                  }
-                ],
-                "takeaway": "Identical woodcuts and Latin/vernacular editions let anatomists across Europe compare dissections directly without scribal copying mistakes."
+                "badge": "c1440–1476",
+                "summary": "Gutenberg and Caxton ended monastic copying errors, spreading identical woodcut anatomy diagrams across Europe.",
+                "title": "Printing Press"
               },
               {
-                "tab_label": "2. Humanism",
-                "title": "Renaissance Humanism & Reformation",
-                "dates": "c.1500–c.1600",
-                "badge": "Attitudes & Enquiry",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Ethos",
-                    "value": "Question Dogma; Observe Nature"
-                  },
-                  {
-                    "label": "Artistic Skill",
-                    "value": "3D Realism & Dissection Drawings"
-                  },
-                  {
-                    "label": "1530s Shift",
-                    "value": "English Reformation Weakened Church"
-                  }
-                ],
-                "takeaway": "Checking original Greek texts and testing claims with their own eyes emboldened scholars to challenge 1,400 years of uncritical faith in Galen."
+                "badge": "1453–1500s",
+                "summary": "Recovered Greek texts exposed medieval translation errors, urging physicians to test Galen through dissection.",
+                "title": "Renaissance Humanism"
               },
               {
-                "tab_label": "3. Royal Society",
-                "title": "The Royal Society & Philosophical Transactions",
-                "dates": "Founded 1660 • Chartered 1662 • Journal 1665",
-                "badge": "Nullius in Verba",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Royal Patron",
-                    "value": "King Charles II (1662 Charter)"
-                  },
-                  {
-                    "label": "Motto",
-                    "value": "\"Take Nobody’s Word For It\""
-                  },
-                  {
-                    "label": "1665 Journal",
-                    "value": "Oldenburg’s Philosophical Transactions"
-                  }
-                ],
-                "takeaway": "Royal patronage gave experimental science prestige, while the world’s first scientific journal enabled European peer review—publishing Hooke and Leeuwenhoek."
+                "badge": "1660–1665",
+                "summary": "Charles II's chartered Society demanded repeatable proof, while Oldenburg's Philosophical Transactions introduced peer evaluation.",
+                "title": "Royal Society & Journal"
               },
               {
-                "tab_label": "4. Microscopes",
-                "title": "Early Compound & Single-Lens Microscopes",
-                "dates": "1661 Malpighi • 1665 Hooke • 1683 Leeuwenhoek",
-                "badge": "Science & Technology",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "1661 Proof",
-                    "value": "Malpighi Sees Lung Capillaries"
-                  },
-                  {
-                    "label": "1665 Book",
-                    "value": "Hooke’s Micrographia Plant Cells"
-                  },
-                  {
-                    "label": "1683 Sighting",
-                    "value": "Leeuwenhoek’s \"Animalcules\""
-                  }
-                ],
-                "takeaway": "Improved glass lenses revealed capillaries and microscopic bacteria (\"animalcules\"), though lenses remained too blurry to prove Germ Theory until 1861."
+                "badge": "1665–1670s",
+                "summary": "Hooke drew plant cells and Leeuwenhoek spotted animalcules, though blurry lenses hid links to disease.",
+                "title": "Early Microscopes"
               }
-            ]
+            ],
+            "discussion_prompt": "Which catalyst did most to weaken ancient medical authority before doctors discovered germs?",
+            "layout": "matrix",
+            "eyebrow": "Renaissance Enquiry Drivers",
+            "title": "Four Catalysts Challenging Medical Dogma (c1500–c1700)",
+            "placement": "post_stage_5",
+            "prose_hash": "12f84cb9dec5"
           }
         },
         {
@@ -13551,105 +13415,34 @@
           "theme": "Correcting Ancient Dogma: Jawbone, Septum and Sternum",
           "content": "<p><span class=\"para-ref\">[3.1]</span> Through firsthand human dissection, Vesalius systematically overturned Galen's most famous animal-based claims. First, he proved the human lower jawbone was a **single fused bone** rather than two halves, overturning Galen's claim derived from dogs and pigs. Next, he demonstrated the human breastbone, or **sternum**, had **three segments** rather than seven, exposing Galen's reliance on dissecting monkeys.</p><p><span class=\"para-ref\">[3.2]</span> Most decisive of all for physiology was his close examination of the human heart's dividing wall, or **septum**. Galen had taught that blood seeped from right to left through unseen holes, yet Vesalius proved the septum was solid muscular tissue with zero invisible pores. Proving blood could not cross the septum directly paved the way for **William Harvey**.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Anatomical Audit",
-            "title": "Overturning 1,400 Years of Galen: Vesalius’s Key Anatomical Corrections (1543)",
-            "default_index": 0,
-            "caption": "Click each structure to see why Galen’s animal dissections misled medieval doctors—and what Vesalius proved inside human corpses.",
-            "items": [
+            "discussion_prompt": "Why did correcting Galen's anatomy not automatically improve everyday treatments for sick patients?",
+            "layout": "clash",
+            "eyebrow": "Anatomical Evidence Clash",
+            "rows": [
               {
-                "tab_label": "1. Lower Jaw",
-                "title": "The Human Lower Jawbone (Mandible)",
-                "dates": "Fabrica Book I (1543)",
-                "badge": "1 Bone, Not 2",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Galen’s Claim",
-                    "value": "Two Bones Joined at Chin"
-                  },
-                  {
-                    "label": "Why Galen Erred",
-                    "value": "Dissected Dogs & Barbary Apes"
-                  },
-                  {
-                    "label": "Vesalius’s Proof",
-                    "value": "Single Fused Human Mandible"
-                  }
-                ],
-                "takeaway": "Dissecting executed human criminals rather than animals proved immediately that the human jaw consists of one solid bone."
+                "a": "Claimed the jaw had two halves, based on dissecting dogs and pigs.",
+                "b": "Proved a single fused human bone from corpses supplied by Venetian judges.",
+                "criterion": "Lower Jawbone"
               },
               {
-                "tab_label": "2. Heart Septum",
-                "title": "The Muscular Septum of the Heart",
-                "dates": "Fabrica Book VI (1543 / 1555 ed.)",
-                "badge": "Zero Invisible Pores",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Galen’s Claim",
-                    "value": "Blood Seeped Through Invisible Pores"
-                  },
-                  {
-                    "label": "Vesalius’s Test",
-                    "value": "Thick, Dense Impermeable Muscle"
-                  },
-                  {
-                    "label": "Future Impact",
-                    "value": "Paved Way for Harvey (1628)"
-                  }
-                ],
-                "takeaway": "Proving blood could NOT pass through the solid cardiac septum undermined Galenic physiology and forced anatomists to rethink how blood moved."
+                "a": "Taught the breastbone had seven segments, copied from dissecting monkeys.",
+                "b": "Showed the human sternum consists of only three bone segments.",
+                "criterion": "Breastbone (Sternum)"
               },
               {
-                "tab_label": "3. Breastbone",
-                "title": "The Human Breastbone (Sternum)",
-                "dates": "Fabrica Book I (1543)",
-                "badge": "3 Parts, Not 7",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Galen’s Claim",
-                    "value": "Seven Separate Bone Segments"
-                  },
-                  {
-                    "label": "Why Galen Erred",
-                    "value": "Copied Ape Chest Anatomy"
-                  },
-                  {
-                    "label": "Vesalius’s Proof",
-                    "value": "Only Three Human Segments"
-                  }
-                ],
-                "takeaway": "Revealed that medieval professors who read Galen aloud while ostensors pointed had ignored physical evidence right in front of them."
-              },
-              {
-                "tab_label": "4. Liver & Veins",
-                "title": "Human Liver Lobes & Vena Cava",
-                "dates": "Fabrica Books III & V (1543)",
-                "badge": "5-Lobe Myth Disproved",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Galen’s Claim",
-                    "value": "Five-Lobed Blood-Making Liver"
-                  },
-                  {
-                    "label": "Why Galen Erred",
-                    "value": "Dissected Pigs & Dogs"
-                  },
-                  {
-                    "label": "Clinical Limit",
-                    "value": "Anatomy Alone Cured Zero Diseases"
-                  }
-                ],
-                "takeaway": "Vesalius transformed surgical training (via Geminus’s 1545 London plates), yet accurate anatomy could not yet cure fevers or infections."
+                "a": "Insisted blood seeped through invisible pores in the heart's dividing wall.",
+                "b": "Demonstrated a solid muscular wall with zero pores, preparing William Harvey's work.",
+                "criterion": "Heart Septum"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Galen's Classical Teachings",
+              "b": "Vesalius's Padua Dissections"
+            },
+            "outcome": "Direct human dissection overturned around 300 Galenic errors and transformed Renaissance anatomical training.",
+            "title": "Galen's Animal Dogma vs Vesalius's Human Dissection (1543)",
+            "placement": "stage",
+            "prose_hash": "c495987e2e70"
           }
         },
         {
@@ -17348,100 +17141,35 @@
             "<p><span class=\"para-ref\">[4.2]</span> Wasting effort fighting harmless smells instead of fleas, officials burned **coal, pitch, and sulphur** in smoky street braziers at busy road junctions day and night. Anxious parents and schoolmasters even pushed children and adults into smoking **tobacco** continuously in clay pipes, trusting pungent smoke to ward off poisoned summer air across London.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Case-Study Comparison",
-            "title": "Dealing with Plague: 1348 Black Death ↔ 1665 Continuity ↔ 1665 Organised Civic Action",
-            "default_index": 2,
-            "caption": "Slide or click across the three stages to evaluate Edexcel Paper 1 change and continuity between the 1348 Black Death and the 1665 Great Plague of London.",
-            "stops": [
+            "discussion_prompt": "Did stricter 1665 civic quarantines help Londoners more than misguided miasma measures harmed them?",
+            "shift_nodes": [
               {
-                "short_label": "1. 1348 Black Death",
-                "label": "1348–49 Black Death: Ad-Hoc Medieval Response",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Attributed to God’s wrath, planetary alignment, and corrupt miasma; parish burial systems and sporadic street-cleaning orders were rapidly overwhelmed.",
-                "traits": [
-                  {
-                    "category": "Perceived Cause",
-                    "glyph": "church",
-                    "value": "Sin, Planets & Corrupt Miasma"
-                  },
-                  {
-                    "category": "Treatments",
-                    "glyph": "language",
-                    "value": "Flagellants, Bleeding & Live Hens"
-                  },
-                  {
-                    "category": "Royal Action",
-                    "glyph": "leader",
-                    "value": "Edward III 1349 Street-Cleaning Writ"
-                  },
-                  {
-                    "category": "Enforcement",
-                    "glyph": "law",
-                    "value": "Weak Local Guild & Parish Capacity"
-                  }
-                ]
+                "date": "1665 Orders",
+                "detail": "Mayor's Plague Orders nailed infected houses shut for forty days under armed watchmen.",
+                "title": "40-Day Household Quarantines"
               },
               {
-                "short_label": "2. 1665 Continuity",
-                "label": "1665 Great Plague: Deep Medical & Belief Continuity",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Despite Vesalius and Harvey, 1665 Londoners still blamed God and miasma—buying quack pills, carrying pomanders, and slaughtering 240,000 flea-hunting cats and dogs.",
-                "traits": [
-                  {
-                    "category": "Perceived Cause",
-                    "glyph": "church",
-                    "value": "National Fasting & Miasma Fears"
-                  },
-                  {
-                    "category": "Treatments",
-                    "glyph": "language",
-                    "value": "Sweating, Plucked Chickens & Theriac"
-                  },
-                  {
-                    "category": "Protective Dress",
-                    "glyph": "clothes",
-                    "value": "Waxed Robe & Herb-Stuffed Beak Mask"
-                  },
-                  {
-                    "category": "Backfiring Rule",
-                    "glyph": "people",
-                    "value": "40k Dogs & 200k Cats Culled"
-                  }
-                ]
+                "date": "1665 Parish",
+                "detail": "Female parish Searchers logged burials while aldermen built wooden pest houses outside city walls.",
+                "title": "Searchers & Pest Houses"
               },
               {
-                "short_label": "3. 1665 Civic Progress",
-                "label": "1665 Great Plague: Far More Organised Civic Quarantine",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Backed by printing and stronger municipal bureaucracy, London’s Lord Mayor enforced strict 28/40-day household quarantines, paid watchmen, and printed weekly mortality statistics.",
-                "traits": [
-                  {
-                    "category": "Surveillance",
-                    "glyph": "people",
-                    "value": "Sworn Parish Women-Searchers"
-                  },
-                  {
-                    "category": "Quarantine Law",
-                    "glyph": "law",
-                    "value": "40-Day Shutting Up & Red Cross Doors"
-                  },
-                  {
-                    "category": "Public Order",
-                    "glyph": "leader",
-                    "value": "Day & Night Watchmen; Theatres Closed"
-                  },
-                  {
-                    "category": "Printed Data",
-                    "glyph": "language",
-                    "value": "Weekly Bills Recorded 68,596 Deaths"
-                  }
-                ]
+                "date": "1665 Culls",
+                "detail": "Killing 200,000 dogs and cats removed rat predators, letting flea-carrying black rats multiply.",
+                "title": "Backfiring Animal Slaughter"
+              },
+              {
+                "date": "1665 Smoke",
+                "detail": "Officials burned coal, pitch, and sulphur and urged clay-pipe smoking against poisoned summer air.",
+                "title": "Street Braziers & Tobacco"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Change vs Continuity",
+            "title": "London's 1665 Plague: Civic Action vs Medieval Beliefs",
+            "placement": "stage",
+            "continuity_anchor": "Medieval Continuity (since 1348): Londoners still blamed God's wrath and miasma, using beaked herbal masks, pomanders, and live pigeons on buboes.",
+            "prose_hash": "c1e0ae52001e"
           }
         },
         {
@@ -19097,100 +18825,37 @@
             "<p><span class=\"para-ref\">[1.2]</span> Medical authorities simultaneously blamed cholera and typhus on foul **miasma** stenches rising from cesspools that supposedly poisoned human blood. Viewing germs as a mere symptom of decay, municipal councils targeted **atmospheric smells** with limewash and street flushing rather than hunting microscopic pathogens. Dismissing invisible living contagion left British doctors powerless whenever deadly fevers swept industrial towns.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Causation Shift",
-            "title": "Ideas on Disease Causation (c.1700–1884): Miasma ↔ Germ Theory ↔ Bacteriology",
-            "default_index": 1,
-            "caption": "Slide or click across the three scientific stages to trace how Louis Pasteur (1861) and Robert Koch (1876–84) overturned centuries of miasma and spontaneous generation.",
-            "stops": [
+            "discussion_prompt": "Why did British doctors resist Pasteur's 1861 Germ Theory until Tyndall and Koch provided further proof?",
+            "nodes": [
               {
-                "short_label": "1. Miasma & Decay",
-                "label": "Miasma & Spontaneous Generation (Pre-1861 Orthodoxy)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Taught that poisonous foul air (miasma) caused epidemics and that microbes seen under early microscopes were the by-product—not the cause—of rotting matter.",
-                "traits": [
-                  {
-                    "category": "Core Claim",
-                    "glyph": "language",
-                    "value": "Decay Creates Microbes"
-                  },
-                  {
-                    "category": "Epidemic Blame",
-                    "glyph": "people",
-                    "value": "Poisonous Foul Air (Miasma)"
-                  },
-                  {
-                    "category": "British Backers",
-                    "glyph": "leader",
-                    "value": "Dr Charlton Bastian"
-                  },
-                  {
-                    "category": "Fatal Flaw",
-                    "glyph": "law",
-                    "value": "Missed Water & Contact Germs"
-                  }
-                ]
+                "date": "Pre-1861",
+                "title": "Miasma & Spontaneous Generation",
+                "detail": "Doctors believed rotting flesh generated microbes and blamed foul cesspool stenches for fevers.",
+                "hinge": "Lille distillers hired chemist Louis Pasteur to investigate souring beetroot alcohol."
               },
               {
-                "short_label": "2. Pasteur (1861)",
-                "label": "Louis Pasteur’s Swan-Neck Germ Theory (1861)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "summary": "Proved via curved swan-neck glass flasks that airborne living micro-organisms cause fermentation and putrefaction—shattering spontaneous generation.",
-                "traits": [
-                  {
-                    "category": "Key Proof",
-                    "glyph": "language",
-                    "value": "Sterile Swan-Neck Flasks"
-                  },
-                  {
-                    "category": "Catalyst",
-                    "glyph": "people",
-                    "value": "Souring Beet-Alcohol & Wine"
-                  },
-                  {
-                    "category": "UK Champion",
-                    "glyph": "leader",
-                    "value": "Physicist John Tyndall (1870s)"
-                  },
-                  {
-                    "category": "Remaining Gap",
-                    "glyph": "law",
-                    "value": "Not Yet Linked to Specific Human Illnesses"
-                  }
-                ]
+                "date": "1861",
+                "title": "Pasteur's Swan-Neck Flasks",
+                "detail": "Curved glass necks trapped airborne dust, proving external living germs caused fermentation and decay.",
+                "hinge": "Conservative British physicians led by Bastian resisted for over a decade."
               },
               {
-                "short_label": "3. Koch (1876–84)",
-                "label": "Robert Koch’s Specific Microbe Hunting (1876–1884)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Used solid agar jelly, chemical aniline dyes, and Carl Zeiss microphotography to prove which exact bacterium caused each specific human disease.",
-                "traits": [
-                  {
-                    "category": "Lab Toolkit",
-                    "glyph": "language",
-                    "value": "Solid Agar & Aniline Stains"
-                  },
-                  {
-                    "category": "1876 Breakthrough",
-                    "glyph": "leader",
-                    "value": "Anthrax Bacillus Isolated"
-                  },
-                  {
-                    "category": "1882–83 Killers",
-                    "glyph": "people",
-                    "value": "Tuberculosis (1882) & Cholera (1883)"
-                  },
-                  {
-                    "category": "Medical Impact",
-                    "glyph": "law",
-                    "value": "Targeted Vaccines & Aseptic Proof"
-                  }
-                ]
+                "date": "1870s",
+                "title": "Tyndall & Antiseptic Proof",
+                "detail": "John Tyndall proved airborne dust carried microbes while Joseph Lister cut surgical ward infections.",
+                "hinge": "German doctor Robert Koch linked specific bacteria to individual human diseases."
+              },
+              {
+                "date": "1876–1883",
+                "title": "Koch's Specific Pathogens",
+                "detail": "Using solid agar and aniline dyes, Koch isolated anthrax (1876), tuberculosis (1882), and cholera (1883)."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Causal Breakthrough Chain",
+            "title": "From Miasma to Microbe Hunting (c.1861–1883)",
+            "placement": "post_stage_5",
+            "prose_hash": "8d972c812bb9"
           }
         },
         {
@@ -21102,105 +20767,34 @@
             "<p><span class=\"para-ref\">[4.2]</span> State public health advanced decisively with the landmark **1840 Vaccination Act**, which provided free smallpox vaccination funded by local poor rate taxes for every infant across Britain. At the same time, Parliament outlawed smallpox variolation—traditional live **inoculation**—as a criminal offence. Banning live smallpox inoculation finally stopped private practitioners from sparking lethal community epidemics across crowded towns.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive State Intervention Sequence",
-            "title": "Government & Smallpox Vaccination (1802–1898): From Grants to Compulsion",
-            "default_index": 0,
-            "caption": "Click each legislative milestone to trace why Parliament gradually abandoned laissez-faire non-intervention to fund and enforce Jenner’s smallpox vaccine.",
-            "items": [
+            "discussion_prompt": "At what point did Parliament's duty to protect public health outweigh parents' right to refuse?",
+            "layout": "ripple",
+            "eyebrow": "Expanding State Action",
+            "title": "Government Smallpox Prevention: Grants to Eradication (1802–1980)",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. Grants (1802–07)",
-                "title": "Parliamentary Grants to Dr Edward Jenner",
-                "dates": "1802 & 1807",
-                "badge": "£30,000 Awarded",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "1802 Grant",
-                    "value": "£10,000 State Vote"
-                  },
-                  {
-                    "label": "1807 Grant",
-                    "value": "£20,000 + National Estab."
-                  },
-                  {
-                    "label": "Significance",
-                    "value": "Rare Early State Funding"
-                  }
-                ],
-                "takeaway": "Even during laissez-faire rule, MPs voted £30,000 to reward Jenner’s 1798 cowpox inquiry and open the National Vaccine Establishment (1808)."
+                "detail": "MPs voted £30,000 to reward Edward Jenner's cowpox discovery and fund free London clinics.",
+                "horizon": "1802–1807 Grants",
+                "title": "Parliament Rewards Jenner"
               },
               {
-                "tab_label": "2. 1840 Free Act",
-                "title": "The Vaccination Act 1840",
-                "dates": "July 1840",
-                "badge": "Variolation Outlawed",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Provision",
-                    "value": "Free Infant Vaccination"
-                  },
-                  {
-                    "label": "Funded By",
-                    "value": "Local Poor Law Unions"
-                  },
-                  {
-                    "label": "Criminal Ban",
-                    "value": "Old Smallpox Inoculation Banned"
-                  }
-                ],
-                "takeaway": "Provided free cowpox vaccination for infants via Poor Law guardians and made dangerous live-smallpox variolation a criminal offence—yet remained voluntary."
+                "detail": "Poor rates funded free infant vaccination while Parliament outlawed dangerous live smallpox inoculation.",
+                "horizon": "1840 Reform",
+                "title": "Free Vaccination & Variolation Ban"
               },
               {
-                "tab_label": "3. 1853 Compulsory",
-                "title": "Compulsory Vaccination Act 1853",
-                "dates": "August 1853",
-                "badge": "Mandatory Under 3 Months",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Legal Duty",
-                    "value": "All Infants Within 3 Months"
-                  },
-                  {
-                    "label": "Penalty",
-                    "value": "20s Fine or Imprisonment"
-                  },
-                  {
-                    "label": "Weakness",
-                    "value": "Patchy Local Enforcement"
-                  }
-                ],
-                "takeaway": "Made infant vaccination compulsory across England and Wales, sparking the Anti-Vaccination League (1866) yet hampered at first by reluctant local boards."
+                "detail": "Compulsory laws and 1872 parish vaccination officers prosecuted defaulters, overcoming Anti-Vaccination League marches.",
+                "horizon": "1853–1872 Compulsion",
+                "title": "Mandatory Shots & Paid Officers"
               },
               {
-                "tab_label": "4. 1871 Enforcement",
-                "title": "Vaccination Act 1871 & 1898 Clause",
-                "dates": "1871 – 1898",
-                "badge": "Smallpox Plummets",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1871 Reform",
-                    "value": "Paid Vaccination Officers"
-                  },
-                  {
-                    "label": "Epidemic Result",
-                    "value": "Deaths Slashed Nationwide"
-                  },
-                  {
-                    "label": "1898 Safety Valve",
-                    "value": "Conscientious Objection"
-                  }
-                ],
-                "takeaway": "After a severe 1870–71 epidemic, paid Vaccination Officers strictly enforced the law until smallpox vanished as a mass killer (adding a conscience clause in 1898)."
+                "detail": "State enforcement crushed British deaths and inspired the World Health Organisation's 1980 eradication.",
+                "horizon": "1980 Legacy",
+                "title": "Global Smallpox Eradication"
               }
-            ]
+            ],
+            "prose_hash": "128474963ce7"
           }
         },
         {
@@ -23011,82 +22605,34 @@
             "<p><span class=\"para-ref\">[5.2]</span> Meanwhile in the Crimea, Jamaican healer and doctress **Mary Seacole** funded her own frontline 'British Hotel' near Balaclava after London officials rejected her volunteer offer. Riding onto battlefields under fire, Seacole nursed wounded soldiers and used herbal remedies against **cholera and dysentery**. Together, Scutari's scrubbed wards, Balaclava's brave care, and St Thomas's matrons buried the drunken nurse stereotype.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Hospital Reform Comparison",
-            "title": "Transforming Nursing & Wards (1854–1870s): Nightingale, Seacole & Pavilion Design",
-            "default_index": 0,
-            "caption": "Click each pillar to compare Florence Nightingale’s institutional nursing reforms, Mary Seacole’s front-line Crimean care, and Victorian Pavilion architecture.",
-            "items": [
+            "discussion_prompt": "Did Nightingale change hospital survival more through nurse training or through pavilion ward architecture?",
+            "layout": "ripple",
+            "eyebrow": "Expanding Hospital Reform",
+            "title": "Florence Nightingale's Nursing & Hospital Revolution (1854–1900)",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. Nightingale School",
-                "title": "Florence Nightingale & St Thomas’ Training School",
-                "dates": "1854 – 1860s",
-                "badge": "£44,000 Nightingale Fund",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Scutari Impact",
-                    "value": "Mortality Cut ~42% to ~2%"
-                  },
-                  {
-                    "label": "1859 Bestseller",
-                    "value": "Notes on Nursing Handbook"
-                  },
-                  {
-                    "label": "1860 Institution",
-                    "value": "St Thomas’ Nurse School"
-                  }
-                ],
-                "takeaway": "Backed by War Office authority and the £44,000 public Nightingale Fund, Nightingale turned nursing into a trained, disciplined, respectable profession across Britain."
+                "detail": "With 38 nurses and the Sanitary Commission, Nightingale scrubbed wards, boiled linen, and cut mortality.",
+                "horizon": "1854–1856 Immediate",
+                "title": "Scutari Sanitary Clean-Up"
               },
               {
-                "tab_label": "2. Mary Seacole",
-                "title": "Mary Seacole & The Spring Hill \"British Hotel\"",
-                "dates": "1855 – 1857",
-                "badge": "Front-Line Crimean Care",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Funding",
-                    "value": "Self-Funded After Rejection"
-                  },
-                  {
-                    "label": "Location",
-                    "value": "Spring Hill Near Balaclava"
-                  },
-                  {
-                    "label": "Care Provided",
-                    "value": "Herbal Remedies & Battlefield Aid"
-                  }
-                ],
-                "takeaway": "Rejected by the War Office and Nightingale’s recruiters, Jamaican-Scottish healer Mary Seacole tended wounded soldiers under fire, though lacking post-war state funding."
+                "detail": "Her polar area diagrams proved disease killed more soldiers than combat, winning parliamentary reform funds.",
+                "horizon": "1859 Statistics",
+                "title": "Coxcomb Charts & Handbooks"
               },
               {
-                "tab_label": "3. Pavilion Wards",
-                "title": "The Pavilion Hospital Plan",
-                "dates": "1859 – 1871",
-                "badge": "Cross-Ventilation & Isolation",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Key Blueprint",
-                    "value": "Notes on Hospitals (1859)"
-                  },
-                  {
-                    "label": "Ward Layout",
-                    "value": "Separate Wings & Tall Windows"
-                  },
-                  {
-                    "label": "Flagship Build",
-                    "value": "New St Thomas’ Hospital (1871)"
-                  }
-                ],
-                "takeaway": "Though motivated by Nightingale’s belief in miasma, separate pavilion blocks, washable surfaces, and infectious isolation wards dramatically curbed cross-infection."
+                "detail": "Detached single-storey wings, opposite windows, and washable tiled walls curbed deadly hospital cross-infection.",
+                "horizon": "1860s Design",
+                "title": "The Pavilion Hospital Plan"
+              },
+              {
+                "detail": "Backed by the £44,000 Nightingale Fund, St Thomas' trained disciplined matrons, transforming British hospitals by 1900.",
+                "horizon": "1860–1900 Long-Term",
+                "title": "Professional Nurse Training"
               }
-            ]
+            ],
+            "prose_hash": "50c522e61d8e"
           }
         }
       ],
@@ -26753,100 +26299,37 @@
             "<p><span class=\"para-ref\">[5.2]</span> Every local town council was now forced by law to provide town sewers, clean piped water, street lighting, and **medical officers of health** alongside sanitary food and housing inspectors. Marking the definitive end of **laissez-faire** in public sanitary health, working-class votes and germ science had finally made clean water and underground sewers every town council's legal duty.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Public Health Turning Point",
-            "title": "Government & Sanitation (1800–1875): Laissez-Faire ↔ 1848 Permissive ↔ 1875 Compulsory",
-            "default_index": 2,
-            "caption": "Slide or click across the three stages to see how working-class enfranchisement (1867), John Snow, the 1858 Great Stink, and Germ Theory killed laissez-faire inaction.",
-            "stops": [
+            "discussion_prompt": "What mattered more for ending laissez-faire: John Snow's scientific proof or the 1867 working-class vote?",
+            "nodes": [
               {
-                "short_label": "1. Laissez-Faire",
-                "label": "Laissez-Faire Non-Intervention (c.1800–1847)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Governments believed public health was not the state’s job, while ratepayer landlords (\"Dirty Party\") resisted taxes for clean water or sewers.",
-                "traits": [
-                  {
-                    "category": "State Attitude",
-                    "glyph": "leader",
-                    "value": "\"Leave Alone\" (Laissez-Faire)"
-                  },
-                  {
-                    "category": "Franchise",
-                    "glyph": "people",
-                    "value": "Working Men Had No Vote"
-                  },
-                  {
-                    "category": "1842 Warning",
-                    "glyph": "language",
-                    "value": "Chadwick’s Sanitary Report"
-                  },
-                  {
-                    "category": "Urban Reality",
-                    "glyph": "law",
-                    "value": "Overflowing Cesspits & Cholera"
-                  }
-                ]
+                "date": "1848",
+                "title": "Permissive Act Fails",
+                "detail": "Laissez-faire MPs and ratepayers kept the 1848 Act optional in most towns.",
+                "hinge": "Soho's 1854 cholera outbreak let John Snow test waterborne disease."
               },
               {
-                "short_label": "2. 1848 Public Health Act",
-                "label": "1848 Public Health Act (Permissive First Step)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Triggered by Edwin Chadwick and the 1848 cholera epidemic, establishing a Central Board of Health—but making local sanitary action optional in most towns.",
-                "traits": [
-                  {
-                    "category": "Key Architect",
-                    "glyph": "leader",
-                    "value": "Edwin Chadwick (Board of Health)"
-                  },
-                  {
-                    "category": "Fatal Weakness",
-                    "glyph": "law",
-                    "value": "Permissive (Optional), Not Forced"
-                  },
-                  {
-                    "category": "28+ Death Rule",
-                    "glyph": "people",
-                    "value": "Compulsory Only If Death Rate >23/1,000"
-                  },
-                  {
-                    "category": "1854 Setback",
-                    "glyph": "language",
-                    "value": "Central Board Abolished in 1858"
-                  }
-                ]
+                "date": "1854",
+                "title": "Snow's Pump & Water Proof",
+                "detail": "Broad Street mapping and south London water comparisons proved polluted water spread cholera.",
+                "hinge": "Miasma believers stalled reform until Parliament itself choked in 1858."
               },
               {
-                "short_label": "3. 1875 Public Health Act",
-                "label": "1875 Compulsory Public Health Act (Death of Laissez-Faire)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Driven by the 1867 working-class male vote and 1861 Germ Theory, Disraeli’s government forced every council in Britain to provide clean water and sewers.",
-                "traits": [
-                  {
-                    "category": "Political Catalyst",
-                    "glyph": "people",
-                    "value": "1867 Reform Act (Workers Vote)"
-                  },
-                  {
-                    "category": "Scientific Proof",
-                    "glyph": "language",
-                    "value": "1861 Germ Theory Accepted"
-                  },
-                  {
-                    "category": "Legal Mandate",
-                    "glyph": "law",
-                    "value": "Compulsory Sewers, Water & Rubbish"
-                  },
-                  {
-                    "category": "Inspectors",
-                    "glyph": "leader",
-                    "value": "Medical Officers & Sanitary Inspectors"
-                  }
-                ]
+                "date": "1858–1865",
+                "title": "Great Stink & Bazalgette's Sewers",
+                "detail": "Thames stench pushed MPs to fund Joseph Bazalgette's 82-mile intercepting sewers, ending London cholera.",
+                "hinge": "1867 working-class votes and Germ Theory ended laissez-faire."
+              },
+              {
+                "date": "1875",
+                "title": "Compulsory Public Health Act",
+                "detail": "Disraeli forced every council to supply clean piped water, sewers, and medical officers."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Death of Laissez-Faire",
+            "title": "How Cholera Forced the 1875 Public Health Act",
+            "placement": "post_stage_5",
+            "prose_hash": "d9f3a8254c8a"
           }
         }
       ],
@@ -28520,105 +28003,34 @@
             "<p><span class=\"para-ref\">[5.2]</span> Doctors accurately diagnosed thousands of genetic disorders from a simple blood or saliva swab, yet replacing defective genes inside billions of living adult cells stayed technically hard. A stubborn **treatment gap** persisted because diagnosing faulty genes was fast, while repairing genes inside living tissue remained difficult. Scientists could read all three billion letters of human DNA, yet rewriting faulty genes still lay mostly out of reach.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Genetics & Exam Crux",
-            "title": "Genetics Breakthroughs vs The Treatment Gap (1953–Present)",
-            "default_index": 3,
-            "caption": "Click through the four milestones to see why decoding DNA transformed disease identification and screening far faster than routine cures for inherited disorders.",
-            "items": [
+            "discussion_prompt": "Is predicting genetic risk through screening already a medical revolution even without gene cures?",
+            "layout": "clash",
+            "eyebrow": "Diagnosis vs Cure",
+            "rows": [
               {
-                "tab_label": "1. Double Helix (1953)",
-                "title": "Cracking the Structure of DNA",
-                "dates": "May 1952 – April 1953",
-                "badge": "Cause Explained",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Key Evidence",
-                    "value": "Franklin’s X-Ray Photo 51"
-                  },
-                  {
-                    "label": "Cambridge Model",
-                    "value": "Watson & Crick Double Helix"
-                  },
-                  {
-                    "label": "Clinical Impact",
-                    "value": "Explained Faulty Gene Copying"
-                  }
-                ],
-                "takeaway": "Revealing A–T and C–G base pairing proved how hereditary conditions like haemophilia and cystic fibrosis are passed on through copying errors in DNA, even though doctors could not yet repair genes."
+                "a": "Franklin's Photograph 51 and Watson and Crick's model explained faulty gene copying.",
+                "b": "Revealing DNA's base pairs could not yet repair defective inherited genes.",
+                "criterion": "1953 Double Helix"
               },
               {
-                "tab_label": "2. Genome Map (2003)",
-                "title": "The Human Genome Project (HGP)",
-                "dates": "1990–2003",
-                "badge": "3bn Base Pairs",
-                "color": "#0891b2",
-                "bg_color": "rgba(8, 145, 178, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Global Team",
-                    "value": "18-Country Public Consortium"
-                  },
-                  {
-                    "label": "UK Hub",
-                    "value": "Wellcome Sanger Institute"
-                  },
-                  {
-                    "label": "Achievement",
-                    "value": "~20,000 Human Genes Mapped"
-                  }
-                ],
-                "takeaway": "Using robotic capillary sequencers and supercomputers, scientists published a free reference blueprint of human DNA so researchers worldwide could pinpoint specific disease-linked mutations."
+                "a": "Six nations sequenced all three billion base pairs across 25,000 human genes.",
+                "b": "Pinpointing over four thousand faulty genes still left most genetic diseases incurable.",
+                "criterion": "2003 Genome Map"
               },
               {
-                "tab_label": "3. Gene Screening",
-                "title": "BRCA1/2, Prenatal & Newborn Screening",
-                "dates": "1990s–Present",
-                "badge": "Preventive Gain",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Cancer Risk",
-                    "value": "BRCA1/2 Breast & Ovarian Tests"
-                  },
-                  {
-                    "label": "Prenatal / Baby",
-                    "value": "Down’s, Cystic Fibrosis & PKU"
-                  },
-                  {
-                    "label": "Pharmacogenomics",
-                    "value": "Matching Drugs to Tumour DNA"
-                  }
-                ],
-                "takeaway": "Carriers of faulty BRCA1 or BRCA2 genes (publicised by Angelina Jolie) can choose regular MRI surveillance or preventive mastectomy before cancer ever develops."
-              },
-              {
-                "tab_label": "4. Treatment Gap",
-                "title": "Why Genetic Diagnosis Outpaced Gene Cures",
-                "dates": "2000s–Present",
-                "badge": "Paper 1 Exam Crux",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Biological Barrier",
-                    "value": "Editing Billions of Adult Cells"
-                  },
-                  {
-                    "label": "Complex Diseases",
-                    "value": "Many Genes + Lifestyle Mix"
-                  },
-                  {
-                    "label": "Current Frontier",
-                    "value": "Early Gene & Stem-Cell Trials"
-                  }
-                ],
-                "takeaway": "Just as Pasteur’s 1861 Germ Theory preceded magic bullets by nearly fifty years, reading faulty DNA is far easier than safely rewriting genes across living human organs—leaving a major gap between diagnosis and cure."
+                "a": "BRCA1/2 tests spot inherited cancer risk early, enabling preventative mastectomy.",
+                "b": "Replacing faulty genes inside billions of living adult cells remains technically hard.",
+                "criterion": "Modern Screening"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Reading & Screening DNA",
+              "b": "Curing Inherited Disorders"
+            },
+            "outcome": "Genetics transformed early risk prediction far faster than routine curative gene therapies.",
+            "title": "Genetic Diagnosis Breakthroughs vs The Clinical Treatment Gap",
+            "placement": "post_stage_5",
+            "prose_hash": "364723d30b48"
           }
         }
       ],
@@ -30275,105 +29687,34 @@
             "<p><span class=\"para-ref\">[3.2]</span> Hospital scans leaped forward again in the 1980s with **Magnetic Resonance Imaging** (MRI). MRI scanners mapped soft tissue using strong magnetic fields and radio frequencies without ionising radiation, imaging delicate brain and spinal tissue safely. Paired with continuous electronic bedside heart and oxygen **monitors**, doctors could track internal organs in real time.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Diagnostic Toolkit",
-            "title": "Modern Non-Invasive Diagnostics (1895–Present)",
-            "default_index": 3,
-            "caption": "Compare the four technological breakthroughs that allowed twentieth-century doctors to diagnose internal disease accurately without exploratory surgery.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. X-Rays (1895)",
-                "title": "Röntgen’s X-Rays & Mobile Radiography",
-                "dates": "1895–1918",
-                "badge": "Skeletal Imaging",
-                "color": "#6366f1",
-                "bg_color": "rgba(99, 102, 241, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pioneer",
-                    "value": "Wilhelm Röntgen (Würzburg, 1895)"
-                  },
-                  {
-                    "label": "WWI Innovation",
-                    "value": "Marie Curie’s 20 Mobile Vans"
-                  },
-                  {
-                    "label": "Key Limitation",
-                    "value": "Flat 2D Bone Shadows & Radiation"
-                  }
-                ],
-                "takeaway": "X-rays passed through soft flesh to reveal fractures, tuberculosis lesions, and shrapnel without cutting the patient open, though soft organs remained hidden behind bone."
+                "badge": "1895–1918",
+                "summary": "Revealed fractures and shrapnel via mobile WWI vans, though soft organs stayed hidden behind bone.",
+                "title": "Röntgen's X-Rays"
               },
               {
-                "tab_label": "2. Blood & Monitors",
-                "title": "Pathology Labs, ECGs & Biometric Monitors",
-                "dates": "1901–Present",
-                "badge": "Biochemical Data",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Lab Milestones",
-                    "value": "1901 ABO Groups & Auto-Analysers"
-                  },
-                  {
-                    "label": "Ward Tracking",
-                    "value": "ECG, Blood-Pressure & Oximeters"
-                  },
-                  {
-                    "label": "Patient Self-Care",
-                    "value": "Finger-Prick Glucose & Wearables"
-                  }
-                ],
-                "takeaway": "Automated blood chemistry tests detect cholesterol, diabetes, kidney failure, and cancer biomarkers from a single vial long before outward symptoms appear."
+                "badge": "1930s–1960s",
+                "summary": "Routine blood labs typed ABO groups, checked glucose and anaemia, and spotted cancer cells early.",
+                "title": "Blood Tests & Biopsies"
               },
               {
-                "tab_label": "3. Endoscopes",
-                "title": "Flexible Fibre-Optic Endoscopy",
-                "dates": "1950s–1960s",
-                "badge": "Internal Camera",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Technology",
-                    "value": "Coated Glass Fibre-Optic Bundles"
-                  },
-                  {
-                    "label": "Clinical Reach",
-                    "value": "Stomach, Colon, Joints & Airways"
-                  },
-                  {
-                    "label": "Dual Function",
-                    "value": "Live Colour View + Tissue Biopsy"
-                  }
-                ],
-                "takeaway": "Flexible endoscopes and bronchoscopes let hospital specialists inspect ulcers, internal bleeding, and suspicious growths directly and snip biopsy samples without major open surgery."
+                "badge": "1950s",
+                "summary": "Flexible glass threads bent light inside stomachs, bowels, and airways, ending most open exploratory surgery.",
+                "title": "Fibre-Optic Endoscopes"
               },
               {
-                "tab_label": "4. CT & MRI Scans",
-                "title": "Hounsfield’s 3D CT (1971) & MRI Scanners (1980s)",
-                "dates": "1971–Present",
-                "badge": "3D Soft-Tissue",
-                "color": "#0ea5e9",
-                "bg_color": "rgba(14, 165, 233, 0.2)",
-                "metrics": [
-                  {
-                    "label": "CT Inventor",
-                    "value": "Godfrey Hounsfield (EMI, 1971)"
-                  },
-                  {
-                    "label": "CT + PET-CT",
-                    "value": "Rotating Computer X-Ray + Tracer"
-                  },
-                  {
-                    "label": "MRI Advantage",
-                    "value": "Magnets & Radio Waves (No X-Rays)"
-                  }
-                ],
-                "takeaway": "Computers assemble thousands of cross-sectional slices into 3D maps of the brain, lungs, and ligaments, pinpointing early tumours and strokes invisibly hidden from standard X-rays."
+                "badge": "1971–1980s",
+                "summary": "Hounsfield's 3D CT slices and radiation-free MRI magnets mapped delicate brain and spinal soft tissue.",
+                "title": "CT & MRI Scanners"
               }
-            ]
+            ],
+            "discussion_prompt": "Which diagnostic tool did most to replace risky open exploratory surgery in modern hospitals?",
+            "layout": "matrix",
+            "eyebrow": "Non-Invasive Diagnostic Toolkit",
+            "title": "Twentieth-Century Breakthroughs in Internal Diagnosis (1895–1980s)",
+            "placement": "stage",
+            "prose_hash": "6bfec2b7898a"
           }
         },
         {
@@ -32229,105 +31570,29 @@
             "<p><span class=\"para-ref\">[5.2]</span> Paradoxically, keeping citizens alive into their eighties swelled demand for chronic care, prescriptions, and joint surgery. Rising lifespans created rising cost pressures from an **ageing population** and expensive drugs and technology across every health trust. Bevan's universal service had transformed British lives since 1948, yet its own clinical success stretched finite taxpayer NHS budgets relentlessly.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Hospital Medicine Deck",
-            "title": "High-Tech Modern Hospital Treatments & Escalating NHS Costs",
-            "default_index": 2,
-            "caption": "Explore the four pillars of post-1948 high-tech hospital care and why clinical success created severe long-term funding pressures for the NHS.",
-            "items": [
+            "discussion_prompt": "Does the success of free high-tech hospital care make rising NHS funding crises unavoidable?",
+            "layout": "ripple",
+            "eyebrow": "NHS Clinical & Financial Impact",
+            "title": "High-Tech NHS Care & Escalating Cost Pressures",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Cancer Therapy",
-                "title": "Radiotherapy & Combined Chemotherapy",
-                "dates": "1940s–Present",
-                "badge": "Medical Physics",
-                "color": "#8b5cf6",
-                "bg_color": "rgba(139, 92, 246, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Radiation Tech",
-                    "value": "Rotating LINAC & CyberKnife Beams"
-                  },
-                  {
-                    "label": "Drug Evolution",
-                    "value": "Cytotoxic Chemo → Immunotherapy"
-                  },
-                  {
-                    "label": "Patient Gain",
-                    "value": "Shrinks Deep Inoperable Tumours"
-                  }
-                ],
-                "takeaway": "Computer-guided radiation beams and multi-drug chemotherapy turned formerly fatal leukaemias, lymphomas, and solid tumours into treatable conditions across specialist NHS oncology centres."
+                "detail": "Charnley’s 1962 hip replacements, kidney dialysis, organ transplants, keyhole surgery, and diagnostic scans transformed hospital care.",
+                "horizon": "Clinical Gain",
+                "title": "Free High-Tech Hospital Treatments"
               },
               {
-                "tab_label": "2. Dialysis & Heart",
-                "title": "Kidney Haemodialysis, Pacemakers & Bypass Surgery",
-                "dates": "1940s–1960s",
-                "badge": "Vital Organ Support",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Renal Support",
-                    "value": "Artificial Kidney Dialysis Machines"
-                  },
-                  {
-                    "label": "Heart Tech",
-                    "value": "1958 Pacemakers & Heart-Lung Bypass"
-                  },
-                  {
-                    "label": "Clinical Shift",
-                    "value": "Stopped Heart Surgery Made Possible"
-                  }
-                ],
-                "takeaway": "External machines capable of filtering toxic blood or oxygenating circulation temporarily enabled surgeons to repair blocked coronary arteries and defective heart valves directly."
+                "detail": "Better post-war care kept patients alive far longer, swelling demand for chronic care, prescriptions, and joint operations.",
+                "horizon": "Demographic Shift",
+                "title": "Citizens Living Into Their Eighties"
               },
               {
-                "tab_label": "3. Joints & Keyhole",
-                "title": "Prosthetic Joints, Keyhole & Robotic Surgery",
-                "dates": "1962–Present",
-                "badge": "Minimally Invasive",
-                "color": "#0ea5e9",
-                "bg_color": "rgba(14, 165, 233, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1962 Pioneer",
-                    "value": "Sir John Charnley (Hip Replacement)"
-                  },
-                  {
-                    "label": "Keyhole Ports",
-                    "value": "Fibre-Optic Laparoscopic Surgery"
-                  },
-                  {
-                    "label": "Robotic Arms",
-                    "value": "Tremor-Free Microsurgical Control"
-                  }
-                ],
-                "takeaway": "Titanium-and-polyethylene joint prosthetics restored mobility to millions, while tiny keyhole incisions and robotic wrists slashed blood loss, infection risk, and hospital bed stays."
-              },
-              {
-                "tab_label": "4. Transplants",
-                "title": "Organ Transplants & Rising NHS Cost Pressures",
-                "dates": "1954–Present",
-                "badge": "Rejection Solved",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Landmark Firsts",
-                    "value": "1960 UK Kidney • 1967/68 Heart"
-                  },
-                  {
-                    "label": "1970s–80s Key",
-                    "value": "Cyclosporine Immunosuppressants"
-                  },
-                  {
-                    "label": "NHS Dilemma",
-                    "value": "Longer Lives + Costly Tech vs Tax"
-                  }
-                ],
-                "takeaway": "Anti-rejection drugs made kidney, heart, liver, and lung transplants routine—yet keeping an aging British population alive with expensive machines and patented drugs stretches free universal NHS budgets relentlessly."
+                "detail": "An ageing population alongside costly drugs and technology stretched finite taxpayer-funded NHS trust budgets relentlessly.",
+                "horizon": "Budget Strain",
+                "title": "Ageing Demand Meets Finite Taxes"
               }
-            ]
+            ],
+            "prose_hash": "64038dff18f1"
           }
         }
       ],
@@ -35884,100 +35149,35 @@
             "<p><span class=\"para-ref\">[5.2]</span> In **2016**, Parliament enforced drab standardised **plain tobacco packaging** covered in graphic health warnings to strip away youth brand appeal, alongside banning smoking inside cars carrying children. Backed by a proposed **smoke-free generation** law raising the legal smoking age annually, stopping young people lighting their first cigarette remained Britain's strongest public-health defence.</p>"
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Public Health Spectrum",
-            "title": "UK Government Action Against Lung Cancer: 1950s Hesitation ↔ Persuasion ↔ Legal Compulsion",
-            "default_index": 2,
-            "caption": "Slide or click across the three eras to trace why British governments escalated from cautious inaction in the 1950s to strict statutory compulsion after 2007.",
-            "stops": [
+            "discussion_prompt": "Why did Whitehall shift from advertising bans to strict laws protecting non-smokers and children?",
+            "shift_nodes": [
               {
-                "short_label": "1. 1950s Hesitation",
-                "label": "1950s Doll & Hill Link vs Slow Early Action",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Even after Richard Doll and Austin Bradford Hill proved smoking caused lung cancer (1950–54), ministers hesitated to curb an addictive habit practised by most adults that generated vast Treasury tax revenues.",
-                "traits": [
-                  {
-                    "category": "Medical Proof",
-                    "glyph": "language",
-                    "value": "1950 Doll & Hill BMJ Study"
-                  },
-                  {
-                    "category": "Social Norm",
-                    "glyph": "people",
-                    "value": "~80% of British Men Smoked"
-                  },
-                  {
-                    "category": "Economic Barrier",
-                    "glyph": "leader",
-                    "value": "Huge Tobacco Tax Revenue"
-                  },
-                  {
-                    "category": "State Response",
-                    "glyph": "law",
-                    "value": "Reluctant Ministerial Advice"
-                  }
-                ]
+                "date": "Pre-2007",
+                "detail": "Earlier television and print cigarette advertising bans curbed promotion without outlawing smoking indoors.",
+                "title": "Advertising Restrictions"
               },
               {
-                "short_label": "2. 1965–2005 Persuasion",
-                "label": "1965–2005 Ad Bans, Tax Hikes & Health Warnings",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Following the 1962 Royal College of Physicians report, governments expanded anti-smoking education, banned cigarette adverts, raised tobacco duty sharply, and funded free NHS Stop Smoking clinics.",
-                "traits": [
-                  {
-                    "category": "Broadcast Law",
-                    "glyph": "law",
-                    "value": "1965 TV Cigarette Ad Ban"
-                  },
-                  {
-                    "category": "Packet Rules",
-                    "glyph": "language",
-                    "value": "1971+ Compulsory Warnings"
-                  },
-                  {
-                    "category": "Tax Deterrent",
-                    "glyph": "leader",
-                    "value": "Steep Annual Tax Hikes"
-                  },
-                  {
-                    "category": "Total Ad Ban",
-                    "glyph": "people",
-                    "value": "2002–05 Billboards & Sport"
-                  }
-                ]
+                "date": "2007",
+                "detail": "England outlawed smoking in enclosed workplaces, restaurants, and public transport, removing passive smoke from pubs.",
+                "title": "Indoor Smoking Ban"
               },
               {
-                "short_label": "3. 2007–Present Compulsion",
-                "label": "2007 Indoor Smoking Ban, Age-18 Rise & Plain Packs",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Conclusive evidence on lethal passive second-hand smoke drove Parliament from persuasion to legal compulsion—banning indoor workplace and pub smoking (2007) and stripping branding from packs (2016).",
-                "traits": [
-                  {
-                    "category": "Landmark Statute",
-                    "glyph": "law",
-                    "value": "July 2007 Indoor Smoking Ban"
-                  },
-                  {
-                    "category": "Youth Access",
-                    "glyph": "people",
-                    "value": "2007 Legal Age Rise (16 → 18)"
-                  },
-                  {
-                    "category": "Child Protection",
-                    "glyph": "leader",
-                    "value": "2015 Car Ban With Under-18s"
-                  },
-                  {
-                    "category": "Standardised Packs",
-                    "glyph": "clothes",
-                    "value": "2016 Drab Olive Plain Packs"
-                  }
-                ]
+                "date": "2016",
+                "detail": "Parliament enforced drab plain packs with graphic warnings and banned smoking in cars carrying children.",
+                "title": "Plain Packs & Car Ban"
+              },
+              {
+                "date": "Proposed",
+                "detail": "A proposed law would raise the legal smoking age annually to stop young people starting.",
+                "title": "Smoke-Free Generation"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Public Health Legislation",
+            "title": "Escalating UK Laws Against Lung Cancer",
+            "placement": "stage",
+            "continuity_anchor": "Prevention stayed vastly more effective than trying to cure advanced lung cancer once it spread.",
+            "prose_hash": "44eae78bdd0e"
           }
         }
       ],
@@ -37684,105 +36884,34 @@
             "<p><span class=\"para-ref\">[2.2]</span> Every sector zig-zagged into alternating **firebays** and right-angled **traverses**, where solid earth traverses absorbed direct shell hits inside single bays. Riflemen stood on raised wooden firesteps behind thick front parapets and rear parados earthworks stacked with sandbags to block snipers and back-blast. Beneath soldiers' boots, **wooden duckboards** rested above drainage sumps to raise feet clear of icy standing water in winter.</p>"
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Trench Architecture",
-            "title": "The Four-Line Western Front Trench System (1914–1918)",
-            "default_index": 0,
-            "caption": "Click each defensive zone to trace how British trench geometry protected infantry from shellfire while creating severe stretcher-evacuation bottlenecks.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Front-Line Fire Bay",
-                "title": "Front-Line Fire Trench & Zig-Zag Traverses",
-                "dates": "Facing No Man’s Land",
-                "badge": "Blast Containment",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Depth & Protection",
-                    "value": "6–7 ft Deep + Sandbag Parapet"
-                  },
-                  {
-                    "label": "Flooring",
-                    "value": "Duckboards Over Drainage Sump"
-                  },
-                  {
-                    "label": "Blast Defence",
-                    "value": "Right-Angled Traverses"
-                  }
-                ],
-                "takeaway": "Built in zig-zag bays with raised fire-steps so an exploding shell or raiding party could never sweep straight down the trench—forcing stretcher-bearers around tight 90-degree corners."
+                "badge": "Zone 1",
+                "summary": "Held positions closest to No Man’s Land and enemy shelling, where frontline casualties first occurred.",
+                "title": "Frontline Trench"
               },
               {
-                "tab_label": "2. Support Trench",
-                "title": "Support Trench & Deep Dugouts",
-                "dates": "70–100m Behind Front Line",
-                "badge": "Second Defensive Line",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Role",
-                    "value": "Retreat & Relief Line"
-                  },
-                  {
-                    "label": "Shelter",
-                    "value": "Timbered Earth Dugouts"
-                  },
-                  {
-                    "label": "Medical Post",
-                    "value": "Regimental Aid Post (RAP)"
-                  }
-                ],
-                "takeaway": "Shielded frontline troops during heavy preliminary artillery bombardments and housed the Battalion Medical Officer’s Regimental Aid Post inside a reinforced dugout or ruined cellar."
+                "badge": "Zone 2",
+                "summary": "Ran parallel behind the frontline, holding deeper relief companies ready to reinforce against enemy attacks.",
+                "title": "Support & Reserve Lines"
               },
               {
-                "tab_label": "3. Reserve Trench",
-                "title": "Reserve Trench & Counter-Attack Line",
-                "dates": "200–400m Further Rearward",
-                "badge": "Counter-Attack Force",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Garrison",
-                    "value": "Fresh Reserve Platoons"
-                  },
-                  {
-                    "label": "Supplies",
-                    "value": "Ammunition & Rations Stores"
-                  },
-                  {
-                    "label": "Function",
-                    "value": "Repel Breakthroughs"
-                  }
-                ],
-                "takeaway": "Held reserve companies ready to launch immediate counter-attacks if German assault waves overran the front-line and support trenches."
+                "badge": "Zone 3",
+                "summary": "Ran backward between parallel lines under earth cover, funnelling fresh infantry, ammunition, and wounded stretchers.",
+                "title": "Communication Trenches"
               },
               {
-                "tab_label": "4. Communication & No Man’s Land",
-                "title": "Communication Trenches & No Man’s Land",
-                "dates": "1–2 km Relay to Rear Roads",
-                "badge": "Evacuation Bottleneck",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "No Man’s Land",
-                    "value": "Barbed Wire & Shell Craters"
-                  },
-                  {
-                    "label": "Two-Way Traffic",
-                    "value": "Troops In vs Wounded Out"
-                  },
-                  {
-                    "label": "Mud Impact",
-                    "value": "4–8 Bearers per Stretcher"
-                  }
-                ],
-                "takeaway": "Narrow zig-zag communication trenches choked whenever fresh battalions and ammunition moved forward at the exact moment stretcher squads tried to carry casualties back to motor ambulances."
+                "badge": "Medical Impact",
+                "summary": "Tight, muddy, sharp-angled ditches limited blast damage but made turning six-foot canvas stretchers intensely difficult.",
+                "title": "Stretcher Challenges"
               }
-            ]
+            ],
+            "discussion_prompt": "How did trench features designed to protect healthy soldiers create severe problems for wounded casualties?",
+            "layout": "matrix",
+            "eyebrow": "Western Front Defences",
+            "title": "Organisation of the British Trench System (1914–1918)",
+            "placement": "stage",
+            "prose_hash": "7136c744ebea"
           },
           "image": "/images/great_war_part2/gw2_l2_b1_aerial_trench_system_loos_1917.jpg",
           "image_alt": "Vertical Royal Flying Corps aerial reconnaissance photograph over the Loos-Hulluch sector in July 1917 showing British lines on the left, shell-cratered No Man’s Land in the centre, and three parallel lines of right-angled zig-zag trenches linked by winding communication trenches on the right",
@@ -41559,31 +40688,34 @@
             "<p><span class=\"para-ref\">[3.2]</span> Caught without gas masks in April 1915, defenceless Allied soldiers pressed **urine-soaked cloth pads** using ammonia to neutralise acidic chlorine over their faces before fabric anti-gas hoods arrived. Worse followed in December 1915 with colourless **phosgene gas**. It was six times more lethal and delayed fatal lung collapse for forty-eight hours after seemingly unharmed men returned to duty.</p>"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Chemical Warfare & Countermeasure Progression",
-            "title": "Poison Gas & Anti-Gas Evolution on the Western Front (1915–1918)",
-            "default_index": 0,
-            "caption": "Tap through the three German chemical weapons in chronological order to compare how each injured soldiers and how RAMC chemists responded.",
-            "steps": [
+            "discussion_prompt": "Did respirators defeat poison gas, or did manure-contaminated shrapnel wounds remain deadlier?",
+            "layout": "clash",
+            "eyebrow": "Chemical Arms Race",
+            "rows": [
               {
-                "kicker": "April 1915 • Second Battle of Ypres",
-                "heading": "Chlorine Gas vs. Urine-Soaked Pads & Hypo Hoods",
-                "body": "German troops released 168 tons of greenish-yellow chlorine gas from 5,730 pressurised cylinders across No Man’s Land. Inhaled chlorine reacted with lung moisture to form corrosive hydrochloric acid, flooding lungs with fluid. Caught without masks, Allied troops pressed urine-soaked cotton pads over their faces before flannel Black Veil respirators and Hypo hoods arrived.",
-                "so_what": "Exposed how unprepared 1915 armies were for chemical warfare, forcing immediate mass production of British anti-gas respirators."
+                "a": "Cylinder gas formed hydrochloric acid in lungs, drowning soldiers internally with fluid.",
+                "b": "Soldiers used ammonia in urine-soaked cloth pads until fabric anti-gas hoods arrived.",
+                "criterion": "Apr 1915 • Chlorine"
               },
               {
-                "kicker": "December 1915 • Ypres Sector",
-                "heading": "Phosgene Gas vs. The Phenate-Hexamine (PH) Helmet",
-                "body": "Nearly colourless and smelling faintly of musty hay, phosgene was far deadlier than chlorine and far harder to detect in time. Victims often appeared unharmed after an attack, only to suffer fatal delayed lung oedema up to 48 hours later. British chemists responded rapidly by issuing millions of chemical-dipped Phenate-Hexamine (PH) flannel helmets tucked tightly into tunic collars.",
-                "so_what": "Phosgene caused roughly 85% of all wartime gas deaths, proving that visible warning clouds could no longer be relied on."
+                "a": "Colourless gas six times deadlier caused delayed lung collapse 48 hours later.",
+                "b": "Issued from 1916, tight-masked Small Box Respirators used charcoal neutralisers to protect lungs.",
+                "criterion": "Dec 1915 • Phosgene"
               },
               {
-                "kicker": "July 1917 • Third Battle of Ypres",
-                "heading": "Mustard Gas vs. Small Box Respirators & Decontamination",
-                "body": "Fired inside artillery shells rather than wind-blown cylinders, odourless oily mustard gas lingered in muddy craters for days. Edward Harrison’s charcoal-canister Small Box Respirator (issued from August 1916) protected soldiers’ lungs, yet oily droplets soaked straight through damp woollen uniforms to cause agonising skin blisters and temporary blindness.",
-                "so_what": "Even though gas caused under 3% of total British fatalities, mustard gas forced RAMC units to build specialised stripping, bathing, and eye-washing posts that drained medical resources."
+                "a": "Odourless oily shell liquid lingered in craters, blistering skin and blinding eyes.",
+                "b": "Respirators protected lungs while special washing and decontamination posts cleaned soaked uniforms.",
+                "criterion": "Jul 1917 • Mustard"
               }
-            ]
+            ],
+            "sides": {
+              "a": "German Gas Escalation",
+              "b": "British Medical Defence"
+            },
+            "outcome": "Medical defences kept all poison gas under 3% of total British fatalities.",
+            "title": "Poison Gas vs Anti-Gas Defences (1915–1918)",
+            "placement": "post_stage_5",
+            "prose_hash": "2ffde5dccb32"
           },
           "image": "/images/edexcel_medicine/kt5/med_kt5_l53_b4_british_gas_hood_1915.jpg",
           "image_alt": "Original First World War British flannel anti-gas hood (1915) fitted with circular glass eyepieces and a rubber exhalation valve tube",
@@ -47409,105 +46541,37 @@
           "image_alt": "Open wooden British military blood transfusion case (1917) displaying War Office DIRECTIONS FOR USE inside the lid, a strapped graduated 900 cc glass citrate-blood bottle, curved glass cannulae, and transfusion needles",
           "caption": "Captain Oswald Robertson’s Portable Blood Transfusion Case (1917, Science Museum / Wellcome Collection L0058180): Fitted with War Office \"DIRECTIONS FOR USE\" inside the lid, a graduated 900 cc glass bottle for citrated universal Group O blood, rubber stoppers, and sterile needles used at the Battle of Cambrai.",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Transfusion Breakthroughs",
-            "title": "Solving Blood Loss on the Western Front (1901–1917)",
-            "default_index": 3,
-            "caption": "Click each stage in the scientific chain to see how battlefield transfusion evolved from risky live-donor surgery to the world’s first stored blood bank at Cambrai.",
-            "items": [
+            "discussion_prompt": "Which step mattered most in turning transfusion into a reliable frontline lifesaver: anticoagulants or refrigeration?",
+            "nodes": [
               {
-                "tab_label": "1. ABO & Syringe (1901)",
-                "title": "ABO Blood Groups & Direct Vein-to-Vein Transfusion",
-                "dates": "1901–1914 (Landsteiner & Kimpton-Brown)",
-                "badge": "Clotting Barrier",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Discovery",
-                    "value": "Landsteiner A, B, AB, O"
-                  },
-                  {
-                    "label": "1914 Method",
-                    "value": "Donor Beside Patient"
-                  },
-                  {
-                    "label": "Fatal Flaw",
-                    "value": "Blood Clotted in Minutes"
-                  }
-                ],
-                "takeaway": "Karl Landsteiner’s 1901 ABO groups explained incompatible transfusion shock, yet because blood clotted rapidly outside veins, 1914 surgeons still needed a live donor lying next to the casualty."
+                "date": "1914",
+                "title": "Clotting Blocked Early Transfusions",
+                "detail": "Direct syringe-and-tube transfusions required a live donor beside the casualty before blood clotted swiftly.",
+                "hinge": "Forced researchers to hunt safe anticoagulants"
               },
               {
-                "tab_label": "2. Sodium Citrate (1914–15)",
-                "title": "Sodium Citrate Anticoagulant (Indirect Transfusion)",
-                "dates": "1914–1915 (Hustin, Agote & Lewisohn)",
-                "badge": "Stopped Clotting",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Breakthrough",
-                    "value": "0.2% Sodium Citrate"
-                  },
-                  {
-                    "label": "Clinical Gain",
-                    "value": "Donor Separated from Patient"
-                  },
-                  {
-                    "label": "Remaining Limit",
-                    "value": "Cells Spoiled in ~48 Hours"
-                  }
-                ],
-                "takeaway": "Albert Hustin (1914) and Richard Lewisohn (1915) proved a small 0.2% sodium citrate dose safely prevented clotting in glass bottles or syringes—introduced to the British Sector by Lawrence Bruce Robertson."
+                "date": "1915",
+                "title": "Sodium Citrate Stopped Clotting",
+                "detail": "Hustin and Lewisohn proved 0.2% sodium citrate prevented clotting, separating donors from wounded recipients.",
+                "hinge": "Yet chilled citrated cells spoiled within two days"
               },
               {
-                "tab_label": "3. Citrate-Glucose (1916)",
-                "title": "Citrate-Dextrose Solution & Ice Preservation",
-                "dates": "1916 (Peyton Rous & J. R. Turner)",
-                "badge": "4-Week Storage",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Cell Fuel",
-                    "value": "Citrate + Dextrose (Glucose)"
-                  },
-                  {
-                    "label": "Cooling",
-                    "value": "Chilled on Ice"
-                  },
-                  {
-                    "label": "Shelf Life",
-                    "value": "Viable Up to 4 Weeks"
-                  }
-                ],
-                "takeaway": "American researchers Peyton Rous and Joseph Turner showed that feeding red blood cells with glucose (dextrose) while chilling citrated blood stopped cell breakdown for up to twenty-eight days."
+                "date": "1916",
+                "title": "Citrate-Glucose Extended Shelf Life",
+                "detail": "Rous and Turner nourished blood cells with dextrose glucose on ice for four weeks.",
+                "hinge": "Enabled forward stockpiling before major offensives"
               },
               {
-                "tab_label": "4. Cambrai Depot (Nov 1917)",
-                "title": "Capt. Oswald Robertson’s World-First Blood Bank",
-                "dates": "November 1917 (Battle of Cambrai)",
-                "badge": "First Blood Depot",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Stockpile",
-                    "value": "22 Units Universal Group O"
-                  },
-                  {
-                    "label": "Storage Crate",
-                    "value": "Ice-Packed Munitions Boxes"
-                  },
-                  {
-                    "label": "Cambrai Survival",
-                    "value": "11 of 20 Critical Men Saved"
-                  }
-                ],
-                "takeaway": "Ahead of the November 1917 Cambrai tank offensive, US/RAMC Captain Oswald Robertson pre-collected universal Group O blood up to 26 days in advance—resuscitating casualties in shock before surgery."
+                "date": "Nov 1917",
+                "title": "Cambrai’s First Blood Bank",
+                "detail": "Oswald Robertson iced 22 universal Type O bottles at Cambrai, saving 11 of 20 critical casualties."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Blood Storage Chain",
+            "title": "How Battlefield Science Solved Blood Loss (1914–1917)",
+            "placement": "stage",
+            "prose_hash": "e3e1277e85ee"
           }
         },
         {

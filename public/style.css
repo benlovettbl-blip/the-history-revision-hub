@@ -21277,12 +21277,18 @@ body.dark-mode .hh-w1-sort-feedback.is-correct {
   display: flex;
   align-items: stretch;
   flex: 1 1 0;
-  min-width: 175px;
+  min-width: 170px;
   gap: 6px;
 }
 
+.vo-domino-step-wrap:not(:last-child) {
+  flex: 1 1 108px;
+  min-width: 278px;
+}
+
 .vo-domino-node {
-  flex: 1 1 auto;
+  flex: 1 1 0;
+  min-width: 164px;
   background: #fffbeb;
   border: 1.5px solid #fde68a;
   border-top: 4px solid #d97706;
@@ -21343,7 +21349,9 @@ body.dark-mode .hh-w1-sort-feedback.is-correct {
   justify-content: center;
   gap: 3px;
   color: #b45309;
-  flex-shrink: 0;
+  flex: 0 0 102px;
+  width: 102px;
+  max-width: 102px;
   padding: 0 2px;
 }
 
@@ -21355,9 +21363,13 @@ body.dark-mode .hh-w1-sort-feedback.is-correct {
   background: #fef3c7;
   color: #92400e;
   border: 1px solid #fcd34d;
-  border-radius: 999px;
-  padding: 1px 6px;
-  white-space: nowrap;
+  border-radius: 7px;
+  padding: 3px 6px;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.25;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 /* 3. COMPARISON MATRIX */
@@ -21499,13 +21511,17 @@ body.dark-mode .hh-w1-sort-feedback.is-correct {
 }
 
 .vo-pyramid-rank {
-  width: 21px;
-  height: 21px;
+  min-width: 22px;
+  width: auto;
+  height: 22px;
+  padding: 0 7px;
   border-radius: 999px;
   background: #1e3a8a;
   color: #ffffff;
   font-size: 0.72rem;
   font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -21816,11 +21832,16 @@ body.dark-mode .hh-w1-sort-feedback.is-correct {
     flex-direction: column;
     overflow-x: visible;
   }
-  .vo-domino-step-wrap {
+  .vo-domino-step-wrap,
+  .vo-domino-step-wrap:not(:last-child) {
     flex-direction: column;
+    flex: 1 1 auto;
     min-width: 0;
   }
   .vo-domino-connector {
+    width: auto;
+    max-width: none;
+    flex: 0 0 auto;
     transform: rotate(90deg);
     padding: 4px 0;
   }

@@ -563,27 +563,30 @@
           "text": "<span class=\"para-ref\">[2.1]</span> No surviving scroll directly records Cleopatra’s childhood lessons, so historians reconstruct her likely **education** and upbringing from Alexandria’s royal court. Growing up beside the Mouseion and Great Library, Ptolemaic princesses studied Greek literature, rhetoric, geometry, and medicine under leading scholars. Because Ptolemaic women regularly became co-rulers, she received political training far beyond ordinary Greek or Roman girls.\n\n<span class=\"para-ref\">[2.2]</span> Her adult diplomatic skills confirm that rigorous upbringing. In *Life of Antony* 27, **Plutarch** marvels that Cleopatra spoke **nine languages**, answering Ethiopian, Hebrew, Arab, Syrian, Median, and Parthian envoys without an interpreter. Crucially, she became the very first Ptolemy in almost three hundred years to learn the native **Egyptian language**, winning lasting priestly loyalty.",
           "content": "<span class=\"para-ref\">[2.1]</span> No surviving scroll directly records Cleopatra’s childhood lessons, so historians reconstruct her likely **education** and upbringing from Alexandria’s royal court. Growing up beside the Mouseion and Great Library, Ptolemaic princesses studied Greek literature, rhetoric, geometry, and medicine under leading scholars. Because Ptolemaic women regularly became co-rulers, she received political training far beyond ordinary Greek or Roman girls.\n\n<span class=\"para-ref\">[2.2]</span> Her adult diplomatic skills confirm that rigorous upbringing. In *Life of Antony* 27, **Plutarch** marvels that Cleopatra spoke **nine languages**, answering Ethiopian, Hebrew, Arab, Syrian, Median, and Parthian envoys without an interpreter. Crucially, she became the very first Ptolemy in almost three hundred years to learn the native **Egyptian language**, winning lasting priestly loyalty.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Royal Education in Alexandria",
-            "title": "Inside a Ptolemaic Princess’s Intellectual Training",
-            "caption": "Though no childhood schoolbook survives, Alexandria’s institutions and Plutarch’s testimony reveal her remarkable training.",
-            "steps": [
+            "discussion_prompt": "Which part of Cleopatra’s upbringing—Greek scholarship, co-ruler training, or speaking Egyptian—mattered most for her survival?",
+            "shift_nodes": [
               {
-                "kicker": "Step 1 • The Mouseion & Library",
-                "heading": "World Capital of Greek Scholarship",
-                "body": "Cleopatra’s palace district adjoined the Mouseion and Great Library, where royal tutors taught Homer, rhetoric, philosophy, mathematics, astronomy, and medicine to Ptolemaic princes and princesses alike."
+                "date": "Alexandria",
+                "detail": "Beside leading scholars, Ptolemaic princesses studied Greek literature, rhetoric, geometry, and medicine.",
+                "title": "Mouseion and Great Library"
               },
               {
-                "kicker": "Step 2 • Precedent of Ruling Queens",
-                "heading": "Trained to Govern, Not Merely Obey",
-                "body": "Unlike Roman aristocratic girls raised chiefly to manage households, Ptolemaic women regularly co-ruled Egypt, commanded fleets, and received foreign ambassadors in Greek."
+                "date": "Court Role",
+                "detail": "Unlike ordinary Greek or Roman girls, Ptolemaic women regularly became co-rulers and learned statecraft.",
+                "title": "Trained as a Co-Ruler"
               },
               {
-                "kicker": "Step 3 • Polyglot Statecraft",
-                "heading": "First Ptolemy to Speak Egyptian",
-                "body": "Plutarch (Antony 27) records that Cleopatra answered Ethiopian, Troglodyte, Hebrew, Arab, Syrian, Median, and Parthian envoys without an interpreter and learned native Egyptian."
+                "date": "Diplomacy",
+                "detail": "Plutarch records she answered foreign envoys directly and learned native Egyptian, winning priestly loyalty.",
+                "title": "Nine Languages and Egyptian"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Royal Education • Alexandria",
+            "title": "How Cleopatra’s Upbringing Prepared Her to Rule",
+            "placement": "stage",
+            "continuity_anchor": "For almost three hundred years, Ptolemies spoke Greek; Cleopatra kept that scholarship while adding Egyptian.",
+            "prose_hash": "d622168a980f"
           }
         },
         {
@@ -601,27 +604,34 @@
           "text": "<span class=\"para-ref\">[3.1]</span> Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later Greek and Roman men alongside her coins. Yet **Plutarch** insists her **charm** rested not on incomparable beauty, but on sparkling intelligence and sweet conversation. Roman writers sometimes exaggerated this charm to excuse why Roman generals backed a foreign woman.\n\n<span class=\"para-ref\">[3.2]</span> Plutarch also highlights her **humour**, describing dice games and disguised street strolls in Alexandria. On one fishing trip, her divers attached a salted fish onto Mark Antony’s hook before she joked he should hunt kingdoms instead. Above all, both Plutarch and the Roman poet **Horace** praise her **courage** from youth right until her royal death.",
           "content": "<span class=\"para-ref\">[3.1]</span> Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later Greek and Roman men alongside her coins. Yet **Plutarch** insists her **charm** rested not on incomparable beauty, but on sparkling intelligence and sweet conversation. Roman writers sometimes exaggerated this charm to excuse why Roman generals backed a foreign woman.\n\n<span class=\"para-ref\">[3.2]</span> Plutarch also highlights her **humour**, describing dice games and disguised street strolls in Alexandria. On one fishing trip, her divers attached a salted fish onto Mark Antony’s hook before she joked he should hunt kingdoms instead. Above all, both Plutarch and the Roman poet **Horace** praise her **courage** from youth right until her royal death.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Three Prescribed Traits • KT 1.1",
-            "title": "Charm, Humour and Courage in the Ancient Sources",
-            "caption": "Even hostile or moralising Greek and Roman writers acknowledged three striking traits in Cleopatra’s character.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "Trait 1 • Irresistible Charm",
-                "heading": "Wit and Conversation Over Mere Beauty",
-                "body": "Plutarch (Caesar 49; Antony 27) stresses that Cleopatra captivated Julius Caesar, Dellius, and Mark Antony through brilliant conversation and voice rather than unrivalled beauty."
+                "badge": "Evidence",
+                "summary": "With no memoir surviving, later Greek and Roman men sometimes exaggerated her charm to excuse Roman generals.",
+                "title": "Later Male Writers"
               },
               {
-                "kicker": "Trait 2 • Playful Humour",
-                "heading": "Salted Fish and Midnight Disguises",
-                "body": "Plutarch (Antony 29) shows Cleopatra gaming, rolling dice, wandering Alexandria in servant disguise, and pranking Antony’s fishing line with a salted Black Sea fish."
+                "badge": "Trait 1",
+                "summary": "Plutarch insists Cleopatra’s charm came from sparkling intelligence and sweet conversation rather than incomparable beauty.",
+                "title": "Intelligence Over Beauty"
               },
               {
-                "kicker": "Trait 3 • Royal Courage",
-                "heading": "Risking Life and Refusing Chains",
-                "body": "From sneaking past Pothinus’ guards to meet Caesar (48 BC) to facing death calmly in Horace Odes 1.37 (30 BC), even Roman enemies admired her fearless spirit."
+                "badge": "Trait 2",
+                "summary": "Plutarch recalls dice games, disguised Alexandria strolls, and her salted-fish fishing prank on Mark Antony.",
+                "title": "Playful Court Humour"
+              },
+              {
+                "badge": "Trait 3",
+                "summary": "Both Plutarch and the Roman poet Horace praise Cleopatra’s courage from youth until her royal death.",
+                "title": "Enduring Royal Courage"
               }
-            ]
+            ],
+            "discussion_prompt": "Why might hostile Roman writers still acknowledge Cleopatra’s intelligence, humour, and courage?",
+            "layout": "matrix",
+            "eyebrow": "Ancient Sources • KT 1.1",
+            "title": "Charm, Humour and Courage in Roman Accounts",
+            "placement": "stage",
+            "prose_hash": "711eadeb15e8"
           },
           "inlineSourceIds": [
             "src_cleo_1_1_bm_head",
@@ -647,27 +657,40 @@
           "text": "<span class=\"para-ref\">[4.1]</span> By Cleopatra’s lifetime, **Rome** dominated the Mediterranean through a network of **client** kingdoms. Named \"friend and ally of the Roman people\", a client monarch kept local rule only by supplying cash, troops, and obedience to Rome. Meanwhile, traditional Romans held a haughty attitude toward **foreigners**, scorning kingship and stereotyping eastern courts as deceitful and luxurious.\n\n<span class=\"para-ref\">[4.2]</span> Despite that prejudice, the importance of **Egypt** for Rome economically and politically was immense. Economically, annual **Nile floods** produced vast wheat harvests to feed Rome’s crowded city population alongside papyrus, glass, and Red Sea luxury trade. Politically, jealous Roman **senators** feared that one ambitious Roman governor might seize Egypt’s treasury and overthrow the Republic.",
           "content": "<span class=\"para-ref\">[4.1]</span> By Cleopatra’s lifetime, **Rome** dominated the Mediterranean through a network of **client** kingdoms. Named \"friend and ally of the Roman people\", a client monarch kept local rule only by supplying cash, troops, and obedience to Rome. Meanwhile, traditional Romans held a haughty attitude toward **foreigners**, scorning kingship and stereotyping eastern courts as deceitful and luxurious.\n\n<span class=\"para-ref\">[4.2]</span> Despite that prejudice, the importance of **Egypt** for Rome economically and politically was immense. Economically, annual **Nile floods** produced vast wheat harvests to feed Rome’s crowded city population alongside papyrus, glass, and Red Sea luxury trade. Politically, jealous Roman **senators** feared that one ambitious Roman governor might seize Egypt’s treasury and overthrow the Republic.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Patron & Client • Mediterranean Geopolitics",
-            "title": "Why Republican Rome Both Needed and Distrusted Egypt",
-            "caption": "Egypt’s vast Nile surplus made it simultaneously Rome’s richest prize and a dangerous temptation for rival senators.",
-            "steps": [
+            "discussion_prompt": "Did Rome’s reliance on Egyptian wheat give Cleopatra real leverage, or keep her trapped as a client?",
+            "right_flow": "Roman Recognition",
+            "layout": "pyramid",
+            "eyebrow": "Mediterranean Power • Clientage",
+            "left_flow": "Cash, Troops & Wheat",
+            "tiers": [
               {
-                "kicker": "Patron-Client Diplomacy",
-                "heading": "Friend and Ally of the Roman People",
-                "body": "Rome ringed its eastern provinces with dependent client kings who kept border peace and supplied cash, ships, and grain in return for Senate protection."
+                "rank": "Top",
+                "title": "Roman Senate and Rivals",
+                "role": "Jealous senators feared one ambitious governor seizing Egypt’s treasury could overthrow the Republic.",
+                "badge": "Patron"
               },
               {
-                "kicker": "Attitude to Foreigners",
-                "heading": "Republican Scorn for Kings and Eastern Luxury",
-                "body": "Proud Romans distrusted monarchy and stereotyped Greeks and Egyptians as soft, superstitious foreigners—making open reliance on an eastern queen politically explosive."
+                "rank": "Attitude",
+                "title": "Roman Prejudice",
+                "role": "Traditional Romans scorned kingship and stereotyped eastern courts as deceitful and luxurious.",
+                "badge": "Distrust"
               },
               {
-                "kicker": "Economic & Political Prize",
-                "heading": "Nile Grain and Red Sea Trade Wealth",
-                "body": "Annual Nile floods produced surplus wheat to feed Rome’s urban plebs, while senators feared any single Roman general who annexed Egypt would grow rich enough to topple the Republic."
+                "rank": "Client",
+                "title": "Egyptian Monarch",
+                "role": "Kept local rule only by supplying cash, troops, and obedience to Rome.",
+                "badge": "Friend & Ally"
+              },
+              {
+                "rank": "Base",
+                "title": "Nile Economy and Trade",
+                "role": "Annual Nile wheat fed Rome’s crowded city alongside papyrus, glass, and Red Sea luxury trade.",
+                "badge": "Wealth"
               }
-            ]
+            ],
+            "title": "Why Rome Both Needed and Distrusted Egypt",
+            "placement": "stage",
+            "prose_hash": "43d2248cd803"
           }
         },
         {
@@ -1824,27 +1847,37 @@
           "text": "<span class=\"para-ref\">[2.1]</span> A dangerous diplomatic test struck in **50 BC** when Parthian horsemen threatened Roman Syria. Syria’s Roman governor, **Marcus Calpurnius Bibulus**, sent his two sons to Egypt ordering the stationed **Gabinians** to march north. Having married local women and settled comfortably in Alexandria, those unruly legionaries mutinied and murdered both of Bibulus’ sons.\n\n<span class=\"para-ref\">[2.2]</span> Cleopatra faced an impossible choice between angering Rome or alienating her own garrison. Judging Rome far more dangerous, she arrested the **killers** and sent them in chains to Bibulus, infuriating the Gabinian army. When a disastrously low **Nile flood** in 50 BC ruined harvests, Cleopatra issued strict decrees shipping all grain directly to **Alexandria**.",
           "content": "<span class=\"para-ref\">[2.1]</span> A dangerous diplomatic test struck in **50 BC** when Parthian horsemen threatened Roman Syria. Syria’s Roman governor, **Marcus Calpurnius Bibulus**, sent his two sons to Egypt ordering the stationed **Gabinians** to march north. Having married local women and settled comfortably in Alexandria, those unruly legionaries mutinied and murdered both of Bibulus’ sons.\n\n<span class=\"para-ref\">[2.2]</span> Cleopatra faced an impossible choice between angering Rome or alienating her own garrison. Judging Rome far more dangerous, she arrested the **killers** and sent them in chains to Bibulus, infuriating the Gabinian army. When a disastrously low **Nile flood** in 50 BC ruined harvests, Cleopatra issued strict decrees shipping all grain directly to **Alexandria**.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Cleopatra’s First Political Trap • 50 BC",
-            "title": "Caught Between Rome and Alexandria’s Soldiers",
-            "caption": "Two severe shocks in 50 BC handed Ptolemy XIII’s palace regents weapons to turn Alexandria against the young queen.",
-            "steps": [
+            "discussion_prompt": "Could Cleopatra have kept both Rome and the Gabinian garrison loyal in 50 BC?",
+            "nodes": [
               {
-                "kicker": "Shock 1 • Murder of Bibulus’ Sons",
-                "heading": "Mutinous Gabinians Kill Roman Envoys",
-                "body": "When Syrian governor Marcus Bibulus sent his two sons to recall Alexandria’s stationed Gabinian troops against Parthia, the settled soldiers mutinied and murdered both young Romans."
+                "date": "50 BC",
+                "title": "Parthian Threat to Syria",
+                "detail": "Governor Bibulus sent his two sons to recall Alexandria’s Gabinian troops.",
+                "hinge": "Settled locally with wives, the soldiers refused to leave."
               },
               {
-                "kicker": "Cleopatra’s Choice • Appeasing Rome",
-                "heading": "Arresting the Killers Costs Army Loyalty",
-                "body": "Refusing to provoke a Roman invasion, Cleopatra arrested the Gabinian ringleaders and shipped them in chains to Bibulus—instantly turning the powerful garrison against her."
+                "date": "50 BC",
+                "title": "Murder of Bibulus’ Sons",
+                "detail": "The unruly Gabinian legionaries mutinied and murdered both of Bibulus’ sons.",
+                "hinge": "Cleopatra faced angering Rome or alienating her own army."
               },
               {
-                "kicker": "Shock 2 • Low Nile Floods (50 BC)",
-                "heading": "Emergency Grain Law Fuels Court Coup",
-                "body": "When weak Nile floods caused crop shortages, royal decrees forced all Delta grain straight to Alexandria to prevent riots, yet palace rivals still blamed Cleopatra for bowing to Rome."
+                "date": "50 BC",
+                "title": "Killers Sent in Chains",
+                "detail": "Judging Rome deadlier, Cleopatra sent the chained killers to Bibulus.",
+                "hinge": "Her decision infuriated the Gabinian garrison in Alexandria."
+              },
+              {
+                "date": "50 BC",
+                "title": "Low Nile Famine Decree",
+                "detail": "A low Nile flood ruined harvests, forcing decrees shipping all grain to Alexandria."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Diplomatic Trap • 50 BC",
+            "title": "How 50 BC Turned Alexandria’s Garrison Against Cleopatra",
+            "placement": "stage",
+            "prose_hash": "ba6fa392f993"
           }
         },
         {
@@ -1880,27 +1913,37 @@
           "text": "<span class=\"para-ref\">[4.1]</span> While the rival sibling armies camped near Pelusium, Rome’s civil war crashed onto Egypt’s shore. Defeated by **Julius Caesar** at Pharsalus in Greece, **Pompey the Great** sailed to Egypt trusting his old patronage of Ptolemy XII. Following Theodotus of Chios’ cold advice that \"dead men do not bite\", Pothinus and Achillas had Pompey stabbed in a small boat.\n\n<span class=\"para-ref\">[4.2]</span> That gamble backfired completely when Caesar landed at Alexandria in **October 48 BC**. In **Plutarch’s** *Life of Caesar* 48, Caesar turned away in disgust from Pompey’s severed head and wept over his ring. Occupying the palace behind Roman rods, Caesar demanded **17.5 million drachmas** of Auletes’ debt while Pothinus served mouldy grain to stir anger.",
           "content": "<span class=\"para-ref\">[4.1]</span> While the rival sibling armies camped near Pelusium, Rome’s civil war crashed onto Egypt’s shore. Defeated by **Julius Caesar** at Pharsalus in Greece, **Pompey the Great** sailed to Egypt trusting his old patronage of Ptolemy XII. Following Theodotus of Chios’ cold advice that \"dead men do not bite\", Pothinus and Achillas had Pompey stabbed in a small boat.\n\n<span class=\"para-ref\">[4.2]</span> That gamble backfired completely when Caesar landed at Alexandria in **October 48 BC**. In **Plutarch’s** *Life of Caesar* 48, Caesar turned away in disgust from Pompey’s severed head and wept over his ring. Occupying the palace behind Roman rods, Caesar demanded **17.5 million drachmas** of Auletes’ debt while Pothinus served mouldy grain to stir anger.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Plutarch, Life of Caesar 48 • Autumn 48 BC",
-            "title": "How Pothinus’ 'Gift' Handed Caesar to Cleopatra",
-            "caption": "Ptolemy XIII’s advisers expected Pompey’s severed head to buy Caesar’s gratitude—instead it poisoned relations from Day One.",
-            "steps": [
+            "discussion_prompt": "Why did killing Pompey destroy the regents’ standing with Caesar from day one?",
+            "nodes": [
               {
-                "kicker": "August–September 48 BC",
-                "heading": "1. Defeated Pompey Seeks Egyptian Refuge",
-                "body": "Routed by Julius Caesar at Pharsalus in Greece, Pompey the Great sailed to Pelusium trusting in his past friendship as Senate patron to Cleopatra’s father Ptolemy XII."
+                "date": "48 BC",
+                "title": "Pompey Seeks Refuge",
+                "detail": "Defeated at Pharsalus, Pompey sailed to Egypt trusting his patronage of Ptolemy XII.",
+                "hinge": "His arrival placed Egypt inside Rome’s civil war."
               },
               {
-                "kicker": "28 September 48 BC",
-                "heading": "2. Theodotus Advises 'Dead Men Don’t Bite'",
-                "body": "Fearing Pompey might seize Egypt or prolong war, Theodotus, Pothinus, and Achillas lured Pompey into a small boat under Septimius and stabbed him dead within sight of shore."
+                "date": "Autumn 48 BC",
+                "title": "Murder at Shore",
+                "detail": "On Theodotus’ advice ('dead men do not bite'), Pothinus and Achillas stabbed Pompey.",
+                "hinge": "Their gamble failed as soon as Caesar landed."
               },
               {
-                "kicker": "October 48 BC",
-                "heading": "3. Caesar Weeps, Claims Debt & Summons Both Rulers",
-                "body": "Arriving days later, Caesar turned away in disgust from Pompey’s head, marched into Alexandria’s palace with Roman consular fasces, demanded 17.5 million drachmas of Auletes’ debt, and secretly summoned Cleopatra."
+                "date": "Oct 48 BC",
+                "title": "Caesar’s Fury",
+                "detail": "Caesar rejected Pompey’s head in disgust, wept over his ring, and occupied Alexandria’s palace.",
+                "hinge": "Occupying the palace behind Roman rods sparked bitter tension."
+              },
+              {
+                "date": "Oct 48 BC",
+                "title": "Debt and Mouldy Grain",
+                "detail": "Caesar demanded 17.5 million drachmas of debt while Pothinus served mouldy grain."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Plutarch, Caesar 48 • 48 BC",
+            "title": "How Pompey’s Murder Backfired on the Regents",
+            "placement": "stage",
+            "prose_hash": "4c8a7da4a677"
           },
           "inlineSourceIds": [
             "src_cleo_1_2_plut_caes_48"
@@ -3023,27 +3066,28 @@
           "text": "<span class=\"para-ref\">[2.1]</span> Caesar’s decision to support **Cleopatra** mixed personal attraction with shrewd political calculation. Pothinus had disgusted him by killing Pompey and stalling over **17.5 million drachmas**, whereas Cleopatra promised reliable grain and debt payments. Next morning, furious **Ptolemy XIII** ran outside and tore off his royal diadem, shouting to crowds that she had betrayed him.\n\n<span class=\"para-ref\">[2.2]</span> Calming the riot, Caesar read out **Ptolemy XII Auletes’** royal will before an assembly, confirming Cleopatra and Ptolemy XIII as joint rulers. Caesar even returned Roman-held **Cyprus** to Arsinoe IV and Ptolemy XIV to soothe Alexandrian pride. Yet Pothinus secretly summoned Achillas with **20,000 troops** from Pelusium, trapping Caesar’s 4,000 soldiers in the **Alexandrian War**.",
           "content": "<span class=\"para-ref\">[2.1]</span> Caesar’s decision to support **Cleopatra** mixed personal attraction with shrewd political calculation. Pothinus had disgusted him by killing Pompey and stalling over **17.5 million drachmas**, whereas Cleopatra promised reliable grain and debt payments. Next morning, furious **Ptolemy XIII** ran outside and tore off his royal diadem, shouting to crowds that she had betrayed him.\n\n<span class=\"para-ref\">[2.2]</span> Calming the riot, Caesar read out **Ptolemy XII Auletes’** royal will before an assembly, confirming Cleopatra and Ptolemy XIII as joint rulers. Caesar even returned Roman-held **Cyprus** to Arsinoe IV and Ptolemy XIV to soothe Alexandrian pride. Yet Pothinus secretly summoned Achillas with **20,000 troops** from Pelusium, trapping Caesar’s 4,000 soldiers in the **Alexandrian War**.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Personal & Political Motives • Late 48 BC",
-            "title": "Why Julius Caesar Chose Cleopatra Over Ptolemy XIII’s Court",
-            "caption": "Caesar’s support blended genuine personal fascination with hard-headed Roman financial and strategic calculation.",
-            "steps": [
+            "discussion_prompt": "Why did Caesar risk trapping 4,000 soldiers by backing Cleopatra against Ptolemy XIII’s court?",
+            "layout": "scale",
+            "eyebrow": "Alexandrian War • Late 48 BC",
+            "title": "The Troop Imbalance Triggered by Caesar Backing Cleopatra",
+            "placement": "stage",
+            "bars": [
               {
-                "kicker": "Motive 1 • Reliable Client Ally",
-                "heading": "Punishing Pompey’s Killers & Securing Debt",
-                "body": "Pothinus and Achillas had murdered Pompey and stalled on 17.5 million drachmas; backing Cleopatra installed an intelligent ruler dependent on Caesar for her throne."
+                "color": "#b91c1c",
+                "detail": "Secretly summoned from Pelusium by Pothinus after Caesar read Auletes’ will confirming co-rule.",
+                "label": "Achillas’ Besieging Army",
+                "percent": 100,
+                "value_label": "20,000 troops"
               },
               {
-                "kicker": "Motive 2 • Upholding Auletes’ Will",
-                "heading": "Public Reconciliation Assembly & Cyprus Gift",
-                "body": "When thirteen-year-old Ptolemy XIII tore off his diadem in tears outside the palace, Caesar read out Ptolemy XII’s will confirming sibling co-rule and returned Cyprus to Arsinoe and Ptolemy XIV."
-              },
-              {
-                "kicker": "Result • Outbreak of Siege",
-                "heading": "Pothinus Summons Achillas’ 20,000 Troops",
-                "body": "Unappeased, Pothinus secretly summoned Achillas’ hardened army—including former Gabinians—from Pelusium to trap Caesar’s 4,000 legionaries inside Alexandria’s royal quarter."
+                "color": "#1d4ed8",
+                "detail": "Trapped inside Alexandria’s palace after Caesar backed Cleopatra for reliable grain and 17.5 million drachmas.",
+                "label": "Caesar’s Garrison Force",
+                "percent": 20,
+                "value_label": "4,000 soldiers"
               }
-            ]
+            ],
+            "prose_hash": "5c6349278613"
           }
         },
         {
@@ -3082,27 +3126,29 @@
           "text": "<span class=\"para-ref\">[4.1]</span> Master of Alexandria, Caesar still refused to annex Egypt as a Roman province. As **Cassius Dio** explains, Caesar feared Egyptian revolt and a rebellious Roman governor seizing Nile riches. Instead, Cleopatra’s personal and political relationship with Caesar gave her real sole rule beside boy brother **Ptolemy XIV**, protected by **three Roman legions** left in Alexandria.\n\n<span class=\"para-ref\">[4.2]</span> Before marching north against Pharnaces in spring **47 BC**, Caesar lingered in Egypt with Cleopatra. **Suetonius** records dawn banquets and a grand voyage up the Nile aboard her state barge Thalamegos almost to Ethiopia, until his Roman army refused to follow him further. Its impact hit both Rome and Egypt: Cleopatra showed pharaonic power while senators grumbled.",
           "content": "<span class=\"para-ref\">[4.1]</span> Master of Alexandria, Caesar still refused to annex Egypt as a Roman province. As **Cassius Dio** explains, Caesar feared Egyptian revolt and a rebellious Roman governor seizing Nile riches. Instead, Cleopatra’s personal and political relationship with Caesar gave her real sole rule beside boy brother **Ptolemy XIV**, protected by **three Roman legions** left in Alexandria.\n\n<span class=\"para-ref\">[4.2]</span> Before marching north against Pharnaces in spring **47 BC**, Caesar lingered in Egypt with Cleopatra. **Suetonius** records dawn banquets and a grand voyage up the Nile aboard her state barge Thalamegos almost to Ethiopia, until his Roman army refused to follow him further. Its impact hit both Rome and Egypt: Cleopatra showed pharaonic power while senators grumbled.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Mutual Impact • Egypt & Rome (47 BC)",
-            "title": "What Cleopatra and Caesar Each Gained—and Risked",
-            "caption": "Cassius Dio 42.44 and Suetonius 52 show how personal intimacy reinforced mutual political security.",
-            "steps": [
+            "discussion_prompt": "Who gained more from the 47 BC settlement—Cleopatra in Alexandria or Caesar in Rome?",
+            "layout": "ripple",
+            "eyebrow": "Mutual Impact • Spring 47 BC",
+            "title": "How Caesar’s 47 BC Settlement Shaped Egypt and Rome",
+            "placement": "stage",
+            "bands": [
               {
-                "kicker": "Impact on Egypt",
-                "heading": "Solo Power Behind Boy Ptolemy XIV + 3 Legions",
-                "body": "Caesar refused to make Egypt a Roman province, married Cleopatra formally to teenaged Ptolemy XIV, recovered Cyprus, and left three Roman legions to guard her throne."
+                "detail": "Fearing revolt or a rebellious governor, Caesar left Cleopatra real rule beside Ptolemy XIV and three legions.",
+                "horizon": "Alexandria Settlement",
+                "title": "Sole Power Without Annexation"
               },
               {
-                "kicker": "Royal Display • Spring 47 BC",
-                "heading": "Sailing Up the Nile on the State Barge",
-                "body": "Suetonius 52 records Caesar feasting with Cleopatra until dawn and sailing up the Nile aboard her grand state barge nearly to Ethiopia until his homesick soldiers refused to go further."
+                "detail": "Suetonius records dawn banquets and a grand cruise nearly to Ethiopia, displaying Cleopatra’s pharaonic power.",
+                "horizon": "Spring 47 BC",
+                "title": "The Thalamegos Nile Voyage"
               },
               {
-                "kicker": "Impact on Rome",
-                "heading": "Secure Grain & Debt—Plus Republican Gossip",
-                "body": "Rome gained reliable Egyptian grain and debt repayment without empowering a rival senator, yet lingering months in Egypt while Republican wars raged harmed Caesar’s image in Rome."
+                "detail": "Caesar’s Roman army refused to march further south, while senators in Rome grumbled at his lingering.",
+                "horizon": "Roman Backlash",
+                "title": "Soldiers Halt and Senators Grumble"
               }
-            ]
+            ],
+            "prose_hash": "97cf5f262e46"
           }
         },
         {
@@ -4245,27 +4291,34 @@
           "text": "<span class=\"para-ref\">[2.1]</span> Surviving **archaeological sources** overturn Roman poems that reduced Cleopatra to glamorous seduction. On her prescribed silver coin minted at **Ascalon**, Cleopatra wears ribbed melon waves pinned in a braided nape bun alongside the broad royal **diadem**. Far from flattering her beauty, the engraver carved a stern jaw and prominent hooked nose.\n\n<span class=\"para-ref\">[2.2]</span> That uncompromising profile served a clear political purpose by projecting legitimate royal authority rather than beauty. Copying the exact hooked nose seen on her father **Ptolemy XII Auletes’** coins visually proved her rightful bloodline after civil war. Echoing her title **Thea Philopator**, these silver coins paid troops and broadcast firm dynastic command.",
           "content": "<span class=\"para-ref\">[2.1]</span> Surviving **archaeological sources** overturn Roman poems that reduced Cleopatra to glamorous seduction. On her prescribed silver coin minted at **Ascalon**, Cleopatra wears ribbed melon waves pinned in a braided nape bun alongside the broad royal **diadem**. Far from flattering her beauty, the engraver carved a stern jaw and prominent hooked nose.\n\n<span class=\"para-ref\">[2.2]</span> That uncompromising profile served a clear political purpose by projecting legitimate royal authority rather than beauty. Copying the exact hooked nose seen on her father **Ptolemy XII Auletes’** coins visually proved her rightful bloodline after civil war. Echoing her title **Thea Philopator**, these silver coins paid troops and broadcast firm dynastic command.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Two Visual Languages • Archaeological Sources",
-            "title": "Comparing Greek Coin Realism vs Egyptian Temple Majesty",
-            "caption": "Archaeological objects prove Cleopatra tailored her royal image precisely to who was looking at it.",
-            "steps": [
+            "discussion_prompt": "Why did Cleopatra present herself as stern and solo on Ascalon coins yet secondary behind Caesarion at Dendera?",
+            "layout": "clash",
+            "eyebrow": "Archaeological Persona • Lesson Synthesis",
+            "rows": [
               {
-                "kicker": "Greek Civic Audience • Silver Coins",
-                "heading": "Stern Dynastic Authority & Father’s Nose",
-                "body": "On silver tetradrachms minted at Ascalon (50/49 or 39 BC), Cleopatra wears the Macedonian diadem, melon hair bun, and a bold hooked nose matching her father Ptolemy XII Auletes."
+                "a": "Stern jaw and prominent hooked nose matching Ptolemy XII Auletes",
+                "b": "Traditional Egyptian dress with Isis-Hathor cow-horns and solar disc",
+                "criterion": "Portrait Style"
               },
               {
-                "kicker": "Hybrid Court Statuary • Basalt & Marble",
-                "heading": "Triple Uraeus Meets Double Cornucopia",
-                "body": "Black basalt Ptolemaic statues pair a form-fitting sheath dress, tripartite Egyptian wig, and triple uraeus cobra with the Greek double horn of plenty."
+                "a": "Broad royal diadem and braided melon waves alone",
+                "b": "Stands behind larger male pharaoh Caesarion offering incense",
+                "criterion": "Royal Focus"
               },
               {
-                "kicker": "Upper Egyptian Audience • Temple Walls",
-                "heading": "Timeless Sacred Pharaohs Before the Gods",
-                "body": "On sandstone walls at Dendera, individual facial features vanish completely into timeless sacred majesty as Isis-Hathor queen and male pharaoh Caesarion."
+                "a": "Paid troops and proved bloodline as Thea Philopator",
+                "b": "Assured Egyptian priests that ancient pharaonic piety endured",
+                "criterion": "Political Aim"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Ascalon Silver Coin (Greek)",
+              "b": "Dendera Wall (Upper Egypt)"
+            },
+            "outcome": "Hybrid basalt statues bridged both audiences, pairing Egyptian cobras with a Greek cornucopia of Nile abundance.",
+            "title": "Greek Coin Realism vs Egyptian Temple Majesty",
+            "placement": "post_stage_5",
+            "prose_hash": "e62c374ecb79"
           },
           "inlineSourceIds": [
             "src_cleo_2_1_ascalon_coin"
@@ -4307,27 +4360,29 @@
           "text": "<span class=\"para-ref\">[4.1]</span> Cleopatra broadcast this divine motherhood abroad on her prescribed bronze coin minted on **Cyprus** around 47–44 BC. Sacred to **Aphrodite**, Cyprus had been lost to Rome in 58 BC and newly restored to Egypt by Julius Caesar. On the obverse, Cleopatra appears veiled with a sceptre, cradling infant **Caesarion** at her breast like Horus or Eros.\n\n<span class=\"para-ref\">[4.2]</span> Flipping the coin to its reverse reveals equally sharp Greek symbolism. A **double cornucopia** bound with royal ribbons frames the Cypriot monogram beside the Greek legend meaning **\"Of Queen Cleopatra\"** alone. Her boy brother Ptolemy XIV is completely absent, proving Cyprus answered solely to Cleopatra and her divine infant son.",
           "content": "<span class=\"para-ref\">[4.1]</span> Cleopatra broadcast this divine motherhood abroad on her prescribed bronze coin minted on **Cyprus** around 47–44 BC. Sacred to **Aphrodite**, Cyprus had been lost to Rome in 58 BC and newly restored to Egypt by Julius Caesar. On the obverse, Cleopatra appears veiled with a sceptre, cradling infant **Caesarion** at her breast like Horus or Eros.\n\n<span class=\"para-ref\">[4.2]</span> Flipping the coin to its reverse reveals equally sharp Greek symbolism. A **double cornucopia** bound with royal ribbons frames the Cypriot monogram beside the Greek legend meaning **\"Of Queen Cleopatra\"** alone. Her boy brother Ptolemy XIV is completely absent, proving Cyprus answered solely to Cleopatra and her divine infant son.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Prescribed 3D Coin Lab • Cyprus (c. 47–44 BC)",
-            "title": "Three Messages Stamped Onto One Bronze Coin",
-            "caption": "Minted on newly recovered Cyprus, this coin translated Isis-Aphrodite motherhood into overseas Greek propaganda.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "Message 1 • Divine Mother & Heir",
-                "heading": "Isis-Aphrodite Nursing Infant Caesarion",
-                "body": "On the obverse, Cleopatra wears Aphrodite’ stephane crown with a royal sceptre behind her shoulder while holding baby Caesarion at her breast like Isis nursing Horus (or Aphrodite with Eros)."
+                "badge": "Obverse",
+                "summary": "Veiled with a sceptre, Cleopatra cradles infant Caesarion at her breast like Horus or Eros.",
+                "title": "Divine Mother and Heir"
               },
               {
-                "kicker": "Message 2 • Territorial Restoration",
-                "heading": "Reclaiming Cyprus (Island of Aphrodite)",
-                "body": "Because Cyprus was mythological birthplace of Aphrodite and had been annexed by Rome in 58 BC before Caesar returned it, the coin celebrated Ptolemaic revival overseas."
+                "badge": "Setting",
+                "summary": "Sacred to Aphrodite, Cyprus had been lost in 58 BC and returned by Julius Caesar.",
+                "title": "Cyprus Restored"
               },
               {
-                "kicker": "Message 3 • Ptolemaic Prosperity",
-                "heading": "Double Cornucopia & ΚΛΕΟΠΑΤΡΑΣ ΒΑΣΙΛΙΣΣΗΣ",
-                "body": "The reverse pairs twin bound horns of plenty and the Cypriot mint monogram ΚΥΠΡ with the Greek inscription 'Of Queen Cleopatra'—promising peace, fertility, and sole authority."
+                "badge": "Reverse",
+                "summary": "Bound double cornucopias, Cypriot monogram, and 'Of Queen Cleopatra' prove sole rule with her son.",
+                "title": "Abundance Without Ptolemy XIV"
               }
-            ]
+            ],
+            "discussion_prompt": "What message did omitting Ptolemy XIV from the Cyprus coin send to eastern Mediterranean observers?",
+            "layout": "matrix",
+            "eyebrow": "Prescribed Coin • c. 47–44 BC",
+            "title": "Three Messages Stamped on the Cyprus Bronze Coin",
+            "placement": "stage",
+            "prose_hash": "b65fd781bd13"
           }
         },
         {
@@ -5501,27 +5556,30 @@
           "text": "<span class=\"para-ref\">[2.1]</span> Winning over Greek **Alexandria** had initially proved far harder because Julius Caesar stationed three Roman legions in their city in 47 BC. Learning from her earlier clash with Ptolemy XIII, Cleopatra respected Alexandrian Greek custom expecting male co-rule by formally marrying young **Ptolemy XIV**. Caesar’s garrison deterred plots while she rebuilt civic trust.\n\n<span class=\"para-ref\">[2.2]</span> Capable administration soon turned Greek suspicion into lively civic pride across the harbour city. Cleopatra protected trade revenues, patronised scholars at the Mouseion, and staged grand festivals as **New Isis**. By the 30s BC, Plutarch describes how citizens affectionately joined in cheering court festivities—far removed from the riots that had expelled her father.",
           "content": "<span class=\"para-ref\">[2.1]</span> Winning over Greek **Alexandria** had initially proved far harder because Julius Caesar stationed three Roman legions in their city in 47 BC. Learning from her earlier clash with Ptolemy XIII, Cleopatra respected Alexandrian Greek custom expecting male co-rule by formally marrying young **Ptolemy XIV**. Caesar’s garrison deterred plots while she rebuilt civic trust.\n\n<span class=\"para-ref\">[2.2]</span> Capable administration soon turned Greek suspicion into lively civic pride across the harbour city. Cleopatra protected trade revenues, patronised scholars at the Mouseion, and staged grand festivals as **New Isis**. By the 30s BC, Plutarch describes how citizens affectionately joined in cheering court festivities—far removed from the riots that had expelled her father.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Domestic Governance • Two Communities",
-            "title": "How Cleopatra Kept Both Alexandria and the Nile Loyal",
-            "caption": "After 47 BC, Cleopatra never again faced a domestic coup inside Alexandria.",
-            "steps": [
+            "discussion_prompt": "Which mattered more in winning over Greek Alexandria—Roman legions deterring plots or Cleopatra’s civic patronage?",
+            "shift_nodes": [
               {
-                "kicker": "48–47 BC • Early Hostility",
-                "heading": "Overcoming Resentment Toward Roman Legions",
-                "body": "Initially, Greek Alexandrians resented Caesar’s palace occupation and three stationed Roman legions; Caesar married Cleopatra formally to boy Ptolemy XIV to respect civic custom."
+                "date": "47 BC",
+                "detail": "With three Roman legions stationed in Alexandria, Cleopatra formally married boy Ptolemy XIV to calm plots.",
+                "title": "Respecting Co-Rule Custom"
               },
               {
-                "kicker": "44–41 BC • Famine Administration",
-                "heading": "Opening Royal Granaries & Remitting Taxes",
-                "body": "When two straight years of failed Nile floods (43–41 BC) brought plague and hunger, Cleopatra distributed grain from royal storehouses to Alexandrian citizens and protected temple revenues."
+                "date": "Governance",
+                "detail": "She protected trade revenues, patronised Mouseion scholars, and staged grand New Isis festivals across the harbour city.",
+                "title": "Trade, Scholars and Festivals"
               },
               {
-                "kicker": "Civic Pride • Ptolemaic Splendour",
-                "heading": "Patronising Scholars, Festivals & Trade",
-                "body": "By restoring harbour commerce, hosting magnificent Dionysian and Isis festivals, and expanding Egyptian territory overseas, Cleopatra made Alexandria proud of its queen."
+                "date": "30s BC",
+                "detail": "Plutarch describes citizens affectionately cheering celebrations, far removed from riots that expelled her father.",
+                "title": "Cheering Court Festivities"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Greek Alexandria • From 47 BC",
+            "title": "Turning Alexandrian Suspicion Into Civic Loyalty",
+            "placement": "stage",
+            "continuity_anchor": "Alexandrian Greek custom still demanded a male co-ruler beside Cleopatra, supported by stationed Roman protection.",
+            "prose_hash": "3ca862d80514"
           }
         },
         {
@@ -5560,27 +5618,35 @@
           "text": "<span class=\"para-ref\">[4.1]</span> Alongside domestic peace, Cleopatra pursued the ambitious expansion of **Egyptian territory** once ruled by early Ptolemies. Rather than fighting Rome head-on, she leveraged alliances with Julius Caesar and **Mark Antony** to recover strategic lands. Her first recovery was **Cyprus**, lost in 58 BC and restored by Caesar in 48–47 BC.\n\n<span class=\"para-ref\">[4.2]</span> Her greatest practical territorial gains came in **37 BC at Antioch** before Antony’s Parthian march. In **Plutarch’s** *Life of Antony* 36, Antony granted her Phoenicia, **Coele-Syria**, Cyprus, Rough Cilicia, Nabataean borderlands, and Judaean estates. Celebrating this Ptolemaic revival, Cleopatra started a new \"Year 1\" coin calendar era across her realm.",
           "content": "<span class=\"para-ref\">[4.1]</span> Alongside domestic peace, Cleopatra pursued the ambitious expansion of **Egyptian territory** once ruled by early Ptolemies. Rather than fighting Rome head-on, she leveraged alliances with Julius Caesar and **Mark Antony** to recover strategic lands. Her first recovery was **Cyprus**, lost in 58 BC and restored by Caesar in 48–47 BC.\n\n<span class=\"para-ref\">[4.2]</span> Her greatest practical territorial gains came in **37 BC at Antioch** before Antony’s Parthian march. In **Plutarch’s** *Life of Antony* 36, Antony granted her Phoenicia, **Coele-Syria**, Cyprus, Rough Cilicia, Nabataean borderlands, and Judaean estates. Celebrating this Ptolemaic revival, Cleopatra started a new \"Year 1\" coin calendar era across her realm.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Ptolemaic Imperial Revival • 47–34 BC",
-            "title": "Three Waves of Egyptian Territorial Expansion",
-            "caption": "Cleopatra used Roman alliances to rebuild the old eastern Mediterranean empire of Ptolemy II and III.",
-            "steps": [
+            "discussion_prompt": "Why were 37 BC timber and balsam grants more valuable than claiming unconquered Parthia in 34 BC?",
+            "shift_nodes": [
               {
-                "kicker": "Wave 1 • 48–47 BC (Julius Caesar)",
-                "heading": "Recovery of Strategic Cyprus",
-                "body": "Caesar returned Cyprus—annexed by Rome in 58 BC—restoring Egypt’s copper mines, grain surpluses, and naval shield in the eastern Mediterranean."
+                "date": "48–47 BC",
+                "detail": "Julius Caesar returned Cyprus, lost in 58 BC, starting Cleopatra’s recovery of early Ptolemaic lands.",
+                "title": "Cyprus Restored"
               },
               {
-                "kicker": "Wave 2 • 37 BC at Antioch (Mark Antony)",
-                "heading": "Phoenicia, Coele-Syria, Cilicia & Jericho Balsam",
-                "body": "Plutarch Antony 36 records Antony granting Phoenician coastal ports, Coele-Syria, Cyprus, Rough Cilicia’s ship-timber forests, Nabataean Red Sea trade strips, and Judaea’s 200-talent Jericho balsam groves."
+                "date": "37 BC",
+                "detail": "Antony awarded Phoenicia, Coele-Syria, Cyprus, Rough Cilicia, Nabataean lands, and Judaean estates (Plutarch Antony 36).",
+                "title": "Antioch Grants"
               },
               {
-                "kicker": "Wave 3 • 34 BC (Donations of Alexandria)",
-                "heading": "Ceremonial Empire of 'Queen of Kings'",
-                "body": "Antony proclaimed Cleopatra and Caesarion rulers over Egypt, Cyprus, Libya, and Coele-Syria while awarding Armenia, Media, Parthia, Syria, and Cilicia to her younger children."
+                "date": "37–31 BC",
+                "detail": "Rough Cilicia cedar built 200 warships; Jericho balsam groves leased to Herod earned 200 talents yearly.",
+                "title": "Timber and Talents"
+              },
+              {
+                "date": "34 BC",
+                "detail": "Claiming unconquered Parthia proved less valuable than the practical 37 BC timber and port grants.",
+                "title": "Donations of Alexandria"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Ptolemaic Revival • 48–34 BC",
+            "title": "Rebuilding Egyptian Territory via Roman Allies",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Rather than fighting Rome head-on, Cleopatra consistently used Roman alliances and launched a 'Year 1' coin era.",
+            "prose_hash": "a02e27524e95"
           },
           "inlineSourceIds": [
             "src_cleo_2_2_plut_36"
@@ -6696,27 +6762,34 @@
           "text": "<span class=\"para-ref\">[2.1]</span> With Caesar’s backing, **Cassius Dio** confirms Cleopatra won official enrolment as Rome’s friend and ally, while **Suetonius** records rich gifts and honours. Yet her reception among Republican nobles grew frosty when Caesar housed her court in his villa gardens across the Tiber, the Horti Caesaris, while married to Calpurnia.\n\n<span class=\"para-ref\">[2.2]</span> Caesar sparked louder outrage inside his Forum **Temple of Venus Genetrix**, where he dedicated a gilded statue of **Cleopatra** beside his family’s ancestral goddess. Worse still, Suetonius reports tribune **Helvius Cinna** drafted a bill letting Caesar marry as many wives as he wished, feeding senatorial dread of eastern monarchy.",
           "content": "<span class=\"para-ref\">[2.1]</span> With Caesar’s backing, **Cassius Dio** confirms Cleopatra won official enrolment as Rome’s friend and ally, while **Suetonius** records rich gifts and honours. Yet her reception among Republican nobles grew frosty when Caesar housed her court in his villa gardens across the Tiber, the Horti Caesaris, while married to Calpurnia.\n\n<span class=\"para-ref\">[2.2]</span> Caesar sparked louder outrage inside his Forum **Temple of Venus Genetrix**, where he dedicated a gilded statue of **Cleopatra** beside his family’s ancestral goddess. Worse still, Suetonius reports tribune **Helvius Cinna** drafted a bill letting Caesar marry as many wives as he wished, feeding senatorial dread of eastern monarchy.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Reception in Rome • 46–44 BC",
-            "title": "Three Reasons Cleopatra’s Stay Outraged Traditional Romans",
-            "caption": "Even though Caesar won her formal Senate recognition, every honour he heaped on her offended Republican values.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "Scandal 1 • Horti Caesaris",
-                "heading": "Living Openly Across the Tiber While Calpurnia Was Wife",
-                "body": "Cassius Dio 43.27 notes Caesar housed Cleopatra in his own pleasure gardens across the Tiber (Horti Caesaris), offending Romans because Caesar was legally married to his Roman wife Calpurnia."
+                "badge": "Domestic Scandal",
+                "summary": "Caesar housed Cleopatra’s court in his trans-Tiber villa gardens while married to his wife Calpurnia.",
+                "title": "Horti Caesaris Across the Tiber"
               },
               {
-                "kicker": "Scandal 2 • Temple of Venus Genetrix",
-                "heading": "A Foreign Queen’s Golden Statue Beside Caesar’s Ancestress",
-                "body": "Caesar placed a gilded statue of Cleopatra—likely echoed by her Isis-Aphrodite persona—inside his new Forum Temple of Venus Genetrix, blurring mortal eastern queen with Roman Julian divinity."
+                "badge": "Religious Shock",
+                "summary": "Caesar placed a gilded statue of Cleopatra beside his family’s ancestral goddess inside his Forum temple.",
+                "title": "Statue in Venus Genetrix Temple"
               },
               {
-                "kicker": "Scandal 3 • Rumours of Kingship & Alexandria",
-                "heading": "Whispers of Moving Power East & Cinna’s Bill",
-                "body": "Suetonius reports rumours that tribune Helvius Cinna held a bill letting Caesar marry foreign wives and even move imperial wealth toward Alexandria."
+                "badge": "Political Fear",
+                "summary": "Suetonius reports tribune Cinna drafted a bill allowing multiple wives, feeding senatorial dread of eastern monarchy.",
+                "title": "Helvius Cinna’s Marriage Bill"
+              },
+              {
+                "badge": "Royal Status",
+                "summary": "Cassius Dio confirms official friend-and-ally enrolment, while Suetonius records rich gifts and royal honours.",
+                "title": "Official Friend and Ally"
               }
-            ]
+            ],
+            "discussion_prompt": "Which honour—the villa, the gilded statue, or Cinna’s bill—posed the greatest threat to Republican norms?",
+            "layout": "matrix",
+            "eyebrow": "Reception in Rome • 46–44 BC",
+            "title": "Why Cleopatra’s Stay Outraged Republican Nobles",
+            "placement": "stage",
+            "prose_hash": "ad1dcab0a74e"
           },
           "inlineSourceIds": [
             "src_cleo_2_3_suet_52_rome"
@@ -6776,27 +6849,34 @@
           "text": "<span class=\"para-ref\">[5.1]</span> With street violence rising and Caesarion unrecognised, Cleopatra sailed out of Rome in **April 44 BC** back to Alexandria. **Cassius Dio** exaggerates by calling her stay worst of all causes of Roman anger, since senators assassinated Caesar primarily over his life dictatorship. Nevertheless, her visit left lasting anti-Egyptian suspicion among Rome’s elite.\n\n<span class=\"para-ref\">[5.2]</span> Despite that hostility, Cleopatra returned home holding official Senate treaty status as friend and ally of Rome. When teenaged Ptolemy XIV died that summer, she swiftly elevated three-year-old **Caesarion** as co-pharaoh. Safe behind Egypt’s borders, she watched patiently as Caesar’s heirs plunged Rome into fresh civil war.",
           "content": "<span class=\"para-ref\">[5.1]</span> With street violence rising and Caesarion unrecognised, Cleopatra sailed out of Rome in **April 44 BC** back to Alexandria. **Cassius Dio** exaggerates by calling her stay worst of all causes of Roman anger, since senators assassinated Caesar primarily over his life dictatorship. Nevertheless, her visit left lasting anti-Egyptian suspicion among Rome’s elite.\n\n<span class=\"para-ref\">[5.2]</span> Despite that hostility, Cleopatra returned home holding official Senate treaty status as friend and ally of Rome. When teenaged Ptolemy XIV died that summer, she swiftly elevated three-year-old **Caesarion** as co-pharaoh. Safe behind Egypt’s borders, she watched patiently as Caesar’s heirs plunged Rome into fresh civil war.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Weighing 46–44 BC • Success vs Setback",
-            "title": "What Cleopatra Took Home from Rome after the Ides of March",
-            "caption": "Though Caesar’s murder shattered her long-term Roman shield, Cleopatra did not sail home empty-handed.",
-            "steps": [
+            "discussion_prompt": "Did Cleopatra leave Rome in April 44 BC stronger or weaker than when she arrived?",
+            "layout": "ripple",
+            "eyebrow": "Aftermath of Rome • 44 BC",
+            "title": "From Caesar’s Murder to Egypt’s Secure Throne",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "kicker": "Concrete Gain • Official Senate Treaty",
-                "heading": "Recognised as Friend and Ally of Rome",
-                "body": "Before March 44 BC, Caesar secured formal Senate recognition for Egypt—meaning Cleopatra’s legal crown survived Caesar’s assassination."
+                "detail": "Sixty senators stabbed Caesar on 15 March; his will adopted eighteen-year-old Octavian, leaving Caesarion unrecognised.",
+                "horizon": "Immediate • March 44 BC",
+                "title": "Murder and Octavian’s Adoption"
               },
               {
-                "kicker": "Severe Blow • Loss of Patron & Unrecognised Son",
-                "heading": "Octavian Named Heir in Caesar’s Will",
-                "body": "Caesar’s death left Cleopatra exposed in a hostile city where Republicans like Cicero detested her, while Caesar’s will adopted young Octavian."
+                "detail": "Cleopatra sailed from rising street violence holding official Senate status as Rome’s friend and ally.",
+                "horizon": "Short-Term • April 44 BC",
+                "title": "Flight and Senate Treaty"
               },
               {
-                "kicker": "Swift Recovery • Summer 44 BC",
-                "heading": "Sailing Home & Elevating Ptolemy XV Caesarion",
-                "body": "Leaving Rome in April 44 BC, Cleopatra returned swiftly to Alexandria; when Ptolemy XIV died that summer, she crowned Caesarion co-ruler and watched which Roman faction would win."
+                "detail": "When teenaged Ptolemy XIV died that summer, Cleopatra elevated three-year-old Caesarion, watching Rome enter civil war.",
+                "horizon": "Medium-Term • Summer 44 BC",
+                "title": "Caesarion Named Co-Pharaoh"
+              },
+              {
+                "detail": "Although Caesar’s life dictatorship caused his murder, Cicero’s June 44 BC letter proves elite resentment endured.",
+                "horizon": "Long-Term • Elite Hostility",
+                "title": "Lasting Anti-Egyptian Suspicion"
               }
-            ]
+            ],
+            "prose_hash": "1c2c97402f33"
           }
         }
       ],
@@ -7872,27 +7952,37 @@
           "text": "<span class=\"para-ref\">[2.1]</span> During that Roman civil war, **Cleopatra** walked a careful diplomatic line from Egypt. She stalled Cassius’ demands by citing Nile famine and storm-wrecked ships, although her rogue Cyprus governor Serapion sent Cassius aid without permission. Cleopatra even sailed out personally with warships to help the Triumvirs until violent storms wrecked her fleet.\n\n<span class=\"para-ref\">[2.2]</span> Entering Ephesus in spring **41 BC**, Antony was hailed by Greeks as **Dionysus** while taxing Asia Minor heavily for his Parthian war. Needing Egypt’s rich treasury, Antony sent envoy **Quintus Dellius** to summon Cleopatra to **Tarsus** over Cassius’ allegations. Seeing her charm and wit, Dellius realised immediately that Antony would welcome her.",
           "content": "<span class=\"para-ref\">[2.1]</span> During that Roman civil war, **Cleopatra** walked a careful diplomatic line from Egypt. She stalled Cassius’ demands by citing Nile famine and storm-wrecked ships, although her rogue Cyprus governor Serapion sent Cassius aid without permission. Cleopatra even sailed out personally with warships to help the Triumvirs until violent storms wrecked her fleet.\n\n<span class=\"para-ref\">[2.2]</span> Entering Ephesus in spring **41 BC**, Antony was hailed by Greeks as **Dionysus** while taxing Asia Minor heavily for his Parthian war. Needing Egypt’s rich treasury, Antony sent envoy **Quintus Dellius** to summon Cleopatra to **Tarsus** over Cassius’ allegations. Seeing her charm and wit, Dellius realised immediately that Antony would welcome her.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Road to Tarsus • 43–41 BC",
-            "title": "Why Both Antony and Cleopatra Needed an Eastern Deal",
-            "caption": "Behind Antony’s legal summons over Cassius lay urgent financial need for his planned Parthian invasion.",
-            "steps": [
+            "discussion_prompt": "Was Antony’s Tarsus summons driven more by Serapion’s disloyalty or Parthian war funds?",
+            "nodes": [
               {
-                "kicker": "Cleopatra’s Tightrope • 43–42 BC",
-                "heading": "Stalling Cassius & Wrecked Triumvir Fleet",
-                "body": "Pressured by assassin Cassius in Syria for ships and grain, Cleopatra stalled citing Egypt’s 43–42 BC Nile famine and tried sailing a fleet personally to aid Antony and Octavian until storms wrecked her ships."
+                "date": "43–42 BC",
+                "title": "Cleopatra Stalls Cassius",
+                "detail": "Citing Nile famine, she stalled Cassius; storms wrecked her fleet sailing to aid the Triumvirs.",
+                "hinge": "Rogue governor Serapion still aided Cassius from Cyprus."
               },
               {
-                "kicker": "Ephesus • Spring 41 BC (Plutarch 24)",
-                "heading": "Antony Hailed as Joy-Giver Dionysus",
-                "body": "Entering Ephesus surrounded by women dressed as Bacchantes and men as satyrs, Antony accepted eastern divine honours as Dionysus while levying heavy taxes across war-drained Asia Minor."
+                "date": "Oct 42 BC",
+                "title": "Antony Gains the East",
+                "detail": "Victory at Philippi gave Antony eastern command to prepare war on Parthia.",
+                "hinge": "That Parthian war demanded massive eastern wealth."
               },
               {
-                "kicker": "The Pretext • Summer 41 BC (Plutarch 25)",
-                "heading": "Dellius Summons Egypt’s Rich Queen",
-                "body": "Officially summoning Cleopatra via envoy Quintus Dellius to explain why her Cyprus governor Serapion had aided Cassius, Antony really coveted Egypt’s untouched silver and grain for Parthia."
+                "date": "Spring 41 BC",
+                "title": "Ephesus Taxes & Dionysus",
+                "detail": "Hailed as Dionysus, Antony taxed Asia Minor heavily yet still needed Egypt’s treasury.",
+                "hinge": "Serapion’s offence gave Antony a summons pretext."
+              },
+              {
+                "date": "41 BC",
+                "title": "Dellius Summons Cleopatra",
+                "detail": "Sent over Cassius’ allegations, envoy Dellius saw Cleopatra’s wit and knew Antony would welcome her."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Road to Tarsus • 43–41 BC",
+            "title": "Why Both Rulers Needed an Eastern Deal",
+            "placement": "stage",
+            "prose_hash": "a4ca51d6d6ca"
           },
           "inlineSourceIds": [
             "src_cleo_3_1_plut_24_25"
@@ -7938,27 +8028,34 @@
           "text": "<span class=\"para-ref\">[4.1]</span> Hosting Antony aboard her glowing barge, twenty-eight-year-old **Cleopatra** dazzled his officers with jewelled goblets and lights. When Antony hosted her the next evening, he joked good-naturedly about his plain soldier’s meal beside her royal splendour. Beneath the theatre, both leaders struck a shrewd political and personal partnership.\n\n<span class=\"para-ref\">[4.2]</span> Cleopatra cleared herself over Cassius and persuaded **Mark Antony** to execute her younger sister **Arsinoe IV** at Ephesus alongside rogue governor Serapion. In return, Cleopatra promised Egyptian ships, grain, and silver for his planned invasion of **Parthia**. Each ruler walked away from Tarsus securing what neither could win alone.",
           "content": "<span class=\"para-ref\">[4.1]</span> Hosting Antony aboard her glowing barge, twenty-eight-year-old **Cleopatra** dazzled his officers with jewelled goblets and lights. When Antony hosted her the next evening, he joked good-naturedly about his plain soldier’s meal beside her royal splendour. Beneath the theatre, both leaders struck a shrewd political and personal partnership.\n\n<span class=\"para-ref\">[4.2]</span> Cleopatra cleared herself over Cassius and persuaded **Mark Antony** to execute her younger sister **Arsinoe IV** at Ephesus alongside rogue governor Serapion. In return, Cleopatra promised Egyptian ships, grain, and silver for his planned invasion of **Parthia**. Each ruler walked away from Tarsus securing what neither could win alone.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Behind the Banquets • 41 BC Alliance",
-            "title": "What Cleopatra and Mark Antony Each Won at Tarsus",
-            "caption": "Beneath dazzling golden goblets and twelve-lamp ceilings lay a ruthless, mutually beneficial treaty.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "Cleopatra’s Gain 1 • Cleared Charges",
-                "heading": "Full Pardon & Triumviral Protection",
-                "body": "Cleopatra proved she had personally built a fleet for the Triumvirs despite storm damage and famine, winning full confirmation of her throne from Rome’s strongest general."
+                "badge": "Cleopatra • Pardon",
+                "summary": "Cleopatra cleared herself over Cassius’ allegations after dazzling Antony’s officers with jewelled goblets aboard her barge.",
+                "title": "Cleared Over Cassius"
               },
               {
-                "kicker": "Cleopatra’s Gain 2 • Ending Sibling Rivalry",
-                "heading": "Execution of Arsinoe IV & Rogue Serapion",
-                "body": "At Cleopatra’s request, Antony ordered Roman soldiers to drag her last dynastic rival Arsinoe IV from sanctuary at Ephesus’ Temple of Artemis and execute her alongside rogue Cyprus governor Serapion."
+                "badge": "Cleopatra • Rivals",
+                "summary": "She persuaded Antony to execute younger sister Arsinoe IV at Ephesus alongside rogue governor Serapion.",
+                "title": "Arsinoe IV and Serapion Executed"
               },
               {
-                "kicker": "Antony’s Gain • Parthian War Chest",
-                "heading": "Access to Egypt’s Silver, Ships & Grain",
-                "body": "In return, Antony secured promises of Egyptian cash, naval supplies, and grain—the only untouched royal treasury in the East big enough to finance his planned Parthian war."
+                "badge": "Antony • Supplies",
+                "summary": "In return, Cleopatra promised Egyptian ships, grain, and silver to fund Antony’s planned Parthian invasion.",
+                "title": "Parthian Invasion Backing"
+              },
+              {
+                "badge": "Mutual Gain",
+                "summary": "Beneath dining jokes and royal splendour, both rulers secured vital backing neither could win alone.",
+                "title": "Personal and Political Alliance"
               }
-            ]
+            ],
+            "discussion_prompt": "Which ruler gained the stronger strategic advantage from the Tarsus bargain—Cleopatra or Mark Antony?",
+            "layout": "matrix",
+            "eyebrow": "The Tarsus Bargain • 41 BC",
+            "title": "What Cleopatra and Antony Secured at Tarsus",
+            "placement": "stage",
+            "prose_hash": "ea1160bbe484"
           }
         },
         {
@@ -9107,27 +9204,37 @@
           "text": "<span class=\"para-ref\">[3.1]</span> In **36 BC**, military fortune tilted sharply toward Rome’s West as **Octavian’s** admiral Agrippa crushed Sextus Pompeius off Sicily. Meanwhile, Antony’s **Parthian campaign** ended in disaster when he marched ahead of his 300 wagons of siege engines, which Parthia destroyed. After Armenian King Artavasdes deserted, Antony lost over **20,000 to 30,000 men**—at least a quarter of his army—in snow.\n\n<span class=\"para-ref\">[3.2]</span> Exhausted and broke, Antony led his survivors to the Phoenician village of Leucocome—\"White Village\"—in winter 36–35 BC. In **Plutarch’s** *Life of Antony* 51, Antony waited restlessly until **Cleopatra** arrived bringing emergency silver and winter clothes after bearing their third child, Ptolemy Philadelphus. With Octavian withholding legions, Egypt became Antony’s indispensable lifeline.",
           "content": "<span class=\"para-ref\">[3.1]</span> In **36 BC**, military fortune tilted sharply toward Rome’s West as **Octavian’s** admiral Agrippa crushed Sextus Pompeius off Sicily. Meanwhile, Antony’s **Parthian campaign** ended in disaster when he marched ahead of his 300 wagons of siege engines, which Parthia destroyed. After Armenian King Artavasdes deserted, Antony lost over **20,000 to 30,000 men**—at least a quarter of his army—in snow.\n\n<span class=\"para-ref\">[3.2]</span> Exhausted and broke, Antony led his survivors to the Phoenician village of Leucocome—\"White Village\"—in winter 36–35 BC. In **Plutarch’s** *Life of Antony* 51, Antony waited restlessly until **Cleopatra** arrived bringing emergency silver and winter clothes after bearing their third child, Ptolemy Philadelphus. With Octavian withholding legions, Egypt became Antony’s indispensable lifeline.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Contrast of Fortunes • 36 BC",
-            "title": "Octavian’s Western Triumph vs Antony’s Parthian Disaster",
-            "caption": "The year 36 BC flipped the entire Mediterranean balance of power against Mark Antony.",
-            "steps": [
+            "discussion_prompt": "Did Octavian’s broken promise or Antony’s Parthian blunders do more to create Egyptian dependence?",
+            "nodes": [
               {
-                "kicker": "In the West • Octavian & Agrippa",
-                "heading": "Naulochus Victory & Removal of Lepidus",
-                "body": "Using Antony’s 120 borrowed warships, Admiral Agrippa crushed Sextus Pompeius off Sicily (36 BC) and Octavian stripped Lepidus of his legions—leaving Octavian undisputed master of the West."
+                "date": "37 BC",
+                "title": "Tarentum’s Broken Promise",
+                "detail": "Octavian kept Antony’s 120 ships yet withheld 20,000 promised troops for Parthia.",
+                "hinge": "Short of troops, Antony marched east anyway."
               },
               {
-                "kicker": "In the East • Velleius 2.82",
-                "heading": "Siege Train Lost & 20,000–30,000 Dead",
-                "body": "Marching too fast ahead of his 300-wagon siege engines and deserted by Armenian King Artavasdes, Antony’s Parthian invasion collapsed in freezing retreat with massive Roman casualties."
+                "date": "36 BC • West",
+                "title": "Agrippa Wins Off Sicily",
+                "detail": "Using Antony’s ships, Octavian’s admiral Agrippa crushed naval rival Sextus Pompeius off Sicily.",
+                "hinge": "Meanwhile, fortune turned sharply against Antony in Parthia."
               },
               {
-                "kicker": "Winter 36–35 BC • Plutarch 51",
-                "heading": "Cleopatra Rescues the Army at Leucocome",
-                "body": "Waiting in anguish at Leucocome ('White Village') on the Phoenician coast, Antony received winter clothing and silver cash brought directly by Cleopatra—binding him financially to Egypt."
+                "date": "36 BC • East",
+                "title": "20,000–30,000 Lost in Snow",
+                "detail": "Outrunning 300 destroyed siege wagons and deserted by Artavasdes, Antony lost over a quarter of his army.",
+                "hinge": "Broke survivors retreated to Phoenician Leucocome."
+              },
+              {
+                "date": "Winter 36–35 BC",
+                "title": "Rescue at Leucocome",
+                "detail": "Cleopatra arrived with silver and winter clothes, becoming Antony’s indispensable lifeline (Plutarch Antony 51)."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Turning Point • 36 BC",
+            "title": "From Parthian Disaster to Egypt’s Lifeline",
+            "placement": "stage",
+            "prose_hash": "c4cdef81d8e8"
           },
           "inlineSourceIds": [
             "src_cleo_3_2_plut_51_53_vell"
@@ -9167,27 +9274,34 @@
           "text": "<span class=\"para-ref\">[5.1]</span> By 35–34 BC, their alliance held contrasting significance for both Egypt and Rome. Egypt enjoyed dynastic safety, rich Levant ports, and three royal children including **Ptolemy Philadelphus**, while Antony punished **King Artavasdes of Armenia** in chains in 34 BC. Yet Velleius Paterculus 2.82 attacks Antony for riding in Alexandria as **New Father Liber**—Dionysus.\n\n<span class=\"para-ref\">[5.2]</span> For Rome, that eastern spectacle corroded Republican unity across Italy. Although Egyptian silver funded eastern defence, **Octavian** could frame a rival Roman general as enslaved to a foreign queen while virtuous Octavia suffered at home. Soon, a glittering ceremony inside Alexandria’s gymnasium would push that cold rivalry over the brink.",
           "content": "<span class=\"para-ref\">[5.1]</span> By 35–34 BC, their alliance held contrasting significance for both Egypt and Rome. Egypt enjoyed dynastic safety, rich Levant ports, and three royal children including **Ptolemy Philadelphus**, while Antony punished **King Artavasdes of Armenia** in chains in 34 BC. Yet Velleius Paterculus 2.82 attacks Antony for riding in Alexandria as **New Father Liber**—Dionysus.\n\n<span class=\"para-ref\">[5.2]</span> For Rome, that eastern spectacle corroded Republican unity across Italy. Although Egyptian silver funded eastern defence, **Octavian** could frame a rival Roman general as enslaved to a foreign queen while virtuous Octavia suffered at home. Soon, a glittering ceremony inside Alexandria’s gymnasium would push that cold rivalry over the brink.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Specification Synthesis • KT 3.2",
-            "title": "Weighing Significance for Egypt vs Significance for Rome",
-            "caption": "The same alliance that revived Ptolemaic Egypt progressively destroyed Mark Antony’s standing in Italy.",
-            "steps": [
+            "discussion_prompt": "Why did actions that strengthened Cleopatra in Egypt simultaneously destroy Antony’s reputation in Italy?",
+            "layout": "clash",
+            "eyebrow": "Contrasting Outcomes • 40–34 BC",
+            "rows": [
               {
-                "kicker": "Significance for Egypt",
-                "heading": "Dynastic Security, Timber & Revived Empire",
-                "body": "Egypt enjoyed a decade free from Roman meddling, eliminated Arsinoe IV, regained Cyprus, Coele-Syria, Cilician ship-timber, and Jericho balsam, and gained three royal children."
+                "a": "Gained Cyprus, Coele-Syria, Rough Cilicia, and Jericho, plus dynastic safety.",
+                "b": "Eastern gifts and Antony riding as New Father Liber corroded unity.",
+                "criterion": "Territory and Power"
               },
               {
-                "kicker": "Significance for Antony",
-                "heading": "Eastern Cash Lifeline—At Heavy Roman Cost",
-                "body": "Egypt bankrolled Antony’s eastern legions after Octavian withheld Italian recruits, yet acknowledging foreign twins and snubbing Octavia wrecked Antony’s Roman reputation."
+                "a": "Acknowledged three royal children, including Helios, Selene, and Ptolemy Philadelphus.",
+                "b": "Snubbing devoted Octavia at Athens in 35 BC shamed Antony across Italy.",
+                "criterion": "Family and Loyalty"
               },
               {
-                "kicker": "Significance for Rome",
-                "heading": "Polarising East vs West Toward Civil War",
-                "body": "Sitting in Rome, Octavian contrasted selfless Roman matron Octavia (who refused to leave Antony’s house in 35 BC) against 'foreign' Cleopatra, priming Italy for war."
+                "a": "Egyptian silver funded eastern defence while Antony paraded Artavasdes in chains.",
+                "b": "Octavian framed his Roman rival as enslaved to a foreign queen.",
+                "criterion": "Money and Propaganda"
               }
-            ]
+            ],
+            "sides": {
+              "a": "For Ptolemaic Egypt",
+              "b": "For Republican Rome"
+            },
+            "outcome": "The same alliance that revived Egypt handed Octavian propaganda to push Rome toward war.",
+            "title": "Significance of the Alliance for Egypt and Rome",
+            "placement": "post_stage_5",
+            "prose_hash": "fd671ce2ce40"
           }
         }
       ],
@@ -10307,27 +10421,34 @@
           "text": "<span class=\"para-ref\">[2.1]</span> Days later inside the **gymnasium of Alexandria**, Antony staged the **Donations of Alexandria** in autumn **34 BC**. Beside Isis-robed Cleopatra, Antony proclaimed her **\"Queen of Kings\"** and hailed thirteen-year-old Caesarion as \"King of Kings\". Meanwhile, young Alexander Helios and Ptolemy Philadelphus wore Median tiara dress and Macedonian diademed cloak to receive eastern realms.\n\n<span class=\"para-ref\">[2.2]</span> On the ground, Rome lost little since Parthia remained unconquered and client kings already governed the East. Ideologically, however, declaring **Caesarion** Julius Caesar’s true son undercut **Octavian’s** adoptive claim to Caesar’s name! Overnight, eastern royal pageantry became a direct threat to Octavian’s political survival in Italy.",
           "content": "<span class=\"para-ref\">[2.1]</span> Days later inside the **gymnasium of Alexandria**, Antony staged the **Donations of Alexandria** in autumn **34 BC**. Beside Isis-robed Cleopatra, Antony proclaimed her **\"Queen of Kings\"** and hailed thirteen-year-old Caesarion as \"King of Kings\". Meanwhile, young Alexander Helios and Ptolemy Philadelphus wore Median tiara dress and Macedonian diademed cloak to receive eastern realms.\n\n<span class=\"para-ref\">[2.2]</span> On the ground, Rome lost little since Parthia remained unconquered and client kings already governed the East. Ideologically, however, declaring **Caesarion** Julius Caesar’s true son undercut **Octavian’s** adoptive claim to Caesar’s name! Overnight, eastern royal pageantry became a direct threat to Octavian’s political survival in Italy.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Autumn 34 BC • Gymnasium of Alexandria",
-            "title": "Inside the Donations of Alexandria (Plutarch 54)",
-            "caption": "On two silver platforms, golden thrones displayed a Graeco-Egyptian royal family ruling the East.",
-            "steps": [
+            "discussion_prompt": "Why did Caesarion’s title frighten Octavian far more than awarding unconquered Parthia to Antony’s sons?",
+            "right_flow": "Threat to Octavian",
+            "layout": "pyramid",
+            "eyebrow": "Donations of Alexandria • 34 BC",
+            "left_flow": "Royal Titles",
+            "tiers": [
               {
-                "kicker": "Thrones 1 & 2 • Cleopatra & Caesarion",
-                "heading": "Queen of Kings & True Son of Julius Caesar",
-                "body": "Dressed in the sacred robe of Isis, Cleopatra was proclaimed Queen of Egypt, Cyprus, Libya, and Coele-Syria ('Queen of Kings') alongside thirteen-year-old Caesarion ('King of Kings'), publicly declared Julius Caesar’s legitimate son!"
+                "rank": "Tier 1 • Supreme Monarchs",
+                "title": "Cleopatra and Caesarion",
+                "role": "Isis-robed Cleopatra and thirteen-year-old Caesarion sat highest; calling Caesarion Caesar’s true son undercut Octavian.",
+                "badge": "Queen & King of Kings"
               },
               {
-                "kicker": "Lower Thrones • Antony’s Three Children",
-                "heading": "Parthia, Armenia, Syria & Cyrenaica",
-                "body": "Six-year-old Alexander Helios wore Median royal dress for Armenia, Media, and unconquered Parthia; twin Cleopatra Selene received Cyrenaica and Libya; two-year-old Ptolemy Philadelphus wore Macedonian boots and diadem for Phoenicia, Syria, and Cilicia."
+                "rank": "Tier 2 • Junior Heirs",
+                "title": "Alexander Helios and Ptolemy Philadelphus",
+                "role": "Dressed in Median tiara and Macedonian diademed cloak, Antony’s sons were awarded eastern realms.",
+                "badge": "Eastern Realms"
               },
               {
-                "kicker": "Political Bombshell • Target Octavian",
-                "heading": "Splitting Octavian’s Only Claim to Power",
-                "body": "By proclaiming Caesarion Julius Caesar’s true biological son, Antony and Cleopatra directly attacked Octavian’s entire political legitimacy in Italy as Caesar’s adopted son!"
+                "rank": "Tier 3 • Existing Reality",
+                "title": "Client Kings and Unconquered Parthia",
+                "role": "Rome lost little practical land since client kings already ruled and Parthia stayed unconquered.",
+                "badge": "Limited Ground Change"
               }
-            ]
+            ],
+            "title": "Dynastic Hierarchy Inside the Alexandria Gymnasium",
+            "placement": "stage",
+            "prose_hash": "85a124746048"
           },
           "inlineSourceIds": [
             "src_cleo_3_3_denarius"
@@ -10388,27 +10509,34 @@
           "text": "<span class=\"para-ref\">[5.1]</span> Above all, Romans recoiled at Antony’s instruction to be buried in **Alexandria** beside Cleopatra even if he died in Rome. Allies like Calvisius spread wild tales about Pergamum’s 200,000 scrolls. Meanwhile, **Plutarch** 58 notes Antony’s worst mistake was delaying invasion of Italy for a year, giving Octavian time to prepare. Cleverly, Octavian declared war on foreign **Queen Cleopatra** alone—not Roman citizen Mark Antony.\n\n<span class=\"para-ref\">[5.2]</span> Ultimately, the role played by **Cleopatra** in the breakdown of Mark Antony and Octavian’s relationship was a vital catalyst rather than the lone cause. Rival triumviral ambition made war likely, yet the **Donations of Alexandria**, Caesarion’s promotion, and Octavia’s eviction handed Octavian total propaganda victory.",
           "content": "<span class=\"para-ref\">[5.1]</span> Above all, Romans recoiled at Antony’s instruction to be buried in **Alexandria** beside Cleopatra even if he died in Rome. Allies like Calvisius spread wild tales about Pergamum’s 200,000 scrolls. Meanwhile, **Plutarch** 58 notes Antony’s worst mistake was delaying invasion of Italy for a year, giving Octavian time to prepare. Cleverly, Octavian declared war on foreign **Queen Cleopatra** alone—not Roman citizen Mark Antony.\n\n<span class=\"para-ref\">[5.2]</span> Ultimately, the role played by **Cleopatra** in the breakdown of Mark Antony and Octavian’s relationship was a vital catalyst rather than the lone cause. Rival triumviral ambition made war likely, yet the **Donations of Alexandria**, Caesarion’s promotion, and Octavia’s eviction handed Octavian total propaganda victory.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Balanced Historical Judgement • KT 3.3",
-            "title": "Cleopatra’s Role vs Triumviral Ambition",
-            "caption": "Distinguish the underlying cause of war (two rival autocrats) from the propaganda triggers Cleopatra handed Octavian.",
-            "steps": [
+            "discussion_prompt": "Could Antony and Octavian have avoided war in 32 BC if Cleopatra had stayed in Egypt?",
+            "layout": "clash",
+            "eyebrow": "Historical Judgement • 34–32 BC",
+            "rows": [
               {
-                "kicker": "Cleopatra’s Real Contribution",
-                "heading": "Donations, Octavia’s Divorce & Staying at Ephesus",
-                "body": "Pushing Caesarion at the 34 BC Donations, urging Octavia’s 32 BC divorce, stamping REGINA REGUM on Roman silver, and refusing to leave Ephesus alienated Antony’s own Roman senators like Plancus."
+                "a": "Donations, Caesarion’s paternity, and REGINAE REGUM denarii undercut Octavian’s adoptive claim.",
+                "b": "Neither Octavian nor Antony would yield supremacy over Lepidus’ army or Sicily.",
+                "criterion": "Ideology and Coins"
               },
               {
-                "kicker": "Octavian’s Fabrications • Plutarch 58–59",
-                "heading": "Witchcraft Potions & Moving Rome to Alexandria",
-                "body": "Plutarch notes Octavian’s ally Calvisius invented absurd slanders (Pergamum’s 200,000 scrolls, rubbing Cleopatra’s feet)—letting Octavian declare war formally on foreign Cleopatra rather than Roman Antony."
+                "a": "Evicting Octavia and bribing Canidius to remain at Ephesus alienated Plancus and Titius.",
+                "b": "Around 300 senators and both consuls first fled Octavian’s armed intimidation in Italy.",
+                "criterion": "Roman Defections"
               },
               {
-                "kicker": "Root Cause • Inevitable Power Struggle",
-                "heading": "Rome Could Not Hold Two Masters",
-                "body": "Ever since 44 BC (and especially after Lepidus fell in 36 BC), neither Octavian nor Antony would share supreme power forever—Cleopatra served as the catalyst and ideal foreign scapegoat, not the sole cause."
+                "a": "Antony’s Vestal will ordering Alexandrian burial let Octavian declare war on Cleopatra alone.",
+                "b": "Calvisius spread wild tales while Antony fatally delayed invading Italy for a year.",
+                "criterion": "War Pretext"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Cleopatra’s Role as Catalyst",
+              "b": "Rival Triumviral Ambition"
+            },
+            "outcome": "Triumviral ambition made war likely, yet Cleopatra’s actions handed Octavian total propaganda victory.",
+            "title": "Cleopatra as Catalyst vs Rival Triumviral Ambition",
+            "placement": "post_stage_5",
+            "prose_hash": "8d46b215207d"
           }
         }
       ],
@@ -11536,27 +11664,42 @@
           "text": "<span class=\"para-ref\">[2.1]</span> Early **preparations** looked overwhelming on paper for the eastern alliance. Moving through Ephesus, Samos, and Athens to Actium, **Mark Antony** gathered 500 fighting ships, 100,000 infantry, and **12,000 cavalry**, including **200 warships** and 20,000 talents supplied by Cleopatra. His heavy fleet anchored inside the Ambracian Gulf guarding western Greece.\n\n<span class=\"para-ref\">[2.2]</span> Yet fatal crew shortages hollowed out Antony’s giant quinqueremes alongside eight- and ten-banked hulls. Short of trained oarsmen in **Plutarch** 62, captains press-ganged travellers, mule-drivers, harvest reapers, and young boys across exhausted Greece. Across the sea, Octavian and **Marcus Agrippa** readied 80,000 soldiers and 250 nimble, fully crewed Liburnians.",
           "content": "<span class=\"para-ref\">[2.1]</span> Early **preparations** looked overwhelming on paper for the eastern alliance. Moving through Ephesus, Samos, and Athens to Actium, **Mark Antony** gathered 500 fighting ships, 100,000 infantry, and **12,000 cavalry**, including **200 warships** and 20,000 talents supplied by Cleopatra. His heavy fleet anchored inside the Ambracian Gulf guarding western Greece.\n\n<span class=\"para-ref\">[2.2]</span> Yet fatal crew shortages hollowed out Antony’s giant quinqueremes alongside eight- and ten-banked hulls. Short of trained oarsmen in **Plutarch** 62, captains press-ganged travellers, mule-drivers, harvest reapers, and young boys across exhausted Greece. Across the sea, Octavian and **Marcus Agrippa** readied 80,000 soldiers and 250 nimble, fully crewed Liburnians.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Preparations for the Battle • Plutarch 61",
-            "title": "Paper Giant vs Battle-Hardened Fleet",
-            "caption": "On paper Antony and Cleopatra held larger numbers, yet fatal crew and ship weaknesses lurked underneath.",
-            "steps": [
+            "discussion_prompt": "Why did 250 fully crewed Liburnians pose a deadlier threat than 500 undercrewed giant warships?",
+            "layout": "scale",
+            "eyebrow": "Actium Preparations • 32–31 BC",
+            "title": "Eastern Numbers vs Western Readiness at Actium",
+            "placement": "stage",
+            "bars": [
               {
-                "kicker": "Antony & Cleopatra • Eastern Host",
-                "heading": "500 Warships (200 Egyptian) & 100,000 Infantry",
-                "body": "Plutarch 56 & 61 credits Antony with 500 warships (including towering 8- and 10-banked flagships), 100,000 legionaries, 12,000 cavalry, eleven client kings, and Cleopatra’s 20,000-talent war chest."
+                "color": "#b45309",
+                "detail": "Giant eight- and ten-banked hulls, yet hollowed out by press-ganged reapers and mule-drivers.",
+                "label": "Antony & Cleopatra Warships",
+                "percent": 100,
+                "value_label": "500 ships (200 Egyptian)"
               },
               {
-                "kicker": "Hidden Flaw • Undercrewed Hulks",
-                "heading": "Conscripted Mule-Drivers & Harvest Reapers",
-                "body": "Antony’s giant wooden galleys looked magnificent but turned sluggishly and lacked trained oarsmen—forcing captains to press-gang Greek travellers, donkey-drivers, and teenaged farmhands!"
+                "color": "#1d4ed8",
+                "detail": "Half as many ships, yet nimble, light vessels manned by fully trained crews.",
+                "label": "Octavian & Agrippa Fleet",
+                "percent": 50,
+                "value_label": "250 Liburnians"
               },
               {
-                "kicker": "Octavian & Agrippa • Western Force",
-                "heading": "250 Combat-Ready Liburnians & 80,000 Troops",
-                "body": "Octavian brought 80,000 infantry and roughly 250–400 light, nimble Liburnian warships manned by veteran crews blooded under Marcus Agrippa against Sextus Pompeius in 36 BC."
+                "color": "#b45309",
+                "detail": "Backed by Cleopatra’s 20,000-talent war chest, guarding Greece around the Ambracian Gulf.",
+                "label": "Eastern Land Army",
+                "percent": 100,
+                "value_label": "100,000 infantry + 12,000 cavalry"
+              },
+              {
+                "color": "#1d4ed8",
+                "detail": "Slightly smaller infantry host readied by Octavian and Marcus Agrippa across the sea.",
+                "label": "Western Land Army",
+                "percent": 80,
+                "value_label": "80,000 soldiers"
               }
-            ]
+            ],
+            "prose_hash": "52d0ee328033"
           },
           "inlineSourceIds": [
             "src_cleo_4_1_plut_56_61"
@@ -12715,27 +12858,34 @@
           "text": "<span class=\"para-ref\">[2.1]</span> Calm weather broke on **2 September 31 BC** outside the gulf mouth near Actium. Mark Antony and **Publicola** held the right wing while Cleopatra’s sixty ships waited behind the centre with Egypt’s gold. Opposite them, Octavian led the right wing while Admiral **Marcus Agrippa** commanded the seaward left wing.\n\n<span class=\"para-ref\">[2.2]</span> Antony kept his heavy turreted ships tight near the narrows until his impatient left wing rowed forward at midday. **Octavian** ordered his right wing to row backwards into open sea to break Antony’s line. Once separated, three or four nimble Liburnians swarmed each sluggish giant galley at once.",
           "content": "<span class=\"para-ref\">[2.1]</span> Calm weather broke on **2 September 31 BC** outside the gulf mouth near Actium. Mark Antony and **Publicola** held the right wing while Cleopatra’s sixty ships waited behind the centre with Egypt’s gold. Opposite them, Octavian led the right wing while Admiral **Marcus Agrippa** commanded the seaward left wing.\n\n<span class=\"para-ref\">[2.2]</span> Antony kept his heavy turreted ships tight near the narrows until his impatient left wing rowed forward at midday. **Octavian** ordered his right wing to row backwards into open sea to break Antony’s line. Once separated, three or four nimble Liburnians swarmed each sluggish giant galley at once.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "2 September 31 BC • Roles of the Four Leaders",
-            "title": "Who Commanded Where Outside the Ambracian Gulf?",
-            "caption": "Exam questions frequently test the exact battlefield role of each of the four named leaders.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "Mark Antony • Right Wing",
-                "heading": "Holding Narrow Waters With Turreted Hulks",
-                "body": "Rowing out after four stormy days, Antony commanded his right wing alongside Publicola, ordering captains to stay stationary in tight formation near the gulf mouth like a floating fortress."
+                "badge": "Antony’s Right Wing",
+                "summary": "Held the right wing near the narrows with heavy turreted ships until Antony’s left wing advanced.",
+                "title": "Antony and Publicola"
               },
               {
-                "kicker": "Marcus Agrippa & Octavian • Left & Right",
-                "heading": "Drawing Antony Into Open Sea",
-                "body": "Octavian held the seaward right wing opposite Antony’s left, backing water at midday to lure Antonian ships outward, while Admiral Agrippa commanded the decisive left wing extending seaward to envelop Publicola."
+                "badge": "Rear Reserve",
+                "summary": "Waited behind Antony’s centre guarding Egypt’s gold while Antony’s fleet carried loaded ocean sails.",
+                "title": "Cleopatra’s Sixty Ships"
               },
               {
-                "kicker": "Cleopatra • Rear Reserve (60 Ships)",
-                "heading": "Guarding the Royal Treasury Behind the Line",
-                "body": "Stationed behind Antony’s centre with 60 fast Egyptian ships and Egypt’s gold and silver war chest, Cleopatra waited for the afternoon sea breeze to shift north-west."
+                "badge": "Opposite Right Wing",
+                "summary": "Led his right wing opposite Antony’s left, rowing backwards into open sea to break Antony’s line.",
+                "title": "Octavian"
+              },
+              {
+                "badge": "Seaward Left Wing",
+                "summary": "Commanded the seaward left wing after his naval blockade, as nimble Liburnians swarmed separated giant galleys.",
+                "title": "Admiral Marcus Agrippa"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Antony load ocean sails and fight at sea instead of listening to his centurion?",
+            "layout": "matrix",
+            "eyebrow": "2 September 31 BC • Battle Formations",
+            "title": "Commanders and Roles Outside Actium",
+            "placement": "stage",
+            "prose_hash": "e260c00458e3"
           }
         },
         {
@@ -12775,27 +12925,34 @@
           "text": "<span class=\"para-ref\">[4.1]</span> At **Actium**, the outcome shattered Antony’s forces even though Cleopatra’s royal war chest escaped intact. Plutarch 68 records no more than **5,000 dead** and 300 ships captured, citing his own great-grandfather Nicarchus, who had hauled grain at Chaeronea. Ashore, Antony’s nineteen land legions held out for **seven days** before surrendering after Canidius fled.\n\n<span class=\"para-ref\">[4.2]</span> The reasons for this outcome as described by the sources mix military fact with Roman moralising. **Velleius Paterculus** 2.85 condemns Antony as a deserter from his own brave fighting soldiers and blames Cleopatra’s flight. Yet their earlier chapters prove Agrippa’s blockade, disease, and Liburnian tactics had already forced a breakout.",
           "content": "<span class=\"para-ref\">[4.1]</span> At **Actium**, the outcome shattered Antony’s forces even though Cleopatra’s royal war chest escaped intact. Plutarch 68 records no more than **5,000 dead** and 300 ships captured, citing his own great-grandfather Nicarchus, who had hauled grain at Chaeronea. Ashore, Antony’s nineteen land legions held out for **seven days** before surrendering after Canidius fled.\n\n<span class=\"para-ref\">[4.2]</span> The reasons for this outcome as described by the sources mix military fact with Roman moralising. **Velleius Paterculus** 2.85 condemns Antony as a deserter from his own brave fighting soldiers and blames Cleopatra’s flight. Yet their earlier chapters prove Agrippa’s blockade, disease, and Liburnian tactics had already forced a breakout.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Outcome & Causes of Defeat • KT 4.2",
-            "title": "Why Octavian and Agrippa Won the Battle of Actium",
-            "caption": "Weighing ancient moralising explanations against hard naval and logistical reasons.",
-            "steps": [
+            "discussion_prompt": "Does loading heavy ocean sails beforehand disprove Velleius’s claim that Antony simply panicked?",
+            "layout": "clash",
+            "eyebrow": "Outcome & Causes • Actium, 31 BC",
+            "rows": [
               {
-                "kicker": "Immediate Outcome • 2–9 Sept 31 BC",
-                "heading": "300 Ships Captured & 19 Legions Surrender",
-                "body": "Battered by high waves and fire-arrows until 4 p.m., Antony’s leaderless fleet surrendered (~5,000 dead and 300 ships captured in Plutarch 68); after waiting seven days, Canidius fled and 19 land legions surrendered to Octavian."
+                "a": "Blames Cleopatra’s flight for triggering panic during the afternoon battle.",
+                "b": "Loaded ocean sails prove Antony planned a sea breakout before fighting began.",
+                "criterion": "Why Flight Happened"
               },
               {
-                "kicker": "Source Explanation • Moral Failure",
-                "heading": "Passion & Female Cowardice (Plutarch & Velleius)",
-                "body": "Plutarch 66 claims Antony’s soul lived inside Cleopatra’s body, while Velleius 2.85 condemns Antony for deserting brave Roman soldiers to be companion of a fleeing queen."
+                "a": "Condemns Antony as a deserter who abandoned his own brave fighting soldiers.",
+                "b": "Malaria, desertions, and Agrippa’s blockade left too few healthy rowers to win.",
+                "criterion": "Antony’s Role"
               },
               {
-                "kicker": "Strategic Reality • Logistics & Tactics",
-                "heading": "Agrippa’s Blockade, Malaria & Liburnian Agility",
-                "body": "Agrippa’s six-month starvation blockade, malaria-decimated crews, Dellius leaking Antony’s plans, and agile Liburnians outmanoeuvring sluggish galleys made breakout with the treasury Antony’s only remaining option."
+                "a": "Ignores ship design and seamanship to focus on personal moral failure.",
+                "b": "Agrippa outflanked Publicola while nimble Liburnians swarmed sluggish, heavy turreted galleys.",
+                "criterion": "Battlefield Edge"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Roman Moralising (Velleius 2.85)",
+              "b": "Campaign & Naval Reality"
+            },
+            "outcome": "Plutarch 68 records up to 5,000 dead, 300 ships captured, and nineteen legions surrendering after seven days.",
+            "title": "Moral Blame vs Military Reality at Actium",
+            "placement": "stage",
+            "prose_hash": "6835b97f1703"
           },
           "inlineSourceIds": [
             "src_cleo_4_2_vell_84_86"
@@ -13927,27 +14084,37 @@
           "text": "<span class=\"para-ref\">[2.1]</span> In summer **30 BC**, Octavian closed on Alexandria while **Plutarch** 75 records an eerie omen of invisible Dionysian music abandoning **Mark Antony** by night. On **1 August 30 BC**, Antony watched as his warships saluted with raised oars and defected alongside his cavalry. Fearing Antony’s fury, Cleopatra bolted her mausoleum and sent false word of her death.\n\n<span class=\"para-ref\">[2.2]</span> Grief-stricken, **Mark Antony’s suicide** followed at once. Ordered to strike him, freedman **Eros** drew his sword and killed himself instead of striking Antony, so Antony stabbed his own belly. Learning Cleopatra lived, bleeding Antony was hoisted up on ropes through an upper window by **Cleopatra**, Iras, and Charmion to die in her arms.",
           "content": "<span class=\"para-ref\">[2.1]</span> In summer **30 BC**, Octavian closed on Alexandria while **Plutarch** 75 records an eerie omen of invisible Dionysian music abandoning **Mark Antony** by night. On **1 August 30 BC**, Antony watched as his warships saluted with raised oars and defected alongside his cavalry. Fearing Antony’s fury, Cleopatra bolted her mausoleum and sent false word of her death.\n\n<span class=\"para-ref\">[2.2]</span> Grief-stricken, **Mark Antony’s suicide** followed at once. Ordered to strike him, freedman **Eros** drew his sword and killed himself instead of striking Antony, so Antony stabbed his own belly. Learning Cleopatra lived, bleeding Antony was hoisted up on ropes through an upper window by **Cleopatra**, Iras, and Charmion to die in her arms.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "1 August 30 BC • Plutarch 74–77",
-            "title": "Final Desertion and Mark Antony’s Death",
-            "caption": "Abandoned by gods and ships alike in Plutarch’s narrative, Antony died in Cleopatra’s arms.",
-            "steps": [
+            "discussion_prompt": "Why does Plutarch begin Antony’s final day with invisible Dionysian music leaving Alexandria?",
+            "nodes": [
               {
-                "kicker": "31 July 30 BC • Eerie Omen",
-                "heading": "Dionysus’ Ghost Music Leaves Alexandria",
-                "body": "After winning one brief cavalry skirmish and challenging Octavian in vain to single combat, Plutarch 75 claims invisible Dionysian music passed out through Alexandria’s gate by night—the god Antony imitated abandoning him."
+                "date": "Summer 30 BC",
+                "title": "Dionysian Omen",
+                "detail": "As Octavian closed on Alexandria, invisible Dionysian music abandoned Mark Antony by night (Plutarch 75).",
+                "hinge": "Foreshadowed Antony’s total abandonment the next day."
               },
               {
-                "kicker": "1 August 30 BC • Total Defection",
-                "heading": "Fleet Raised Oars & Freed Slave Eros",
-                "body": "Watching from hills as his fleet rowed out, Antony saw his ships salute Octavian with raised oars and his cavalry desert! Crying Cleopatra had betrayed him, he heard her false death message; when slave Eros killed himself instead of striking Antony, Antony stabbed his own belly."
+                "date": "1 August 30 BC",
+                "title": "Fleet and Cavalry Defect",
+                "detail": "Antony’s warships saluted with raised oars and defected alongside his cavalry, leaving him stranded.",
+                "hinge": "Fearing Antony’s fury, Cleopatra bolted her mausoleum."
               },
               {
-                "kicker": "Inside the Mausoleum • Plutarch 77",
-                "heading": "Hoisted by Ropes to Die Beside Cleopatra",
-                "body": "Still bleeding on the floor when word came Cleopatra lived inside her barred mausoleum, Antony was hoisted up through a high window by Cleopatra, Charmion, and Iras on ropes—dying after drinking wine and urging her to trust only Proculeius."
+                "date": "1 August 30 BC",
+                "title": "False Death Report",
+                "detail": "Hearing Cleopatra was dead, Antony ordered freedman Eros to kill him; Eros killed himself instead.",
+                "hinge": "Antony stabbed his own belly."
+              },
+              {
+                "date": "Inside the Mausoleum",
+                "title": "Hoisted Up on Ropes",
+                "detail": "Learning Cleopatra lived, Cleopatra, Iras, and Charmion hoisted bleeding Antony on ropes to die in her arms."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "1 August 30 BC • Plutarch 75",
+            "title": "Desertion and Mark Antony’s Suicide",
+            "placement": "stage",
+            "prose_hash": "9fb7a7bd3337"
           }
         },
         {
@@ -14005,27 +14172,29 @@
           "text": "<span class=\"para-ref\">[5.1]</span> Though robbed of a live captive, the significance of the **suicides** for **Octavian** was immense. Antony’s suicide removed his last rival without Octavian ordering a Roman general’s execution. Cleopatra’s death saved Octavian from Roman crowds pitying a captive queen like **Arsinoe IV** in 46 BC, while leaving Egypt’s treasury intact.\n\n<span class=\"para-ref\">[5.2]</span> That paradox shapes **Horace’s** *Odes* 1.37, opening with \"Now is the time to drink!\" and cursing Cleopatra as a crazed \"fatal monster\". Yet Horace ends in grudging Roman awe, praising Cleopatra as **\"no humble woman\"** (*non humilis mulier*) who died unbeaten in spirit. The 69–30 BC course ends with Octavian supreme in Rome, before he became Augustus in 27 BC.",
           "content": "<span class=\"para-ref\">[5.1]</span> Though robbed of a live captive, the significance of the **suicides** for **Octavian** was immense. Antony’s suicide removed his last rival without Octavian ordering a Roman general’s execution. Cleopatra’s death saved Octavian from Roman crowds pitying a captive queen like **Arsinoe IV** in 46 BC, while leaving Egypt’s treasury intact.\n\n<span class=\"para-ref\">[5.2]</span> That paradox shapes **Horace’s** *Odes* 1.37, opening with \"Now is the time to drink!\" and cursing Cleopatra as a crazed \"fatal monster\". Yet Horace ends in grudging Roman awe, praising Cleopatra as **\"no humble woman\"** (*non humilis mulier*) who died unbeaten in spirit. The 69–30 BC course ends with Octavian supreme in Rome, before he became Augustus in 27 BC.",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Significance of the Suicides • KT 4.3",
-            "title": "Three Ways the Suicides Strengthened Octavian",
-            "caption": "Even though Cleopatra cheated his 29 BC triumph of a live captive, both deaths solved thorny problems for Octavian.",
-            "steps": [
+            "discussion_prompt": "Did Cleopatra’s suicide help Octavian more than parading her alive in his triumph would have?",
+            "layout": "ripple",
+            "eyebrow": "30–27 BC • Significance for Octavian",
+            "title": "How Both Suicides Strengthened Octavian",
+            "placement": "stage",
+            "bands": [
               {
-                "kicker": "Benefit 1 • Clean Hands in Rome",
-                "heading": "Spared Ordering Execution of Antony or a Queen",
-                "body": "Mark Antony’s suicide spared Octavian the political stain of executing a famous former consul and fellow Roman Triumvir, while Cleopatra’s suicide avoided Roman crowds pitying a chained queen as they had pitied Arsinoe IV in 46 BC!"
+                "detail": "Antony’s suicide removed his last rival without ordering a Roman execution, while leaving Egypt’s treasury intact.",
+                "horizon": "Immediate Relief",
+                "title": "Rival Gone, Treasury Intact"
               },
               {
-                "kicker": "Benefit 2 • Unrivalled Wealth & Grain",
-                "heading": "Seizing the Mausoleum Treasury Intact",
-                "body": "Preventing Cleopatra burning her mausoleum treasure gave Octavian vast gold and silver to pay veteran bonuses, drop Roman interest rates, and lock down Rome’s Nile wheat supply forever."
+                "detail": "Without a captive queen in chains, Roman crowds could not pity Cleopatra like Arsinoe IV in 46 BC.",
+                "horizon": "Public Reaction",
+                "title": "Avoiding Pity in Rome"
               },
               {
-                "kicker": "Benefit 3 • Worthy Foe in Horace Odes 1.37",
-                "heading": "From 'Fatal Monster' to 'No Humble Woman'",
-                "body": "Augustan poet Horace (Odes 1.37) opens shouting 'Now is the time to drink!' against a 'fatal monster', then praises Cleopatra’s fearless suicide—magnifying Octavian’s glory for defeating so brave an opponent."
+                "detail": "Horace’s Odes 1.37 turned a ‘fatal monster’ into ‘no humble woman’, leaving Octavian supreme before becoming Augustus in 27 BC.",
+                "horizon": "Long-Term Legacy",
+                "title": "Horace 1.37 & Augustus"
               }
-            ]
+            ],
+            "prose_hash": "45dca4a077ab"
           },
           "inlineSourceIds": [
             "src_cleo_4_3_horace_vell"

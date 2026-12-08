@@ -927,100 +927,34 @@
             ]
           },
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Strategic Encirclement",
-            "title": "Elizabeth’s Catholic Encirclement in 1558: Loss of Calais ↔ The Auld Alliance ↔ Mary Stuart’s Claim",
-            "default_index": 1,
-            "caption": "Slide or click across the three foreign threats Elizabeth inherited in 1558 across the English Channel, along the Scottish border, and against her royal title.",
-            "stops": [
+            "cards": [
               {
-                "short_label": "1. Loss of Calais (Jan 1558)",
-                "label": "1. Humiliating Loss of Calais in Mary I’s French War (January 1558)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "summary": "During Mary I’s disastrous French war alongside Habsburg Spain, England lost Calais in January 1558—stripping Tudor prestige and leaving the southern coast exposed across the narrow English Channel.",
-                "traits": [
-                  {
-                    "category": "Date & Cause",
-                    "glyph": "leader",
-                    "value": "Jan 1558 in Mary I’s French War"
-                  },
-                  {
-                    "category": "Territorial Blow",
-                    "glyph": "law",
-                    "value": "Lost Last Continental Foothold"
-                  },
-                  {
-                    "category": "Prestige Impact",
-                    "glyph": "language",
-                    "value": "Damaged Tudor Military Standing"
-                  },
-                  {
-                    "category": "Channel Danger",
-                    "glyph": "people",
-                    "value": "Southern Coastline Left Exposed"
-                  }
-                ]
+                "badge": "Channel Threat",
+                "summary": "Surrendering England’s last French port under Mary I damaged pride and left southern harbours exposed.",
+                "title": "Loss of Calais (Jan 1558)"
               },
               {
-                "short_label": "2. Scottish Auld Alliance",
-                "label": "2. France’s Traditional Auld Alliance on the Northern Border (1558)",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "summary": "To the north, France’s traditional Auld Alliance with Scotland stationed veteran French soldiers alongside Regent Mary of Guise right along England’s land frontier.",
-                "traits": [
-                  {
-                    "category": "Diplomatic Pact",
-                    "glyph": "law",
-                    "value": "Franco-Scottish Auld Alliance"
-                  },
-                  {
-                    "category": "Scottish Ruler",
-                    "glyph": "leader",
-                    "value": "Catholic Regent Mary of Guise"
-                  },
-                  {
-                    "category": "Military Threat",
-                    "glyph": "people",
-                    "value": "Veteran French Troops on Border"
-                  },
-                  {
-                    "category": "Strategic Risk",
-                    "glyph": "church",
-                    "value": "Two-Front Catholic Encirclement"
-                  }
-                ]
+                "badge": "Northern Border",
+                "summary": "Catholic Regent Mary of Guise hosted seasoned French garrisons directly along England’s northern frontier.",
+                "title": "The Franco-Scottish Auld Alliance"
               },
               {
-                "short_label": "3. Mary Stuart’s Claim",
-                "label": "3. Mary, Queen of Scots & The French Dynastic Challenge (1558)",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "summary": "Married to the French Dauphin Francis, Catholic claimant Mary, Queen of Scots openly quartered the English royal arms with her own to assert her dynastic claim to Elizabeth’s throne.",
-                "traits": [
-                  {
-                    "category": "Rival Claimant",
-                    "glyph": "leader",
-                    "value": "Catholic Mary, Queen of Scots"
-                  },
-                  {
-                    "category": "French Marriage",
-                    "glyph": "people",
-                    "value": "Wed to French Dauphin Francis"
-                  },
-                  {
-                    "category": "Heraldic Defiance",
-                    "glyph": "clothes",
-                    "value": "Quartered English Royal Arms"
-                  },
-                  {
-                    "category": "Crown Threat",
-                    "glyph": "church",
-                    "value": "Rival Catholic Claim to Throne"
-                  }
-                ]
+                "badge": "Dynastic Claim",
+                "summary": "Wed to French Dauphin Francis, Mary displayed English royal arms to assert her rival claim.",
+                "title": "Mary, Queen of Scots"
+              },
+              {
+                "badge": "1560 Response",
+                "summary": "Elizabeth sent English help in 1560 to expel French troops and ease the encirclement.",
+                "title": "Aid to Scottish Protestants"
               }
-            ]
+            ],
+            "discussion_prompt": "Which of these three threats posed the greatest danger to Elizabeth in 1558, and why?",
+            "layout": "matrix",
+            "eyebrow": "Strategic Encirclement • 1558–60",
+            "title": "Why France and Scotland Threatened Elizabeth in 1558",
+            "placement": "stage",
+            "prose_hash": "96eacbe1d914"
           }
         }
       ],
@@ -2694,100 +2628,34 @@
           ],
           "act_title": "Stage 3: The Act of Uniformity — How did the Act of Uniformity balance Protestant and Catholic worship?",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Religious Spectrum",
-            "title": "The 1559 Religious Settlement: Catholic ↔ Compromise ↔ Puritan",
-            "default_index": 1,
-            "caption": "Slide or click across the three positions to compare how Elizabeth’s 1559 Acts of Supremacy and Uniformity steered a Protestant compromise between Rome and strict Puritanism.",
-            "stops": [
+            "discussion_prompt": "Did the 1559 Settlement satisfy Catholics or Protestants more, and why might both sides complain?",
+            "layout": "clash",
+            "eyebrow": "Religious Compromise • May 1559",
+            "rows": [
               {
-                "short_label": "1. Strict Catholic",
-                "label": "Strict Catholic",
-                "color": "#ef4444",
-                "bg_color": "rgba(239,68,68,0.2)",
-                "summary": "Loyal to the Pope in Rome; demanded Latin Mass, seven sacraments, and ornate parish churches.",
-                "traits": [
-                  {
-                    "category": "Leader",
-                    "glyph": "leader",
-                    "value": "The Pope in Rome"
-                  },
-                  {
-                    "category": "Service",
-                    "glyph": "language",
-                    "value": "Latin Mass & Bible"
-                  },
-                  {
-                    "category": "Inside Church",
-                    "glyph": "church",
-                    "value": "Crucifix & Statues"
-                  },
-                  {
-                    "category": "Non-Attendance",
-                    "glyph": "law",
-                    "value": "Heresy Laws"
-                  }
-                ]
+                "a": "Backed the Pope; 26 of 27 bishops refused the Oath of Supremacy.",
+                "b": "Rejected Rome, though critics doubted a woman could head the Church.",
+                "criterion": "Church Leadership"
               },
               {
-                "short_label": "2. 1559 Settlement",
-                "label": "Elizabeth’s 1559 Settlement",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56,189,248,0.22)",
-                "summary": "Protestant English prayer book and royal governorship blended with traditional ornaments for outward peace.",
-                "traits": [
-                  {
-                    "category": "Leader",
-                    "glyph": "leader",
-                    "value": "Supreme Governor"
-                  },
-                  {
-                    "category": "Service",
-                    "glyph": "language",
-                    "value": "1559 English Prayer Book"
-                  },
-                  {
-                    "category": "Inside Church",
-                    "glyph": "church",
-                    "value": "Royal Arms & Table"
-                  },
-                  {
-                    "category": "Non-Attendance",
-                    "glyph": "law",
-                    "value": "12d Recusancy Fine"
-                  }
-                ]
+                "a": "Clung to the Latin Mass and belief in Christ’s real presence.",
+                "b": "Demanded English scripture, plain worship, and a simple remembrance meal.",
+                "criterion": "Worship & Prayer"
               },
               {
-                "short_label": "3. Strict Puritan",
-                "label": "Strict Puritan",
-                "color": "#a855f7",
-                "bg_color": "rgba(168,85,247,0.2)",
-                "summary": "Demanded a pure biblical church stripped of bishops, crucifixes, and ceremonial vestments.",
-                "traits": [
-                  {
-                    "category": "Leader",
-                    "glyph": "people",
-                    "value": "No Bishops (Presbyters)"
-                  },
-                  {
-                    "category": "Service",
-                    "glyph": "language",
-                    "value": "Plain English Sermons"
-                  },
-                  {
-                    "category": "Inside Church",
-                    "glyph": "church",
-                    "value": "Whitewashed Bare Walls"
-                  },
-                  {
-                    "category": "Priest’s Clothes",
-                    "glyph": "clothes",
-                    "value": "Plain Black Gown"
-                  }
-                ]
+                "a": "Preserved traditional clerical robes, church ornaments, and saintly images.",
+                "b": "Sought plain worship, while Parliament fined absent recusants twelve pence weekly.",
+                "criterion": "Church Appearance"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Conservative Catholics",
+              "b": "Geneva Protestant Reformers"
+            },
+            "outcome": "Elizabeth became Supreme Governor, blended both communion views in an English Prayer Book, and kept robes.",
+            "title": "Balancing Catholic Tradition and Protestant Reform in 1559",
+            "placement": "stage",
+            "prose_hash": "bd42ba1178d0"
           }
         },
         {
@@ -6676,105 +6544,34 @@
             ]
           },
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Royal Dilemma",
-            "title": "May 1568: Why Mary’s Flight Across the Solway Firth Trapped Elizabeth",
-            "default_index": 3,
-            "caption": "After forced abdication at Lochleven (July 1567) and defeat at Langside (May 1568), Mary fled into England. Click each option to weigh why every choice carried danger for Elizabeth.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Restore by Force",
-                "title": "Option A: Send English Troops to Restore Mary",
-                "dates": "May 1568 Dilemma • Rejected",
-                "badge": "Alienates Ally",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Scottish Regent",
-                    "value": "Protestant Earl of Moray"
-                  },
-                  {
-                    "label": "Infant King",
-                    "value": "One-Year-Old James VI"
-                  },
-                  {
-                    "label": "Strategic Flaw",
-                    "value": "Wrecks Friendly Protestant Ally"
-                  }
-                ],
-                "takeaway": "Sending an English army to put a Catholic monarch back on the Scottish throne would alienate Moray’s friendly Protestant regency governing for young James VI."
+                "badge": "Rejected",
+                "summary": "Sending an English army for a deposed Catholic queen would wreck ties with Protestant Scotland.",
+                "title": "Restore Mary by Force"
               },
               {
-                "tab_label": "2. Hand Mary Back",
-                "title": "Option B: Return Mary to the Scottish Lords",
-                "dates": "May 1568 Dilemma • Rejected",
-                "badge": "Execution Risk",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "July 1567 Crisis",
-                    "value": "Lochleven Forced Abdication"
-                  },
-                  {
-                    "label": "May 1568 Defeat",
-                    "value": "6,000 Routed at Langside"
-                  },
-                  {
-                    "label": "Royal Danger",
-                    "value": "Risked Trial & Execution"
-                  }
-                ],
-                "takeaway": "Handing an anointed fellow queen back to the rebel Protestant lords who had imprisoned her at Lochleven risked Mary’s execution."
+                "badge": "Rejected",
+                "summary": "Putting a fellow anointed monarch to death risked fierce outrage across royal courts.",
+                "title": "Execute an Anointed Queen"
               },
               {
-                "tab_label": "3. Release Abroad",
-                "title": "Option C: Allow Mary to Sail to Europe",
-                "dates": "May 1568 Dilemma • Rejected",
-                "badge": "French Invasion Risk",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Likely Destination",
-                    "value": "Catholic Court of France"
-                  },
-                  {
-                    "label": "Military Threat",
-                    "value": "Foreign Crusade for Her Claim"
-                  },
-                  {
-                    "label": "Channel Security",
-                    "value": "Invited French Invasion"
-                  }
-                ],
-                "takeaway": "Allowing Mary to leave England for the continent risked Catholic France backing an armed invasion to place her on the English throne."
+                "badge": "Rejected",
+                "summary": "Allowing Mary to reach Catholic France invited a foreign invasion against Elizabeth’s crown.",
+                "title": "Let Mary Sail to France"
               },
               {
-                "tab_label": "4. House Arrest",
-                "title": "Option D: Detain Under House Arrest in England",
-                "dates": "From May 1568 • Chosen Path",
-                "badge": "Invited Catholic Plots",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Entry Point",
-                    "value": "Fled Across Solway Firth"
-                  },
-                  {
-                    "label": "Elizabeth’s Choice",
-                    "value": "Guarded English House Arrest"
-                  },
-                  {
-                    "label": "Hidden Cost",
-                    "value": "Magnet for Domestic Plots"
-                  }
-                ],
-                "takeaway": "Keeping Mary under guarded house arrest inside England avoided immediate foreign war, yet turned the captive Catholic claimant into a magnet for domestic plots."
+                "badge": "Chosen Risk",
+                "summary": "Detaining Mary after her May 1568 defeat at Langside prevented war yet invited Catholic plots.",
+                "title": "Keep Mary in England"
               }
-            ]
+            ],
+            "discussion_prompt": "Was detaining Mary in England genuinely the safest choice, or simply the least immediate danger?",
+            "layout": "matrix",
+            "eyebrow": "Royal Dilemma • May 1568",
+            "title": "Why Mary’s Flight After Langside Trapped Elizabeth",
+            "placement": "stage",
+            "prose_hash": "051a632047a6"
           }
         },
         {
@@ -8490,91 +8287,31 @@
             ]
           },
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "Interactive Rebellion Meter",
-            "title": "The Revolt of the Northern Earls (Nov 1569 – Jan 1570): Rising, Isolation & Royal Control",
-            "default_index": 2,
-            "caption": "Click each stage from November 1569 to January 1570 to trace why Northumberland and Westmorland’s rising collapsed without Spanish landings or northern gentry support.",
-            "eras": [
+            "discussion_prompt": "Did the northern rising collapse mainly because Spanish aid failed or because northern gentry stayed loyal?",
+            "nodes": [
               {
-                "year": "Nov 1569",
-                "headline": "Durham Cathedral Rising & Defiant Latin Mass",
-                "color": "#ef4444",
-                "summary": "After Norfolk’s arrest, the Earls of Northumberland and Westmorland marched 4,600 men into Durham Cathedral, tore up the English Bible and prayer book, and celebrated a Latin Mass.",
-                "pillars": [
-                  {
-                    "actor": "Northern Earls (4,600 Rebels)",
-                    "share": 55,
-                    "status": "Seize Durham & Restore Latin Mass",
-                    "color": "#ef4444"
-                  },
-                  {
-                    "actor": "Elizabeth & Loyal Royal Forces",
-                    "share": 35,
-                    "status": "Mobilising Crown Response",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Promised Spanish Aid (Alba)",
-                    "share": 10,
-                    "status": "Awaited at Hartlepool Port",
-                    "color": "#f59e0b"
-                  }
-                ]
+                "date": "Nov 1569",
+                "title": "Durham Rising",
+                "detail": "After Norfolk’s arrest, Northumberland and Westmorland led 4,600 men into Durham Cathedral.",
+                "hinge": "Rebels restored Latin Mass and seized Hartlepool awaiting Spanish troops."
               },
               {
-                "year": "Dec 1569",
-                "headline": "Hartlepool Isolation, Loyal Gentry & Mary Moved South",
-                "color": "#f59e0b",
-                "summary": "Promised Spanish troops from Alba never landed at Hartlepool, most northern gentry stayed loyal to Elizabeth, Mary Stuart was moved from Tutbury to Coventry, and Sussex marched north.",
-                "pillars": [
-                  {
-                    "actor": "Northern Earls (Isolated Force)",
-                    "share": 25,
-                    "status": "Loyal Gentry Refuse to Join",
-                    "color": "#ef4444"
-                  },
-                  {
-                    "actor": "Elizabeth & Earl of Sussex’s Army",
-                    "share": 75,
-                    "status": "Mary Secured at Coventry; Army Advances",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Promised Spanish Aid (Alba)",
-                    "share": 0,
-                    "status": "Zero Troops Land at Hartlepool",
-                    "color": "#64748b"
-                  }
-                ]
+                "date": "Isolation",
+                "title": "Loyalty & Royal Army",
+                "detail": "Spanish aid never landed, most gentry stayed loyal, and Sussex marched north.",
+                "hinge": "Elizabeth moved Mary to Coventry, forcing both earls to flee into Scotland."
               },
               {
-                "year": "Jan 1570",
-                "headline": "Martial Law Executions & Reshaped Council of the North",
-                "color": "#10b981",
-                "summary": "As Northumberland and Westmorland fled into Scotland, Elizabeth ordered 450 rebels executed under martial law and reshaped the Council of the North to tighten royal authority.",
-                "pillars": [
-                  {
-                    "actor": "Northern Earls (Fled to Scotland)",
-                    "share": 5,
-                    "status": "Revolt Crushed; 450 Rebels Executed",
-                    "color": "#64748b"
-                  },
-                  {
-                    "actor": "Elizabeth & Reshaped Council of the North",
-                    "share": 95,
-                    "status": "Tightened Royal Grip Over the North",
-                    "color": "#10b981"
-                  },
-                  {
-                    "actor": "Promised Spanish Aid (Alba)",
-                    "share": 0,
-                    "status": "No Intervention",
-                    "color": "#64748b"
-                  }
-                ]
+                "date": "Aftermath",
+                "title": "450 Executed & Puritan Council",
+                "detail": "Elizabeth had 450 ordinary rebels hanged and gave Puritans Council of the North leadership."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Rebellion Chain • 1569",
+            "title": "Why the Northern Earls’ Revolt Failed",
+            "placement": "stage",
+            "prose_hash": "3c3cad0fe869"
           }
         },
         {
@@ -8749,105 +8486,35 @@
           ],
           "act_title": "Stage 4: The Babington Plot & Walsingham’s Spies — How did Walsingham’s beer-barrel cipher trap expose Babington and Mary?",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Exam Comparison",
-            "title": "The Four Catholic Threats to Elizabeth (1569–1586)",
-            "default_index": 1,
-            "caption": "Click each plot to compare foreign backing, aims, and why Walsingham & Cecil defeated it.",
-            "items": [
+            "discussion_prompt": "Which changed more between 1569 and 1586: the scale of Catholic plots or the strength of Elizabeth’s spy network?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Northern Earls",
-                "title": "Revolt of the Northern Earls",
-                "dates": "November 1569",
-                "badge": "Revolt Crushed",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Foreign Backer",
-                    "value": "No Troops Sent"
-                  },
-                  {
-                    "label": "Core Plan",
-                    "value": "Northern Armed Rising"
-                  },
-                  {
-                    "label": "Result",
-                    "value": "450 Rebels Executed"
-                  }
-                ],
-                "takeaway": "Without promised Spanish troops from Alba or wider gentry support, the earls fled into Scotland and Elizabeth reshaped the Council of the North."
+                "date": "Nov 1569",
+                "detail": "4,600 rebels marched in arms, yet promised Spanish troops never landed at Hartlepool.",
+                "title": "Northern Earls’ Open Rising"
               },
               {
-                "tab_label": "2. Ridolfi (1571)",
-                "title": "The Ridolfi Plot",
-                "dates": "Spring–Autumn 1571",
-                "badge": "Norfolk Executed",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Foreign Backer",
-                    "value": "Spain & Papacy"
-                  },
-                  {
-                    "label": "Core Plan",
-                    "value": "10,000 Alba Troops"
-                  },
-                  {
-                    "label": "Result",
-                    "value": "Letters Intercepted"
-                  }
-                ],
-                "takeaway": "Following the 1570 Papal Bull, Cecil and Walsingham intercepted Ridolfi’s coded letters, leading to the Duke of Norfolk’s execution in June 1572."
+                "date": "1571",
+                "detail": "Following the 1570 Papal Bull, Ridolfi plotted 10,000 Spanish troops with Norfolk.",
+                "title": "Ridolfi’s Invasion Plan"
               },
               {
-                "tab_label": "3. Throckmorton (1583)",
-                "title": "The Throckmorton Plot",
-                "dates": "November 1583",
-                "badge": "Bond of Association",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Foreign Backer",
-                    "value": "Guise & Mendoza"
-                  },
-                  {
-                    "label": "Core Plan",
-                    "value": "French Sussex Landing"
-                  },
-                  {
-                    "label": "Result",
-                    "value": "Mendoza Expelled"
-                  }
-                ],
-                "takeaway": "Walsingham’s surveillance exposed Spanish Ambassador Mendoza’s funding, prompting the 1584 Bond of Association holding Mary liable for plots on Elizabeth’s life."
+                "date": "1583",
+                "detail": "Walsingham exposed Spanish Ambassador Mendoza funding a French Guise invasion of Sussex.",
+                "title": "Throckmorton & Embassy Gold"
               },
               {
-                "tab_label": "4. Babington (1586)",
-                "title": "The Babington Plot",
-                "dates": "July–September 1586",
-                "badge": "Mary Executed",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Foreign Backer",
-                    "value": "Spain & Pope"
-                  },
-                  {
-                    "label": "Core Plan",
-                    "value": "60,000 Invasion Force"
-                  },
-                  {
-                    "label": "Result",
-                    "value": "Cipher Decoded"
-                  }
-                ],
-                "takeaway": "Walsingham and codebreaker Thomas Phelippes deciphered Mary’s beer-barrel letters backing Elizabeth’s assassination, sealing Mary’s execution at Fotheringhay in 1587."
+                "date": "1586",
+                "detail": "Thomas Phelippes cracked coded letters backing six assassins and 60,000 invaders.",
+                "title": "Babington’s Beer-Barrel Ciphers"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Escalating Threat • 1569–1586",
+            "title": "How Catholic Plots Evolved From Rising to Spycraft",
+            "placement": "stage",
+            "continuity_anchor": "Mary remained the Catholic figurehead across every plot, while Cecil and Walsingham intercepted intelligence to foil each scheme.",
+            "prose_hash": "0c5c0f865fab"
           }
         },
         {
@@ -14478,82 +14145,42 @@
             ]
           },
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Retreat Disaster",
-            "title": "August–September 1588: How Gales, Cut Anchors & Poor Charts Wrecked the Armada",
-            "default_index": 0,
-            "caption": "Click each stage of Spain’s perilous northern retreat to see why Medina Sidonia’s battered fleet suffered catastrophic losses off Scotland and Ireland.",
-            "items": [
+            "discussion_prompt": "Do these figures suggest English gunnery or the Atlantic retreat caused more Spanish ship losses?",
+            "layout": "scale",
+            "eyebrow": "Fleet Attrition • 1588",
+            "title": "How Battle, Cut Anchors, and Storms Shattered the Armada",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. 9 Aug Gale",
-                "title": "The ‘Protestant Wind’ Forces the Fleet North",
-                "dates": "9 August 1588 • Off Flanders to North Sea",
-                "badge": "Forced Northward",
                 "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Weather Shift",
-                    "value": "Strong South-Westerly Gale"
-                  },
-                  {
-                    "label": "Fleet Supplies",
-                    "value": "Short of Shot & Foul Water"
-                  },
-                  {
-                    "label": "Forced Route",
-                    "value": "Around Scotland & West Ireland"
-                  }
-                ],
-                "takeaway": "Driven off Flanders (Calais and Dunkirk), a strong south-westerly gale on 9 August—hailed in England as the ‘Protestant Wind’—blew Medina Sidonia’s fleet into the North Sea."
+                "detail": "Medina Sidonia carried 30,000 men intending to escort Parma’s 27,000 Flanders troops.",
+                "label": "Armada Launched (May 1588)",
+                "percent": 100,
+                "value_label": "130 ships"
               },
               {
-                "tab_label": "2. Irish Wrecks",
-                "title": "Cut Anchors, Poor Sea Charts & Atlantic Storms",
-                "dates": "Autumn 1588 • Scottish & Irish Coasts",
-                "badge": "25+ Ships Wrecked",
+                "color": "#10b981",
+                "detail": "Barely 67 vessels survived thirst, dysentery, rotten food, and fierce northern gales.",
+                "label": "Limped Home to Spain",
+                "percent": 52,
+                "value_label": "67 ships"
+              },
+              {
                 "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Missing Gear",
-                    "value": "Heavy Anchors Cut at Calais"
-                  },
-                  {
-                    "label": "Navigation Flaw",
-                    "value": "Misled by Poor Sea Charts"
-                  },
-                  {
-                    "label": "Coastal Toll",
-                    "value": "Over 25 Ships Wrecked Ashore"
-                  }
-                ],
-                "takeaway": "Caught in fierce autumn storms without the heavy anchors cut earlier at Calais and misled by poor sea charts, over twenty-five Spanish ships wrecked on rocky Scottish and Irish shores."
+                "detail": "Cut anchors off Calais and faulty sea charts smashed ships onto Irish rocks.",
+                "label": "Wrecked on Irish Coast",
+                "percent": 19,
+                "value_label": "Over 25 ships"
               },
               {
-                "tab_label": "3. Final Toll",
-                "title": "Shattered Survivors Reach Spanish Ports",
-                "dates": "September 1588 • Return to Spain",
-                "badge": "Over 15,000 Lost",
                 "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Commander",
-                    "value": "Duke of Medina Sidonia"
-                  },
-                  {
-                    "label": "Surviving Fleet",
-                    "value": "Barely 67 Ships Limped Home"
-                  },
-                  {
-                    "label": "Human Losses",
-                    "value": "Over 15,000 Men Lost"
-                  }
-                ],
-                "takeaway": "Thousands perished along the Scottish and Irish coasts; barely 67 ships limped back to Spain, with over 15,000 men lost across the campaign."
+                "detail": "Eight hours of rapid English culverin gunfire sank or wrecked five warships, killing over 1,000.",
+                "label": "Lost at Gravelines (8 Aug)",
+                "percent": 4,
+                "value_label": "5 warships"
               }
-            ]
+            ],
+            "prose_hash": "d7d4e17a8842"
           }
         },
         {
@@ -16334,71 +15961,34 @@
           ],
           "act_title": "Stage 4: Sports and Pastimes by Social Class — How did blood sports and pastimes reflect class divides in England?",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Social Comparison",
-            "title": "Elizabethan Leisure by Social Rank: Courtly Elite ↔ Working Majority",
-            "default_index": 0,
-            "caption": "Slide or click to compare how wealth and landownership divided Elizabethan sports, pastimes, and playhouse seating.",
-            "stops": [
+            "discussion_prompt": "Why did Southwark blood sports unite rich and poor when other Elizabethan pastimes divided them?",
+            "layout": "clash",
+            "eyebrow": "Social Class & Leisure",
+            "rows": [
               {
-                "short_label": "1. Nobility & Gentry",
-                "label": "Nobility & Gentry",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245,158,11,0.2)",
-                "summary": "Wealthy landowners enjoyed private courtly sports, fencing, hawking, and covered theatre seats.",
-                "traits": [
-                  {
-                    "category": "Hunting",
-                    "glyph": "leader",
-                    "value": "Deer & Hawking"
-                  },
-                  {
-                    "category": "Ball Sport",
-                    "glyph": "church",
-                    "value": "Indoor Real Tennis"
-                  },
-                  {
-                    "category": "Combat",
-                    "glyph": "clothes",
-                    "value": "Fencing & Tilting"
-                  },
-                  {
-                    "category": "Theatre",
-                    "glyph": "people",
-                    "value": "1s Lords’ Rooms"
-                  }
-                ]
+                "a": "Hunted deer in walled parks, hawked with falcons, and played real tennis.",
+                "b": "Chased an inflated pig’s bladder in rough village folk football.",
+                "criterion": "Field & Ball"
               },
               {
-                "short_label": "2. Working People & Poor",
-                "label": "Working People & Poor",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56,189,248,0.22)",
-                "summary": "Craftspeople and labourers crowded into rowdy parish football, tavern games, and cheap standing pits.",
-                "traits": [
-                  {
-                    "category": "Blood Sport",
-                    "glyph": "people",
-                    "value": "Cock-Fighting & Baiting"
-                  },
-                  {
-                    "category": "Ball Sport",
-                    "glyph": "people",
-                    "value": "Violent Mob Football"
-                  },
-                  {
-                    "category": "Tavern",
-                    "glyph": "clothes",
-                    "value": "Archery & Dice"
-                  },
-                  {
-                    "category": "Theatre",
-                    "glyph": "church",
-                    "value": "1d Standing Pit"
-                  }
-                ]
+                "a": "Gentlemen fenced, danced, and played the lute; noblewomen rode to hounds.",
+                "b": "Faced frequent broken bones in rough village contests.",
+                "criterion": "Courtly & Rough"
+              },
+              {
+                "a": "Courtiers bet pennies on bear-baiting and cock-fighting inside Southwark rings.",
+                "b": "Labourers joined the same noisy rings to watch mastiffs bait bears.",
+                "criterion": "Blood Sports"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Nobility & Landed Gentry",
+              "b": "Working Farmers & Apprentices"
+            },
+            "outcome": "Wealth separated hunting and courtly pastimes, yet Southwark blood sports mixed rich and poor.",
+            "title": "How Wealth Divided Elizabethan Sports and Pastimes",
+            "placement": "stage",
+            "prose_hash": "ab780965b414"
           }
         },
         {
@@ -18130,100 +17720,34 @@
           ],
           "act_title": "Stage 3: Changing Attitudes to the Poor — Why did authorities distinguish ‘impotent poor’ from ‘sturdy beggars’?",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Poor Law Scale",
-            "title": "Three Categories of the Elizabethan Poor (1572 & 1576 Acts)",
-            "default_index": 0,
-            "caption": "Slide or click across the three categories to compare Tudor attitudes and how the 1572 and 1576 Acts treated each group.",
-            "stops": [
+            "discussion_prompt": "Did the 1576 Poor Relief Act show genuine sympathy for unemployment or mainly fear of disorder?",
+            "right_flow": "Harsher Punishment",
+            "layout": "pyramid",
+            "eyebrow": "Tudor Poor Law Synthesis • 1572–76",
+            "left_flow": "More Sympathy & Aid",
+            "tiers": [
               {
-                "short_label": "1. Impotent Poor",
-                "label": "Impotent / Deserving Poor",
-                "color": "#10b981",
-                "bg_color": "rgba(16,185,129,0.2)",
-                "summary": "Elderly, sick, orphaned, or disabled people physically unable to earn a living.",
-                "traits": [
-                  {
-                    "category": "Who",
-                    "glyph": "people",
-                    "value": "Sick, Old & Orphans"
-                  },
-                  {
-                    "category": "Attitude",
-                    "glyph": "church",
-                    "value": "Sympathy & Charity"
-                  },
-                  {
-                    "category": "1572 Act",
-                    "glyph": "law",
-                    "value": "Compulsory Poor Rate"
-                  },
-                  {
-                    "category": "1576 Act",
-                    "glyph": "church",
-                    "value": "Almshouse Care"
-                  }
-                ]
+                "rank": "Tier 1",
+                "title": "Impotent / Deserving Poor",
+                "role": "Orphans, widows, sick, and elderly registered by JPs and funded via weekly poor rates.",
+                "badge": "Parish Relief"
               },
               {
-                "short_label": "2. Able-Bodied Poor",
-                "label": "Able-Bodied Unemployed",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56,189,248,0.22)",
-                "summary": "Honest workers left jobless by sheep enclosure, rising prices, and cloth trade slumps.",
-                "traits": [
-                  {
-                    "category": "Who",
-                    "glyph": "people",
-                    "value": "Jobless Workers"
-                  },
-                  {
-                    "category": "Attitude",
-                    "glyph": "clothes",
-                    "value": "Help Into Work"
-                  },
-                  {
-                    "category": "1572 Act",
-                    "glyph": "law",
-                    "value": "Local JPs Register"
-                  },
-                  {
-                    "category": "1576 Act",
-                    "glyph": "clothes",
-                    "value": "Given Raw Wool"
-                  }
-                ]
+                "rank": "Tier 2",
+                "title": "Able-Bodied Unemployed",
+                "role": "Willing workers hit by cloth slumps given raw wool, hemp, flax, and iron to spin.",
+                "badge": "1576 Work"
               },
               {
-                "short_label": "3. Idle Vagabonds",
-                "label": "Idle Poor ('Sturdy Beggars')",
-                "color": "#ef4444",
-                "bg_color": "rgba(239,68,68,0.2)",
-                "summary": "Healthy vagrants accused of choosing begging, trickery, and crime over honest work.",
-                "traits": [
-                  {
-                    "category": "Who",
-                    "glyph": "people",
-                    "value": "Wandering Beggars"
-                  },
-                  {
-                    "category": "Attitude",
-                    "glyph": "law",
-                    "value": "Harsh Fear of Crime"
-                  },
-                  {
-                    "category": "1572 Act",
-                    "glyph": "law",
-                    "value": "Whipped & Ear Drilled"
-                  },
-                  {
-                    "category": "1576 Act",
-                    "glyph": "church",
-                    "value": "House of Correction"
-                  }
-                ]
+                "rank": "Tier 3",
+                "title": "Stubborn Idle Vagrants",
+                "role": "Unlicensed beggars over 14 risked whipping, burned ears, Bridewell hard labour, or repeat-offence execution.",
+                "badge": "1572 & 1576"
               }
-            ]
+            ],
+            "title": "How Elizabethan Law Ranked and Treated the Poor",
+            "placement": "post_stage_5",
+            "prose_hash": "f953b76a6acd"
           }
         },
         {
@@ -20153,105 +19677,37 @@
             ]
           },
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Voyage Log",
-            "title": "Sir Francis Drake’s Circumnavigation of the Globe (Dec 1577 – Sept 1580)",
-            "default_index": 0,
-            "caption": "Click each stage of the three-year voyage to trace how Drake’s flagship Golden Hind raided Spanish Pacific silver, claimed Nova Albion, and returned to Plymouth.",
-            "items": [
+            "discussion_prompt": "Did luck in surviving Magellan’s gales or skill in raiding the Pacific matter more to Drake’s success?",
+            "nodes": [
               {
-                "tab_label": "1. Magellan (1577–78)",
-                "title": "Secret Backing & Storms in the Strait of Magellan",
-                "dates": "Dec 1577 – Sept 1578 • Atlantic to Pacific",
-                "badge": "1 Flagship Enters Pacific",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Departure",
-                    "value": "Plymouth: 5 Ships & 164 Men"
-                  },
-                  {
-                    "label": "Secret Backers",
-                    "value": "Elizabeth, Walsingham & Leicester"
-                  },
-                  {
-                    "label": "Motive",
-                    "value": "Raid Spain & Avenge San Juan (1568)"
-                  }
-                ],
-                "takeaway": "Sailing in December 1577 to raid Spanish ports and avenge the 1568 San Juan de Ulúa ambush, fierce storms in the Strait of Magellan left only Drake’s flagship Golden Hind in the Pacific by September 1578."
+                "date": "Dec 1577",
+                "title": "Strait of Magellan",
+                "detail": "Sailing from Plymouth with five ships, only Golden Hind survived icy gales.",
+                "hinge": "Reaching the Pacific opened unfortified Spanish coasts to attack."
               },
               {
-                "tab_label": "2. Cacafuego (1578–79)",
-                "title": "Pacific Port Raids & Capture of the Silver Ship Cacafuego",
-                "dates": "Late 1578 – Early 1579 • Pacific Coast",
-                "badge": "Silver Treasure Seized",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Ports Passed",
-                    "value": "Valparaíso & Callao Raided"
-                  },
-                  {
-                    "label": "Prize Vessel",
-                    "value": "Silver-Laden Ship Cacafuego"
-                  },
-                  {
-                    "label": "Flagship",
-                    "value": "Golden Hind Loaded with Treasure"
-                  }
-                ],
-                "takeaway": "Sailing north up the unguarded South American coast past Valparaíso and Callao, Drake captured Spain’s rich silver-laden treasure ship Cacafuego."
+                "date": "March 1579",
+                "title": "Cacafuego Captured",
+                "detail": "Raiding Chile and Peru, Drake seized the Spanish silver galleon Cacafuego.",
+                "hinge": "Laden with silver, Drake sailed north to repair his ship."
               },
               {
-                "tab_label": "3. Nova Albion (June 1579)",
-                "title": "Miwok Welcome & Claiming Nova Albion",
-                "dates": "June 1579 • North American Coast",
-                "badge": "‘New England’ Claimed",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Landing Region",
-                    "value": "North America (Likely California)"
-                  },
-                  {
-                    "label": "Indigenous Hosts",
-                    "value": "Welcomed by Friendly Miwok People"
-                  },
-                  {
-                    "label": "Royal Claim",
-                    "value": "Named Nova Albion for Elizabeth"
-                  }
-                ],
-                "takeaway": "Landing on the North American coast in June 1579 and welcomed by friendly Miwok people, Drake claimed the territory as Nova Albion (‘New England’) for Queen Elizabeth."
+                "date": "June 1579",
+                "title": "Nova Albion",
+                "detail": "On California’s welcoming Indigenous coast, he repaired Golden Hind and claimed Nova Albion.",
+                "hinge": "Crossing the Pacific Ocean, Drake turned homeward around Africa."
               },
               {
-                "tab_label": "4. Homeward (Sept 1580)",
-                "title": "Moluccas Clove Trade & Return to Plymouth",
-                "dates": "1579 – September 1580 • Indian & Atlantic Oceans",
-                "badge": "Globe Circumnavigated",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Spice Islands",
-                    "value": "Traded for Cloves in Moluccas"
-                  },
-                  {
-                    "label": "Homeward Route",
-                    "value": "Rounded the Coast of Africa"
-                  },
-                  {
-                    "label": "Homecoming",
-                    "value": "Plymouth Sound (September 1580)"
-                  }
-                ],
-                "takeaway": "Crossing the Pacific to trade for cloves in the Moluccas and rounding Africa, Drake anchored back in Plymouth Sound in September 1580."
+                "date": "Sept 1580",
+                "title": "Plymouth Homecoming",
+                "detail": "Drake anchored safely in Plymouth Sound, completing England’s first circumnavigation."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Voyage Chain • 1577–1580",
+            "title": "Drake’s Global Circumnavigation",
+            "placement": "stage",
+            "prose_hash": "f36ab94727d8"
           }
         },
         {
@@ -22353,100 +21809,29 @@
             ]
           },
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Colonial Breakdown",
-            "title": "Ralph Lane’s First Roanoke Colony (1585–1586): Wreck of the Tiger ↔ Food Reliance ↔ Disease & Mistrust",
-            "default_index": 0,
-            "caption": "Slide or click across the three stages to trace how late departure and the Ocracoke sandbar wreck made Lane’s 107 colonists dependent on Algonquian food and skills.",
-            "stops": [
+            "discussion_prompt": "Was the first Roanoke colony doomed more by The Tiger’s sandbar wreck or by poor colonist recruitment?",
+            "layout": "ripple",
+            "eyebrow": "Colonial Breakdown • 1585–1586",
+            "title": "Consequences of The Tiger Running Aground at Roanoke",
+            "placement": "stage",
+            "bands": [
               {
-                "short_label": "1. Tiger Wreck (June 1585)",
-                "label": "1. Late Departure & The Wreck of the Tiger (April–June 1585)",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "summary": "Leaving Plymouth on 9 April 1585—already too late to plant spring crops—flagship Tiger struck a sandbar at Ocracoke Inlet on 29 June 1585, flooding the hold with seawater.",
-                "traits": [
-                  {
-                    "category": "9 April 1585",
-                    "glyph": "leader",
-                    "value": "Sailed Too Late for Spring Crops"
-                  },
-                  {
-                    "category": "29 June 1585",
-                    "glyph": "law",
-                    "value": "Tiger Hit Ocracoke Sandbar"
-                  },
-                  {
-                    "category": "Ruined Food",
-                    "glyph": "people",
-                    "value": "Seed Corn, Salt & Dried Peas"
-                  },
-                  {
-                    "category": "Lost Stores",
-                    "glyph": "clothes",
-                    "value": "Gunpowder Spoiled by Seawater"
-                  }
-                ]
+                "detail": "After sailing too late in April for spring planting, The Tiger hit a sandbar and lost seed corn, salt, and gunpowder.",
+                "horizon": "Immediate • Summer 1585",
+                "title": "Ruined Seed Corn & Supplies"
               },
               {
-                "short_label": "2. Algonquian Reliance",
-                "label": "2. 107 Colonists Dependent on Native Maize & Fish Traps (From Aug 1585)",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.22)",
-                "summary": "Once Grenville sailed home for supplies in August 1585, Ralph Lane’s 107 men at Roanoke depended on local Algonquians for maize and woven reed Secotan fish traps they could neither build nor mend.",
-                "traits": [
-                  {
-                    "category": "August 1585",
-                    "glyph": "leader",
-                    "value": "Grenville Sailed Home; 107 Left"
-                  },
-                  {
-                    "category": "Vital Crops",
-                    "glyph": "people",
-                    "value": "Relied on Algonquian Maize"
-                  },
-                  {
-                    "category": "Secotan Skill",
-                    "glyph": "clothes",
-                    "value": "Woven Reed Secotan Fish Traps"
-                  },
-                  {
-                    "category": "English Gap",
-                    "glyph": "language",
-                    "value": "Could Neither Build Nor Mend Traps"
-                  }
-                ]
+                "detail": "When Grenville sailed home for supplies, Lane’s 108 men lacked farmers or fishermen and depended completely on Indigenous maize.",
+                "horizon": "Medium-Term • Winter 1585–86",
+                "title": "Total Reliance on Indigenous Maize"
               },
               {
-                "short_label": "3. Disease & Mistrust",
-                "label": "3. European Epidemics & Collapsing Relations (1585–1586)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "summary": "Food pressure was worsened by deadly European diseases carried by the English, which caused deaths inside Native Algonquian villages and deepened mutual mistrust.",
-                "traits": [
-                  {
-                    "category": "Biological Shock",
-                    "glyph": "people",
-                    "value": "Unfamiliar European Diseases"
-                  },
-                  {
-                    "category": "Village Toll",
-                    "glyph": "church",
-                    "value": "Sparked Deaths in Native Towns"
-                  },
-                  {
-                    "category": "Supply Crisis",
-                    "glyph": "law",
-                    "value": "Strained Food Demands on Clans"
-                  },
-                  {
-                    "category": "Diplomatic Result",
-                    "glyph": "language",
-                    "value": "Deepening Fear & Mistrust"
-                  }
-                ]
+                "detail": "As food ran short, unfamiliar European diseases killed local villagers, driving rapid mistrust and tension around Roanoke.",
+                "horizon": "Escalating Fallout",
+                "title": "Disease Deaths & Rising Hostility"
               }
-            ]
+            ],
+            "prose_hash": "5cf8216c1cf5"
           }
         },
         {

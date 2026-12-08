@@ -463,46 +463,37 @@ window.UNIT_DATA = {
           "level_4": "Radio jingles and slick magazine advertising persuaded families to embrace consumerism, while hire purchase instalment plans let workers buy fridges, vacuum cleaners, and cars without saving the full cash price first.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Economic Engine",
-            "title": "The Cycle of 1920s Prosperity (Why the Boom Kept Rolling)",
-            "default_index": 0,
-            "caption": "Step through the four linked mechanisms that kept factories humming across the 1920s.",
-            "so_what": "As long as wages and credit kept rising, mass production and consumerism fed each other—yet any pause in buying could stall the whole machine.",
-            "steps": [
+            "discussion_prompt": "Which drove the 1920s boom more powerfully: cheaper factory production or easy hire-purchase credit?",
+            "nodes": [
               {
-                "tab_label": "1. Electricity",
-                "date": "Power Grid",
-                "badge": "70% Urban Homes",
-                "color": "#0284c7",
-                "title": "Cheap Electrical Power Reaches Cities",
-                "prose": "By 1929, nearly seventy per cent of American homes had electricity, creating massive new demand for washing machines, irons, radios, and electric refrigerators."
+                "date": "1920–1929",
+                "title": "Cheap Electricity Wired Cities",
+                "detail": "Wired urban homes jumped from one-third to nearly seventy per cent, boosting appliance demand.",
+                "hinge": "Homes needed electric vacuums, washers, and radios"
               },
               {
-                "tab_label": "2. Advertising",
-                "date": "Persuasion",
-                "badge": "$3bn Spend (1929)",
-                "color": "#b45309",
-                "title": "Billboard, Magazine & Radio Advertising",
-                "prose": "Advertising agencies hired psychologists to turn luxuries into urgent everyday needs, promising housewives free time and families social respectability."
+                "date": "Factory Line",
+                "title": "Mass Production Cut Prices",
+                "detail": "Ford’s moving assembly line dropped Model T prices from $850 to $295, creating four million jobs.",
+                "hinge": "Cheap goods now needed eager buyers"
               },
               {
-                "tab_label": "3. Hire Purchase",
+                "date": "Mass Media",
+                "title": "Advertising Created Fresh Desires",
+                "detail": "Glossy magazines, highway billboards, and radio ads promised shoppers instant happiness and status.",
+                "hinge": "Families still needed cash to pay"
+              },
+              {
                 "date": "Easy Credit",
-                "badge": "Buy Now, Pay Later",
-                "color": "#059669",
-                "title": "Hire Purchase Instalment Plans",
-                "prose": "Eight out of ten radios and six out of ten cars were bought on hire purchase, letting shoppers pay a small deposit followed by monthly instalments."
-              },
-              {
-                "tab_label": "4. Chain Stores",
-                "date": "Mass Retail",
-                "badge": "Sears & Woolworth",
-                "color": "#7c3aed",
-                "title": "Mail-Order Catalogues & Department Stores",
-                "prose": "Sears, Roebuck catalogues and Woolworth chain stores carried standardised factory goods from Manhattan straight into small-town parlours."
+                "title": "Hire Purchase Masked Household Debt",
+                "detail": "Tiny deposits and monthly instalments let cautious savers buy cars and radios immediately."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Economic Mechanism",
+            "title": "How Mass Production, Electricity & Credit Powered the Boom",
+            "placement": "stage",
+            "prose_hash": "c39de39e52ca"
           }
         },
         {
@@ -1695,46 +1686,34 @@ window.UNIT_DATA = {
           "level_4": "The 19th Amendment (1920) granted women the vote nationwide, and new jobs in offices, shops, and telephone exchanges lifted working women by 25% to 10.6 million—though pay stayed lower than men’s.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Gender Comparison",
-            "title": "Women in the 1920s: Breakthroughs vs Persistent Barriers",
-            "default_index": 0,
-            "caption": "Compare the new freedoms won by young urban women against the limits most women still faced.",
-            "so_what": "While voting rights and white-collar office jobs changed life for young city women, low pay, marriage bars, and rural poverty limited true equality.",
-            "steps": [
+            "discussion_prompt": "How far did the 1920s liberate women when rural and working-class lives changed so little?",
+            "layout": "clash",
+            "eyebrow": "Gender Balance Sheet",
+            "rows": [
               {
-                "tab_label": "1. The Vote",
-                "date": "August 1920",
-                "badge": "19th Amendment",
-                "color": "#0284c7",
-                "title": "Political Rights — With Mixed Turnout",
-                "prose": "The 19th Amendment finally won women the federal vote in 1920, yet many women voted like their husbands, and Black women in the South remained blocked by Jim Crow laws."
+                "a": "The August 1920 Nineteenth Amendment won women the federal vote.",
+                "b": "Southern Jim Crow laws still blocked Black women from voting.",
+                "criterion": "Voting Rights"
               },
               {
-                "tab_label": "2. New Jobs",
-                "date": "10.6m Workers",
-                "badge": "+25% Growth",
-                "color": "#059669",
-                "title": "Typists, Clerks & Shop Assistants",
-                "prose": "Expanding corporations hired millions of women as typists, secretaries, switchboard operators, and shop clerks, giving single city women an independent paycheque."
+                "a": "Employed women grew by a quarter to 10.6 million typists and clerks.",
+                "b": "Women earned far less than men and rarely reached management.",
+                "criterion": "Jobs & Pay"
               },
               {
-                "tab_label": "3. Wage Gap",
-                "date": "Unequal Pay",
-                "badge": "Marriage Bars",
-                "color": "#b45309",
-                "title": "Lower Pay & Sacking Upon Marriage",
-                "prose": "Women earned roughly half to two-thirds of male wages for identical work, and schools or offices frequently forced female staff to resign once they married."
-              },
-              {
-                "tab_label": "4. Rural Reality",
-                "date": "Farm & Mill",
-                "badge": "No Electricity",
-                "color": "#dc2626",
-                "title": "Rural Wives & Working-Class Mothers",
-                "prose": "Outside big cities, millions of farm wives lacked electricity and running water, scrubbing laundry by hand and working beside husbands through falling crop prices."
+                "a": "City flappers bobbed hair, smoked, and danced without chaperones.",
+                "b": "Eighty-five per cent of farmsteads lacked electricity or indoor plumbing.",
+                "criterion": "Daily Life"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Urban Breakthroughs",
+              "b": "Persistent Barriers"
+            },
+            "outcome": "Young city women gained independence, while rural and immigrant mothers stayed in low-paid toil.",
+            "title": "1920s Women: Breakthroughs vs Persistent Barriers",
+            "placement": "post_stage_5",
+            "prose_hash": "11dd35cd041d"
           }
         },
         {
@@ -3038,46 +3017,34 @@ window.UNIT_DATA = {
           "level_4": "Only 1,500–3,000 poorly paid federal agents patrolled 18,700 miles of borders, and massive bootlegging profits funded deep corruption among local police, mayors, and judges who turned a blind eye.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Enforcement Breakdown",
-            "title": "Why the Volstead Act Collapsed on the Streets",
-            "default_index": 0,
-            "caption": "Explore the four structural reasons why federal Prohibition officers could never defeat illegal drink.",
-            "so_what": "Without public consent or honest local policing, banning alcohol handed a multi-billion-dollar monopoly straight to violent gangsters.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Too Few Agents",
-                "date": "1,500–3,000 Men",
-                "badge": "18,700 Miles",
-                "color": "#0284c7",
-                "title": "Hopelessly Understaffed Enforcement",
-                "prose": "The Prohibition Bureau employed barely 1,500 to 3,000 poorly paid agents to police 120 million citizens across 18,700 miles of coastlines and borders."
+                "badge": "1,500–3,000 Agents",
+                "summary": "Underpaid federal officers could never patrol nearly nineteen thousand miles of coastlines and borders.",
+                "title": "Impossible Geography & Staffing"
               },
               {
-                "tab_label": "2. Bribery",
-                "date": "$2,500 Pay",
                 "badge": "1 in 12 Sacked",
-                "color": "#b45309",
-                "title": "Irresistible Cash Bribes",
-                "prose": "Earning around $2,500 a year, agents faced gangs offering tens of thousands of dollars to look away; one in twelve Prohibition agents was sacked for bribery."
+                "summary": "Staggering bootlegging profits tempted enforcement agents; roughly one in twelve was dismissed for taking bribes.",
+                "title": "Bribed Federal Officers"
               },
               {
-                "tab_label": "3. Local Officials",
-                "date": "City Halls",
                 "badge": "Big Bill Thompson",
-                "color": "#dc2626",
-                "title": "Corrupt Mayors, Judges & Police",
-                "prose": "In cities like Chicago under Mayor \"Big Bill\" Thompson, police captains, prosecutors, and jurors accepted regular gang payouts, blocking convictions."
+                "summary": "City police captains, judges, and Chicago’s mayor took gangster payouts to tip off raids.",
+                "title": "Corrupt Mayors, Police & Judges"
               },
               {
-                "tab_label": "4. Public Respect",
-                "date": "Mass Mocking",
-                "badge": "Law Discredited",
-                "color": "#7c3aed",
-                "title": "Ordinary Citizens Lost Respect for Law",
-                "prose": "Even respectable senators and judges visited speakeasies, turning the Volstead Act into a national joke and teaching citizens to treat lawbreaking lightly."
+                "badge": "32,000 NYC Bars",
+                "summary": "Millions ignored the ban in secret speakeasies, while rum-runners smuggled whisky from Canada.",
+                "title": "Public Defiance & Speakeasies"
               }
-            ]
+            ],
+            "discussion_prompt": "Was Prohibition doomed more by underfunded federal enforcement or by ordinary citizens refusing to obey it?",
+            "layout": "matrix",
+            "eyebrow": "Enforcement Failure",
+            "title": "Why the Volstead Act Collapsed on the Streets",
+            "placement": "stage",
+            "prose_hash": "b0ae5b4e4e1d"
           }
         },
         {
@@ -3115,46 +3082,29 @@ window.UNIT_DATA = {
           "level_4": "Prohibition failed because millions kept drinking, gang violence shocked citizens, and federal tax prosecutors jailed Capone in 1931; after the Depression struck, FDR backed the 21st Amendment (1933) to restore jobs and tax revenue.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Turning Point",
-            "title": "Four Forces That Ended Prohibition (1929–1933)",
-            "default_index": 0,
-            "caption": "Compare the social, criminal, and economic pressures that led Congress to ratify the 21st Amendment.",
-            "so_what": "Once the Great Depression made legal brewing jobs and alcohol taxes vital, Prohibition collapsed.",
-            "steps": [
+            "discussion_prompt": "Without the Great Depression’s need for jobs and taxes, how much longer might Prohibition have lasted?",
+            "layout": "ripple",
+            "eyebrow": "Consequences & Repeal",
+            "title": "How Prohibition’s Failure Led to the 21st Amendment",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Tax Jailing",
-                "date": "1931 Verdict",
-                "badge": "Eliot Ness & IRS",
-                "color": "#0284c7",
-                "title": "Capone Convicted of Tax Evasion",
-                "prose": "After the 1929 St Valentine’s Day Massacre, federal Treasury agents bypassed bribed local courts and jailed Al Capone for eleven years on federal income-tax charges."
+                "detail": "After the 1929 St Valentine’s Day Massacre, clean federal courts jailed Capone eleven years for tax evasion.",
+                "horizon": "Immediate Shock (1929–1931)",
+                "title": "Massacre & Capone’s Tax Conviction"
               },
               {
-                "tab_label": "2. Crime Disgust",
-                "date": "400+ Murders",
-                "badge": "Public Shock",
-                "color": "#dc2626",
-                "title": "Americans Tired of Gang Warfare",
-                "prose": "Instead of emptying prisons, Prohibition enriched violent crime gangs, corrupted police, and turned millions of ordinary drinkers into cynical lawbreakers."
+                "detail": "With over four hundred Chicago gangland murders, millions treated the law with open contempt.",
+                "horizon": "Public Backlash (By 1932)",
+                "title": "Crime Discredited a Broken Law"
               },
               {
-                "tab_label": "3. Tax Revenue",
-                "date": "Depression Cash",
-                "badge": "Billions Lost",
-                "color": "#b45309",
-                "title": "Washington Needed Tax Income",
-                "prose": "During the Great Depression, ending Prohibition stopped wasting money on weak raids and unlocked hundreds of millions in legal brewery and distillery excise taxes."
-              },
-              {
-                "tab_label": "4. Brewery Jobs",
-                "date": "Dec 1933",
-                "badge": "21st Amendment",
-                "color": "#059669",
-                "title": "Jobs for Farmers & Factory Hands",
-                "prose": "Backed by Franklin D. Roosevelt, the 21st Amendment restored jobs for grain farmers, truckers, bottle makers, and legal bartenders nationwide."
+                "detail": "Backed by Roosevelt, repeal restored brewery and farming jobs while raising urgent federal tax revenue.",
+                "horizon": "Depression Repeal (Dec 1933)",
+                "title": "Jobs, Taxes & the 21st Amendment"
               }
-            ]
+            ],
+            "prose_hash": "99277ba69594"
           }
         }
       ],
@@ -4258,38 +4208,30 @@ window.UNIT_DATA = {
           "level_4": "To preserve White Anglo-Saxon Protestant dominance, the Emergency Quota Act (1921) and National Origins Act (1924) capped total entry at 150,000 yearly using 1890 census numbers—slashing southern and eastern European arrivals and banning Asian migrants.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Immigration Barrier",
-            "title": "How Congress Shut America’s \"Open Door\" (1917–1929)",
-            "default_index": 0,
-            "caption": "Step through the escalating federal restrictions designed to favour northern European Protestants.",
-            "so_what": "By locking quotas to old 1890 census figures, Congress turned immigration law into a deliberate racial and religious filter.",
-            "steps": [
+            "discussion_prompt": "Why did Congress shift from emergency arrests in 1919 to permanent 1890 census quotas by 1924?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Literacy (1917)",
-                "date": "1917 Act",
-                "badge": "First Hurdle",
-                "color": "#0284c7",
-                "title": "1917 Literacy Test",
-                "prose": "Required newcomers over sixteen to read forty words in any language, deliberately screening out poorer peasant migrants from southern and eastern Europe."
+                "date": "1919–1920",
+                "detail": "After strikes and bombings, federal raids arrested six thousand suspects and deported over five hundred.",
+                "title": "Red Scare & Palmer Raids"
               },
               {
-                "tab_label": "2. 1921 Quota",
-                "date": "May 1921",
-                "badge": "3% of 1910",
-                "color": "#b45309",
-                "title": "Emergency Quota Act (1921)",
-                "prose": "Capped yearly immigration at 357,000 and restricted each European country to three per cent of its residents already living in the USA in 1910."
+                "date": "1921 Act",
+                "detail": "Limited total arrivals to 357,000 yearly and three per cent of each nationality’s 1910 total.",
+                "title": "Emergency Quota Act Capped Entry"
               },
               {
-                "tab_label": "3. 1924 Quota",
-                "date": "May 1924",
-                "badge": "2% of 1890",
-                "color": "#dc2626",
-                "title": "National Origins Act (1924)",
-                "prose": "Cut the quota to two per cent of the older 1890 census—when few Italians, Poles, or Russian Jews lived in America—slashing total entry to 150,000 by 1929 and barring Japanese migrants completely."
+                "date": "1924 Act",
+                "detail": "Cut quotas to two per cent of the 1890 census, starving eastern Europe and banning Asian entry.",
+                "title": "National Origins Act Shifted Census"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Escalating Exclusion",
+            "title": "Closing America’s ‘Open Door’ (1919–1924)",
+            "placement": "stage",
+            "continuity_anchor": "Throughout 1919–1924, WASP fears over jobs, wages, and Protestant small-town values consistently favoured northern Europeans.",
+            "prose_hash": "55be279be878"
           }
         },
         {
@@ -5572,46 +5514,40 @@ window.UNIT_DATA = {
           "level_4": "Heavy speculation saw investors buy shares \"on the margin\" using just ten per cent cash and ninety per cent borrowed money, inflating share prices even as unsold goods piled up and rural poverty slowed factory orders.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Financial Collapse",
-            "title": "How Reckless Speculation Built the 1929 Crash",
-            "default_index": 0,
-            "caption": "Follow the four structural faults beneath Wall Street’s late-1920s stock surge.",
-            "so_what": "Once frightened investors rushed to sell, margin loans could not be repaid, pulling banks and factories down together.",
-            "steps": [
+            "discussion_prompt": "Which flaw made collapse unavoidable first: ninety per cent margin borrowing or forty-two per cent household poverty?",
+            "right_flow": "Real buying power stalled",
+            "layout": "pyramid",
+            "eyebrow": "Structural Fragility",
+            "left_flow": "Share prices surged fourfold",
+            "tiers": [
               {
-                "tab_label": "1. Overproduction",
-                "date": "Slowing Demand",
-                "badge": "42% Poor",
-                "color": "#b45309",
-                "title": "Factories Outran Customer Wages",
-                "prose": "By 1928, wealthy buyers already owned cars and radios, while forty-two per cent of families lived in poverty and could not afford new factory goods."
+                "rank": "Apex",
+                "title": "Speculative Stock Surge",
+                "role": "Over 1.5 million Americans chased rapid Wall Street fortunes, pushing share prices four times higher.",
+                "badge": "1.5m Investors"
               },
               {
-                "tab_label": "2. Speculation",
-                "date": "Share Mania",
-                "badge": "1.5m Investors",
-                "color": "#0284c7",
-                "title": "Gambling for Quick Stock Gains",
-                "prose": "Millions bought shares not for long-term dividends, but expecting prices to keep climbing forever so they could sell for instant profit."
+                "rank": "Credit",
+                "title": "Buying on the Margin",
+                "role": "Investors paid ten per cent cash down and borrowed ninety per cent from brokers against shares.",
+                "badge": "90% Borrowed"
               },
               {
-                "tab_label": "3. Margin Loans",
-                "date": "10% Deposit",
-                "badge": "90% Borrowed",
-                "color": "#dc2626",
-                "title": "Buying Shares on the Margin",
-                "prose": "Brokers let speculators pay only ten per cent cash upfront and borrow the remaining ninety per cent from banks using the shares themselves as security."
+                "rank": "Banks",
+                "title": "Reckless Bank Lending",
+                "role": "Banks kept financing share speculation even after real factory output began dipping in summer 1929.",
+                "badge": "Summer 1929"
               },
               {
-                "tab_label": "4. Tariffs & Debt",
-                "date": "Export Freeze",
-                "badge": "Weak Trade",
-                "color": "#4f46e5",
-                "title": "Choked Foreign Markets",
-                "prose": "High US tariffs blocked European countries from selling goods to America, leaving foreign nations short of dollars to buy surplus American crops and cars."
+                "rank": "Base",
+                "title": "Weak Consumer & Export Demand",
+                "role": "Forty-two per cent of households lived in poverty while high tariffs blocked European exports, overflowing warehouses.",
+                "badge": "42% in Poverty"
               }
-            ]
+            ],
+            "title": "Wall Street’s Fragile Credit Pyramid (1924–1929)",
+            "placement": "stage",
+            "prose_hash": "ac7d1bc77b4e"
           }
         },
         {
@@ -6970,46 +6906,35 @@ window.UNIT_DATA = {
           "level_4": "Because millions remained jobless in 1935, FDR launched the Second New Deal: the Works Progress Administration (WPA) hired eight million people to build roads, schools, and murals, while the Wagner Act protected trade unions legally.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive New Deal Blueprint",
-            "title": "The First vs Second New Deal: Relief, Recovery & Reform",
-            "default_index": 0,
-            "caption": "Explore how FDR’s 1933 rescue plans evolved into lasting 1935 structural reforms.",
-            "so_what": "Together the First and Second New Deal shifted America permanently away from laissez-faire government.",
-            "steps": [
+            "discussion_prompt": "Which shifted America further: 1933 emergency rescue or 1935 Social Security and union rights?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Relief (1933)",
-                "date": "Immediate Rescue",
-                "badge": "Banks & Food",
-                "color": "#dc2626",
-                "title": "Stop Starvation & Banking Panic",
-                "prose": "The Emergency Banking Act, FERA grants, and CCC camps saved banks and put urgent wages and meals into jobless homes within weeks."
+                "date": "March 1933",
+                "detail": "Emergency Banking, FERA grants, and CCC camps saved banks and fed families.",
+                "title": "Immediate Relief Saved Banks & Homes"
               },
               {
-                "tab_label": "2. Recovery (1933)",
-                "date": "Rebuild Prices",
-                "badge": "AAA, NRA, TVA",
-                "color": "#0284c7",
-                "title": "Restart Farms & Regional Industry",
-                "prose": "The AAA raised farm prices, the NRA pushed fair industrial codes, and the TVA transformed seven Tennessee Valley states with dams and electricity."
+                "date": "1933 Recovery",
+                "detail": "The AAA lifted farm prices, NRA set codes, and TVA dams electrified seven states.",
+                "title": "AAA, NRA & TVA Rebuilt Output"
               },
               {
-                "tab_label": "3. Jobs (1935)",
-                "date": "Second New Deal",
-                "badge": "8m WPA Workers",
-                "color": "#059669",
-                "title": "Create Skilled Public Works",
-                "prose": "Under the Second New Deal, the WPA employed eight million builders, teachers, photographers, and artists to build hospitals, schools, and runways."
+                "date": "1935 Jobs",
+                "detail": "With ten million jobless, WPA hired eight million and Wagner protected unions.",
+                "title": "WPA & Wagner Act Deepened Support"
               },
               {
-                "tab_label": "4. Reform (1935)",
-                "date": "Permanent Law",
-                "badge": "Wagner & Security",
-                "color": "#7c3aed",
-                "title": "Guard Unions & Old Age Forever",
-                "prose": "The Wagner Act protected collective bargaining, while the Social Security Act created America’s first national pension and unemployment safety net."
+                "date": "Aug 1935",
+                "detail": "Perkins’s Social Security funded pensions and jobless aid, though excluding farmhands and maids.",
+                "title": "Social Security Created a Safety Net"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "New Deal Evolution",
+            "title": "First vs Second New Deal (1933–1935)",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Throughout 1933–1935, federal Washington permanently replaced laissez-faire neglect with active intervention.",
+            "prose_hash": "f43f66dd49a1"
           }
         },
         {
@@ -8172,46 +8097,34 @@ window.UNIT_DATA = {
           "level_4": "Louisiana’s Huey Long argued FDR was too timid and pitched \"Share Our Wealth\" to cap fortunes and fund poor families, while radio priest Father Coughlin urged money nationalisation; conversely, Republicans and business leaders accused FDR of socialism.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Political Spectrum",
-            "title": "Critics of the New Deal: Left-Wing Populists vs Right-Wing Conservatives",
-            "default_index": 0,
-            "caption": "Compare the four loudest movements challenging Roosevelt’s New Deal between 1934 and 1936.",
-            "so_what": "Left-wing pressure pushed FDR toward the Second New Deal in 1935, while right-wing opposition failed to halt his 1936 re-election landslide.",
-            "steps": [
+            "discussion_prompt": "Why did Roosevelt survive fierce attacks from both left and right to win forty-six states in 1936?",
+            "layout": "clash",
+            "eyebrow": "Political Opposition",
+            "rows": [
               {
-                "tab_label": "1. Huey Long (Left)",
-                "date": "Share Our Wealth",
-                "badge": "4.5m Supporters",
-                "color": "#dc2626",
-                "title": "Senator Huey Long of Louisiana",
-                "prose": "Calling FDR too cautious, Long proposed taxing millionaires heavily to guarantee every family a $2,500 yearly income, car, radio, and college place until his 1935 assassination."
+                "a": "Senator Huey Long (Share Our Wealth, 4m+ followers) and radio priest Father Coughlin (30m listeners).",
+                "b": "The Republican Party and the American Liberty League, funded by DuPont and General Motors.",
+                "criterion": "Key Voices"
               },
               {
-                "tab_label": "2. Coughlin (Left)",
-                "date": "Radio Priest",
-                "badge": "30m Listeners",
-                "color": "#b45309",
-                "title": "Father Charles Coughlin",
-                "prose": "Originally an FDR supporter, Michigan priest Coughlin accused Roosevelt of bowing to bankers, demanding bank nationalisation before drifting into ugly anti-Semitism."
+                "a": "Claimed Roosevelt was too cautious and soft on bankers while millions stayed poor.",
+                "b": "Condemned the TVA, union laws, and rising national debt as wasteful socialism.",
+                "criterion": "Core Attack"
               },
               {
-                "tab_label": "3. Business (Right)",
-                "date": "Liberty League",
-                "badge": "Corporate Cash",
-                "color": "#0284c7",
-                "title": "Conservative Business Leaders",
-                "prose": "Wealthy industrialists formed the American Liberty League in 1934, condemning high taxes, union laws, and the TVA as anti-business socialism."
-              },
-              {
-                "tab_label": "4. Republicans",
-                "date": "1936 Election",
-                "badge": "Balanced Budgets",
-                "color": "#4f46e5",
-                "title": "The Republican Party",
-                "prose": "Republicans attacked deficit spending, WPA waste, and presidential power as unconstitutional interference in free enterprise and individual self-reliance."
+                "a": "Long urged capping fortunes over $5m to fund homes, cars, radios, and incomes.",
+                "b": "Demanded cuts to government spending and protection for private business freedom.",
+                "criterion": "Alternative Vision"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Left-Wing Populists",
+              "b": "Right-Wing Conservatives"
+            },
+            "outcome": "Voters rejected both flanks in 1936, awarding Roosevelt a landslide across forty-six of forty-eight states.",
+            "title": "New Deal Critics: Left-Wing Populists vs Right-Wing Conservatives",
+            "placement": "stage",
+            "prose_hash": "b750fec5b66d"
           }
         },
         {
@@ -9464,46 +9377,34 @@ window.UNIT_DATA = {
           "level_4": "By 1939, over eighty per cent of families owned a radio for free soap operas, comedies, and FDR’s chats, while energetic jazz and swing music led by Duke Ellington, Count Basie, and Benny Goodman filled dancehalls nationwide.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive 1930s Cultural Life",
-            "title": "Four Pillars of 1930s Escapism & Federal Arts",
-            "default_index": 0,
-            "caption": "Explore how cheap media and WPA cultural projects kept hope alive during the Great Depression.",
-            "so_what": "Shared films, radio shows, comics, and swing rhythms bound Americans together culturally even before war restored full employment.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Cinema",
-                "date": "25 Cents Entry",
-                "badge": "85m / Week",
-                "color": "#b45309",
-                "title": "Hollywood’s Golden Age",
-                "prose": "Double-bill screenings of Snow White, King Kong, and Shirley Temple musicals let millions forget eviction notices for three affordable hours."
+                "badge": "85m Weekly",
+                "summary": "For twenty-five cents, families escaped into air-conditioned double bills, Snow White (1937), and Wizard of Oz.",
+                "title": "Cheap Cinema & Colour Fantasy"
               },
               {
-                "tab_label": "2. Radio",
-                "date": "82% Homes (1939)",
-                "badge": "Free at Home",
-                "color": "#0284c7",
-                "title": "The Living Room Theatre",
-                "prose": "Families gathered every night for soap operas, comedies, live baseball commentary, and Orson Welles’s thrilling 1938 War of the Worlds broadcast."
+                "badge": "82% Homes (1939)",
+                "summary": "Wireless sets brought free soap operas, live baseball, and Orson Welles’s 1938 War of the Worlds.",
+                "title": "Free Nightly Radio Drama"
               },
               {
-                "tab_label": "3. Jazz & Swing",
-                "date": "1935–1940",
                 "badge": "Integrated Bands",
-                "color": "#059669",
-                "title": "Duke Ellington, Count Basie & Benny Goodman",
-                "prose": "Fast-paced swing music swept youth dancehalls, and Benny Goodman famously broke major racial barriers by touring with Black stars Teddy Wilson and Lionel Hampton."
+                "summary": "Duke Ellington, Ella Fitzgerald, and Benny Goodman’s mixed-race quartet packed dancehalls across America.",
+                "title": "Swing & Jazz Unity"
               },
               {
-                "tab_label": "4. Comics & WPA",
-                "date": "10 Cents / State Aid",
-                "badge": "Shared Myths",
-                "color": "#7c3aed",
-                "title": "Superheroes & Federal Writers",
-                "prose": "Superman gave kids a champion of the weak, while the WPA funded free theatre, symphony concerts, and murals inside small-town post offices."
+                "badge": "10c Comics & WPA",
+                "summary": "Superman (1938) battled crooked landlords while WPA arts projects funded free concerts and theatre.",
+                "title": "Superheroes & Public Arts"
               }
-            ]
+            ],
+            "discussion_prompt": "Did 1930s cinema, radio, and swing merely distract Americans from hardship, or actively keep morale alive?",
+            "layout": "matrix",
+            "eyebrow": "1930s Culture",
+            "title": "Four Pillars of 1930s Escapism & Federal Arts",
+            "placement": "stage",
+            "prose_hash": "fb40edf2ca68"
           }
         },
         {
@@ -9541,46 +9442,42 @@ window.UNIT_DATA = {
           "level_4": "Six million women entered the workforce during the war as \"Rosie the Riveter\" welders, crane operators, and three hundred fifty thousand armed-service auxiliaries, gaining confidence and pay; however, women earned roughly 60% of male wages and millions were dismissed in 1945.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Home-Front Balance Sheet",
-            "title": "Women & the Second World War: Gains vs Post-War Pushback",
-            "default_index": 0,
-            "caption": "Compare the wartime breakthroughs won by American women with the barriers that returned in 1945.",
-            "so_what": "Although wartime employment dipped after 1945, millions of women remembered their economic independence, laying seeds for 1960s feminism.",
-            "steps": [
+            "discussion_prompt": "Was wartime work a lasting turning point for American women if employers cut pay and dismissed them in 1945?",
+            "layout": "scale",
+            "eyebrow": "Wartime Balance Sheet",
+            "title": "Women & the Home Front (1941–1945): Gains vs Limits",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. New Jobs",
-                "date": "1941–1945",
-                "badge": "+6m Workers",
                 "color": "#059669",
-                "title": "Breaking Into Heavy Industry",
-                "prose": "Total female employment rose to nineteen million as women welded bombers, drove buses, operated farm tractors, and served in 350,000 uniformed WAAC and WAVES roles."
+                "detail": "Total female employment reached nineteen million by 1945 as women welded bombers and drove trams.",
+                "label": "Total Female Workers (1945)",
+                "percent": 100,
+                "value_label": "19 million"
               },
               {
-                "tab_label": "2. Pride & Pay",
-                "date": "Higher Incomes",
-                "badge": "60% Male Rate",
                 "color": "#0284c7",
-                "title": "Better Wages, Still Unequal",
-                "prose": "Factory pay far beat domestic service, giving women personal bank accounts—yet employers typically paid female riveters only sixty per cent of male hourly rates."
+                "detail": "Although plants sacked female welders first in 1945, three-quarters surveyed wished to keep their jobs.",
+                "label": "Wanted to Keep Jobs (1945)",
+                "percent": 75,
+                "value_label": "75% Surveyed"
               },
               {
-                "tab_label": "3. Home Burdens",
-                "date": "Double Shift",
-                "badge": "Few Nurseries",
                 "color": "#b45309",
-                "title": "Childcare & Double Strain",
-                "prose": "Working mothers juggled ten-hour factory shifts alongside ration queues and household chores, as federal Lanham Act nurseries covered barely a fraction of children."
+                "detail": "Employers paid women roughly sixty per cent of male hourly rates despite identical factory work.",
+                "label": "Hourly Pay vs Men",
+                "percent": 60,
+                "value_label": "60% Rate"
               },
               {
-                "tab_label": "4. 1945 Layoffs",
-                "date": "Returning Veterans",
-                "badge": "Mixed Legacy",
-                "color": "#dc2626",
-                "title": "Pressure to Step Back Home",
-                "prose": "When soldiers returned in 1945, shipyards sacked female welders first; yet survey polls showed 75% wanted to keep working, reshaping post-war female ambitions."
+                "color": "#7c3aed",
+                "detail": "Over six million women entered paid work, plus 350,000 in uniformed non-combat military roles.",
+                "label": "Wartime New Entrants",
+                "percent": 32,
+                "value_label": "6 million+"
               }
-            ]
+            ],
+            "prose_hash": "beb1f21095ee"
           }
         },
         {
@@ -10743,46 +10640,37 @@ window.UNIT_DATA = {
           "level_4": "Soviet expansion, the 1949 atomic bomb, and China’s revolution sparked a Second Red Scare; HUAC jailed ten Hollywood writers and blacklisted hundreds, ex-official Alger Hiss was jailed for perjury, and Julius and Ethel Rosenberg were executed in 1953.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Cold War Panic",
-            "title": "How the Second Red Scare Escalated (1947–1954)",
-            "default_index": 0,
-            "caption": "Follow the four linked shocks that turned Cold War anxiety into a domestic witch-hunt.",
-            "so_what": "Genuine espionage cases like Klaus Fuchs and Julius Rosenberg convinced millions of voters that traitors lurked everywhere, empowering Joseph McCarthy.",
-            "steps": [
+            "discussion_prompt": "Did spy cases justify federal loyalty checks and blacklists, or did Cold War panic distort justice?",
+            "nodes": [
               {
-                "tab_label": "1. Global Shocks",
-                "date": "1949–1950",
-                "badge": "Soviet A-Bomb",
-                "color": "#dc2626",
-                "title": "Loss of China & Nuclear Monopoly",
-                "prose": "Within months in 1949, Stalin tested an atomic bomb and Mao’s Communists won China, followed by the 1950 Korean War, convincing Americans that traitors had leaked secrets."
+                "date": "1949",
+                "title": "Global Communist Shocks",
+                "detail": "Moscow tested an atomic bomb and Mao’s Communists won China, frightening Americans.",
+                "hinge": "Fears of traitors pushed Washington into domestic security crackdowns."
               },
               {
-                "tab_label": "2. HUAC & Hollywood",
-                "date": "1947 Onwards",
-                "badge": "Blacklists",
-                "color": "#b45309",
-                "title": "House Un-American Activities Committee",
-                "prose": "HUAC grilled actors and screenwriters on Communist links; the \"Hollywood Ten\" went to prison for refusing to name colleagues, and over three hundred artists were blacklisted."
+                "date": "Washington",
+                "title": "Loyalty Checks and HUAC",
+                "detail": "Truman ordered federal loyalty checks, while HUAC jailed the Hollywood Ten and blacklisted hundreds.",
+                "hinge": "Public purges fuelled belief that spies hid inside government."
               },
               {
-                "tab_label": "3. Alger Hiss",
-                "date": "1948–1950",
-                "badge": "Pumpkin Papers",
-                "color": "#0284c7",
-                "title": "State Official Convicted",
-                "prose": "Former communist Whittaker Chambers accused respected diplomat Alger Hiss of spying; hidden microfilms sealed Hiss’s 1950 perjury conviction, boosting Congressman Richard Nixon’s fame."
+                "date": "1950",
+                "title": "Alger Hiss Jailed",
+                "detail": "State Department official Alger Hiss was jailed for perjury over microfilms in a Maryland pumpkin.",
+                "hinge": "A senior diplomat’s conviction made atomic espionage fears feel urgent."
               },
               {
-                "tab_label": "4. The Rosenbergs",
-                "date": "1951–1953",
-                "badge": "Electric Chair",
-                "color": "#7c3aed",
-                "title": "Atomic Spy Trial & Execution",
-                "prose": "Arrested for passing atomic bomb sketches to Moscow, Julius and Ethel Rosenberg were executed in June 1953 despite global clemency pleas—later files proved Julius’s role while Ethel’s remains contested."
+                "date": "June 1953",
+                "title": "The Rosenbergs Executed",
+                "detail": "Julius and Ethel Rosenberg were executed for leaking atomic secrets to Moscow."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Second Red Scare",
+            "title": "How Cold War Panic Escalated (1949–1953)",
+            "placement": "stage",
+            "prose_hash": "0c3c938e38c8"
           }
         },
         {
@@ -11905,46 +11793,34 @@ window.UNIT_DATA = {
           "level_4": "Rosa Parks’s 1955 arrest launched the 381-day Montgomery Bus Boycott led by Martin Luther King Jr. until courts banned bus segregation; in 1957, Governor Faubus blocked nine Black teenagers at Little Rock Central High, forcing Eisenhower to send paratroopers.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Grassroots Strategy",
-            "title": "How Non-Violent Direct Action Defeated Jim Crow (1955–1963)",
-            "default_index": 0,
-            "caption": "Step through the four disciplined protest campaigns that put racist violence on national television.",
-            "so_what": "By meeting white mobs and police dogs calmly without hitting back, campaigners won northern sympathy and made federal inaction impossible.",
-            "steps": [
+            "discussion_prompt": "Was televised white violence or disciplined Black organisation more decisive in forcing federal civil rights laws?",
+            "layout": "ripple",
+            "eyebrow": "Non-Violent Direct Action",
+            "title": "How Peaceful Protest Escalated into Federal Civil Rights Laws",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. Montgomery",
-                "date": "1955–1956",
-                "badge": "381-Day Boycott",
-                "color": "#0284c7",
-                "title": "Rosa Parks & Bus Desegregation",
-                "prose": "After Jo Ann Robinson’s Women’s Political Council launched leaflets following Rosa Parks’s arrest, forty thousand Black riders carpooled or walked for 381 days until the Supreme Court outlawed segregated buses."
+                "detail": "Forty thousand walked or carpooled in Montgomery for 381 days, while TV forced Eisenhower to guard Little Rock.",
+                "horizon": "Immediate (1955–1957)",
+                "title": "Boycotts and Federal Troops"
               },
               {
-                "tab_label": "2. Little Rock",
-                "date": "Sept 1957",
-                "badge": "101st Airborne",
-                "color": "#b45309",
-                "title": "The Little Rock Nine",
-                "prose": "When Arkansas Governor Orval Faubus deployed state troops to bar nine Black pupils from Central High School, shocking TV footage forced reluctant President Eisenhower to send 1,000 US paratroopers to escort them."
+                "detail": "Seventy thousand students joined SNCC Sit-Ins, and CORE’s Freedom Rides forced Robert Kennedy to send federal marshals.",
+                "horizon": "Youth Wave (1960–1961)",
+                "title": "Sit-Ins and Freedom Rides"
               },
               {
-                "tab_label": "3. Sit-Ins",
-                "date": "Feb 1960",
-                "badge": "70,000 Students",
-                "color": "#059669",
-                "title": "Greensboro & Youth Direct Action",
-                "prose": "Four Black freshmen sat calmly at a whites-only Woolworth lunch counter in Greensboro; within months seventy thousand students joined Sit-Ins via SNCC, desegregating counters across over a hundred towns."
+                "detail": "Televised Birmingham police brutality shocked northerners, before 250,000 rallied at Washington’s Lincoln Memorial.",
+                "horizon": "National Crisis (1963)",
+                "title": "Birmingham and Washington"
               },
               {
-                "tab_label": "4. Freedom Rides",
-                "date": "May 1961",
-                "badge": "Anniston Firebomb",
-                "color": "#dc2626",
-                "title": "Testing Federal Bus Orders",
-                "prose": "CORE’s mixed-race Freedom Riders rode interstate buses south to enforce Supreme Court rules; Klan mobs firebombed their bus in Anniston, forcing Bobby Kennedy to enforce federal desegregation."
+                "detail": "The 1964 and 1965 Acts ended legal Jim Crow, lifting Mississippi Black voter registration from 7% to nearly 60%.",
+                "horizon": "Long-Term (1964–1965)",
+                "title": "Civil and Voting Rights"
               }
-            ]
+            ],
+            "prose_hash": "bf0a2b5ad90a"
           }
         },
         {
@@ -13227,46 +13103,39 @@ window.UNIT_DATA = {
           "level_4": "Leading spokesperson for the Nation of Islam (Black Muslims), Malcolm X dismissed non-violence as humiliating when police attacked peaceful protesters, urging Black pride, self-reliance, and self-defence \"by any means necessary\" until his 1965 assassination.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Movement Split",
-            "title": "Two Rival Paths to Equality: Non-Violence vs Malcolm X & Black Power",
-            "default_index": 0,
-            "caption": "Compare the goals, methods, and geographic appeal of integrationists and Black nationalists.",
-            "so_what": "Civil Rights laws had ended southern segregation by 1965, yet failed to fix northern unemployment, bad housing, or police brutality.",
-            "steps": [
+            "discussion_prompt": "Why did Malcolm X’s message appeal more in northern ghettos than King’s non-violence?",
+            "layout": "clash",
+            "eyebrow": "Competing Civil Rights Visions",
+            "rows": [
               {
-                "tab_label": "1. Geography",
-                "date": "North vs South",
-                "badge": "Ghetto Poverty",
-                "color": "#0284c7",
-                "title": "Southern Laws vs Northern Cities",
-                "prose": "Southern laws already barred Black voters, so King targeted legal Jim Crow; in Chicago, New York, and Los Angeles, Black residents already voted yet faced slum housing and joblessness."
+                "a": "Focused on overturning racist southern laws.",
+                "b": "Addressed northern ghetto poverty and Black pride.",
+                "criterion": "Main Focus"
               },
               {
-                "tab_label": "2. Strategy",
-                "date": "Turn the Cheek?",
-                "badge": "Self-Defence",
-                "color": "#dc2626",
-                "title": "Non-Violence vs Armed Self-Defence",
-                "prose": "King preached Christian non-violence to win white consciences; Malcolm X declared it foolish to stay peaceful when attacked, advocating self-defence \"by any means necessary\"."
+                "a": "Pursued peaceful integration within American society.",
+                "b": "Rejected integration; built independent Black-owned shops.",
+                "criterion": "Integration"
               },
               {
-                "tab_label": "3. Integration",
-                "date": "Separatism",
-                "badge": "Black Pride",
-                "color": "#b45309",
-                "title": "Shared America vs Black Independence",
-                "prose": "While King sought multiracial integration, the Nation of Islam preached Black separatism, self-owned shops, and shedding \"slave names\" for an \"X\"."
+                "a": "Told protesters to love attackers through strict non-violence.",
+                "b": "Called non-violence defenceless against Klan bombs and police clubs.",
+                "criterion": "Methods"
               },
               {
-                "tab_label": "4. Legacy",
-                "date": "1964–1965 Shift",
-                "badge": "Assassination",
-                "color": "#7c3aed",
-                "title": "Malcolm X’s Evolution & Murder",
-                "prose": "After leaving the Nation of Islam and visiting Mecca in 1964, Malcolm X grew open to multiracial allies—before rivals assassinated him in Harlem in February 1965."
+                "a": "Continued leading non-violent civil rights campaigns.",
+                "b": "Broke with the Nation of Islam in 1964; assassinated in Harlem, February 1965.",
+                "criterion": "1964–1965 Shift"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Martin Luther King Jr.",
+              "b": "Malcolm X and Black Muslims"
+            },
+            "outcome": "Malcolm X gave voice to northern frustration beyond southern law reforms.",
+            "title": "King versus Malcolm X and the Nation of Islam",
+            "placement": "stage",
+            "prose_hash": "873d90c046f6"
           }
         },
         {
@@ -13304,46 +13173,34 @@ window.UNIT_DATA = {
           "level_4": "During June 1966’s Meredith March, SNCC chair Stokely Carmichael rejected slow integration, rallying crowds behind \"Black Power\"—urging African Americans to control their own schools, politics, and businesses while celebrating \"Black is Beautiful\" pride.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Ideology Breakdown",
-            "title": "What Did ‘Black Power’ Mean in Practice (1966–1970)?",
-            "default_index": 0,
-            "caption": "Explore the four connected pillars championed by Stokely Carmichael and Black Power activists.",
-            "so_what": "Even as white voters grew frightened by militant rhetoric, Black Power built enduring cultural confidence and political office-holding.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Politics",
-                "date": "Own Decisions",
-                "badge": "Independent Voice",
-                "color": "#0284c7",
-                "title": "Black Voters & Black Mayors",
-                "prose": "Carmichael urged Black communities to elect their own independent representatives rather than begging liberal white northern politicians for favours."
+                "badge": "Catalyst",
+                "summary": "After James Meredith was shot in Mississippi, SNCC chairman Stokely Carmichael rejected begging for white sympathy.",
+                "title": "Greenwood Rally (June 1966)"
               },
               {
-                "tab_label": "2. Economics",
-                "date": "Local Control",
-                "badge": "Black Businesses",
-                "color": "#059669",
-                "title": "Controlling Neighbourhood Wealth",
-                "prose": "Activists demanded Black ownership of inner-city shops, banks, and schools so profits stayed inside Black neighbourhoods instead of draining to white landlords."
+                "badge": "Politics and Economy",
+                "summary": "Black Power meant African Americans controlling their own schools, businesses, and independent politics without white leaders.",
+                "title": "Independent Community Control"
               },
               {
-                "tab_label": "3. Culture",
-                "date": "Pride & Identity",
-                "badge": "Black is Beautiful",
-                "color": "#b45309",
-                "title": "Celebrating African Heritage",
-                "prose": "Millions embraced natural Afro hairstyles, African clothing, James Brown’s \"Say It Loud—I’m Black and I’m Proud\", and the push for Black Studies inside universities."
+                "badge": "Culture",
+                "summary": "Cultural pride surged behind 'Black is Beautiful', Afro hairstyles, and new Black History courses.",
+                "title": "Black Is Beautiful"
               },
               {
-                "tab_label": "4. Pushback",
-                "date": "White Backlash",
-                "badge": "Split Movement",
-                "color": "#dc2626",
-                "title": "Alienating Moderate Allies",
-                "prose": "Alarmed by armed rhetoric, many northern white liberals withdrew financial support from SNCC and CORE, widening splits with King’s older SCLC."
+                "badge": "Backlash",
+                "summary": "SNCC and CORE expelled white leaders, while alarmed white voters turned sharply against further civil rights concessions.",
+                "title": "White Resistance Hardens"
               }
-            ]
+            ],
+            "discussion_prompt": "Did expelling white leaders strengthen Black independence in 1966, or cost the movement vital political allies?",
+            "layout": "matrix",
+            "eyebrow": "Stokely Carmichael and Black Power",
+            "title": "Four Dimensions of Black Power (June 1966 Onwards)",
+            "placement": "stage",
+            "prose_hash": "40fb60ace170"
           }
         },
         {
@@ -14525,46 +14382,35 @@ window.UNIT_DATA = {
           "level_4": "In 1963, Congress passed the Equal Pay Act while Betty Friedan’s \"The Feminine Mystique\" exposed suburban boredom as \"the problem that has no name\"; in 1966 she co-founded NOW to fight job discrimination and win childcare and equality.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Women’s Liberation Engine",
-            "title": "How Second-Wave Feminism Transformed Women’s Rights (1963–1973)",
-            "default_index": 0,
-            "caption": "Step through the four milestones from 1963’s workplace debates to 1973’s Supreme Court ruling.",
-            "so_what": "While women won historic legal rights in pay, education, and bodily autonomy, fierce conservative resistance stalled the Equal Rights Amendment.",
-            "steps": [
+            "discussion_prompt": "Did 1963–1973 laws truly transform women’s equality, or did the stalled ERA show deeper limits?",
+            "shift_nodes": [
               {
-                "tab_label": "1. 1963 Pay & Book",
-                "date": "Catalyst Year",
-                "badge": "59 Cents / $1",
-                "color": "#0284c7",
-                "title": "Equal Pay Act & Betty Friedan",
-                "prose": "Working women earned just 59 cents for every male dollar. In 1963, JFK signed the Equal Pay Act while Betty Friedan’s bestselling book named suburban housewives’ quiet unhappiness."
+                "date": "1963",
+                "detail": "The Equal Pay Act targeted identical-job pay, while Betty Friedan’s book named suburban housewives’ unhappiness.",
+                "title": "Equal Pay and Friedan"
               },
               {
-                "tab_label": "2. 1964 & 1966 NOW",
-                "date": "Organisation",
-                "badge": "Legal Pressure",
-                "color": "#7c3aed",
-                "title": "Title VII & Founding of NOW",
-                "prose": "When federal officials ignored sex discrimination under Title VII of the 1964 Civil Rights Act, Betty Friedan and Pauli Murray founded NOW in 1966 to file lawsuits and lobby Congress."
+                "date": "1966",
+                "detail": "After officials laughed off 1964 sex-equality rules, Friedan and Pauli Murray co-founded NOW, topping forty thousand members.",
+                "title": "Founding of NOW"
               },
               {
-                "tab_label": "3. Protest & Liberation",
-                "date": "1968–1972",
-                "badge": "1970 Strike",
-                "color": "#059669",
-                "title": "Women’s Liberation & Title IX",
-                "prose": "Younger activists challenged Miss America beauty pageants and marched fifty thousand strong on Fifth Avenue in 1970; in 1972, Title IX banned sex bias across federally funded university courses and sport."
+                "date": "1970–1972",
+                "detail": "Fifty thousand marched down Fifth Avenue in 1970, and 1972’s Title IX barred sex bias in universities.",
+                "title": "Marches and Title IX"
               },
               {
-                "tab_label": "4. ERA & Roe (1973)",
-                "date": "1972–1973",
-                "badge": "Court & Stop-ERA",
-                "color": "#dc2626",
-                "title": "Equal Rights Amendment & Roe v. Wade",
-                "prose": "Congress approved the Equal Rights Amendment in 1972 before Phyllis Schlafly’s conservative campaign halted state ratification, while Roe v. Wade (1973) established constitutional abortion rights."
+                "date": "January 1973",
+                "detail": "Ruling seven-to-two, the Supreme Court struck down state bans to protect early-pregnancy abortion.",
+                "title": "Roe v. Wade"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Second-Wave Feminism (1963–1973)",
+            "title": "Legal Breakthroughs and Unfinished Equality for Women",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Phyllis Schlafly’s STOP ERA campaign left the Equal Rights Amendment three states short, while wage gaps persisted.",
+            "prose_hash": "c2c860e2f4be"
           }
         },
         {

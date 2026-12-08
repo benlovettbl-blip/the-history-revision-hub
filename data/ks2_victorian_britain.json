@@ -2200,82 +2200,31 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Three Laws That Saved Working Children (1833–1847)",
-            "default_index": 0,
-            "caption": "Tap each law to see how Parliament step by step rescued children from exhausting mills and dark coal pits.",
-            "items": [
+            "discussion_prompt": "Why were paid Factory Inspectors needed to make these new laws work?",
+            "placement": "stage",
+            "layout": "domino",
+            "nodes": [
               {
-                "tab_label": "1. 1833 Factory Act",
-                "title": "No Under-Nines in Textile Mills + Paid Inspectors!",
-                "dates": "Passed 1833 • Textile Factories",
-                "badge": "First Inspectors",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Age Rule",
-                    "value": "Banned children under nine from working in cotton and wool mills"
-                  },
-                  {
-                    "label": "Schooling Rule",
-                    "value": "Children aged nine to thirteen had to receive two hours of school daily"
-                  },
-                  {
-                    "label": "Big Breakthrough",
-                    "value": "Appointed four paid Factory Inspectors to enter mills and fine cheats"
-                  }
-                ],
-                "takeaway": "Hiring independent paid Factory Inspectors meant factory owners could no longer simply ignore Parliament’s rules!"
+                "date": "1833",
+                "title": "Paid Factory Inspectors",
+                "detail": "Earlier 1833 laws sent paid, independent Factory Inspectors to check the mills.",
+                "hinge": "Printed 1842 pit drawings shocked MPs into taking the next step."
               },
               {
-                "tab_label": "2. 1842 Mines Act",
-                "title": "Lord Shaftesbury Bans Under-Tens Underground!",
-                "dates": "Passed August 1842 • Coal Mines",
-                "badge": "Out of the Dark",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Spark",
-                    "value": "Shocking 1842 Royal Commission testimonies and woodcuts of child trappers"
-                  },
-                  {
-                    "label": "Legal Ban",
-                    "value": "Banned ALL women and girls, plus every boy under age ten, underground"
-                  },
-                  {
-                    "label": "Champion",
-                    "value": "Led through Parliament by Anthony Ashley-Cooper, 7th Earl of Shaftesbury"
-                  }
-                ],
-                "takeaway": "Eight-year-old trappers like Sarah Gooder never legally sat in pitch-black British coal tunnels again!"
+                "date": "1842",
+                "title": "Shaftesbury’s Mines Act",
+                "detail": "Lord Shaftesbury banned women, girls, and boys under ten from working underground.",
+                "hinge": "Next, reformers worked to cut long daily shifts inside the mills."
               },
               {
-                "tab_label": "3. 1847 Ten Hours Act",
-                "title": "Capping Exhausting Mill Shifts at Ten Hours",
-                "dates": "Passed 1847 • Women and Under-18s",
-                "badge": "Shorter Shifts",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "New Cap",
-                    "value": "Limited women and young people aged thirteen to eighteen to 10 hours a day"
-                  },
-                  {
-                    "label": "Weekend Gain",
-                    "value": "Paved the way for Saturday afternoon half-holidays across mill towns"
-                  },
-                  {
-                    "label": "Next Step",
-                    "value": "Later laws banned boy chimney sweeps (1875) and required school (1880)"
-                  }
-                ],
-                "takeaway": "Step by step across forty years, new laws swapped twelve-hour factory exhaustion for childhood schooling."
+                "date": "1847",
+                "title": "The Ten Hours Act",
+                "detail": "Shifts were capped at ten hours, and Sir Titus Salt built clean Saltaire."
               }
-            ]
+            ],
+            "eyebrow": "Reform Steps",
+            "title": "Laws That Protected Working Children",
+            "prose_hash": "d12349ac15b5"
           }
         },
         {
@@ -5116,82 +5065,33 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Two Victorian Worlds: Rich Villa Parlour vs Back-to-Back Terrace",
-            "default_index": 0,
-            "caption": "Tap each home tab to compare how rich, servant, and working-class families lived side by side in 1890.",
-            "items": [
+            "discussion_prompt": "Which daily job in a back-to-back house sounds hardest, and why?",
+            "sides": {
+              "a": "Rich Brick Villas",
+              "b": "Back-to-Back Houses"
+            },
+            "rows": [
               {
-                "tab_label": "1. Rich Suburban Villa",
-                "title": "Velvet Parlours, Nurseries and Indoor Bathrooms",
-                "dates": "Wealthy Factory Owners & Professionals",
-                "badge": "Upstairs Comfort",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Rooms & Heating",
-                    "value": "Ten or more rooms with marble fireplaces, gas or electric chandeliers, and a top-floor nursery"
-                  },
-                  {
-                    "label": "Water & Hygiene",
-                    "value": "Piped hot water, indoor flushing toilet, and enamelled cast-iron bathtub"
-                  },
-                  {
-                    "label": "Family Evenings",
-                    "value": "Singing round the parlour piano, magic-lantern slides, and leather storybooks"
-                  }
-                ],
-                "takeaway": "Wealthy Victorian homes enjoyed new plumbing, bright lighting, and spacious gardens first!"
+                "a": "Rich families lived in brick villas with indoor comforts.",
+                "b": "Poor families rented cramped back-to-back houses with no garden.",
+                "criterion": "Living Space"
               },
               {
-                "tab_label": "2. Downstairs Servants",
-                "title": "5:30am Scullery Ranges and Ringing Wall Bells",
-                "dates": "Over 1.5 Million Domestic Servants by 1891",
-                "badge": "Below Stairs",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Biggest Female Job",
-                    "value": "Domestic service was the single commonest job for Victorian teenage girls and women"
-                  },
-                  {
-                    "label": "Daily Chores",
-                    "value": "Black-leading iron grates, hauling coal buckets upstairs, scrubbing steps, and cooking"
-                  },
-                  {
-                    "label": "Sleeping Quarters",
-                    "value": "Small cold attic bedrooms at the very top of the house with one half-day off"
-                  }
-                ],
-                "takeaway": "Every spotless rich Victorian parlour relied on exhausting daily labour by downstairs maids and cooks."
+                "a": "Wealthy families washed inside using their own indoor baths.",
+                "b": "Mothers boiled kettles for a Friday tin bath by the fire.",
+                "criterion": "Bath Time"
               },
               {
-                "tab_label": "3. Back-to-Back Terrace",
-                "title": "Tin Baths by the Grate and Shared Courtyard Taps",
-                "dates": "Mill, Dock and Factory Families",
-                "badge": "Working Courts",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Brick Layout",
-                    "value": "Three walls shared with neighbours—only one front door and front windows, zero garden"
-                  },
-                  {
-                    "label": "Friday Bath Night",
-                    "value": "Families heated pans on the coal range to share one galvanised tin bath by the fire"
-                  },
-                  {
-                    "label": "Shared Yard",
-                    "value": "Six to ten families queued at one cold outdoor standpipe tap and brick earth-privies"
-                  }
-                ],
-                "takeaway": "Despite rising wages by 1900, overcrowded housing remained Victorian Britain’s biggest unfinished reform!"
+                "a": "Jangling wall bells summoned servants working below stairs.",
+                "b": "Neighbours queued outside at a cold standpipe tap and brick privies.",
+                "criterion": "Water & Help"
               }
-            ]
+            ],
+            "title": "Rich Villas vs Back-to-Back Houses (1890s)",
+            "layout": "clash",
+            "eyebrow": "Two Worlds",
+            "placement": "stage",
+            "prose_hash": "a28f93437770"
           }
         },
         {

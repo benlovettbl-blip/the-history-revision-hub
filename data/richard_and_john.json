@@ -487,45 +487,40 @@
           "level_4": "Barons split their royal fiefs among roughly 5,000 mounted knights so they could raise heavy cavalry quotas owed to the king while governing distant shire manors efficiently.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Governance Guide",
-            "title": "Four Tiers of Feudal Landholding & Obligation",
-            "default_index": 0,
-            "caption": "Step down the ladder from Westminster Hall to an open-field village strip.",
-            "steps": [
+            "discussion_prompt": "Did paying cash instead of sending knights strengthen or weaken the king's feudal bond with his barons?",
+            "right_flow": "Homage, Knights & Duty Upward",
+            "layout": "pyramid",
+            "eyebrow": "Feudal Land & Obligation",
+            "left_flow": "Land & Manors Granted Downward",
+            "tiers": [
               {
-                "tab_label": "1. The Crown",
-                "date": "Ultimate Owner",
-                "badge": "Apex of Realm",
-                "color": "#b45309",
-                "title": "King Owns All Land & Grants Fiefs",
-                "prose": "Both Richard I and John claimed legal ownership over all England, rewarding loyal magnates with vast scattered estates while keeping royal castles and rich manors."
+                "rank": "1",
+                "title": "The Monarch",
+                "role": "Owned every English acre by law, granting huge blocks of land to loyal magnates.",
+                "badge": "Roughly One-Fifth Held"
               },
               {
-                "tab_label": "2. Barons & Bishops",
-                "date": "Tenants-in-Chief",
-                "badge": "~200 Great Magnates",
-                "color": "#dc2626",
-                "title": "Holding Great Honours Across Shires",
-                "prose": "Major barons and ecclesiastical prelates held estates across multiple counties in return for supplying fixed quotas of armed knights whenever the monarch summoned the feudal host."
+                "rank": "2",
+                "title": "Barons & Senior Bishops",
+                "role": "Knelt bareheaded in homage, owing quotas of thirty, fifty, or a hundred armed knights.",
+                "badge": "~200 Tenants-in-Chief"
               },
               {
-                "tab_label": "3. Local Knights",
-                "date": "Undertenants",
-                "badge": "~5,000 Landed Warriors",
-                "color": "#0284c7",
-                "title": "Defending Castles & Serving Shires",
-                "prose": "Knights received smaller manor fiefs to pay for warhorses, mail armour, and lances, riding for forty days a year or presiding over manor courts at home."
+                "rank": "3",
+                "title": "Local Knights",
+                "role": "Held manor holdings to fund chainmail, helmets, shields, and chargers, or sent cash payments.",
+                "badge": "~5,000 Knight's Fees"
               },
               {
-                "tab_label": "4. Villeins & Freemen",
-                "date": "Peasant Majority",
-                "badge": "Over 85% of Population",
-                "color": "#059669",
-                "title": "Farming Arable Strips for Protection",
-                "prose": "Peasants tilled their lord’s fields and ground grain at his mill in exchange for village strips, shelter, and protection against famine or local banditry."
+                "rank": "4",
+                "title": "Village Peasants",
+                "role": "Received sub-divided peasant holdings within manors, anchoring a chain of personal duty downward.",
+                "badge": "Base of Every Shire"
               }
-            ]
+            ],
+            "title": "Four Tiers of the Feudal Ladder",
+            "placement": "stage",
+            "prose_hash": "42ab7485f79c"
           }
         },
         {
@@ -1773,45 +1768,37 @@
           "level_4": "As Henry II’s eldest surviving son, Richard had an overwhelming hereditary claim and secured power rapidly when freed queen mother Eleanor toured England, freed political prisoners, and rewarded barons.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Succession Crisis Briefing",
-            "title": "How Richard Secured England in Twelve Weeks (Summer 1189)",
-            "default_index": 0,
-            "caption": "Follow the four swift moves that handed thirty-two-year-old Richard a peaceful crown.",
-            "steps": [
+            "discussion_prompt": "Was gifting John six rich English counties clever diplomacy or a dangerous mistake by Richard?",
+            "nodes": [
               {
-                "tab_label": "1. Undisputed Heir",
                 "date": "July 1189",
-                "badge": "Eldest Surviving Son",
-                "color": "#b45309",
-                "title": "Henry II Dies at Chinon",
-                "prose": "With his elder brother Henry the Young King already dead (1183), Richard was Henry II’s eldest surviving son and undisputed heir to England, Normandy, and Anjou."
+                "title": "Undisputed Eldest Son",
+                "detail": "When Henry II died at Chinon, English barons recognised thirty-one-year-old Richard despite his earlier rebellion.",
+                "hinge": "Freed his mother"
               },
               {
-                "tab_label": "2. Eleanor’s Progress",
-                "date": "July–Aug 1189",
-                "badge": "Royal Mother Freed",
-                "color": "#dc2626",
-                "title": "Eleanor of Aquitaine Holds the Realm",
-                "prose": "Released by Richard after years of captivity under Henry II, redoubtable sixty-seven-year-old Queen Eleanor rode across England taking barons’ loyalty oaths before Richard crossed the Channel."
+                "date": "Summer 1189",
+                "title": "Eleanor Gathers Oaths",
+                "detail": "Released after sixteen years of house arrest, Eleanor of Aquitaine crossed to England securing baronial oaths.",
+                "hinge": "Secured allies"
               },
               {
-                "tab_label": "3. Treasury & Allies",
-                "date": "Aug 1189",
-                "badge": "Strategic Generosity",
-                "color": "#0284c7",
-                "title": "Buying Off Rivals with Lands & Castles",
-                "prose": "Richard charmed England by sealing Winchester’s treasury, showering half-brother Geoffrey with York’s archbishopric, and granting younger brother John vast English counties and rich estates."
+                "date": "Summer 1189",
+                "title": "Rewards & Loyal Officials",
+                "detail": "Richard married off wealthy heiresses, kept William Marshal, and gifted brother John six rich counties.",
+                "hinge": "Cleared the path"
               },
               {
-                "tab_label": "4. Solemn Coronation",
-                "date": "3 Sept 1189",
-                "badge": "Westminster Abbey",
-                "color": "#059669",
-                "title": "Crowned Amid Splendour & Tragedy",
-                "prose": "Crowned in magnificent ceremony at Westminster, Richard confirmed baronial privileges before raising vast funds—selling offices for cash—to launch the Third Crusade."
+                "date": "September 1189",
+                "title": "Westminster Coronation",
+                "detail": "With potential rivals bought off and loyalists in place, Richard took England's crown peacefully."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Succession Briefing",
+            "title": "How Richard Secured England in Summer 1189",
+            "placement": "stage",
+            "prose_hash": "51396fc877ec"
           }
         },
         {
@@ -3089,45 +3076,34 @@
           "level_4": "During King John’s continued presence in England (especially after 1204), he toured tirelessly across shires, heard lawsuits personally, audited sheriffs closely, and squeezed feudal dues without baronial breathing space.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Governance Guide",
-            "title": "Two Contrasting Styles: Absent Richard vs Present John",
-            "default_index": 0,
-            "caption": "Compare how distance insulated Richard I while relentless presence magnified hatred of John.",
-            "steps": [
+            "discussion_prompt": "Why did medieval barons often prefer an absent warrior king over an active, detail-focused ruler?",
+            "layout": "clash",
+            "eyebrow": "Royal Governance Contrast",
+            "rows": [
               {
-                "tab_label": "1. Absent Authority (1189–99)",
-                "date": "Delegated Trust",
-                "badge": "Walter & Fitz Peter",
-                "color": "#0284c7",
-                "title": "Strong Justiciars Shielded the Monarch",
-                "prose": "During Richard’s absence, barons blamed harsh taxes on royal ministers rather than the heroic crusader king himself, preserving reverence for the Crown."
+                "a": "Fought abroad for most of his reign, leaving England under trusted deputies.",
+                "b": "Confined mainly after 1204, riding across counties at thirty miles a day.",
+                "criterion": "Royal Presence"
               },
               {
-                "tab_label": "2. Travel Inside England (1199–1216)",
-                "date": "Restless Progresses",
-                "badge": "40+ Miles Per Day",
-                "color": "#b45309",
-                "title": "King John Never Stayed Still",
-                "prose": "Especially after 1204, John travelled across England up to fifteen times a month, bringing court wagons, judges, and sharp-eyed royal clerks straight to baronial doorsteps."
+                "a": "After Longchamp fell (1191), Hubert Walter and Geoffrey fitz Peter ran Latin writs.",
+                "b": "Clerks tracked every royal letter on Chancery Rolls while John audited accounts.",
+                "criterion": "Officials & Records"
               },
               {
-                "tab_label": "3. Close Law Courts",
-                "date": "King’s Bench",
-                "badge": "Direct Royal Justice",
-                "color": "#059669",
-                "title": "Accessible Courts for Lesser Landowners",
-                "prose": "John sat personally alongside judges, offering clear records (Charter, Patent, and Close Rolls) and fair hearings to knights who paid legal fees, yet alienating earls."
-              },
-              {
-                "tab_label": "4. Unfiltered Resentment",
-                "date": "Zero Buffer Left",
-                "badge": "Personal Blame",
-                "color": "#dc2626",
-                "title": "Every Grievance Landed Directly on John",
-                "prose": "Because John meddled in person with every sheriff account and noble marriage, angry barons could no longer blame bad advisers—they blamed the king himself."
+                "a": "Reliable royal machinery funded wars and ransom without turning earls against Richard.",
+                "b": "Knights welcomed fairer courts, yet earls felt suffocated by face-to-face demands.",
+                "criterion": "Impact on Subjects"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Absent Richard (1189–99)",
+              "b": "Present John (1199–1216)"
+            },
+            "outcome": "Constant presence stripped away any buffer, landing every tax grievance directly on John.",
+            "title": "Absent Richard vs Present King John",
+            "placement": "stage",
+            "prose_hash": "243be6c52a00"
           }
         },
         {
@@ -4424,37 +4400,35 @@
           "level_4": "Legally classified as the king’s direct property, Jews in Medieval England enjoyed royal protection and lived outside Church bans on Christian usury, allowing them to become vital moneylenders funding nobles, towns, and monastic building.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Legal & Economic Position",
-            "title": "How Medieval Jewish Communities Were Positioned in Law & Finance",
-            "default_index": 0,
-            "caption": "Follow how legal isolation, Church rules, and royal protection interacted.",
-            "steps": [
+            "discussion_prompt": "Did royal protection safeguard English Jewish communities, or primarily safeguard the Crown's own source of silver?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Legal Status",
-                "date": "King’s Wards",
-                "badge": "Direct Crown Property",
-                "color": "#6d28d9",
-                "title": "Excluded from Feudal Homage Yet Protected by Crown",
-                "prose": "Because Jews could not swear Christian feudal oaths, they could not own normal farming fiefs or join town merchant guilds; law treated them and all their goods as the king’s personal property."
+                "date": "Before 1189",
+                "detail": "As Church rules banned Christian interest, Aaron of Lincoln and Jewish lenders financed knights and abbots.",
+                "title": "Protected Moneylenders"
               },
               {
-                "tab_label": "2. Why Moneylending?",
-                "date": "Church Usury Ban",
-                "badge": "Credit Monopoly",
-                "color": "#0284c7",
-                "title": "Christian Law Forbade Interest on Loans",
-                "prose": "The Catholic Church denounced charging interest (usury) as mortal sin for Christians, turning Jewish financiers into vital bankers funding crusades, stone castles, and nine Cistercian abbeys."
+                "date": "1189–90",
+                "detail": "Crusading rumours and indebted knight Richard Malebisse triggered killings in London and York Castle.",
+                "title": "Coronation & York Pogroms"
               },
               {
-                "tab_label": "3. Crown Backlash & Record",
-                "date": "Exchequer of the Jews",
-                "badge": "1194 Registry",
-                "color": "#b45309",
-                "title": "Every Jewish Bond Locked Inside Royal Chests",
-                "prose": "When a rich creditor like Aaron of Lincoln died (1186), the king seized his unpaid Christian debts directly—creating the 1194 Archa system storing copies of every loan in royal coffers."
+                "date": "1194",
+                "detail": "After burned York bonds, Hubert Walter locked loan copies inside town archae chests to tax debts.",
+                "title": "Exchequer of the Jews"
+              },
+              {
+                "date": "1210",
+                "detail": "John arrested England's Jewish community for 66,000 marks, pulling a Bristol merchant's tooth daily.",
+                "title": "Bristol Tallage & Torture"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Law, Credit & Exploitation",
+            "title": "Jewish Communities Under the Crown, 1189–1216",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Throughout 1189–1216, England's roughly four thousand Jews remained direct royal property, barred from guilds and land.",
+            "prose_hash": "3850ce829415"
           }
         },
         {
@@ -5877,37 +5851,34 @@
           "level_4": "Attitudes in England mixed genuine religious awe—shown by thousands flocking to Archbishop Baldwin’s sermons—with hesitation over danger and resentment toward heavy crusading taxes like the 1188 Saladin Tithe.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Public Opinion Gauge",
-            "title": "Mixed Attitudes Across England Toward the Crusades",
-            "default_index": 0,
-            "caption": "Explore why enthusiasm, anxiety, and tax anger coexisted in 1188–90.",
-            "steps": [
+            "discussion_prompt": "Why could devout English Christians mourn Jerusalem's fall yet still resent paying the Saladin Tithe?",
+            "layout": "clash",
+            "eyebrow": "English Public Opinion",
+            "rows": [
               {
-                "tab_label": "1. Genuine Piety & Shock",
-                "date": "1187–88 News",
-                "badge": "Loss of the Cross",
-                "color": "#b91c1c",
-                "title": "Horror at Jerusalem’s Fall",
-                "prose": "When news reached England in autumn 1187 that Saladin had shattered the Crusader army at Hattin and captured Jerusalem and the True Cross, parish bells tolled in grief."
+                "a": "Church bells tolled in grief after Jerusalem and the True Cross fell.",
+                "b": "Older barons and London merchants hesitated over a 3,000-mile sea voyage.",
+                "criterion": "Reaction to 1187"
               },
               {
-                "tab_label": "2. Preaching Revival",
-                "date": "Spring 1188",
-                "badge": "Baldwin’s Tour",
-                "color": "#0284c7",
-                "title": "Three Thousand Vows in Wales Alone",
-                "prose": "Archbishop Baldwin of Canterbury toured Wales and England with chronicler Gerald of Wales, persuading crowds—even reluctant wives clutching cloaks—to witness three thousand men take the cross."
+                "a": "Baldwin of Canterbury and Gerald of Wales inspired 3,000 Welshmen to vow.",
+                "b": "Many wealthy laymen chose to stay in England rather than sail east.",
+                "criterion": "Public Response"
               },
               {
-                "tab_label": "3. Tax Resentment & Delay",
-                "date": "1188–90",
-                "badge": "Saladin Tithe",
-                "color": "#b45309",
-                "title": "Squeezing Those Who Stayed Home",
-                "prose": "Subjects who stayed behind had to pay the crushing 1188 Saladin Tithe—one-tenth of rents and moveables—while shrewd merchants saw crusades as an expensive gamble."
+                "a": "Devout subjects saw the struggle as sacred duty worthy of sacrifice.",
+                "b": "The 1188 Saladin Tithe took one-tenth of goods, sparking bitter tax complaints.",
+                "criterion": "Financial Burden"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Fervent Piety & Preaching",
+              "b": "Doubt & Tax Resentment"
+            },
+            "outcome": "Genuine religious shock coexisted uneasily with resentment among taxpayers staying at home.",
+            "title": "Enthusiasm vs Caution Toward Crusade (1187–88)",
+            "placement": "stage",
+            "prose_hash": "3e2dcf62e801"
           }
         },
         {
@@ -5945,45 +5916,34 @@
           "level_4": "English crusaders went primarily for religious salvation and forgiveness of sins, alongside noble chivalry and family duty, papal freezes on debt interest, and regular silver wages or plunder for ordinary soldiers.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Crusader Motivation Matrix",
-            "title": "Four Distinct Reasons English Men & Women Went on Crusade",
-            "default_index": 0,
-            "caption": "Compare how faith worked alongside loyalty, economics, and adventure.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Saving the Soul",
-                "date": "Prime Motive",
-                "badge": "Forgiveness of Sin",
-                "color": "#b45309",
-                "title": "Fear of Hell & Pope’s Indulgence",
-                "prose": "Medieval Christians lived in daily dread of eternal punishment; freeing Christ’s city Jerusalem offered certain salvation impossible to earn safely in England."
+                "badge": "Spiritual",
+                "summary": "Rescuing Christ's empty tomb under a papal indulgence offered priceless soul insurance against Hell.",
+                "title": "Fear of Hell"
               },
               {
-                "tab_label": "2. Feudal & Family Duty",
-                "date": "Loyal Retinues",
-                "badge": "Following One’s Lord",
-                "color": "#1d4ed8",
-                "title": "Retainers Rode Beside Barons",
-                "prose": "When a great baron or king took the cross, his household knights, squires, grooms, and clerks felt bound by homage and pride to follow him eastward."
+                "badge": "Loyalty",
+                "summary": "Earthly ties pulled household knights, squires, and grooms east beside their earl or bishop.",
+                "title": "Duty to Lords"
               },
               {
-                "tab_label": "3. Debts & Cash Wages",
-                "date": "Economic Pressures",
-                "badge": "Pay & Interest Freeze",
-                "color": "#059669",
-                "title": "Papal Protection & Army Pay",
-                "prose": "Taking the cross paused interest charges on crusaders’ debts (often owed to Jewish lenders), while archers, miners, and sailors earned reliable royal cash pay and hoped for booty."
+                "badge": "Financial",
+                "summary": "Crusader vows froze interest on mortgaged English debts, while sailors and archers earned steady wages.",
+                "title": "Debt Freeze & Pay"
               },
               {
-                "tab_label": "4. Chivalric Adventure",
-                "date": "Warrior Honour",
-                "badge": "Telling the Tale",
-                "color": "#7c3aed",
-                "title": "Fame & Knightly Brotherhood",
-                "prose": "Younger sons with small inheritances longed to prove prowess alongside King Richard, Christendom’s finest soldier, in tales sung across European halls."
+                "badge": "Honour",
+                "summary": "Alongside faith and pay, warriors rode east dreaming of battlefield prowess and chivalric glory.",
+                "title": "Chivalric Glory"
               }
-            ]
+            ],
+            "discussion_prompt": "Could a medieval knight fight for both soul salvation and steady pay without feeling hypocritical?",
+            "layout": "matrix",
+            "eyebrow": "Crusader Motivation",
+            "title": "Four Reasons English Ranks Joined the Crusade",
+            "placement": "stage",
+            "prose_hash": "a40d54ca9cd4"
           }
         },
         {
@@ -7243,37 +7203,29 @@
           "level_4": "Marching south alongside supply ships, Richard protected troops with padded felt armour and strict formation until Hospitallers charged prematurely on 7 September 1191—whereupon Richard led a ferocious heavy cavalry counter-charge that shattered Saladin’s forces.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Tactical Masterclass",
-            "title": "How Richard Beat Heat & Horse-Archers on the Road to Arsuf",
-            "default_index": 0,
-            "caption": "Step through the march and battle tactics that delivered victory on 7 September 1191.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Fleet Lifeline",
-                "date": "Aug 1191",
-                "badge": "Coastal Logistics",
-                "color": "#0284c7",
-                "title": "Marching Tight Beside the Sea",
-                "prose": "Instead of marching into dry inland hills, Richard hugged the Mediterranean shoreline while English ships delivered fresh water, grain, and wounded transport nightly."
+                "badge": "Coastal Supply",
+                "summary": "Marching eighty miles from Acre to Jaffa, English ships delivered salted pork, biscuit, and water.",
+                "title": "Seaborne Lifeline"
               },
               {
-                "tab_label": "2. Iron March Box",
-                "date": "Aug–Sept 1191",
-                "badge": "Three Columns",
-                "color": "#059669",
-                "title": "Crossbows Shielding Knights from Arrows",
-                "prose": "Infantry and Genoese/English crossbowmen marched along the dusty inland flank wearing thick felt coats, soaking up harmless arrows to stop mounted knights wasting horses in rash charges."
+                "badge": "Moving Box",
+                "summary": "Baggage hugged the sea, knights rode inside, and padded crossbowmen shielded columns from horse-archers.",
+                "title": "Disciplined Formation"
               },
               {
-                "tab_label": "3. Arsuf Counter-Punch",
-                "date": "7 Sept 1191",
-                "badge": "Turning Point",
-                "color": "#b91c1c",
-                "title": "Timed Heavy Cavalry Charge",
-                "prose": "When provoked Hospitaller knights finally broke formation outside Arsuf, Richard sounded trumpets across every rank and crashed through Saladin’s tired troops, killing 7,000 foes."
+                "badge": "7 Sept 1191",
+                "summary": "When two Hospitallers charged early at Arsuf, Richard unleashed his cavalry wedge and shattered Saladin's centre.",
+                "title": "Timed Cavalry Wedge"
               }
-            ]
+            ],
+            "discussion_prompt": "Which mattered more at Arsuf: Richard's careful coastal planning or his split-second cavalry decision?",
+            "layout": "matrix",
+            "eyebrow": "Tactical Breakdown",
+            "title": "How Richard Won on the Road to Arsuf",
+            "placement": "stage",
+            "prose_hash": "851fffe3b641"
           }
         },
         {
@@ -8534,45 +8486,37 @@
           "level_4": "Because Richard’s servant flashed gold bezants and costly gloves in an inn near Vienna—and Richard bore an unforgettable grudge from insulting Duke Leopold’s banner at Acre—Austrian guards seized him on 21 December 1192 before selling him to Emperor Henry VI.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Four Links in the Trap",
-            "title": "How One Quarrel at Acre Led to Capture Outside Vienna",
-            "default_index": 0,
-            "caption": "Follow the chain from Acre’s ditch (1191) to Trifels Castle (1193).",
-            "steps": [
+            "discussion_prompt": "Did Richard's own arrogance at Acre cause his capture, or was bad luck at sea mainly to blame?",
+            "nodes": [
               {
-                "tab_label": "1. Insult at Acre (1191)",
-                "date": "July 1191",
-                "badge": "Flag Torn Down",
-                "color": "#dc2626",
-                "title": "Duke Leopold Humiliated",
-                "prose": "When Acre fell, Duke Leopold V of Austria raised his banner beside Richard’s and Philip’s. Furious Richard’s men ripped the Austrian duke’s banner down and stamped it into the mud."
+                "date": "Oct–Dec 1192",
+                "title": "Shipwreck & Disguise",
+                "detail": "Dodging Philip II's traps, Richard wrecked near Aquileia and crept north disguised in woollen cloaks.",
+                "hinge": "Forced to stop"
               },
               {
-                "tab_label": "2. Suspicious Spending",
-                "date": "Dec 1192",
-                "badge": "Erdberg Inn",
-                "color": "#b45309",
-                "title": "A Servant’s Golden Coins Betrayed Him",
-                "prose": "Hiding at Erdberg near Vienna while Richard turned meat on a kitchen spit to pass as a scullion, his page paid innkeepers with Syrian gold coins and flaunted an ornate royal glove."
-              },
-              {
-                "tab_label": "3. Dürnstein Cell",
                 "date": "21 Dec 1192",
-                "badge": "Duke’s Prisoner",
-                "color": "#6d28d9",
-                "title": "Arrested Despite Crusader Immunity",
-                "prose": "Church law banned attacking any returning pilgrim-crusader under pain of excommunication—yet Duke Leopold locked Richard into rocky Dürnstein Castle above the Danube."
+                "title": "Betrayed at Erdberg",
+                "detail": "While Richard turned roasting meat, his servant flashed eastern gold coins and royal-stitched gloves.",
+                "hinge": "Avenged old insult"
               },
               {
-                "tab_label": "4. Imperial Bidding",
+                "date": "Winter 1192",
+                "title": "Dürnstein Castle Cell",
+                "detail": "Ignoring Pope Celestine III's excommunication, Duke Leopold jailed Richard to avenge his trampled Acre banner.",
+                "hinge": "Sold to Emperor"
+              },
+              {
                 "date": "Feb 1193",
-                "badge": "Emperor Henry VI",
-                "color": "#1d4ed8",
-                "title": "Auctioned Between Emperor and Philip II",
-                "prose": "Holy Roman Emperor Henry VI paid Leopold fifty thousand marks to control Europe’s prize hostage at Trifels Castle, squeezing Richard while Philip II bid wildly to keep him jailed."
+                "title": "Bidding at Trifels",
+                "detail": "Emperor Henry VI bought Europe's prize captive, forcing England to outbid Philip II's bribes."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Trap & Betrayal",
+            "title": "From Acre's Grudge to Imperial Captivity, 1192–93",
+            "placement": "stage",
+            "prose_hash": "acd7836c1f0b"
           }
         },
         {
@@ -8610,45 +8554,42 @@
           "level_4": "Hubert Walter and Eleanor of Aquitaine imposed a staggering burden on England: a 25% tax on every layman’s goods and income, 20-shilling knight scutage, one year’s Cistercian abbey wool clip, melted church silver chalices, and heavy Jewish and town tallages.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Exchequer Collection Breakdown",
-            "title": "Five Taxes & Sacrifices That Paid Richard’s Ransom",
-            "default_index": 0,
-            "caption": "See how every group in England carried a crushing share of the burden in 1193–94.",
-            "steps": [
+            "discussion_prompt": "Which English group suffered the heaviest blow from Queen Eleanor and Hubert Walter's ransom taxes?",
+            "layout": "scale",
+            "eyebrow": "Ransom Burden (1193–94)",
+            "title": "Scale of the 150,000-Mark Ransom Across England",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Quarter Tax (25%)",
-                "date": "Lay Goods & Pay",
-                "badge": "Moveables Tax",
-                "color": "#b91c1c",
-                "title": "One-Fourth of Every Subject’s Income & Goods",
-                "prose": "Every baron, knight, merchant, and free peasant paid a brutal quarter (25%) of his annual rent and moveable property into Westminster’s chests."
-              },
-              {
-                "tab_label": "2. Melted Church Treasure",
-                "date": "Cathedrals & Abbots",
-                "badge": "Gold & Silver Plate",
-                "color": "#6d28d9",
-                "title": "Melting Sacred Altar Chalices & Crosses",
-                "prose": "Churches and abbeys yielded treasured golden altar vessels and silver reliquaries (even Durham and Canterbury chalices) to be weighed and struck into stamped silver bars."
-              },
-              {
-                "tab_label": "3. Cistercian Sheep Clip",
-                "date": "1193 Wool Harvest",
-                "badge": "Flemish Export Silver",
                 "color": "#0284c7",
-                "title": "Full Year’s Monastic Wool Crop",
-                "prose": "Because austere Cistercian abbeys like Rievaulx and Fountains owned no gold chalices, they surrendered their entire 1193 raw wool clip for sale across Flanders."
+                "detail": "Gold-poor abbeys like Rievaulx surrendered an entire year's wool clip to Flemish buyers.",
+                "label": "Cistercian 1193 Wool Clip",
+                "percent": 100,
+                "value_label": "100% of Year's Clip"
               },
               {
-                "tab_label": "4. Scutage, Hydage & Tallage",
-                "date": "Every Town & Shires",
-                "badge": "Unsparing Reach",
                 "color": "#b45309",
-                "title": "20s Scutage & 5,000-Mark Northampton Tallage",
-                "prose": "Barons paid 20 shillings scutage per knight’s fee, towns paid tallages, and England’s tiny surviving Jewish community alone paid nearly five thousand silver marks."
+                "detail": "At 150,000 silver marks (£100,000), the ransom exceeded twice normal yearly royal revenue.",
+                "label": "Crown's Yearly Income vs Ransom",
+                "percent": 48,
+                "value_label": "Under 50% of Ransom"
+              },
+              {
+                "color": "#dc2626",
+                "detail": "Every free subject paid one-quarter of annual rent and moveables, plus 20s knight scutage.",
+                "label": "Free Subjects' Property Tax",
+                "percent": 25,
+                "value_label": "25% Rent & Goods"
+              },
+              {
+                "color": "#6d28d9",
+                "detail": "Tiny communities still scarred by 1190 gave five thousand marks alongside melted cathedral chalices.",
+                "label": "Surviving Jewish Communities",
+                "percent": 4,
+                "value_label": "5,000 Marks"
               }
-            ]
+            ],
+            "prose_hash": "89ecf343a528"
           }
         },
         {
@@ -9945,45 +9886,34 @@
           "level_4": "Normandy fell in June 1204 because Philip II commanded richer French taxes, Arthur’s murder shattered Norman barons’ loyalty, and John retreated to England—costing John his continental revenues and trapping him inside England chasing costly reconquest plans.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Causal Collapse & Legacy",
-            "title": "Four Reasons for the Loss of Normandy (1204) & Its Shockwaves",
-            "default_index": 0,
-            "caption": "Trace both why Rouen opened its gates in June 1204 and why 1204 triggered crisis inside England.",
-            "steps": [
+            "discussion_prompt": "Did losing Normandy ruin John mainly through lost money, or through lost respect as a war leader?",
+            "layout": "ripple",
+            "eyebrow": "Collapse & Aftermath",
+            "title": "Shockwaves from the Loss of Normandy (1204)",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. Philip’s Money & Siegecraft",
-                "date": "1200–1204",
-                "badge": "French Surge",
-                "color": "#1d4ed8",
-                "title": "Philip II Outspent & Out-Sieged John",
-                "prose": "Growing royal lands inside France now let Philip II match John’s finances while fielding superior engineers, siege miners, and mercenary crossbows."
+                "detail": "After Arthur's disappearance and John's December 1203 retreat, French climbers stormed Chateau Gaillard on 6 March 1204.",
+                "horizon": "Trigger (1203–04)",
+                "title": "Chateau Gaillard Falls"
               },
               {
-                "tab_label": "2. Barons’ Disgust & John’s Retreat",
-                "date": "1203–1204",
-                "badge": "Fleeing to England",
-                "color": "#dc2626",
-                "title": "Norman Lords Abandoned a Suspected Murderer",
-                "prose": "After Prince Arthur’s 1203 killing and John’s December 1203 flight home, Norman magnates felt safer swearing homage to winning Philip II, surrendering Rouen on 24 June 1204."
+                "detail": "With Normandy's river shield broken, Falaise, Caen, and Rouen surrendered to Philip II by 24 June 1204.",
+                "horizon": "Immediate (June 1204)",
+                "title": "138-Year Union Ends"
               },
               {
-                "tab_label": "3. Shattered Nickname & Lost Cash",
-                "date": "Impact on John",
-                "badge": "‘John Softsword’",
-                "color": "#b45309",
-                "title": "Half the Empire’s Taxes Gone Overnight",
-                "prose": "Mocked across Europe as “Lackland” and “Softsword,” John lost Normandy’s rich customs and estates—putting the entire burden of reconquest taxes squarely onto England."
+                "detail": "Mocked as 'John Lackland' and 'Softsword', John lost half his continental income overnight and lived in England.",
+                "horizon": "Medium-Term",
+                "title": "Half Revenue Lost"
               },
               {
-                "tab_label": "4. Split Nobility Focuses on England",
-                "date": "1204 Onward",
-                "badge": "Forced Choice",
-                "color": "#059669",
-                "title": "Barons Forced to Choose English vs French Homes",
-                "prose": "Philip forced lords to choose one allegiance; Anglo-Norman earls lost ancestral Norman fiefs and stayed permanently focused on English rights, law, and checking John inside England."
+                "detail": "Taxing English barons mercilessly to hire French mercenaries for reconquest lit the direct fuse toward 1215 rebellion.",
+                "horizon": "Long-Term (1215)",
+                "title": "Relentless Reconquest Taxes"
               }
-            ]
+            ],
+            "prose_hash": "0b4fada85ed2"
           }
         }
       ],
@@ -11352,37 +11282,34 @@
           "level_4": "After Hubert Walter died in 1205, Canterbury monks elected Reginald in secret while John pushed John de Gray; Pope Innocent III rejected both men and chose English scholar Stephen Langton in 1207, which John furiously refused.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Succession Clash",
-            "title": "How Two Rival Elections Triggered a Papal Crisis",
-            "default_index": 0,
-            "caption": "Step through the three rival candidates for Canterbury between 1205 and 1207.",
-            "steps": [
+            "discussion_prompt": "Did King John or Pope Innocent III have the stronger claim to choose the Archbishop of Canterbury?",
+            "layout": "clash",
+            "eyebrow": "Canterbury Clash",
+            "rows": [
               {
-                "tab_label": "1. The Monks’ Secret Pick",
-                "date": "Summer 1205",
-                "badge": "Sub-Prior Reginald",
-                "color": "#0284c7",
-                "title": "Canterbury Monks Act Alone",
-                "prose": "Fearing royal meddling after Hubert Walter’s death, younger Canterbury monks secretly chose their sub-prior Reginald at midnight and rushed him to Rome for papal blessing."
+                "a": "Expected to pick a loyal servant after Hubert Walter died, like his father and brother.",
+                "b": "Younger monks secretly elected their sub-prior Reginald without asking the king.",
+                "criterion": "1205 Vacancy"
               },
               {
-                "tab_label": "2. John’s Loyal Ally",
-                "date": "December 1205",
-                "badge": "John de Gray",
-                "color": "#b91c1c",
-                "title": "The King Forces His Own Candidate",
-                "prose": "Outraged at being bypassed, John marched to Canterbury and intimidated the monks into electing his trusted servant and Bishop of Norwich, John de Gray, who managed royal finances."
+                "a": "Pressured older monks into choosing his treasurer, Bishop John de Gray of Norwich.",
+                "b": "Both delegations appealed to Rome, handing the final decision to Pope Innocent III.",
+                "criterion": "Royal Pressure"
               },
               {
-                "tab_label": "3. Rome’s Compromise Choice",
-                "date": "June 1207",
-                "badge": "Stephen Langton",
-                "color": "#7c3aed",
-                "title": "Innocent III Consecrates Langton",
-                "prose": "Pope Innocent III quashed both flawed elections in Rome and consecrated distinguished English theologian Stephen Langton—sparking fury from John, who barred Langton from landing."
+                "a": "Saw an imposed outsider as an insult, seized Canterbury’s wealth, and expelled the monks.",
+                "b": "Assertive Innocent III rejected both rivals and chose respected English scholar Stephen Langton.",
+                "criterion": "1207 Outcome"
               }
-            ]
+            ],
+            "sides": {
+              "a": "King John",
+              "b": "Pope and Monks"
+            },
+            "outcome": "Deadlock over who controlled England’s highest Church office.",
+            "title": "Crown Rights vs Papal Authority (1205–1207)",
+            "placement": "stage",
+            "prose_hash": "e49348bacf26"
           }
         },
         {
@@ -12679,37 +12606,34 @@
           "level_4": "John ruled through arbitrary power: seizing barons’ castles without trial, taking their children as hostages, promoting hated foreign favourites like Peter des Roches, and starving William de Braose’s wife and son in 1210.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Rule Without Law",
-            "title": "Four Faces of King John’s Arbitrary Power",
-            "default_index": 0,
-            "caption": "Explore the royal abuses that barons later outlawed inside Magna Carta.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Justice Sold & Withheld",
-                "date": "Royal Courts",
-                "badge": "Bribed Verdicts",
-                "color": "#b45309",
-                "title": "Punishing Fines & Sold Justice",
-                "prose": "John personally sat beside judges, sold favourable legal verdicts to the highest bidder, and froze barons’ estates whenever his royal whim shifted against a family."
+                "badge": "Property",
+                "summary": "John seized baronial castles on suspicion without any judgement by their peers.",
+                "title": "Castles Seized Without Trial"
               },
               {
-                "tab_label": "2. Child Hostages & De Braose",
-                "date": "1208–1210",
-                "badge": "Corfe Dungeon",
-                "color": "#b91c1c",
-                "title": "Starvation of Maud de Braose",
-                "prose": "When former favourite William de Braose fell behind on a huge 40,000-mark debt, John seized his wife Maud and eldest son and starved them to death inside Corfe or Windsor cells."
+                "badge": "Marriage",
+                "summary": "Ruling like a suspicious tyrant, John coerced heiresses into marrying his foreign Poitevin captains.",
+                "title": "Forced Poitevin Matches"
               },
               {
-                "tab_label": "3. Foreign Mercenaries",
-                "date": "1204–1215",
-                "badge": "Poitevin Advisors",
-                "color": "#0284c7",
-                "title": "Bypassing Native English Earls",
-                "prose": "Distrusting English nobles, John handed key sheriffdoms, castles, and wardships to ruthless foreign soldiers from Poitou and Touraine such as Gerard d’Athée and Fawkes de Bréauté."
+                "badge": "Hostages",
+                "summary": "John forced noblemen to hand over young sons as court hostages to guarantee good behaviour.",
+                "title": "Young Sons Held at Court"
+              },
+              {
+                "badge": "1210 Cruelty",
+                "summary": "Former favourite William de Braose missed an impossible fine; troops starved his wife Maud and son William.",
+                "title": "The De Braose Starvation"
               }
-            ]
+            ],
+            "discussion_prompt": "Which of these four abuses would have frightened English barons most, and why?",
+            "layout": "matrix",
+            "eyebrow": "Arbitrary Power",
+            "title": "Four Ways King John Terrified Baronial Households",
+            "placement": "stage",
+            "prose_hash": "72ac026e0dfa"
           }
         },
         {
@@ -12728,37 +12652,37 @@
           "level_4": "During John’s 1212 Welsh campaign, Robert FitzWalter and northern baron Eustace de Vesci secretly plotted to murder him or hand him to the Welsh; tipped off, John cancelled the campaign, hanged Welsh hostages, and forced both leaders into exile.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Chain of Conspiracy",
-            "title": "From 1212 Treason Plot to Bouvines Disaster (1212–1214)",
-            "default_index": 0,
-            "caption": "Follow how the failed 1212 plot set up the final explosion after July 1214.",
-            "steps": [
+            "discussion_prompt": "Why did executing hostages and forcing exile fail to end baronial opposition to King John?",
+            "nodes": [
               {
-                "tab_label": "1. August 1212 Warning",
-                "date": "Nottingham Feast",
-                "badge": "Secret Letters",
-                "color": "#b91c1c",
-                "title": "Whispers of Assassination",
-                "prose": "While John planned to crush Llywelyn of Gwynedd, urgent warnings from Scotland and Joan of Wales revealed his own barons planned to slay him in Wales."
+                "date": "August 1212",
+                "title": "Nottingham Muster",
+                "detail": "While John gathered knights at Nottingham for a Welsh campaign, secret letters exposed a baronial murder plot.",
+                "hinge": "Suspicion immediately turned John against his own nobles."
               },
               {
-                "tab_label": "2. Flight & Royal Revenge",
-                "date": "Autumn 1212",
-                "badge": "Ringleaders Flee",
-                "color": "#b45309",
-                "title": "FitzWalter and De Vesci Exile",
-                "prose": "Suspicious of every knight, John hanged twenty-eight Welsh boy hostages at Nottingham and dismantled conspirators’ castles, while Robert FitzWalter and Eustace de Vesci fled to France."
+                "date": "Wales Plan",
+                "title": "Ringleaders Named",
+                "detail": "Robert FitzWalter and Eustace de Vesci planned to murder John or betray him to Welsh spears.",
+                "hinge": "John struck back with immediate terror."
               },
               {
-                "tab_label": "3. Gamble on One Big Victory",
-                "date": "1213–1214",
-                "badge": "All or Nothing",
-                "color": "#1e3a5f",
-                "title": "John Needs Normandy Back",
-                "prose": "Realising fear alone could not hold England indefinitely, John staked everything on an expensive 1214 continental coalition to crush Philip II and silence critics forever."
+                "date": "Royal Fury",
+                "title": "Hostages Executed",
+                "detail": "John abandoned Wales, hanged twenty-eight young Welsh hostages, and demanded fresh sons from suspected nobles.",
+                "hinge": "Cornered plotters fled across the Channel."
+              },
+              {
+                "date": "1212–May 1213",
+                "title": "French Exile and Pardon",
+                "detail": "FitzWalter and de Vesci bolted to France, returning only when Pope Innocent III forced pardons at Dover."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Treason Chain",
+            "title": "The Plot of 1212: From Conspiracy to Exile",
+            "placement": "stage",
+            "prose_hash": "58020409a149"
           }
         },
         {
@@ -14077,37 +14001,34 @@
           "level_4": "Outnumbered after Rochester’s fall and John’s brutal winter ravaging, rebels offered England’s crown to France’s Prince Louis; landing unopposed in May 1216, Louis captured Winchester and two-thirds of English barons while Dover held out.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "War Escalation",
-            "title": "How Civil Dispute Became a French Invasion (June 1215–Summer 1216)",
-            "default_index": 0,
-            "caption": "Track the three turning points from Runnymede to Prince Louis holding eastern England.",
-            "steps": [
+            "discussion_prompt": "Why did inviting Prince Louis seem a smart gamble for the barons, yet carry grave risks?",
+            "layout": "ripple",
+            "eyebrow": "Invasion Shockwave",
+            "title": "How Royal Victories Triggered a French Invasion (1215–1216)",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. John’s Winter Blitz",
-                "date": "Dec 1215–Feb 1216",
-                "badge": "Northern Strike",
-                "color": "#b45309",
-                "title": "John Ravages Northern Estates",
-                "prose": "After taking Rochester, John split his mercenary army, storming north into Yorkshire and even Scotland while rebels remained trapped cautiously behind London’s walls."
+                "detail": "After taking Rochester, John’s mercenaries ravaged manors north to Berwick, leaving rebel barons cornered.",
+                "horizon": "Winter 1215–16",
+                "title": "Mercenaries Ravaged the North"
               },
               {
-                "tab_label": "2. Barons Call France",
-                "date": "Spring 1216",
-                "badge": "French Fleet Lands",
-                "color": "#0284c7",
-                "title": "Invasion of Prince Louis",
-                "prose": "Facing ruin, rebel leaders offered England’s throne to Philip II’s son Prince Louis (married to John’s niece); storms scattered John’s ships, letting Louis land safely in Thanet in May 1216."
+                "detail": "Barons deposed John and invited Prince Louis; storms blew John’s fleet away, letting Louis land in Kent.",
+                "horizon": "21 May 1216",
+                "title": "Barons Deposed John for Louis"
               },
               {
-                "tab_label": "3. Half of England Turns",
-                "date": "Summer 1216",
-                "badge": "Dover Holds Firm",
-                "color": "#b91c1c",
-                "title": "Only Key Castles Resist",
-                "prose": "Welcomed ecstatically in London and Winchester, Prince Louis won Scottish homage and over half of England’s barons—stalled chiefly by Hubert de Burgh’s iron defence of Dover Castle."
+                "detail": "At St Paul’s Cathedral, Louis received homage from Londoners, Scottish King Alexander II, and roughly two-thirds of earls.",
+                "horizon": "London Homage",
+                "title": "Two-Thirds of Earls Switched Sides"
+              },
+              {
+                "detail": "Only stubborn royal garrisons at Windsor, Lincoln, and Hubert de Burgh’s Dover Castle stopped Louis taking England.",
+                "horizon": "Last Line",
+                "title": "Three Castles Blocked Total Conquest"
               }
-            ]
+            ],
+            "prose_hash": "e7e30a19380b"
           }
         }
       ],
@@ -15328,37 +15249,35 @@
           "level_4": "After crossing the tidal Wash near King’s Lynn—where rising water swallowed royal packhorses and treasure—sick John caught severe dysentery and died at Newark Castle on 18–19 October 1216, removing the target of baronial hatred overnight.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Crisis Audit",
-            "title": "Why England’s Crisis Looked Fatal—Until John’s Death Changed Everything",
-            "default_index": 0,
-            "caption": "Compare royal weakness before 19 October against how John’s death flipped English politics.",
-            "steps": [
+            "discussion_prompt": "Why did King John’s death suddenly weaken Prince Louis’s appeal to English barons?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Wash Disaster (11 Oct)",
-                "date": "Lincolnshire Coast",
-                "badge": "Lost Baggage",
-                "color": "#b45309",
-                "title": "Sinking Supply Train in the Wash",
-                "prose": "Leading troops round the Wash estuary near Sutton Bridge, John lost his slower baggage train of chapel silver, coins, and royal tents to surging incoming tides."
+                "date": "October 1216",
+                "detail": "Civil war scorched harvests in Kent and East Anglia, and law courts halted across rebel shires.",
+                "title": "A Bleak, Scorched Realm"
               },
               {
-                "tab_label": "2. Fever & Final Will",
-                "date": "18–19 Oct 1216",
-                "badge": "Newark Castle",
-                "color": "#b91c1c",
-                "title": "Dysentery Claims the King",
-                "prose": "Exhausted and crippled by acute dysentery—probably worsened by fever after King’s Lynn—John dictated a deathbed council placing nine-year-old Henry under Papal and William Marshal protection."
+                "date": "11 October",
+                "detail": "Marching from Norfolk to relieve Lincoln, John lost gold plate, chapel treasures, and silver in quicksand tides.",
+                "title": "Disaster in the Wash"
               },
               {
-                "tab_label": "3. Rebel Motive Evaporates",
-                "date": "Late Oct 1216",
-                "badge": "Clean Slate",
-                "color": "#0284c7",
-                "title": "Why Fight an Innocent Child?",
-                "prose": "English barons had rebelled against tyrannical King John personally, not his innocent nine-year-old boy—suddenly making French Prince Louis look like an unwanted foreign conqueror."
+                "date": "18–19 October",
+                "detail": "Exhausted by stomach dysentery, John died at Newark Castle aged forty-nine in a midnight storm.",
+                "title": "John Died at Newark"
+              },
+              {
+                "date": "Succession",
+                "detail": "Barons had fought a tyrannical adult king; nobody bore personal hatred toward his blameless nine-year-old son Henry.",
+                "title": "Rebel Hatred Lost Its Target"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Turning Point",
+            "title": "October 1216: How John’s Death Changed the Crisis",
+            "placement": "stage",
+            "continuity_anchor": "Prince Louis still held London and eastern towns, while Windsor, Dover, and Lincoln Castle resisted.",
+            "prose_hash": "2b4ad563a202"
           }
         },
         {

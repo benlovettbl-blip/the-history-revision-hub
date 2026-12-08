@@ -823,48 +823,31 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For **law enforcement** across scattered shires, authorities relied on **local communities** through **tithings**. Every free male aged twelve or over had to join a group of ten neighbours led by a **tithingman**. If one member broke the law, the remaining nine men had to bring him to court or pay a shared fine.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Whenever a victim discovered a theft or attack, they shouted **the hue and cry** by blowing a horn across the fields. Every villager within earshot had to abandon their plough immediately and chase the suspect to the shire boundary. Across each county, the king’s **shire reeve**—later called the sheriff—supervised **posse** pursuits and hundred courts.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Anglo-Saxon Enforcement Chain",
-            "title": "How Community Self-Policing Worked Before 1066",
-            "caption": "Step through how an Anglo-Saxon village prevented and pursued crime without a professional police force.",
-            "steps": [
+            "discussion_prompt": "Did collective fines and the hue and cry make villages safer, or encourage neighbours to hide crimes?",
+            "nodes": [
               {
-                "tab_label": "1. The Tithing",
                 "date": "Age 12+ Males",
-                "badge": "Prevention",
-                "color": "#0284c7",
-                "title": "Ten Neighbours Bound Together",
-                "prose": "Every free boy aged twelve or older joined a tithing of ten local men who guaranteed each other’s lawful behaviour and brought accused members before the hundred court.",
-                "so_what": "It forced every male villager to police his neighbours so community pressure deterred crime without paid constables."
+                "title": "Tithing & Collective Fines",
+                "detail": "Free males aged twelve or over joined ten neighbours under a tithingman, sharing fines if one offended.",
+                "hinge": "Shared accountability forced neighbours to watch each other before trouble reached court."
               },
               {
-                "tab_label": "2. Hue and Cry",
-                "date": "Immediate Pursuit",
-                "badge": "Action",
-                "color": "#dc2626",
-                "title": "Sounding the Village Alarm",
-                "prose": "Witnesses or victims raised the hue and cry with shouts and horn blasts. Any villager who ignored the alarm and kept working faced a heavy fine from the court.",
-                "so_what": "It turned bystanders into active pursuers and punished anyone who ignored an alarm across the parish."
+                "date": "Immediate Alarm",
+                "title": "Raising the Hue and Cry",
+                "detail": "Victims blew a horn; every villager in earshot dropped their plough to chase suspects to the shire boundary.",
+                "hinge": "When suspects fled further, royal county authority took over the chase."
               },
               {
-                "tab_label": "3. Shire Reeve",
-                "date": "County Authority",
-                "badge": "Royal Link",
-                "color": "#b45309",
-                "title": "The King’s Local Officer",
-                "prose": "If a fugitive escaped the village, the shire reeve (sheriff) gathered an armed posse of shire men to track the outlaw across hundred boundaries.",
-                "so_what": "It linked local village self-policing to royal authority when felons fled beyond a single hundred."
-              },
-              {
-                "tab_label": "4. Hundred Court",
-                "date": "Monthly Sitting",
-                "badge": "Local Judgement",
-                "color": "#059669",
-                "title": "Sworn Neighbourly Justice",
-                "prose": "Local hundred courts met every four weeks and shire courts met twice a year, using local knowledge to settle land, theft, and assault disputes.",
-                "so_what": "It relied on neighbours knowing each other’s reputations, making local community enforcement largely self-sustaining."
+                "date": "County Oversight",
+                "title": "The King’s Shire Reeve",
+                "detail": "Across each county, the shire reeve—later called the sheriff—supervised posse pursuits and hundred courts."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Anglo-Saxon Self-Policing",
+            "title": "How Village Communities Policed Crime Without Paid Officers",
+            "placement": "stage",
+            "prose_hash": "215143770068"
           }
         },
         {
@@ -896,48 +879,35 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Early Germanic custom allowed a murdered person’s relatives to take violent revenge through the **blood feud**. Because endless revenge killings destabilised farming communities, Christian monarchs replaced feuds with the **Saxon Wergild**—literally \"man-price\". Offenders paid fixed silver **fines** directly to the victim or bereaved kin as peaceful compensation.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Crucially, the Saxon Wergild reflected a rigid social hierarchy rather than equality before the law. Killing a royal nobleman or **thane** cost **1,200 shillings**, whereas killing a free peasant farmer (**ceorl**) cost **200 shillings**. Killing a Welsh stranger or unfree thrall carried far smaller sums, and law codes even priced severed thumbs and teeth.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Saxon Wergild Tariff Scale",
-            "title": "Status & Silver: How Anglo-Saxon Law Priced Human Life",
-            "caption": "Compare the fixed silver compensation rates recorded in Anglo-Saxon royal law codes.",
-            "steps": [
+            "discussion_prompt": "Did paying Wergild keep the peace fairly, or simply protect wealthy nobles at the expense of the poor?",
+            "layout": "scale",
+            "eyebrow": "Saxon Wergild Hierarchy",
+            "title": "How Silver Man-Price Priced Life by Social Rank",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Prince / Earl",
-                "date": "Royal Kin",
-                "badge": "3,000+ Shillings",
                 "color": "#b45309",
-                "title": "Highest Tier of Royal Protection",
-                "prose": "Striking or killing an atheling (royal prince) or ealdorman carried immense silver penalties equivalent to whole estates, reflecting crimes against royal authority.",
-                "so_what": "It gave royal backing to aristocratic power and showed Anglo-Saxon law prized noble status above equality."
+                "detail": "Killing a royal nobleman carried the highest silver fine paid to bereaved kin to prevent blood feuds.",
+                "label": "Thane (Nobleman)",
+                "percent": 100,
+                "value_label": "1,200 Shillings"
               },
               {
-                "tab_label": "2. Thane (Noble)",
-                "date": "Warrior Landholder",
-                "badge": "1,200 Shillings",
-                "color": "#7e22ce",
-                "title": "Six Times a Peasant’s Worth",
-                "prose": "A landed thane who owed military service to the king carried a 1,200-shilling Wergild, proving how Saxon law weighted justice heavily toward elite landholders.",
-                "so_what": "It preserved social order by valuing a thane’s life six times higher than a peasant’s in court."
-              },
-              {
-                "tab_label": "3. Ceorl (Peasant)",
-                "date": "Free Villager",
-                "badge": "200 Shillings",
-                "color": "#059669",
-                "title": "Compensation to Feed Bereaved Kin",
-                "prose": "When a free ceorl farmer was killed, 200 shillings paid to his widow and children prevented starvation and stopped a destructive village blood feud.",
-                "so_what": "It let ordinary freemen seek financial compensation through blood-price payments rather than endless family blood feuds."
-              },
-              {
-                "tab_label": "4. Limb Tariffs",
-                "date": "Bodily Injury",
-                "badge": "50s Eye • 6s Tooth",
                 "color": "#0284c7",
-                "title": "Itemised Fines for Every Wound",
-                "prose": "King Alfred’s and Æthelberht’s codes priced every injury—fifty shillings for an eye, twenty for a thumb, and smaller sums for front teeth—to keep peace in hundred courts.",
-                "so_what": "It offered a repeatable alternative to feuds and mutilation by putting an exact silver price on every injury."
+                "detail": "A free peasant farmer’s life was priced six times lower than a thane’s, showing rigid inequality.",
+                "label": "Ceorl (Free Peasant)",
+                "percent": 17,
+                "value_label": "200 Shillings"
+              },
+              {
+                "color": "#64748b",
+                "detail": "Unfree thralls and Welsh strangers carried much lower values; codes also priced severed thumbs and teeth.",
+                "label": "Welsh Stranger or Thrall",
+                "percent": 5,
+                "value_label": "Far Smaller Sums"
               }
-            ]
+            ],
+            "prose_hash": "e0e4f33b31a0"
           }
         },
         {
@@ -2169,48 +2139,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Nothing angered ordinary villagers more than **William I’s Forest Laws**, which turned nearly thirty percent of England—including Hampshire’s **New Forest**—into protected royal hunting grounds. Strictly speaking, a \"forest\" meant any land reserved for the king’s beasts, encompassing farms and heaths alongside woods. Peasants were forbidden to hunt deer or wild boar, carry bows, cut timber, or keep unmaimed dogs.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hated royal **foresters** patrolled these reserves and punished offenders in separate forest courts with **blinding**, castration, or hanging. Villagers believed God gave wild creatures and fallen firewood to feed hungry families. Consequently, **poaching** became a classic **‘social’ crime** that local communities did not view as morally wrong, so neighbours sheltered poachers.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Shifting Definitions of Crime",
-            "title": "How William I’s Forest Laws Created a ‘Social’ Crime",
-            "caption": "Trace why Norman Forest Laws turned everyday rural survival habits into fiercely resented felonies.",
-            "steps": [
+            "discussion_prompt": "Why did villagers shield poachers despite facing blinding or hanging in forest courts?",
+            "layout": "clash",
+            "eyebrow": "Royal Law vs Custom",
+            "rows": [
               {
-                "tab_label": "1. Before 1066",
-                "date": "Anglo-Saxon Custom",
-                "badge": "Lawful Grazing",
-                "color": "#059669",
-                "title": "Shared Common Woods & Rabbits",
-                "prose": "On common land outside private estates, Anglo-Saxon villagers gathered fallen firewood, grazed pigs on acorns, and trapped small wild game to survive lean winters.",
-                "so_what": "It proved that before 1066 hunting deer was seen as a normal way for peasants to survive."
+                "a": "Nearly thirty percent of England, including farms and heaths, reserved for royal beasts.",
+                "b": "Villagers believed God gave wild creatures and fallen firewood to feed families.",
+                "criterion": "Land & Resources"
               },
               {
-                "tab_label": "2. Forest Laws",
-                "date": "From c1079",
-                "badge": "30% of England",
-                "color": "#dc2626",
-                "title": "Royal Hunting Monopoly",
-                "prose": "William I cleared Hampshire hamlets for the New Forest and banned peasants across Royal Forests from taking venison, clearing brushwood, or keeping hunting dogs with intact claws.",
-                "so_what": "It showed how a conqueror could suddenly turn everyday rural survival into a serious criminal offence overnight."
+                "a": "Peasants barred from hunting deer, carrying bows, cutting timber, or keeping unmaimed dogs.",
+                "b": "Communities treated gathering firewood and hunting wild creatures as survival, not theft.",
+                "criterion": "Everyday Rules"
               },
               {
-                "tab_label": "3. Brutal Deterrence",
-                "date": "Forest Courts",
-                "badge": "Blinding & Hanging",
-                "color": "#991b1b",
-                "title": "Harsher Than Killing a Man",
-                "prose": "The Anglo-Saxon Chronicle lamented that William loved tall stags \"as if he were their father\", blinding anyone who slew a royal deer.",
-                "so_what": "It relied on harsh physical deterrence—blinding and hanging—because Normans lacked a large standing police force."
-              },
-              {
-                "tab_label": "4. Social Crime",
-                "date": "Village Solidarity",
-                "badge": "Silent Neighbours",
-                "color": "#b45309",
-                "title": "Community Refusal to Inform",
-                "prose": "Viewing Forest Laws as greedy Norman tyranny, villagers bought poached venison quietly and refused to raise the hue and cry against neighbours.",
-                "so_what": "It created a lasting split between royal statute and popular morality as villagers shielded poachers as neighbours."
+                "a": "Hated foresters and forest courts punished offenders with blinding, castration, or hanging.",
+                "b": "Treating poaching as a ‘social’ crime, villagers shielded poachers instead of informing.",
+                "criterion": "Enforcement"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Royal Forest Laws",
+              "b": "Peasant Custom & Survival"
+            },
+            "outcome": "Royal statute and popular morality split, making poaching a community-backed ‘social’ crime.",
+            "title": "Forest Laws vs Village Survival",
+            "placement": "stage",
+            "prose_hash": "555550b10a45"
           }
         },
         {
@@ -2242,48 +2198,29 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> One of the sharpest Norman breaks with the past was the **end of the Saxon Wergild**. Under Anglo-Saxon law, a killer paid silver compensation directly to the dead person’s grieving relatives. William I abolished family compensation completely, ruling that every serious offence violated the **King’s Peace** and insulted the monarch’s personal feudal authority.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Instead of compensating widows or orphans, courts now paid all **fines**—including the **Murdrum** penalty, forest fines, and forfeited property of executed felons—straight into the **royal treasury**. As recorded in the 1086 Domesday Book, royal justice became a profitable crown monopoly, turning crime from a community dispute into a direct offence against the state.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Before & After 1066",
-            "title": "From Kinship Compensation to Royal Revenue: Ending Wergild",
-            "caption": "Compare who received justice payments before and after the Norman Conquest.",
-            "steps": [
+            "discussion_prompt": "Did abolishing Wergild strengthen public order, or simply leave bereaved families poorer while enriching the Crown?",
+            "layout": "ripple",
+            "eyebrow": "Consequences of Ending Wergild",
+            "title": "How Ending Saxon Wergild Transformed Royal Justice",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Saxon Wergild",
-                "date": "Before 1066",
-                "badge": "Paid to Family",
-                "color": "#059669",
-                "title": "Crime Viewed as Harm to Kin & Neighbours",
-                "prose": "When a homicide or wounding occurred in Anglo-Saxon England, silver Wergild went straight to the victim or bereaved relatives to heal the rift and prevent a blood feud.",
-                "so_what": "It settled personal injuries peacefully at home instead of turning royal officials into everyday debt collectors."
+                "detail": "William I ended Saxon Wergild, stopping killers from paying silver directly to grieving widows or relatives.",
+                "horizon": "Immediate Change",
+                "title": "Family Compensation Abolished"
               },
               {
-                "tab_label": "2. Norman Shift",
-                "date": "After 1066",
-                "badge": "Paid to Crown",
-                "color": "#dc2626",
-                "title": "Crime Redefined Against the King Himself",
-                "prose": "Norman feudalism held that all land and peace belonged to King William I. Breaking the law insulted the monarch personally, so fines belonged to the Crown.",
-                "so_what": "It marked a decisive shift toward central royal authority by treating crime as an offence against the King."
+                "detail": "Murdrum penalties, forest fines, and executed felons’ property flowed straight into the royal treasury instead.",
+                "horizon": "Crown Revenue",
+                "title": "Fines Paid to the Treasury"
               },
               {
-                "tab_label": "3. Royal Treasury",
-                "date": "1086 Domesday Era",
-                "badge": "Crown Profit",
-                "color": "#b45309",
-                "title": "Justice Funds Castles & Soldiers",
-                "prose": "Murdrum fines, Forest Court penalties, and confiscated goods of hanged felons poured silver into royal coffers while victims’ families received nothing.",
-                "so_what": "It enriched the royal treasury through fines and turned justice into a visible tool of Norman control."
-              },
-              {
-                "tab_label": "4. Women’s Status",
-                "date": "Feudal Law",
-                "badge": "Reduced Rights",
-                "color": "#7e22ce",
-                "title": "Loss of Saxon Property Protections",
-                "prose": "Whereas Anglo-Saxon women could inherit land and receive Wergild for slain husbands, strict Norman feudal inheritance tightened male control over estates and courts.",
-                "so_what": "It revealed sharp medieval inequality as legal rights and compensation depended on rank, conquest, and gender."
+                "detail": "By the 1086 Domesday Book, justice was a crown monopoly treating crime as insulting royal authority.",
+                "horizon": "Long-Term Shift",
+                "title": "Offence Against the State"
               }
-            ]
+            ],
+            "prose_hash": "e2d7f0052c8f"
           }
         },
         {
@@ -3526,48 +3463,40 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> As towns expanded during the thirteenth century, monarchs strengthened the bridge between central **authorities** and **local communities**. In 1194 King Richard I created **coroners** in every county to investigate unnatural or suspicious deaths, inspect corpses, and check that sheriffs handed royal fines honestly to Westminster.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1285, King Edward I’s Statute of Winchester formalised **the parish constable** in every village and town ward. Respected local farmers or tradesmen had to serve unpaid for one year alongside their normal trade. They led **the hue and cry**, arrested suspects, and supervised unpaid night **watchmen** guarding town gates from sunset to sunrise.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Later Medieval Law Enforcement",
-            "title": "From Village Tithing to Royal Hierarchy (1166–1361)",
-            "caption": "Trace how later medieval kings layered new royal and parish offices onto community policing.",
-            "steps": [
+            "discussion_prompt": "Why did medieval kings combine travelling royal judges with unpaid local constables instead of hiring paid police?",
+            "right_flow": "Local Duty",
+            "layout": "pyramid",
+            "eyebrow": "Later Medieval Justice Hierarchy",
+            "left_flow": "Royal Authority",
+            "tiers": [
               {
-                "tab_label": "1. Royal Judges",
-                "date": "1166 Assizes",
-                "badge": "Top Tier",
-                "color": "#991b1b",
-                "title": "Travelling Royal Assize Judges",
-                "prose": "Royal judges rode circuits from Westminster twice a year to try the gravest capital felonies—murder, treason, and grand larceny—under the King’s Common Law.",
-                "so_what": "It replaced scattered local customs with common law enforced across England by travelling royal judges."
+                "rank": "Tier 1",
+                "title": "Royal Assize Judges",
+                "role": "Travelling judges enforced Common Law across circuits and tried capital felonies referred upward.",
+                "badge": "1166 Eyres"
               },
               {
-                "tab_label": "2. Coroners",
-                "date": "Created 1194",
-                "badge": "Sudden Deaths",
-                "color": "#7e22ce",
-                "title": "Investigating Suspicious Corpses",
-                "prose": "County coroners (\"keepers of the pleas of the Crown\") held inquests with local juries whenever a body was found violently slain, drowned, or dead in gaol.",
-                "so_what": "It ensured suspicious deaths were formally investigated by a royal officer rather than hushed up locally."
+                "rank": "Tier 2",
+                "title": "Justices of the Peace",
+                "role": "Wealthy gentry met at Quarter Sessions to judge assaults, thefts, prices, and wages.",
+                "badge": "1361 Act"
               },
               {
-                "tab_label": "3. Parish Constable",
-                "date": "1285 Winchester",
-                "badge": "1-Year Unpaid",
-                "color": "#0284c7",
-                "title": "The Village’s Unpaid Peace Officer",
-                "prose": "Chosen annually from local householders, the unpaid parish constable organised the hue and cry, kept petty suspects in the lock-up or stocks, and oversaw town gate watches.",
-                "so_what": "It bridged village policing and royal courts using an unpaid local amateur serving a one-year term."
+                "rank": "Tier 3",
+                "title": "County Coroners",
+                "role": "Royal officers investigated suspicious deaths, inspected corpses, and checked sheriffs’ Westminster fines.",
+                "badge": "1194"
               },
               {
-                "tab_label": "4. Justices of Peace",
-                "date": "1361 JPs Act",
-                "badge": "Quarter Sessions",
-                "color": "#b45309",
-                "title": "Crown-Appointed Gentry Magistrates",
-                "prose": "Three or four wealthy landowners per county received royal commissions as JPs, meeting four times a year at Quarter Sessions to try most local crimes.",
-                "so_what": "It handed local gentry lasting judicial power in quarter sessions, weakening older communal manor courts."
+                "rank": "Tier 4",
+                "title": "Parish Constables & Watchmen",
+                "role": "Unpaid locals served one year, led the hue and cry, and guarded town gates overnight.",
+                "badge": "1285 Winchester"
               }
-            ]
+            ],
+            "title": "How Royal and Parish Courts Layered English Law Enforcement",
+            "placement": "post_stage_5",
+            "prose_hash": "3339daf1465f"
           }
         },
         {
@@ -3599,48 +3528,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When the **Black Death** killed over one-third of England’s population in 1348–49, surviving farmworkers demanded higher pay and left harsh lords. Alarmed gentry MPs passed the Statute of Labourers in **1351**. Demanding wages above pre-plague rates or leaving a parish without permission became a crime enforced strictly by **JPs**.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Resentment against wage caps and poll taxes boiled over in the **1381 Peasants’ Revolt**. Soon afterwards, followers of Oxford scholar John Wycliffe—known as Lollards—criticised Church wealth and translated the Bible into English. Seeing religious dissent as rebellion, King Henry IV passed the **1401 Heresy Act**, introducing **burning at the stake** to cleanse heretics and terrify critics of Church and Crown.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Law Serving Ruling-Class Power",
-            "title": "Why New Authority Crimes Emerged (1348–1414)",
-            "caption": "See how demographic shock and religious questioning triggered harsh new parliamentary statutes.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Black Death",
-                "date": "1348–1349",
-                "badge": "Labour Shortage",
-                "color": "#475569",
-                "title": "Surviving Peasants Gain Bargaining Power",
-                "prose": "With over a third of farm labourers dead from plague, harvests rotted in the fields unless lords paid double wages or freed villeins from unpaid manor service.",
-                "so_what": "It upended feudal labour shortages and pushed rulers to use criminal law to hold down peasant wages."
+                "badge": "1348–49 Crisis",
+                "summary": "Plague killed over one-third of England’s population, letting surviving farmworkers demand higher wages and leave lords.",
+                "title": "The Black Death"
               },
               {
-                "tab_label": "2. 1351 Statute",
-                "date": "Statute of Labourers",
-                "badge": "Wage Crime",
-                "color": "#b45309",
-                "title": "Asking for Higher Pay Made Illegal",
-                "prose": "Parliament capped wages at pre-1348 rates and banned workers leaving their village. JPs fined or locked defiant labourers in the stocks—sparking anger before 1381.",
-                "so_what": "It showed Parliament criminalising economic bargaining for the first time to protect landowners’ incomes."
+                "badge": "1351 Law",
+                "summary": "Alarmed gentry MPs banned wages above pre-plague rates or leaving a parish, enforced strictly by JPs.",
+                "title": "Statute of Labourers"
               },
               {
-                "tab_label": "3. Lollard Dissent",
-                "date": "Late 1300s",
-                "badge": "English Bibles",
-                "color": "#7e22ce",
-                "title": "Questioning Priests & Church Wealth",
-                "prose": "John Wycliffe’s Lollard preachers argued ordinary Christians should read the Bible in English and condemned corrupt, wealthy bishops.",
-                "so_what": "It turned religious questioning of Church wealth and Latin scripture into a dangerous challenge to social order."
+                "badge": "1381 Backlash",
+                "summary": "Anger over wage caps and poll taxes erupted in rebellion, frightening rulers against popular dissent.",
+                "title": "The Peasants’ Revolt"
               },
               {
-                "tab_label": "4. Heresy Laws",
-                "date": "1401 & 1414",
-                "badge": "Burning Stake",
-                "color": "#dc2626",
-                "title": "State & Church Unite to Burn Heretics",
-                "prose": "Under the 1401 law (De Haeretico Comburendo) and 1414 Act, secular sheriffs arrested suspected heretics for bishops’ courts and burned unrepentant Lollards alive.",
-                "so_what": "It fused Church and Crown enforcement so questioning doctrine became a capital crime punishable by burning."
+                "badge": "1401 Statute",
+                "summary": "John Wycliffe’s Lollards translated the Bible; Henry IV answered dissent by introducing burning at the stake.",
+                "title": "Lollards & Heresy Act"
               }
-            ]
+            ],
+            "discussion_prompt": "Were the 1351 labour laws and 1401 Heresy Act about keeping order, or protecting elite wealth and power?",
+            "layout": "matrix",
+            "eyebrow": "Protecting Ruling-Class Power",
+            "title": "How Plague, Wage Caps, and Dissent Created New Crimes",
+            "placement": "stage",
+            "prose_hash": "bb46aee5decd"
           }
         },
         {
@@ -4881,48 +4796,37 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Any felony fugitive except high traitors could claim **Sanctuary** by reaching a consecrated church like Durham and striking its **sanctuary knocker**. Inside sacred precincts, neither the sheriff nor **the hue and cry** could arrest the fugitive for **forty days**. Parish clergy rang the church bell and fed the seeker inside.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Within forty days, the county **coroner** arrived to record a binding choice. The fugitive had to face royal trial or swear to **abjure the realm**, leaving England forever. Barefoot in sackcloth and carrying a **wooden cross**, the exile walked straight to a named port, facing instant death if they strayed.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Thirteenth-Century Case Study",
-            "title": "40 Days of Grace: How Medieval Sanctuary Worked",
-            "caption": "Follow the legal steps from grasping the cathedral knocker to permanent exile overseas.",
-            "steps": [
+            "discussion_prompt": "Did Sanctuary show Church mercy, or unfairly shield serious felons from royal justice?",
+            "nodes": [
               {
-                "tab_label": "1. The Knocker",
                 "date": "Day 1",
-                "badge": "Sacred Refuge",
-                "color": "#7e22ce",
-                "title": "Crossing Onto Consecrated Ground",
-                "prose": "A fugitive grasped the church’s bronze sanctuary knocker. Watchmen at Durham Cathedral kept night vigil above the porch to admit desperate arrivals before pursuers caught them.",
-                "so_what": "It offered a physical boundary where Church authority temporarily halted angry pursuers and royal sheriffs."
+                "title": "Striking the Knocker",
+                "detail": "Felony fugitives, excluding high traitors, reached a church like Durham and struck its knocker.",
+                "hinge": "Sacred precincts halted sheriffs and the hue and cry."
               },
               {
-                "tab_label": "2. 40-Day Truce",
                 "date": "Days 1–40",
-                "badge": "No Sheriff Entry",
-                "color": "#0284c7",
-                "title": "Clergy Protection & Village Watch",
-                "prose": "While priests sheltered and fed the fugitive inside, the local tithing or parish constable had to guard the church doors outside so the suspect could not slip away.",
-                "so_what": "It gave fugitives a strict forty-day legal breathing space rather than permanent immunity inside church walls."
+                "title": "Forty-Day Refuge",
+                "detail": "Arrest was barred while clergy rang the bell and fed the seeker.",
+                "hinge": "Sanctuary gave temporary shelter until royal authority arrived."
               },
               {
-                "tab_label": "3. Coroner’s Visit",
-                "date": "Within 40 Days",
-                "badge": "Trial or Exile",
-                "color": "#b45309",
-                "title": "Confession & Oath of Abjuration",
-                "prose": "If the suspect refused royal court trial, they confessed their felony before the county coroner, forfeited all lands and goods to the Crown, and swore never to return.",
-                "so_what": "It ensured the Crown still kept track of criminals through formal confession and forfeiture of property."
+                "date": "By Day 40",
+                "title": "Coroner’s Choice",
+                "detail": "The coroner offered royal trial or an oath to abjure the realm forever.",
+                "hinge": "Exile spared life under strict travel conditions."
               },
               {
-                "tab_label": "4. Barefoot Port Walk",
-                "date": "Permanent Exile",
-                "badge": "Wooden Cross",
-                "color": "#dc2626",
-                "title": "Abjuring the Realm Under Safe Conduct",
-                "prose": "Bareheaded, barefoot, and holding a wooden cross, the exile walked along a set highway to Dover or Portsmouth to board the first ship; straying from the route meant instant execution.",
-                "so_what": "It removed dangerous felons permanently from England while sparing their lives through enforced exile."
+                "date": "Exile",
+                "title": "Walk to Port",
+                "detail": "Barefoot in sackcloth with a wooden cross, the exile walked straight to port or died."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Church Sanctuary",
+            "title": "40 Days of Sanctuary: Knocker to Exile",
+            "placement": "stage",
+            "prose_hash": "beddc0d9eda8"
           }
         },
         {
@@ -4954,48 +4858,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Into the early thirteenth century, English royal courts still relied on the use of **trial by ordeal** when local juries felt unsure. Suspects faced hot iron, boiling water, cold water, or **consecrated bread** (*corsned*) reserved for accused priests. Yet Church scholars complained that suspects bribed priests to cool irons and that demanding miracles tempted God.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In November **1215**, **Pope Innocent III** convened the Fourth Lateran Council in Rome and banned priests from blessing judicial ordeals. Without a priest’s prayers to invoke God’s judgement, **trial by ordeal** ended almost overnight across England. A single papal decree in Rome had reshaped English royal courts at a stroke.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Why Trial by Ordeal Ended (1215)",
-            "title": "Four Reasons Pope Innocent III Ended Ordeals & What Replaced Them",
-            "caption": "Examine the theological and practical flaws that led to the 1215 Fourth Lateran Council ban.",
-            "steps": [
+            "discussion_prompt": "Was ending trial by ordeal driven more by religious principle or by fear of courtroom bribery?",
+            "layout": "clash",
+            "eyebrow": "Ending Trial by Ordeal",
+            "rows": [
               {
-                "tab_label": "1. Testing God",
-                "date": "Theological Objection",
-                "badge": "Sin of Presumption",
-                "color": "#7e22ce",
-                "title": "Humans Cannot Order Miracles on Schedule",
-                "prose": "University theologians in Paris and Rome argued that forcing God to burn or heal a hand inside a county court violated scripture (\"Thou shalt not tempt the Lord thy God\").",
-                "so_what": "It let courts reach verdicts when witnesses were scarce by claiming God directly revealed guilt or innocence."
+                "a": "Used hot iron, boiling or cold water, and corsned bread when juries felt unsure.",
+                "b": "Scholars warned that demanding miracles in court wrongly tempted God.",
+                "criterion": "Method of Proof"
               },
               {
-                "tab_label": "2. Clergy & Blood",
-                "date": "Canon Law Rule",
-                "badge": "Sacred Purity",
-                "color": "#dc2626",
-                "title": "Priests Forbidden to Cause Hangings",
-                "prose": "Church canon law barred ordained priests from shedding blood or directly causing capital executions—yet declaring a festering burn \"guilty\" sent prisoners straight to the sheriff’s gallows.",
-                "so_what": "It broke the tie between sacred priests and royal trials once church law barred clergy from blessing hot iron."
+                "a": "Courts trusted priestly prayers to invoke God’s judgement in uncertain cases.",
+                "b": "Critics complained suspects bribed priests to let hot irons cool.",
+                "criterion": "Trust & Fairness"
               },
               {
-                "tab_label": "3. Unreliable Outcomes",
-                "date": "Courtroom Doubt",
-                "badge": "Bribery & Luck",
-                "color": "#b45309",
-                "title": "Too Many Known Thieves Escaped",
-                "prose": "Royal chroniclers and Henry II himself doubted ordeal results: calloused blacksmith hands healed quickly or sympathetic local priests let irons cool before the three paces.",
-                "so_what": "It exposed growing unease that miraculous tests produced unpredictable outcomes rather than reliable justice."
-              },
-              {
-                "tab_label": "4. 1219 Trial Jury",
-                "date": "Henry III Writ",
-                "badge": "Secular Verdict",
-                "color": "#059669",
-                "title": "Twelve Neighbours Replace Supernatural Signs",
-                "prose": "In January 1219 King Henry III’s council instructed royal circuit judges to stop using ordeals and instead let twelve local petty jurors weigh human evidence to decide guilt.",
-                "so_what": "It began modern jury trials where twelve neighbours weighed human evidence instead of waiting for divine signs."
+                "a": "Ordeals depended on priests blessing iron, water, or bread.",
+                "b": "In November 1215, Innocent III’s Fourth Lateran Council banned priestly blessings.",
+                "criterion": "Clerical Role"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Royal Court Reliance",
+              "b": "Church & Papal Critique"
+            },
+            "outcome": "Without priestly blessing, trial by ordeal collapsed almost overnight across England.",
+            "title": "Why Pope Innocent III Ended Ordeals in 1215",
+            "placement": "stage",
+            "prose_hash": "19bcb46e12d2"
           }
         },
         {
@@ -6236,48 +6126,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Between 1547 and 1558, ordinary families endured a dizzying religious rollercoaster as successive Tudor monarchs reversed official doctrine. Under boy-king **Edward VI** (1547–53), England became strictly **Protestant**: Latin Mass was abolished, stone altars were smashed, and an English *Book of Common Prayer* became compulsory across every parish.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In **1553**, devoutly Catholic **Queen Mary I** acceded to the throne, restored the Pope’s authority, and revived medieval heresy statutes. Over five years, Mary’s bishops burned **283 Protestants**—including Archbishop Thomas Cranmer and scores of weavers and women—alive at the stake. In **1563**, John Foxe’s bestselling *Book of Martyrs* immortalised their executions through vivid printed woodcuts.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Tudor Religious Rollercoaster",
-            "title": "Four Monarchs, Four Definitions of Heresy & Treason (1534–1603)",
-            "caption": "Step through how each Tudor ruler redefined loyal worship versus capital crime.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Henry VIII",
-                "date": "1534–1547",
-                "badge": "Catholic Without Pope",
-                "color": "#b45309",
-                "title": "Executes Both Papal Loyalists & Protestants",
-                "prose": "Henry VIII broke with Rome in 1534 yet kept traditional Catholic doctrines; he beheaded or quartered Catholics who denied his Supremacy while burning Protestants like Anne Askew (81 heresy burnings).",
-                "so_what": "It let the monarch criminalise religious loyalty as high treason whenever Catholics rejected royal supremacy."
+                "badge": "From 1534",
+                "summary": "Claimed Royal Supremacy; executed Catholic Thomas More for treason (1535) and burned Protestant Anne Askew (1546).",
+                "title": "Henry VIII"
               },
               {
-                "tab_label": "2. Edward VI",
-                "date": "1547–1553",
-                "badge": "Strict Protestant",
-                "color": "#0284c7",
-                "title": "English Prayer Book & Radical Reform",
-                "prose": "Edward VI repealed older heresy laws briefly (burning 2 radical Anabaptists) while criminalising traditional Catholic Latin Mass.",
-                "so_what": "It swung state enforcement sharply toward Protestantism and branded traditional Catholic rituals illegal."
+                "badge": "1547–1553",
+                "summary": "Enforced Protestantism: abolished Latin Mass, smashed altars, and made the English Book of Common Prayer compulsory.",
+                "title": "Edward VI"
               },
               {
-                "tab_label": "3. Mary I",
-                "date": "1553–1558",
-                "badge": "Strict Catholic",
-                "color": "#dc2626",
-                "title": "283 Protestants Burned at the Stake",
-                "prose": "Restoring papal supremacy, Mary I used fiery public stakes at Smithfield and Oxford to purge Protestant heresy—backfiring by inspiring deep anti-Catholic fear in Foxe’s Book of Martyrs.",
-                "so_what": "It showed how Tudor definitions of heresy shifted violently with each monarch, burning nearly 300 Protestants."
+                "badge": "1553–1558",
+                "summary": "Restored papal authority and burned 283 Protestants, including Thomas Cranmer, recorded in Foxe’s Book of Martyrs.",
+                "title": "Mary I"
               },
               {
-                "tab_label": "4. Elizabeth I",
-                "date": "1558–1603",
-                "badge": "Middle Way -> Treason",
-                "color": "#059669",
-                "title": "Recusancy Fines & Treason Against Jesuit Plots",
-                "prose": "Elizabeth I burned only 5 Anabaptists for heresy, preferring £20 monthly recusancy fines—but after the 1570 Papal Bull excommunicated her, harbouring Catholic missionary priests became high treason (~250 executed).",
-                "so_what": "It balanced outward religious conformity with steep recusancy fines and treason executions against Catholic plots."
+                "badge": "1558–1603",
+                "summary": "Imposed £20 monthly recusancy fines (1581) and executed around 180 Catholic priests and helpers for treason.",
+                "title": "Elizabeth I"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Tudor rulers treat private religious belief as a capital threat to royal authority?",
+            "layout": "matrix",
+            "eyebrow": "Tudor Religious Rollercoaster",
+            "title": "How Four Tudor Monarchs Redefined Heresy and Treason",
+            "placement": "post_stage_5",
+            "prose_hash": "7e6a03bff459"
           }
         },
         {
@@ -6309,48 +6185,30 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Breaking with Rome allowed Tudor and Stuart monarchs to dismantle the medieval **Church** loopholes that had long frustrated royal judges. Dissolving England’s monasteries between **1536 and 1540** closed dozens of great abbey sanctuaries overnight, and Henry VIII restricted Sanctuary to just eight designated refuge towns while barring murderers and robbers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Finally, in **1623**, **King James I** abolished **Sanctuary** altogether across England, ending medieval church refuge forever. Parliament also excluded murder, burglary, and horse-theft from **Benefit of Clergy**. First-time \"neck verse\" readers were branded on the thumb with M or T so nobody escaped twice.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Long-Term Institutional Shift",
-            "title": "How the State Closed Medieval Church Loopholes (1215–1623)",
-            "caption": "Follow the steady victory of royal Common Law over independent Church privileges.",
-            "steps": [
+            "discussion_prompt": "Why did monarchs take nearly a century after breaking with Rome to abolish Sanctuary completely?",
+            "shift_nodes": [
               {
-                "tab_label": "1. 1200s Peak",
-                "date": "KT1 Baseline",
-                "badge": "Parallel Power",
-                "color": "#7e22ce",
-                "title": "40-Day Sanctuary & Unchecked Neck Verse",
-                "prose": "In early thirteenth-century Catholic England, every parish church offered forty days’ Sanctuary and any man reading Psalm 51 transferred to lenient bishop’s courts.",
-                "so_what": "It created a huge two-tier loophole where literate clerks escaped hanging simply by reciting Psalm 51."
+                "date": "1536–1540",
+                "detail": "Breaking with Rome closed dozens of great abbey sanctuaries overnight across England.",
+                "title": "Monasteries Dissolved"
               },
               {
-                "tab_label": "2. 1489 Thumb Brand",
-                "date": "Henry VII",
-                "badge": "One-Shot Rule",
-                "color": "#b45309",
-                "title": "Stopping Repeat Laymen Abuse",
-                "prose": "To stop literate thieves reciting Psalm 51 repeatedly, non-ordained men claiming Benefit of Clergy were branded on the brawn of the thumb so judges spotted second offences.",
-                "so_what": "It marked the state’s first step toward limiting Church privilege by restricting neck-verse escapes to once."
-              },
-              {
-                "tab_label": "3. 1536–40 Abbeys",
                 "date": "Henry VIII",
-                "badge": "Reformation",
-                "color": "#dc2626",
-                "title": "Monasteries Dissolved & Crimes Excluded",
-                "prose": "Closing monasteries destroyed major abbey sanctuaries, while Tudor statutes removed murder, treason, highway robbery, and burglary from Benefit of Clergy.",
-                "so_what": "It stripped away alternative religious refuge as the Reformation destroyed monastic sanctuary across England."
+                "detail": "Sanctuary was restricted to eight designated towns, barring murderers and robbers from protection.",
+                "title": "Eight Refuge Towns Only"
               },
               {
-                "tab_label": "4. 1623 Abolition",
-                "date": "King James I",
-                "badge": "Total End",
-                "color": "#059669",
-                "title": "Sanctuary Abolished Forever by Statute",
-                "prose": "Parliament’s 1623 Act abolished Church Sanctuary completely, leaving royal assizes and Quarter Sessions unchallenged across England.",
-                "so_what": "It completed the Tudor-Stuart shift to secular state justice by abolishing sanctuary across all towns."
+                "date": "1623",
+                "detail": "James I abolished Sanctuary completely; Parliament barred murder, burglary, and horse-theft from Benefit of Clergy.",
+                "title": "Sanctuary Abolished Forever"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Shrinking Church Privileges",
+            "title": "How Monarchs Closed Medieval Sanctuary While Branding Clerks",
+            "placement": "stage",
+            "continuity_anchor": "First-time ‘neck verse’ readers could still escape hanging once, branded on the thumb with M or T.",
+            "prose_hash": "68a5637ad681"
           }
         },
         {
@@ -7604,48 +7462,35 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Newly established London **printing presses** inflamed gentry anxiety about vagrants. In 1567, Kent magistrate Thomas Harman published a sensational pamphlet claiming beggars formed a criminal underworld speaking secret slang (*cant*). Harman alleged \"counterfeit cranks\" chewed soap to fake seizures or smeared pig’s blood on bandages to trick householders.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Tudor Parliaments answered \"sturdy beggars\" with harsh **corporal** and **capital punishment**. The **1495 Vagabonds Act** put vagrants in stocks for three days, while the 1547 Act branded a hot V and enslaved them before repeal in 1550. Under the **1572 Vagabonds Act**, vagrants were whipped, pierced through the right ear, and hanged if caught again.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Tudor Vagabondage Statutes",
-            "title": "Swinging Between Terror & Welfare (1495–1601)",
-            "caption": "Track how Tudor governments escalated physical deterrence before separating deserving from undeserving poor.",
-            "steps": [
+            "discussion_prompt": "Why did Tudor lawmakers keep escalating physical punishments even after repealing enslavement in 1550?",
+            "shift_nodes": [
               {
-                "tab_label": "1. 1495 Stocks",
-                "date": "Henry VII",
-                "badge": "Shame & Return",
-                "color": "#0284c7",
-                "title": "Three Days on Bread & Water",
-                "prose": "Under the 1495 Vagabonds and Beggars Act, parish constables locked wandering beggars in the stocks for three days and nights on bread and water before sending them back to their birth parish.",
-                "so_what": "It showed Tudor magistrates using visible public humiliation and forced return home to deter wandering beggars."
+                "date": "1495",
+                "detail": "The 1495 Vagabonds Act locked wandering beggars in parish stocks for three days.",
+                "title": "Three Days in the Stocks"
               },
               {
-                "tab_label": "2. 1547 V-Brand",
-                "date": "Edward VI",
-                "badge": "Repealed 1550",
-                "color": "#dc2626",
-                "title": "Hot-Iron \"V\" & Two Years’ Enslavement",
-                "prose": "Passed during severe post-Henry VIII inflation, the 1547 Vagrancy Act branded able-bodied vagrants on the chest with V and enslaved them for two years (execution for running away twice)—repealed in 1550 because JPs refused to enforce slavery.",
-                "so_what": "It revealed how extreme deterrence—slavery and branding—proved too unpopular and unworkable for juries to enforce."
+                "date": "1547–50",
+                "detail": "A 1547 law branded a hot V and enslaved vagrants before repeal in 1550.",
+                "title": "Hot V Brand and Slavery"
               },
               {
-                "tab_label": "3. 1572 & 1576",
-                "date": "Elizabeth I",
-                "badge": "Ear-Boring + Wool",
-                "color": "#b45309",
-                "title": "Whipping Carts Alongside Work Materials",
-                "prose": "The 1572 Act whipped sturdy beggars and bored a one-inch iron through the right ear (hanging on second offence), while the 1576 Poor Relief Act first instructed JPs to supply raw wool and hemp so the jobless could work.",
-                "so_what": "It combined harsh physical branding with the first constructive duty for parishes to fund houses of correction."
+                "date": "1567",
+                "detail": "Thomas Harman claimed beggars used secret slang, chewed soap, and smeared pig’s blood.",
+                "title": "Harman’s Pamphlet Fuels Fear"
               },
               {
-                "tab_label": "4. 1601 Poor Law",
-                "date": "Elizabethan Settlement",
-                "badge": "Deserving vs Sturdy",
-                "color": "#059669",
-                "title": "Compulsory Parish Poor Rate & Bridewells",
-                "prose": "The landmark 1601 Poor Law taxed every householder to support the \"impotent\" (elderly/sick) poor at home while sending idle \"sturdy beggars\" to hard labour in Houses of Correction.",
-                "so_what": "It separated deserving helpless paupers from idle rogues through a national parish poor-rate system."
+                "date": "1572",
+                "detail": "The 1572 Vagabonds Act whipped vagrants, pierced right ears, and hanged repeat offenders.",
+                "title": "Ear-Piercing and Hanging"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Tudor Vagabondage Statutes",
+            "title": "Print Panic and Escalating Corporal Punishment (1495–1572)",
+            "placement": "stage",
+            "continuity_anchor": "Across 1495–1572, Parliaments relied on visible physical terror to deter masterless wanderers.",
+            "prose_hash": "4c501717f043"
           }
         },
         {
@@ -7677,48 +7522,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As London swelled tenfold past half a million inhabitants by 1700, **authorities and local communities** adapted medieval enforcement rather than creating a paid police force. Unpaid **parish constables**—tradesmen serving for one year—checked alehouse licences, whipped vagrants, and escorted suspects to **Justices of the Peace**, assisted in market halls by municipal Sergeants-at-Mace.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> After dark, **town watchmen** patrolled streets until dawn carrying a **lantern**, a bell, and a wooden staff. Every male householder was legally required to serve unpaid on the watch and join **the hue and cry**. In practice, wealthy merchants often paid elderly, poorly motivated substitutes nicknamed \"Charlies\".</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Early Modern Enforcement (c1500–1700)",
-            "title": "Who Policed Early Modern Towns & Parishes?",
-            "caption": "Compare the roles and weaknesses of early modern community law-enforcement officers.",
-            "steps": [
+            "discussion_prompt": "Why did paying elderly substitutes threaten night policing in towns of over half a million people?",
+            "right_flow": "Unpaid amateurs carried load",
+            "layout": "pyramid",
+            "eyebrow": "Early Modern Town Policing",
+            "left_flow": "Legal duty flowed down",
+            "tiers": [
               {
-                "tab_label": "1. Town Watchmen",
-                "date": "Sunset to Dawn",
-                "badge": "Bell & Lantern",
-                "color": "#0284c7",
-                "title": "Patrolling Dark Streets & Curfews",
-                "prose": "Operating under town constables, unpaid watchmen walked nocturnal beats checking locked doors, questioning night wanderers, and ringing alarm bells—though rich citizens often hired frail, low-paid deputies.",
-                "so_what": "It left rapidly growing towns reliant on poorly paid night watchmen carrying only lanterns, bells, and staves."
+                "rank": "Top",
+                "title": "Justices of the Peace",
+                "role": "Received suspects from constables as London grew past half a million without paid police.",
+                "badge": "Local Authority"
               },
               {
-                "tab_label": "2. Parish Constable",
-                "date": "1-Year Unpaid",
-                "badge": "Daytime Lead",
-                "color": "#059669",
-                "title": "Whipping Vagrants & Keeping Peace",
-                "prose": "Respected shopkeepers or farmers still served one unpaid year, enforcing Poor Law settlement papers, breaking up brawls, and leading hue-and-cry pursuits.",
-                "so_what": "It kept parish policing amateur and unpaid, leaving reluctant tradesmen little time to chase skilled thieves."
+                "rank": "Middle",
+                "title": "Parish Constables and Sergeants-at-Mace",
+                "role": "Tradesmen checked alehouse licences, whipped vagrants, and kept order inside busy market halls.",
+                "badge": "1-Year Unpaid"
               },
               {
-                "tab_label": "3. Justices of Peace",
-                "date": "County & Borough",
-                "badge": "Royal Authority",
-                "color": "#b45309",
-                "title": "Licensing Alehouses & Quarter Sessions",
-                "prose": "Crown-appointed JPs gained huge Tudor/Stuart workload—fixing bread prices, overseeing Poor Rates, issuing arrest warrants, and trying crimes at Quarter Sessions.",
-                "so_what": "It made unpaid gentlemen Justices of the Peace the backbone of early modern county law and poor relief."
-              },
-              {
-                "tab_label": "4. Thief-Takers",
-                "date": "Late 1600s",
-                "badge": "Private Rewards",
-                "color": "#dc2626",
-                "title": "Corrupt Bounty Hunters Fill the Gap",
-                "prose": "Because watchmen and constables lacked detective training, victims and the Crown offered £40 parliamentary rewards (from 1692), spawning corrupt private \"thief-takers\" like Jonathan Wild who ran theft rings and framed rivals.",
-                "so_what": "It exposed the flaw of private rewards, as corrupt thief-takers like Jonathan Wild profited from crime."
+                "rank": "Base",
+                "title": "Male Householders and Night Watchmen",
+                "role": "Watchmen patrolled until dawn with lantern, bell, and staff; rich merchants hired elderly substitutes.",
+                "badge": "\"Charlies\""
               }
-            ]
+            ],
+            "title": "Who Kept Order in Growing Towns by 1700?",
+            "placement": "stage",
+            "prose_hash": "5705f42fb22c"
           }
         },
         {
@@ -8958,48 +8789,37 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> On 26 October 1605, Catholic peer **Lord Monteagle** received an anonymous letter warning that Parliament would suffer \"a terrible blow\". Monteagle handed the warning immediately to King James’s chief minister **Robert Cecil**. Cecil waited shrewdly until midnight on **4–5 November** to arrest **Guy Fawkes** beside the gunpowder with his lantern and matches.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> While Catesby died resisting arrest at Holbeche House, captured Fawkes refused to name his accomplices. Although **torture** was unlawful in ordinary courts, **King James I** signed a special warrant on 6 November authorising the **Tower of London rack**. Days of stretching left Fawkes’s confession signature a faint, shattered scrawl.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Case Study: 1605 Gunpowder Plot",
-            "title": "From Cellar Discovery to Long-Term Anti-Catholic Deterrence",
-            "caption": "Trace how the Stuart state detected, interrogated, and punished the 1605 conspirators.",
-            "steps": [
+            "discussion_prompt": "Why did James I authorise Tower rack torture for treason when ordinary courts forbade it?",
+            "nodes": [
               {
-                "tab_label": "1. Monteagle Tip",
+                "date": "1604–05",
+                "title": "Gunpowder Hidden",
+                "detail": "Catesby and Fawkes hid thirty-six gunpowder barrels beneath the House of Lords.",
+                "hinge": "An anonymous tip alerted ministers before Parliament opened."
+              },
+              {
                 "date": "26 Oct 1605",
-                "badge": "Intelligence",
-                "color": "#0284c7",
-                "title": "Warning Letter Handed to Robert Cecil",
-                "prose": "Warning his brother-in-law Lord Monteagle not to attend Parliament betrayed the secret; Cecil let the plotters feel safe until searching the Westminster undercroft on 4–5 November.",
-                "so_what": "It gave Robert Cecil advance intelligence to catch Guy Fawkes red-handed before Parliament assembled."
+                "title": "Monteagle Letter",
+                "detail": "Lord Monteagle handed Robert Cecil a letter warning of a terrible blow.",
+                "hinge": "Cecil waited until midnight on 4–5 November to strike."
               },
               {
-                "tab_label": "2. Royal Rack",
-                "date": "6–9 Nov 1605",
-                "badge": "Treason Exception",
-                "color": "#7e22ce",
-                "title": "James I Signs Special Torture Warrant",
-                "prose": "Normally forbidden under English Common Law, stretching suspects on the wooden Tower rack required direct royal/Privy Council authorisation—reserved for treason threats.",
-                "so_what": "It showed that in extreme treason cases the Crown authorised torture to uncover wider Catholic networks."
+                "date": "4–5 Nov 1605",
+                "title": "Fawkes Arrested",
+                "detail": "Guards caught Fawkes beside the gunpowder with his lantern and matches.",
+                "hinge": "Fawkes refused to name accomplices, triggering a royal warrant."
               },
               {
-                "tab_label": "3. Public Quartering",
-                "date": "30–31 Jan 1606",
-                "badge": "Maximum Terror",
-                "color": "#dc2626",
-                "title": "Eight Survivors Hanged, Drawn & Quartered",
-                "prose": "Tried in Westminster Hall, eight surviving plotters were dragged on hurdles, hanged, disembowelled, and quartered (Fawkes jumping from the ladder to break his neck cleanly).",
-                "so_what": "It used gruesome public execution as ultimate deterrence against anyone plotting to overthrow the monarch."
-              },
-              {
-                "tab_label": "4. 1606 Laws",
-                "date": "Legal Aftermath",
-                "badge": "200-Year Ban",
-                "color": "#b45309",
-                "title": "Popish Recusants Act & Bonfire Memory",
-                "prose": "Parliament passed the 1605 Thanksgiving Act (annual 5 November sermons/bells) and 1606 Popish Recusants Act barring Catholics from law, army/navy office, and voting until 1829.",
-                "so_what": "It tightened anti-Catholic laws for generations, banning Catholics from public office and tightening oaths."
+                "date": "6 Nov 1605",
+                "title": "Tower Rack Warrant",
+                "detail": "James I authorised Tower rack torture, leaving Fawkes’s signature a shattered scrawl."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "1605 Gunpowder Plot",
+            "title": "From Cellar Plot to Royal Rack Warrant",
+            "placement": "stage",
+            "prose_hash": "f4a30eda0be9"
           }
         },
         {
@@ -9031,48 +8851,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside continued corporal stocks and whipping, **King James I** pioneered a major innovation from c1615 by **introducing transportation** to **North America**. Because England lacked long-term convict prisons, judges needed a tough middle penalty between petty whipping and hanging.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Convicts received **seven years** for lesser felonies or **fourteen years** for reprieved capital offences. Chained inside merchant ships, prisoners were sold to grow tobacco on plantations in Virginia and Maryland. Between c1615 and 1776, roughly 50,000 to 80,000 convicts were transported, removing criminals while building colonial settlements.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "New Early Modern Punishment",
-            "title": "Four Aims Behind Introducing Transportation to North America (c1615)",
-            "caption": "See why Privy Councillors, judges, and colonial planters all favoured Atlantic transportation.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. No Prisons",
-                "date": "Custodial Gap",
-                "badge": "Zero Cost to State",
-                "color": "#0284c7",
-                "title": "County Gaols Could Not Hold Convicts",
-                "prose": "Seventeenth-century gaols were filthy, privately run holding rooms; shipping convicts via private merchant contractors emptied overcrowded gaols at minimal taxpayer expense.",
-                "so_what": "It left Stuart judges without long-term prisons, forcing a stark choice between fines, whipping, or hanging."
+                "badge": "Prison Gap",
+                "summary": "England lacked convict prisons, so judges needed a tough option beyond whipping or hanging.",
+                "title": "No Long-Term Prisons"
               },
               {
-                "tab_label": "2. Middle Tariff",
-                "date": "7 or 14 Years",
-                "badge": "Mercy vs Noose",
-                "color": "#059669",
-                "title": "Alternative to Hanging Petty Thieves",
-                "prose": "Judges could commute harsh death sentences to 14 years’ transportation (or impose 7 years directly after the 1718 Transportation Act), offering a chance of rehabilitation through hard toil.",
-                "so_what": "It created a flexible middle punishment between mild corporal penalties and executing petty property offenders."
+                "badge": "Middle Penalty",
+                "summary": "Lesser felons served seven years; reprieved capital convicts served fourteen years overseas.",
+                "title": "Seven or Fourteen Years"
               },
               {
-                "tab_label": "3. Removal",
-                "date": "3,000 Miles Away",
-                "badge": "Crime Reduction",
-                "color": "#7e22ce",
-                "title": "Criminal Gangs Physically Expelled",
-                "prose": "With no money for a return ship ticket even after 7 or 14 years expired, almost no transported convicts ever returned to Britain; returning early carried automatic hanging.",
-                "so_what": "It cleared unwanted convicts from crowded English towns before the expense of Victorian convict prisons."
+                "badge": "Removal",
+                "summary": "Between c1615 and 1776, chained convicts were shipped away to remove criminals from England.",
+                "title": "50,000 to 80,000 Exiled"
               },
               {
-                "tab_label": "4. Colonial Labour",
-                "date": "Virginia & Maryland",
-                "badge": "Empire Building",
-                "color": "#b45309",
-                "title": "Planting Tobacco & Clearing Forests",
-                "prose": "English planters in Virginia (founded 1607) and Maryland bought convicts’ labour terms from ship captains to clear swamps and harvest tobacco.",
-                "so_what": "It supplied cheap convict labour to tobacco plantations while serving royal imperial expansion in America."
+                "badge": "Colonial Labour",
+                "summary": "Merchant ships sold prisoners to grow tobacco and build new colonial settlements.",
+                "title": "Virginia and Maryland Tobacco"
               }
-            ]
+            ],
+            "discussion_prompt": "Did transportation mainly serve justice at home or colonial growth in North America?",
+            "layout": "matrix",
+            "eyebrow": "Transportation to North America",
+            "title": "Why Judges Used Transportation from c1615",
+            "placement": "stage",
+            "prose_hash": "b5995ab00974"
           }
         },
         {
@@ -10313,48 +10119,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Several converging crises explain the **reasons for their intensity** during the **witch-hunts of 1645–47**. Fighting in the **English Civil War** suspended regular royal circuit judges across **East Anglia**, leaving anxious local magistrates without calm central oversight. Simultaneously, heavy war taxes, troop raids, and ruined harvests deepened village hardship.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Essex, Suffolk, and Norfolk were also fiercely **Puritan**, where preachers warned that Satan prowled parishes to corrupt godly homes. Poor, elderly **widows** begging milk or bread were often turned away by cash-strapped neighbours. When a child fell ill or butter soured next morning, guilty villagers scapegoated those vulnerable women.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Reasons for Intensity (1645–47)",
-            "title": "Five Interlocking Causes of the East Anglian Witch-Hunt Peak",
-            "caption": "Weigh how war, religion, economy, gender, and one individual combined in 1645–47.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Civil War",
-                "date": "1642–1649",
-                "badge": "Assizes Disrupted",
-                "color": "#dc2626",
-                "title": "Breakdown of Royal Circuit Judges",
-                "prose": "Fighting between Royalists and Parliamentarians halted normal royal assize circuits in 1644–45, leaving anxious county JPs and special commissions open to irregular interrogation evidence.",
-                "so_what": "It shattered local parish government and unleashed fear of hidden plots during the English Civil War."
+                "badge": "Civil War",
+                "summary": "Fighting halted royal circuit judges across East Anglia, leaving anxious magistrates without central oversight.",
+                "title": "Royal Judges Suspended"
               },
               {
-                "tab_label": "2. Puritan Zeal",
-                "date": "East Anglia",
-                "badge": "Fear of Satan",
-                "color": "#7e22ce",
-                "title": "Literal Belief in Demonic Warfare",
-                "prose": "Parliamentarian East Anglia was strongly Puritan; communities saw Civil War bloodshed and religious division as proof the Devil was recruiting local witches.",
-                "so_what": "It drove zealous Puritans to treat village misfortunes as active proof of the Devil’s work."
+                "badge": "Economic Strain",
+                "summary": "Heavy war taxes, troop raids, and ruined harvests left villagers poor and fearful.",
+                "title": "Taxes, Raids, Ruined Harvests"
               },
               {
-                "tab_label": "3. Economic Strain",
-                "date": "1640s Taxes",
-                "badge": "Broken Charity",
-                "color": "#b45309",
-                "title": "Neighbourly Guilt Over Refused Begging",
-                "prose": "Inflation, enclosures, poor harvests, and wartime levies made villagers refuse alms to destitute neighbours—then blame any sudden illness on the rejected beggar’s curse.",
-                "so_what": "It targeted isolated elderly women when inflation and poor harvests strained neighbourly charity."
+                "badge": "Puritan Zeal",
+                "summary": "Preachers in Essex, Suffolk, and Norfolk warned that Satan prowled to corrupt godly homes.",
+                "title": "Fear of Satan in Parishes"
               },
               {
-                "tab_label": "4. Gender & Hopkins",
-                "date": "1645–1647",
-                "badge": "£23 Town Fees",
-                "color": "#0284c7",
-                "title": "Vulnerable Women + Paid Witchfinder",
-                "prose": "Over 80% of suspects were older, poor, or disabled women viewed as morally weaker \"daughters of Eve\", systematically hunted for profit by Matthew Hopkins and John Stearne.",
-                "so_what": "It showed how a single paid investigator could turn local suspicion into mass confessions and hangings."
+                "badge": "Scapegoating",
+                "summary": "Guilty neighbours who refused widows milk or bread blamed illnesses or soured butter on curses.",
+                "title": "Poor Elderly Widows Blamed"
               }
-            ]
+            ],
+            "discussion_prompt": "Which crisis mattered most in turning neighbourly guilt into East Anglian witchcraft accusations?",
+            "layout": "matrix",
+            "eyebrow": "East Anglian Witch-Hunts (1645–47)",
+            "title": "Four Crises Behind the 1645–47 Intensity",
+            "placement": "stage",
+            "prose_hash": "fb6dddbc8a7c"
           }
         },
         {
@@ -10386,48 +10178,28 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Contrary to popular myth, the **punishment of those convicted** under English witchcraft statutes was **capital punishment** by hanging on the gallows. English law tried witchcraft as a secular **felony** rather than heresy. Burning occurred in Scotland, or in England only when a wife committed **petty treason**.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Between **1645 and 1647**, Hopkins’s witch-hunts sent roughly **112 to 200 people** to the gallows, nearly nine in ten of them women. Even seventy-year-old Suffolk vicar John Lowes was hanged after swimming at Framlingham. At Bury St Edmunds in August 1645, **eighteen people** were hanged in one morning.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Exam Misconception Buster",
-            "title": "How Were Convicted Witches Punished & How Did the Panic End?",
-            "caption": "Check the exact English execution method and why elite attitudes turned against Hopkins.",
-            "steps": [
+            "discussion_prompt": "Why did English felony courts hang nearly nine in ten victims as women rather than burn heretics?",
+            "layout": "scale",
+            "eyebrow": "East Anglian Convictions (1645–47)",
+            "title": "Who Was Hanged in Hopkins’s Witch-Hunts?",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Hanging Rule",
-                "date": "1563 & 1604 Acts",
-                "badge": "Secular Felony",
                 "color": "#dc2626",
-                "title": "Hanged by the Neck, Not Burned",
-                "prose": "Unlike Scotland or continental Europe, English royal courts tried witchcraft as a felony: convicted witches were hanged on wooden gallows at Chelmsford, Bury St Edmunds, and Norwich.",
-                "so_what": "It classified witchcraft under secular felony law, sending convicted suspects to the gallows rather than stakes."
+                "detail": "Roughly 112 to 200 died on gallows, including eighteen in one Bury St Edmunds morning.",
+                "label": "Women Executed",
+                "percent": 90,
+                "value_label": "Nearly 9 in 10"
               },
               {
-                "tab_label": "2. Scale of 1645–47",
-                "date": "East Anglia Peak",
-                "badge": "112–200 Hanged",
-                "color": "#991b1b",
-                "title": "One-Fifth of All English Witch Executions",
-                "prose": "Out of roughly 500–1,000 total witchcraft executions across two centuries in England, Hopkins’s 2-year campaign accounted for over a fifth—including 18 hanged in one day at Bury St Edmunds.",
-                "so_what": "It proved how panic plus sleep deprivation could multiply executions on an unprecedented regional scale."
-              },
-              {
-                "tab_label": "3. Gaule’s Critique",
-                "date": "1646 Sermon",
-                "badge": "Backlash",
                 "color": "#0284c7",
-                "title": "Vicar John Gaule Exposes Sleep Torture",
-                "prose": "Huntingdonshire vicar John Gaule preached and published Select Cases of Conscience (1646), condemning Hopkins’s greedy fees, swimming tests, and sleep deprivation—prompting assize judges to ban swimming.",
-                "so_what": "It demonstrated that early clerical scepticism could begin challenging coerced confessions and flimsy spectral proofs."
-              },
-              {
-                "tab_label": "4. 1660 Royal Society",
-                "date": "Scientific Shift",
-                "badge": "Rational Proof",
-                "color": "#059669",
-                "title": "Judges Demand Hard Empirical Evidence",
-                "prose": "After Hopkins died of tuberculosis in August 1647 and Charles II chartered the Royal Society in 1660, educated judges increasingly dismissed spectral tales as superstition, setting up the 1736 repeal.",
-                "so_what": "It fostered scientific enquiry at the Royal Society, making educated judges dismiss supernatural charges."
+                "detail": "Men were a minority, including seventy-year-old Suffolk vicar John Lowes after swimming at Framlingham.",
+                "label": "Men Executed",
+                "percent": 10,
+                "value_label": "Around 1 in 10"
               }
-            ]
+            ],
+            "prose_hash": "bc69c0b81b2b"
           }
         },
         {
@@ -11670,48 +11442,37 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By the 1830s, mounted highwaymen vanished completely thanks to four practical changes. First, open commons around London were built over or fenced with hedges under **Enclosure Acts**. Forced onto narrow lit roads, robbers also lost hideouts as JPs shut rogue **taverns**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Second, expanding **banks** and numbered banknotes meant travellers stopped carrying gold coin. Third, in 1805 Bow Street stationed an armed **Horse Patrol** along London’s main turnpikes. Finally, from 1830 **steam railways** carried passengers beyond horsemen’s reach, ending mounted hold-ups after **1831**.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Rise & Fall Arc (1700–1831)",
-            "title": "Why Highway Robbery Boomed — and Why It Died Out",
-            "caption": "Compare the four factors that created highwaymen with the four changes that ended them.",
-            "steps": [
+            "discussion_prompt": "Why did practical changes end highway robbery after the 1772 death penalty failed to stop it?",
+            "nodes": [
               {
-                "tab_label": "1. 1700s Boom",
                 "date": "c1700–1780",
-                "badge": "Open Heaths + Cash",
-                "color": "#dc2626",
-                "title": "Turnpikes, Gold Guineas & Flintlock Pistols",
-                "prose": "More stagecoaches crossed lonely commons carrying cash while parish constables stopped at parish borders—making mounted pistol hold-ups quick and lucrative.",
-                "so_what": "It combined better turnpike roads, cash-carrying travellers, and cheap guns to make highway robbery hugely profitable."
+                "title": "Heaths, Gold and Pistols",
+                "detail": "Stagecoaches crossed dark unenclosed heaths carrying gold guineas, outmatched by cheaper horses and pistols.",
+                "hinge": "Land, banking, and policing shifts soon destroyed their opportunities."
               },
               {
-                "tab_label": "2. Enclosed Roads",
                 "date": "Late 1700s",
-                "badge": "No Escape Off-Road",
-                "color": "#b45309",
-                "title": "Fenced Fields, Streetlights & Tavern Crackdowns",
-                "prose": "Parliamentary enclosures fenced open heaths, turnpike gates multiplied, London’s approaches gained oil lamps, and JPs shut crooked coaching inns.",
-                "so_what": "It removed wild heathland hiding spots around London once Parliament enclosed common land for farming."
+                "title": "Enclosures and Lit Roads",
+                "detail": "Enclosure Acts fenced London commons while JPs shut rogue taverns and lit roads.",
+                "hinge": "Expanding banks then removed easy cash targets."
               },
               {
-                "tab_label": "3. Banks & Patrols",
-                "date": "1805 Turning Point",
-                "badge": "Bow St Horse Patrol",
-                "color": "#0284c7",
-                "title": "Banknotes + Armed Mounted Officers",
-                "prose": "Travellers switched to numbered banknotes that banks refused to cash if stolen, while the 1805 Bow Street Horse Patrol guarded London’s main roads.",
-                "so_what": "It cut off highwaymen’s cash targets and escape routes using paper banknotes and armed Bow Street horse patrols."
+                "date": "1805",
+                "title": "Banknotes and Bow Street Patrol",
+                "detail": "Numbered banknotes replaced gold coin, and Bow Street’s armed Horse Patrol guarded London turnpikes.",
+                "hinge": "Faster transport then outran mounted robbers."
               },
               {
-                "tab_label": "4. Steam Railways",
-                "date": "From 1830",
-                "badge": "Last Case: 1831",
-                "color": "#059669",
-                "title": "Trains Replace Long-Distance Stagecoaches",
-                "prose": "Steam trains superseded long-distance mail coaches after 1830; Britain’s last mounted highway robbery took place in 1831.",
-                "so_what": "It ended the age of the mounted highwayman permanently by shifting rich passengers onto fast steam trains."
+                "date": "1830–31",
+                "title": "Steam Railways End Hold-Ups",
+                "detail": "From 1830 steam railways carried travellers at speed, ending mounted hold-ups after 1831."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Highway Robbery (c1700–1831)",
+            "title": "Why Mounted Highway Robbery Collapsed After 1800",
+            "placement": "stage",
+            "prose_hash": "7c7cd1d78ded"
           }
         },
         {
@@ -11743,48 +11504,29 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rural **poaching** escalated in the 1720s as Hampshire and Berkshire gangs hunted deer across Bishop’s Waltham Chase. Because raiders smeared soot across their faces at night, newspapers called them **\"Waltham Blacks\"**. Outraged landowner MPs rushed through the **1723 Waltham Black Act**.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Symbolising the **Bloody Code**, the 1723 Black Act created over **fifty capital offences** at one stroke. Merely walking near a warren with a blackened face, snares, or greyhounds now carried **hanging**. Yet resentful villagers still hid local poachers until **Robert Peel** repealed the Act in 1823.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Three Classic 18th-Century Crimes Compared",
-            "title": "Highway Robbery vs Smuggling vs Poaching (c1700–1830)",
-            "caption": "Compare why each crime grew, how the Bloody Code responded, and how the public reacted.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Highwaymen",
-                "date": "1772 Capital Act",
-                "badge": "Violent Threat",
-                "color": "#b45309",
-                "title": "Feared on Lonely Turnpikes, Romanticised in Print",
-                "prose": "Fuelled by turnpike cash travel and cheap flintlock pistols (Dick Turpin, 1739); ended by 1805 Bow Street Horse Patrol, banknotes, enclosed roads, and 1830s railways.",
-                "so_what": "It declined rapidly once banks, street lighting, mounted patrols, and railways destroyed its practical opportunities."
+                "badge": "Turnpike Crime",
+                "summary": "Fuelled by gold purses and pistols; ended by enclosures, banknotes, 1805 patrols, and 1830 railways.",
+                "title": "Highway Robbery (1772 Act)"
               },
               {
-                "tab_label": "2. Smuggling",
-                "date": "Hawkhurst Gang",
                 "badge": "Social Crime",
-                "color": "#0284c7",
-                "title": "Cross-Class Tax Evasion Along Coasts",
-                "prose": "Driven by >100% wartime import duties on tea and brandy; ordinary villagers and gentry alike sheltered smugglers until William Pitt’s 1784 tariff cuts destroyed contraband profit.",
-                "so_what": "It thrived as a tolerated social crime until lower import duties in the 1840s cut away smugglers’ profits."
+                "summary": "Driven by duties above 100% on tea and brandy; collapsed when Pitt cut tea tax to 12.5% in 1784.",
+                "title": "Smuggling (Hawkhurst Gang)"
               },
               {
-                "tab_label": "3. Poaching",
-                "date": "1723 Black Act",
                 "badge": "Social Crime",
-                "color": "#15803d",
-                "title": "Landowner Monopoly vs Hungry Villagers",
-                "prose": "Triggered by enclosures and the 1723 Waltham Black Act (blackened faces = hanging); villagers despised gamekeepers and hid poachers until Peel repealed the Black Act in 1823.",
-                "so_what": "It pitted starving rural villagers against armed gamekeepers, creating fierce sympathy for executed poachers."
-              },
-              {
-                "tab_label": "4. Exam Pattern",
-                "date": "Bloody Code Flaw",
-                "badge": "Deterrence Fails",
-                "color": "#dc2626",
-                "title": "Death Penalties Alone Solved None of the Three",
-                "prose": "Crucially for Q4/Q5 essays: hanging threats failed to stop any of these three crimes—practical prevention (1805 patrols, 1784 tax cuts, banks, railways) succeeded where gallows terror failed.",
-                "so_what": "It teaches Paper 1 students how changing technology and public opinion made some crimes boom while others vanished."
+                "summary": "Over fifty capital offences failed as villagers hid raiders until Peel’s 1823 repeal.",
+                "title": "Poaching (1723 Black Act)"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did ordinary villagers shelter smugglers and poachers while fearing armed highwaymen?",
+            "layout": "matrix",
+            "eyebrow": "18th-Century Crime Comparison",
+            "title": "Highway Robbery, Smuggling and Poaching Compared",
+            "placement": "stage",
+            "prose_hash": "dc6bfab43f45"
           }
         },
         {
@@ -13057,48 +12799,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Dorchester’s harsh sentence turned six quiet Dorset farmhands into national heroes hailed by newspapers as the **Tolpuddle Martyrs**. On 21 April 1834, around **100,000 peaceful marchers** gathered at Copenhagen Fields in London with a giant petition. Trade union collections also supported the prisoners’ destitute families back in Dorset.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over two years, MPs protested in Parliament and **800,000 people** signed petitions demanding justice. In **March 1836**, Home Secretary Lord John Russell bowed to public pressure and granted **full free pardons**. Although the six men came home, the crackdown still slowed rural unionism in the short term.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Thematic Synthesis (KT 3.1)",
-            "title": "Two Sides of Changing Attitudes: 1736 Witchcraft vs 1834 Tolpuddle",
-            "caption": "Compare how elite attitudes both decriminalised old superstitions and invented political prosecutions.",
-            "steps": [
+            "discussion_prompt": "What do the 1736 and 1834 cases reveal about who decides what counts as a crime?",
+            "layout": "clash",
+            "eyebrow": "Changing Definitions of Crime",
+            "rows": [
               {
-                "tab_label": "1. Decriminalising",
-                "date": "1736 Witchcraft Act",
-                "badge": "Science & Reason",
-                "color": "#059669",
-                "title": "Educated Elites Drop Supernatural Crime",
-                "prose": "When Enlightenment science convinced MPs and judges that demonic pacts were impossible, Parliament repealed the 1604 death penalty and treated \"magic\" as minor con-artistry.",
-                "so_what": "It reflected the Enlightenment belief that courts needed hard scientific proof rather than superstitious panic."
+                "a": "Enlightenment science and Royal Society reason dismissed Satanic curses.",
+                "b": "Landowners feared unions after the 1830 Swing Riots.",
+                "criterion": "Elite Motive"
               },
               {
-                "tab_label": "2. Weaponising Law",
-                "date": "1834 Tolpuddle",
-                "badge": "Class Fear",
-                "color": "#dc2626",
-                "title": "Landowners Stretch Old Laws Against Unions",
-                "prose": "When post-1815 wage protests threatened landlord profits, Frampton and Melbourne repurposed the 1797 naval oath law to transport legal trade unionists as a political deterrent.",
-                "so_what": "It showed wealthy magistrates could still twist existing laws to punish political or economic challengers."
+                "a": "Parliament repealed witch hangings, treating magic claims as petty fraud.",
+                "b": "Frampton and Melbourne twisted the 1797 naval Unlawful Oaths Act.",
+                "criterion": "Use of Law"
               },
               {
-                "tab_label": "3. New Public Voice",
-                "date": "1834–1836",
-                "badge": "Press + Petitions",
-                "color": "#0284c7",
-                "title": "Mass Literacy & Peaceful Rallies Force Reform",
-                "prose": "Unlike Tudor vagrants who had no political voice, 1830s newspapers, MPs, 100,000 marchers, and 800,000 petitioners forced Lord John Russell to pardon the Martyrs in 1836.",
-                "so_what": "It proved mass literacy, newspapers, and petitions gave ordinary Britons real power to challenge unjust sentences."
-              },
-              {
-                "tab_label": "4. Core Takeaway",
-                "date": "Paper 1 Insight",
-                "badge": "Social Construction",
-                "color": "#7e22ce",
-                "title": "Crime Definitions Reflect Power & Values",
-                "prose": "Together, 1736 and 1834 prove \"crime\" is never static: laws change whenever scientific knowledge, ruling-class economic fears, or organised public opinion shift.",
-                "so_what": "It reveals how shifting public attitudes shaped both what Parliament decriminalised and how it enforced order."
+                "a": "Some villagers still feared curses, as at Tring in 1751.",
+                "b": "100,000 marchers and 800,000 signatures forced free pardons in 1836.",
+                "criterion": "Public Role"
               }
-            ]
+            ],
+            "sides": {
+              "a": "1736: Dropping Old Crimes",
+              "b": "1834: Bending Old Laws"
+            },
+            "outcome": "Elites still bent laws, yet organised public opinion could now overturn government injustice.",
+            "title": "1736 Witchcraft Act vs 1834 Tolpuddle Prosecution",
+            "placement": "post_stage_5",
+            "prose_hash": "90dd3e12a832"
           }
         },
         {
@@ -13117,48 +12845,34 @@ const crimePunishmentData = {
           "image_alt": "Archival photograph by John Watt Beattie of Tasmanian convict Bill Thompson wearing prison woollens and iron ankle fetters",
           "caption": "Archival photograph by John Watt Beattie of a Tasmanian convict in heavy woollen uniform and ankle leg-irons suspended from a leather waist belt—illustrating the harsh penal regime endured in Van Diemen’s Land.",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Case Comparison: Changing Crime Definitions",
-            "title": "From Tolpuddle Arrest (1834) to Royal Pardon (1836)",
-            "caption": "Trace how authorities twisted an old naval mutiny law—and how public opinion reversed the verdict.",
-            "steps": [
+            "discussion_prompt": "Was the Tolpuddle prosecution a victory for landed magistrates or for British trade unionists?",
+            "layout": "ripple",
+            "eyebrow": "Tolpuddle Martyrs Aftermath",
+            "title": "Short- and Long-Term Impacts of the 1834 Trial",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. 7s Starvation",
-                "date": "Oct 1833",
-                "badge": "Legal Union",
-                "color": "#059669",
-                "title": "Peaceful Friendly Society Formed",
-                "prose": "Trade unions were completely legal after 1824–25; George Loveless, his brother James, Thomas and John Standfield, James Hammett, and James Brine organised peacefully against wage cuts toward 6s.",
-                "so_what": "It pushed desperate Dorset farm labourers to form a friendly society when wages fell below bread-line survival."
+                "detail": "The six men worked on road gangs and colonial farms in New South Wales and Van Diemen’s Land.",
+                "horizon": "1834–36",
+                "title": "Two Years of Convict Labour"
               },
               {
-                "tab_label": "2. 1797 Trap",
-                "date": "Feb–Mar 1834",
-                "badge": "Secret Oath Law",
-                "color": "#dc2626",
-                "title": "Frampton & Melbourne Use Naval Mutiny Act",
-                "prose": "Dorset magistrate Squire James Frampton wrote to Home Secretary Lord Melbourne; together they prosecuted the six men under an obscure 1797 Unlawful Oaths Act passed against naval mutineers.",
-                "so_what": "It showed landowners stretching an old naval mutiny law to crush peaceful trade union organising."
+                "detail": "800,000 petition signatures won 1836 free pardons, though the crackdown still slowed rural unionism.",
+                "horizon": "Short-Term",
+                "title": "Mass Protest Wins Pardons, Unions Slowed"
               },
               {
-                "tab_label": "3. 7 Years’ Exile",
-                "date": "March 1834",
-                "badge": "Australia Deterrent",
-                "color": "#991b1b",
-                "title": "Maximum Sentence at Dorchester Assizes",
-                "prose": "Judge John Williams openly admitted sentencing the six men to the maximum seven years’ transportation to Australia \"not for anything they have done, but as an example to others\".",
-                "so_what": "It turned six ordinary Methodist labourers into national martyrs after severe seven-year exile in Australia."
+                "detail": "Cheering crowds welcomed them home; five moved to Ontario, Canada, while James Hammett stayed.",
+                "horizon": "1837–39",
+                "title": "Heroic Return and Emigration"
               },
               {
-                "tab_label": "4. 1836 Pardon",
-                "date": "Mass Protest",
-                "badge": "800k Signatures",
-                "color": "#0284c7",
-                "title": "Public Outrage Forces Government U-Turn",
-                "prose": "Over 100,000 workers marched peacefully at Copenhagen Fields in London and 800,000 citizens signed petitions, compelling new Home Secretary Lord John Russell to grant full pardons in March 1836.",
-                "so_what": "It proved mass public petitions and marches could force the government to retreat and pardon the martyrs."
+                "detail": "The campaign proved public protest and newspapers could now overturn government injustice.",
+                "horizon": "Long-Term",
+                "title": "Power of Organised Public Opinion"
               }
-            ]
+            ],
+            "prose_hash": "25e73d642459"
           }
         }
       ],
@@ -14386,48 +14100,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Appointed **Home Secretary** in 1822, **Robert Peel** paired proportionate criminal laws with regulated prisons. Making his contribution to **penal reform** between 1823 and 1827, Peel abolished death penalties for **over 100 Bloody Code offences**, repealing the 1723 Black Act.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Influenced by **Elizabeth Fry**, Peel also passed the **1823 Gaols Act**. Gaolers now received fixed salaries instead of prisoner fees, **female warders** guarded separated women, chaplains and doctors visited, and leg-irons ceased. However, the Act lacked government inspectors until 1835 and covered only **130 town gaols**.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Case Study: Sir Robert Peel (1822–29)",
-            "title": "Two Halves of Peel’s Vision: Penal Reform + Preventative Policing",
-            "caption": "Edexcel Case Study Alert: Cover BOTH Peel’s 1820s penal laws AND his 1829 Metropolitan Police!",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Bloody Code Cut",
-                "date": "1823–1827",
-                "badge": "100+ Repealed",
-                "color": "#b45309",
-                "title": "Proportionate Sentences Restore Jury Convictions",
-                "prose": "Peel repealed over 100 capital property statutes (including the 1723 Black Act and 5s shoplifting), replacing ignored death threats with enforceable prison or transportation terms.",
-                "so_what": "It scrapped nearly 200 capital offences under the Bloody Code because juries refused to hang petty thieves."
+                "badge": "1823–1827",
+                "summary": "Home Secretary Robert Peel abolished death penalties for over 100 Bloody Code offences, including the 1723 Black Act.",
+                "title": "Over 100 Capital Repeals"
               },
               {
-                "tab_label": "2. 1823 Gaols Act",
-                "date": "Prison Standards",
-                "badge": "Salaried Staff",
-                "color": "#059669",
-                "title": "Ending Prisoner Fees & Separating Women",
-                "prose": "Listening to Elizabeth Fry, Peel required salaried warders, female matrons for women, sanitation, doctors, and chaplains—though inspectors arrived only in 1835.",
-                "so_what": "It set national prison standards—regular inspections, paid gaolers, and clean cells—for the first time."
+                "badge": "1823 Gaols Act",
+                "summary": "Influenced by Elizabeth Fry, gaolers earned fixed salaries, leg-irons ended, and chaplains and doctors visited prisoners.",
+                "title": "Paid Staff and Basic Care"
               },
               {
-                "tab_label": "3. Why 1829 Passed",
-                "date": "1826–29 Slump",
-                "badge": "Urban Crime Spike",
-                "color": "#dc2626",
-                "title": "Industrialisation & Statistical Proof Win MPs Over",
-                "prose": "London hit 1.5 million people, post-1826 unemployment sparked rising theft, and Peel used crisp crime statistics in Parliament to overcome fear of \"French military spies\".",
-                "so_what": "It overcame fears of French-style tyranny by promising a strictly preventative, unarmed civic force."
+                "badge": "Separation",
+                "summary": "The 1823 Act separated female inmates from male prisoners and placed them under dedicated female warders.",
+                "title": "Female Warders for Women"
               },
               {
-                "tab_label": "4. Blue Unarmed Met",
-                "date": "Sept 1829",
-                "badge": "Policing by Consent",
-                "color": "#1d4ed8",
-                "title": "1,000 Preventative \"Peelers\" at Scotland Yard",
-                "prose": "Under Commissioners Rowan and Mayne, constables wore dark-blue civilian-style tailcoats and top hats—carrying only a wooden truncheon and rattle—to prevent crime peacefully.",
-                "so_what": "It built public trust through visible blue uniforms and a strict focus on preventing crime over political spying."
+                "badge": "Limits",
+                "summary": "Reforms applied only to 130 town gaols and lacked government inspectors to enforce standards until 1835.",
+                "title": "No Inspectors Until 1835"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Peel pair repealing Bloody Code hangings with reforming gaol conditions rather than tackling only one?",
+            "layout": "matrix",
+            "eyebrow": "Case Study: Sir Robert Peel (1822–27)",
+            "title": "Peel’s Penal Reforms: Criminal Law and Gaol Standards",
+            "placement": "stage",
+            "prose_hash": "8df16438e308"
           }
         },
         {
@@ -14459,48 +14159,37 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Outside London, the **development of police forces** moved slowly because local ratepayers resented extra taxes. Both the **1835 Municipal Corporations Act** for towns and the **1839 Rural Constabulary Act** for counties were purely voluntary. Consequently, fewer than half of British towns and counties set up forces promptly.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Chartist unrest, railway crime mobility, and ending Australian transportation finally forced Parliament to act. The **1856 County and Borough Police Act** made professional forces **compulsory** across every county and town. Westminster appointed **HM Inspectors of Constabulary** and paid a 25% Treasury grant to efficient forces.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "National Rollout Timeline (1749–1885)",
-            "title": "Six Milestones That Built Modern British Policing",
-            "caption": "Memorise this crisp chronological ladder for Paper 1 Section B policing essays.",
-            "steps": [
+            "discussion_prompt": "Which mattered more in forcing compulsory national policing in 1856: railway mobility or Chartist unrest?",
+            "nodes": [
               {
-                "tab_label": "1. 1749 Bow St",
-                "date": "Fielding Brothers",
-                "badge": "6 Runners",
-                "color": "#b45309",
-                "title": "Paid Detectives, Hue & Cry Paper + 1805 Horse Patrol",
-                "prose": "Henry and Sir John Fielding proved paid investigators, highway patrols, and shared national intelligence reduced London robberies.",
-                "so_what": "It proved that paid, detective-led thief-catching from Bow Street could replace corrupt private thief-takers."
+                "date": "1835 & 1839",
+                "title": "Voluntary Town and County Acts",
+                "detail": "The 1835 Municipal Corporations and 1839 Rural Constabulary Acts merely permitted local police forces.",
+                "hinge": "Ratepayers resented taxes, so fewer than half acted."
               },
               {
-                "tab_label": "2. 1829 Met Act",
-                "date": "Sir Robert Peel",
-                "badge": "1,000 Peelers",
-                "color": "#1d4ed8",
-                "title": "Uniformed Preventative Policing Across London",
-                "prose": "Blue tailcoats, top hats, and wooden truncheons established unarmed \"policing by consent\" across seventeen London divisions (absorbs Bow Street by 1839).",
-                "so_what": "It created Britain’s first permanent, professional, salaried police force across Greater London."
+                "date": "1839–1856",
+                "title": "Rising National Crime Pressures",
+                "detail": "Chartist unrest, faster railway crime mobility, and ending Australian transportation exposed weak unpaid parish policing.",
+                "hinge": "Parliament concluded voluntary policing could no longer keep order."
               },
               {
-                "tab_label": "3. 1835 & 1839",
-                "date": "Optional Acts",
-                "badge": "Patchy Uptake",
-                "color": "#7e22ce",
-                "title": "Towns (1835) & Counties (1839) Permitted to Act",
-                "prose": "Because both laws were voluntary, thrifty rural counties kept unpaid parish constables while criminals moved out of policed cities.",
-                "so_what": "It spread professional policing gradually outward to boroughs and counties, though early take-up remained patchy."
+                "date": "1856",
+                "title": "Compulsory County and Borough Act",
+                "detail": "Westminster required every British county and town to establish a professional police force.",
+                "hinge": "Central inspection and funding enforced compliance."
               },
               {
-                "tab_label": "4. 1856 & 1878",
-                "date": "Compulsory + CID",
-                "badge": "National + Detectives",
-                "color": "#059669",
-                "title": "1856 Compulsory Forces & 1878 Plain-Clothes CID",
-                "prose": "The 1856 Act made efficient forces compulsory nationwide (with 25% Treasury grants), followed by the 1842 Detective Branch and 1878 Criminal Investigation Department (CID).",
-                "so_what": "It made uniformed policing compulsory nationwide and launched the CID detective branch in 1878."
+                "date": "1856 Onward",
+                "title": "Inspectors and 25% Treasury Grant",
+                "detail": "HM Inspectors of Constabulary checked standards and paid efficient forces a 25% Treasury grant."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "National Policing (1835–1856)",
+            "title": "How Voluntary Policing Became Compulsory",
+            "placement": "stage",
+            "prose_hash": "00224e6052ac"
           }
         },
         {
@@ -15762,48 +15451,29 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When American Independence closed North America in 1776, rotting river **prison hulks** overflowed with typhus. Britain turned to **Australia** in May **1787** when eleven First Fleet ships sailed for Botany Bay. Over eighty years, more than **160,000 convicts**, one-sixth of them women, were transported to Australian colonies.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> By the 1840s, opposition mounted in both Britain and Australia. Free Australian colonists resented Britain dumping convicts who undercut wages, while **1851 gold rushes** made transportation look like a free passage to fortune. Expensive voyages wound down until the final convict ship reached Western Australia in **1868**.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "End of Transportation (1787–1868)",
-            "title": "Four Reasons Britain Ended Convict Transportation to Australia",
-            "caption": "Memorise these four factors for Q4 \"Explain why transportation ended\" questions.",
-            "steps": [
+            "discussion_prompt": "Did transportation end mainly because Australian settlers objected, or because gold turned exile into an opportunity?",
+            "layout": "ripple",
+            "eyebrow": "Transportation to Australia (1787–1868)",
+            "title": "Why Britain Sent Convicts to Australia — and Ended Exile",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Settler Protest",
-                "date": "1830s–1850s",
-                "badge": "Colonial Anger",
-                "color": "#dc2626",
-                "title": "Free Australian Colonists Demand an End",
-                "prose": "Growing numbers of free emigrants in Sydney and Hobart formed Anti-Transportation Leagues, resenting crime rates and cheap unpaid convict labour undercutting honest workers’ wages.",
-                "so_what": "It made transportation politically toxic as free Australian settlers protested against becoming a British dumping ground."
+                "detail": "After 1776 closed America and hulks overflowed with typhus, eleven First Fleet ships reached Botany Bay in 1787.",
+                "horizon": "Immediate (1776–1787)",
+                "title": "American Closure and First Fleet"
               },
               {
-                "tab_label": "2. 1851 Gold Rush",
-                "date": "Lost Deterrence",
-                "badge": "Free Passage Fear",
-                "color": "#b45309",
-                "title": "Australia Viewed as Opportunity, Not Terror",
-                "prose": "Higher colonial wages and the 1851 Australian gold discoveries made British MPs fear desperate poor people might commit theft deliberately to win free passage.",
-                "so_what": "It turned exile into an accidental prize once convicts could seek fortune in the 1851 Australian gold rush."
+                "detail": "Across eighty years, Britain transported over 160,000 convicts, one-sixth of them women, to Australian colonies.",
+                "horizon": "Medium-Term (80 Years)",
+                "title": "160,000 Convicts Sent Overseas"
               },
               {
-                "tab_label": "3. High Cost",
-                "date": "£500k+ Yearly",
-                "badge": "Tax Burden",
-                "color": "#7e22ce",
-                "title": "Eight-Month Voyages & Colonial Camps Cost Millions",
-                "prose": "Running prison hulks, chartering ocean transports, and funding penal colonies like Port Arthur cost Westminster half a million pounds a year.",
-                "so_what": "It undermined transportation’s value at home as shipping costs soared while new British penitentiaries opened."
-              },
-              {
-                "tab_label": "4. New UK Prisons",
-                "date": "Pentonville 1842+",
-                "badge": "Viable Replacement",
-                "color": "#059669",
-                "title": "90 New Purpose-Built Cellular Prisons Ready at Home",
-                "prose": "Once Pentonville (1842) provided a blueprint for 90 cellular British prisons, the 1857 Penal Servitude Act replaced transportation with UK prison sentences (last ship 1868).",
-                "so_what": "It gave British judges a domestic alternative—long-term convict prisons—so exile could end by 1868."
+                "detail": "Settlers resented undercut wages, 1851 gold rushes ruined deterrence, and costly voyages ended in 1868.",
+                "horizon": "Long-Term (1840s–1868)",
+                "title": "Colonist Anger, Gold and Cost"
               }
-            ]
+            ],
+            "prose_hash": "9dc508ff6f90"
           }
         },
         {
@@ -15835,48 +15505,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As hangings and transportation declined, the government opened **Pentonville Prison** in **1842** as a national Model Prison copied by ninety gaols. Engineer Joshua Jebb designed four radiating wings around a central hub to hold 520 convicts. Prisoners spent twenty-three hours daily alone under the **separate system**.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In operation, the separate system showed sharp **strengths and weaknesses**. Clean, heated individual cells with washbasins and toilets wiped out typhus, stopped hardened criminals corrupting novices, and encouraged Bible reflection. Yet **peaked cloth masks**, solitary chapel stalls, and high costs caused severe loneliness, triggering twenty-two **mental breakdowns** and **suicides** within eight years.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Case Study: Pentonville Model Prison (1842)",
-            "title": "Why Pentonville Was Built + Separate System Strengths & Weaknesses",
-            "caption": "Cover all three exact specification demands: (1) Why built, (2) Strengths, (3) Weaknesses!",
-            "steps": [
+            "discussion_prompt": "Was Pentonville’s separate system a humane breakthrough or a crueller punishment than shared Victorian gaols?",
+            "layout": "clash",
+            "eyebrow": "Case Study: Pentonville Prison (1842)",
+            "rows": [
               {
-                "tab_label": "1. Why Built (1842)",
-                "date": "First Stage Prison",
-                "badge": "Bloody Code + Australia",
-                "color": "#0284c7",
-                "title": "Replacing Gallows & Holding Transportees",
-                "prose": "Rising industrial crime, Peel’s repeal of 100+ Bloody Code hangings, and growing colonial opposition to Australian transportation forced Westminster to build a model national penitentiary.",
-                "so_what": "It replaced chaotic gaols and overseas exile with a home-grown machine for punishment and moral reform."
+                "a": "Joshua Jebb’s four radiating wings let staff monitor 520 single cells, copied by ninety gaols.",
+                "b": "Building and running heated, plumbed individual cells imposed heavy financial costs on prisons.",
+                "criterion": "Architecture"
               },
               {
-                "tab_label": "2. Radial Design",
-                "date": "520 Single Cells",
-                "badge": "Panopticon Influence",
-                "color": "#7e22ce",
-                "title": "Four Wings Radiating From One Central Hall",
-                "prose": "Designed by Joshua Jebb, four wings let a few warders monitor every landing at once; inmates worked looms or picked oakum alone in their cell.",
-                "so_what": "It allowed a small staff to isolate and monitor hundreds of prisoners continuously along five radiating wings."
+                "a": "Basins and toilets wiped out typhus while separation stopped hardened criminals corrupting novices.",
+                "b": "Peaked cloth masks and solitary chapel stalls enforced crushing twenty-three-hour daily isolation.",
+                "criterion": "Health & Influence"
               },
               {
-                "tab_label": "3. Strengths",
-                "date": "Hygiene + No Gangs",
-                "badge": "Zero Gaol Fever",
-                "color": "#059669",
-                "title": "Sanitary Plumbing & Zero Criminal Schooling",
-                "prose": "Every cell had its own water tap, basin, toilet, heating, and hammock—eliminating deadly typhus—while solitude stopped veteran thieves teaching crime to first-timers.",
-                "so_what": "It stopped experienced criminals from teaching crime to young inmates inside noisy common wards."
-              },
-              {
-                "tab_label": "4. Weaknesses",
-                "date": "Masks & Breakdowns",
-                "badge": "Psychosis & Cost",
-                "color": "#dc2626",
-                "title": "Extreme Solitude Causes Insanity & Suicides",
-                "prose": "Peaked cloth masks with eye-holes, individual chapel cubicles, and zero human conversation caused severe hallucinations, depression, and suicides—forcing isolation cuts from 18 to 9 months.",
-                "so_what": "It drove widespread mental breakdown, self-harm, and high suicide rates through twenty-three hours of daily silence."
+                "a": "Quiet solitude aimed to turn inmates toward Bible reflection and genuine moral reform.",
+                "b": "Extreme loneliness triggered twenty-two mental breakdowns and suicides within eight years.",
+                "criterion": "Reform vs Mind"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Intended Strengths",
+              "b": "Weaknesses and Toll"
+            },
+            "outcome": "Pentonville replaced typhus-ridden chaos with order, yet solitude broke prisoners’ minds.",
+            "title": "The Separate System: Design Strengths vs Human Cost",
+            "placement": "stage",
+            "prose_hash": "5fc83cde0f93"
           }
         },
         {
@@ -17120,48 +16776,35 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Centuries after eighteenth-century brandy runners, high customs duties still drive **new forms of smuggling** into British ports and airports. Criminal gangs pack millions of untaxed **tobacco** cigarettes and alcohol bottles inside sealed lorries and shipping containers. Much like Georgian villagers buying cheap tea, many customers still treat untaxed cigarettes as a minor **social crime**. High excise taxes keep contraband lucrative despite modern border scanners.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> However, cheap air travel and globalised trade also created far darker cross-border smuggling networks. International cartels conceal illegal **drugs** inside air freight, sea cargo, or human couriers. Meanwhile, ruthless **people-trafficking** gangs charge desperate migrants thousands of pounds to cross the Channel in small boats or sealed lorries. Many trafficked victims end up trapped in forced labour or sexual exploitation, provoking universal public revulsion.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Old Crimes, New Means (c1900–Present)",
-            "title": "Continuity vs Change in Modern Theft and Smuggling",
-            "caption": "Trace how ancient criminal motives adapted to twentieth- and twenty-first-century technology.",
-            "steps": [
+            "discussion_prompt": "Why do many buyers still treat untaxed cigarettes as a minor crime while condemning modern drug and people smuggling?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Street to Screen",
-                "date": "1950s–Present",
-                "badge": "New Forms of Theft",
-                "color": "#0284c7",
-                "title": "Shoplifting, Car Crime & Credit Card Fraud",
-                "prose": "Open supermarket aisles, millions of parked cars, and electronic payments turned everyday property theft into shoplifting, joyriding, and card cloning.",
-                "so_what": "It preserved the ancient motive of stealing valuables while moving the crime scene onto cars and computers."
+                "date": "18th Century",
+                "detail": "Smugglers dodged high customs duties to supply villagers with cheap, untaxed brandy and tea.",
+                "title": "Georgian Brandy and Tea Smuggling"
               },
               {
-                "tab_label": "2. Cyber Scale",
-                "date": "1990s–Present",
-                "badge": "Global Reach",
-                "color": "#1d4ed8",
-                "title": "Phishing, Hacking, Extortion & Copyright Theft",
-                "prose": "Internet criminals commit old offences like fraud and extortion at vast new scale, targeting thousands of British victims simultaneously from foreign jurisdictions.",
-                "so_what": "It multiplied theft’s reach because one hacker could steal millions globally without entering a street."
+                "date": "Modern Ports",
+                "detail": "Gangs pack millions of untaxed cigarettes and alcohol bottles inside sealed lorries and shipping containers.",
+                "title": "Containerised Tobacco and Alcohol"
               },
               {
-                "tab_label": "3. Tax Contraband",
-                "date": "Continuity",
-                "badge": "Social Crime Echo",
-                "color": "#b45309",
-                "title": "Untaxed Tobacco & Alcohol in Shipping Containers",
-                "prose": "High excise duties still tempt gangs to smuggle cigarettes and spirits—and many buyers still treat cheap duty-free contraband as a harmless social crime.",
-                "so_what": "It kept smuggling alive whenever high duties on cigarettes and alcohol created huge black-market profits."
+                "date": "Global Trade",
+                "detail": "Cheap air travel lets cartels conceal illegal drugs in air freight, sea cargo, or couriers.",
+                "title": "International Drug Cartels"
               },
               {
-                "tab_label": "4. Trafficking",
-                "date": "Major Change",
-                "badge": "Human Exploitation",
-                "color": "#dc2626",
-                "title": "Illegal Narcotics & People-Trafficking Networks",
-                "prose": "Tight border laws and global drug bans spawned international drug smuggling and people-trafficking for forced labour—universally condemned as grave crimes.",
-                "so_what": "It turned smuggling into an international organised crime network moving people and banned drugs across borders."
+                "date": "Cross-Channel",
+                "detail": "Gangs charge migrants thousands to cross in small boats or lorries into forced labour.",
+                "title": "People-Trafficking Exploitation"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Modern Smuggling (c1900–Present)",
+            "title": "Continuity and Change: From Brandy Runners to Global Cartels",
+            "placement": "stage",
+            "continuity_anchor": "High excise taxes still make contraband profitable, and many buyers still treat untaxed cigarettes as a minor social crime.",
+            "prose_hash": "2f55aecdb31b"
           }
         },
         {
@@ -17209,48 +16852,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> As Britain grew more multicultural and equal after 1945, public campaigning created new **race crimes**. The **1965 and 1968 Race Relations Acts** outlawed racial discrimination in public places, housing, and jobs. Later, the **2005 Criminal Justice Act** ordered tougher sentences for **hate crimes** motivated by hostility toward race, religion, or sexuality, joined by the 2006 Racial and Religious Hatred Act.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Rising concern over addiction prompted the **1971 Misuse of Drugs Act**, dividing controlled substances into Class A, B, and C **drug crimes**. Conversely, liberal 1967 reforms **decriminalised** private homosexual acts between consenting men aged over twenty-one under the **1967 Sexual Offences Act**. That same year, the 1967 Abortion Act legalised regulated medical terminations, proving shifting social values can unmake crimes as well as create them.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "How Changing Values Redefine Law (1934–2006)",
-            "title": "Criminalisation vs Decriminalisation in Modern Britain",
-            "caption": "Notice how twentieth-century laws moved in BOTH directions as technology and social attitudes evolved.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Motoring Laws",
-                "date": "1934 & 1967",
-                "badge": "Criminalised",
-                "color": "#0284c7",
-                "title": "Driving Tests, Speed Limits & Breathalysers",
-                "prose": "Soaring road casualties prompted the 1934 driving test and 30 mph limit, the 1967 breathalyser against drink-driving, and later mobile-phone bans.",
-                "so_what": "It created millions of everyday technical offences—speeding and drink-driving—once mass car ownership arrived."
+                "badge": "Criminalised (1934–67)",
+                "summary": "Over 7,000 annual road deaths brought 1934 driving tests, 30 mph limits, and 1967 roadside breathalysers.",
+                "title": "Mass Motoring Offences"
               },
               {
-                "tab_label": "2. 1967 Reforms",
-                "date": "1967 Turning Point",
-                "badge": "Decriminalised",
-                "color": "#059669",
-                "title": "Sexual Offences Act & Abortion Act (1967)",
-                "prose": "Greater equality and liberal attitudes led MPs to decriminalise consensual sex for men over twenty-one and legalise regulated medical abortions in 1967.",
-                "so_what": "It reflected post-war liberal values by removing private adult sexuality and abortion from criminal prosecution."
+                "badge": "Decriminalised (1967)",
+                "summary": "Liberal 1967 Acts legalised private consensual homosexual acts over twenty-one and regulated medical abortions.",
+                "title": "Private Morality Reforms"
               },
               {
-                "tab_label": "3. Race & Hate",
-                "date": "1965, 1968, 2005–06",
-                "badge": "Criminalised",
-                "color": "#7e22ce",
-                "title": "Race Relations Acts & Aggravated Hate Crimes",
-                "prose": "Multicultural Britain outlawed racial discrimination (1965/1968), incitement to racial or religious hatred (2006), and hate-aggravated assaults (2005).",
-                "so_what": "It used criminal law positively for the first time to protect minorities from racial hatred and abuse."
+                "badge": "Criminalised (1971)",
+                "summary": "Concern over addiction led Parliament to classify controlled substances into Class A, B, and C offences.",
+                "title": "Misuse of Drugs Act"
               },
               {
-                "tab_label": "4. Controlled Drugs",
-                "date": "1971 Act",
-                "badge": "Criminalised",
-                "color": "#dc2626",
-                "title": "Misuse of Drugs Act (Class A, B & C)",
-                "prose": "Heroin, cocaine, cannabis, and synthetic narcotics were classified by perceived harm in 1971, making possession and supply statutory drug crimes.",
-                "so_what": "It expanded police powers significantly through strict drug classification targeting supply and possession."
+                "badge": "Criminalised (1965–2006)",
+                "summary": "Race Relations Acts (1965, 1968) and 2005–06 hate laws punished racial, religious, and sexual hostility.",
+                "title": "Race and Hate Crime Laws"
               }
-            ]
+            ],
+            "discussion_prompt": "Does changing law usually lead public attitudes—as in 1967—or catch up after public campaigns?",
+            "layout": "matrix",
+            "eyebrow": "Changing Definitions of Crime (1934–2006)",
+            "title": "How Shifting Values Both Created and Removed Crimes",
+            "placement": "stage",
+            "prose_hash": "a43444678b7d"
           }
         }
       ],
@@ -18474,48 +18103,40 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Sophisticated twentieth-century crime drove major **changes within the police force**, led by wider recruitment and **increasing specialisation**. Women first joined regular Metropolitan patrols in **1919**, gaining full arrest powers during the 1920s. Equal pay and full detective integration followed in the 1970s, while post-1999 recruitment drives worked to attract far more Black and Asian officers.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Because beat generalists could no longer master every complex offence alone, each modern police force built expert squads. Financial detectives staff the **Fraud Squad** and Economic Crime units, while **Armed Response Units** and trained dog handlers tackle gun threats, drugs, or explosives. Meanwhile, **Special Branch** counter-terrorism teams, specialist cybercrime units, and the **National Crime Agency (NCA)** dismantle international trafficking cartels.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Beyond the Lone Beat Bobby (1919–Present)",
-            "title": "Increasing Specialisation Within Modern British Policing",
-            "caption": "Explore why twentieth- and twenty-first-century police divided into highly trained specialist units.",
-            "steps": [
+            "discussion_prompt": "Why could traditional beat constables no longer tackle twentieth-century crime without specialist squads and diverse recruits?",
+            "right_flow": "Rising Specialisation",
+            "layout": "pyramid",
+            "eyebrow": "Modern Police Structure (1919–Present)",
+            "left_flow": "Wider Recruitment",
+            "tiers": [
               {
-                "tab_label": "1. Diverse Force",
-                "date": "From 1919",
-                "badge": "Representation",
-                "color": "#7e22ce",
-                "title": "Women Police Officers & Diverse Recruitment",
-                "prose": "Women joined regular patrols in 1919—initially supporting female and child victims before winning full detective, patrol, and command equality.",
-                "so_what": "It broadened police recruitment to include women officers and minority communities to build public trust."
+                "rank": "National",
+                "title": "Special Branch & National Crime Agency",
+                "role": "Counter-terrorism teams and the NCA work across borders to dismantle international trafficking cartels.",
+                "badge": "Cartels & Terror"
               },
               {
-                "tab_label": "2. Financial & Cyber",
-                "date": "Fraud & PCeU",
-                "badge": "Digital Experts",
-                "color": "#0284c7",
-                "title": "Fraud Squads, Economic Crime & Cybercrime Units",
-                "prose": "Accountancy-trained detectives and Police Central e-Crime specialists trace complex banking fraud, ransomware, and overseas phishing networks.",
-                "so_what": "It required specialist computer and forensic accountants because beat constables could not trace online fraud."
+                "rank": "Specialist",
+                "title": "Fraud, Economic & Cybercrime Units",
+                "role": "Financial detectives and cybercrime specialists trace complex online and economic offences beyond beat officers.",
+                "badge": "Complex Crime"
               },
               {
-                "tab_label": "3. Tactical & Dogs",
-                "date": "Armed & Canine",
-                "badge": "Rapid Response",
-                "color": "#b45309",
-                "title": "Armed Response Vehicles & Specialist Dog Units",
-                "prose": "While routine British beat officers remain unarmed, specialist firearms units respond to gun or terror incidents, and trained sniffer dogs locate drugs, explosives, and suspects.",
-                "so_what": "It replaced routine general patrolling with targeted rapid-response dog, armed, and hostage units."
+                "rank": "Tactical",
+                "title": "Armed Response & Dog Handlers",
+                "role": "Specialist armed units and trained dog handlers respond to gun threats, drugs, and explosives.",
+                "badge": "High Risk"
               },
               {
-                "tab_label": "4. National Reach",
-                "date": "Special Branch & NCA",
-                "badge": "Serious Crime",
-                "color": "#dc2626",
-                "title": "Counter-Terrorism Special Branch & NCA (2013)",
-                "prose": "Regional Crime Squads evolved into the National Crime Agency (2013) alongside Special Branch and MI5 to dismantle international drug cartels and terror plots.",
-                "so_what": "It linked local forces through national databases, DNA records, and cross-border crime agencies."
+                "rank": "Patrol Base",
+                "title": "Diverse Regular Officers",
+                "role": "Women patrolled from 1919 (equal detective pay 1970s); post-1999 drives recruited Black and Asian officers.",
+                "badge": "1919–1999+"
               }
-            ]
+            ],
+            "title": "From Beat Generalists to Specialist Policing Tiers",
+            "placement": "stage",
+            "prose_hash": "145630d69dd9"
           }
         },
         {
@@ -18563,48 +18184,29 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Echoing Sir Robert Peel’s original 1829 vision, modern policing prioritises **the move towards prevention** rather than merely reacting after offences happen. Dedicated crime-prevention officers advise households and shops on window deadlocks, burglar alarms, street lighting, and **CCTV** cameras. Mandatory electronic **immobilisers** fitted to modern cars helped cut domestic burglary and vehicle theft sharply across Britain after the mid-1990s.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Proactive prevention also works every day through local schools, digital alerts, and community partnerships. Uniformed **PCSOs** and Neighbourhood Watch volunteers deter anti-social behaviour before minor street nuisance escalates into serious crime. Meanwhile, cyber units run **e-safety** awareness campaigns against phishing scams, and officers partner with teachers and councils under the **Prevent** programme to challenge extremist radicalisation early.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Stopping Crime Before It Happens (1982–Present)",
-            "title": "Four Pillars of the Modern Move Towards Prevention",
-            "caption": "See how community volunteers, visible patrols, security design, and counter-extremism combine.",
-            "steps": [
+            "discussion_prompt": "Has modern crime prevention achieved Sir Robert Peel’s 1829 vision, or relied more on technology than public trust?",
+            "layout": "ripple",
+            "eyebrow": "The Move Towards Prevention",
+            "title": "Three Layers of Modern Crime Prevention",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Community",
-                "date": "From 1982",
-                "badge": "Local Vigilance",
-                "color": "#059669",
-                "title": "Neighbourhood Watch & Property Marking",
-                "prose": "Volunteer street coordinators share police alerts, mark valuables with UV postcodes, and watch vulnerable neighbours’ homes to deter burglars.",
-                "so_what": "It revived Peel’s preventative vision by pairing neighbourhood patrols with local Neighbourhood Watch eyes."
+                "detail": "Deadlocks, alarms, street lighting, CCTV, and mid-1990s mandatory car immobilisers cut domestic burglary and vehicle theft sharply.",
+                "horizon": "Physical Security",
+                "title": "Target Hardening and Car Immobilisers"
               },
               {
-                "tab_label": "2. Street Presence",
-                "date": "From 2002",
-                "badge": "Visible Reassurance",
-                "color": "#0284c7",
-                "title": "Police Community Support Officers (PCSOs)",
-                "prose": "Uniformed PCSOs patrol town centres and estates on foot, tackling underage drinking, vandalism, and truancy early before serious crime develops.",
-                "so_what": "It tackled repeat hotspots through dedicated Police Community Support Officers and visible street presence."
+                "detail": "Uniformed PCSOs (2002) and Neighbourhood Watch volunteers (1982) deter street nuisance before it escalates into serious crime.",
+                "horizon": "Street Presence",
+                "title": "PCSOs and Neighbourhood Watch"
               },
               {
-                "tab_label": "3. Tech Design",
-                "date": "1990s–Present",
-                "badge": "Target Hardening",
-                "color": "#1d4ed8",
-                "title": "CCTV, Car Immobilisers & E-Safety Warnings",
-                "prose": "Electronic car immobilisers, town-centre CCTV, ANPR, and bank/police cyber warnings make vehicles, shops, and accounts far harder to rob.",
-                "so_what": "It prevented theft physically through immobilisers, CCTV cameras, and theft-resistant architectural design."
-              },
-              {
-                "tab_label": "4. Counter-Terror",
-                "date": "Post-2005",
-                "badge": "Early Intervention",
-                "color": "#7e22ce",
-                "title": "The Multi-Agency Prevent Programme",
-                "prose": "Police partner with schools, universities, faith leaders, and social services to safeguard individuals from extremist radicalisation before violence occurs.",
-                "so_what": "It required early intelligence sharing and Prevent safeguarding before attacks could be carried out."
+                "detail": "Cyber units run anti-phishing awareness campaigns while police, teachers, and councils challenge extremist radicalisation early through Prevent.",
+                "horizon": "Early Intervention",
+                "title": "E-Safety and the Prevent Programme"
               }
-            ]
+            ],
+            "prose_hash": "6e2fc2fe7db3"
           }
         }
       ],
@@ -19862,48 +19464,43 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When conscription returned in April 1939—and extended to women in December 1941—for the Second World War, official government policy had softened markedly. Ashamed of First World War prison deaths and determined to contrast British liberty with Nazi tyranny, ministers barred army officers from **civilian tribunals**. Over 59,000 male and female **Conscientious Objectors**, many linked to the 1934 Peace Pledge Union, registered claims.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Judge-led panels granted complete or conditional exemption to nearly three-quarters of applicants, keeping prison strictly as a last resort. Exempted objectors served constructively in **farm work**, hospitals, Blitz civil defence, ambulance crews, or dangerous **bomb disposal**. Even so, grieving neighbours and hostile newspapers still abused many pacifists in the street, and local councils sacked objectors from teaching jobs.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Case Study Comparison (1916–1918 vs 1939–1945)",
-            "title": "Conscientious Objectors in the Two World Wars",
-            "caption": "Contrast how official government treatment changed sharply while public resentment showed strong continuity.",
-            "steps": [
+            "discussion_prompt": "Why did civilian hostility and teaching sackings continue in the Second World War even after government tribunals became far fairer?",
+            "layout": "scale",
+            "eyebrow": "Conscientious Objectors: 1916–18 vs 1939–45",
+            "title": "Rising Numbers and Fairer Tribunals Across Two World Wars",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. WWI Tribunals",
-                "date": "1916–1918 (~16,000)",
-                "badge": "Harsh Military Bias",
-                "color": "#dc2626",
-                "title": "Military Officers Dismiss Most Claims",
-                "prose": "March 1916 Military Service Act panels included military representatives; out of 16,000 COs, barely 400 received unconditional exemption on conscience grounds.",
-                "so_what": "It forced First World War objectors before unsympathetic local military panels that routinely refused exemptions."
-              },
-              {
-                "tab_label": "2. WWI Prisons",
-                "date": "Absolutists",
-                "badge": "Hard Labour & Loss of Vote",
-                "color": "#b45309",
-                "title": "Solitary Cells, Dartmoor/Dyce Quarries & 73 Deaths",
-                "prose": "Absolutists who refused non-combatant roles faced repeated courts martial, silence rules, granite-breaking camps, and disenfranchisement until 1926.",
-                "so_what": "It punished 1,500+ absolutists with hard labour and solitary confinement for refusing to support the war."
-              },
-              {
-                "tab_label": "3. WWII Tribunals",
-                "date": "1939–1945 (>59,000)",
-                "badge": "Fairer Civilian Panels",
                 "color": "#059669",
-                "title": "Zero Military Judges & Constructive War Work",
-                "prose": "Judge-led civilian tribunals heard over 59,000 men and women fairly; most worked on farms, ambulances, Blitz civil defence, or bomb disposal instead of jail.",
-                "so_what": "It showed attitudes softening slightly in 1939 by allowing non-combatant farm, medical, and rescue work."
+                "detail": "Conscription in 1939 (women 1941) saw over 59,000 register, many linked to the 1934 Peace Pledge Union.",
+                "label": "WWII Registered Objectors",
+                "percent": 100,
+                "value_label": ">59,000"
               },
               {
-                "tab_label": "4. Public Mood",
-                "date": "1916 & 1940 Compared",
-                "badge": "Hostility Continues",
-                "color": "#7e22ce",
-                "title": "Fewer White Feathers, Yet Sackings & Abuse Persist",
-                "prose": "Although organised \"Order of the White Feather\" stunts faded in WWII, grieving neighbours and employers still shunned, insulted, or dismissed many COs.",
-                "so_what": "It proved wartime public hostility could still turn violently against minorities refusing national sacrifice."
+                "color": "#0284c7",
+                "detail": "Judge-led civilian tribunals barred army officers, guiding most into farms, hospitals, Blitz defence, or bomb disposal.",
+                "label": "WWII Exemptions Granted",
+                "percent": 75,
+                "title": "",
+                "value_label": "Nearly three-quarters"
+              },
+              {
+                "color": "#b45309",
+                "detail": "Under 1916 Military Service Acts, 12,000 took non-fighting roles while 1,500 absolutists faced Dartmoor/Dyce labour (73 died).",
+                "label": "WWI Registered Objectors",
+                "percent": 27,
+                "value_label": "~16,000"
+              },
+              {
+                "color": "#dc2626",
+                "detail": "Biased military tribunals refused most claims and stripped imprisoned men of the vote until 1926.",
+                "label": "WWI Unconditional Exemptions",
+                "percent": 3,
+                "value_label": "Barely 400"
               }
-            ]
+            ],
+            "prose_hash": "b4595730c496"
           }
         },
         {
@@ -19951,48 +19548,35 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowded jails above 85,000 inmates, £40,000-a-year cell costs, and high reoffending drove the development of **non-custodial alternatives to prison**. Under the **1907 Probation of Offenders Act**, minor offenders stayed in work while reporting regularly to **probation** officers. In 1967, Parliament added **parole** boards for supervised early release alongside suspended sentences that activated only if an offender committed another crime.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> From **1972**, **Community Service Orders** required non-violent offenders to complete up to 300 hours of unpaid work repairing local parks and community halls. Since the 1990s, **electronic tagging** ankle bracelets enforce strict night curfews at home alongside Anti-Social Behaviour Orders (ASBOs) and drug-treatment courses. Face-to-face **restorative justice** meetings with victims now keep community sentencing at the heart of British justice.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Punishment Without Prison Walls (1907–Present)",
-            "title": "Timeline of Non-Custodial Alternatives to Prison",
-            "caption": "Trace why courts increasingly punish and rehabilitate non-violent offenders in the community.",
-            "steps": [
+            "discussion_prompt": "Can community payback, electronic tags, and restorative justice punish serious crime fairly while keeping offenders out of £40,000-a-year cells?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Probation",
-                "date": "1907 Act",
-                "badge": "Supervised Reform",
-                "color": "#059669",
-                "title": "Probation Officers Guide First-Time Offenders",
-                "prose": "Instead of locking petty offenders inside adult jails, 1907 probation officers monitored work, behaviour, and housing—returning breaches straight to court.",
-                "so_what": "It kept first-time and young offenders out of corrupting prisons under paid court-appointed supervision."
+                "date": "1907",
+                "detail": "Minor offenders stayed in employment while reporting regularly to court-appointed probation officers.",
+                "title": "Probation of Offenders Act"
               },
               {
-                "tab_label": "2. Parole & Licences",
-                "date": "1967 Act",
-                "badge": "Incentive to Reform",
-                "color": "#0284c7",
-                "title": "Parole Boards & Suspended Prison Sentences",
-                "prose": "Reformed inmates could earn supervised parole licence before full term, while suspended sentences hung a prison term over minor offenders as a deterrent.",
-                "so_what": "It cut prison overcrowding and rewarded good behaviour through supervised early release on licence."
+                "date": "1967",
+                "detail": "Parole boards enabled supervised early release while suspended sentences deterred repeat offending.",
+                "title": "Parole and Suspended Sentences"
               },
               {
-                "tab_label": "3. Community Payback",
-                "date": "1972 Act",
-                "badge": "Paying Society Back",
-                "color": "#b45309",
-                "title": "Unpaid Community Service Orders",
-                "prose": "Courts ordered 40 to 300 hours of visible unpaid labour—wearing high-visibility vests to clean graffiti or maintain local amenities while keeping jobs.",
-                "so_what": "It made offenders repay communities directly through visible unpaid work instead of idle cell time."
+                "date": "1972",
+                "detail": "Non-violent offenders completed up to 300 unpaid hours repairing local parks and community halls.",
+                "title": "Community Service Orders"
               },
               {
-                "tab_label": "4. Tags, ASBOs & RJ",
                 "date": "1990s–Present",
-                "badge": "Tech & Victim Voice",
-                "color": "#7e22ce",
-                "title": "Electronic Tagging, ASBOs & Restorative Justice",
-                "prose": "Radio/GPS ankle tags enforce strict night curfews, drug/alcohol treatment tackles root causes, and restorative justice brings offenders face-to-face with victims.",
-                "so_what": "It gave judges electronic tagging and restorative victim meetings to cut reoffending outside prison walls."
+                "detail": "Electronic ankle tags enforce curfews alongside ASBOs, drug treatment, and face-to-face victim meetings.",
+                "title": "Tags, ASBOs and Restorative Justice"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Non-Custodial Sentencing (1907–Present)",
+            "title": "How Community Alternatives Replaced Routine Imprisonment",
+            "placement": "stage",
+            "continuity_anchor": "High reoffending, overcrowded jails above 85,000 inmates, and £40,000-a-year cell costs continually drive non-custodial sentencing.",
+            "prose_hash": "170a038e047f"
           }
         }
       ],
@@ -21220,48 +20804,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> No single trial did more to discredit mandatory hanging than **the Derek Bentley case** and its significance for the abolition of the death penalty. On 2 November **1952**, nineteen-year-old **Derek Bentley** climbed onto a Croydon warehouse roof with sixteen-year-old **Christopher Craig**, who carried a revolver and knife. Bentley suffered epilepsy, severe learning difficulties, and a mental age of ten.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Detective Constable Fairfax arrested unarmed Bentley on the roof, and Craig shot Fairfax in the shoulder. Officers testified Bentley shouted the ambiguous cry, *\"Let him have it, Chris\"*, before Craig fatally shot **PC Sidney Miles**. Convicted together at the Old Bailey under **joint enterprise**, underage **Craig** went to prison, whereas Bentley received death despite the jury’s mercy plea.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Case Study Deep Dive (November 1952 – January 1953)",
-            "title": "Why the Derek Bentley Verdict Shocked Britain",
-            "caption": "Examine the four overlapping injustices that turned Bentley’s hanging into a national scandal.",
-            "steps": [
+            "discussion_prompt": "Should joint enterprise ever hold an unarmed accomplice as guilty as the person who pulls the trigger?",
+            "layout": "clash",
+            "eyebrow": "Old Bailey Verdict (November 1952)",
+            "rows": [
               {
-                "tab_label": "1. Mental Age 10",
-                "date": "Epilepsy & Illiteracy",
-                "badge": "Severe Vulnerability",
-                "color": "#7e22ce",
-                "title": "Nineteen Chronologically, Child Mentally",
-                "prose": "Medical doctors recorded Bentley as illiterate with an IQ in the borderline-disabled range and a mental age of around ten—yet pre-1957 English law had zero \"diminished responsibility\" defence.",
-                "so_what": "It exposed tragic injustice when a young man with severe learning difficulties faced an adult capital trial."
+                "a": "Unarmed; had epilepsy, severe learning difficulties, and a mental age of ten.",
+                "b": "Armed with a revolver and knife on the Croydon warehouse roof.",
+                "criterion": "Condition & Weapons"
               },
               {
-                "tab_label": "2. Under Arrest",
-                "date": "2 Nov 1952 Rooftop",
-                "badge": "Unarmed for 15 Mins",
-                "color": "#0284c7",
-                "title": "Held by DC Fairfax When PC Miles Was Shot",
-                "prose": "Bentley carried zero gun, never tried to escape DC Fairfax, and stayed beside the wounded detective when Craig ran out of bullets and leapt off the roof.",
-                "so_what": "It outraged the public because Bentley was already handcuffed in police custody when Craig fired the shot."
+                "a": "Already arrested by DC Fairfax; accused of shouting \"Let him have it, Chris\".",
+                "b": "Shot Detective Constable Fairfax in the shoulder and fatally shot PC Sidney Miles.",
+                "criterion": "Role in Shooting"
               },
               {
-                "tab_label": "3. Four Words",
-                "date": "\"Let Him Have It\"",
-                "badge": "Disputed Meaning",
-                "color": "#b45309",
-                "title": "Surrender the Revolver — or Shoot?",
-                "prose": "Bentley and Craig denied the shout was ever spoken; even if shouted, \"Let him have it, Chris\" could equally mean \"Hand the gun over to the policeman\".",
-                "so_what": "It turned on a disputed four-word phrase—\"Let him have it\"—whose meaning was never proved beyond doubt."
-              },
-              {
-                "tab_label": "4. Moral Paradox",
-                "date": "Dec 1952 – Jan 1953",
-                "badge": "The Shooter Lived",
-                "color": "#dc2626",
-                "title": "16-Year-Old Killer Jailed, Unarmed 19-Year-Old Hanged",
-                "prose": "Because the 1933 Act spared under-18s, actual gunman Craig served ten years in jail while unarmed Bentley was hanged despite the jury begging for mercy.",
-                "so_what": "It sparked fierce debate over hanging an accomplice who never fired a shot while sparing the actual gunman."
+                "a": "Sentenced to death under joint enterprise despite the jury's plea for mercy.",
+                "b": "Sent to prison because the 1933 Act barred hanging anyone under eighteen.",
+                "criterion": "Old Bailey Sentence"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Derek Bentley (19)",
+              "b": "Christopher Craig (16)"
+            },
+            "outcome": "Joint enterprise condemned an unarmed teenager while sparing the shooter.",
+            "title": "Bentley vs Craig: The Joint Enterprise Paradox",
+            "placement": "stage",
+            "prose_hash": "c936ad1955b5"
           }
         },
         {
@@ -21293,48 +20863,37 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Hoping to quieten critics without ending the gallows, Parliament passed the compromise **1957 Homicide Act**. It introduced a **diminished responsibility** defence for mental impairment and cut hangings to roughly four a year. Capital punishment was restricted to **five categories of murder**, including killing a police officer, shooting, or murder committed during theft.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Far from settling the debate, the 1957 compromise created absurd anomalies where shooting a victim meant hanging whereas calculated poisoning meant life imprisonment. Following Britain’s final executions in August **1964**, Labour MP Sydney Silverman steered a free vote through Parliament. His **1965 Murder (Abolition of Death Penalty) Act** suspended murder hangings for five years before MPs voted abolition permanent in **1969**.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Step-by-Step Legislative Road (1950–1998)",
-            "title": "How Britain Abolished Capital Punishment",
-            "caption": "Follow the chain from controversial 1950s hangings to complete statutory abolition in 1998.",
-            "steps": [
+            "discussion_prompt": "Were 1950s miscarriages of justice or parliamentary leadership more decisive in ending capital punishment?",
+            "nodes": [
               {
-                "tab_label": "1. 1950s Cases",
-                "date": "1950, 1953, 1955",
-                "badge": "Moral Shockwaves",
-                "color": "#dc2626",
-                "title": "Timothy Evans, Derek Bentley & Ruth Ellis",
-                "prose": "Wrongful conviction (Evans, 1950), vulnerable joint-enterprise hanging (Bentley, 1953), and rigid disregard of domestic abuse (Ellis, 1955) eroded elite support for the noose.",
-                "so_what": "It shattered faith in the infallibility of British judges after Timothy Evans was executed for another’s crimes."
+                "date": "1950–1955",
+                "title": "Three Controversial Executions",
+                "detail": "Timothy Evans (1950), Derek Bentley (1953), and Ruth Ellis (1955) shook faith in British judges.",
+                "hinge": "Public outcry forced ministers to limit the gallows."
               },
               {
-                "tab_label": "2. 1957 Compromise",
-                "date": "Homicide Act 1957",
-                "badge": "5 Capital Categories",
-                "color": "#b45309",
-                "title": "Diminished Responsibility + Arbitrary Anomalies",
-                "prose": "Introduced mental-impairment defences and limited hanging to five categories (police murder, guns, theft)—yet absurdly spared poisoners while hanging shooters.",
-                "so_what": "It created an unworkable compromise separating capital from non-capital murder, deepening public disgust."
+                "date": "1957",
+                "title": "The Homicide Act Compromise",
+                "detail": "Added diminished responsibility and five capital categories, yet spared poisoners while hanging shooters.",
+                "hinge": "Absurd legal anomalies weakened support for partial retention."
               },
               {
-                "tab_label": "3. 1965–69 Abolition",
-                "date": "Last Hanging: Aug 1964",
-                "badge": "Silverman Free Vote",
-                "color": "#0284c7",
-                "title": "Murder (Abolition of Death Penalty) Act 1965 & 1969",
-                "prose": "Sydney Silverman’s Private Member’s Bill passed a free parliamentary vote in 1965 for a five-year trial, voted permanent by MPs in December 1969.",
-                "so_what": "It gave MPs decisive momentum to suspend and permanently abolish hanging for murder by 1969."
+                "date": "1965–1969",
+                "title": "Silverman’s Abolition Acts",
+                "detail": "After August 1964’s final hangings, MPs suspended murder executions in 1965 and voted abolition permanent in 1969.",
+                "hinge": "Lawmakers acted ahead of polls before ending all remaining exceptions."
               },
               {
-                "tab_label": "4. 1998 Finality",
-                "date": "July–Nov 1998",
-                "badge": "Zero Exceptions",
-                "color": "#059669",
-                "title": "Treason/Piracy Abolished & Bentley Acquitted",
-                "prose": "The 1998 Crime and Disorder Act and Human Rights Act ended capital punishment for treason and piracy—the same year the Court of Appeal quashed Bentley’s conviction.",
-                "so_what": "It locked abolition into modern human-rights law by removing the last peacetime death penalties."
+                "date": "1998",
+                "title": "Complete Abolition & Quashed Verdict",
+                "detail": "Two 1998 Acts ended treason and piracy executions, while Lord Chief Justice Bingham cleared Bentley."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Legislative Chain (1950–1998)",
+            "title": "How Britain Abolished Capital Punishment",
+            "placement": "post_stage_5",
+            "prose_hash": "5e3d595b786e"
           }
         },
         {
@@ -22639,48 +22198,30 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Daily **life in Whitechapel** as an **inner city area of poverty** and **discontent** revolved around exhausting **\"sweated\" trades** including tailoring, bootmaking, and matchbox pasting. Mothers and children stitched coats or glued matchboxes fourteen hours a day inside airless garrets for starvation piece-rates of twopence per gross. Severe 1880s trade depression deepened mass unemployment and bitter working-class anger.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Liverpool shipowner **Charles Booth** initially doubted socialist claims about East End misery, so between 1886 and 1889 his researchers inspected every household. **Charles Booth’s survey** stunned Victorian readers by proving that **35.7%** of East Londoners lived in poverty. On his 1889 poverty map, Booth shaded Flower and Dean Street and Dorset Street solid **black**—marking the \"lowest class: vicious, semi-criminal\".</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Housing & Welfare in Whitechapel (c1870–1900)",
-            "title": "Why Slum Reform & Workhouses Left Poverty Unsolved",
-            "caption": "Step through the four layers of Whitechapel’s housing and welfare crisis.",
-            "steps": [
+            "discussion_prompt": "Why did model flats like the 1881 Peabody Estate fail to help Whitechapel’s poorest residents?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Rookeries",
-                "date": "Flower & Dean St",
-                "badge": "8–9 Per Room",
-                "color": "#991b1b",
-                "title": "Subdivided Tenements, Soot & Overflowing Privies",
-                "prose": "Landlords split damp single rooms along Flower and Dean Street and Dorset Street; leaking cesspits, standpipe water shortages, and coal smoke bred typhus and tuberculosis.",
-                "so_what": "It concentrated desperate poverty inside airless courts where typhus, damp, and high infant death were routine."
+                "date": "1870",
+                "detail": "Dr Thomas Barnardo opened Stepney Causeway homes to feed, house, and train orphaned street children.",
+                "title": "Barnardo’s Voluntary Care"
               },
               {
-                "tab_label": "2. Peabody Flats",
-                "date": "Opened 1881",
-                "badge": "3s–6s Weekly Rent",
-                "color": "#059669",
-                "title": "286 Sanitary Flats — Too Dear for Casual Poor",
-                "prose": "Cleared under the 1875 Artisans’ Dwellings Act off Royal Mint Street, the 1881 Peabody Estate housed steady wage-earners but displaced poorest slum families into nearby doss-houses.",
-                "so_what": "It showed philanthropic flats priced out the poorest casual labourers, crowding surrounding rookeries even worse."
+                "date": "1875–1881",
+                "detail": "Cleared slums yielded 286 sanitary flats, but 3–6 shilling rents excluded casual labourers.",
+                "title": "The Peabody Estate Flats"
               },
               {
-                "tab_label": "3. Workhouses",
-                "date": "Baker’s Row",
-                "badge": "Harsh Deterrence",
-                "color": "#475569",
-                "title": "Split Families, Oakum-Picking & Barnardo’s Alternative",
-                "prose": "Whitechapel workhouses separated families and forced casual inmates to pick oakum or break stones, whereas Dr Thomas Barnardo’s Stepney Causeway homes cared for destitute children from 1870.",
-                "so_what": "It pushed destitute families to endure brutal workhouse rules or rely on Barnardo’s voluntary shelters."
-              },
-              {
-                "tab_label": "4. Booth’s Map",
-                "date": "1889 Survey",
-                "badge": "35.7% in Poverty",
-                "color": "#1d4ed8",
-                "title": "Sweated Garrets & Black-Shaded Streets",
-                "prose": "Fourteen-hour sweated tailoring and matchbox piecework trapped workers in penury; Charles Booth’s 1889 survey proved 35.7% East London poverty and shaded rookeries black.",
-                "so_what": "It gave historians hard statistical proof that over a third of East London lived in severe poverty."
+                "date": "1886–1889",
+                "detail": "Booth proved 35.7% of East Londoners lived in poverty and shaded Dorset Street black.",
+                "title": "Charles Booth’s Poverty Map"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Housing, Welfare & Reform (1870–1889)",
+            "title": "Why Slum Reform Left Whitechapel Poverty Unsolved",
+            "placement": "stage",
+            "continuity_anchor": "Ongoing Reality: Destitute families still faced 14-hour sweated garrets, 8–9 per rookery room, or Baker’s Row workhouses.",
+            "prose_hash": "1f0abbd52be1"
           }
         },
         {
@@ -22696,48 +22237,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Social investigators traced unmistakable **links between the environment** and crime across Whitechapel. Desperate to find **fourpence** for a nightly doss-house bed and stay out of the workhouse, jobless inhabitants turned to pickpocketing, shoplifting, and pawning stolen coats. With scarcely any living-wage jobs open to women, around 1,200 destitute women relied on street **prostitution** simply to buy bread and shelter.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, freezing, overcrowded rooms drove exhausted residents into brightly lit **pubs** and gin palaces selling cheap strong spirits, sparking drunken brawls and domestic violence. Outside, unlit **alleys**, blind courts, and interconnecting rookery passages gave muggers instant escape routes from lone constables. Poverty never made every East Ender criminal, yet Whitechapel’s harsh urban landscape bred desperation at every corner.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Environmental Criminology (KT 5.1)",
-            "title": "Four Direct Links Between Whitechapel’s Environment & Crime",
-            "caption": "Trace how housing, unemployment, pubs, and street geometry generated specific offences.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Bed Money",
-                "date": "4d Per Night",
                 "badge": "Survival Theft",
-                "color": "#b45309",
-                "title": "Avoiding Baker’s Row Workhouse Casual Wards",
-                "prose": "Dreading workhouse oakum-picking and split families, penniless residents stole food, handkerchiefs, or boots to pay fourpence for a common lodging-house bed.",
-                "so_what": "It trapped casual workers into stealing or pawn-broking simply to raise fourpence for each night’s shelter."
+                "summary": "Jobless people stole and pawned coats to pay 4d doss-house beds and avoid the workhouse.",
+                "title": "Raising Fourpence for Shelter"
               },
               {
-                "tab_label": "2. Women’s Poverty",
-                "date": "~1,200 Women",
-                "badge": "Prostitution",
-                "color": "#be123c",
-                "title": "Sweated Pennies & Vulnerability in Dark Courts",
-                "prose": "Shut out of dock work and paid starvation piece-rates in matchbox or sewing garrets, deserted wives and single women turned to street prostitution in dangerous alleys.",
-                "so_what": "It forced destitute women onto dark alleys at night, making them fatally vulnerable to predatory violence."
+                "badge": "Women’s Poverty",
+                "summary": "With few steady jobs open, around 1,200 destitute women relied on street prostitution to survive.",
+                "title": "No Living-Wage Trades"
               },
               {
-                "tab_label": "3. Gin & Cramped Rooms",
-                "date": "Cheap Spirits",
-                "badge": "Violent Assaults",
-                "color": "#7e22ce",
-                "title": "Escaping Filthy Tenements into Pubs",
-                "prose": "Warm pubs offered cheap gin to escape damp, crowded rooms; heavy drinking combined with overcrowding fuelled street fights, domestic violence, and attacks on police.",
-                "so_what": "It turned cramped, noisy rooms and cheap gin into constant sparks for drunken assaults and domestic disorder."
+                "badge": "Drink & Crowding",
+                "summary": "Freezing rooms drove residents into pubs selling cheap spirits, fuelling brawls and domestic violence.",
+                "title": "Cold Rooms & Gin Palaces"
               },
               {
-                "tab_label": "4. Rookery Maze",
-                "date": "Alleys & Courts",
-                "badge": "Easy Escape",
-                "color": "#0f172a",
-                "title": "Unlit Passages, Thick Fog & Multiple Doorways",
-                "prose": "Narrow courts, linking cellars, and pea-soup fog allowed thieves and muggers to strike travellers on Whitechapel Road and vanish into the rookeries in seconds.",
-                "so_what": "It gave thieves and attackers countless unlit dead-end passages to vanish before beat constables arrived."
+                "badge": "Street Design",
+                "summary": "Blind courts, unlit alleys, and linked passages gave muggers instant escape routes from lone constables.",
+                "title": "Unlit Courts & Passages"
               }
-            ]
+            ],
+            "discussion_prompt": "Which environmental factor in Whitechapel was most responsible for turning poverty into recorded crime?",
+            "layout": "matrix",
+            "eyebrow": "Environmental Criminology (KT 5.1)",
+            "title": "Four Links Between Whitechapel’s Environment and Crime",
+            "placement": "stage",
+            "prose_hash": "c8abda9f8f6d"
           }
         }
       ],
@@ -24157,48 +23684,35 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Over 200 **common lodging houses** (\"doss-houses\") around Flower and Dean Street and Dorset Street rented roughly **8,500 beds** every night. They housed nearly a quarter of the district’s inhabitants. A lodger paid the deputy **fourpence (4d)** for a single bed or eightpence (8d) for a double. Poorest sleepers paid twopence (2d) to lean across a stretched **\"two-penny hangover\"** rope untied at dawn.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside hundreds of noisy gin palaces, this high prevalence of lodging houses and **pubs** ended up creating a **fluctuating population** without ties to the community. Up to three shifts of strangers occupied the same warm mattress every twenty-four hours under **false names**. Unlike settled villages, transient lodgers felt zero loyalty to neighbours and rarely cooperated with police.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Inside Whitechapel’s Night Economy (KT 5.2)",
-            "title": "How 200+ Lodging Houses & Pubs Eroded Community Ties",
-            "caption": "Explore the nightly hierarchy of shelter and why transient rooms hampered law enforcement.",
-            "steps": [
+            "discussion_prompt": "How did 8,500 nightly shifting beds and noisy gin palaces undermine police investigations?",
+            "layout": "scale",
+            "eyebrow": "Nightly Shelter Economy (KT 5.2)",
+            "title": "Common Lodging Houses: Nightly Bed Costs & Transience",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. 8d & 4d Beds",
-                "date": "Over 200 Houses",
-                "badge": "~8,500 Nightly Beds",
                 "color": "#b45309",
-                "title": "Fourpence Singles, Eightpence Doubles & Shared Kitchens",
-                "prose": "Lodgers paid 4d nightly (8d for couples) to a deputy at a hatch, sharing smoky basement kitchens before climbing to crowded, unwashed dormitories.",
-                "so_what": "It packed thousands of shifting strangers into shared kitchens and dormitories with zero privacy or locks."
+                "detail": "Couples paid eightpence to a deputy inside over 200 lodging houses holding roughly 8,500 beds.",
+                "label": "Double Bed (8d)",
+                "percent": 100,
+                "value_label": "8d / night"
               },
               {
-                "tab_label": "2. 2d Rope & Stairs",
-                "date": "Poorest Shelter",
-                "badge": "\"Two-Penny Hangover\"",
-                "color": "#991b1b",
-                "title": "Sleeping Over a Rope — or on Dark Tenement Landings",
-                "prose": "Those with only 2d leaned exhausted across a taut rope dropped at 6 a.m.; those without 2d walked the streets or slept under Spitalfields market carts.",
-                "so_what": "It trapped the absolute poorest sleepers on two-penny ropes in conditions unfit for human dignity."
+                "color": "#0284c7",
+                "detail": "Up to three shifts of strangers shared one mattress daily under false names.",
+                "label": "Single Bed (4d)",
+                "percent": 50,
+                "value_label": "4d / night"
               },
               {
-                "tab_label": "3. Pubs & Gin",
-                "date": "Hundreds of Pubs",
-                "badge": "Warmth & Fights",
-                "color": "#7e22ce",
-                "title": "Bright Gin Palaces on Every Whitechapel Corner",
-                "prose": "Pubs offered light and warmth away from squalid dormitories, but cheap gin and beer consumed on empty stomachs sparked nightly street brawls and thefts.",
-                "so_what": "It made cheap gin palaces the main refuge from cold rooms, fuelling nightly street brawls outside pubs."
-              },
-              {
-                "tab_label": "4. Zero Ties",
-                "date": "False Names",
-                "badge": "Policing Blindspot",
-                "color": "#0f172a",
-                "title": "A Fluctuating Population Without Community Roots",
-                "prose": "Because lodgers paid cash nightly, used nicknames, and moved streets constantly, suspects melted into 8,500 beds with zero neighbours able—or willing—to identify them.",
-                "so_what": "It left neighbours knowing each other only by nicknames, crippling H Division witness inquiries after crimes."
+                "color": "#dc2626",
+                "detail": "Poorest sleepers leaned over a stretched rope untied at dawn, drifting between pubs and streets.",
+                "label": "Hangover Rope (2d)",
+                "percent": 25,
+                "value_label": "2d / night"
               }
-            ]
+            ],
+            "prose_hash": "d1f6a0e0685c"
           }
         },
         {
@@ -24246,48 +23760,29 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, Eastern European exiles brought **socialism** and **anarchism** to the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Anatomy of Community Friction (KT 5.2)",
-            "title": "Four Sources of Tension in 1880s Whitechapel",
-            "caption": "Trace how economic, cultural, political, and press pressures collided in the East End.",
-            "steps": [
+            "discussion_prompt": "Did economic competition or newspaper sensationalism play the larger role in sparking 1888 anti-Jewish violence?",
+            "layout": "ripple",
+            "eyebrow": "Community Tensions (1880s Whitechapel)",
+            "title": "How Economic Rivalry Escalated into 1888 Street Violence",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Jobs & Rents",
-                "date": "Sweatshop System",
-                "badge": "Economic Rivalry",
-                "color": "#b45309",
-                "title": "Competition for Tenement Rooms & Tailoring Piecework",
-                "prose": "New Yiddish-speaking arrivals had to take low-paid sweatshop work from fellow Jewish masters to survive, prompting local workers to blame migrants for undercut wages and \"key-money\" rent hikes.",
-                "so_what": "It stirred resentment among struggling English dockers who blamed newcomers for falling wages and rising rents."
+                "detail": "Overcrowding and low sweatshop piece-rates led local dockers to blame newcomers for undercut pay.",
+                "horizon": "Economic Squeeze",
+                "title": "Sweatshop Wages & Rising Rents"
               },
               {
-                "tab_label": "2. Culture & Sabbath",
-                "date": "95% Streets",
-                "badge": "Segregation",
-                "color": "#7e22ce",
-                "title": "Yiddish Signs, Kosher Food & Saturday vs Sunday Work",
-                "prose": "Distinct dress, Yiddish shopfronts, and working on Sundays after resting on the Saturday Sabbath created visible cultural boundaries that prejudiced locals resented.",
-                "so_what": "It created sharp cultural friction when newly arrived workshops stayed open on Sundays while closing Saturdays."
+                "detail": "Sunday trading, Yiddish paper Arbeter Fraint, and the Berner Street club alarmed ministers and locals.",
+                "horizon": "Cultural & Political Friction",
+                "title": "Sabbath Clashes & Radical Clubs"
               },
               {
-                "tab_label": "3. Radical Exiles",
-                "date": "Berner Street",
-                "badge": "Socialists & Anarchists",
-                "color": "#dc2626",
-                "title": "Fenian Fears + Arbeter Fraint Revolutionary Clubs",
-                "prose": "Authorities associated Irish migrants with Fenian bombers and Eastern Europeans with Berner Street socialists and anarchists (*Arbeter Fraint*), heightening Home Office surveillance.",
-                "so_what": "It drew Special Branch spies to Whitechapel over fears of Irish Fenian bombs and foreign anarchists."
-              },
-              {
-                "tab_label": "4. 1888 Scapegoating",
-                "date": "Autumn 1888",
-                "badge": "Antisemitic Attacks",
-                "color": "#0f172a",
-                "title": "\"Leather Apron\" Rumours & Street Violence Against Jews",
-                "prose": "Press claims that only a \"foreigner\" could commit the 1888 murders sparked \"Leather Apron\" rumours and street attacks on Jewish people across Whitechapel.",
-                "so_what": "It turned autumn 1888 murder panic into ugly antisemitic scapegoating until police feared riots."
+                "detail": "Press claims that no \"Englishman\" committed the Ripper murders sparked violent street attacks on Jews.",
+                "horizon": "Autumn 1888 Flashpoint",
+                "title": "Xenophobia & Anti-Jewish Attacks"
               }
-            ]
+            ],
+            "prose_hash": "53bf8f68d1c2"
           }
         }
       ],
@@ -25722,48 +25217,40 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The organisation of policing in Whitechapel fell to **H Division**, headquartered at **Leman Street** station under Superintendent **Thomas Arnold** and CID Inspector Edmund Reid. At peak strength in 1888, roughly 575 officers policed around 176,000 East End inhabitants. That meant barely one officer per 300 residents, with far fewer walking street beats on any single eight-hour shift.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Everyday work of H division centred on the uniformed **‘beat constable’**, who marched a fixed route at two-and-a-half miles per hour to deter crime. Each officer carried a wooden **truncheon**, a brass **whistle** (introduced in 1884), and a belt-worn **bullseye lantern**. Constables checked shop padlocks, questioned night loiterers, and reported every incident to their sergeant for station Occurrence Books.</p>",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Inside H Division (Leman Street HQ)",
-            "title": "A Night on Patrol: How an H Division ‘Beat Constable’ Operated",
-            "caption": "Examine the manpower, kit, supervision, and tactical limits of Whitechapel beat policing.",
-            "steps": [
+            "discussion_prompt": "How did Whitehall control and rigid 2.5 mph beat routines both help and limit H Division?",
+            "right_flow": "Occurrence Book reports",
+            "layout": "pyramid",
+            "eyebrow": "Police Structure & Patrols (KT 5.3)",
+            "left_flow": "Whitehall orders & drill",
+            "tiers": [
               {
-                "tab_label": "1. Leman St HQ",
-                "date": "~575 Officers",
-                "badge": "176,000 Residents",
-                "color": "#1d4ed8",
-                "title": "Stretched Shift Numbers Across Whitechapel & Spitalfields",
-                "prose": "Led by Superintendent Thomas Arnold alongside CID Inspector Edmund Reid, H Division’s ~575 men split across shifts, court appearances, and sick leave—leaving thin cover at night.",
-                "so_what": "It centred East End policing in cramped Leman Street station, leaving H Division stretched thin on the ground."
+                "rank": "Tier 1",
+                "title": "Home Secretary Henry Matthews",
+                "role": "Controlled the Met directly to suppress radical unrest across the capital.",
+                "badge": "Whitehall"
               },
               {
-                "tab_label": "2. Beat Kit",
-                "date": "1884 Whistle",
-                "badge": "Unarmed Deterrence",
-                "color": "#0f172a",
-                "title": "Truncheon, Metropolitan Whistle & Bullseye Oil Lantern",
-                "prose": "Constables carried no firearms on standard beats: a concealed wooden truncheon, a brass whistle audible a few streets away, and a shuttered bullseye oil lamp were their sole tools.",
-                "so_what": "It showed constables patrolled without radios, torches, or forensics—relying on whistles and wooden truncheons."
+                "rank": "Tier 2",
+                "title": "Commissioner Sir Charles Warren",
+                "role": "Imposed military drill, heavy boots, and the 1887 Bloody Sunday crackdown.",
+                "badge": "Scotland Yard"
               },
               {
-                "tab_label": "3. Fixed Routes",
-                "date": "2.5 mph Pace",
-                "badge": "Predictable Timing",
-                "color": "#b45309",
-                "title": "Timed Checkpoints Monitored by Patrol Sergeants",
-                "prose": "Sergeants fined constables caught chatting, drinking, or straying off-route; yet predictable 15-to-30-minute loops let thieves wait until the constable’s heavy boots faded away.",
-                "so_what": "It made patrols predictable along fixed routes so criminals easily timed thefts between passing boots."
+                "rank": "Tier 3",
+                "title": "Supt. Arnold & CID Insp. Reid",
+                "role": "Led H Division (~575 officers) policing 176,000 East End inhabitants.",
+                "badge": "Leman Street HQ"
               },
               {
-                "tab_label": "4. Station Logs",
-                "date": "Occurrence Books",
-                "badge": "Thames Police Court",
-                "color": "#059669",
-                "title": "Charge Sheets & Morning Magistrates’ Hearings",
-                "prose": "Arrested drunks, pickpockets, and brawlers were marched to Leman Street cells, logged in Occurrence Books, and tried next morning at Thames Police Court.",
-                "so_what": "It forced beat officers to log every incident in station occurrence books for inspectors and magistrates."
+                "rank": "Tier 4",
+                "title": "Uniformed Beat Constables",
+                "role": "Walked fixed loops with truncheons, 1884 whistles, and bullseye lanterns.",
+                "badge": "2.5 mph Beats"
               }
-            ]
+            ],
+            "title": "Inside H Division: Command Chain & Beat Routine",
+            "placement": "stage",
+            "prose_hash": "983b761fb277"
           }
         },
         {
@@ -25795,48 +25282,39 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Night after night, problems of policing caused by crime and **antisocial behaviour** drained H Division’s strength. Cheap **alcohol** from hundreds of pubs and gin palaces fuelled stabbings and drunken brawls. Meanwhile, **prostitution** left roughly 1,200 destitute women exposed to male violence in dark yards and doss-houses. Organised pickpocket **gangs** trained youths to rob passers-by and pass stolen watches along chains.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Even harder to prosecute were violent **protection rackets** run by gangs such as the **Bessarabian Tigers** and Odessians. They smashed shopfronts unless traders paid weekly \"protection\" cash, leaving terrified victims afraid to testify in court. Simultaneously, H Division had to contain socialist **violent demonstrations** and stop antisemitic **attacks on Jewish people**, hampered because few English constables spoke Yiddish.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Six Policing Flashpoints (KT 5.3 Spec Checklist)",
-            "title": "Why Crime & Antisocial Behaviour Stretched H Division",
-            "caption": "Review all six specification flashpoints that made Whitechapel so tough to police.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Alcohol & Prostitution",
-                "date": "~1,200 Women",
-                "badge": "Nightly Vulnerability",
-                "color": "#be123c",
-                "title": "Gin Palaces, Drunken Brawls & Unprotected Street Women",
-                "prose": "Hundreds of pubs fuelled drunken assaults; selling sex was not itself a crime unless causing \"annoyance\", leaving ~1,200 destitute women in brothels and dark courts acutely vulnerable.",
-                "so_what": "It tied up scarce night-beat constables breaking up drunken fights rather than preventing serious assaults."
+                "badge": "Nightly Disorder",
+                "summary": "Hundreds of pubs and gin palaces fuelled stabbings and drunken fights across narrow streets.",
+                "title": "Cheap Alcohol & Brawls"
               },
               {
-                "tab_label": "2. Rackets & Gangs",
-                "date": "Bessarabian Tigers",
-                "badge": "Witness Terror",
-                "color": "#991b1b",
-                "title": "Extortion Gangs (Bessarabian Tigers & Odessians)",
-                "prose": "Organised gangs demanded protection money from Whitechapel shopkeepers and stalls, beating anyone who refused; fear of gang revenge collapsed police prosecutions.",
-                "so_what": "It meant extortion gangs like the Bessarabian Tigers intimidated Jewish tailors who feared testifying in court."
+                "badge": "Vulnerability",
+                "summary": "Around 1,200 destitute women faced regular male violence inside dark yards and doss-houses.",
+                "title": "Street Prostitution"
               },
               {
-                "tab_label": "3. Demonstrations",
-                "date": "SDF & Strikes",
-                "badge": "Crowd Control",
-                "color": "#b45309",
-                "title": "Violent Demonstrations & Unemployed Rallies",
-                "prose": "Economic slumps and Social Democratic Federation marches drew angry crowds requiring dozens of H Division constables to divert from regular street beats.",
-                "so_what": "It drained H Division morale and public goodwill after Bloody Sunday made workers see police as enemies."
+                "badge": "Organised Theft",
+                "summary": "Gangs trained youths to steal watches and pass loot swiftly down human chains.",
+                "title": "Pickpocket Youth Chains"
               },
               {
-                "tab_label": "4. Attacks on Jews",
-                "date": "Language Barrier",
-                "badge": "Yiddish vs English",
-                "color": "#7e22ce",
-                "title": "Antisemitic Street Assaults & Communication Gaps",
-                "prose": "Rising attacks on Jewish people were hard to prosecute because Yiddish-speaking victims could not easily explain assaults to English-only constables—some of whom shared local prejudices.",
-                "so_what": "It stretched beat policing further as officers had to guard Jewish streets against revenge mobs in 1888."
+                "badge": "Extortion",
+                "summary": "Protection gangs smashed shopfronts if unpaid, terrifying traders out of testifying in court.",
+                "title": "Bessarabian Tigers & Odessians"
+              },
+              {
+                "badge": "Crowd & Bias",
+                "summary": "Officers contained socialist marches and anti-Jewish assaults while hampered by few Yiddish-speaking constables.",
+                "title": "Demonstrations & Antisemitic Attacks"
               }
-            ]
+            ],
+            "discussion_prompt": "Why were protection rackets and anti-Jewish attacks even harder to prosecute than pub brawls?",
+            "layout": "matrix",
+            "eyebrow": "Policing Flashpoints (KT 5.3)",
+            "title": "Five Pressures That Stretched H Division",
+            "placement": "stage",
+            "prose_hash": "bec5ded0e9d8"
           }
         }
       ],
@@ -27351,48 +26829,34 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Studying Whitechapel requires knowing all prescribed **local source types** and evaluating source strengths and limitations for historical enquiries. Official housing and employment records, Board of Works council records, and ten-yearly **census returns** track household sizes and trades. However, transient 4d dossers using nicknames often escaped clerks. **Charles Booth’s survey** maps street poverty vividly, while **workhouse records** log destitute admissions.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> For crime enquiries, **local police records**—Leman Street Occurrence Books and Thames Police Court charge sheets—track nightly beats and petty arrests. Sworn **coroners’ reports** by Wynne Baxter preserve verbatim medical post-mortem evidence and surgical sketches. Finally, street and mortuary **photographs** provide objective visual proof, whereas **London newspapers** capture local East End mood alongside sensational bias.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Paper 1 Section A Archive Toolkit (Part 1)",
-            "title": "Local Source Types: Strengths & Limitations for Enquiries",
-            "caption": "Use this guide to pick exact archival records for Q2(a) Utility and Q2(b) Follow-Up.",
-            "steps": [
+            "discussion_prompt": "Which local Whitechapel record would you trust most to test a newspaper claim about 1888 poverty?",
+            "layout": "clash",
+            "eyebrow": "Paper 1 Section A (Local Sources)",
+            "rows": [
               {
-                "tab_label": "1. Census & Council",
-                "date": "1871 / 1881 / 1891",
-                "badge": "Housing & Work",
-                "color": "#059669",
-                "title": "Census Returns, Council Sanitary Reports & Housing/Employment Records",
-                "prose": "Strength: Lists exact occupants, ages, birthplaces, and trades per room; Dr Liddle’s council reports measure rookery sanitation. Limitation: Taken once a decade and misses transient 4d lodgers using aliases.",
-                "so_what": "It provides hard street-by-street numbers on overcrowding and jobs, though only captured once every ten years."
+                "a": "Census, Board of Works, and Booth’s survey record household sizes, trades, and street poverty.",
+                "b": "Ten-yearly censuses missed transient 4d dossers using nicknames who escaped official clerks.",
+                "criterion": "Census, Council & Booth"
               },
               {
-                "tab_label": "2. Booth & Workhouse",
-                "date": "1886–1889",
-                "badge": "Poverty & Relief",
-                "color": "#1d4ed8",
-                "title": "Charles Booth’s Survey & Whitechapel Workhouse Records",
-                "prose": "Strength: Booth’s notebooks and colour maps record street-by-street poverty (35.7%), while Baker’s Row/South Grove workhouse registers log pauper admissions. Limitation: Thousands avoided the hated workhouse completely.",
-                "so_what": "It pairs Booth’s scientific colour-coded poverty survey with first-hand workhouse and charity relief ledgers."
+                "a": "Workhouse registers log admissions; Leman Street books and Thames Police Court track nightly arrests.",
+                "b": "Only capture paupers inside workhouses or suspects caught and charged on beats.",
+                "criterion": "Workhouse & Police"
               },
               {
-                "tab_label": "3. Local Police & Coroner",
-                "date": "Leman St & Inquests",
-                "badge": "Crime & Forensics",
-                "color": "#0f172a",
-                "title": "H Division Police Records & Coroners’ Reports",
-                "prose": "Strength: Leman Street Occurrence Books and Thames Police Court sheets log daily arrests; Coroner Wynne Baxter’s inquest reports preserve verbatim surgeon post-mortems. Limitation: Unreported gang extortion never appears.",
-                "so_what": "It captures daily arrests and medical autopsies, though official police logs often minimised internal failures."
-              },
-              {
-                "tab_label": "4. Photos & London Press",
-                "date": "Street & Evening Press",
-                "badge": "Visuals & Mood",
-                "color": "#b45309",
-                "title": "Archival Photographs & Local London Newspapers",
-                "prose": "Strength: Dorset Street and crime-scene photographs freeze exact physical details; East London Observer and The Star show local reactions. Limitation: Penny papers sensationalised rumours like \"Leather Apron\" to boost sales.",
-                "so_what": "It offers vivid visual details and immediate press reaction, though newspapers frequently chased sensation."
+                "a": "Wynne Baxter’s inquests preserve post-mortems; street photos give visual proof; press shows local mood.",
+                "b": "London newspapers frequently mixed local reporting with sensational bias.",
+                "criterion": "Coroners, Photos & Press"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Enquiry Strength",
+              "b": "Key Limitation"
+            },
+            "outcome": "Pairing official logs with medical inquests and photographs balances press exaggeration.",
+            "title": "Local Whitechapel Archives: Strengths vs Limitations",
+            "placement": "stage",
+            "prose_hash": "dfb663d30ad5"
           }
         },
         {
@@ -27408,48 +26872,37 @@ const crimePunishmentData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Complementing local East End archives are four key **national source types** used in enquiries. These comprise national newspapers, central **records of crimes** and police investigations (National Archives MEPO 3 and HO 144 files), **Old Bailey records** of trials, and satirical Punch cartoons. Old Bailey transcripts record serious felony trials verbatim, yet petty offences went to Thames Police Court and unsolved Ripper murders never reached trial!</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In Question 2(b), historians succeed by formulating targeted **follow-up questions** for historical enquiries tied to a concrete source detail. Next, they focus on selecting relevant **archival sources** for follow-up investigations, such as testing press claims against MEPO 3 **CID files** or Leman Street books. Cross-referencing local and national archives turns Victorian clues into rigorous history.</p>",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Paper 1 Section A Archive Toolkit (Part 2)",
-            "title": "National Source Types & 4-Step Q2(b) Follow-Up Formula",
-            "caption": "Master the four national source types and how to score 4/4 on Question 2(b).",
-            "steps": [
+            "discussion_prompt": "Why would choosing Old Bailey trial records fail a follow-up question about unsolved 1888 murders?",
+            "nodes": [
               {
-                "tab_label": "1. Crime & CID Files",
-                "date": "MEPO 3 & HO 144",
-                "badge": "Confidential Official",
-                "color": "#1d4ed8",
-                "title": "Records of Crimes & Police Investigations (Scotland Yard / Home Office)",
-                "prose": "Strength: Inspector Abberline’s confidential CID reports (MEPO 3) and Home Office files (HO 144) show genuine leads, alibis, and inter-force letters. Limitation: Some files were lost or written defensively to satisfy ministers.",
-                "so_what": "It preserves the sharpest detective files in MEPO 3 alongside Home Office fears of public disorder."
+                "date": "Step 1",
+                "title": "Pick a Concrete Source Detail",
+                "detail": "Spot a specific claim in national newspapers or satirical Punch cartoons.",
+                "hinge": "Turn that detail into a focused question."
               },
               {
-                "tab_label": "2. Old Bailey Trials",
-                "date": "Central Criminal Court",
-                "badge": "Serious Felonies Only",
-                "color": "#059669",
-                "title": "Old Bailey Records of Trials (Verbatim Shorthand)",
-                "prose": "Strength: Word-for-word courtroom testimony of Whitechapel murders, robberies, and gang felonies where a suspect was prosecuted. Crucial Limitation: Unsolved crimes (Jack the Ripper) and petty summary arrests never went to the Old Bailey!",
-                "so_what": "It gives verbatim felony trial testimony, though unsolved Whitechapel crimes never reached the Old Bailey."
+                "date": "Step 2",
+                "title": "Write a Targeted Question",
+                "detail": "Frame a precise enquiry question tied directly to that detail.",
+                "hinge": "Match the question to a relevant archive."
               },
               {
-                "tab_label": "3. National Press & Punch",
-                "date": "Times / IPN / Punch",
-                "badge": "Public Attitudes",
-                "color": "#b45309",
-                "title": "National Newspapers & Satirical Punch Cartoons",
-                "prose": "Strength: Reveal national elite anxieties over Sir Charles Warren, slums (\"Nemesis of Neglect\"), and beat policing (\"Blind-Man’s Buff\"). Limitation: Driven by political agendas, humour, or commercial sensationalism.",
-                "so_what": "It reveals middle-class outrage at Sir Charles Warren through Punch cartoons and national daily editorials."
+                "date": "Step 3",
+                "title": "Select the Right Record",
+                "detail": "Select MEPO 3 CID files, HO 144 files, or Old Bailey transcripts.",
+                "hinge": "Check what each record covers and omits."
               },
               {
-                "tab_label": "4. Q2(b) 4-Mark Lock",
-                "date": "4 Linked Rows",
-                "badge": "Exam Strategy",
-                "color": "#dc2626",
-                "title": "Detail -> Targeted Question -> Relevant Archive -> How It Helps",
-                "prose": "Pick one concrete detail in the source, ask a focused \"How many / How effective / How typical...?\" question on the exam topic, name an exact KT5 archive (e.g. 1891 Whitechapel Census or MEPO 3 CID logs), and explain what data it holds.",
-                "so_what": "It locks in all four Q2(b) marks only when the chosen detail, question, archive, and link match tightly."
+                "date": "Step 4",
+                "title": "Test Limits & Cross-Reference",
+                "detail": "Old Bailey logs serious trials, while petty crimes went to Thames Police Court and Ripper murders stayed unsolved."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Paper 1 Q2(b) National Toolkit",
+            "title": "National Archives & Follow-Up Enquiries",
+            "placement": "stage",
+            "prose_hash": "bfc979b74525"
           }
         }
       ],

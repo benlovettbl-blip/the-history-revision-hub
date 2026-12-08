@@ -2150,82 +2150,34 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Inside Egypt's Social Pyramid: From the God-King Pharaoh to Peasant Farmers",
-            "default_index": 0,
-            "caption": "Tap each rank to explore how duties, skills, and harvests connected everyone in Ancient Egyptian society.",
-            "items": [
+            "discussion_prompt": "Why were peasant farmers at the bottom so important to everyone above them?",
+            "title": "Egypt's Social Pyramid",
+            "layout": "pyramid",
+            "right_flow": "Grain Taxes",
+            "tiers": [
               {
-                "tab_label": "1. Pharaoh and Viziers",
-                "title": "The God-King Pharaoh, Viziers and Temple Priests",
-                "dates": "Peak of the Social Pyramid",
-                "badge": "Royal Rule",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Supreme Ruler",
-                    "value": "God-King Pharaoh at the Top"
-                  },
-                  {
-                    "label": "Chief Ministers",
-                    "value": "Viziers, Rich Nobles and Priests"
-                  },
-                  {
-                    "label": "Key Role",
-                    "value": "Oversaw Laws, Temples and Grain Stores"
-                  }
-                ],
-                "takeaway": "At the narrow peak stood the god-king Pharaoh, supported by chief ministers called viziers, wealthy nobles, and temple priests."
+                "rank": "Top",
+                "title": "Pharaoh, Viziers & Priests",
+                "role": "The god-king Pharaoh ruled alongside viziers, rich nobles, and temple priests.",
+                "badge": "Rule"
               },
               {
-                "tab_label": "2. Scribes and Crafts",
-                "title": "Trained Scribes and Skilled Workshop Craftworkers",
-                "dates": "Middle Ranks of Society",
-                "badge": "Writing and Art",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Respected Writers",
-                    "value": "Scribes Read, Counted Taxes and Measured Grain"
-                  },
-                  {
-                    "label": "Skilled Makers",
-                    "value": "Potters, Weavers, Jewellers and Glaze Makers"
-                  },
-                  {
-                    "label": "Workshop Treasure",
-                    "value": "William the Cheerful Blue Hippopotamus"
-                  }
-                ],
-                "takeaway": "Trained scribes kept Egypt's written records and tax counts, while skilled craftworkers created linen, jewellery, and blue-glazed treasures like William."
+                "rank": "Mid",
+                "title": "Scribes & Craftworkers",
+                "role": "Scribes counted grain; potters, weavers, and jewellers made treasures like blue hippo William.",
+                "badge": "Skills"
               },
               {
-                "tab_label": "3. Peasant Farmers",
-                "title": "Millions of Peasant Farmers at the Wide Base",
-                "dates": "Widest Base Along the Nile",
-                "badge": "Fed All Egypt",
-                "color": "#16a34a",
-                "bg_color": "rgba(22, 163, 74, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Population Size",
-                    "value": "Millions Working Nile Valley Fields"
-                  },
-                  {
-                    "label": "Seasonal Work",
-                    "value": "Ploughed Silt, Irrigated and Harvested Crops"
-                  },
-                  {
-                    "label": "Vital Contribution",
-                    "value": "Yearly Grain Taxes Fed All Egypt"
-                  }
-                ],
-                "takeaway": "Millions of peasant farmers formed the wide base of the social pyramid, growing the yearly grain taxes that fed palaces, temples, and workshops."
+                "rank": "Base",
+                "title": "Millions of Peasant Farmers",
+                "role": "Farmers at the wide base paid yearly grain taxes that fed all Egypt.",
+                "badge": "Harvests"
               }
-            ]
+            ],
+            "eyebrow": "Ancient Egyptian Society",
+            "placement": "stage",
+            "left_flow": "Royal Rule",
+            "prose_hash": "9740e4303016"
           }
         },
         {
@@ -3275,73 +3227,33 @@
             }
           ],
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "KS2 Interactive Balance Explorer",
-            "title": "Weighing the Heart on Anubis's Golden Scales: Heart vs Feather of Ma'at",
-            "default_index": 0,
-            "caption": "Tap each stage inside the Hall of Two Truths to see how Anubis, Thoth, Ammit, and Osiris judged every spirit.",
-            "eras": [
+            "discussion_prompt": "How might believing in Weighing the Heart change how Egyptians treated others?",
+            "sides": {
+              "a": "Kind, Light Heart",
+              "b": "Heavy, Mean Heart"
+            },
+            "rows": [
               {
-                "year": "1. The Test",
-                "headline": "Anubis Places the Heart Opposite Ma'at's Feather",
-                "color": "#0284c7",
-                "summary": "Guided by painted Book of the Dead scrolls into the Hall of Two Truths, jackal-headed Anubis placed the dead person's heart on golden scales opposite Ma'at's light feather of truth while Thoth stood ready to write.",
-                "pillars": [
-                  {
-                    "actor": "Dead Person's Heart",
-                    "share": 50,
-                    "status": "Placed on the Golden Scale Dish",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Feather of Ma'at",
-                    "share": 50,
-                    "status": "Sacred Measure of Truth and Kindness",
-                    "color": "#f59e0b"
-                  }
-                ]
+                "a": "Kindness balances against Ma'at's light feather of truth.",
+                "b": "Mean deeds make the heart heavy on the scales.",
+                "criterion": "On the Scales"
               },
               {
-                "year": "2. Kind Heart",
-                "headline": "Light and Balanced: Welcome to the Sunny Field of Reeds!",
-                "color": "#16a34a",
-                "summary": "When a person lived honestly and kindly, their heart stayed as light as Ma'at's feather of truth! Ibis-headed Thoth recorded the fair result, and green-skinned Osiris welcomed them into the sunny Field of Reeds forever.",
-                "pillars": [
-                  {
-                    "actor": "Kind, Honest Heart",
-                    "share": 50,
-                    "status": "Balances Lightly Beside Truth",
-                    "color": "#22c55e"
-                  },
-                  {
-                    "actor": "Feather of Ma'at",
-                    "share": 50,
-                    "status": "Osiris Opens the Field of Reeds",
-                    "color": "#f59e0b"
-                  }
-                ]
+                "a": "Anubis weighs the heart while Thoth writes the result.",
+                "b": "Ammit, part crocodile, lion, and hippo, meets it.",
+                "criterion": "Who Judges"
               },
               {
-                "year": "3. Heavy Heart",
-                "headline": "Tipped by Mean Deeds: Gobbled Up by Fierce Ammit!",
-                "color": "#dc2626",
-                "summary": "If a heart was heavy with mean deeds, it tipped the golden scales down below Ma'at's light feather! Waiting beside the scales crouched fierce Ammit — part crocodile, lion, and hippo — who gobbled the heavy heart up.",
-                "pillars": [
-                  {
-                    "actor": "Heart Heavy with Mean Deeds",
-                    "share": 80,
-                    "status": "Tips the Scales and Gobbled by Ammit",
-                    "color": "#ef4444"
-                  },
-                  {
-                    "actor": "Feather of Ma'at",
-                    "share": 20,
-                    "status": "Outweighed on Anubis's Scales",
-                    "color": "#f59e0b"
-                  }
-                ]
+                "a": "Passes Osiris into the sunny Field of Reeds forever.",
+                "b": "The heavy heart gets gobbled right up by Ammit!",
+                "criterion": "What Happens"
               }
-            ]
+            ],
+            "title": "Weighing the Heart on Golden Scales",
+            "layout": "clash",
+            "eyebrow": "Hall of Two Truths",
+            "placement": "stage",
+            "prose_hash": "5ce4a5459b3e"
           }
         }
       ],

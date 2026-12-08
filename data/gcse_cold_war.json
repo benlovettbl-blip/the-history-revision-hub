@@ -427,71 +427,34 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before June 1941, deep ideological differences divided the democratic United States and Britain from the Communist Soviet Union. Western **capitalism** rested on multi-party elections, private business, and individual freedoms. By contrast, Soviet **communism** enforced a one-party dictatorship under Soviet leader Joseph Stalin alongside a state-owned command economy. Mutual distrust stretched back to Western military intervention on the White side in the 1918 Russian Civil War and Stalin’s August 1939 Nazi-Soviet Pact.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Only Nazi leader Adolf Hitler’s invasion of the USSR in June 1941 and Japan’s December 1941 attack on Pearl Harbor forged the wartime **Grand Alliance**. This coalition united Stalin, US President Franklin D. Roosevelt, and British Prime Minister Winston Churchill against the Axis powers. American Lend-Lease aid helped the Red Army, yet Stalin suspected his allies delayed opening a **Second Front** in France to weaken the USSR.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before June 1941, deep ideological differences divided the democratic United States and Britain from the Communist Soviet Union. Western **capitalism** rested on multi-party elections, private business, and individual freedoms. By contrast, Soviet **communism** enforced a one-party dictatorship under Soviet leader Joseph Stalin alongside a state-owned command economy. Mutual distrust stretched back to Western military intervention on the White side in the 1918 Russian Civil War and Stalin’s August 1939 Nazi-Soviet Pact.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Only Nazi leader Adolf Hitler’s invasion of the USSR in June 1941 and Japan’s December 1941 attack on Pearl Harbor forged the wartime **Grand Alliance**. This coalition united Stalin, US President Franklin D. Roosevelt, and British Prime Minister Winston Churchill against the Axis powers. American Lend-Lease aid helped the Red Army, yet Stalin suspected his allies delayed opening a **Second Front** in France to weaken the USSR.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Ideological Rivalry",
-            "title": "Grand Alliance Faultline: Capitalism vs Communism (1941–45)",
-            "default_index": 0,
-            "caption": "Click or slide between the two opposing systems to see why the 1941–45 Grand Alliance between the USA, Britain, and the USSR was a wartime marriage of convenience built on deep mutual suspicion.",
-            "stops": [
+            "discussion_prompt": "Did fighting the Axis powers heal ideological distrust in 1941, or only hide it?",
+            "layout": "clash",
+            "eyebrow": "Ideological Divide",
+            "rows": [
               {
-                "short_label": "1. Capitalism (USA & UK)",
-                "label": "Capitalism & Liberal Democracy (USA & Britain)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37,99,235,0.2)",
-                "summary": "Grounded in multi-party elections, private enterprise, and individual civil liberties; feared worldwide Communist revolution.",
-                "traits": [
-                  {
-                    "category": "Government",
-                    "glyph": "leader",
-                    "value": "Multi-Party Elections"
-                  },
-                  {
-                    "category": "Economy",
-                    "glyph": "law",
-                    "value": "Private Free Enterprise"
-                  },
-                  {
-                    "category": "Press & Rights",
-                    "glyph": "language",
-                    "value": "Free Press & Speech"
-                  },
-                  {
-                    "category": "1945 Goal for Europe",
-                    "glyph": "people",
-                    "value": "Free Markets & Ballots"
-                  }
-                ]
+                "a": "Multi-party democratic elections and individual freedoms under Roosevelt and Churchill.",
+                "b": "One-party Communist dictatorship controlled by Soviet leader Joseph Stalin.",
+                "criterion": "Government"
               },
               {
-                "short_label": "2. Communism (USSR)",
-                "label": "Communism & One-Party State (Soviet Union)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "Enforced one-party Communist dictatorship under Stalin and state-owned industry; sought a defensive buffer zone after Nazi invasion.",
-                "traits": [
-                  {
-                    "category": "Government",
-                    "glyph": "leader",
-                    "value": "One-Party Dictatorship"
-                  },
-                  {
-                    "category": "Economy",
-                    "glyph": "law",
-                    "value": "State Command Economy"
-                  },
-                  {
-                    "category": "Press & Rights",
-                    "glyph": "language",
-                    "value": "Strict State Censorship"
-                  },
-                  {
-                    "category": "1945 Goal for Europe",
-                    "glyph": "people",
-                    "value": "Pro-Soviet Buffer Zone"
-                  }
-                ]
+                "a": "Private business enterprise, supplying Lend-Lease aid to the Red Army.",
+                "b": "State-owned command economy directing Soviet wartime production.",
+                "criterion": "Economy"
+              },
+              {
+                "a": "Distrusted Stalin after his August 1939 Nazi-Soviet Pact with Hitler.",
+                "b": "Resented 1918 Western intervention and delayed French Second Front.",
+                "criterion": "Mutual Distrust"
               }
-            ]
+            ],
+            "sides": {
+              "a": "USA & Britain (Capitalism)",
+              "b": "USSR (Communism)"
+            },
+            "outcome": "Hitler’s June 1941 invasion and Pearl Harbor forged this fragile coalition.",
+            "title": "Capitalism vs Communism in the Grand Alliance",
+            "placement": "stage",
+            "prose_hash": "a341c9dcdc97"
           }
         },
         {
@@ -590,105 +553,34 @@
             ]
           },
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Summit Dossier",
-            "title": "The Yalta Conference (February 1945): Three Grand Alliance Agreements & One Sharp Faultline",
-            "default_index": 0,
-            "caption": "Click each summit dossier to compare what Roosevelt, Churchill, and Stalin agreed at Yalta in February 1945—and why Poland already exposed deep division.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Four Zones",
-                "title": "Four-Power Occupation of Germany & Berlin",
-                "dates": "February 1945 • Yalta Agreement",
-                "badge": "Unanimous Deal",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Big Three",
-                    "value": "Roosevelt, Churchill & Stalin"
-                  },
-                  {
-                    "label": "Occupation",
-                    "value": "US, British, French & Soviet Zones"
-                  },
-                  {
-                    "label": "Capital Split",
-                    "value": "Four-Zone Berlin Inside Soviet Zone"
-                  }
-                ],
-                "takeaway": "With Nazi defeat imminent, the Big Three agreed to divide both defeated Germany and Berlin—deep inside the Soviet zone—into four occupation zones."
+                "badge": "Agreed",
+                "summary": "USA, Britain, France, and USSR would divide defeated Germany and Berlin into four zones.",
+                "title": "Four Occupation Zones"
               },
               {
-                "tab_label": "2. $20bn & Japan",
-                "title": "German Reparations & War Against Japan",
-                "dates": "February 1945 • Economic & Pacific Deal",
-                "badge": "Half to Moscow",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Reparations Bill",
-                    "value": "$20 Billion Total Set"
-                  },
-                  {
-                    "label": "Soviet Share",
-                    "value": "Half ($10 Billion) to Moscow"
-                  },
-                  {
-                    "label": "Pacific Pledge",
-                    "value": "USSR Joins War 3 Months After V-E"
-                  }
-                ],
-                "takeaway": "The Allies set German reparations at $20 billion (half going to the USSR), while Stalin confirmed Soviet entry against Japan within three months of German surrender."
+                "badge": "Agreed",
+                "summary": "Germany faced $20 billion reparations (half to Moscow); Stalin confirmed war against Japan.",
+                "title": "$20bn Reparations & Japan"
               },
               {
-                "tab_label": "3. Liberated Europe",
-                "title": "Declaration on Liberated Europe",
-                "dates": "February 1945 • Political Pledge",
-                "badge": "Free Elections Promised",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Ground Reality",
-                    "value": "Red Army Held Eastern Europe"
-                  },
-                  {
-                    "label": "Written Pledge",
-                    "value": "Declaration on Liberated Europe"
-                  },
-                  {
-                    "label": "Core Promise",
-                    "value": "Free Elections Across Region"
-                  }
-                ],
-                "takeaway": "Even though Red Army troops already occupied much of Eastern Europe, Stalin signed the Declaration on Liberated Europe promising free elections across liberated nations."
+                "badge": "Agreed",
+                "summary": "Stalin signed the Declaration on Liberated Europe, promising democratic free elections across occupied countries.",
+                "title": "Liberated Europe Pledge"
               },
               {
-                "tab_label": "4. Poland Split",
-                "title": "The Polish Faultline: Lublin Poles vs London Poles",
-                "dates": "February 1945 • Key Dispute",
-                "badge": "Sharp Division",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Stalin’s Demand",
-                    "value": "Recognise Pro-Soviet Lublin Poles"
-                  },
-                  {
-                    "label": "Churchill’s Aim",
-                    "value": "Back Democratic London Poles"
-                  },
-                  {
-                    "label": "Soviet Motive",
-                    "value": "Guarantee Friendly Buffer Zone"
-                  }
-                ],
-                "takeaway": "With Red Army troops already in Poland, Stalin insisted on recognising the pro-Soviet Lublin Poles to secure a buffer zone, clashing with Churchill’s support for the exiled London Poles."
+                "badge": "Dispute",
+                "summary": "With Red Army troops in Poland, Stalin backed Lublin Poles while Churchill backed London Poles.",
+                "title": "Lublin vs London Poles"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Poland expose a deeper clash at Yalta than Germany’s occupation zones?",
+            "layout": "matrix",
+            "eyebrow": "Summit Decisions",
+            "title": "The Yalta Conference: Agreements & Faultline (Feb 1945)",
+            "placement": "stage",
+            "prose_hash": "0866cea0f9d5"
           }
         },
         {
@@ -2163,100 +2055,40 @@
             ]
           },
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Soviet Counter-Bloc",
-            "title": "Stalin’s Eastern Bloc Consolidation (1947–1949): Cominform ↔ Expulsion of Tito ↔ Comecon",
-            "default_index": 0,
-            "caption": "Slide or click across the three pillars to see how Stalin countered the Truman Doctrine and Marshall Plan by locking Eastern Europe into an ideological and economic bloc.",
-            "stops": [
+            "discussion_prompt": "Did expelling Tito’s Yugoslavia strengthen Stalin’s Eastern Bloc or reveal cracks in it?",
+            "right_flow": "Bloc Compliance",
+            "layout": "pyramid",
+            "eyebrow": "Soviet Control Structure",
+            "left_flow": "Moscow Directives",
+            "tiers": [
               {
-                "short_label": "1. Cominform (Sept 1947)",
-                "label": "1. Cominform: Moscow’s Ideological Command Bureau (September 1947)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "summary": "Established in September 1947 to counter the Truman Doctrine and Marshall Plan, Cominform placed European Communist parties under Moscow’s strict ideological direction and ordered strikes against Marshall Aid.",
-                "traits": [
-                  {
-                    "category": "Founded",
-                    "glyph": "leader",
-                    "value": "September 1947 by Joseph Stalin"
-                  },
-                  {
-                    "category": "Core Purpose",
-                    "glyph": "language",
-                    "value": "Strict Ideological Line from Moscow"
-                  },
-                  {
-                    "category": "Western Action",
-                    "glyph": "people",
-                    "value": "French & Italian Anti-Marshall Strikes"
-                  },
-                  {
-                    "category": "US Target",
-                    "glyph": "law",
-                    "value": "Countered Truman & Marshall Plans"
-                  }
-                ]
+                "rank": "Top",
+                "title": "Joseph Stalin & Kremlin",
+                "role": "Directed counter-strategy against the Truman Doctrine and US Marshall Plan.",
+                "badge": "1947–49"
               },
               {
-                "short_label": "2. Tito Expelled (1948)",
-                "label": "2. Disciplining Defiance: Yugoslavia Expelled from Cominform (1948)",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "summary": "When Marshal Josip Broz Tito insisted on running Communist Yugoslavia independently rather than taking Stalin’s orders, Cominform expelled Yugoslavia in 1948 as a warning to all satellite leaders.",
-                "traits": [
-                  {
-                    "category": "Independent Leader",
-                    "glyph": "leader",
-                    "value": "Marshal Josip Broz Tito"
-                  },
-                  {
-                    "category": "Offence",
-                    "glyph": "law",
-                    "value": "Refused Direct Orders from Stalin"
-                  },
-                  {
-                    "category": "1948 Punishment",
-                    "glyph": "people",
-                    "value": "Yugoslavia Expelled from Cominform"
-                  },
-                  {
-                    "category": "Bloc Message",
-                    "glyph": "language",
-                    "value": "Zero Tolerance for Deviation"
-                  }
-                ]
+                "rank": "Ideology",
+                "title": "Cominform (Sept 1947)",
+                "role": "Bound European Communist parties to Moscow and expelled defiant Yugoslavia in 1948.",
+                "badge": "Party Control"
               },
               {
-                "short_label": "3. Comecon (Jan 1949)",
-                "label": "3. Comecon: Economic Integration & Trade Wall (January 1949)",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "summary": "Created in January 1949 as Moscow’s answer to Marshall Aid, Comecon specialised Eastern Bloc production around Soviet priorities while cutting off trade with Western Europe.",
-                "traits": [
-                  {
-                    "category": "Founded",
-                    "glyph": "law",
-                    "value": "January 1949 Economic Council"
-                  },
-                  {
-                    "category": "Funding Contrast",
-                    "glyph": "leader",
-                    "value": "No US-Style Multi-Billion Grants"
-                  },
-                  {
-                    "category": "Specialisation",
-                    "glyph": "clothes",
-                    "value": "Bulgarian Farms & Czech Industry"
-                  },
-                  {
-                    "category": "Trade Barrier",
-                    "glyph": "people",
-                    "value": "Cut Off Trade with Western Europe"
-                  }
-                ]
+                "rank": "Economy",
+                "title": "Comecon (Jan 1949)",
+                "role": "Integrated Eastern Bloc economies around Soviet priorities rather than injecting billions.",
+                "badge": "Trade Wall"
+              },
+              {
+                "rank": "Base",
+                "title": "Specialist Satellite Roles",
+                "role": "Assigned Bulgarian farming and Czech heavy industry while barring trade with Western Europe.",
+                "badge": "Production"
               }
-            ]
+            ],
+            "title": "How Stalin Built the Eastern Bloc (1947–49)",
+            "placement": "stage",
+            "prose_hash": "59d170956b0e"
           }
         }
       ],
@@ -3716,93 +3548,34 @@
             ]
           },
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "Interactive Escalation Meter",
-            "title": "Nuclear & Alliance Escalation (1949–1957): From Soviet A-Bomb to Warsaw Pact & ICBMs",
-            "default_index": 2,
-            "caption": "Click each milestone from August 1949 to 1957 to watch the US nuclear monopoly give way to thermonuclear H-bombs, rival European military alliances, and long-range missiles.",
-            "eras": [
+            "discussion_prompt": "Did nuclear weapons and rival alliances make Europe safer or more dangerous by 1957?",
+            "layout": "ripple",
+            "eyebrow": "Escalating Rivalries",
+            "title": "Nuclear Arms Race & Rival Alliances (1949–57)",
+            "placement": "stage",
+            "bands": [
               {
-                "year": "Aug 1949",
-                "headline": "Soviet Atomic Bomb Ends US Four-Year Monopoly",
-                "color": "#ef4444",
-                "summary": "In August 1949, the Soviet Union tested its first atomic bomb, ending America’s four-year nuclear monopoly and dramatically intensifying superpower rivalry.",
-                "pillars": [
-                  {
-                    "actor": "United States & NATO Allies",
-                    "share": 60,
-                    "status": "Four-Year Nuclear Monopoly Ended",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Soviet Union & Eastern Satellites",
-                    "share": 40,
-                    "status": "First Soviet Atomic Bomb Tested",
-                    "color": "#ef4444"
-                  }
-                ]
+                "detail": "The USSR tested its first atomic bomb, ending America’s nuclear monopoly.",
+                "horizon": "Aug 1949",
+                "title": "Soviet Atomic Bomb"
               },
               {
-                "year": "1952–1953",
-                "headline": "Superpowers Detonate Rival Hydrogen Bombs (1,000x Hiroshima)",
-                "color": "#f59e0b",
-                "summary": "Determined to stay ahead, the USA detonated an H-bomb in November 1952 (roughly 1,000 times Hiroshima), matched within nine months by a Soviet H-bomb in August 1953.",
-                "pillars": [
-                  {
-                    "actor": "United States & NATO Allies",
-                    "share": 52,
-                    "status": "US H-Bomb Detonated (Nov 1952)",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Soviet Union & Eastern Satellites",
-                    "share": 48,
-                    "status": "Soviet H-Bomb Follows (Aug 1953)",
-                    "color": "#ef4444"
-                  }
-                ]
+                "detail": "America detonated an H-bomb in 1952, matched quickly by a Soviet H-bomb in 1953.",
+                "horizon": "1952–1953",
+                "title": "Deadlier Hydrogen Bombs"
               },
               {
-                "year": "May 1955",
-                "headline": "West Germany Joins NATO & Khrushchev Forms Warsaw Pact",
-                "color": "#a855f7",
-                "summary": "When NATO admitted a rearmed West Germany (FRG) in May 1955, Nikita Khrushchev founded the Warsaw Pact on 14 May 1955, uniting the USSR and seven Eastern European satellites under Soviet command.",
-                "pillars": [
-                  {
-                    "actor": "NATO (With Rearmed West Germany)",
-                    "share": 50,
-                    "status": "FRG Admitted to Western Alliance",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Warsaw Pact (USSR + 7 Satellites)",
-                    "share": 50,
-                    "status": "Unified Soviet Command (14 May 1955)",
-                    "color": "#ef4444"
-                  }
-                ]
+                "detail": "West Germany joined NATO; Khrushchev bound seven satellite states in the Warsaw Pact.",
+                "horizon": "May 1955",
+                "title": "Rearmed FRG & Warsaw Pact"
               },
               {
-                "year": "1957",
-                "headline": "Soviet ICBMs Place North America Within Strike Range",
-                "color": "#10b981",
-                "summary": "By 1957, Soviet intercontinental ballistic missiles (ICBMs) could strike North America directly, locking Europe and both superpowers into two nuclear-armed camps.",
-                "pillars": [
-                  {
-                    "actor": "NATO Nuclear & Conventional Bloc",
-                    "share": 50,
-                    "status": "North America Now Reachable by Missile",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Warsaw Pact & Soviet ICBM Force",
-                    "share": 50,
-                    "status": "Intercontinental Strike Capability",
-                    "color": "#ef4444"
-                  }
-                ]
+                "detail": "Soviet ICBMs could now carry nuclear warheads directly across oceans.",
+                "horizon": "1957",
+                "title": "Intercontinental Ballistic Missiles"
               }
-            ]
+            ],
+            "prose_hash": "fedfe70984b2"
           }
         }
       ],
@@ -6682,100 +6455,31 @@
             ]
           },
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Berlin Faultline",
-            "title": "Why Millions Fled East (1949–1961): West Berlin Showcase ↔ GDR ‘Brain Drain’ ↔ Nov 1958 Ultimatum",
-            "default_index": 1,
-            "caption": "Slide or click across the three stages to see why 2.7 to 3 million East Germans fled through West Berlin—and why Khrushchev issued his six-month Berlin Ultimatum on 27 November 1958.",
-            "stops": [
+            "discussion_prompt": "Was Khrushchev’s 1958 ultimatum driven more by East German weakness or Soviet aggression?",
+            "nodes": [
               {
-                "short_label": "1. West Berlin ‘Window’",
-                "label": "1. Prosperous Capitalist ‘Window to the West’ (1950s)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "summary": "Boosted by Marshall Plan investment deep inside Communist East Germany, West Berlin showcased abundant consumer goods, higher living standards, and democratic freedoms.",
-                "traits": [
-                  {
-                    "category": "Economic Boost",
-                    "glyph": "law",
-                    "value": "Thriving Marshall Plan Investment"
-                  },
-                  {
-                    "category": "Daily Life",
-                    "glyph": "clothes",
-                    "value": "Abundant Western Consumer Goods"
-                  },
-                  {
-                    "category": "Political System",
-                    "glyph": "language",
-                    "value": "Open Democratic Freedoms"
-                  },
-                  {
-                    "category": "Escape Route",
-                    "glyph": "people",
-                    "value": "Open Crossing to Fly to FRG"
-                  }
-                ]
+                "date": "1950s",
+                "title": "Two Contrasting Berlins",
+                "detail": "Marshall Plan aid enriched West Berlin while Walter Ulbricht’s East Germany enforced low wages and Stasi policing.",
+                "hinge": "Open sector crossings let unhappy easterners walk west and fly out."
               },
               {
-                "short_label": "2. GDR ‘Brain Drain’",
-                "label": "2. Stasi Repression & The 2.7–3 Million ‘Brain Drain’ (1949–1961)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "summary": "Fleeing low wages, forced collectivisation, and Stasi repression under unpopular GDR leader Walter Ulbricht, 2.7 to 3 million citizens—including young doctors, engineers, and teachers—left East Germany.",
-                "traits": [
-                  {
-                    "category": "GDR Regime",
-                    "glyph": "leader",
-                    "value": "Walter Ulbricht & Stasi Police"
-                  },
-                  {
-                    "category": "Push Factors",
-                    "glyph": "law",
-                    "value": "Low Wages & Collectivisation"
-                  },
-                  {
-                    "category": "Total Exodus",
-                    "glyph": "people",
-                    "value": "2.7m–3m Citizens Fled (1949–61)"
-                  },
-                  {
-                    "category": "Skilled Loss",
-                    "glyph": "language",
-                    "value": "Doctors, Engineers & Teachers"
-                  }
-                ]
+                "date": "1949–1961",
+                "title": "2.7–3 Million Flee West",
+                "detail": "Losing young doctors, engineers, and skilled workers created a crippling ‘brain drain’ across East Germany.",
+                "hinge": "This steady skills loss threatened East Germany’s survival and alarmed Moscow."
               },
               {
-                "short_label": "3. Nov 1958 Ultimatum",
-                "label": "3. Khrushchev’s Six-Month Berlin Ultimatum (27 November 1958)",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "summary": "With the GDR nearing economic collapse, Soviet leader Nikita Khrushchev issued his Berlin Ultimatum on 27 November 1958, demanding Western troops withdraw within six months to leave a demilitarised ‘free city’.",
-                "traits": [
-                  {
-                    "category": "Date & Author",
-                    "glyph": "leader",
-                    "value": "Khrushchev (27 November 1958)"
-                  },
-                  {
-                    "category": "Deadline",
-                    "glyph": "law",
-                    "value": "Six Months for West to Withdraw"
-                  },
-                  {
-                    "category": "Proposed Status",
-                    "glyph": "church",
-                    "value": "Demilitarised ‘Free City’"
-                  },
-                  {
-                    "category": "Core Aim",
-                    "glyph": "people",
-                    "value": "Shut Escape Route & Save GDR"
-                  }
-                ]
+                "date": "27 Nov 1958",
+                "title": "Khrushchev’s Berlin Ultimatum",
+                "detail": "Nikita Khrushchev gave Western troops six months to leave and make West Berlin a demilitarised ‘free city’."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Berlin Flashpoint",
+            "title": "From Refugee ‘Brain Drain’ to the Berlin Ultimatum",
+            "placement": "stage",
+            "prose_hash": "b8cd54613a6d"
           }
         },
         {
@@ -8317,100 +8021,34 @@
             ]
           },
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive ExComm Crisis Choices",
-            "title": "14–24 October 1962: Kennedy’s ExComm Options After U-2 Photos of San Cristóbal",
-            "default_index": 1,
-            "caption": "After U-2 photos on 14 October revealed R-12 (SS-4) missile sites in Cuba with a ten-minute strike window on Washington, slide across the three responses weighed by ExComm.",
-            "stops": [
+            "cards": [
               {
-                "short_label": "1. Diplomacy Alone",
-                "label": "1. Diplomatic Protest Only (Rejected as Too Weak)",
-                "color": "#64748b",
-                "bg_color": "rgba(100, 116, 139, 0.2)",
-                "summary": "Relying on diplomatic protest alone avoided immediate military clash, but ExComm warned it would leave Soviet R-12 medium-range nuclear missiles operational within ten minutes of major US cities.",
-                "traits": [
-                  {
-                    "category": "14 Oct Discovery",
-                    "glyph": "language",
-                    "value": "U-2 Photos of San Cristóbal Sites"
-                  },
-                  {
-                    "category": "Missile Threat",
-                    "glyph": "leader",
-                    "value": "Soviet R-12 (SS-4) Launch Pads"
-                  },
-                  {
-                    "category": "Strike Window",
-                    "glyph": "people",
-                    "value": "10 Minutes to Washington, D.C."
-                  },
-                  {
-                    "category": "Fatal Flaw",
-                    "glyph": "law",
-                    "value": "Left Nuclear Bases Operational"
-                  }
-                ]
+                "badge": "Rejected",
+                "summary": "Avoided an immediate military clash, yet left Soviet R-12 missiles minutes from US cities.",
+                "title": "Diplomatic Protest Alone"
               },
               {
-                "short_label": "2. Naval Quarantine (Chosen)",
-                "label": "2. 500-Mile Naval ‘Quarantine’ & DEFCON 2 (22–24 October 1962)",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.22)",
-                "summary": "On 22 October, Kennedy exposed the bases on TV, raised US forces to DEFCON 2, and ordered a 500-mile naval ‘quarantine’ (avoiding the warlike term blockade)—prompting Soviet missile ships to turn back on 24 October.",
-                "traits": [
-                  {
-                    "category": "22 Oct TV Speech",
-                    "glyph": "leader",
-                    "value": "Exposed Bases & Set DEFCON 2"
-                  },
-                  {
-                    "category": "Careful Wording",
-                    "glyph": "law",
-                    "value": "500-Mile ‘Quarantine’ (Not Blockade)"
-                  },
-                  {
-                    "category": "Naval Line",
-                    "glyph": "people",
-                    "value": "US Warships Halted Missile Ships"
-                  },
-                  {
-                    "category": "24 Oct Turning Point",
-                    "glyph": "language",
-                    "value": "Khrushchev Ordered Vessels Back"
-                  }
-                ]
+                "badge": "Rejected",
+                "summary": "Targeted San Cristóbal launch sites directly, but risked killing Soviet troops and nuclear war.",
+                "title": "Airstrikes & Invasion"
               },
               {
-                "short_label": "3. Airstrike & Invasion",
-                "label": "3. Immediate Airstrikes & Invasion of Cuba (Rejected Hawk Option)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "summary": "Bombing San Cristóbal and invading Cuba promised to destroy the launch pads directly, but risked killing Soviet troops on the ground and igniting full-scale nuclear war.",
-                "traits": [
-                  {
-                    "category": "Military Plan",
-                    "glyph": "leader",
-                    "value": "Immediate Bombing & Invasion"
-                  },
-                  {
-                    "category": "Ground Danger",
-                    "glyph": "people",
-                    "value": "Risked Killing Soviet Troops"
-                  },
-                  {
-                    "category": "Escalation Risk",
-                    "glyph": "law",
-                    "value": "Could Ignite Full Nuclear War"
-                  },
-                  {
-                    "category": "ExComm Verdict",
-                    "glyph": "language",
-                    "value": "Held Back in Favour of Quarantine"
-                  }
-                ]
+                "badge": "Chosen • 22 Oct",
+                "summary": "Raised readiness to DEFCON 2 and halted ships without declaring a legal blockade.",
+                "title": "500-Mile Naval ‘Quarantine’"
+              },
+              {
+                "badge": "24 Oct Turning Point",
+                "summary": "Soviet missile vessels stopped short of US Navy warships, preventing an immediate sea clash.",
+                "title": "Soviet Ships Turn Back"
               }
-            ]
+            ],
+            "discussion_prompt": "Why was calling the blockade a ‘quarantine’ vital for avoiding war on 24 October?",
+            "layout": "matrix",
+            "eyebrow": "Crisis Choices",
+            "title": "14–24 October 1962: Kennedy’s ExComm Options",
+            "placement": "stage",
+            "prose_hash": "b03eaecadc56"
           }
         },
         {
@@ -9849,100 +9487,30 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Remembering how Soviet tanks had crushed **Imre Nagy** in Hungary in 1956, Dubček worked hard to reassure Moscow over security. Throughout spring 1968, he repeatedly guaranteed that Czechoslovakia would stay inside the **Warsaw Pact** and pledged continued membership of Comecon. Unlike Nagy, he vowed Czechoslovakia would never declare Cold War neutrality and preserved the Communist Party’s leading political role.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once censorship ended, however, reform surged beyond Dubček’s cautious control. Uncensored television debates exposed Stalinist crimes, non-communist clubs like **KAN** (Club of Committed Non-Party Members) emerged, and writers discussed future multi-party democracy. On 27 June 1968, journalist Ludvík Vaculík published his <em>Two Thousand Words</em> manifesto, urging citizens to press Communist hardliners out of office.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Remembering how Soviet tanks had crushed **Imre Nagy** in Hungary in 1956, Dubček worked hard to reassure Moscow over security. Throughout spring 1968, he repeatedly guaranteed that Czechoslovakia would stay inside the **Warsaw Pact** and pledged continued membership of Comecon. Unlike Nagy, he vowed Czechoslovakia would never declare Cold War neutrality and preserved the Communist Party’s leading political role.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once censorship ended, however, reform surged beyond Dubček’s cautious control. Uncensored television debates exposed Stalinist crimes, non-communist clubs like **KAN** (Club of Committed Non-Party Members) emerged, and writers discussed future multi-party democracy. On 27 June 1968, journalist Ludvík Vaculík published his <em>Two Thousand Words</em> manifesto, urging citizens to press Communist hardliners out of office.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Reform Spectrum",
-            "title": "Czechoslovakia in 1968: Stalinism ↔ Prague Spring ↔ Radical Pluralism",
-            "default_index": 1,
-            "caption": "Slide or click across the three positions to compare Antonín Novotný’s Stalinist rule, Alexander Dubček’s April 1968 Action Programme, and the radical summer demands that triggered Kremlin alarm.",
-            "stops": [
+            "discussion_prompt": "Could ‘Socialism with a human face’ survive once uncensored debate escaped Communist Party control?",
+            "shift_nodes": [
               {
-                "short_label": "1. Novotný’s Stalinism",
-                "label": "Novotný’s Hardline Stalinism (Pre-1968)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "Rigid Soviet-style dictatorship under Antonín Novotný: strict StB secret-police censorship, heavy Comecon quotas, and zero political dissent.",
-                "traits": [
-                  {
-                    "category": "Warsaw Pact",
-                    "glyph": "leader",
-                    "value": "Strict Kremlin Obedience"
-                  },
-                  {
-                    "category": "Censorship",
-                    "glyph": "language",
-                    "value": "Rigid StB Press Control"
-                  },
-                  {
-                    "category": "Economy",
-                    "glyph": "law",
-                    "value": "Comecon Heavy Industry"
-                  },
-                  {
-                    "category": "Kremlin Fear",
-                    "glyph": "people",
-                    "value": "1967 Student & Slovak Anger"
-                  }
-                ]
+                "date": "1957–67",
+                "detail": "Antonín Novotný enforced StB censorship, heavy industry quotas, and crushed Prague student protests.",
+                "title": "Novotný’s Stalinist Rule"
               },
               {
-                "short_label": "2. Dubček’s Reform",
-                "label": "Dubček’s \"Socialism with a Human Face\" (April 1968)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56,189,248,0.22)",
-                "summary": "April 1968 Action Programme: abolished press censorship, curbed the StB, and decentralised factories while pledging loyalty to the Warsaw Pact.",
-                "traits": [
-                  {
-                    "category": "Warsaw Pact",
-                    "glyph": "leader",
-                    "value": "Loyal Warsaw Pact Ally"
-                  },
-                  {
-                    "category": "Censorship",
-                    "glyph": "language",
-                    "value": "Press Censorship Abolished"
-                  },
-                  {
-                    "category": "Economy",
-                    "glyph": "law",
-                    "value": "Market Decentralisation"
-                  },
-                  {
-                    "category": "Kremlin Fear",
-                    "glyph": "people",
-                    "value": "Bloc \"Contagion\" Anxiety"
-                  }
-                ]
+                "date": "Apr 1968",
+                "detail": "Alexander Dubček abolished censorship, curbed the StB, and decentralised planning under Ota Šik.",
+                "title": "Dubček’s Action Programme"
               },
               {
-                "short_label": "3. Pluralism Red Line",
-                "label": "Radical Pluralism & Hungary 1956 Red Line",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245,158,11,0.2)",
-                "summary": "Snowballing summer 1968 demands (\"Two Thousand Words\", KAN clubs) that convinced Ulbricht, Gomułka, and Brezhnev one-party Communist rule was collapsing.",
-                "traits": [
-                  {
-                    "category": "Warsaw Pact",
-                    "glyph": "leader",
-                    "value": "Fear of 1956-Style Split"
-                  },
-                  {
-                    "category": "Censorship",
-                    "glyph": "language",
-                    "value": "\"Two Thousand Words\" Call"
-                  },
-                  {
-                    "category": "Economy",
-                    "glyph": "law",
-                    "value": "West German Loan Fears"
-                  },
-                  {
-                    "category": "Kremlin Fear",
-                    "glyph": "people",
-                    "value": "Multi-Party Challenge (KAN)"
-                  }
-                ]
+                "date": "June 1968",
+                "detail": "KAN clubs and Vaculík’s Two Thousand Words manifesto pushed reform beyond Dubček’s control.",
+                "title": "Radical Pluralist Surge"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Reform vs Loyalty",
+            "title": "Czechoslovakia 1968: Change & Continuity Under Dubček",
+            "placement": "stage",
+            "continuity_anchor": "Throughout spring 1968, Dubček vowed to stay in the Warsaw Pact, Comecon, and one-party Communist leadership.",
+            "prose_hash": "31e37048551a"
           }
         },
         {
@@ -11442,82 +11010,31 @@
             ]
           },
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Invasion Anatomy",
-            "title": "20–21 August 1968: How 500,000 Warsaw Pact Troops Seized Czechoslovakia",
-            "default_index": 0,
-            "caption": "Click each stage to trace the Soviet Politburo’s 17 August decision, the overnight four-nation invasion, and Moscow’s fabricated ‘fraternal assistance’ claim.",
-            "items": [
+            "discussion_prompt": "Why did President Svoboda keep the Czechoslovak army in barracks instead of fighting the invaders?",
+            "nodes": [
               {
-                "tab_label": "1. 17 Aug Vote",
-                "title": "Failed Summits & The Politburo Invasion Vote",
-                "dates": "July – 17 August 1968 • Moscow",
-                "badge": "Intervention Ordered",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Prior Summits",
-                    "value": "Čierna nad Tisou & Bratislava"
-                  },
-                  {
-                    "label": "Dubček’s Stance",
-                    "value": "Refused Press Censorship"
-                  },
-                  {
-                    "label": "17 Aug 1968",
-                    "value": "Soviet Politburo Voted to Invade"
-                  }
-                ],
-                "takeaway": "Convinced after the Čierna nad Tisou and Bratislava summits that Alexander Dubček would never reimpose censorship or silence anti-Soviet newspapers, the Soviet Politburo voted on 17 August for armed intervention."
+                "date": "July–Aug 1968",
+                "title": "Failed Summits & Politburo Vote",
+                "detail": "After Čierna nad Tisou and Bratislava talks, Dubček refused to restore censorship; Moscow voted on 17 August to intervene.",
+                "hinge": "The Politburo decided only armed force would silence Prague’s press."
               },
               {
-                "tab_label": "2. 20–21 Aug Blitz",
-                "title": "500,000 Troops & Seizure of Ruzyňe Airport",
-                "dates": "Night of 20–21 August 1968 • Prague",
-                "badge": "500,000 Troops",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Invasion Force",
-                    "value": "~500,000 Warsaw Pact Soldiers"
-                  },
-                  {
-                    "label": "Four Invaders",
-                    "value": "USSR, Poland, Hungary & Bulgaria"
-                  },
-                  {
-                    "label": "Key Capture",
-                    "value": "Paratroopers Seized Ruzyňe Airport"
-                  }
-                ],
-                "takeaway": "Late on 20–21 August 1968, tanks painted with white invasion stripes rumbled into Prague while Soviet paratroopers seized Ruzyňe Airport after a transport plane requested an emergency landing."
+                "date": "20–21 Aug",
+                "title": "500,000 Troops Seize Prague",
+                "detail": "Soviet, Polish, Hungarian, and Bulgarian troops entered while paratroopers captured Prague’s Ruzyňe Airport.",
+                "hinge": "Kremlin media claimed an unsigned ‘fraternal assistance’ request to justify occupation."
               },
               {
-                "tab_label": "3. Pretext & Restraint",
-                "title": "Moscow’s Unsigned Appeal & Svoboda’s Barracks Order",
-                "dates": "21 August 1968 • Prague",
-                "badge": "Army Held in Barracks",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Moscow’s Claim",
-                    "value": "Requested ‘Fraternal Assistance’"
-                  },
-                  {
-                    "label": "True Reality",
-                    "value": "No Senior Prague Leader Signed"
-                  },
-                  {
-                    "label": "Pres. Svoboda",
-                    "value": "Ordered Czech Army to Barracks"
-                  }
-                ],
-                "takeaway": "Although Moscow’s state news agency claimed Czechoslovak Communists had requested ‘fraternal assistance’, no senior leader had signed it, and President Ludvík Svoboda kept the army in barracks to prevent bloodshed."
+                "date": "21 Aug 1968",
+                "title": "Svoboda’s Barracks Order",
+                "detail": "To avoid slaughter, President Ludvík Svoboda ordered the Czechoslovak army to remain in barracks without fighting."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Invasion Sequence",
+            "title": "20–21 August 1968: Warsaw Pact Invasion of Prague",
+            "placement": "stage",
+            "prose_hash": "ac4d1e45edc2"
           }
         },
         {
@@ -13177,100 +12694,34 @@
             ]
           },
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Détente Drivers",
-            "title": "Why Both Superpowers Wanted Détente (1970–1972): US Pressures ↔ Shared MAD Fear ↔ Soviet Needs",
-            "default_index": 1,
-            "caption": "Slide or click across the three sets of pressures to compare why Washington and Moscow both sought a relaxation of Cold War tension in the early 1970s.",
-            "stops": [
+            "discussion_prompt": "Was Détente born out of genuine superpower friendship or shared economic and nuclear weakness?",
+            "layout": "clash",
+            "eyebrow": "Drivers of Détente",
+            "rows": [
               {
-                "short_label": "1. US Pressures (Vietnam)",
-                "label": "1. American Pressures: Vietnam Drain, Inflation & Protest (Early 1970s)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "summary": "Under President Richard Nixon and adviser Henry Kissinger, the USA was drained by the Vietnam War—costing over $150 billion, killing 58,000 Americans, fuelling inflation, and sparking fierce protests.",
-                "traits": [
-                  {
-                    "category": "US Policymakers",
-                    "glyph": "leader",
-                    "value": "Richard Nixon & Henry Kissinger"
-                  },
-                  {
-                    "category": "Financial Drain",
-                    "glyph": "law",
-                    "value": "Over $150bn Vietnam War Cost"
-                  },
-                  {
-                    "category": "Human Toll",
-                    "glyph": "people",
-                    "value": "58,000 Americans Killed"
-                  },
-                  {
-                    "category": "Home Front",
-                    "glyph": "language",
-                    "value": "Rising Inflation & Anti-War Protests"
-                  }
-                ]
+                "a": "Vietnam War cost over $150 billion, forcing urgent US budget cuts.",
+                "b": "Stagnant farms and factories urgently needed Western grain and technology.",
+                "criterion": "Economic Strain"
               },
               {
-                "short_label": "2. Shared Nuclear & Cost Fear",
-                "label": "2. Mutual Incentive: Avoiding MAD & Curbing Arms Spending (Post-1962)",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "summary": "Ever since the 1962 Cuban Missile Crisis, both superpowers feared Mutually Assured Destruction (MAD) and having reached rough nuclear parity, both wanted to curb ruinous arms spending.",
-                "traits": [
-                  {
-                    "category": "1962 Lesson",
-                    "glyph": "leader",
-                    "value": "Cuban Missile Crisis Near-Miss"
-                  },
-                  {
-                    "category": "Nuclear Reality",
-                    "glyph": "law",
-                    "value": "Mutually Assured Destruction (MAD)"
-                  },
-                  {
-                    "category": "Strategic Balance",
-                    "glyph": "people",
-                    "value": "Rough US–Soviet Nuclear Parity"
-                  },
-                  {
-                    "category": "Budget Goal",
-                    "glyph": "language",
-                    "value": "Curb Ruinous Arms Spending"
-                  }
-                ]
+                "a": "58,000 US Vietnam deaths pushed Nixon toward diplomatic stability.",
+                "b": "Feared isolation after the Sino-Soviet split and Nixon’s 1972 China visit.",
+                "criterion": "Political Pressure"
               },
               {
-                "short_label": "3. Soviet Pressures (Grain & China)",
-                "label": "3. Soviet Pressures: Stagnant Living Standards & The China Split (1970–72)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "summary": "Leonid Brezhnev needed Western grain imports and industrial technology for stagnant Soviet living standards, while fearing isolation after the Sino-Soviet split and Nixon’s February 1972 visit to China.",
-                "traits": [
-                  {
-                    "category": "Soviet Leader",
-                    "glyph": "leader",
-                    "value": "Leonid Brezhnev"
-                  },
-                  {
-                    "category": "Economic Need",
-                    "glyph": "clothes",
-                    "value": "Western Grain & Modern Technology"
-                  },
-                  {
-                    "category": "Border Rivalry",
-                    "glyph": "people",
-                    "value": "Bitter Sino-Soviet Split"
-                  },
-                  {
-                    "category": "February 1972",
-                    "glyph": "language",
-                    "value": "Nixon Visited Communist China"
-                  }
-                ]
+                "a": "Dreaded Mutually Assured Destruction (MAD) since the 1962 Cuban crisis.",
+                "b": "Reached rough nuclear parity while struggling under soaring arms bills.",
+                "criterion": "Nuclear Balance"
               }
-            ]
+            ],
+            "sides": {
+              "a": "USA (Nixon & Kissinger)",
+              "b": "USSR (Leonid Brezhnev)"
+            },
+            "outcome": "Shared nuclear fear and domestic pressures drew both rivals into negotiations.",
+            "title": "Why Both Superpowers Sought Détente (1970–72)",
+            "placement": "stage",
+            "prose_hash": "8853fadc197c"
           }
         },
         {
@@ -14789,105 +14240,31 @@
             ]
           },
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Causal Chain",
-            "title": "April 1978 – December 1979: Why Brezhnev Invaded Afghanistan",
-            "default_index": 0,
-            "caption": "Click each stage from the April 1978 Saur Revolution to the December 1979 Kabul assault to see why Brezhnev intervened—and trapped the USSR in a ten-year war.",
-            "items": [
+            "discussion_prompt": "Did Brezhnev invade Afghanistan mainly to spread communism or to protect Soviet southern borders?",
+            "nodes": [
               {
-                "tab_label": "1. Saur Rev (Apr 1978)",
-                "title": "PDPA Takeover & Mujahideen Rebellion",
-                "dates": "April 1978 • Afghanistan",
-                "badge": "Civil War Ignited",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Communist Party",
-                    "value": "Pro-Soviet PDPA (Taraki)"
-                  },
-                  {
-                    "label": "PDPA Policies",
-                    "value": "Radical Land & Secular Reforms"
-                  },
-                  {
-                    "label": "Armed Backlash",
-                    "value": "Islamic Mujahideen Guerrillas"
-                  }
-                ],
-                "takeaway": "After the April 1978 Saur Revolution brought Nur Muhammad Taraki’s pro-Soviet PDPA to power, radical land and secular reforms provoked fierce armed rebellion from Islamic Mujahideen guerrillas."
+                "date": "Apr 1978",
+                "title": "Saur Revolution & Rebellion",
+                "detail": "Nur Muhammad Taraki’s pro-Soviet PDPA imposed radical land and secular reforms, sparking armed Mujahideen revolt.",
+                "hinge": "Mounting civil war weakened Moscow’s Communist ally in Kabul."
               },
               {
-                "tab_label": "2. Amin Coup (Sept 1979)",
-                "title": "Hafizullah Amin Murders Taraki & Seizes Power",
-                "dates": "September 1979 • Kabul",
-                "badge": "Taraki Murdered",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "metrics": [
-                  {
-                    "label": "New Ruler",
-                    "value": "PM Hafizullah Amin"
-                  },
-                  {
-                    "label": "Sept 1979 Coup",
-                    "value": "Overthrew & Murdered Taraki"
-                  },
-                  {
-                    "label": "Kremlin Doubt",
-                    "value": "Suspected Secret US Contacts"
-                  }
-                ],
-                "takeaway": "In September 1979, Prime Minister Hafizullah Amin seized power and had Taraki murdered, while Moscow suspected the unpredictable Amin of secretly contacting the USA."
+                "date": "Sept 1979",
+                "title": "Amin’s Coup & Iran’s Shock",
+                "detail": "Hafizullah Amin murdered Taraki while Iran’s revolution alarmed Moscow over 30 million Central Asian Muslims.",
+                "hinge": "Suspecting Amin sought US links, Brezhnev invoked the Brezhnev Doctrine."
               },
               {
-                "tab_label": "3. Brezhnev’s Fears",
-                "title": "Iranian Spillover Fear & The Brezhnev Doctrine",
-                "dates": "1979 • Soviet Central Asia",
-                "badge": "30m Soviet Muslims",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Regional Shock",
-                    "value": "1979 Iranian Revolution Next Door"
-                  },
-                  {
-                    "label": "Border Worry",
-                    "value": "30m Muslims in Soviet Central Asia"
-                  },
-                  {
-                    "label": "Justification",
-                    "value": "Invoked Brezhnev Doctrine"
-                  }
-                ],
-                "takeaway": "Watching the 1979 Iranian Revolution next door, Leonid Brezhnev feared Islamic fundamentalism spreading into 30 million Soviet Central Asian Muslims and invoked the Brezhnev Doctrine."
-              },
-              {
-                "tab_label": "4. Dec 1979 Invasion",
-                "title": "Soviet Forces Storm Kabul & Install Babrak Karmal",
-                "dates": "24–27 December 1979 • Kabul",
-                "badge": "10-Year Quagmire",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Assault Force",
-                    "value": "Soviet Airborne & Armoured Columns"
-                  },
-                  {
-                    "label": "Regime Change",
-                    "value": "Amin Killed; Babrak Karmal Installed"
-                  },
-                  {
-                    "label": "Long-Term Cost",
-                    "value": "Trapped in 10-Year Guerrilla War"
-                  }
-                ],
-                "takeaway": "Between 24 and 27 December 1979, Soviet airborne and armoured forces stormed Kabul’s presidential palace, killed Amin, and installed Moscow-backed Babrak Karmal—starting a costly ten-year war."
+                "date": "24–27 Dec 1979",
+                "title": "Soviet Assault on Kabul",
+                "detail": "Red Army paratroopers and tanks killed Amin and installed Babrak Karmal, launching a ten-year war."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Road to Invasion",
+            "title": "April 1978 – December 1979: Why Brezhnev Invaded Afghanistan",
+            "placement": "stage",
+            "prose_hash": "76cbd34d2faa"
           }
         },
         {
@@ -16333,100 +15710,34 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When 54-year-old **Mikhail Gorbachev** became General Secretary in March 1985 after Brezhnev, Andropov, and Chernenko died in quick succession, the Soviet Union faced severe internal crisis. Central planning produced rusting factories, falling oil revenues, shoddy goods, and chronic food queues. Meanwhile, competing with Reagan’s Star Wars absorbed around **25% of GDP** across the economy. Propping up indebted Eastern Bloc allies strained Moscow’s budget even further.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Abroad, the unwinnable war in **Afghanistan** drained **$8 billion a year** from the Soviet treasury and cost 15,000 soldiers’ lives. Rising alcoholism, low worker morale, technological lag, and falling life expectancy deepened domestic stagnation across Soviet cities. Gorbachev recognised that Soviet survival required urgent internal reform and deep cuts in military spending.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When 54-year-old **Mikhail Gorbachev** became General Secretary in March 1985 after Brezhnev, Andropov, and Chernenko died in quick succession, the Soviet Union faced severe internal crisis. Central planning produced rusting factories, falling oil revenues, shoddy goods, and chronic food queues. Meanwhile, competing with Reagan’s Star Wars absorbed around **25% of GDP** across the economy. Propping up indebted Eastern Bloc allies strained Moscow’s budget even further.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Abroad, the unwinnable war in **Afghanistan** drained **$8 billion a year** from the Soviet treasury and cost 15,000 soldiers’ lives. Rising alcoholism, low worker morale, technological lag, and falling life expectancy deepened domestic stagnation across Soviet cities. Gorbachev recognised that Soviet survival required urgent internal reform and deep cuts in military spending.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Superpower Policy Spectrum",
-            "title": "From Brezhnev Stagnation & SDI Pressure to Gorbachev’s ‘New Thinking’",
-            "default_index": 2,
-            "caption": "Slide or click across the three positions to compare Soviet stagnation by 1985, Ronald Reagan’s high-tech SDI pressure, and Mikhail Gorbachev’s ‘New Thinking’ reforms.",
-            "stops": [
+            "cards": [
               {
-                "short_label": "1. Brezhnev Stagnation",
-                "label": "Brezhnev-Era Stagnation & Gerontocracy (1979–85)",
-                "color": "#dc2626",
-                "bg_color": "rgba(220,38,38,0.2)",
-                "summary": "Aging Kremlin leadership oversaw rusting industry, urban food queues, a costly Afghan war, and ~25% of GDP swallowed by military spending.",
-                "traits": [
-                  {
-                    "category": "Economy",
-                    "glyph": "people",
-                    "value": "Rigid Quotas & Food Queues"
-                  },
-                  {
-                    "category": "Arms & Space",
-                    "glyph": "leader",
-                    "value": "25% GDP Military & Afghan Drain"
-                  },
-                  {
-                    "category": "Openness (Glasnost)",
-                    "glyph": "language",
-                    "value": "Strict Censorship & Cover-Ups"
-                  },
-                  {
-                    "category": "Eastern Bloc Policy",
-                    "glyph": "law",
-                    "value": "1968 Brezhnev Doctrine"
-                  }
-                ]
+                "badge": "Economic Decay",
+                "summary": "Rusting factories, falling oil revenues, shoddy goods, and chronic food queues crippled everyday Soviet life.",
+                "title": "Failing Central Planning"
               },
               {
-                "short_label": "2. Reagan & SDI",
-                "label": "Reagan’s \"Second Cold War\" & SDI Pressure (1981–85)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37,99,235,0.2)",
-                "summary": "Washington’s $1 trillion rearmament and computerised 'Star Wars' (SDI) laser shield threatened to bankrupt the lagging Soviet command economy.",
-                "traits": [
-                  {
-                    "category": "Economy",
-                    "glyph": "people",
-                    "value": "Microchip & Supercomputer Lead"
-                  },
-                  {
-                    "category": "Arms & Space",
-                    "glyph": "leader",
-                    "value": "$1tn Build-Up & SDI Laser Shield"
-                  },
-                  {
-                    "category": "Openness (Glasnost)",
-                    "glyph": "language",
-                    "value": "\"Evil Empire\" Ideological Drive"
-                  },
-                  {
-                    "category": "Eastern Bloc Policy",
-                    "glyph": "law",
-                    "value": "Reagan Doctrine Rollback"
-                  }
-                ]
+                "badge": "Arms and Allies",
+                "summary": "Competing with Reagan’s Star Wars absorbed around 25% of GDP while indebted Eastern Bloc allies strained budgets.",
+                "title": "Star Wars and Bloc Costs"
               },
               {
-                "short_label": "3. Gorbachev’s Reforms",
-                "label": "Gorbachev’s \"New Thinking\" Reforms (1985–89)",
-                "color": "#10b981",
-                "bg_color": "rgba(16,185,129,0.22)",
-                "summary": "Aiming to save communism rather than abolish it, Gorbachev introduced Perestroika, Glasnost, the 1987 INF Treaty, and ended the Brezhnev Doctrine.",
-                "traits": [
-                  {
-                    "category": "Economy",
-                    "glyph": "people",
-                    "value": "Perestroika & Small Cooperatives"
-                  },
-                  {
-                    "category": "Arms & Space",
-                    "glyph": "leader",
-                    "value": "1987 INF Treaty & 500k Troop Cut"
-                  },
-                  {
-                    "category": "Openness (Glasnost)",
-                    "glyph": "language",
-                    "value": "Free Debate & 1989 Elections"
-                  },
-                  {
-                    "category": "Eastern Bloc Policy",
-                    "glyph": "law",
-                    "value": "Brezhnev Doctrine Abandoned"
-                  }
-                ]
+                "badge": "Foreign Drain",
+                "summary": "An unwinnable war drained $8 billion a year from the Soviet treasury and cost 15,000 soldiers’ lives.",
+                "title": "War in Afghanistan"
+              },
+              {
+                "badge": "Social Decline",
+                "summary": "Rising alcoholism, low worker morale, technological lag, and falling life expectancy forced urgent internal reform.",
+                "title": "Stagnation by March 1985"
               }
-            ]
+            ],
+            "discussion_prompt": "Which pressure—the Afghan war, Star Wars spending, or falling living standards—made reform unavoidable in 1985?",
+            "layout": "matrix",
+            "eyebrow": "1985 Crisis Diagnosis",
+            "title": "Why Gorbachev Inherited an Exhausted Soviet Union",
+            "placement": "stage",
+            "prose_hash": "39866dcce43e"
           }
         },
         {
@@ -17986,91 +17297,29 @@
             ]
           },
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "Interactive Bloc Collapse",
-            "title": "Unravelling the Soviet Bloc (Nov 1989 – 1 July 1991): Revolutions, Reunification & End of the Warsaw Pact",
-            "default_index": 2,
-            "caption": "Click each turning point after the opening of the Berlin Wall to watch Communist rule collapse across Eastern Europe, Germany reunite inside NATO, and the Warsaw Pact dissolve.",
-            "eras": [
+            "discussion_prompt": "Why did revolution turn violent in Romania while Germany reunited peacefully inside NATO within a year?",
+            "layout": "ripple",
+            "eyebrow": "After the Berlin Wall",
+            "title": "From Eastern European Revolutions to German Reunification (1989–90)",
+            "placement": "stage",
+            "bands": [
               {
-                "year": "Nov–Dec 1989",
-                "headline": "Domino Collapse Across Czechoslovakia, Bulgaria & Romania",
-                "color": "#f59e0b",
-                "summary": "Czechoslovakia’s peaceful Velvet Revolution made playwright Václav Havel president, Bulgaria ousted Todor Zhivkov, and Romania’s violent December uprising overthrew and executed Nicolae Ceaușescu.",
-                "pillars": [
-                  {
-                    "actor": "Democratic & Reform Governments",
-                    "share": 65,
-                    "status": "Havel Elected; Zhivkov & Ceaușescu Ousted",
-                    "color": "#10b981"
-                  },
-                  {
-                    "actor": "NATO Western Alliance",
-                    "share": 20,
-                    "status": "Backs Peaceful Democratic Transition",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Warsaw Pact & Soviet Control",
-                    "share": 15,
-                    "status": "Rapid Domino Collapse in 1989",
-                    "color": "#ef4444"
-                  }
-                ]
+                "detail": "Prague crowds jingled keys in the Velvet Revolution, electing Václav Havel, while Bulgaria removed Todor Zhivkov.",
+                "horizon": "November 1989",
+                "title": "Peaceful Shifts: Czechoslovakia and Bulgaria"
               },
               {
-                "year": "3 Oct 1990",
-                "headline": "Formal German Reunification Inside NATO",
-                "color": "#38bdf8",
-                "summary": "Backed by Western financial loans, Chancellor Helmut Kohl won Mikhail Gorbachev’s consent for formal German reunification on 3 October 1990, with a united democratic Germany remaining inside NATO.",
-                "pillars": [
-                  {
-                    "actor": "Democratic Eastern Europe",
-                    "share": 45,
-                    "status": "Demand Soviet Garrison Withdrawal",
-                    "color": "#10b981"
-                  },
-                  {
-                    "actor": "NATO (With Reunited Germany)",
-                    "share": 45,
-                    "status": "United Germany Inside NATO (3 Oct 1990)",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Warsaw Pact Military Bloc",
-                    "share": 10,
-                    "status": "Strategic Purpose Evaporating",
-                    "color": "#64748b"
-                  }
-                ]
+                "detail": "Unlike peaceful transitions elsewhere, Romania’s violent December uprising overthrew and executed hated dictator Nicolae Ceaușescu.",
+                "horizon": "December 1989",
+                "title": "Violent Uprising in Romania"
               },
               {
-                "year": "Mar–Jul 1991",
-                "headline": "Warsaw Pact Military Structures & Alliance Dissolved",
-                "color": "#10b981",
-                "summary": "After elected governments in Poland, Hungary, and Czechoslovakia demanded Soviet troop withdrawal, Warsaw Pact military structures dissolved in March 1991 and the alliance formally ended on 1 July 1991.",
-                "pillars": [
-                  {
-                    "actor": "Sovereign Eastern European Democracies",
-                    "share": 55,
-                    "status": "Poland, Hungary & Czechs Exit Bloc",
-                    "color": "#10b981"
-                  },
-                  {
-                    "actor": "NATO Alliance",
-                    "share": 45,
-                    "status": "Surviving Transatlantic Security Pact",
-                    "color": "#38bdf8"
-                  },
-                  {
-                    "actor": "Warsaw Pact (1955–1991)",
-                    "share": 0,
-                    "status": "Formally Ended on 1 July 1991",
-                    "color": "#64748b"
-                  }
-                ]
+                "detail": "Helmut Kohl’s Western financial loans won Gorbachev’s consent, uniting two rival German states inside NATO.",
+                "horizon": "3 October 1990",
+                "title": "Germany Reunites Inside NATO"
               }
-            ]
+            ],
+            "prose_hash": "c8f4b86be47d"
           }
         },
         {

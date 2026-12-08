@@ -485,40 +485,31 @@ export default {
           "level_4": "Settling imperial rivalries over Persia and Afghanistan in the 1907 Anglo-Russian Agreement linked Britain, France, and Russia into the Triple Entente against German expansion.",
           "prose_hash": "5ccb6b3ae9",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Alliance Architecture (1882–1907)",
-            "title": "How Two Opposing European Blocs Formed",
-            "default_index": 0,
-            "caption": "Tap each pact to see how rival defensive treaties trapped Europe into two armed camps.",
-            "steps": [
+            "discussion_prompt": "Which agreement did the most to turn Europe into two armed camps: 1882, 1894, or 1907?",
+            "nodes": [
               {
-                "tab_label": "1. Triple Alliance",
                 "date": "1882",
-                "badge": "Central Powers",
-                "color": "#b91c1c",
-                "title": "Germany, Austria-Hungary & Italy (1882)",
-                "prose": "Germany and Austria-Hungary formed a tight core in Central Europe, joined by Italy, though Italian loyalty remained shaky because Italy also wanted Austrian-ruled lands.",
-                "so_what": "Forced France to seek a powerful eastern partner so Germany could never bully Europe alone."
+                "title": "The Triple Alliance Forms",
+                "detail": "Germany, Austria-Hungary, and Italy signed a defensive pact to keep France isolated after 1871.",
+                "hinge": "Forced France to seek a powerful eastern partner."
               },
               {
-                "tab_label": "2. Franco-Russian Pact",
                 "date": "1894",
-                "badge": "Two-Front Fear",
-                "color": "#0284c7",
-                "title": "France & Russia Unite (1894)",
-                "prose": "France and Russia pledged mutual military aid if Germany attacked, using French loans to modernise Russian railways along the German border.",
-                "so_what": "Made Germany plan for a fast knock-out war against France before Russia could gather its giant army."
+                "title": "The Franco-Russian Alliance",
+                "detail": "France funded Russian railways and factories, and both promised to fight if Germany attacked.",
+                "hinge": "Left Germany fearing a two-front war, while Britain stayed isolated."
               },
               {
-                "tab_label": "3. Triple Entente",
                 "date": "1904–1907",
-                "badge": "Entente Powers",
-                "color": "#1d4ed8",
-                "title": "Britain Joins via 1904 & 1907 Ententes",
-                "prose": "Settling colonial disputes with France (1904) and Russia (1907) formed the Triple Entente. Though less binding on paper, regular military talks tied Britain to Paris.",
-                "so_what": "Left Berlin convinced that hostile neighbours were closing an iron ring around Germany."
+                "title": "Britain Joins the Triple Entente",
+                "detail": "Britain settled colonial disputes with France (1904) and Russia (1907), starting regular military and naval talks."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Alliance Architecture (1882–1907)",
+            "title": "How Two Rival European Blocs Formed",
+            "placement": "stage",
+            "prose_hash": "5ccb6b3ae900"
           }
         },
         {
@@ -555,31 +546,34 @@ export default {
           "level_4": "Because great powers feared losing prestige and abandoning vital allies, any local quarrel between Austria-Hungary and Russia risked pulling France, Germany, and Britain into general war.",
           "prose_hash": "68afe328f1",
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Were pre-1914 alliances meant to prevent war, or did secret military talks make war unavoidable?",
+            "layout": "clash",
             "eyebrow": "Historical Debate Check",
-            "title": "Did Alliances Keep Peace or Cause War?",
-            "default_index": 0,
-            "caption": "Compare the two sides of the alliance debate before reading primary sources A–E.",
-            "steps": [
+            "rows": [
               {
-                "tab_label": "1. Deterrence View",
-                "date": "Pre-1914 Hopes",
-                "badge": "Balance of Power",
-                "color": "#047857",
-                "title": "Why Leaders Signed Defensive Treaties",
-                "prose": "Politicians argued that balanced alliances deterred bullying because no single nation would dare attack a united coalition.",
-                "so_what": "Between 1871 and 1914, no major war broke out between Western Europe’s great powers."
+                "a": "Equal coalitions discouraged any single power from attacking.",
+                "b": "Mutual suspicion pushed generals to rely on rigid railway timetables.",
+                "criterion": "Purpose"
               },
               {
-                "tab_label": "2. Escalation Trap",
-                "date": "Crisis Reality",
-                "badge": "Chain Reaction",
-                "color": "#b91c1c",
-                "title": "How Pacts Turned Sparks into Infernos",
-                "prose": "Once Europe split into two rival camps, backing down in a small crisis risked losing an ally’s trust, forcing powers to issue reckless promises.",
-                "so_what": "Any Balkan or colonial dispute could now drag all six great powers into war together."
+                "a": "Defensive pacts promised protection without encouraging aggression.",
+                "b": "Leaders backed reckless allies rather than risk losing trusted partners.",
+                "criterion": "Ally Behaviour"
+              },
+              {
+                "a": "Entente agreements remained informal on paper without strict treaties.",
+                "b": "Secret military talks and 1912 naval pledges built automatic expectations.",
+                "criterion": "Commitments"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Deterrence View (Balance of Power)",
+              "b": "Escalation Trap (Steel Trap)"
+            },
+            "outcome": "When a crisis struck in summer 1914, rival alliances dragged Europe’s great powers into war.",
+            "title": "Did Alliances Keep Peace or Cause War?",
+            "placement": "post_stage_5",
+            "prose_hash": "dacf2b7be735"
           }
         }
       ],
@@ -1910,31 +1904,42 @@ export default {
           "level_4": "Massive defence spending created huge conscript armies in France, Russia, and Germany, leaving German generals convinced they had to fight by 1914 before Russian rearmament made Germany unbeatable.",
           "prose_hash": "8d3e852f89",
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Did Germany’s 'now or never' mindset come more from Britain’s fleet or Russia’s 1913 army programme?",
+            "layout": "scale",
             "eyebrow": "Rearmament Numbers (1910–1914)",
-            "title": "How Spending and Armies Surged Across Europe",
-            "default_index": 0,
-            "caption": "Step through how sea and land rearmament reinforced one another before August 1914.",
-            "steps": [
+            "title": "How Spending and Fleets Surged Before 1914",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Defence Budgets",
-                "date": "+50% to +73%",
-                "badge": "Spending Boom",
-                "color": "#b45309",
-                "title": "Taxpayers Funded Record Military Budgets",
-                "prose": "Between 1910 and 1914, military spending jumped by over 70% in Germany and nearly 40% in Russia, enriching heavy steelworks like Krupp.",
-                "so_what": "Made governments impatient to show results for massive tax bills."
+                "color": "#b91c1c",
+                "detail": "Krupp factories forged heavy siege cannons, yet generals still feared falling behind.",
+                "label": "German Military Spending (1910–1914)",
+                "percent": 73,
+                "value_label": "+73%"
               },
               {
-                "tab_label": "2. Giant Conscript Armies",
-                "date": "Millions Trained",
-                "badge": "Manpower",
                 "color": "#0284c7",
-                "title": "France, Russia & Germany Expanded Ranks",
-                "prose": "France extended military service to three years in 1913, while Russia’s \"Great Programme\" planned a peacetime army of 1.7 million soldiers by 1917.",
-                "so_what": "Convinced German generals that waiting past 1914 would leave Germany outnumbered."
+                "detail": "French loans funded Russia’s 1913 'Great Programme' for railways and a larger army.",
+                "label": "Russian Military Spending (1910–1914)",
+                "percent": 40,
+                "value_label": "Roughly +40%"
+              },
+              {
+                "color": "#1d4ed8",
+                "detail": "Britain protected its food routes by keeping a clear lead over Germany.",
+                "label": "British Dreadnought Fleet (1914)",
+                "percent": 100,
+                "value_label": "29 ships"
+              },
+              {
+                "color": "#b45309",
+                "detail": "Admiral Tirpitz’s fleet failed to match Britain, while France extended service to three years.",
+                "label": "German Dreadnought Fleet (1914)",
+                "percent": 59,
+                "value_label": "17 ships"
               }
-            ]
+            ],
+            "prose_hash": "8d3e852f898c"
           }
         }
       ],
@@ -3255,31 +3260,34 @@ export default {
           "level_4": "Repeated crises between 1905 and 1913 forged tighter Anglo-French defence ties, left Russia determined to defend Serbia, and convinced Austria-Hungary and Germany that a reckoning was near.",
           "prose_hash": "2b4aa931ae",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Crisis Impact Comparison",
-            "title": "Morocco vs the Balkans: Who Gained and Who Lost?",
-            "default_index": 0,
-            "caption": "Compare how Western colonial clashes and Eastern Balkan wars pushed both camps closer to conflict.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Morocco (West)",
-                "date": "1905 & 1911",
-                "badge": "Entente Hardens",
-                "color": "#1d4ed8",
-                "title": "Germany’s Tactics Unified Britain & France",
-                "prose": "Twice trying to split the Entente at Tangier and Agadir backfired, leaving Germany isolated while Britain and France launched army and naval plans.",
-                "so_what": "Turned Britain from a lukewarm friend into France’s likely wartime partner."
+                "badge": "Morocco • 1905–06",
+                "summary": "Kaiser Wilhelm II failed to split France and Britain, triggering secret Anglo-French army staff talks.",
+                "title": "Tangier & Algeciras"
               },
               {
-                "tab_label": "2. Balkans (East)",
-                "date": "1908 & 1912–13",
-                "badge": "Slav Flashpoint",
-                "color": "#b91c1c",
-                "title": "Serbia & Austria Locked on a Collision Course",
-                "prose": "Bosnia’s annexation humiliated Russia, while Serbia’s 1912–13 victories terrified Vienna into wanting a decisive blow against Belgrade.",
-                "so_what": "Created the exact regional spark—Austro-Serbian hatred—that erupted in Sarajevo."
+                "badge": "Morocco • 1911",
+                "summary": "SMS Panther alarmed London; Lloyd George warned Germany, leading to the 1912 Anglo-French naval pact.",
+                "title": "The Agadir Gunboat"
+              },
+              {
+                "badge": "Balkans • 1908–09",
+                "summary": "Austria-Hungary annexed Bosnia-Herzegovina; backed by Germany, Vienna humiliated Russia, which vowed never to yield again.",
+                "title": "The Bosnian Crisis"
+              },
+              {
+                "badge": "Balkans • 1912–13",
+                "summary": "Serbia nearly doubled in size, while Austria-Hungary blocked its Adriatic port and feared losing Bosnia.",
+                "title": "First & Second Balkan Wars"
               }
-            ]
+            ],
+            "discussion_prompt": "Which region did more to make a European war likely by 1914: Morocco or the Balkans?",
+            "layout": "matrix",
+            "eyebrow": "Crisis Impact Comparison (1905–1913)",
+            "title": "Morocco vs the Balkans: Four Crises That Divided Europe",
+            "placement": "post_stage_5",
+            "prose_hash": "0ff31de46374"
           }
         }
       ],
@@ -4569,40 +4577,31 @@ export default {
           "level_4": "To swing rapidly around French border forts under the Schlieffen Plan, Germany invaded neutral Belgium on 4 August 1914, breaking the 1839 Treaty of London and forcing Britain to declare war.",
           "prose_hash": "a2dde3869e",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Britain’s Decision (August 1914)",
-            "title": "Why Did Britain Finally Declare War on 4 August?",
-            "default_index": 0,
-            "caption": "Step through the three linked reasons Britain entered the First World War.",
-            "steps": [
+            "discussion_prompt": "Would Britain have joined the war in August 1914 if Germany had never invaded Belgium?",
+            "nodes": [
               {
-                "tab_label": "1. 1839 Treaty of London",
-                "date": "4 August 1914",
-                "badge": "Moral & Legal Trigger",
-                "color": "#b91c1c",
-                "title": "Defending Neutral Belgium (\"A Scrap of Paper\")",
-                "prose": "Britain had guaranteed Belgian neutrality in the 1839 Treaty of London. When Germany invaded Belgium—mocking the treaty as a \"scrap of paper\"—wavering British ministers united.",
-                "so_what": "Gave Britain an unmistakable moral cause backed by Parliament and public opinion."
+                "date": "1–3 Aug 1914",
+                "title": "Schlieffen Plan Triggered",
+                "detail": "After declaring war on Russia and France, Germany moved to bypass French forts through Belgium.",
+                "hinge": "Berlin demanded Belgian passage on 2 August."
               },
               {
-                "tab_label": "2. Channel Coast Security",
-                "date": "Strategic Defence",
-                "badge": "Island Safety",
-                "color": "#1d4ed8",
-                "title": "Stopping Germany Holding Belgian Ports",
-                "prose": "Britain could never allow a hostile power to seize Antwerp or Ostend directly across the narrow English Channel.",
-                "so_what": "Protected Britain’s home ports and shipping lanes."
+                "date": "2–4 Aug 1914",
+                "title": "Belgium Refuses & Is Invaded",
+                "detail": "King Albert I declared Belgium was 'a nation, not a road', so German troops invaded.",
+                "hinge": "Triggered Britain’s 1839 promise to defend Belgium."
               },
               {
-                "tab_label": "3. Entente Obligations",
-                "date": "1904–1912 Ties",
-                "badge": "France & Russia",
-                "color": "#047857",
-                "title": "Could Britain Abandon France?",
-                "prose": "Under the 1912 naval agreement, France had left its northern coast unguarded trusting the Royal Navy—and Britain dared not face a German-dominated Europe alone.",
-                "so_what": "Turned a five-nation continental crisis into a global British Empire war."
+                "date": "4 Aug 1914",
+                "title": "Britain Declares War at 11 p.m.",
+                "detail": "Chancellor Bethmann-Hollweg mocked the 1839 Treaty of London as a 'scrap of paper'; Britain acted."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Britain’s Decision (August 1914)",
+            "title": "How Neutral Belgium Brought Britain Into the War",
+            "placement": "stage",
+            "prose_hash": "a2dde3869eb1"
           }
         },
         {
@@ -5928,40 +5927,34 @@ export default {
           "level_4": "When exhausted German forces swung short of Paris and opened a gap between their armies in September 1914, French and BEF forces counter-attacked at the Battle of the Marne, forcing a German retreat.",
           "prose_hash": "2f442751cc",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Why the Schlieffen Plan Failed",
-            "title": "Five Linked Causes of Germany’s September 1914 Defeat",
-            "default_index": 0,
-            "caption": "Step through how five pressures combined to halt the German advance at the Marne.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Belgian & British Delay",
-                "date": "Aug 1914",
-                "badge": "Lost Days",
-                "color": "#b45309",
-                "title": "Liège and Mons Wrecked the Timetable",
-                "prose": "Belgian fortress resistance at Liège and fierce BEF rifle fire at Mons cost Germany vital days and forced infantry to march on blistered feet.",
-                "so_what": "Gave France and Russia time to regroup and counter-attack."
+                "badge": "Pre-1914 Plan",
+                "summary": "Moltke weakened the Belgian right wing and avoided the Netherlands, creating a narrow bottleneck.",
+                "title": "Moltke’s Cautious Changes"
               },
               {
-                "tab_label": "2. Russian Speed & Moltke Cuts",
-                "date": "Late Aug 1914",
-                "badge": "Weakened Wing",
-                "color": "#0284c7",
-                "title": "Two Corps Pulled East Before Paris",
-                "prose": "Rapid Russian mobilisation shocked Berlin; Moltke sent two corps east even as those corps were badly needed outside Paris.",
-                "so_what": "Left Germany too short of men to encircle the French capital."
+                "badge": "August 1914",
+                "summary": "Liège resisted eleven days, destroyed railheads exhausted troops, and BEF riflemen slowed Germany at Mons.",
+                "title": "Belgian & British Delays"
               },
               {
-                "tab_label": "3. Marne Counter-Attack",
-                "date": "Sep 1914",
-                "badge": "Turning Point",
-                "color": "#b91c1c",
-                "title": "Gap Exploited at the Battle of the Marne",
-                "prose": "Outrunning food, shells, and railways, German armies swung east of Paris. French General Joffre rushed reserves—some by Paris taxis—into the 30-mile gap alongside the BEF.",
-                "so_what": "German armies retreated north to the River Aisne and dug trenches."
+                "badge": "Late Aug 1914",
+                "summary": "Russia invaded East Prussia in ten days, forcing Moltke to send two Western corps east.",
+                "title": "Rapid Russian Mobilisation"
+              },
+              {
+                "badge": "5–12 Sep 1914",
+                "summary": "Kluck turned east of Paris, opening a 30-mile gap that French and BEF forces exploited.",
+                "title": "The Battle of the Marne"
               }
-            ]
+            ],
+            "discussion_prompt": "Which mattered most to the Schlieffen Plan’s failure: Moltke’s decisions or Allied resistance on the battlefield?",
+            "layout": "matrix",
+            "eyebrow": "Why the Schlieffen Plan Failed",
+            "title": "Four Combined Pressures That Halted Germany",
+            "placement": "stage",
+            "prose_hash": "2f442751cc58"
           }
         },
         {
@@ -7238,31 +7231,34 @@ export default {
           "level_4": "Tangled barbed wire slowed infantry in no man’s land so rapid-firing machine guns could mow waves down, forcing commanders into a grim war of attrition to wear enemy armies out.",
           "prose_hash": "468ed8ca63",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "The Defensive Deadlock",
-            "title": "Why Attacking Trenches Was So Deadly (1914–1916)",
-            "default_index": 0,
-            "caption": "Step through how defensive obstacles and firepower combined to trap attacking infantry.",
-            "steps": [
+            "discussion_prompt": "Which gave defenders the biggest advantage between 1914 and 1917: barbed wire, machine guns, or reserve trenches?",
+            "layout": "clash",
+            "eyebrow": "The Defensive Deadlock (1914–1917)",
+            "rows": [
               {
-                "tab_label": "1. Barbed Wire Belts",
-                "date": "Obstacle",
-                "badge": "No Man’s Land",
-                "color": "#b45309",
-                "title": "Thick Barbed Wire Funneled Attackers",
-                "prose": "Rows of thick, rusted barbed wire thirty yards deep trapped advancing soldiers in no man’s land—and shells often tangled wire into worse knots.",
-                "so_what": "Left infantry exposed right inside enemy killing zones."
+                "a": "Crossed cratered no man’s land slowed by deep belts of thick barbed wire.",
+                "b": "Sheltered behind sandbags, zig-zag trenches, and dugouts up to thirty feet deep.",
+                "criterion": "Ground"
               },
               {
-                "tab_label": "2. Machine Guns",
-                "date": "500–600 rpm",
-                "badge": "Firepower",
-                "color": "#b91c1c",
-                "title": "Two Men Could Hold Off a Battalion",
-                "prose": "Water-cooled Vickers and Maxim machine guns fired up to 600 bullets per minute across fixed overlapping arcs, cutting down lines of men crossing mud.",
-                "so_what": "Made traditional bayonet charges suicidal and forced a grinding war of attrition."
+                "a": "Exposed infantry advanced slowly across mud against overlapping fields of fire.",
+                "b": "Two-man machine guns fired 500 to 600 bullets every minute.",
+                "criterion": "Firepower"
+              },
+              {
+                "a": "Lacked portable radios; snapped telephone wires left commanders blind.",
+                "b": "Fresh defenders poured forward quickly through communication and reserve trenches.",
+                "criterion": "Control"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Attacking Infantry",
+              "b": "Defending Trench System"
+            },
+            "outcome": "Unable to break through, commanders shifted to a grinding war of attrition.",
+            "title": "Attack vs Defence: Why Trenches Created Deadlock",
+            "placement": "stage",
+            "prose_hash": "468ed8ca633e"
           }
         },
         {
@@ -8592,31 +8588,33 @@ export default {
           "level_4": "Critics argue Haig wasted 420,000 British casualties for seven miles of mud using rigid tactics, while defenders argue the Somme saved Verdun, taught creeping-barrage tactics, and shattered Germany’s veteran army.",
           "prose_hash": "b91834ed05",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Historical Debate: Sir Douglas Haig",
-            "title": "Was General Haig a \"Donkey\" or a Learning Commander?",
-            "default_index": 0,
-            "caption": "Compare the two rival historical judgements on Haig’s Somme and Passchendaele offensives.",
-            "steps": [
+            "discussion_prompt": "Do Haig’s tactical adaptations outweigh the huge human cost of the Somme and Passchendaele?",
+            "layout": "clash",
+            "eyebrow": "Historical Debate: General Haig",
+            "rows": [
               {
-                "tab_label": "1. The Critics (\"Butcher\")",
-                "date": "Human Cost",
-                "badge": "Rigid Tactics",
-                "color": "#b91c1c",
-                "title": "Wasteful Frontal Assaults & Delayed Halts",
-                "prose": "Critics stress 420,000 British casualties at the Somme and 245,000 at Passchendaele for tiny strips of mud, accusing Haig of clinging to cavalry dreams and ignoring warning mud reports.",
-                "so_what": "Inspired the famous post-war charge of \"Lions led by Donkeys\"."
+                "a": "420,000 British and 200,000 French casualties gained only seven miles; Pals Battalions wiped out.",
+                "b": "Saved France from collapse at Verdun and cost Germany roughly 465,000 veteran casualties.",
+                "criterion": "The Somme (1916)"
               },
               {
-                "tab_label": "2. The Defenders (\"Learning Curve\")",
-                "date": "Attrition Reality",
-                "badge": "Saved Verdun",
-                "color": "#047857",
-                "title": "Bled Germany Dry & Mastered New Tactics",
-                "prose": "Defenders note Haig had to attack early to save France at Verdun, bled Germany’s finest veteran regiments (around 465,000 German casualties), and adopted creeping barrages, air spotting, and tanks.",
-                "so_what": "Argues Britain could not beat Germany’s army in France without grinding attrition first."
+                "a": "Wasted troops in walking waves after dud shells failed to cut barbed wire.",
+                "b": "Adapted by September 1916 with creeping barrages, light machine guns, and Mark I tanks.",
+                "criterion": "Tactics"
+              },
+              {
+                "a": "Four million shells wrecked drainage, costing 245,000 Allied casualties in liquid mud.",
+                "b": "Pressed ahead after French mutinies to threaten U-boat ports, inflicting 220,000 German casualties.",
+                "criterion": "Passchendaele (1917)"
               }
-            ]
+            ],
+            "sides": {
+              "a": "The Critics",
+              "b": "The Defenders"
+            },
+            "title": "Was General Haig Inflexible or Adapting Under Pressure?",
+            "placement": "post_stage_5",
+            "prose_hash": "e7c8fecf3e4b"
           }
         },
         {
@@ -9954,31 +9952,30 @@ export default {
           "level_4": "Grouping merchant ships into armed convoys escorted by destroyers, aircraft, and depth charges cut U-boat sinkings dramatically and allowed US troops to cross the Atlantic safely.",
           "prose_hash": "2586e7fd52",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "War at Sea Turning Point (1917)",
-            "title": "How Convoys Turned the Tide Against German U-Boats",
-            "default_index": 0,
-            "caption": "Step through why unescorted ships failed and why armed convoys solved the U-boat threat.",
-            "steps": [
+            "discussion_prompt": "Was the convoy system or Britain’s North Sea blockade more decisive in winning the war at sea?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Solo Ships (Easy Prey)",
-                "date": "Feb–Apr 1917",
-                "badge": "Crisis",
-                "color": "#b91c1c",
-                "title": "Lone Freighters Were Picked Off One by One",
-                "prose": "Admiral Jellicoe feared grouping ships would offer U-boats bigger targets. Meanwhile, lone merchant ships crossing regular shipping lanes lost 1 in 4 vessels leaving Britain.",
-                "so_what": "Brought Britain perilously close to starvation in April 1917."
+                "date": "1914–1916",
+                "detail": "After the 1916 Battle of Jutland, Germany’s High Seas Fleet stayed in port, relying on submarines.",
+                "title": "Surface Fleet Bottled Up"
               },
               {
-                "tab_label": "2. Armed Convoys (Victory)",
-                "date": "May–Dec 1917",
-                "badge": "Solution",
-                "color": "#047857",
-                "title": "Escorted Convoys Slashed Losses Under 1%",
-                "prose": "Prime Minister Lloyd George ordered merchant vessels to sail in protected convoys guarded by British and US destroyers carrying depth charges and listening hydrophones.",
-                "so_what": "U-boats lost lone targets; Atlantic losses plunged while two million US soldiers crossed safely."
+                "date": "Feb–Apr 1917",
+                "detail": "Sinking every ship without warning cost 860,000 tons in April, leaving Britain six weeks of wheat.",
+                "title": "Unrestricted U-Boat Crisis"
+              },
+              {
+                "date": "May 1917",
+                "detail": "Lloyd George grouped 30 to 40 ships with depth-charge destroyers, slashing merchant losses below 1%.",
+                "title": "Protected Convoys Cut Losses"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "War at Sea (1914–1917)",
+            "title": "How Convoys Turned the Tide Against German U-Boats",
+            "placement": "stage",
+            "continuity_anchor": "Throughout 1914–1917, Britain’s North Sea naval blockade stayed unbroken—starving Germany’s home front while convoys kept Britain fed.",
+            "prose_hash": "2586e7fd5285"
           }
         }
       ],
@@ -11290,40 +11287,34 @@ export default {
           "level_4": "Even before US troops fought in large numbers, American banks saved Britain from bankruptcy with vast loans, US destroyers joined convoys, and fresh manpower reached 10,000 soldiers a day by summer 1918.",
           "prose_hash": "778d256e03",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "What the USA Brought to the War",
-            "title": "Four Decisive Impacts of American Entry (1917–1918)",
-            "default_index": 0,
-            "caption": "Step through how the USA transformed Allied finance, sea defence, supplies, and front-line numbers.",
-            "steps": [
+            "discussion_prompt": "Which mattered more to Allied survival in 1917–1918: American money and destroyers or two million US soldiers?",
+            "layout": "ripple",
+            "eyebrow": "What the USA Brought (1917–1918)",
+            "title": "How American Entry Transformed the Allied War Effort",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Finance & Supplies",
-                "date": "Immediate (1917)",
-                "badge": "Economic Lifeline",
-                "color": "#047857",
-                "title": "Billions in Credit, Food, Oil & Munitions",
-                "prose": "By spring 1917 Britain was nearly out of money to buy American shells and wheat. US entry unlocked $7 billion in Allied loans alongside endless steel, oil, and grain.",
-                "so_what": "Prevented Allied economic collapse before a single American soldier reached the front."
+                "detail": "Washington supplied billions in Allied finance plus grain, oil, steel, shells, and trucks as Britain’s dollars ran low.",
+                "horizon": "Immediate (April 1917)",
+                "title": "Finance & Industrial Lifeline"
               },
               {
-                "tab_label": "2. Destroyers & Convoys",
-                "date": "May 1917+",
-                "badge": "Sea Power",
-                "color": "#1d4ed8",
-                "title": "US Warships Helped Defeat U-Boats",
-                "prose": "American destroyers joined Royal Navy escorts immediately, hunting submarines and protecting Atlantic merchant convoys.",
-                "so_what": "Guaranteed safe passage for food and two million US soldiers."
+                "detail": "US destroyers helped guard Atlantic convoys, keeping vital food, supplies, and American transports moving safely.",
+                "horizon": "Sea Power (1917)",
+                "title": "Destroyers for Atlantic Convoys"
               },
               {
-                "tab_label": "3. Fresh Manpower & Morale",
-                "date": "Summer 1918",
-                "badge": "2 Million Men",
-                "color": "#b45309",
-                "title": "Healthy, Fresh Divisions Replaced Exhausted Troops",
-                "prose": "By July 1918 over a million \"doughboys\" were in France—rising to two million by November—while Wilson’s Fourteen Points gave Allies fresh moral hope.",
-                "so_what": "Convinced German commanders they had to gamble in March 1918 or lose inevitably."
+                "detail": "From 200,000 troops in late 1917, 10,000 'doughboys' landed daily by summer 1918, reaching two million.",
+                "horizon": "Front Line (1918)",
+                "title": "Two Million Fresh Soldiers"
+              },
+              {
+                "detail": "Wilson’s Fourteen Points vision of a fair post-war world electrified exhausted Allied troops.",
+                "horizon": "Moral Boost (1918)",
+                "title": "Fourteen Points & Morale"
               }
-            ]
+            ],
+            "prose_hash": "778d256e0369"
           }
         },
         {
@@ -12599,40 +12590,37 @@ export default {
           "level_4": "Advancing stormtroopers outran heavy artillery and food carts across shell-cratered Somme wasteland, while starving German soldiers halted to raid well-stocked British depots—creating dangerous exposed bulges.",
           "prose_hash": "c6704486a8",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Why the Spring Offensive Stalled",
-            "title": "How Early Success Created Fatal Weaknesses (March–July 1918)",
-            "default_index": 0,
-            "caption": "Step through why Ludendorff’s tactical breakthroughs turned into strategic traps.",
-            "steps": [
+            "discussion_prompt": "Which damaged Germany's Spring Offensive more: missing lorries and horses, or discovering Allied food stores?",
+            "nodes": [
               {
-                "tab_label": "1. Outran Guns & Food",
-                "date": "Supply Failure",
-                "badge": "Cratered Land",
-                "color": "#b45309",
-                "title": "No Trucks or Petrol to Cross Old Somme Craters",
-                "prose": "Unlike Allied armies backed by American lorries, Germany lacked fuel and horses. Stormtroopers outran artillery and bread wagons across blasted 1916 Somme mud.",
-                "so_what": "Left advanced troops starving and unprotected against Allied counter-fire."
+                "date": "March 1918",
+                "title": "Forty-Mile Somme Advance",
+                "detail": "Stormtroopers pushed forty miles across churned-up 1916 Somme craters toward Amiens in spring fog.",
+                "hinge": "Outran guns and kitchens"
               },
               {
-                "tab_label": "2. Looting Allied Depots",
-                "date": "Shocking Contrast",
-                "badge": "Morale Blow",
-                "color": "#b91c1c",
-                "title": "Starving Troops Discovered Allied Plenty",
-                "prose": "Hungry German soldiers broke discipline to feast on captured British white bread, tinned beef, boots, and wine—realising Allied armies were nowhere near starving.",
-                "so_what": "Shattered German officers’ propaganda that Britain was starving under U-boats."
+                "date": "Transport",
+                "title": "No Lorries or Horses",
+                "detail": "Lacking petrol lorries and healthy horses under Britain's blockade, infantry outran artillery, ammunition, and food.",
+                "hinge": "Hungry troops broke discipline"
               },
               {
-                "tab_label": "3. Exposed Salients",
-                "date": "Tactical Trap",
-                "badge": "800k Losses",
-                "color": "#991b1b",
-                "title": "Elite Stormtroopers Bled Out",
-                "prose": "Because Ludendorff switched attacks wildly from Amiens to Flanders to the Marne without clear goals, Germany lost 800,000 casualties—mostly irreplaceable stormtroopers.",
-                "so_what": "Left Germany holding weak, thinly defended bulges when Allies struck back."
+                "date": "British Dumps",
+                "title": "Temptation of Allied Stores",
+                "detail": "Finding mountains of white bread, jam, and boots shattered U-boat claims, so troops stopped to loot.",
+                "hinge": "Command lost clear direction"
+              },
+              {
+                "date": "Rail Hubs",
+                "title": "Piecemeal Attacks Missed Amiens",
+                "detail": "Ludendorff switched attacks piecemeal instead of capturing vital rail hubs like Amiens."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Overstretched Supply Lines",
+            "title": "Why Ludendorff's Early Advance Stalled",
+            "placement": "stage",
+            "prose_hash": "c6704486a8b0"
           }
         },
         {
@@ -13928,40 +13916,34 @@ export default {
           "level_4": "Instead of using weapons separately, 1918 Allied commanders synchronised sound-ranging creeping barrages, Whippet and Mark V tanks, low-flying RAF aircraft, and well-armed infantry platoons.",
           "prose_hash": "5bfceaf233",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "The 1918 Allied Combined-Arms Machine",
-            "title": "How Four Weapons Worked Together to Break Trench Deadlock",
-            "default_index": 0,
-            "caption": "Tap each element to see how combined-arms warfare overcame 1914–17 trench stalemate.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Creeping Barrage",
-                "date": "Sound-Ranging",
                 "badge": "Artillery",
-                "color": "#b45309",
-                "title": "Surprise Smoke & Counter-Battery Fire",
-                "prose": "Using flash-spotting and sound-ranging from aircraft and listening posts, guns destroyed 95% of German batteries silently at zero hour, then fired an accurate creeping barrage.",
-                "so_what": "Replaced useless week-long warning bombardments like 1 July 1916."
+                "summary": "Gunners used scientific sound-ranging to silence German batteries at zero hour before rolling a precise creeping barrage.",
+                "title": "Sound-Ranging & Creeping Barrage"
               },
               {
-                "tab_label": "2. Improved Tanks",
-                "date": "Mark V & Whippet",
+                "badge": "Infantry",
+                "summary": "Unlike 1 July 1916, small walking platoons carried portable Lewis machine guns and rifle grenades forward.",
+                "title": "Better-Armed Walking Platoons"
+              },
+              {
                 "badge": "Armour",
-                "color": "#047857",
-                "title": "Faster Tanks Crushed Wire & Machine Guns",
-                "prose": "Mark V tanks steered far easier and carried Lewis guns alongside infantry, while fast Whippet tanks raced ahead to overrun rear German camps.",
-                "so_what": "Cleared barbed wire without sacrificing infantry waves."
+                "summary": "Improved Mark V tanks crushed wire alongside infantry while fast Whippet tanks raced ahead.",
+                "title": "Mark V & Whippet Tanks"
               },
               {
-                "tab_label": "3. RAF Aircraft & Infantry",
-                "date": "Air-Land Team",
-                "badge": "Close Support",
-                "color": "#1d4ed8",
-                "title": "Low-Flying Planes & Small Platoons",
-                "prose": "Newly formed Royal Air Force (RAF) planes strafed German retreats, dropped ammunition by parachute, and spotted antitank guns, while small infantry platoons carried Lewis guns and rifle grenades.",
-                "so_what": "Turned Allied armies into a fast-moving combined-arms force."
+                "badge": "Air Power",
+                "summary": "Newly merged RAF aircraft bombed retreats, spotted hidden anti-tank guns, and dropped extra ammunition boxes by parachute.",
+                "title": "Royal Air Force Support"
               }
-            ]
+            ],
+            "discussion_prompt": "Which of the four arms mattered most in ending trench stalemate by August 1918, and why?",
+            "layout": "matrix",
+            "eyebrow": "Combined-Arms Warfare",
+            "title": "How Four Allied Arms Synchronised to Break Deadlock",
+            "placement": "stage",
+            "prose_hash": "5bfceaf23323"
           }
         },
         {
@@ -15323,49 +15305,34 @@ export default {
           "level_4": "Germany lost through linked military, economic, and political pressures: Britain’s naval blockade starved Germany’s home front, US entry ended all hope of outlasting the Allies, and Foch’s combined-arms Hundred Days broke Germany’s army.",
           "prose_hash": "b483027c44",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Course Synthesis: Why Did Germany Lose in 1918?",
-            "title": "Weighing the Four Decisive Reasons for German Defeat",
-            "default_index": 0,
-            "caption": "Step through the four major factors to prepare your 16-mark Paper 1B evaluation.",
-            "steps": [
+            "discussion_prompt": "Which mattered most in forcing Germany's surrender: British sea power, American entry, or Allied combined-arms tactics?",
+            "layout": "clash",
+            "eyebrow": "Evaluating German Defeat",
+            "rows": [
               {
-                "tab_label": "1. British Naval Blockade",
-                "date": "1914–1918",
-                "badge": "Slow Strangulation",
-                "color": "#1d4ed8",
-                "title": "Starved Civilians, Factories & Army Transport",
-                "prose": "Cut off food, nitrates, rubber, and oil for four years—killing 750,000 civilians, sparking strikes, and leaving 1918 stormtroopers without petrol or bread.",
-                "so_what": "Made a long war of attrition mathematically impossible for Germany to survive."
+                "a": "Claimed undefeated soldiers were betrayed by 1918 revolutionaries at home.",
+                "b": "Ludendorff lost 800,000 troops in spring; Foch's Hundred Days smashed the Hindenburg Line.",
+                "criterion": "Battlefield"
               },
               {
-                "tab_label": "2. US Entry & Convoys",
-                "date": "1917–1918",
-                "badge": "Tipping Point",
-                "color": "#047857",
-                "title": "Rescued Allied Money & Sent 2m Fresh Troops",
-                "prose": "Germany’s failed 1917 U-boat gamble met Lloyd George’s convoys and brought $7 billion in US credit plus two million fresh doughboys to France.",
-                "so_what": "Forced Ludendorff’s desperate 1918 Spring Offensive before US strength peaked."
+                "a": "Blamed civilian strikes and the Kiel Mutiny for sudden collapse.",
+                "b": "Britain's four-year naval blockade starved civilians into strikes, mutiny, and revolution while allies surrendered.",
+                "criterion": "Home Front"
               },
               {
-                "tab_label": "3. Allied Combined Arms",
-                "date": "Aug–Nov 1918",
-                "badge": "Knockout Blow",
-                "color": "#b91c1c",
-                "title": "Amiens & Hundred Days Broke the German Army",
-                "prose": "After Ludendorff lost 800,000 men, Foch and Haig used tanks, RAF aircraft, creeping barrages, and staggered blows to smash the Hindenburg Line.",
-                "so_what": "Germany’s army surrendered in tens of thousands—proving military defeat came on the battlefield, not from a \"stab in the back\"."
-              },
-              {
-                "tab_label": "4. Allies & Revolution",
-                "date": "Oct–Nov 1918",
-                "badge": "Final Collapse",
-                "color": "#b45309",
-                "title": "Central Allies Fell & Kiel Mutiny Toppled Kaiser",
-                "prose": "Bulgaria, Turkey, and Austria surrendered in autumn, while the Kiel Mutiny and Berlin Revolution forced Kaiser Wilhelm II to abdicate on 9 November.",
-                "so_what": "Turned military defeat into rapid political surrender on 11 November 1918."
+                "a": "Ignored why Germany launched a desperate spring gamble in 1918.",
+                "b": "Germany's 1917 U-boat gamble brought US finance and two million fresh doughboys.",
+                "criterion": "Global Weight"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Nationalist Myth",
+              "b": "1918 Evidence"
+            },
+            "outcome": "Sea power, economic weight, and combined-arms tactics defeated Germany.",
+            "title": "The \"Stab in the Back\" Myth vs Historical Evidence",
+            "placement": "post_stage_5",
+            "prose_hash": "82a0867f3998"
           }
         }
       ],

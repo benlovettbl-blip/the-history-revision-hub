@@ -456,27 +456,34 @@
             "src_alex_1_1_lysimachus_coin"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Heroic & Divine Bloodlines (Plutarch 2–3)",
-            "title": "How Both Parents Fed Alexander’s Superhuman Identity",
-            "caption": "Every childhood story at Pella told young Alexander that Greece’s greatest demi-gods ran in his veins.",
-            "steps": [
+            "discussion_prompt": "Which parent’s legacy shaped Alexander’s ambition more decisively: Philip’s kingship or Olympias’ divine myths?",
+            "layout": "clash",
+            "eyebrow": "Birth Omens • Plutarch 2–3",
+            "rows": [
               {
-                "kicker": "Father’s Side • Argead Dynasty",
-                "heading": "Blood of Heracles and the Lion Signet Dream",
-                "body": "Philip II’s Macedonian royal house claimed direct descent from Zeus’ hero son Heracles, and Plutarch records Philip dreaming he sealed Olympias’ womb with the crest of a courageous lion."
+                "a": "Claimed descent from Heracles for Macedon’s tough, hard-drinking royal court at Pella.",
+                "b": "Taught Alexander he descended from Trojan War hero Achilles through her Epirote family.",
+                "criterion": "Heroic Lineage"
               },
               {
-                "kicker": "Mother’s Side • Epirote Aeacids",
-                "heading": "Blood of Achilles and the Serpent of Zeus Ammon",
-                "body": "Olympias traced her Molossian lineage to Trojan War hero Achilles, while thunderbolt dreams and sacred Dionysian serpents fuelled whispers that Zeus Ammon himself had fathered Alexander."
+                "a": "Dreamed he sealed Olympias’ womb with a lion; his horse won at Olympia.",
+                "b": "Dreamed a thunderbolt struck her womb; a giant serpent sparked Zeus Ammon whispers.",
+                "criterion": "Birth Omens"
               },
               {
-                "kicker": "Psychological Result • Lifelong Drive",
-                "heading": "Outdoing Mortals and Rivalling the Gods",
-                "body": "Raised between Achilles and Heracles, Alexander grew up fiercely protective of personal honour, sleeping with Homer’s Iliad beneath his pillow and hungry for unmatched glory."
+                "a": "One-eyed warrior king expanding Macedon with pikes, gold mines, and seven political marriages.",
+                "b": "Led wild Dionysian dances with tame serpents that awed and unsettled Macedonian men.",
+                "criterion": "Court Presence"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Philip II (Macedonian Court)",
+              "b": "Olympias (Epirote Mysticism)"
+            },
+            "outcome": "Together, these legacies created a bold, glory-hungry prince.",
+            "title": "Philip II vs Olympias: Shaping Alexander",
+            "placement": "stage",
+            "prose_hash": "80151487241a"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Few royal mothers held stronger personal and political influence than **Olympias**. Through her Epirote family, she taught Alexander that he descended from the Trojan War hero **Achilles**, while **Philip** claimed Heracles. Deeply religious, Olympias led wild Dionysian dances with tame serpents coiled around ivy baskets, which awed and unsettled Macedonian men.",
@@ -538,27 +545,37 @@
           "theme_heading": "Aegae 336 BC: Philip II’s Assassination and Alexander’s Accession",
           "act_title": "Beat 5: Aegae 336 BC — How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Succession Crisis • October 336 BC",
-            "title": "336 BC • Theatre at Aegae",
-            "caption": "Three decisive steps carried twenty-year-old Alexander from tense reconciliation to the Macedonian crown.",
-            "steps": [
+            "discussion_prompt": "Did Antipater’s swift support or eliminating Attalus matter more in securing Alexander’s crown?",
+            "nodes": [
               {
-                "kicker": "337–336 BC • Fragile Peace",
-                "heading": "1. Reconciliation and Pixodarus",
-                "body": "Demaratus of Corinth urged Philip II to heal his divided household and recall Alexander from Illyria. Yet mistrust lingered when Alexander secretly sought a marriage tie with the Carian satrap Pixodarus."
+                "date": "Early 336 BC",
+                "title": "Fragile Royal Return",
+                "detail": "Demaratus brought Alexander home, yet secret Pixodarus marriage talks kept trust fragile.",
+                "hinge": "Philip staged an October wedding at Aegae to unite Macedon."
               },
               {
-                "kicker": "October 336 BC • Royal Wedding",
-                "heading": "2. Pausanias Strikes at Aegae",
-                "body": "Hosting a magnificent wedding and festival at Aegae to launch his Asian expedition, Philip walked unarmed into the theatre. His royal bodyguard Pausanias stabbed him dead before tripping on a vine root."
+                "date": "Oct 336 BC",
+                "title": "Unarmed in the Theatre",
+                "detail": "Displaying confidence before Greek envoys, Philip entered Aegae’s theatre ahead of guards.",
+                "hinge": "Walking unarmed left the king exposed inside the crowded theatre."
               },
               {
-                "kicker": "October 336 BC • Securing the Crown",
-                "heading": "3. Army Hails King Alexander III",
-                "body": "With Macedon suddenly leaderless, senior commander Antipater presented twenty-year-old Alexander to the Macedonian army, who acclaimed him king. Alexander swiftly executed dangerous rivals, including General Attalus."
+                "date": "Oct 336 BC",
+                "title": "Pausanias Strikes",
+                "detail": "Bodyguard Pausanias stabbed Philip dead before tripping over a vine root.",
+                "hinge": "Philip’s sudden murder left Macedon facing an immediate succession crisis."
+              },
+              {
+                "date": "Oct 336 BC",
+                "title": "Army Hails King Alexander",
+                "detail": "General Antipater presented twenty-year-old Alexander to the army, who acclaimed him king."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Succession Crisis • 336 BC",
+            "title": "From Exile Recall to the Macedonian Crown",
+            "placement": "stage",
+            "prose_hash": "ced6e26f737e"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler **Pixodarus**. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.",
@@ -1615,27 +1632,29 @@
             "src_alex_1_2_plutarch"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Forensic Debate • Aegae 336 BC",
-            "title": "Three Ancient Explanations for Philip II’s Murder",
-            "caption": "Because Pausanias was killed on the spot, ancient writers debated whether he struck alone or served powerful backers.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "1. Lone Personal Grudge • Diodorus 16.93–94",
-                "heading": "Denied Justice Against General Attalus",
-                "body": "Following Aristotle and Cleitarchus, Diodorus presents the murder of Philip as a personal honour crime: Pausanias hated Philip for shielding Attalus, who was too militarily useful in Asia to punish."
+                "badge": "Diodorus 16.91–94",
+                "summary": "Pausanias struck alone after Philip promoted General Attalus instead of punishing him for drunkenly abusing Pausanias.",
+                "title": "Pausanias’ Personal Fury"
               },
               {
-                "kicker": "2. Dynastic Conspiracy • Plutarch 9–10",
-                "heading": "Suspicions Around Olympias and Alexander",
-                "body": "Plutarch reports widespread rumours that exiled Queen Olympias urged Pausanias on, while some claimed Alexander hinted at revenge by quoting a line from Euripides’ Medea."
+                "badge": "Plutarch 9–10",
+                "summary": "Olympias and Alexander gained most before Cleopatra Eurydice bore a rival heir; rumours alleged tragic revenge hints.",
+                "title": "Dynastic Court Rumours"
               },
               {
-                "kicker": "3. Foreign Gold • Arrian 2.14",
-                "heading": "Alexander’s Official Blame on Persia",
-                "body": "Two years later, Alexander publicly accused King Darius III and Persian nobles of bribing assassins with gold to halt Macedon’s planned invasion before Philip could cross into Asia."
+                "badge": "Alexander’s Official Claim",
+                "summary": "Killed instantly on the spot, Pausanias could not speak; Alexander later blamed Persian gold to justify invasion.",
+                "title": "Blame on Persian Gold"
               }
-            ]
+            ],
+            "discussion_prompt": "Which explanation for Philip’s assassination seems most persuasive given that Pausanias died immediately?",
+            "layout": "matrix",
+            "eyebrow": "Source Interpretations • Aegae 336 BC",
+            "title": "Three Explanations for Philip II’s Murder",
+            "placement": "stage",
+            "prose_hash": "4e2dc2d25262"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Because pursuing guards killed Pausanias instantly at **Aegae**, the murder of Philip sparked differing interpretations of the events surrounding it. Writing later, **Diodorus Siculus** (16.91–94) argued that Pausanias struck alone out of fierce personal fury. Philip had shielded Attalus ahead of the Asian campaign because Attalus was Cleopatra Eurydice’s uncle.",
@@ -1667,27 +1686,34 @@
           "theme_heading": "Initial Reasons for the Expedition Against Persia (334 BC)",
           "act_title": "Beat 4: Why Invade Persia? — What were the initial reasons for Alexander’s expedition against Persia?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Strategic & Ideological Causes • 334 BC",
-            "title": "Four Drivers Behind the Invasion of Persia",
-            "caption": "Inherited politics, Greek propaganda, urgent treasury debts, and Homeric ambition converged in spring 334 BC.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "1. Inherited War • Philip’s Vanguard",
-                "heading": "Completing Philip II’s Planned Campaign",
-                "body": "Philip II had already won election from the League of Corinth in 337 BC and sent Parmenio with 10,000 troops across the Hellespont in 336 BC to free Greek cities in Asia Minor."
+                "badge": "Inherited War",
+                "summary": "Philip II had already launched the campaign, with Parmenio holding an Asia Minor bridgehead.",
+                "title": "Continuing Philip’s Plan"
               },
               {
-                "kicker": "2. Pan-Hellenic Slogan • Avenging 480 BC",
-                "heading": "Payback for Xerxes Burning Greek Temples",
-                "body": "Publicly, Alexander framed his expedition against Persia as a sacred pan-Hellenic crusade to punish the Persians for Xerxes’ destruction of Athens a century and a half earlier."
+                "badge": "Sacred Crusade",
+                "summary": "Publicly, Alexander led the League of Corinth to punish Persia for Xerxes burning Greek temples.",
+                "title": "Avenging 480 BC"
               },
               {
-                "kicker": "3. Cash & Glory • Royal Necessity",
-                "heading": "Empty Treasury and Surpassing Achilles",
-                "body": "Maintaining Philip’s professional army left Macedon heavily in debt, while twenty-one-year-old Alexander craved battlefield glory to unite fractious nobles and outshine his father."
+                "badge": "Empty Treasury",
+                "summary": "Philip’s constant wars left Macedon deeply in debt, making rich Persian provinces vital to pay soldiers.",
+                "title": "Paying the Army"
+              },
+              {
+                "badge": "Personal Drive",
+                "summary": "Twenty-one-year-old Alexander craved Homeric glory to surpass Philip’s victories and bind proud generals to him.",
+                "title": "Outdoing Father and Heroes"
               }
-            ]
+            ],
+            "discussion_prompt": "Was the 334 BC invasion driven more by empty Macedonian coffers or by Alexander’s Homeric ambition?",
+            "layout": "matrix",
+            "eyebrow": "Campaign Causes • Spring 334 BC",
+            "title": "Four Drivers Behind the Invasion of Persia",
+            "placement": "stage",
+            "prose_hash": "fc28814b78c8"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Several initial reasons drove the expedition against **Persia** in spring 334 BC. Above all, Alexander inherited a war Philip had already launched, with **Parmenio** holding a bridgehead in Asia Minor. Publicly, Alexander proclaimed a sacred crusade for the League of Corinth to avenge **Xerxes’** burning of Greek temples in 480 BC.",
@@ -2714,27 +2740,33 @@
             "src_alex_1_3_arrian_verdict"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Character Balance Sheet • Arrian 7.28–30",
-            "title": "Frontline Charisma vs Volatile Pride",
-            "caption": "Arrian argues historians must weigh Alexander’s unmatched virtues alongside his youth and temper.",
-            "steps": [
+            "discussion_prompt": "Does Alexander’s bitter remorse excuse his fiery temper, or does Arrian judge him too kindly?",
+            "layout": "clash",
+            "eyebrow": "Character Assessment • Arrian 7.28–30",
+            "rows": [
               {
-                "kicker": "1. Shared Hardship • Soldier’s King",
-                "heading": "Leading Every Charge From the Front",
-                "body": "Alexander never asked exhausted troops to endure thirst or danger he avoided himself—accumulating sword, arrow, and catapult wounds while visiting wounded men individually after battle."
+                "a": "Charged first across rivers and up ladders, collecting sword and arrow scars.",
+                "b": "Took part in heavy drinking at long banquets alongside a fiery temper.",
+                "criterion": "Battlefield vs Banquet"
               },
               {
-                "kicker": "2. Strategic Mind • Speed & Audacity",
-                "heading": "Reading Battlefield Chaos Instantly",
-                "body": "Praised by Arrian as unmatched in forming rapid plans, keeping solemn treaties, managing money generously for friends, and striking before enemies thought he could march."
+                "a": "Visited wounded men personally and granted tax relief to fallen soldiers’ families.",
+                "b": "Showed dangerous volatility and a clear hunger for flattery at his royal court.",
+                "criterion": "Soldiers vs Flattery"
               },
               {
-                "kicker": "3. Fatal Flaws • Wine, Anger & Hubris",
-                "heading": "Quick Temper and Hunger for Praise",
-                "body": "Long Macedonian drinking bouts, sensitivity to slights against his honour, and growing fondness for divine sonship and Persian ceremony repeatedly endangered his closest friendships."
+                "a": "Unlike Persian monarchs, shared frontline danger and felt bitter remorse after wronging a friend.",
+                "b": "Still, even admiring Arrian admits Alexander’s anger sometimes drove him to wrong friends.",
+                "criterion": "Royal Uniqueness"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Strengths & Remorse",
+              "b": "Flaws & Volatility"
+            },
+            "title": "Frontline Heroism vs Dangerous Volatility",
+            "placement": "stage",
+            "prose_hash": "a38b2b3b05f7"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> What made **Alexander** magnetic to his army was fearless frontline courage. Rather than commanding from the rear like Persian monarchs, he charged first in the front line across rivers and up scaling ladders. After collecting scars from swords and arrows, he visited wounded men personally and granted **tax relief** to fallen soldiers’ families.",
@@ -2785,27 +2817,40 @@
           "theme_heading": "Specialist Troops, Weapons, Armour, and Siegecraft",
           "act_title": "Theme 5: Specialist Troops & Equipment — Why were hypaspists, Agrianes, and siege engines vital to combined-arms war?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Combined-Arms Flexibility • KT 1.3",
-            "title": "How Specialist Units Protected the Phalanx and Cavalry",
-            "caption": "Without flexible hinges and missile screens, the heavy phalanx and shock cavalry could have been outflanked.",
-            "steps": [
+            "discussion_prompt": "Which single layer of Alexander’s army would have caused the fastest collapse if removed?",
+            "right_flow": "Pinning & Support",
+            "layout": "pyramid",
+            "eyebrow": "Macedonian Combined Arms • KT 1.3",
+            "left_flow": "Shock & Speed",
+            "tiers": [
               {
-                "kicker": "1. The Flexible Link • 3,000 Hypaspists",
-                "heading": "Royal Shield-Bearers Bridging Horse and Pike",
-                "body": "Stationed between the fast Companion cavalry and slower sarissa phalanx, elite hypaspists carried larger shields, spears, and swords—preventing dangerous gaps and leading wall-storming assaults."
+                "rank": "Strike Hammer",
+                "title": "1,800 Companion Cavalry",
+                "role": "Charged in a triangular wedge using double-ended xyston lances to punch enemy gaps.",
+                "badge": "Right Wing"
               },
               {
-                "kicker": "2. Light Skirmishers • Agrianes & Cretans",
-                "heading": "Javelins and Arrows on Rough Ground",
-                "body": "Unarmoured Agrianian hillmen hurled javelins into scythed chariots and mountain defenders alongside Cretan archers, protecting Alexander’s right flank where rigid pikes could not climb."
+                "rank": "Flexible Link",
+                "title": "3,000 Elite Hypaspists",
+                "role": "Guarded the vital gap between fast horse and pike while leading siege storming parties.",
+                "badge": "Centre-Right"
               },
               {
-                "kicker": "3. Weapons, Armour & Torsion Engines",
-                "heading": "Linothorax, Kopis Swords & Catapults",
-                "body": "Layered linen cuirasses (linothorax) kept troops cool and mobile, short kopis and xiphos swords settled close brawls, and Diades’ torsion catapults smashed island and cliff fortresses."
+                "rank": "Iron Anvil",
+                "title": "Six Phalanx Brigades",
+                "role": "Sixteen ranks deep with eighteen-foot sarissa pikes and light linen armour to pin enemies.",
+                "badge": "Centre"
+              },
+              {
+                "rank": "Flank & Siege",
+                "title": "Agrianes, Cretans & Diades",
+                "role": "Broke enemy chariots and horsemen on rocky slopes, backed by torsion catapults.",
+                "badge": "Skirmish & Artillery"
               }
-            ]
+            ],
+            "title": "How Every Unit Locked Into Alexander’s War Machine",
+            "placement": "post_stage_5",
+            "prose_hash": "7e79b1d8d137"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Victory depended equally on **specialist troops** linking horse and pike. Three thousand elite **hypaspists** guarded the vital gap between the fast cavalry and slower phalanx, and led storming parties at sieges. On rocky slopes and outer flanks, unarmoured **Agrianes** javelin-men and Cretan archers broke up enemy chariots and horsemen.",
@@ -3807,27 +3852,37 @@
           "theme_heading": "Diagonal River Charge and Combined-Arms Tactics",
           "act_title": "Beat 2: River Crossing Tactics — How did Alexander’s tactics overcome the steep river bank at the Granicus?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Tactical Blueprint • May 334 BC",
-            "title": "Three Moves That Unlocked the River Granicus",
-            "caption": "Speed, deception, and superior Macedonian reach turned a Persian riverbank trap into a rout.",
-            "steps": [
+            "discussion_prompt": "Did Granicus turn more on Alexander’s diagonal charge or Persian deployment mistakes?",
+            "nodes": [
               {
-                "kicker": "1. Vanguard Feint • Drawing Persian Fire",
-                "heading": "Amyntas and Ptolemy Stretch the Bank",
-                "body": "Alexander sent an advance squadron under Amyntas and Socrates splashing into the current first, drawing Persian horsemen and javelins onto one spot and stretching their front line."
+                "date": "Opening Move",
+                "title": "Amyntas’ Advance Feint",
+                "detail": "Amyntas led an advance cavalry unit across to draw fierce Persian riders.",
+                "hinge": "Pulling defenders onto one spot stretched the Persian riverbank defence."
               },
               {
-                "kicker": "2. Oblique Slant • Fighting the Current",
-                "heading": "Angling Across the Stream in Line",
-                "body": "Plunging in with trumpets blaring, Alexander angled his Companion cavalry diagonally with the river flow so horses emerged in a solid front rather than a straggling column."
+                "date": "Line Anchored",
+                "title": "Parmenio and the Phalanx",
+                "detail": "Parmenio held the left with Thessalian riders while the phalanx held centre.",
+                "hinge": "Pinning the Persian front opened space for Alexander’s decisive right-wing attack."
               },
               {
-                "kicker": "3. Reach & Mingled Infantry • Arrian 1.15–16",
-                "heading": "Cornel-Wood Lances Plus Light Javelin-Men",
-                "body": "Long cornel-wood xyston lances thrusting at Persian faces out-reached short throwing javelins, while light infantry mingled among Alexander’s horses to stab from below."
+                "date": "Main Charge",
+                "title": "Diagonal Companion Crossing",
+                "detail": "Trumpets blaring, Alexander led Companion cavalry diagonally with the current in a solid front.",
+                "hinge": "Crossing diagonally helped horses climb the bank together, not single file."
+              },
+              {
+                "date": "Close Combat",
+                "title": "Lances and Light Infantry",
+                "detail": "Macedonians thrust cornel-wood xyston lances at Persian faces alongside mingled light infantry."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Battlefield Tactics • May 334 BC",
+            "title": "How Alexander Won at the River Granicus",
+            "placement": "stage",
+            "prose_hash": "10b08f0785b6"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> The events of the Battles at the Granicus showcased the **tactics** Alexander used across his main battles. First, he sent an advance cavalry detachment under **Amyntas** splashing across to draw the fiercest Persian riders onto one spot. Meanwhile, Parmenio anchored the Macedonian left wing with Thessalian horsemen as the **sarissa phalanx** held the centre.",
@@ -3862,27 +3917,29 @@
           "theme_heading": "Slaughter of the Mercenaries and Pan-Hellenic Propaganda",
           "act_title": "Beat 4: Aftermath & Propaganda — Why did Alexander treat fallen Macedonians and Greek mercenaries so differently?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Calculated Mercy & Terror • Arrian 1.16",
-            "title": "Three Messages Broadcast From the Granicus Battlefield",
-            "caption": "Every post-battle order reinforced army loyalty, terrified Greek defectors, and flattered Athens.",
-            "steps": [
+            "discussion_prompt": "Why did Alexander treat defeated Greek mercenaries so harshly while rewarding Athenians and Macedonian families?",
+            "layout": "ripple",
+            "eyebrow": "Post-Battle Strategy • Arrian 1.16",
+            "title": "Three Messages Sent From the Granicus",
+            "placement": "stage",
+            "bands": [
               {
-                "kicker": "1. Towards Greek Traitors • Total Terror",
-                "heading": "Massacre and Hard Labour in Chains",
-                "body": "Surrounding 20,000 stranded Greek mercenaries with phalanx and cavalry, Alexander slaughtered ~18,000 and chained 2,000 survivors as Macedonian slaves for fighting against fellow Greeks."
+                "detail": "Surrounding 20,000 Greek mercenaries with phalanx and cavalry, Alexander butchered nearly all and chained 2,000 survivors.",
+                "horizon": "Mercenary Terror",
+                "title": "Slaughter and Macedonian Chains"
               },
               {
-                "kicker": "2. Towards His Own Men • Royal Care",
-                "heading": "Lysippos Statues and Tax-Free Families",
-                "body": "For the 25 Companions killed in the initial riverbank assault, Alexander commissioned bronze statues by Lysippos at Dium, exempted dead soldiers’ families from taxes, and visited every wounded man."
+                "detail": "Alexander commissioned bronze statues of twenty-five fallen Companions, exempted families from taxes, and visited wounded soldiers.",
+                "horizon": "Army Loyalty",
+                "title": "Lysippos Statues and Tax Relief"
               },
               {
-                "kicker": "3. Towards Mainland Greece • Pointed Gift",
-                "heading": "Three Hundred Panoplies for Athena (Minus Sparta!)",
-                "body": "Sending 300 captured suits of Persian armour to Athens’ Acropolis, Alexander pointedly inscribed: \"Alexander son of Philip and the Greeks—except the Spartans—from the barbarians in Asia.\""
+                "detail": "He sent 300 captured Persian panoplies inscribed from Alexander and the Greeks, pointedly excluding the Spartans.",
+                "horizon": "Greek Propaganda",
+                "title": "Three Hundred Panoplies for Athens"
               }
-            ]
+            ],
+            "prose_hash": "540af15c680f"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Once the Persian horsemen broke, the significance of the tactics shone out as Alexander halted a reckless chase. He surrounded the twenty thousand **Greek mercenaries** stranded on the ridge. Bringing his **phalanx** head-on and cavalry onto every flank, he butchered nearly all of them and chained two thousand survivors for slave labour in Macedonia.",
@@ -4896,27 +4953,30 @@
           "theme_heading": "The Use of Siege Warfare at Island Tyre (January–July 332 BC)",
           "act_title": "Beat 2: Engineering Tyre’s Siege — How did Alexander’s army besiege an island fortress half a mile out at sea?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Seven-Month Masterclass • Jan–Jul 332 BC",
-            "title": "Three Stages of Siege Warfare at Tyre",
-            "caption": "Leaving Persia’s strongest naval base unconquered behind him would have endangered Greece and Macedonia.",
-            "steps": [
+            "discussion_prompt": "Which counted more at Tyre: Macedonian siege engineering on the mole or defecting Phoenician warships?",
+            "shift_nodes": [
               {
-                "kicker": "1. Turning Sea Into Land • The Stone Mole",
-                "heading": "Building a Kilometre-Long Causeway",
-                "body": "Because island Tyre lay half a mile offshore behind 150-foot walls, Alexander drove wooden piles into the seabed and piled stone from Old Tyre to build a 200-foot-wide mole."
+                "date": "Early 332 BC",
+                "detail": "Lacking ships, Macedonians drove timber stakes and rubble across half a mile of sea.",
+                "title": "Building the Sea Mole"
               },
               {
-                "kicker": "2. Towers vs Fire-Ship • Counter-Engineering",
-                "heading": "Fifty-Metre Towers Burned, Then Widened",
-                "body": "Two hide-covered 50-metre wooden siege towers carrying ballistas and catapults rolled down the mole until Tyrians burned them with a pitch-filled fire-ship—prompting Alexander to build a wider mole."
+                "date": "Mid-Siege",
+                "detail": "Two fifty-metre wooden siege towers rolled forward until Tyrians burned them with a fire-ship.",
+                "title": "Towers Lost to Fire-Ship"
               },
               {
-                "kicker": "3. Naval Blockade • Ship-Borne Rams",
-                "heading": "Defecting Fleets Smash the Southern Wall",
-                "body": "Joined by 200+ Phoenician and Cypriot warships defecting after Issus, Alexander chained ships together with iron cables (defeating Tyrian divers) and battered a breach in the southern seaward wall."
+                "date": "July 332 BC",
+                "detail": "Alexander widened the mole while defecting Phoenician and Cypriot fleets used ship-mounted rams to breach walls.",
+                "title": "Widened Mole and Defecting Fleets"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Siege Warfare • Jan–Jul 332 BC",
+            "title": "Adapting Tactics to Break Island Tyre",
+            "placement": "stage",
+            "continuity_anchor": "Throughout the relentless siege, Alexander never abandoned his resolve to strip Darius of harbours and sacrifice to Heracles.",
+            "prose_hash": "57a4102ea6dc"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Marching south to strip Darius of every harbour, Alexander reached **Tyre** in 332 BC. Built on a walled island half a mile offshore, Tyre barred him from sacrificing inside its temple of **Melqart**, identified with Heracles. Refusing to leave Persian sea power behind him, Alexander launched relentless **siege warfare** at Tyre.",
@@ -4967,27 +5027,29 @@
           "theme_heading": "Alexandria and the Role of His Foundation Cities",
           "act_title": "Beat 5: Foundation Cities — What was the nature and role of Alexandria and Alexander’s eastern settlements?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Imperial Urban Network • KT 2.2",
-            "title": "Three Roles of Alexander’s Foundation Cities",
-            "caption": "Roughly twenty genuine Alexandrias (plus Bucephala and Nicaea) anchored Greek rule from Egypt to India.",
-            "steps": [
+            "discussion_prompt": "Were Alexander’s foundation cities built primarily as military garrisons or as lasting commercial hubs?",
+            "layout": "ripple",
+            "eyebrow": "Imperial Urban Network • 331 BC+",
+            "title": "Why Alexander Built Twenty Foundation Cities",
+            "placement": "stage",
+            "bands": [
               {
-                "kicker": "1. Trade & Naval Hubs • Alexandria in Egypt",
-                "heading": "Linking the Nile and Mediterranean",
-                "body": "Founded in 331 BC at Rhacotis opposite Pharos island—marked out with barley meal when chalk ran out—Egyptian Alexandria replaced ruined Tyre as the eastern Mediterranean’s richest harbour."
+                "detail": "Traced with barley meal in 331 BC, Egyptian Alexandria soon replaced ruined Tyre as a trade hub.",
+                "horizon": "Commercial Shift",
+                "title": "Alexandria Replaces Ruined Tyre"
               },
               {
-                "kicker": "2. Military Garrisons • Frontier Control",
-                "heading": "Settling Wounded Veterans and Mercenaries",
-                "body": "Eastern cities like Alexandria Eschate (\"the Furthest\") in Sogdiana planted fortified garrisons of wounded Macedonians, Greek mercenaries, and local settlers to police rebellious mountain passes."
+                "detail": "Posts like Alexandria Eschate settled wounded veterans, Greek mercenaries, and local families to guard mountain passes.",
+                "horizon": "Military Control",
+                "title": "Garrisoning Eastern Frontiers"
               },
               {
-                "kicker": "3. Cultural & Dynastic Memory • Hellenisation",
-                "heading": "Spreading Greek Language, Civic Life & Fame",
-                "body": "Equipped with Greek agoras, temples, gymnasia, and mixed populations—even honouring his horse at Bucephala—foundation cities stamped Alexander’s name permanently across the Hellenistic world."
+                "detail": "Roughly twenty genuine foundations served commercial, military, and cultural roles, later inspiring legends of seventy cities.",
+                "horizon": "Long-Term Legacy",
+                "title": "Twenty Cities, Seventy Legends"
               }
-            ]
+            ],
+            "prose_hash": "8c4d88611813"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> On Egypt’s coast in 331 BC, Alexander traced out the walls and marketplaces of **Alexandria**. Soldiers used **barley meal** when chalk ran out, which Aristander read as an omen of future wealth. Alexandria led roughly twenty genuine **foundation cities** established across his empire, though later legend claimed seventy.",
@@ -6005,27 +6067,34 @@
             "src_alex_2_3_gaugamela_texts"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Psychological Warfare • Sept 331 BC",
-            "title": "How Alexander Out-Prepared Darius Before a Blow Was Struck",
-            "caption": "Forty-seven thousand rested Macedonians faced an exhausted Persian host standing awake in full armour.",
-            "steps": [
+            "discussion_prompt": "Was Alexander's refusal of a night attack brilliant psychology or an unnecessary gamble?",
+            "layout": "clash",
+            "eyebrow": "Night Before Gaugamela • September 331 BC",
+            "rows": [
               {
-                "kicker": "1. Levelled Plain • Darius’ Trap",
-                "heading": "Two Hundred Scythed Chariots & Vast Wings",
-                "body": "Determined not to repeat cramped Issus, Darius III flattened hills at Gaugamela near Arbela for 200 scythed chariots, 15 war elephants, and huge Bactrian and Scythian cavalry wings."
+                "a": "Flattened wide plain with 200 scythed chariots, 15 war elephants, and vast cavalry.",
+                "b": "Marshalled 47,000 outnumbered troops with a second reserve line ready for encirclement.",
+                "criterion": "Ground and Forces"
               },
               {
-                "kicker": "2. Rejecting Night Attack • Plutarch 31 & Arrian 3.10",
-                "heading": "\"I Will Not Steal My Victory!\"",
-                "body": "Alarmed by blazing Persian campfires, Parmenio urged a surprise night attack; Alexander refused because darkness risked chaos and excused Darius—forcing fearful Persians to stand armed all night."
+                "a": "Feared a surprise attack on the unfortified plain and kept troops standing armed.",
+                "b": "Rejected Parmenio's night raid, replying firmly: \"I do not steal victory.\"",
+                "criterion": "Night Strategy"
               },
               {
-                "kicker": "3. Deep Sleep & Second Line • Tactical Calm",
-                "heading": "All-Round Box Against Encirclement",
-                "body": "After sacrificing to Fear with Aristander, Alexander slept so soundly Parmenio had to wake him, then deployed a reserve second infantry line ordered to wheel into a hollow box if surrounded."
+                "a": "Exhausted Persian soldiers stood awake in full armour until sunrise.",
+                "b": "Sacrificed with Aristander, slept soundly until woken, and formed a defensive box.",
+                "criterion": "Dawn Readiness"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Darius III (Persian Host)",
+              "b": "Alexander (Macedonian Army)"
+            },
+            "outcome": "Darius fought exhausted on his chosen plain while Alexander's rested army held all-round defence.",
+            "title": "How Alexander Out-Prepared Darius Before Dawn",
+            "placement": "stage",
+            "prose_hash": "ea50b482f0cd"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[1.1]</span> Determined never to be trapped in a narrow pass again, **Darius III** flattened the wide plain of **Gaugamela** in autumn 331 BC. There he marshalled two hundred **scythed chariots**, fifteen war elephants, and vast cavalry outnumbering Alexander’s forty-seven thousand troops. Seeing endless Persian campfires, Parmenio urged a night raid, yet Alexander replied: \"I do not steal victory.\"",
@@ -6060,27 +6129,31 @@
           "theme_heading": "Ambush and Night Flanking at the Persian Gates (January 330 BC)",
           "act_title": "Beat 3: The Persian Gates — How did Alexander overcome Persia’s own \"Thermopylae\" in the Zagros snows?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Mountain Gorge Crisis • Jan 330 BC",
-            "title": "Three Steps Through the Snow-Bound Persian Gates",
-            "caption": "Delaying outside Persis would have let defenders carry off Persepolis’ 120,000-talent treasury.",
-            "steps": [
+            "discussion_prompt": "Did Alexander triumph at the Persian Gates through Craterus' deception or prisoner intelligence?",
+            "nodes": [
               {
-                "kicker": "1. Bloody Repulse • Ariobarzanes’ Wall",
-                "heading": "Boulders and Catapults Halt Frontal Charge",
-                "body": "Sending Parmenio down the wagon road, Alexander entered the narrow Zagros defile of the Persian Gates—only for satrap Ariobarzanes’ 40,000 defenders behind a stone wall to hurl boulders down, forcing rare retreat."
+                "date": "Winter 330 BC",
+                "title": "Ariobarzanes Blocks the Gorge",
+                "detail": "Satrap Ariobarzanes built a stone wall and rolled boulders down, forcing a rare Macedonian retreat.",
+                "hinge": "Frontal assault failed, forcing Alexander to seek an unseen route around the wall."
               },
               {
-                "kicker": "2. Local Guides • Snow-Choked Night Trail",
-                "heading": "Outflanking the Pass Like Thermopylae",
-                "body": "Leaving Craterus burning extra campfires in front to fool the Persians, Alexander led hypaspists, Agrianes, and Companions ten miles overnight along a treacherous, snow-drifted mountain path shown by prisoners."
+                "date": "Overnight",
+                "title": "Craterus' Decoy and Snow Trail",
+                "detail": "Leaving Craterus burning campfires below, Alexander followed local prisoners along a snow-drifted mountain trail.",
+                "hinge": "Burning campfires fooled Persian defenders into watching the valley floor until dawn."
               },
               {
-                "kicker": "3. Dawn Trap • Racing to Persepolis",
-                "heading": "Trumpet Signal Crushes Ariobarzanes",
-                "body": "At dawn Alexander’s trumpet brought Craterus charging the wall from the front while Alexander struck from behind and Ptolemy guarded trenches—routing Ariobarzanes and saving Persepolis’ treasury intact."
+                "date": "Dawn",
+                "title": "Two-Front Trap Saves Persepolis' Gold",
+                "detail": "Attacking front and rear like Thermopylae, Alexander crushed the pass and seized 120,000 talents intact."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Zagros Gorge Crisis • January 330 BC",
+            "title": "How Alexander Outflanked the Persian Gates",
+            "placement": "stage",
+            "prose_hash": "8186248cb753"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[3.1]</span> After seizing fifty thousand talents of silver at Susa, Alexander raced east in winter 330 BC toward **Persepolis**. High in the snowy Zagros mountains at the **Persian Gates**, loyal satrap **Ariobarzanes** built a stone wall across the narrow gorge. Defenders rolled boulders down onto Alexander’s frontal charge, forcing a rare Macedonian retreat.",
@@ -7142,27 +7215,29 @@
           "theme_heading": "Pursuing Darius III and Bessus’ Regicide (Summer 330 BC)",
           "act_title": "Beat 1: Death of Darius — How did the pursuit of Darius transform Alexander into avenger of the Persian throne?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Turning Point in Legitimacy • July 330 BC",
-            "title": "From Foreign Invader to Avenger of Darius III",
-            "caption": "Bessus’ coup handed Alexander the moral right to claim the Achaemenid crown.",
-            "steps": [
+            "discussion_prompt": "Did covering Darius' corpse genuinely win Asian loyalty or simply justify invading Bactria?",
+            "layout": "ripple",
+            "eyebrow": "Campaign Turning Point • Summer 330 BC",
+            "title": "How Darius' Murder Reshaped Alexander's Campaign",
+            "placement": "stage",
+            "bands": [
               {
-                "kicker": "1. Forced Desert Chase • Past Ecbatana",
-                "heading": "Riding Day and Night Through the Caspian Gates",
-                "body": "Missing Darius at Ecbatana, Alexander rode exhausted horsemen nearly forty miles a day across parched northern Iran after learning Bactrian satrap Bessus had arrested Darius in golden chains."
+                "detail": "Chased past Ecbatana and the Caspian Gates, Bessus' accomplices fatally stabbed chained Darius III in a wagon.",
+                "horizon": "Immediate Crisis",
+                "title": "Bessus' Coup Near Hecatompylus"
               },
               {
-                "kicker": "2. Murder in the Cart • Near Hecatompylus",
-                "heading": "Bessus Stabs the Great King and Flees",
-                "body": "As Alexander’s dusty riders closed in at dawn, Bessus and fellow conspirators fatally stabbed Darius III inside a covered wagon and galloped east toward Bactria."
+                "detail": "Draping his own royal cloak over Darius' corpse, Alexander sent him for royal burial at Persepolis.",
+                "horizon": "Royal Gesture",
+                "title": "Cloak and Persepolis Burial"
               },
               {
-                "kicker": "3. Royal Cloak & Persepolis Burial • New Role",
-                "heading": "Claiming Legitimate Succession From Bessus",
-                "body": "Draping his own purple cloak tenderly over Darius’ corpse and sending him for royal burial at Persepolis, Alexander cast himself as Darius’ rightful heir punishing the usurper Bessus."
+                "detail": "This gesture transformed Alexander from a foreign invader into Asia's rightful ruler avenging regicide.",
+                "horizon": "Campaign Shift",
+                "title": "Avenging Regicide as Asia's Ruler"
               }
-            ]
+            ],
+            "prose_hash": "b2eb55697f49"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[1.1]</span> Leaving Persepolis in summer 330 BC, the pursuits of **Darius III** and **Bessus** reshaped the entire campaign. Learning Darius had retreated past Ecbatana, Alexander rode day and night through the Caspian Gates with picked horsemen. Along the way, scouts reported that Bactrian satrap Bessus had deposed and chained his own king.",
@@ -7178,27 +7253,34 @@
           "theme_heading": "Philotas’ Trial and the Assassination of Parmenio (Autumn 330 BC)",
           "act_title": "Beat 2: Fall of Parmenio — Why did Alexander execute Philotas and assassinate veteran Parmenio in 330 BC?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Companions Under Suspicion • Autumn 330 BC",
-            "title": "How One Unreported Plot Destroyed Macedon’s Greatest Family",
-            "caption": "Eliminating Parmenio without trial marked a chilling shift inside Alexander’s inner circle.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "1. Fatal Silence • Drangiana Camp",
-                "heading": "Philotas Ignores Cebalinus’ Twice-Told Warning",
-                "body": "When a minor courtier named Dimnus plotted against Alexander’s life, Cebalinus warned Companion commander Philotas twice—yet proud Philotas said nothing to the king for two full days."
+                "badge": "Trigger",
+                "summary": "Warned twice of Dimnus' minor plot, proud cavalry commander Philotas failed to inform Alexander.",
+                "title": "Dimnus' Plot and Philotas' Silence"
               },
               {
-                "kicker": "2. Army Trial • Execution by Javelins",
-                "heading": "Torture and Condemnation of Philotas",
-                "body": "Once Cebalinus went straight to Alexander, Craterus and rivals reminded the king of Philotas’ boasts; tried before the Macedonian army assembly and tortured, Philotas was speared to death."
+                "badge": "Army Trial",
+                "summary": "Accused of treason before the Macedonian army, Philotas was tortured and put to death.",
+                "title": "Philotas Tortured and Executed"
               },
               {
-                "kicker": "3. Dromedary Couriers • Murder at Ecbatana",
-                "heading": "Striking Seventy-Year-Old Parmenio Before News Arrived",
-                "body": "Because Parmenio commanded Media’s vast treasury and garrison across Alexander’s supply line, Polydamas raced on fast camels to Ecbatana and stabbed veteran Parmenio while he read a forged letter."
+                "badge": "Rear Security",
+                "summary": "Without hard proof, royal agents rode fast camels to Ecbatana, stabbing 70-year-old Parmenio guarding troops and treasure.",
+                "title": "Camel Agents Kill Parmenio"
+              },
+              {
+                "badge": "Fallout",
+                "summary": "Marked the first bloody rupture with companions as Cleitus and Hephaestion split Philotas' cavalry command.",
+                "title": "Shocked Veterans and Split Command"
               }
-            ]
+            ],
+            "discussion_prompt": "Was Parmenio's assassination ruthless political necessity or a paranoid betrayal of Philip's veteran general?",
+            "layout": "matrix",
+            "eyebrow": "Bloody Rupture at Drangiana • Autumn 330 BC",
+            "title": "Why One Unreported Plot Destroyed Parmenio's Family",
+            "placement": "stage",
+            "prose_hash": "2232f638872d"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Marching into Drangiana in autumn 330 BC, Alexander’s relationships with **companions** suffered their first bloody rupture. Proud cavalry commander **Philotas**, son of Parmenio, was warned twice of a minor plot by **Dimnus**, yet failed to tell the king. Accused of treason before the Macedonian army, Philotas was tortured and executed.",
@@ -7250,27 +7332,31 @@
             "src_alex_3_1_arrian_cleitus"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Tragedy at Maracanda • Plutarch 50–51 & Arrian 4.8–9",
-            "title": "Three Escalating Steps in the Murder of Cleitus",
-            "caption": "Both prescribed authors record friends desperately trying to keep the two men apart.",
-            "steps": [
+            "discussion_prompt": "Who bore greater blame for Cleitus' death: drunken Cleitus, Alexander's temper, or Anaxarchus' flattery?",
+            "nodes": [
               {
-                "kicker": "1. Hurled Apple & Missing Dagger • Restrained",
-                "heading": "Guards Hide the King’s Sword",
-                "body": "Stung by Cleitus mocking his Persian tunic and Ammon oracle, Alexander threw an apple at Cleitus, felt for his dagger (quietly hidden by a bodyguard), and shouted in Macedonian dialect for his hypaspists."
+                "date": "Flashpoint",
+                "title": "Persian-Belt Sneer and Hidden Dagger",
+                "detail": "When Cleitus mocked bowing to Persian belts, Alexander threw an apple and shouted in Macedonian dialect.",
+                "hinge": "Guards intervened and Ptolemy pushed Cleitus safely out of the room."
               },
               {
-                "kicker": "2. Fatal Return • Curtain at the Doorway",
-                "heading": "Cleitus Steps Back Inside Chanting Euripides",
-                "body": "Ptolemy pushed Cleitus safely beyond the ditch, yet Cleitus slipped back in through another door reciting Euripides’ Andromache—where Alexander snatched a guard’s sarissa/spear and ran him through."
+                "date": "Fatal Return",
+                "title": "Euripides and the Guard's Spear",
+                "detail": "Cleitus stepped back inside reciting Euripides, and Alexander fatally speared him through the chest.",
+                "hinge": "Watching Cleitus collapse groaning sobered the furious king instantly."
               },
               {
-                "kicker": "3. Three Days Fasting • Anaxarchus’ Flattery",
-                "heading": "Bitter Remorse Turned Into Autocracy",
-                "body": "Pulling the spear from Cleitus’ corpse to stab his own throat until guards held him, Alexander wept without food for three days—until philosopher Anaxarchus dangerously assured him every king’s act is just!"
+                "date": "Three Days",
+                "title": "Weeping and Anaxarchus' Lawful-King Claim",
+                "detail": "Stopped from stabbing his own throat, Alexander fasted three days until Anaxarchus declared any royal act lawful."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Banquet Tragedy • 328 BC",
+            "title": "How Cleitus' Murder Made Alexander More Autocratic",
+            "placement": "stage",
+            "prose_hash": "a24793fc808d"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> The murder of **Cleitus** unfolded in seconds after Cleitus sneered that free Macedonians hated bowing to Persian belts. Hurling an apple, Alexander reached for his hidden dagger and shouted in Macedonian dialect for his guards. Although **Ptolemy** pushed Cleitus outside, Cleitus stepped back in reciting **Euripides**, and Alexander speared him through the chest.",
@@ -8264,27 +8350,30 @@
           "theme_heading": "The Adoption of Persian Dress, Court Customs, and Roxane",
           "act_title": "Theme 2: Persian Dress & Roxane — Why did Alexander blend Macedonian and Persian royal customs?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Calculated Royal Fusion • 330–327 BC",
-            "title": "What Alexander Adopted—and What He Avoided",
-            "caption": "Alexander deliberately designed a hybrid court costume rather than dressing completely like Darius.",
-            "steps": [
+            "discussion_prompt": "Did Alexander's hybrid customs strengthen imperial rule or fatally alienate his Macedonian veterans?",
+            "shift_nodes": [
               {
-                "kicker": "1. Hybrid Wardrobe • Selective Dress",
-                "heading": "Diadem, White-Striped Tunic & Median Belt",
-                "body": "Alexander wore the purple-and-white Persian royal diadem, white-striped tunic, and belt—yet wisely avoided baggy Median trousers, long-sleeved coats, and the tall upright tiara that most offended Greeks."
+                "date": "From 330 BC",
+                "detail": "Wore the royal diadem, white-striped tunic, and Median belt, avoiding baggy trousers and the tall tiara.",
+                "title": "Hybrid Royal Dress"
               },
               {
-                "kicker": "2. Court Protocol • Seal & Ushers",
-                "heading": "Dual Signet Rings for Europe and Asia",
-                "body": "Using his Macedonian lion ring for Greek letters and Darius’ royal ring for Asian decrees, Alexander employed Persian chamberlains and Median rod-bearers to manage grand imperial audiences."
+                "date": "330–327 BC",
+                "detail": "Stamped Asian decrees with Darius' royal seal to present himself as a legitimate Great King.",
+                "title": "Darius' Seal on Decrees"
               },
               {
-                "kicker": "3. Bactrian Marriage • 327 BC",
-                "heading": "Wedding Roxane, Daughter of Oxyartes",
-                "body": "After rock-climbers stormed the snowy Sogdian Rock, Alexander married Roxane by sharing a sliced loaf of bread—instantly winning her father Oxyartes and pacifying rebellious Sogdiana."
+                "date": "327 BC",
+                "detail": "After climbers scaled the icy Sogdian Rock, Alexander shared bread to marry Roxane and win Oxyartes' loyalty.",
+                "title": "Sogdian Rock and Roxane"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Calculated Royal Fusion • 330–327 BC",
+            "title": "How Alexander Blended Persian Customs With Kingship",
+            "placement": "stage",
+            "continuity_anchor": "Macedonian veteran resistance endured—soldiers still grumbled that conquered Persians were conquering their king.",
+            "prose_hash": "b4cf909e787f"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> From 330 BC, Alexander’s adoption of **Persian dress** and customs aimed to present him as a legitimate Great King. Shrewdly avoiding baggy trousers and the tall pointed tiara, he wore a hybrid outfit. It combined the royal **diadem**, white-striped tunic, and Median belt, while Asian decrees bore **Darius’** royal seal.",
@@ -8321,27 +8410,34 @@
             "src_alex_3_2_arrian_proskynesis"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Showdown at Bactra • Arrian 4.10–12",
-            "title": "Debate and Goblet Test Over Proskynesis",
-            "caption": "Callisthenes won Macedonian applause on the night—yet sealed his own doom with Alexander.",
-            "steps": [
+            "discussion_prompt": "Was Callisthenes' joke at the goblet ritual courageous free speech or fatal arrogance?",
+            "layout": "clash",
+            "eyebrow": "Bactra Banquet Debate • 327 BC",
+            "rows": [
               {
-                "kicker": "1. The Flatterer’s Pitch • Anaxarchus",
-                "heading": "Surpassing Dionysus and Heracles",
-                "body": "By pre-arranged plan at a symposium, sophist Anaxarchus argued Macedonians would deify Alexander after death anyway—so why not honour their own king as a god while alive?"
+                "a": "Urged honouring living Alexander above Dionysus and Heracles at the staged banquet.",
+                "b": "Insisted divine worship belonged strictly to gods, not to a living mortal.",
+                "criterion": "Honours Due"
               },
               {
-                "kicker": "2. The Historian’s Rebuke • Callisthenes",
-                "heading": "Separating Mortal Honours From Divine Temples",
-                "body": "Aristotle’s great-nephew Callisthenes answered bluntly that even Heracles received divine worship only after Delphi commanded it following his death, urging Alexander to remember he ruled free men, not slaves."
+                "a": "Supported testing proskynesis at Bactra as guests drank and kissed the king.",
+                "b": "Reminded Alexander boldly that he led free Greeks, winning silent Macedonian applause.",
+                "criterion": "Nature of Rule"
               },
               {
-                "kicker": "3. The Golden Cup • \"Poorer by a Kiss!\"",
-                "heading": "Refusing to Bow Before the Altar",
-                "body": "During the wine-cup ritual where guests drank, bowed, and kissed Alexander, Callisthenes drank and walked straight up unbowed; refused a kiss, he remarked cheerfully: \"Then I go away poorer by a kiss!\""
+                "a": "Warned by Demetrius, Alexander refused his royal kiss to unbowed Callisthenes.",
+                "b": "Drank unbowed and joked on leaving: \"Then I leave poorer by a kiss!\"",
+                "criterion": "Golden Goblet Test"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Anaxarchus and Court Flatterers",
+              "b": "Callisthenes (Campaign Historian)"
+            },
+            "outcome": "Silent Macedonian applause forced Alexander to drop compulsory bowing, yet isolated Callisthenes.",
+            "title": "Callisthenes vs Anaxarchus Over Proskynesis",
+            "placement": "stage",
+            "prose_hash": "8ac516d8ba64"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Nowhere did Alexander’s relationships with companions clash more sharply over ideas than with **Callisthenes**, Aristotle’s great-nephew and campaign historian. At a staged Bactra banquet (Arrian 4.10–11), flatterer **Anaxarchus** urged honouring living Alexander above Dionysus and **Heracles**. Callisthenes bravely replied that divine worship belonged strictly to gods, reminding Alexander he led free Greeks.",
@@ -8361,27 +8457,29 @@
             "src_alex_3_2_arrian_goblet_pages"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Treason in the Royal Tent • Spring 327 BC",
-            "title": "From Hermolaus’ Whipping to Callisthenes’ Death",
-            "caption": "Even Ptolemy and Aristobulus disagreed over how Callisthenes died—proving court embarrassment.",
-            "steps": [
+            "discussion_prompt": "Why do Ptolemy and Aristobulus give such conflicting accounts of Callisthenes' death?",
+            "layout": "ripple",
+            "eyebrow": "Royal Pages' Conspiracy • 327 BC",
+            "title": "From Boar Hunt Whipping to Callisthenes' Death",
+            "placement": "stage",
+            "bands": [
               {
-                "kicker": "1. The Boar Hunt • Humiliation",
-                "heading": "Hermolaus Whipped Before His Peers",
-                "body": "Noble teenage Royal Pages guarded Alexander’s bedchamber; when page Hermolaus speared a charging wild boar ahead of the king, furious Alexander had him whipped and stripped of his horse."
+                "detail": "Whipped for spearing a boar first, page Hermolaus plotted Alexander's murder, foiled when he drank until dawn.",
+                "horizon": "Immediate Trigger",
+                "title": "Hermolaus' Whipping and Foiled Plot"
               },
               {
-                "kicker": "2. All-Night Drinking • Foiled Plot",
-                "heading": "Syrian Prophetess Keeps Alexander Out",
-                "body": "Hermolaus and fellow pages plotted to stab sleeping Alexander on their night watch—foiled only because a Syrian prophetess urged Alexander to stay drinking until dawn!"
+                "detail": "Under interrogation, Hermolaus condemned Parmenio's and Cleitus' deaths, Persian dress, and proskynesis before the pages were stoned.",
+                "horizon": "Purge",
+                "title": "Pages Stoned After Defiant Trial"
               },
               {
-                "kicker": "3. Arrest of the Teacher • Rival Accounts",
-                "heading": "Tortured and Hanged (Ptolemy) vs Prison Illness (Aristobulus)",
-                "body": "Because Hermolaus studied philosophy under Callisthenes, Alexander arrested the historian: Ptolemy claimed Callisthenes was tortured and hanged, whereas Aristobulus said he died of illness in chains."
+                "detail": "Arrested on thin proof, Callisthenes was tortured and hanged (Ptolemy) or died chained (Aristobulus), silencing dissent.",
+                "horizon": "Court Fallout",
+                "title": "Callisthenes' Contested Downfall"
               }
-            ]
+            ],
+            "prose_hash": "b02f9ddff798"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Weeks later, resentment reached Alexander’s teenage **Royal Pages**, noble Macedonian youths who guarded his tent. When page **Hermolaus** speared a wild boar before Alexander could strike, the furious king had him whipped and took his horse. Humiliated, Hermolaus and fellow pages plotted to murder sleeping Alexander, failing only when Alexander drank until dawn.",
@@ -9390,27 +9488,31 @@
             "src_alex_3_3_arrian_aornus"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Mountain Siege Engineering • Arrian 4.28–30",
-            "title": "Three Steps That Conquered the Aornus Rock",
-            "caption": "Just as the stone mole bridged the sea at Tyre, a timber-and-earth ramp bridged a mountain chasm.",
-            "steps": [
+            "discussion_prompt": "Was leadership by example or engineering skill more decisive at the Aornus Rock?",
+            "nodes": [
               {
-                "kicker": "1. One Hundred Stakes Each • Bridging the Chasm",
-                "heading": "Advancing Two Hundred Yards Per Day",
-                "body": "Blocked by a deep ravine before the summit, Alexander ordered every soldier to cut 100 timber stakes, piling wood and earth under his personal supervision to advance a furlong (200m) daily."
+                "date": "Day 1",
+                "title": "100-Stake Mound Across the Ravine",
+                "detail": "Blocked by a deep ravine, soldiers cut 100 stakes each, advancing the ramp 200 yards on Day 1.",
+                "hinge": "Alexander stood beside workers to praise the keen and bring artillery into range."
               },
               {
-                "kicker": "2. Catapults & Slingers • Suppressing Fire",
-                "heading": "Capturing the Facing Knoll on Day Four",
-                "body": "Mounting catapults and archers onto the growing mound to pin Indian defenders back, thirty brave Macedonians seized a facing knoll on Day 4, bringing the ramp flush against the cliff."
+                "date": "Day 4",
+                "title": "Artillery Pinning and Facing Knoll",
+                "detail": "Firing catapults, slings, and arrows from the growing mound, Macedonians seized a facing knoll on Day 4.",
+                "hinge": "Terrified defenders sent surrender envoys while secretly planning a night escape."
               },
               {
-                "kicker": "3. Fake Surrender & Climb • Athena Nike",
-                "heading": "Scaling First With Seven Hundred Hypaspists",
-                "body": "Terrified defenders offered surrender hoping to slip away at night; alerted in advance, Alexander hauled himself up the sheer rock first with 700 guards, cut down fleeing Indians, and sacrificed to Athena Nike."
+                "date": "Night Assault",
+                "title": "700 Hypaspists Scale the Cliff",
+                "detail": "Alerted in time, Alexander climbed first with 700 hypaspists, routed fugitives, and hunted wild Indian war elephants."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Mountain Siege Engineering • Spring 326 BC",
+            "title": "How Alexander Captured the Aornus Rock",
+            "placement": "stage",
+            "prose_hash": "0f1dbd8202e0"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Blocked by a deep ravine, Alexander’s use of **siege warfare** at the **Aornus Rock** matched his engineering at Tyre (Arrian 4.29–30). Every soldier cut one hundred wooden stakes to build a great mound. Standing beside the workers to praise the keen and punish slackers, Alexander advanced the ramp **two hundred yards** on Day 1.",
@@ -9445,27 +9547,34 @@
           "theme_heading": "Monsoon Misery and the Mutiny at the Hyphasis (Summer 326 BC)",
           "act_title": "Beat 4: Mutiny at the Hyphasis — Why did Alexander’s unbeaten army finally refuse to march further east?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Army Breaking Point • Summer 326 BC",
-            "title": "Why Veterans Stopped at the River Hyphasis",
-            "caption": "After 11,000 miles and eight years away from home, monsoon rains and Ganges elephant reports broke army consent.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "1. Physical Exhaustion • Seventy Days of Rain",
-                "heading": "Rotting Hooves, Rusted Armour & Torn Rags",
-                "body": "Relentless Indian monsoon downpours rotted sword belts, rusted linothorax fittings, split horses’ hooves, and reduced victorious Macedonians after Porus’ mauling to patched Indian cloth."
+                "badge": "Climate",
+                "summary": "Relentless monsoon downpours rusted Macedonian armour and rotted uniforms as the army marched east.",
+                "title": "70 Days of Monsoon Rain"
               },
               {
-                "kicker": "2. Beyond the Ganges • Nanda Empire Rumours",
-                "heading": "Reports of Thousands More War Elephants",
-                "body": "Reaching the River Hyphasis (Beas), scouts reported an eleven-day desert ahead followed by kings beyond the Ganges fielding 200,000 infantry, 80,000 horsemen, and 4,000–6,000 bigger war elephants!"
+                "badge": "Fear",
+                "summary": "Shaken by Porus' beasts, veterans heard empires beyond the Ganges fielded thousands of bigger war elephants.",
+                "title": "Ganges War-Elephant Rumours"
               },
               {
-                "kicker": "3. Coenus’ Speech & Tent Strike • Turning Back",
-                "heading": "Twelve Giant Altars Mark the Eastern Limit",
-                "body": "Veteran Coenus urged Alexander to return to see his mother and bring fresh youths out; when three days sulking in his tent like Achilles failed to budge his men, unfavourable river omens saved Alexander’s face."
+                "badge": "Consent",
+                "summary": "Weeping silence greeted Alexander's speech until Coenus begged him to let scarred survivors see Macedonia again.",
+                "title": "Weeping Silence and Coenus' Plea"
+              },
+              {
+                "badge": "Exit",
+                "summary": "Sulking three days like Achilles failed; citing unfavourable river sacrifices, Alexander built twelve stone altars and turned back.",
+                "title": "Tent Sulk and Twelve Altars"
               }
-            ]
+            ],
+            "discussion_prompt": "Did the Hyphasis mutiny prove Alexander's soldiers were broken, or simply that Macedonian consent had limits?",
+            "layout": "matrix",
+            "eyebrow": "Army Breaking Point • Summer 326 BC",
+            "title": "Why Veterans Refused to Cross the Hyphasis",
+            "placement": "stage",
+            "prose_hash": "86ccc466843f"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Marching east through seventy days of monsoon rain that rusted armour and rotted uniforms, the army reached breaking point in the **mutiny** at the **Hyphasis** in summer 326 BC. Shaken by Porus’ beasts, veterans heard scouts report that empires beyond the **River Ganges** fielded thousands of bigger war elephants and vast armies.",
@@ -9481,27 +9590,37 @@
           "theme_heading": "Fighting South to the Ocean and the Near-Fatal Mallian Arrow (326–325 BC)",
           "act_title": "Beat 5: Down the Indus — How did an arrow at the Mallian citadel nearly end Alexander’s life in 325 BC?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Reckless Fury • Early 325 BC",
-            "title": "Crisis Inside the Mallian Citadel",
-            "caption": "Furious since the Hyphasis mutiny, Alexander gambled his life to shame hesitant ladder-climbers.",
-            "steps": [
+            "discussion_prompt": "Did Alexander’s leap show inspiring courage or reckless disregard for an army without an heir?",
+            "nodes": [
               {
-                "kicker": "1. Broken Ladders • Jumping Inside Alone",
-                "heading": "Four Men Trapped Inside the Mud Wall",
-                "body": "Impatient with soldiers hesitating on scaling ladders against the fierce Indian Malli tribe, Alexander climbed first—and when overloaded ladders snapped behind him, leaped down inside the enemy citadel!"
+                "date": "Early 325 BC",
+                "title": "Fleet on the Hydaspes",
+                "detail": "Building a thousand ships, Alexander fought south down the Indus against the Malli tribe.",
+                "hinge": "Fierce resistance pushed him to lead the wall assault."
               },
               {
-                "kicker": "2. Three-Foot Arrow • Pierced Lung",
-                "heading": "Peucestas Shields the Collapsed King",
-                "body": "Fighting with his back to a tree until an Indian longbowman drove a heavy iron arrow right through his breastplate into his lung, bleeding air, Alexander fainted beneath Peucestas’ sacred Trojan shield."
+                "date": "Citadel Wall",
+                "title": "Snapped Ladders, Solo Leap",
+                "detail": "Climbing first, Alexander leaped inside the citadel when ladders snapped behind him.",
+                "hinge": "Isolated, he backed against a tree facing defenders."
               },
               {
-                "kicker": "3. Panic & Tearful Relief • Camp Parade",
-                "heading": "Riding Out Alive Before Sailing to the Sea",
-                "body": "Rumours that Alexander was dead threw the camp into terror—exposing their total lack of an adult heir—until pale Alexander sailed past waving his hand before reaching the Indian Ocean."
+                "date": "Near-Fatal",
+                "title": "Arrow and Peucestas’ Buckler",
+                "detail": "A three-foot arrow pierced his lung before Peucestas shielded him with Troy’s buckler.",
+                "hinge": "Terrified troops stormed the wall and surgeons saved him."
+              },
+              {
+                "date": "325 BC",
+                "title": "To the Indian Ocean",
+                "detail": "Surviving painful surgery, weakened Alexander reached the Indian Ocean and turned toward Gedrosia."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Early 325 BC • Indus",
+            "title": "Crisis Inside the Mallian Citadel",
+            "placement": "stage",
+            "prose_hash": "adafefc9110a"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Turning back at the Hyphasis did not mean peaceful retreat. Building a thousand ships on the Hydaspes, Alexander fought fiercely south down the **Indus Valley** against the Indian **Malli** tribe in early 325 BC. Climbing a scaling ladder first when ladders snapped behind him, Alexander leaped inside the **Mallian** citadel wall.",
@@ -10510,27 +10629,34 @@
           "theme_heading": "Helmet of Water, Flash Floods, and Purging Corrupt Satraps (325–324 BC)",
           "act_title": "Beat 2: Endurance & Purge — How did Alexander rally thirsty survivors and punish rogue governors?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Leadership & Iron Order • 325–324 BC",
-            "title": "From Desert Suffering to Provincial Purge",
-            "caption": "Gedrosia brought out both Alexander’s finest shared leadership and his harshest suspicions.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "1. The Helmet of Water • Shared Thirst",
-                "heading": "Pouring Scarce Water Onto the Sand",
-                "body": "Walking dismounted in front of his gasping column, Alexander took a helmet filled with precious gully water—and poured it straight onto the desert floor so every soldier saw their king endured equal thirst."
+                "badge": "Shared Thirst",
+                "summary": "In full view of troops, Alexander poured scouted water onto the sand so all shared equal thirst.",
+                "title": "Helmet of Water"
               },
               {
-                "kicker": "2. Sudden Wadi Flood • Camp Followers Lost",
-                "heading": "Overnight Deluge Sweeps Away Families",
-                "body": "Camping carelessly inside a dry riverbed after distant inland rains, a roaring flash flood at night drowned scores of soldiers’ wives, children, and royal pack animals."
+                "badge": "Desert Disaster",
+                "summary": "Camping inside a dry riverbed, a sudden overnight flash flood drowned camp-followers, women, and children.",
+                "title": "Dry Riverbed Flood"
               },
               {
-                "kicker": "3. Satrap Purge • Arrian 7.4",
-                "heading": "Executing Governors Who Thought Him Dead",
-                "body": "Emerging into Carmania and Persis to find Macedonian and Persian governors had looted temples and hired mercenaries assuming he would die in India, Alexander executed offenders including Susa’s satrap Abulites."
+                "badge": "Provincial Abuse",
+                "summary": "Assuming Alexander would die in India, Persian and Macedonian governors plundered temples and hired mercenaries.",
+                "title": "Corrupt Satraps"
+              },
+              {
+                "badge": "Early 324 BC",
+                "summary": "Restoring Cyrus’ looted tomb (Arrian 7.4), Alexander executed corrupt officials, including Susa’s satrap Abulites.",
+                "title": "Pasargadae and Executions"
               }
-            ]
+            ],
+            "discussion_prompt": "Why could Alexander inspire fierce loyalty in the desert yet still face corruption among his governors?",
+            "layout": "matrix",
+            "eyebrow": "Return & Reckoning • 325–324 BC",
+            "title": "Desert Hardship to Satrap Purge",
+            "placement": "stage",
+            "prose_hash": "d37c3e4e2f58"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Amid those desert hardships, Alexander’s relationship with his **army** shone brightest when scouts brought him a **helmet of water**. In full view of everyone, he poured it onto the sand so all shared equal thirst. Soon after, a sudden overnight **flash flood** down a dry riverbed drowned camp-followers, women, and children.",
@@ -10584,27 +10710,34 @@
             "src_alex_4_1_opis_context"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Lover’s Quarrel With the Army • Summer 324 BC",
-            "title": "Three Acts of the Mutiny at Opis",
-            "caption": "Unlike the Hyphasis where the army won, at Opis Alexander broke the mutiny in three days.",
-            "steps": [
+            "discussion_prompt": "Who truly won at Opis—the king who broke the mutiny or the veterans who forced his embrace?",
+            "layout": "clash",
+            "eyebrow": "Summer 324 BC • Tigris",
+            "rows": [
               {
-                "kicker": "1. The Ammon Taunt • Opis Assembly",
-                "heading": "\"Go Campaign Alone With Your Father!\"",
-                "body": "When Alexander offered to send aged and crippled veterans home richly rewarded from Opis on the Tigris, insulted Macedonians shouted to discharge them ALL and campaign with his \"father Ammon\"!"
+                "a": "Offered rich rewards to send aged and wounded veterans home.",
+                "b": "Felt discarded for Persians; jeered he should campaign with father Ammon.",
+                "criterion": "Discharge Offer"
               },
               {
-                "kicker": "2. Thirteen Executed • Persian Royal Guard",
-                "heading": "Calling Their Bluff With Persian Units",
-                "body": "Leaping furiously from the platform to arrest and execute thirteen ringleaders, Alexander reminded them Philip raised Macedonians from sheepskins to masters of Asia—then formed a \"Persian Companion\" guard!"
+                "a": "Executed thirteen ringleaders, recalled Philip’s gifts, and formed Persian units.",
+                "b": "Saw Persian \"Foot Companions\" and \"Royal Squadrons\" rising beside them.",
+                "criterion": "Royal Response"
               },
               {
-                "kicker": "3. Weeping Outside the Palace • 9,000-Man Feast",
-                "heading": "\"I Make You All My Kinsmen!\"",
-                "body": "Throwing their weapons outside his doors in tears until weeping Alexander embraced them as \"kinsmen\", 9,000 Macedonians and Persians prayed for harmony before 10,000 veterans marched home under Craterus."
+                "a": "Left seclusion calling weeping veterans his \"kinsmen\".",
+                "b": "Wept unarmed outside his palace gates until Alexander emerged.",
+                "criterion": "Reconciliation"
               }
-            ]
+            ],
+            "sides": {
+              "a": "King Alexander",
+              "b": "Macedonian Veterans"
+            },
+            "outcome": "Nine thousand guests shared a reconciliation feast before Craterus led ten thousand veterans home.",
+            "title": "Mutiny and Reconciliation at Opis",
+            "placement": "stage",
+            "prose_hash": "931420f68d37"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Tensions inside Alexander’s relationship with his army exploded that summer at **Opis** on the Tigris. When Alexander offered to send aged and wounded veterans home richly rewarded, soldiers felt discarded for Persians. Men jeered that he should discharge everyone and campaign with his father **Ammon**, so Alexander executed **thirteen** ringleaders.",
@@ -11602,27 +11735,37 @@
             "src_alex_4_2_arrian_hephaestion"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Shock in Media • Autumn 324 BC",
-            "title": "Seven Days From Festival Games to Tragedy",
-            "caption": "Just months after Susa and Opis, athletic and musical celebrations at Ecbatana ended in sudden grief.",
-            "steps": [
+            "discussion_prompt": "Should physician Glaucias bear blame for stepping out, or did Hephaestion’s own choices cause his death?",
+            "nodes": [
               {
-                "kicker": "1. Dionysian Games • Ecbatana",
-                "heading": "Three Thousand Performers and Heavy Drinking",
-                "body": "Marching north to cool highland Ecbatana in autumn 324 BC, Alexander staged grand sacrifices, athletic contests, and drinking bouts with Companions—where Hephaestion fell sick with fever."
+                "date": "Autumn 324 BC",
+                "title": "Ecbatana Festivals",
+                "detail": "Alexander hosted athletic and musical festivals for three thousand Greek performers with heavy banquet drinking.",
+                "hinge": "Soon after, thirty-two-year-old Hephaestion fell ill."
               },
               {
-                "kicker": "2. Day Seven • Relapse at Lunch",
-                "heading": "Boiled Fowl and Chilled Wine (Plutarch 72)",
-                "body": "Feeling better on the seventh day while physician Glaucias went to watch the theatre games, hungry young Hephaestion ate a boiled chicken and drained a large cooler of wine—collapsing violently."
+                "date": "Days 1–7",
+                "title": "Burning Fever",
+                "detail": "Hephaestion suffered a burning fever for seven anxious days (Arrian 7.14).",
+                "hinge": "Physician Glaucias stepped out to watch the theatre."
               },
               {
-                "kicker": "3. Too Late • Summoned From the Stadium",
-                "heading": "Breathless Arrival Beside a Dead Friend",
-                "body": "Called urgently while watching boys’ foot-races in the stadium, Alexander sprinted back to the sickroom—only to find thirty-two-year-old Hephaestion already dead before he arrived."
+                "date": "Day 7",
+                "title": "Fatal Diet Breach",
+                "detail": "Ignoring his strict diet, Hephaestion ate boiled fowl and drained chilled wine, triggering fatal shock.",
+                "hinge": "Messengers rushed to summon Alexander from stadium races."
+              },
+              {
+                "date": "Too Late",
+                "title": "Death Before Arrival",
+                "detail": "Sprinting back from the boys’ stadium races, Alexander arrived moments too late to find him alive."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Autumn 324 BC • Media",
+            "title": "Seven Days From Festival to Death",
+            "placement": "stage",
+            "prose_hash": "e947d8dd077c"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[3.1]</span> Marching into cool highland **Ecbatana** in autumn 324 BC, Alexander hosted grand athletic and musical festivals for three thousand Greek performers alongside heavy banquet drinking. Immediately afterward, thirty-two-year-old **Hephaestion** collapsed with a burning fever that ran for seven anxious days (**Arrian** 7.14).",
@@ -11638,27 +11781,33 @@
           "theme_heading": "Achilles-Style Mourning and Rival Rumours in Arrian 7.14",
           "act_title": "Beat 4: Homeric Grief — How far did Alexander’s mourning imitate Achilles mourning Patroclus?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Weighing Competing Traditions • Arrian 7.14",
-            "title": "Agreed Mourning vs Disputed Tyrannical Excesses",
-            "caption": "Arrian carefully separates what all eyewitnesses agreed from hostile stories invented by detractors.",
-            "steps": [
+            "discussion_prompt": "Why does Arrian accept Glaucias’ execution yet reject the claim that Alexander razed Asclepius’ temple?",
+            "layout": "clash",
+            "eyebrow": "Arrian 7.14 • Mourning",
+            "rows": [
               {
-                "kicker": "1. Universal Agreement • Three-Day Fast",
-                "heading": "Weeping on the Body & Shearing Hair Like Achilles",
-                "body": "All sources agreed Alexander flung himself weeping onto Hephaestion’s body until companions carried him away, tasted neither food nor drink for three days, shore his own hair, and docked horses’ manes."
+                "a": "Sobbed on the corpse, fasted three days, shore hair, and docked horses’ manes.",
+                "b": "Courtiers like Eumenes responded with caution, heaping gold tributes onto the bier.",
+                "criterion": "Personal Grief"
               },
               {
-                "kicker": "2. Disputed Excesses • Glaucias & Asclepius",
-                "heading": "Executing the Doctor and Threatening a God?",
-                "body": "Rival writers claimed Alexander hanged/crucified physician Glaucias and even razed the Temple of Asclepius at Ecbatana—a sacrilegious detail Arrian doubts as fitting Xerxes rather than pious Alexander!"
+                "a": "Silenced music, put out sacred fire; most sources recorded Glaucias’ execution.",
+                "b": "Hostile critics claimed Alexander razed Asclepius’ healing temple at Ecbatana.",
+                "criterion": "Temple & Doctor"
               },
               {
-                "kicker": "3. Courtiers’ Caution • Eumenes’ Smart Tact",
-                "heading": "Turning Old Quarrels Into Lavish Tributes",
-                "body": "Terrified of Alexander’s mood, rival secretary Eumenes shrewdly dedicated weapons and gold onto Hephaestion’s bier—persuading other suspicious Companions to honour the dead favourite generously."
+                "a": "Accepts mourning modelled directly on Achilles weeping for Patroclus (Arrian 7.14).",
+                "b": "Doubts the temple story as un-Greek hubris fitting Xerxes rather than Alexander.",
+                "criterion": "Arrian’s Judgement"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Agreed Eyewitness Accounts",
+              "b": "Disputed & Hostile Reports"
+            },
+            "title": "Agreed Grief vs Hostile Excesses",
+            "placement": "stage",
+            "prose_hash": "90cff0b1ee2a"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Overwhelmed by grief, Alexander modelled his mourning directly on **Achilles** weeping for **Patroclus** (Arrian 7.14). Flinging himself sobbing across the corpse until companions carried him away, he refused food for three days. He shore his hair close, docked horses’ manes, silenced camp music, and put out the **Persian sacred fire**.",
@@ -11677,27 +11826,30 @@
             "src_alex_4_2_plutarch_parallel"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Ten-Thousand-Talent Monument • 324–323 BC",
-            "title": "Turning Mortal Grief Into Eternal Worship",
-            "caption": "Losing his one unconditional confidant left Alexander emotionally unanchored in his final eight months.",
-            "steps": [
+            "discussion_prompt": "Did honouring Hephaestion as a divine Hero strengthen Alexander’s authority or deepen his isolation?",
+            "shift_nodes": [
               {
-                "kicker": "1. Winter Campaign • Cossaean \"Sacrifice\"",
-                "heading": "Waging War to Numb Royal Grief",
-                "body": "Roused from mourning only by winter war against fierce Cossaean mountain raiders between Media and Babylon, Alexander crushed their strongholds—called by Plutarch a \"funeral sacrifice\" to Hephaestion."
+                "date": "Winter 324 BC",
+                "detail": "Crushing fierce Cossaean hill-tribes roused Alexander, grimly called a \"funeral offering\" by Plutarch.",
+                "title": "Cossaean Campaign"
               },
               {
-                "kicker": "2. Empty Command • \"Hephaestion’s Chiliarchy\"",
-                "heading": "Refusing to Appoint Another Second-in-Command",
-                "body": "Alexander never appointed a replacement Chiliarch, ordering the elite Companion squadron to keep Hephaestion’s name forever and carry Hephaestion’s sacred emblem ahead of its ranks."
+                "date": "Road to Babylon",
+                "detail": "Perdiccas bore the corpse toward Babylon while Hephaestion’s cavalry kept his name and standard.",
+                "title": "Eternal Squadron Honour"
               },
               {
-                "kicker": "3. Oracle at Siwah • Divine Hero Cult",
-                "heading": "Ten-Thousand-Talent Pyre in Babylon",
-                "body": "Sending envoys to Zeus Ammon asking if Hephaestion could be worshipped as a god, Ammon permitted sacrifices as a divine Hero—inspiring temples in Alexandria and a towering 10,000-talent pyre in Babylon."
+                "date": "Spring 323 BC",
+                "detail": "Zeus Ammon authorised empire-wide sacrifices to a divine Hero, inspiring a ten-thousand-talent Babylon pyre.",
+                "title": "Siwah Hero Cult"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "324–323 BC • Legacy",
+            "title": "Grief Turns Into Hero Worship",
+            "placement": "stage",
+            "continuity_anchor": "Refusing ever to appoint another Chiliarch, Alexander remained stripped of the one friend he trusted completely.",
+            "prose_hash": "713efb23377d"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Only a winter campaign crushing fierce **Cossaean** hill-tribes roused Alexander from grief, grimly called a \"funeral offering\" by Plutarch. Refusing ever to appoint another Chiliarch, Alexander ordered **Hephaestion’s** cavalry squadron to keep his name and standard forever as **Perdiccas** bore the corpse toward Babylon.",
@@ -12679,27 +12831,36 @@
             "src_alex_4_3_plutarch_death"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Court Paranoia & Unfinished Ambition • Spring 323 BC",
-            "title": "Why Antipater’s Family Terrified—and Feared—Alexander",
-            "caption": "Ten years ruling Macedonia while Olympias sent angry letters turned loyal Antipater into a suspect.",
-            "steps": [
+            "discussion_prompt": "Why did Alexander react so violently to Cassander’s laughter while simultaneously preparing an invasion of Arabia?",
+            "right_flow": "Fear of Parmenio’s fate",
+            "layout": "pyramid",
+            "eyebrow": "Spring 323 BC • Babylon",
+            "left_flow": "Royal suspicion & Arabian invasion",
+            "tiers": [
               {
-                "kicker": "1. Replacing the Regent • Craterus’ Order",
-                "heading": "Olympias’ Complaints Against Antipater",
-                "body": "After years of bitter quarrels between Queen Olympias in Epirus and regent Antipater in Macedonia, Alexander ordered Craterus home with 10,000 veterans to replace Antipater and summon him east."
+                "rank": "Apex",
+                "title": "Alexander in Babylon",
+                "role": "Deeply distrustful after omens, Alexander dredged a vast harbour and marshalled warships to conquer Arabia."
               },
               {
-                "kicker": "2. Laughter at Proskynesis • Plutarch 74",
-                "heading": "Slamming Cassander’s Head Against the Wall",
-                "body": "Antipater sent his son Cassander to Babylon instead; raised in traditional Greek ways, Cassander laughed out loud watching Persians bow—and furious Alexander grabbed his hair and banged his head against the wall!"
+                "rank": "Inner Circle",
+                "title": "Olympias & Craterus",
+                "role": "Olympias sent angry letters stoking royal suspicion while Craterus held orders to replace Antipater."
               },
               {
-                "kicker": "3. Next Conquest • Invasion of Arabia",
-                "heading": "Harbours, Phoenician Ships & Restless Drive",
-                "body": "Far from retiring at thirty-two, Alexander dug a massive harbour basin at Babylon, assembled warships carried overland from Phoenicia, and prepared an immediate naval and land invasion of Arabia."
+                "rank": "European Regent",
+                "title": "Antipater in Macedonia",
+                "role": "Fearing recall meant execution like Parmenio, Antipater sent his eldest son Cassander to Babylon."
+              },
+              {
+                "rank": "Envoy",
+                "title": "Cassander at Court",
+                "role": "Laughing at Persian proskynesis, Cassander had his head slammed against the wall, leaving lifelong terror."
               }
-            ]
+            ],
+            "title": "Court Power, Paranoia, and Ambition",
+            "placement": "stage",
+            "prose_hash": "8192d3952995"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Surrounded by bad omens, Alexander grew deeply distrustful of veteran regent **Antipater** in Macedonia. Angry letters from Olympias had stirred royal suspicion, and Craterus already held orders to replace him. Fearing recall meant execution like Parmenio, Antipater sent his eldest son **Cassander** to Babylon to defend his record (Plutarch 74).",
@@ -12734,27 +12895,29 @@
           "theme_heading": "\"To the Strongest\": Differing Explanations Surrounding Alexander’s Death",
           "act_title": "Beat 4: Fever vs Poison — What differing explanations surrounded Alexander’s death in June 323 BC?",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Forensic Verdict • June 323 BC",
-            "title": "Weighing the Differing Explanations of Alexander’s Death",
-            "caption": "Both Plutarch and Arrian record sensational poison rumours—yet both reject them using careful evidence.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "1. Natural Disease • Best-Evidenced View",
-                "heading": "Malaria or Typhoid Worsened by Exhaustion & Wine",
-                "body": "Day-by-day entries in the Royal Journals (cited by both Plutarch 76 and Arrian 7.25) show a classic twelve-day escalating Mesopotamian fever (malaria, typhoid, or West Nile) attacking a body scarred by a pierced lung and heavy drinking."
+                "badge": "Best-Evidenced",
+                "summary": "Royal Journals (Plutarch 75; Arrian 7.25) record a twelve-day fever striking a body weakened by wounds and wine.",
+                "title": "Twelve-Day Fever"
               },
               {
-                "kicker": "2. Sensational Drama • \"Cup of Heracles\" Myth",
-                "heading": "Sudden Scream as if Struck by a Spear",
-                "body": "Popular writers claimed Alexander drained a huge \"cup of Heracles\" at Medius’ feast and shrieked in sudden agony—a theatrical moral myth explicitly dismissed by Plutarch 75!"
+                "badge": "Sensational Myth",
+                "summary": "Sensationalists invented a sudden shriek over a \"cup of Heracles\" after Medius’ drinking party.",
+                "title": "\"Cup of Heracles\""
               },
               {
-                "kicker": "3. Political Conspiracy • Mule-Hoof Poison Rumour",
-                "heading": "Antipater, Aristotle, Cassander & Cup-Bearer Iolaus",
-                "body": "Five years later, Olympias spread claims that Aristotle brewed ice-cold Styx river poison carried in a mule’s hoof by Cassander and administered by Antipater’s son Iolaus—rejected by Plutarch because Alexander’s corpse stayed uncorrupted!"
+                "badge": "Dismissed Conspiracy",
+                "summary": "Olympias later accused Antipater, Aristotle, and Iolaus of Styx poison—dismissed by Plutarch and Arrian as propaganda.",
+                "title": "Mule-Hoof Poison Rumour"
               }
-            ]
+            ],
+            "discussion_prompt": "Why do Plutarch and Arrian dismiss the poison rumours even while recording them in detail?",
+            "layout": "matrix",
+            "eyebrow": "June 323 BC • Forensics",
+            "title": "Differing Explanations of Alexander’s Death",
+            "placement": "stage",
+            "prose_hash": "581283cf8831"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever, likely malaria or typhoid, striking a body weakened by wounds and wine.",
@@ -12773,27 +12936,29 @@
             "src_alex_4_3_arrian_assessment"
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "End of the Depth Study • 356–323 BC",
-            "title": "Three Immediate Consequences of June 323 BC",
-            "caption": "One man’s sudden death at thirty-two shattered an empire from Greece to the Indus.",
-            "steps": [
+            "discussion_prompt": "Should historians judge Alexander more by the fractured empire he left behind or Arrian’s praise of his ambition?",
+            "layout": "ripple",
+            "eyebrow": "End of Study • 356–323 BC",
+            "title": "Consequences of June 323 BC",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "kicker": "1. Succession Vacuum • No Adult Heir",
-                "heading": "Unborn Alexander IV & Half-Brother Arrhidaeus",
-                "body": "Because Roxane was still pregnant with Alexander IV and Alexander named only \"the strongest\", forty years of bloody Successor Wars erupted—predicted by Alexander himself as \"great funeral games\"!"
+                "detail": "Dying aged thirty-two years and eight months with Roxane pregnant left no adult heir, sparking \"great funeral games\".",
+                "horizon": "Immediate (323 BC)",
+                "title": "Succession Vacuum"
               },
               {
-                "kicker": "2. Hijacked Body & Coins • Hellenistic Kingdoms",
-                "heading": "Ptolemy Takes Egypt, Lysimachus Takes Thrace",
-                "body": "Bodyguard Ptolemy hijacked Alexander’s golden hearse to Alexandria while generals Lysimachus and Ptolemy minted our prescribed Ammon-horn and elephant-scalp coins to borrow his divine charisma."
+                "detail": "Rival generals carved up his empire, Olympias desecrated Iolaus’ grave, and Ptolemy hijacked Alexander’s corpse for Alexandria.",
+                "horizon": "Successor Wars",
+                "title": "Carved Empire & Stolen Corpse"
               },
               {
-                "kicker": "3. Arrian’s Balance Sheet • 7.28–30",
-                "heading": "Unmatched Genius Touched by Mortal Flaws",
-                "body": "Reigning twelve years and eight months, Alexander reshaped two continents—leaving historians forever weighing Homeric courage and strategic brilliance against Tyre, Persepolis, and Cleitus."
+                "detail": "Beyond anger or Persian dress, achievements across Europe and Asia, desert cities, and Ammon-horn coins outlived his generals.",
+                "horizon": "Long-Term Legacy",
+                "title": "Arrian’s Assessment (7.28–30)"
               }
-            ]
+            ],
+            "prose_hash": "621d01754a74"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Dead in Babylon aged thirty-two years and eight months after reigning twelve years and eight months (Arrian 7.28), Alexander left **Roxane** pregnant and no adult heir. His prediction of \"great funeral games\" came true immediately. Rival generals carved up his empire, Olympias desecrated Iolaus’ grave, and **Ptolemy** hijacked Alexander’s embalmed corpse for **Alexandria**.",

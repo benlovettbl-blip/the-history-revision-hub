@@ -540,38 +540,34 @@ export default {
           "level_4": "Welsh-style six-foot yew longbows fired 10–15 armour-piercing arrows a minute at up to 200 yards, while Scottish schiltrons formed bristling walls of spears that halted charging knights.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Tactical Mechanics Breakdown",
-            "title": "How Medieval Foot Formations Defeated Charging Cavalry",
-            "default_index": 0,
-            "caption": "Step through how rate of fire, protective formations, and terrain turned foot soldiers into match-winners.",
-            "so_what": "Once foot troops could stop or shoot down expensive warhorses before contact, knights lost their monopoly over English battlefields.",
-            "steps": [
+            "discussion_prompt": "Which threatened mounted knights more before 1300: the Scottish schiltron or the English longbow?",
+            "layout": "clash",
+            "eyebrow": "Tactical Shift Before 1300",
+            "rows": [
               {
-                "tab_label": "1. The Longbow",
-                "date": "Up to 200 Yards",
-                "badge": "10–15 Arrows / Min",
-                "color": "#b45309",
-                "title": "Rapid Fire From the Six-Foot Yew Stave",
-                "prose": "Standing six feet tall with a heavy 100-pound draw weight, the longbow launched iron bodkin arrows every four to six seconds. Massed archers darkened the sky, crippling horses before cavalry reached English lines."
+                "a": "Heavy lances backed by warhorse speed and chivalric shock power.",
+                "b": "Twelve-foot schiltron spears or six-foot yew longbows with 100-pound draws.",
+                "criterion": "Main Weapon"
               },
               {
-                "tab_label": "2. Schiltrons",
-                "date": "c1297–1314",
-                "badge": "Wall of Spears",
-                "color": "#1d4ed8",
-                "title": "Tight Defensive Rings of Scottish Foot",
-                "prose": "Schiltrons packed foot soldiers into dense circular hedges with twelve-foot ash pikes pointing outward. Warhorses refused to impale themselves on steady spear tips, blunting traditional knightly charges."
+                "a": "Funded from noble estate rents to pay for horses and armour.",
+                "b": "Cheap peasant spears or Sunday practice building shoulder strength for bows.",
+                "criterion": "Cost & Preparation"
               },
               {
-                "tab_label": "3. Combined Arms",
-                "date": "Strategy & Combat",
-                "badge": "Ground + Stakes",
-                "color": "#047857",
-                "title": "Integrating Infantry, Archers & Dismounted Knights",
-                "prose": "Smart English commanders dismounted knights to steady peasant infantry while anchoring archers on flanks behind hedges, ditches, or sharpened oak stakes."
+                "a": "Relied on thundering charges to shatter enemy morale on open ground.",
+                "b": "Spiked spear walls forced horses to swerve; archers loosed 10–15 arrows per minute.",
+                "criterion": "Battlefield Impact"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Heavy Cavalry Charge",
+              "b": "Schiltrons and Longbows"
+            },
+            "outcome": "Foot formations blunted direct cavalry charges at up to 250 yards.",
+            "title": "Mounted Knights Against Foot Formations",
+            "placement": "stage",
+            "prose_hash": "470e6dcd7206"
           }
         },
         {
@@ -628,38 +624,35 @@ export default {
           "level_4": "Combat changed sharply as longbows, schiltrons, and cannon cut cavalry ratios from one-quarter to roughly one-tenth, though feudal social hierarchy still kept noble lords in command.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Continuity vs Change Audit",
-            "title": "English Warfare in 1250 Compared With 1500",
-            "default_index": 0,
-            "caption": "Compare weapons, army ratios, and social command across the 250-year medieval span.",
-            "so_what": "Battlefield power had moved firmly from saddle to boot, yet command still belonged firmly to noble title.",
-            "steps": [
+            "discussion_prompt": "Why did noble birth still guarantee command in 1500 even after archers dominated battlefields?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Weapons Shift",
-                "date": "Bows & Gunpowder",
-                "badge": "Major Change",
-                "color": "#047857",
-                "title": "From Lance & Sword to Longbow & Bombard",
-                "prose": "By 1500, longbows dominated English field tactics and stone-throwing cannon threatened every castle gate, relegating cavalry lances to pursuit."
+                "date": "After 1300",
+                "detail": "Scottish twelve-foot spears and rapid English longbows ended blind frontal cavalry charges.",
+                "title": "Schiltrons and Longbows"
               },
               {
-                "tab_label": "2. Army Balance",
-                "date": "Ratio Shift",
-                "badge": "Foot Soldiers Rule",
-                "color": "#1d4ed8",
-                "title": "Archers & Infantry Outnumber Knights 4:1",
-                "prose": "Mounted knights dropped from roughly a quarter of a 1290s force to under a tenth by Agincourt, while archers formed nearly three-quarters of English armies."
+                "date": "After 1320",
+                "detail": "Heavy bombards like Mons Meg battered curtain walls faster, though slow ox carts limited field use.",
+                "title": "Gunpowder Siege Cannon"
               },
               {
-                "tab_label": "3. Command Rules",
-                "date": "Social Hierarchy",
-                "badge": "Strong Continuity",
-                "color": "#b45309",
-                "title": "Earls & Dukes Still Lead Every Wing",
-                "prose": "Despite tactical change on the ground, kings still trusted high birth over professional training when choosing generals and captains."
+                "date": "1340–1460",
+                "detail": "Knights adopted steel plate and dismounted beside billmen, riding mainly to scout, raid, or pursue.",
+                "title": "Dismounted Knights in Plate"
+              },
+              {
+                "date": "1415–1500",
+                "detail": "Foot archers formed three-quarters to four-fifths of Henry V’s army, outnumbering proud mounted knights.",
+                "title": "Archer Majority at Agincourt"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Medieval Balance Sheet",
+            "title": "Continuity and Change in English Warfare, 1250–1500",
+            "placement": "stage",
+            "continuity_anchor": "High social rank still decided army command, as kings trusted wealthy landowners to lead retainers.",
+            "prose_hash": "b21fe6699b0e"
           }
         }
       ],
@@ -1820,38 +1813,29 @@ export default {
           "level_4": "No formal army training camps existed: knights trained at jousts and hunting, while Edward III ordered every village man to practise at Sunday archery butts and banned football.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "No Barracks, Constant Practice",
-            "title": "Two Paths of Medieval Military Training",
-            "default_index": 0,
-            "caption": "Explore how noble youths and parish villagers trained separately before assembling into an army.",
-            "so_what": "Skill came from lifelong legal habits and noble sport rather than standardised infantry drill once war broke out.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Noble Squires",
-                "date": "Ages 7–21",
-                "badge": "Joust & Hunt",
-                "color": "#b91c1c",
-                "title": "Pages, Squires & Mock Tournament Combat",
-                "prose": "From age seven, noble boys rode ponies, lifted wooden swords, hunted stags to learn terrain reading, and fought dangerous mock melees in tournaments before earning knighthood at twenty-one."
+                "badge": "Ages 7 Onwards",
+                "summary": "Great households trained noble boys from age seven in armour riding, tilting, and dangerous mock tournaments.",
+                "title": "Noble Pages and Squires"
               },
               {
-                "tab_label": "2. Village Butts",
-                "date": "1285 & 1363",
-                "badge": "Statutory Practice",
-                "color": "#047857",
-                "title": "Sunday Shooting After Church Service",
-                "prose": "Edward I’s 1285 Statute of Winchester ordered men aged 15–60 to keep weapons; Edward III’s 1363 edict outlawed football and cockfighting so men shot at village butts every Sunday."
+                "badge": "1285 & 1363",
+                "summary": "Laws made men aged 15–60 keep weapons and banned football, bowls, and handball for Sunday archery.",
+                "title": "Statute and Sunday Butts"
               },
               {
-                "tab_label": "3. Missing Drill",
-                "date": "Battlefield Gap",
-                "badge": "Poor Unit Drill",
-                "color": "#b45309",
-                "title": "Strong Individual Skill, Weak Regiment Drill",
-                "prose": "Men arrived expert with their personal weapon yet untrained in marching smoothly together, forcing commanders to arrange static defensive lines rather than complex manoeuvres."
+                "badge": "Battlefield Gap",
+                "summary": "Without barracks or drill sergeants, village levies arrived personally skilled yet untrained in moving together.",
+                "title": "No Formal Group Drill"
               }
-            ]
+            ],
+            "discussion_prompt": "Could Sunday archery practice ever compensate for an army having no shared unit drill?",
+            "layout": "matrix",
+            "eyebrow": "Peacetime Preparation, 1250–1500",
+            "title": "How Medieval Soldiers Trained Without Barracks",
+            "placement": "stage",
+            "prose_hash": "fdf715486605"
           }
         },
         {
@@ -1889,38 +1873,34 @@ export default {
           "level_4": "While border villagers lost livestock and coastal towns were raided, armourers, bowyers, merchant shippers, and lucky soldiers profited from royal orders and ransoms.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Uneven Civilian Impact",
-            "title": "Winners and Losers of Medieval War on the Home Front",
-            "default_index": 0,
-            "caption": "Balance the brutal destruction felt by peasants against the booming war trades in English workshops.",
-            "so_what": "Medieval war hit the poorest farmers and exposed border villages hardest, while arming urban craftsmen and lucky captors.",
-            "steps": [
+            "discussion_prompt": "Did medieval war contracts bring more prosperity to towns than misery to the countryside?",
+            "right_flow": "Heavier Taxes, Seizures & Raids",
+            "layout": "pyramid",
+            "eyebrow": "Uneven Home-Front Burden",
+            "left_flow": "Richer Rewards & Wall Protection",
+            "tiers": [
               {
-                "tab_label": "1. Hard Hit",
-                "date": "Tax & Plunder",
-                "badge": "Severe Burden",
-                "color": "#b91c1c",
-                "title": "Farmers, Border Shires & South Coast Ports",
-                "prose": "Small farmers lost plough horses to purveyance, paid harsh poll taxes, and saw Scottish or French raiders torch unfortified coastal suburbs like Southampton in 1338."
+                "rank": "Tier 1",
+                "title": "War Guilds and Ransom Lords",
+                "role": "Bowyers, fletchers, armourers, and mariners won royal contracts while foreign ransoms built manor halls.",
+                "badge": "Profited"
               },
               {
-                "tab_label": "2. Civic Watch",
-                "date": "1285 Walls",
-                "badge": "Town Fortification",
-                "color": "#b45309",
-                "title": "Murage Taxes & Nightly Watch Shifts",
-                "prose": "Towns collected murage tolls to maintain tall stone walls—like Edward I’s ring at Caernarfon—while citizens took turns patrolling gates from dusk to dawn."
+                "rank": "Tier 2",
+                "title": "Walled Towns and Parishes",
+                "role": "Towns spent murage tolls repairing stone walls; northern parishes sheltered livestock inside church towers.",
+                "badge": "Protected"
               },
               {
-                "tab_label": "3. War Trade",
-                "date": "Booming Guilds",
-                "badge": "Selective Gain",
-                "color": "#047857",
-                "title": "Bowyers, Fletchers & Ransom Gold",
-                "prose": "London arrow-makers, woollen uniform weavers, and shipowners earned steady royal contracts, while captured French nobles paid huge ransoms that funded grand English manor houses."
+                "rank": "Tier 3",
+                "title": "Ordinary Villagers and Ports",
+                "role": "Peasants paid poll taxes, lost carts to purveyance, and suffered Scottish or French coastal raids.",
+                "badge": "Hardest Hit"
               }
-            ]
+            ],
+            "title": "Who Profited and Who Suffered From Medieval War?",
+            "placement": "stage",
+            "prose_hash": "a41e811b672c"
           }
         }
       ],
@@ -3078,46 +3058,37 @@ export default {
           "level_4": "Impatient English knights ignored Edward’s wait orders, circled the marsh, routed Wallace’s tiny cavalry and archers, yet failed completely to pierce the dense schiltrons.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Four-Phase Battle Sequence",
-            "title": "How Falkirk Unfolded Step by Step (22 July 1298)",
-            "default_index": 0,
-            "caption": "Step through the exact chain of battle moves showing why knights failed before longbows broke the stalemate.",
-            "so_what": "Falkirk exposed both the limits of impulsive medieval knights and the devastating power of combined infantry, archers, and cavalry.",
-            "steps": [
+            "discussion_prompt": "Could Wallace’s schiltrons have held if Scottish noble cavalry had fought?",
+            "nodes": [
               {
-                "tab_label": "1. Bog & Charge",
-                "date": "Morning Clash",
-                "badge": "Cavalry Split",
-                "color": "#b45309",
-                "title": "Proud English Earls Skirt the Marsh",
-                "prose": "Seeing the boggy ground, Edward wanted men fed first, yet proud earls shouted for battle. Two cavalry wings detoured round either flank, scattering the outmatched Scottish horsemen immediately."
+                "date": "22 July 1298",
+                "title": "Impatient Earls Skirt Bog",
+                "detail": "Ignoring Edward’s order to eat first, rival earls raced cavalry round the marsh.",
+                "hinge": "Their sudden charge isolated Wallace’s tiny cavalry reserve."
               },
               {
-                "tab_label": "2. Schiltrons Hold",
-                "date": "Braced Pikes",
-                "badge": "Wall Intact",
-                "color": "#1d4ed8",
-                "title": "Knights Bounce Off Twelve-Foot Spears",
-                "prose": "Although Wallace’s noble cavalry fled without fighting, his disciplined peasant schiltrons stood firm like timber castles, impaling rash knights and forcing cavalry back."
+                "date": "Flank Flight",
+                "title": "Scottish Cavalry Flee",
+                "detail": "Jealous of Wallace, Scotland’s five hundred riders fled without charging to help.",
+                "hinge": "Their flight left Scottish bowmen exposed between rings."
               },
               {
-                "tab_label": "3. Arrow Rain",
-                "date": "Decisive Shift",
-                "badge": "Edward I Orders",
-                "color": "#b91c1c",
-                "title": "Welsh Longbowmen Tear Open the Rings",
-                "prose": "Edward I finally imposed order, pulling battered knights clear and rushing Welsh archers forward. With Scottish archers already dead and schiltrons frozen in place, point-blank arrow storms butchered the crowded rings."
+                "date": "Open Gaps",
+                "title": "Ettrick Bowmen Cut Down",
+                "detail": "English horsemen cut down unarmoured Ettrick Forest archers standing between the circles.",
+                "hinge": "Knights next charged straight at the braced spears."
               },
               {
-                "tab_label": "4. Cavalry Rout",
-                "date": "Victory Complete",
-                "badge": "Scottish Retreat",
-                "color": "#047857",
-                "title": "Horsemen Pour Through Broken Gaps",
-                "prose": "Once dense rows thinned under arrows and stones, English knights charged straight into the widening gaps, killing thousands as Wallace escaped into Falkirk Wood."
+                "date": "Stalemate",
+                "title": "Knights Stall on Spears",
+                "detail": "Horses refused twelve-foot schiltrons, proving cavalry alone could not break steady foot spearmen."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Falkirk Opening Clash",
+            "title": "How Rival Earls and Schiltrons Created Stalemate",
+            "placement": "stage",
+            "prose_hash": "7a3c82822b19"
           }
         },
         {
@@ -3155,38 +3126,49 @@ export default {
           "level_4": "Victory resulted from Edward’s three-to-one size advantage, Scottish cavalry desertion, and his combined use of Welsh longbowmen with cavalry to smash Wallace’s static schiltrons.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Weighing the Falkirk Verdict",
-            "title": "Why Did Edward I Triumph at Falkirk?",
-            "default_index": 0,
-            "caption": "Step through the three decisive causes behind Scotland’s defeat and Wallace’s narrow escape.",
-            "so_what": "Falkirk proved combined longbows and cavalry broke static spear walls once rival Scottish nobles fled.",
-            "steps": [
+            "discussion_prompt": "Which mattered more at Falkirk: Edward’s superior numbers or his combined longbow-and-cavalry tactics?",
+            "layout": "scale",
+            "eyebrow": "Falkirk Forces and Losses",
+            "title": "Strength, Cavalry Imbalance, and Cost at Falkirk",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Numbers & Betrayal",
-                "date": "Morning 1298",
-                "badge": "Army Disadvantage",
-                "color": "#b91c1c",
-                "title": "Three-to-One Odds & Flight of Scottish Horse",
-                "prose": "Two thousand Scots fell after outnumbered schiltrons faced 15,000 English soldiers and Scottish noble horsemen fled the field, yet Wallace still handled terrain with great skill before his 1305 capture."
-              },
-              {
-                "tab_label": "2. Combined Arms",
-                "date": "Midday Breakthrough",
-                "badge": "Tactical Formula",
-                "color": "#047857",
-                "title": "Welsh Longbows Soften Rings for Knights",
-                "prose": "Edward I proved that bringing up Welsh longbowmen to thin static spear rings before releasing armoured cavalry beat stationary schiltrons cleanly."
-              },
-              {
-                "tab_label": "3. Scorched Earth",
-                "date": "1298–1304",
-                "badge": "Supply Limit",
                 "color": "#1d4ed8",
-                "title": "Victory Alone Did Not Conquer Scotland",
-                "prose": "Even as Wallace resigned as Guardian of Scotland, his scorched-earth crop burning starved English supply trains and prevented immediate conquest."
+                "detail": "Included 12,500 infantry with skilled Welsh longbowmen from Gwent and Glamorgan.",
+                "label": "English Army",
+                "percent": 100,
+                "value_label": "~15,000 troops"
+              },
+              {
+                "color": "#047857",
+                "detail": "Mostly foot spearmen in four tight schiltrons, betrayed by two Scottish nobles.",
+                "label": "Scottish Army",
+                "percent": 40,
+                "value_label": "~6,000 troops"
+              },
+              {
+                "color": "#b45309",
+                "detail": "Regrouped under Edward I to shatter schiltrons once Welsh arrows tore gaps.",
+                "label": "English Cavalry",
+                "percent": 17,
+                "value_label": "2,500 riders"
+              },
+              {
+                "color": "#6b7280",
+                "detail": "Outnumbered five to one, jealous Scottish nobles fled without charging.",
+                "label": "Scottish Cavalry",
+                "percent": 3,
+                "value_label": "~500 riders"
+              },
+              {
+                "color": "#b91c1c",
+                "detail": "Wallace escaped and starved English supply trains via scorched-earth crop burning.",
+                "label": "Scottish Dead",
+                "percent": 14,
+                "value_label": "2,000+ slain"
               }
-            ]
+            ],
+            "prose_hash": "1eb1d9f82da5"
           }
         }
       ],
@@ -4344,46 +4326,37 @@ export default {
           "level_4": "When Henry marched forward within 250 yards and opened arrow fire, furious French knights charged on heavy horses, bogged down in mud, crashed onto sharpened stakes, and panicked backwards.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Fatal French Chain Reaction",
-            "title": "Four Errors That Doomed France at Agincourt",
-            "default_index": 0,
-            "caption": "Follow how English discipline triggered four interlocking disasters inside the French ranks.",
-            "so_what": "Agincourt shows how poorly coordinated aristocratic pride turns numerical superiority into fatal overcrowding.",
-            "steps": [
+            "discussion_prompt": "Was the French cavalry’s collapse caused more by English stakes or noble impatience?",
+            "nodes": [
               {
-                "tab_label": "1. Baiting Move",
-                "date": "Within 250 Yards",
-                "badge": "Sir Thomas Erpingham",
-                "color": "#1d4ed8",
-                "title": "Henry Walks Within Killing Range & Drops Stakes",
-                "prose": "After three hours of stalemate, Henry ordered a short advance into arrow range. Archers quickly replanted stakes while French commanders scrambled out of position."
+                "date": "After 3 Hours",
+                "title": "Erpingham Orders the Advance",
+                "detail": "Sir Thomas Erpingham ordered the advance; archers anchored six-foot oak stakes in deep clay.",
+                "hinge": "Longbowmen immediately loosed blinding arrow storms from 250 yards."
               },
               {
-                "tab_label": "2. Horse Panic",
-                "date": "Stakes + Visors",
-                "badge": "Fleeing Chargers",
-                "color": "#b91c1c",
-                "title": "Wounded Stallions Stampede Into Foot Columns",
-                "prose": "Only part of the French cavalry attacked, sinking hock-deep in churned mud under 60,000 arrows a minute. Impaled horses panicked and smashed backward into advancing French infantry."
+                "date": "250 Yards",
+                "title": "Over 60,000 Arrows per Minute",
+                "detail": "Rapid volleys darkened the sky, baiting proud French lords into attacking immediately.",
+                "hinge": "Eager nobles sidelined common crossbowmen and charged across churned mud."
               },
               {
-                "tab_label": "3. Crushed Ranks",
-                "date": "80-Pound Armour",
-                "badge": "Suffocation",
-                "color": "#b45309",
-                "title": "Heavily Armoured Knights Trapped Shoulder-to-Shoulder",
-                "prose": "Weighed down by heavy steel plate and forced inward by woodland edges and flanking arrows, French nobles could barely lift a sword arm as trailing rear ranks shoved them onto fallen comrades."
+                "date": "Muddy Furrows",
+                "title": "Unplanned French Cavalry Charge",
+                "detail": "French horsemen galloped through rain-soaked ploughed clay straight onto six-foot sharpened oak stakes.",
+                "hinge": "Stakes and arrow volleys sent wounded stallions bolting backward."
               },
               {
-                "tab_label": "4. Agile Finish",
-                "date": "Swords & Axes",
-                "badge": "Hand-to-Hand",
-                "color": "#047857",
-                "title": "Unarmoured Archers Strike Trapped Horsemen",
-                "prose": "Running out of arrows, lightly clad English archers ran onto the field with lead mallets, daggers, and axes, striking down knights unable to stand in deep clay."
+                "date": "Mass Chaos",
+                "title": "Panicked Horses Smash Footmen",
+                "detail": "Impaled warhorses crashed straight back into advancing French infantry, leaving France defenceless."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Agincourt Turning Point",
+            "title": "How Henry V Provoked France’s Fatal Charge",
+            "placement": "stage",
+            "prose_hash": "e002717f7a7d"
           }
         },
         {
@@ -4421,38 +4394,29 @@ export default {
           "level_4": "Over 6,000 French died against barely 400 English because Henry combined muddy funnel terrain, wooden stakes, rapid longbows, and strict unity against divided French arrogance.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Agincourt Audit",
-            "title": "Prisoner Order, Lopsided Toll & Conquest of Normandy",
-            "default_index": 0,
-            "caption": "Examine how fear behind English lines, battlefield geography, and diplomacy sealed Agincourt’s verdict.",
-            "so_what": "Stakes, ploughed mud, rapid bowmen, and royal command multiplied an exhausted minority force into Normandy’s conquest.",
-            "steps": [
+            "discussion_prompt": "Does the baggage-train fear justify Henry V’s ruthless order to kill French prisoners?",
+            "layout": "ripple",
+            "eyebrow": "Agincourt Toll and Aftermath",
+            "title": "From Agincourt Mud to the French Crown",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Prisoner Order",
-                "date": "Afternoon 25 Oct",
-                "badge": "Ruthless Security",
-                "color": "#b91c1c",
-                "title": "Baggage Raid Sparks Prisoner Executions",
-                "prose": "When a French raid hit his baggage train late in the afternoon, Henry V feared captives might rearm inside English lines and ruthlessly ordered most prisoners killed until danger passed."
+                "detail": "Up to 6,000 French died against barely five hundred English; fearing a baggage raid, Henry ordered prisoners slain.",
+                "horizon": "Immediate Toll",
+                "title": "Lopsided Losses and Prisoner Order"
               },
               {
-                "tab_label": "2. Lopsided Losses",
-                "date": "Final Count",
-                "badge": "Reasons for Outcome",
-                "color": "#1d4ed8",
-                "title": "Terrain, Stakes, Longbows & French Disunity",
-                "prose": "Up to 6,000 French troops died against barely five hundred English because narrow woods, muddy soil, wooden stakes, and disciplined longbows shattered disunited French knights."
+                "detail": "Narrow woods, deep clay mud, angled stakes, and rapid arrows shattered a disunited host facing three-to-one odds.",
+                "horizon": "Why England Won",
+                "title": "Terrain, Stakes, Longbows, and Disunity"
               },
               {
-                "tab_label": "3. Political Prize",
-                "date": "1415–1420",
-                "badge": "Treaty of Troyes",
-                "color": "#047857",
-                "title": "Conquest of Normandy & French Heirship",
-                "prose": "Tactical triumph across Picardy mud unlocked England’s rapid conquest of Normandy and secured Henry V’s formal recognition as heir to the French throne by the Treaty of Troyes."
+                "detail": "Victory unlocked Henry V’s conquest of Normandy and formal recognition as heir to the French throne.",
+                "horizon": "Long-Term Prize",
+                "title": "Normandy and the Treaty of Troyes"
               }
-            ]
+            ],
+            "prose_hash": "5dba3577f1b6"
           }
         }
       ],
@@ -5819,38 +5783,29 @@ export default {
           "level_4": "Flintlock muskets doubled fire speed safely using steel sparks, socket bayonets turned every musketeer into his own pikeman by 1700, and Charles II retained a small permanent standing army.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Late-17c Breakthroughs",
-            "title": "Three Inventions That Created the Modern Infantry Regiment",
-            "default_index": 0,
-            "caption": "See how better sparks, steel blades, and permanent tax budgets turned two soldier types into one standing unit.",
-            "so_what": "By 1700, pikemen had disappeared entirely: one trained regular soldier could shoot three times a minute and repel cavalry with steel.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Flintlock Spark",
-                "date": "1660s–1690s",
-                "badge": "Safe & Fast",
-                "color": "#047857",
-                "title": "Flint Strikes Steel — Goodbye Smouldering Rope",
-                "prose": "Replacing match cord with a spring-loaded flint hammer made muskets far safer near gunpowder kegs, worked better in damp weather, and raised fire rate to three shots per minute."
+                "badge": "3 Shots / Min",
+                "summary": "A spring hammer struck flint on steel, removing dangerous glowing ropes and tripling firing speed.",
+                "title": "The Flintlock Musket"
               },
               {
-                "tab_label": "2. Socket Bayonet",
-                "date": "1689–1700",
-                "badge": "Pikes Obsolete",
-                "color": "#b91c1c",
-                "title": "A Locking Blade Around the Muzzle",
-                "prose": "Early plug bayonets jammed inside barrels and stopped shooting. Socket bayonets clipped cleanly outside the barrel so infantry could keep loading and hold off horses—making separate pikemen obsolete by 1700."
+                "badge": "By 1700",
+                "summary": "Locking round the outside of a musket muzzle let gunners repel horses and ended pikes.",
+                "title": "The Socket Bayonet"
               },
               {
-                "tab_label": "3. Standing Army",
-                "date": "1660 Onwards",
-                "badge": "Permanent Force",
-                "color": "#1d4ed8",
-                "title": "Charles II Keeps Paid Royal Regiments",
-                "prose": "After restoring the monarchy in 1660, Parliament disbanded Cromwell’s huge army yet let Charles II keep Guards regiments—including the Coldstream Guards—establishing Britain’s permanent standing army."
+                "badge": "After 1660",
+                "summary": "Despite fears of Cromwell-style rule, MPs let Charles II keep permanent Horse and Guards regiments.",
+                "title": "A Paid Standing Army"
               }
-            ]
+            ],
+            "discussion_prompt": "Which changed armies more after 1660: flintlocks and bayonets or Parliament accepting permanent paid regiments?",
+            "layout": "matrix",
+            "eyebrow": "Post-1660 Stuart Reforms",
+            "title": "Three Breakthroughs That Built One Regular Infantry",
+            "placement": "stage",
+            "prose_hash": "231514d73f2e"
           }
         },
         {
@@ -5869,38 +5824,35 @@ export default {
           "level_4": "Longbows and pikes gave way completely to flintlock muskets, bayonets, and a permanent standing army, though noble birth still dominated high officer commissions and cavalry kept vital shock roles.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "1500 vs 1700 Balance Sheet",
-            "title": "What Changed—and What Stayed Similar—by 1700?",
-            "default_index": 0,
-            "caption": "Compare weapons, permanent army finance, and officer rank across two Early Modern centuries.",
-            "so_what": "Redcoat firepower and Treasury credit remade English armies, even while aristocrats kept leading every regiment.",
-            "steps": [
+            "discussion_prompt": "Why could kings replace bows and pikes completely by 1700 yet still not replace noble officers?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Sharp Weapon Shift",
-                "date": "1500 to 1700",
-                "badge": "Weapons Revolution",
-                "color": "#047857",
-                "title": "Bows & Pikes Replaced by Bayonet Redcoats",
-                "prose": "Seasonal feudal levies, longbows, and sixteen-foot pikes vanished as trained infantry loaded pre-measured paper cartridges into flintlock muskets fitted with socket bayonets."
+                "date": "1595",
+                "detail": "Elizabeth ordered county militias onto matchlocks learned in three weeks instead of ten years.",
+                "title": "Matchlocks Retire Longbows"
               },
               {
-                "tab_label": "2. Permanent State Force",
-                "date": "1697 Milestone",
-                "badge": "40,000+ Regulars",
-                "color": "#1d4ed8",
-                "title": "Parliamentary Tax & Bank of England Credit",
-                "prose": "William III kept over 40,000 uniformed regular soldiers year-round by 1697, backed permanently by steady Parliamentary taxation and Bank of England credit."
+                "date": "1630s",
+                "detail": "Sixteen-foot pikes shielded slow gunners while Gustavus Adolphus’s three ranks fired together for shock.",
+                "title": "Pike-and-Shot Volleys"
               },
               {
-                "tab_label": "3. Stubborn Continuity",
-                "date": "Tactical & Social",
-                "badge": "Noble Command",
-                "color": "#b45309",
-                "title": "Shock Cavalry, Smoothbores & Aristocratic Rank",
-                "prose": "Despite modern finance, smoothbore barrels still wobbled round shot unpredictably, shock cavalry stayed vital, and wealthy nobles dominated virtually every senior officer rank."
+                "date": "1660–1700",
+                "detail": "Three-shot-a-minute flintlocks, paper cartridges, and muzzle-locking bayonets ended pikes and created one infantryman.",
+                "title": "Flintlocks and Socket Bayonets"
+              },
+              {
+                "date": "1697",
+                "detail": "Parliamentary taxes and Bank of England credit funded permanent uniformed redcoats under William III.",
+                "title": "40,000+ State Regulars"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "1500 vs 1700 Audit",
+            "title": "From Feudal Levies to Bayonet Redcoats, 1500–1700",
+            "placement": "stage",
+            "continuity_anchor": "Shock cavalry stayed vital, smoothbore barrels wobbled round shot inaccurately, and wealthy nobles still led.",
+            "prose_hash": "62901248d35b"
           }
         }
       ],
@@ -7077,38 +7029,34 @@ export default {
           "level_4": "Recruits practised constant collective drills from illustrated manuals like de Gheyn’s Exercise of Arms while Puritan sermons and Soldier’s Pocket Bibles forged fierce battlefield morale.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Inside the Drill Yard",
-            "title": "What Turned Raw Recruits Into Unbreakable Regiments",
-            "default_index": 0,
-            "caption": "See how daily printed drill, shared uniforms, and religious conviction transformed Civil War combat.",
-            "so_what": "Standardised full-time training finally gave English foot soldiers the unit coordination missing throughout medieval wars.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Printed Drill",
-                "date": "42 Step Sequences",
-                "badge": "Synchronised Fire",
-                "color": "#1d4ed8",
-                "title": "Illustrated Manuals Teach Every Motion",
-                "prose": "Cheap printing presses put books like Jacob de Gheyn’s Wapenhandelinghe into sergeants’ pockets, ensuring troops in London or Yorkshire loaded muskets and turned pikes identically."
+                "badge": "County Quotas",
+                "summary": "Roughly half the infantry came through county quotas, requiring relentless camp training to weld ranks sharp.",
+                "title": "Conscripts & Volunteers"
               },
               {
-                "tab_label": "2. Full-Time Practice",
-                "date": "Daily Camp Drill",
-                "badge": "No Home Leave",
-                "color": "#047857",
-                "title": "Marching, Countermarching & Riding Knee-to-Knee",
-                "prose": "Unlike weekend village militias, New Model soldiers lived under canvas continuously, learning how to pivot squares rapidly and gallop together then rally cleanly after charges."
+                "badge": "Printed Manuals",
+                "summary": "Sergeants used illustrated drill books daily so soldiers turned sixteen-foot pikes and fired volleys cleanly together.",
+                "title": "De Gheyn’s Exercise of Arms"
               },
               {
-                "tab_label": "3. Shared Purpose",
-                "date": "Sermons & Pocket Bibles",
-                "badge": "Fierce Morale",
-                "color": "#b45309",
-                "title": "Fighting for God, Liberty & Steady Wages",
-                "prose": "Singing psalms before battle and carrying pocket scripture booklets convinced Puritan troopers they fought God’s own cause, keeping ranks steady under artillery fire."
+                "badge": "Puritan Faith",
+                "summary": "Troops carried the 16-page booklet of martial verses encouraging courage, convinced God backed their cause.",
+                "title": "Souldiers Pocket Bible"
+              },
+              {
+                "badge": "Camp Order",
+                "summary": "Steady 8 pence daily pay and strict punishments for swearing, drunkenness, or looting curbed desertion.",
+                "title": "Pay & Laws of War"
               }
-            ]
+            ],
+            "discussion_prompt": "Which mattered more for turning conscripts into steady fighters: daily printed drill or Puritan faith?",
+            "layout": "matrix",
+            "eyebrow": "Inside the Drill Yard",
+            "title": "What Welded New Model Recruits Into Disciplined Regiments?",
+            "placement": "stage",
+            "prose_hash": "2347c879c132"
           }
         },
         {
@@ -7127,38 +7075,30 @@ export default {
           "level_4": "Even after Cromwell’s death and 1660 disbandment, the New Model Army set the template for national funding, red uniforms, formal drill, and disciplined regular regiments.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Beyond the Battlefield",
-            "title": "How Did the New Model Army Change Politics and Army Tradition?",
-            "default_index": 0,
-            "caption": "Trace how artisan soldiers briefly entered democracy debates before shaping Britain’s permanent regiments.",
-            "so_what": "Though disbanded in 1660, Fairfax and Cromwell’s regular regiments bequeathed red coats, national pay, and daily drill.",
-            "steps": [
+            "discussion_prompt": "Why did Charles II keep redcoats and daily drill while dismantling merit-based promotion and Puritan soldier politics?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Putney Radicals",
-                "date": "Autumn 1647",
-                "badge": "Soldier Agitators",
-                "color": "#b45309",
-                "title": "Weavers & Cobblers Argue for Votes at Putney",
-                "prose": "When Parliament tried disbanding unpaid veterans in 1647 without arrears, elected soldier Agitators debated Cromwell at Putney over democratic voting rights for ordinary citizens."
+                "date": "1647",
+                "detail": "When MPs tried disbanding unpaid troops, elected weavers and cobblers argued with Cromwell at Putney for votes.",
+                "title": "Putney Democratic Debates"
               },
               {
-                "tab_label": "2. 1660 Disbandment",
-                "date": "Restoration Shift",
-                "badge": "Nobles Return",
-                "color": "#b91c1c",
-                "title": "Charles II Restores Aristocratic Commissions",
-                "prose": "Fearing politically active Puritan veterans, MPs and Charles II paid off most New Model regiments in 1660, allowing wealthy nobles to buy senior army commissions again."
+                "date": "1660",
+                "detail": "Fearing a politically active Puritan veteran army, Parliament and the restored king disbanded most regiments.",
+                "title": "Restoration Disbandment"
               },
               {
-                "tab_label": "3. Lasting Blueprint",
-                "date": "Enduring Model",
-                "badge": "Redcoat Legacy",
-                "color": "#047857",
-                "title": "Red Coats, National Pay & Daily Collective Drill",
-                "prose": "Fairfax’s 1645 army left three permanent British traditions behind: Venetian red uniforms, central tax-funded wages, and collective daily platoon drill."
+                "date": "Under Charles II",
+                "detail": "Wealthy nobles once again bought senior officer posts rather than winning command through merit.",
+                "title": "Purchased Commissions Return"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Beyond the Battlefield",
+            "title": "How Did the New Model Army Reshape Politics and Tradition?",
+            "placement": "stage",
+            "continuity_anchor": "Three 1645 traditions perfected under Fairfax endured permanently: redcoat uniforms, national pay taxation, and collective daily drill.",
+            "prose_hash": "2bac474ac6bf"
           }
         }
       ],
@@ -8335,38 +8275,37 @@ export default {
           "level_4": "Over 150 towns suffered sieges where suburbs were demolished for fields of fire and citizens ate dogs at Colchester (1648), driving exasperated farmers to arm themselves as Clubmen against both sides.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Home Front Breaking Point",
-            "title": "How Civil War Siege & Plunder Sparked Peasant Fightback",
-            "default_index": 0,
-            "caption": "Explore how town demolition, starvation sieges, and Clubmen resistance unfolded between 1643 and 1648.",
-            "so_what": "Civilian patience snapped when war crossed every parish hedge, proving people valued local peace far above royal or Puritan slogans.",
-            "steps": [
+            "discussion_prompt": "Why did 20,000 western farmers unite against both King and Parliament instead of backing one side?",
+            "nodes": [
               {
-                "tab_label": "1. Clearing Suburbs",
-                "date": "Gloucester & Worcester",
-                "badge": "Burned Homes",
-                "color": "#b45309",
-                "title": "Garrisons Torched Outer Streets Before Sieges",
-                "prose": "Before cannon even arrived, commanders burned hundreds of timber houses outside town gates—like Worcester and Gloucester—so attackers could not hide near stone walls, leaving families homeless overnight."
+                "date": "150+ Sieges",
+                "title": "Suburbs Torched",
+                "detail": "Governors burned outer houses for clear fields of fire, denying attackers stone cover.",
+                "hinge": "Urban destruction worsened as blockades starved trapped towns."
               },
               {
-                "tab_label": "2. Starvation Inside",
-                "date": "Colchester 1648",
-                "badge": "11-Week Siege",
-                "color": "#b91c1c",
-                "title": "Cannon Fire, Disease & Dog-Meat Rations",
-                "prose": "During the 1648 Siege of Colchester, Fairfax built earth forts cutting every road. Inside, civilians and Royalist soldiers ate cats, rats, and boot leather as mortar shells crushed churches."
+                "date": "1648",
+                "title": "Colchester’s 11-Week Siege",
+                "detail": "Mortar shells shattered homes while citizens ate horses, dogs, cats, and tallow candles.",
+                "hinge": "Relentless ruin and army looting pushed countryside patience too far."
               },
               {
-                "tab_label": "3. Clubmen Rising",
-                "date": "1644–1645",
-                "badge": "\"Plunderers Stay Out\"",
-                "color": "#047857",
-                "title": "20,000 Armed Farmers Demand Neutrality",
-                "prose": "From Wiltshire to Worcestershire, desperate farmers armed with clubs and pitchforks formed \"Clubmen\" patrols guarding villages against plundering Royalists AND Parliamentary troopers alike."
+                "date": "Western Shires",
+                "title": "20,000 Clubmen Arm",
+                "detail": "Outraged western farmers formed armed neutrality bands resisting plunder from both armies.",
+                "hinge": "Fairfax shared anger at Royalist looting until Clubmen blocked supplies."
+              },
+              {
+                "date": "Breakdown",
+                "title": "Clashes With Troops",
+                "detail": "Once Clubmen obstructed army supplies, New Model forces clashed with them directly."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Home Front Crisis",
+            "title": "How Sieges and Looting Sparked Clubmen Resistance",
+            "placement": "stage",
+            "prose_hash": "9dc5858e3104"
           }
         },
         {
@@ -8385,38 +8324,29 @@ export default {
           "level_4": "After the Civil Wars ended, battles moved back overseas to Ireland and Flanders; the 1689 Bill of Rights curbed forced billeting in homes, leaving high national taxes as civilians’ main burden.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Did the 1689 Bill of Rights end civilian burdens from war, or merely convert plunder into regular taxes?",
+            "layout": "ripple",
             "eyebrow": "Shifting Home Burden",
-            "title": "From Civil War Free Quarter to Tax-Funded Overseas Campaigns",
-            "default_index": 0,
-            "caption": "Follow how domestic village suffering gave way after 1689 to constitutional protections and regular taxes.",
-            "so_what": "By 1700, English homes escaped domestic pillage and quartering, carrying war’s cost through Parliament’s purse instead.",
-            "steps": [
+            "title": "How Civilian Suffering Reshaped War Funding After 1650",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Post-1650 Grief",
-                "date": "1650–1660",
-                "badge": "Parish Strain",
-                "color": "#b91c1c",
-                "title": "Maimed Soldiers & Widows Strain Parish Relief",
-                "prose": "Once fighting ended in 1651, pitched land battles left English counties and moved overseas, yet injured veterans and war widows strained parish poor relief heavily."
+                "detail": "Maimed soldiers and thousands of war widows strained parish poor relief, while pitched combat left English villages for Ireland and Europe.",
+                "horizon": "1650–1651",
+                "title": "Parish Strain & Overseas Shift"
               },
               {
-                "tab_label": "2. 1689 Bill of Rights",
-                "date": "Legal Shield",
-                "badge": "Home Protection",
-                "color": "#1d4ed8",
-                "title": "Outlawing Unvoted Taxes & Private Billeting",
-                "prose": "Following the 1688 Glorious Revolution, MPs passed the 1689 Bill of Rights banning unvoted taxes and pushing quartered troopers out of private cottages into public inns."
+                "detail": "Following the 1688 Glorious Revolution, MPs outlawed unvoted taxes in 1689 and pushed quartered troopers out of private homes into public inns.",
+                "horizon": "1688–1689",
+                "title": "Bill of Rights Protections"
               },
               {
-                "tab_label": "3. Tax State Arrival",
-                "date": "By 1700",
-                "badge": "Cash Over Plunder",
-                "color": "#047857",
-                "title": "Steady National Taxes Replace Direct Plunder",
-                "prose": "By 1700, regular national taxes paying uniformed redcoats fighting abroad had replaced direct horse requisitioning and free quarter on English soil."
+                "detail": "Regular financial taxes paid by Parliament replaced direct requisitioning and unpaid free quarter on English soil.",
+                "horizon": "By 1700",
+                "title": "Taxation Replaces Domestic Plunder"
               }
-            ]
+            ],
+            "prose_hash": "abf3a659ad0c"
           }
         }
       ],
@@ -9576,46 +9506,34 @@ export default {
           "level_4": "Outnumbered Royalist infantry were battle-hardened veterans who fired one salvo, clubbed muskets, and pushed Fairfax’s greener first line backwards until second-line reserves held firm.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Four Clashes Decide Naseby",
-            "title": "How Discipline Overturned Early Royalist Success (14 June 1645)",
-            "default_index": 0,
-            "caption": "Compare how indiscipline ruined Royalist courage while Cromwell’s reserve control swung the battle cleanly.",
-            "so_what": "Naseby proves gunpowder weapons still needed tightly disciplined cavalry leaders who could halt and wheel back into infantry flanks.",
-            "steps": [
+            "discussion_prompt": "How vital was Fairfax’s bareheaded rally of second-line reserves when Royalist veterans broke Parliament’s front line?",
+            "layout": "clash",
+            "eyebrow": "Central Crest Knife-Edge",
+            "rows": [
               {
-                "tab_label": "1. Centre Push",
-                "date": "One Volley Only",
-                "badge": "Royalist Push",
-                "color": "#b45309",
-                "title": "Veteran Royalist Footmen Drive Fairfax Back",
-                "prose": "Cresting the hill close together, footmen fired a single musket volley then locked into bloody push-of-pike combat. Toughened Royalist veterans pushed Parliament’s green front regiments downhill."
+                "a": "Outnumbered nearly two to one, seasoned Royalist footmen fought fiercely.",
+                "b": "Green front regiments struggled initially and were pushed backward.",
+                "criterion": "Numbers & Experience"
               },
               {
-                "tab_label": "2. Ironsides Strike",
-                "date": "East Flank",
-                "badge": "Cromwell’s Right",
-                "color": "#1d4ed8",
-                "title": "Cromwell Shatters Langdale’s Royalist Horse",
-                "prose": "On Parliament’s right wing, Oliver Cromwell picked firmer turf past rabbit warrens and drove Sir Marmaduke Langdale’s smaller cavalry force off the field quickly."
+                "a": "Fired one volley before swinging musket butts beside sixteen-foot pikes.",
+                "b": "Hidden by the slight ridge until thirty paces from enemy ranks.",
+                "criterion": "Thirty-Pace Combat"
               },
               {
-                "tab_label": "3. Crucial Pivot",
-                "date": "Disciplined Regroup",
-                "badge": "Battle Winner",
-                "color": "#047857",
-                "title": "Half Wheel Left Onto Royalist Infantry Flanks",
-                "prose": "Unlike Rupert, Cromwell ordered half his Ironsides to chase fleeing riders while halting his main squadrons tightly—pivoting left straight into the unprotected flanks of Charles’s infantry."
-              },
-              {
-                "tab_label": "4. Dragoons Join",
-                "date": "Encirclement",
-                "badge": "King Retreats",
-                "color": "#b91c1c",
-                "title": "Okey’s Dragoons Remount & Surround Foot",
-                "prose": "Fairfax led bareheaded second-line foot forward while Okey’s dragoons rode in from the hedges. Surrounded without Rupert’s cavalry support, brave Royalist regiments surrendered."
+                "a": "Pressed the early breach while Rupert’s horse looted Parliament’s baggage.",
+                "b": "Bareheaded Fairfax rode through gunfire rallying hidden second-line reserves forward.",
+                "criterion": "Command & Reserves"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Royalist Veteran Foot",
+              "b": "Parliament’s New Model Centre"
+            },
+            "outcome": "Fairfax’s reserve rally stabilised the crest long enough for cavalry to save the centre.",
+            "title": "Why Did Naseby’s Infantry Battle Hang in the Balance?",
+            "placement": "stage",
+            "prose_hash": "e69567c867d8"
           }
         },
         {
@@ -9653,38 +9571,42 @@ export default {
           "level_4": "Around 1,000 Royalists died and 5,000 foot veterans were captured alongside Charles I’s private letters (\"The King’s Cabinet Opened\"), destroying his last strong field army and turning public opinion against him.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Naseby Consequences",
-            "title": "How 14 June 1645 Broke King Charles I’s War Effort",
-            "default_index": 0,
-            "caption": "See why Naseby destroyed both Royalist military strength and public political trust simultaneously.",
-            "so_what": "Losing 5,000 trained infantry plus secret foreign invasion letters left Charles I unable to recover militarily or politically.",
-            "steps": [
+            "discussion_prompt": "Did Naseby break King Charles I more through losing 6,000 trained soldiers or publishing his secret letters?",
+            "layout": "scale",
+            "eyebrow": "Naseby’s Final Reckoning",
+            "title": "How 14 June 1645 Shattered Charles I’s War Effort",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Veteran Wipeout",
-                "date": "Battlefield Toll",
-                "badge": "6,000 Lost",
-                "color": "#b91c1c",
-                "title": "1,000 Killed & 5,000 Royalist Foot Captured",
-                "prose": "Though Charles I escaped alive, around 1,000 Royalists died and 5,000 infantry veterans surrendered—virtually every trained foot soldier left in Royalist England."
+                "color": "#1d4ed8",
+                "detail": "Fairfax’s force won through Cromwell’s tight Ironsides regrouping rather than reckless plunder.",
+                "label": "Parliament’s Army",
+                "percent": 100,
+                "value_label": "14,000 troops"
               },
               {
-                "tab_label": "2. Captured Letters",
-                "date": "Propaganda Blow",
-                "badge": "Secret Plots",
                 "color": "#b45309",
-                "title": "The King’s Cabinet Opened Ruins Royal Image",
-                "prose": "Fairfax’s troopers captured Charles’s private baggage chest; Parliament printed those coded letters revealing plans to import foreign Catholic troops onto English soil."
+                "detail": "Veteran Royalists fought hard before Rupert’s undisciplined baggage chase left infantry exposed.",
+                "label": "Royalist Field Army",
+                "percent": 64,
+                "value_label": "9,000 troops"
               },
               {
-                "tab_label": "3. Decisive Contrast",
-                "date": "Why Ironsides Won",
-                "badge": "Cromwell Discipline",
-                "color": "#047857",
-                "title": "Tight Regrouping Beats Rupert’s Baggage Chase",
-                "prose": "Naseby’s outcome rested squarely on Oliver Cromwell keeping his Ironsides cavalry tightly rallied while Prince Rupert wasted precious minutes plundering wagons."
+                "color": "#b91c1c",
+                "detail": "Almost every trained Royalist infantryman in England surrendered alongside Charles’s coded letters.",
+                "label": "Royalist Veterans Captured",
+                "percent": 36,
+                "value_label": "5,000 prisoners"
+              },
+              {
+                "color": "#7f1d1d",
+                "detail": "Combined losses and The King’s Cabinet Opened meant Charles never rebuilt a veteran army.",
+                "label": "Royalist Battlefield Dead",
+                "percent": 7,
+                "value_label": "1,000 killed"
               }
-            ]
+            ],
+            "prose_hash": "2177c9cff1e3"
           }
         }
       ],
@@ -11013,46 +10935,37 @@ export default {
           "level_4": "Spiral-grooved rifles teamed with hollow Minié bullets doubled range accurately to 600 yards, while 1860s brass cartridges and breech-loading Snider-Enfields let prone infantry shoot cleanly in rain.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Firearms Revolution (1800–1900)",
-            "title": "Four Step-Changes From Smoothbore Musket to Maxim Gun",
-            "default_index": 0,
-            "caption": "Track how four technical leaps lifted infantry lethality tenfold inside a single Victorian lifetime.",
-            "so_what": "Infantry no longer had to stand shoulder-to-shoulder trading blind 80-yard volleys; hidden prone riflemen dominated open ground.",
-            "steps": [
+            "discussion_prompt": "Which changed battlefields more: reaching 600+ yards or letting hidden troops reload lying flat?",
+            "nodes": [
               {
-                "tab_label": "1. Percussion Cap",
-                "date": "1830s",
-                "badge": "Weatherproof Spark",
-                "color": "#b45309",
-                "title": "Copper Percussion Caps Replace Flint Sparks",
-                "prose": "Sensitive copper caps popped cleanly when struck by the hammer even in drizzle, cutting Waterloo-era flint misfire rates down to nearly zero."
+                "date": "Until 1850",
+                "title": "The Loading Bottleneck",
+                "detail": "Smoothbore Brown Bess muskets reached only 80 yards; Baker rifles took minutes to hammer.",
+                "hinge": "Armies needed a bullet loading fast yet gripping rifling."
               },
               {
-                "tab_label": "2. Minié Rifles",
-                "date": "1851–1854",
-                "badge": "Spinning Accuracy",
-                "color": "#047857",
-                "title": "Conical Lead Bullets Grip Rifled Barrels",
-                "prose": "Spiral grooves spun bullets tightly like spinning rugby balls. French captain Claude-Étienne Minié invented hollow conical lead bullets that slid down fast yet expanded in flame to grip rifling."
+                "date": "Minié Bullet",
+                "title": "Expanding Conical Lead",
+                "detail": "Claude-Étienne Minié’s hollow bullet dropped fast and expanded tightly when fired.",
+                "hinge": "Fast-loading spinning bullets soon armed ordinary infantry."
               },
               {
-                "tab_label": "3. Breech & Brass",
-                "date": "1866 Onward",
-                "badge": "6–10 Shots/Min",
-                "color": "#1d4ed8",
-                "title": "Loading From the Rear While Lying Flat",
-                "prose": "Metal brass cartridges packed primer, powder, and bullet in one shell. Breech-loading Snider and Martini-Henry rifles let infantry reload swiftly lying flat under cover."
+                "date": "1853",
+                "title": "Enfield Reaches 600+ Yards",
+                "detail": "Issued widely in 1853, Enfield bullets stayed lethal past six hundred yards.",
+                "hinge": "Muzzle-loading still forced upright reloading until metal cartridges arrived."
               },
               {
-                "tab_label": "4. Machine Guns",
-                "date": "1884 Maxim",
-                "badge": "500 Rounds/Min",
-                "color": "#b91c1c",
-                "title": "Hiram Maxim’s Recoil-Powered Automatic Gun",
-                "prose": "Using recoil gas to eject shells and feed cloth belts, Hiram Maxim’s 1884 single-barrel gun fired 500 bullets per minute—turning colonial and future European charges into slaughter."
+                "date": "After 1866",
+                "title": "Snider & Lee-Metford Rifles",
+                "detail": "Brass cartridges let hidden troops lie flat firing ten aimed rounds per minute."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Infantry Firearms Leap",
+            "title": "From Smoothbore Muskets to Rapid Breech-Loaders",
+            "placement": "stage",
+            "prose_hash": "2e8caf405f3a"
           }
         },
         {
@@ -11109,38 +11022,30 @@ export default {
           "level_4": "Although cavalry lasted in small numbers for reconnaissance and colonial charges, longer-range Minié rifles, breech-loaders, heavy artillery, and Maxim machine guns caused the decline of the cavalry as battle winners.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "1700–1900 Force Balance",
-            "title": "Why Did Cavalry Decline as Infantry Remained Dominant?",
-            "default_index": 0,
-            "caption": "Compare the steady 75% infantry backbone against lethal industrial inventions that sidelined horse charges.",
-            "so_what": "By 1900, riders traded scarlet splendour for khaki uniforms and fought primarily as mobile dismounted scouts.",
-            "steps": [
+            "discussion_prompt": "Why did industrial firepower destroy traditional shock cavalry charges while leaving infantry as three-quarters of the army?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Infantry Continuity",
-                "date": "1700–1900",
-                "badge": "~75%+ Majority",
-                "color": "#1d4ed8",
-                "title": "Foot Soldiers Still Anchor Three-Quarters of Ranks",
-                "prose": "Across two full centuries of change in army composition, foot soldiers continued supplying roughly three-quarters of British manpower, backed at Waterloo in 1815 by heavy horse against shaky lines."
+                "date": "1815 Waterloo",
+                "detail": "When inaccurate smoothbore musket volleys missed, heavy cavalry could still shatter broken infantry units.",
+                "title": "Heavy Horse Still Decisive"
               },
               {
-                "tab_label": "2. Lethal Firepower Wall",
-                "date": "By 1899",
-                "badge": "500 Rounds/Min",
-                "color": "#b91c1c",
-                "title": "Rifles, Artillery & Maxim Guns Shatter Charges",
-                "prose": "By 1900, tall horses and riders became helpless open targets, cut down from over 1,000 yards by long-range rifles, heavy shells, and Maxim guns firing 500 bullets a minute."
+                "date": "By 1900",
+                "detail": "Tall mounted targets were cut down from 1,000+ yards by rifles, artillery, and 500-round-per-minute Maxim guns.",
+                "title": "Lethal 1,000+ Yard Wall"
               },
               {
-                "tab_label": "3. Boer War Reality",
                 "date": "1899–1902",
-                "badge": "Khaki Adaptations",
-                "color": "#047857",
-                "title": "Scarlet Swapped for Mounted Infantry Scouts",
-                "prose": "Facing smokeless Mauser fire in South Africa, British cavalrymen shed bright scarlet tunics for khaki camouflage and increasingly dismounted to scout and shoot on foot."
+                "detail": "Riders swapped bright scarlet uniforms for khaki and fought mostly as mobile mounted infantry scouts.",
+                "title": "Boer War Khaki Scouts"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "1700–1900 Force Balance",
+            "title": "Why Did Cavalry Decline While Infantry Stayed Dominant?",
+            "placement": "stage",
+            "continuity_anchor": "From 1700 to 1900, foot infantry consistently remained the army’s backbone, filling three-quarters of all British forces.",
+            "prose_hash": "97a7aa29e586"
           }
         }
       ],
@@ -12281,46 +12186,34 @@ export default {
           "level_4": "Cardwell’s army reforms abolished peacetime flogging (1868) and purchase of commissions (1871), cut enlistment to six years active plus six in reserve, and tied twin battalions to county depots.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Five Modernisation Pillars",
-            "title": "What Edward Cardwell Actually Changed (1868–1874)",
-            "default_index": 0,
-            "caption": "Step through how Cardwell ended ancient corruption and transformed soldier conditions and reserve size.",
-            "so_what": "Cardwell doubled Britain’s pool of trained reserves while lifting soldier respectability—yet kept officer pay too low to shut out wealth completely.",
-            "steps": [
+            "discussion_prompt": "Which Cardwell reform did most to make army service respectable and effective: ending flogging, short service, or ending purchase?",
+            "layout": "clash",
+            "eyebrow": "1868–1874 Transformation",
+            "rows": [
               {
-                "tab_label": "1. End Flogging",
-                "date": "1868 Law",
-                "badge": "Soldier Dignity",
-                "color": "#047857",
-                "title": "Peacetime Flogging & Branding Abolished",
-                "prose": "Cardwell banned flogging in peacetime barracks in 1868 (and ended branding deserters with hot irons in 1871), persuading sober working men the Army was no longer brutal slavery."
+                "a": "Wealthy dukes bought commissions openly for thousands of pounds.",
+                "b": "1871 reform ended purchase; cadets passed Sandhurst exams instead.",
+                "criterion": "Officer Promotion"
               },
               {
-                "tab_label": "2. End Purchase",
-                "date": "1871 Royal Warrant",
-                "badge": "Merit Entry",
-                "color": "#1d4ed8",
-                "title": "Purchase of Officer Commissions Scrapped",
-                "prose": "Cardwell ended paying cash for promotions in 1871 despite furious House of Lords resistance, forcing cadets to pass exams at Sandhurst or Woolwich and attend Camberley Staff College."
+                "a": "Sergeants tricked poor men into 21- or 12-year barracks terms.",
+                "b": "1870 Enlistment Act set 6 active plus 6 paid Reserve years.",
+                "criterion": "Enlistment Terms"
               },
               {
-                "tab_label": "3. Short Service",
-                "date": "1870 Enlistment Act",
-                "badge": "6 + 6 Reserve",
-                "color": "#b45309",
-                "title": "Six Years Regular + Six Years Paid Reserve",
-                "prose": "Instead of losing men until middle age, the 1870 Army Enlistment Act cut service to six years active duty followed by six years in paid civilian Reserve ready for wartime call-up."
-              },
-              {
-                "tab_label": "4. County Regiments",
-                "date": "1871–1881",
-                "badge": "Local Pride",
-                "color": "#6d28d9",
-                "title": "Linked Twin Battalions & Home Barracks",
-                "prose": "Regiments linked one battalion serving overseas in India with a twin battalion training at home inside named local depots like Aldershot, Hampshire, or Yorkshire—sparking strong county loyalty."
+                "a": "Flogging, ration stoppages, and serving far away with strangers.",
+                "b": "Peacetime flogging banned (1868); twin battalions linked to county depots.",
+                "criterion": "Conditions & Identity"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Before 1868",
+              "b": "Cardwell’s Reforms (1868–1874)"
+            },
+            "outcome": "Bypassing the House of Lords in 1871, Cardwell professionalised officers and built a trained county-rooted reserve.",
+            "title": "How Did Cardwell Reform Britain’s Unpopular Volunteer Army?",
+            "placement": "stage",
+            "prose_hash": "5925f9f69331"
           }
         },
         {
@@ -13555,46 +13448,37 @@ export default {
           "level_4": "Though French capture of La Haye Sainte at 6pm endangered Wellington’s centre, Blücher’s Prussians slammed Napoleon’s eastern flank while Wellington’s hidden Foot Guards jumped up to shatter Napoleon’s final Old Guard.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Four Keys to Victory (1815)",
-            "title": "Why Waterloo Swung Against Napoleon Between 4pm and 8pm",
-            "default_index": 0,
-            "caption": "See how Wellington held out hour after hour until Prussian numbers finished the French army.",
-            "so_what": "Waterloo combined Wellington’s calm defensive planning with allied teamwork rather than one lucky British charge alone.",
-            "steps": [
+            "discussion_prompt": "Did Wellington’s hidden wheat ambush or Blücher’s 48,000 Prussians at Plancenoit decide Waterloo?",
+            "nodes": [
               {
-                "tab_label": "1. La Haye Crisis",
-                "date": "6:00pm Danger",
-                "badge": "Ammo Runs Dry",
-                "color": "#b91c1c",
-                "title": "French Capture Farmhouse & Bring Up Guns",
-                "prose": "King’s German Legion riflemen ran out of cartridges at La Haye Sainte farm at 6:00pm. French cannon rolled right close to Wellington’s worn thin squares—the day’s closest danger."
+                "date": "6:00pm",
+                "title": "La Haye Sainte Falls",
+                "detail": "Riflemen ran out of ammunition and withdrew, bringing French cannon close to Wellington’s centre.",
+                "hinge": "Wellington’s bruised line neared collapse unless Prussian reinforcements arrived."
               },
               {
-                "tab_label": "2. Prussians Hit",
-                "date": "Plancenoit East",
-                "badge": "48,000 Prussians",
-                "color": "#1d4ed8",
-                "title": "Blücher Attacks Napoleon’s Right Flank",
-                "prose": "True to his word, 72-year-old Prussian Marshal Blücher marched doggedly through muddy roads to smash Plancenoit behind Napoleon’s right wing, draining 15,000 French reserves."
+                "date": "Plancenoit",
+                "title": "48,000 Prussians Strike",
+                "detail": "Blücher slammed 48,000 Prussians into Plancenoit while Grouchy chased a decoy twenty miles away.",
+                "hinge": "Running out of time, Napoleon staked everything on his elite guard."
               },
               {
-                "tab_label": "3. Old Guard Trap",
-                "date": "7:30pm Ambush",
-                "badge": "\"Now Maitland!\"",
-                "color": "#047857",
-                "title": "1,500 Hidden British Guards Stand & Shoot",
-                "prose": "Desperate to crack Wellington first, Napoleon sent his undefeated Middle and Old Guard uphill. Lying silently in waist-high wheat, Maitland’s Foot Guards stood up on command and blasted close volleys."
+                "date": "7:30pm",
+                "title": "Imperial Guard Ambushed",
+                "detail": "Hidden Foot Guards rose from tall wheat on Mont-Saint-Jean to blast point-blank volleys.",
+                "hinge": "Watching the undefeated Old Guard stagger downhill broke French morale."
               },
               {
-                "tab_label": "4. La Garde Recule!",
-                "date": "8:15pm Collapse",
-                "badge": "Allied Advance",
-                "color": "#b45309",
-                "title": "Wellington Waves His Hat Forward",
-                "prose": "Watching Napoleon’s elite Guard stagger downhill for the first time in history, French morale snapped. Wellington waved his cocked hat as Allied and Prussian lines swept Napoleon’s army away."
+                "date": "Nightfall",
+                "title": "French Army Flees",
+                "detail": "With their elite Imperial Guard beaten back, Napoleon’s army collapsed and fled."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Waterloo’s Climax (1815)",
+            "title": "How Waterloo Swung Against Napoleon After 6pm",
+            "placement": "stage",
+            "prose_hash": "c724d7baef96"
           }
         },
         {
@@ -13613,38 +13497,42 @@ export default {
           "level_4": "Wellington’s reverse-slope tactics and calm stamina held Napoleon off long enough for Blücher’s 48,000 Prussians to trap the French—ending Napoleon’s rule at the price of ~50,000 casualties.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Was Waterloo won chiefly by Wellington’s reverse-slope tactics or by Blücher’s 48,000 Prussians arriving in time?",
+            "layout": "scale",
             "eyebrow": "Waterloo Balance Sheet",
-            "title": "How Did Allied Endurance End Napoleon’s Empire?",
-            "default_index": 0,
-            "caption": "Examine the staggering toll, Prussian arrival, and Wellington’s calm defensive mastery at Mont-Saint-Jean.",
-            "so_what": "Though Wellington called it \"the nearest-run thing\", reverse slopes, steady squares, and Prussian cooperation sealed European peace.",
-            "steps": [
+            "title": "How Allied Endurance & Prussian Numbers Ended Napoleon’s Empire",
+            "placement": "post_stage_5",
+            "bars": [
               {
-                "tab_label": "1. Costly Slaughter",
-                "date": "19 June Dawn",
-                "badge": "~50,000 Fallen",
-                "color": "#b91c1c",
-                "title": "Fifty Thousand Dead or Wounded & Permanent Exile",
-                "prose": "First light on 19 June revealed roughly 50,000 dead and wounded crammed across two square miles; defeated Napoleon abdicated permanently and Britain exiled him to remote St Helena."
+                "color": "#1d4ed8",
+                "detail": "Rain delayed his 18 June attack until 11:30am; routed at dusk and exiled to St Helena.",
+                "label": "Napoleon’s French Army",
+                "percent": 62,
+                "value_label": "72,000 troops"
               },
               {
-                "tab_label": "2. Nearest-Run Crisis",
-                "date": "6:00pm Attack",
-                "badge": "Prussian Rescue",
                 "color": "#b45309",
-                "title": "Blücher’s Prussians Arrive Against Fractured Lines",
-                "prose": "Wellington himself confessed Waterloo was \"the nearest-run thing you ever saw\": without Blücher’s Prussians hitting France’s right flank, Imperial Guard assaults nearly cracked Britain’s battered ridge at 6pm."
+                "detail": "British, Dutch, Belgian, and German troops sheltered behind Mont-Saint-Jean’s reverse slope in steady squares.",
+                "label": "Wellington’s Allied Line",
+                "percent": 59,
+                "value_label": "68,000 troops"
               },
               {
-                "tab_label": "3. Decisive Command",
-                "date": "Tactical Verdict",
-                "badge": "Reverse Slope",
                 "color": "#047857",
-                "title": "Calm Ridge Shelter, Infantry Squares & Coordination",
-                "prose": "Sheltering infantry behind Mont-Saint-Jean ridge, drilling stoic hollow squares, and keeping tight strategic unity with Blücher made Wellington’s cool generalship decisive."
+                "detail": "Struck Plancenoit behind Napoleon at 6pm, saving Wellington’s bruised centre from breaking.",
+                "label": "Blücher’s Prussian Force",
+                "percent": 41,
+                "value_label": "48,000 troops"
+              },
+              {
+                "color": "#b91c1c",
+                "detail": "Killed or wounded across two square miles—leaving Europe at peace after Wellington’s nearest-run victory.",
+                "label": "Total Battle Casualties",
+                "percent": 43,
+                "value_label": "~50,000 fallen"
               }
-            ]
+            ],
+            "prose_hash": "f2ad0c8f8c75"
           }
         }
       ],
@@ -14823,46 +14711,37 @@ export default {
           "level_4": "Lord Cardigan led ~670 Light Brigade riders over a mile down flat North Valley under heavy Russian cannon and rifle fire from three sides, reaching the far guns before fighting bravely back.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Anatomy of a Command Failure",
-            "title": "Four Links in the Fatal Balaclava Blunder (25 October 1854)",
-            "default_index": 0,
-            "caption": "Step through how topography, bought aristocrats, and vague wording produced the notorious Charge.",
-            "so_what": "The Charge demonstrated both awesome trooper discipline and how amateur aristocratic rivalries wrecked Victorian army command.",
-            "steps": [
+            "discussion_prompt": "Who bore most blame for the Charge: Raglan, Nolan, or Lucan?",
+            "nodes": [
               {
-                "tab_label": "1. Blind Hollow",
-                "date": "Terrain Gap",
-                "badge": "600ft Divide",
-                "color": "#1d4ed8",
-                "title": "Raglan Sees Height — Lucan Sees Only North Valley",
-                "prose": "Raglan could look down onto Causeway Heights’ stolen British guns. Down inside the hollow, Lucan and Cardigan saw only an open mile-long corridor lined with Russian cannon at its far end."
+                "date": "Terrain",
+                "title": "Divided Views",
+                "detail": "From 600ft Sapouné Ridge, Raglan saw stolen guns while Lucan sat blind below.",
+                "hinge": "Raglan assumed cavalry below shared his view."
               },
               {
-                "tab_label": "2. Vague Ink",
-                "date": "4th Order",
-                "badge": "Nolan’s Outburst",
-                "color": "#b45309",
-                "title": "\"Prevent the Enemy Carrying Away the Guns\"",
-                "prose": "Raglan never named Causeway Heights clearly, and impatient Nolan pointed rudely down the valley without clarifying—leaving proud aristocrat Lucan too insulted to verify."
+                "date": "11:00am",
+                "title": "Vague Order & Rivalry",
+                "detail": "Raglan omitted Causeway Heights; angry Nolan gestured down North Valley to rival Lucan.",
+                "hinge": "Hatred stopped Lucan from questioning the order."
               },
               {
-                "tab_label": "3. Three-Sided Fire",
-                "date": "1.25 Miles",
-                "badge": "20-Minute Ride",
-                "color": "#b91c1c",
-                "title": "Russian Shells & Rifles Tear Into Both Flanks",
-                "prose": "At 11:10am, Lord Cardigan trotted straight forward ahead of 670 Light Dragoons and Lancers. Shells and bullets hammered from left, right, and front, killing Nolan in the first minute."
+                "date": "Crossfire",
+                "title": "Into North Valley",
+                "detail": "Cardigan led ~670 riders into 1.25-mile Russian fire from three sides; shrapnel killed Nolan.",
+                "hinge": "Despite ~245 casualties and 360+ horses lost, riders charged on."
               },
               {
-                "tab_label": "4. French Rescue",
-                "date": "Surviving Few",
-                "badge": "Chasseurs Cover",
-                "color": "#047857",
-                "title": "Horsemen Break Enemy Battery & Fight Back",
-                "prose": "Incredible grit carried survivors right over the far Russian guns before French Chasseurs d’Afrique cleared northern hills so shattered British troopers rode back."
+                "date": "Rescue",
+                "title": "Guns Reached, French Cover",
+                "detail": "Survivors reached enemy batteries before French Chasseurs d’Afrique covered their retreat."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Command Failure",
+            "title": "Four Links in the Balaclava Blunder (1854)",
+            "placement": "stage",
+            "prose_hash": "795d534d7981"
           }
         },
         {
@@ -14881,38 +14760,29 @@ export default {
           "level_4": "Tactically Balaclava was a bloody stalemate—Allies saved Balaclava docks, yet Russia kept Causeway Heights and guns—exposing how purchased commissions and poor orders caused tragic loss.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Why did public outrage over Balaclava help end rank-buying even though Cardigan escaped trial?",
+            "layout": "ripple",
             "eyebrow": "Balaclava Aftermath",
-            "title": "Tactical Stalemate, Tennyson’s Verse & Aristocratic Shame",
-            "default_index": 0,
-            "caption": "See why saving the port left an indecisive result that finally undermined officer rank-buying at home.",
-            "so_what": "Scandal over Raglan and Lucan’s blundered orders discredited aristocratic commissions and fuelled Cardwell’s 1871 reforms.",
-            "steps": [
+            "title": "From Tactical Stalemate to Merit Reform",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Tactical Draw",
-                "date": "Evening 25 Oct",
-                "badge": "Harbour Held",
-                "color": "#1d4ed8",
-                "title": "Britain Keeps Docks While Russia Holds Heights",
-                "prose": "Balaclava ended in stalemate: British troops protected vital supply ships inside Balaclava port, yet Russian armies clung onto captured Causeway Heights and Britain’s main paved road."
+                "detail": "Britain saved Balaclava’s vital supply port, yet Russia kept Causeway Heights and the paved roads.",
+                "horizon": "Immediate Outcome",
+                "title": "Tactical Stalemate Over Port and Heights"
               },
               {
-                "tab_label": "2. Tennyson’s Poem",
-                "date": "Public Legend",
-                "badge": "600 Obeyed",
-                "color": "#b45309",
-                "title": "Poet Laureate Celebrates Blind Soldier Courage",
-                "prose": "Alfred, Lord Tennyson turned troopers’ fatal ride into national myth with \"The Charge of the Light Brigade\", praising brave obedience even while admitting \"someone had blundered.\""
+                "detail": "Tennyson immortalised troopers’ obedience; angry MPs probed the fiasco, but Raglan’s vague order and connections shielded Cardigan.",
+                "horizon": "Public & Parliament",
+                "title": "Tennyson’s Poem and Peer Protection"
               },
               {
-                "tab_label": "3. Political Backlash",
-                "date": "Path to 1871",
-                "badge": "Purchase Discredited",
-                "color": "#047857",
-                "title": "MPs Probe Blame & Fuel Cardwell Merit Reforms",
-                "prose": "Peers escaped court trial despite Raglan’s vague order and Lucan’s clash, yet public outrage permanently stained commission-buying and spurred Edward Cardwell’s 1871 abolition."
+                "detail": "Public outrage discredited bought aristocratic commissions and boosted support for Cardwell’s 1871 merit-based army reforms.",
+                "horizon": "Long-Term Legacy",
+                "title": "Purchase Scandal Fuels Cardwell’s 1871 Reforms"
               }
-            ]
+            ],
+            "prose_hash": "1e6c71c95330"
           }
         }
       ],
@@ -16298,38 +16168,34 @@ export default {
           "level_4": "Dealing with guerrilla warfare in the twenty-first century proved hard because insurgents blended into crowded civilians without uniforms, planted cheap homemade IEDs, and used internet propaganda.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Tech vs Asymmetric War",
-            "title": "Why Cheap Guerrilla Tactics Frustrated Multi-Billion-Pound Armies",
-            "default_index": 0,
-            "caption": "See why conventional superiority no longer guaranteed swift peace once enemies went underground.",
-            "so_what": "Modern victory requires not just smart bombs and drones, but bomb-disposal robots, local intelligence, and winning civilian trust.",
-            "steps": [
+            "discussion_prompt": "Why could cheap mobile-phone IEDs blunt the advantage of satellites, stealth jets, and drones?",
+            "layout": "clash",
+            "eyebrow": "Limits of High-Tech Power",
+            "rows": [
               {
-                "tab_label": "1. No Uniform",
-                "date": "Invisible Targets",
-                "badge": "Urban Cover",
-                "color": "#b45309",
-                "title": "Insurgents Hide Inside Busy Market Streets",
-                "prose": "Unlike Hitler’s tanks or Saddam’s army, 21st-century guerrillas wear civilian clothes inside crowded alleys where air strikes risk killing innocent families and turning locals hostile."
+                "a": "Satellites, stealth jets, and drones swiftly destroy open mass formations.",
+                "b": "Insurgents hide inside civilian towns where bombing kills innocents and breeds anger.",
+                "criterion": "Battlefield Cover"
               },
               {
-                "tab_label": "2. Cheap IEDs",
-                "date": "Deadliest Threat",
-                "badge": "EOD Units",
-                "color": "#b91c1c",
-                "title": "Home-Made Bombs Challenge Armoured Convoys",
-                "prose": "Using mobile phones and old shells, fighters buried Improvised Explosive Devices (IEDs) under dirt tracks—demanding heavily armoured Mastiff trucks and specialist bomb-disposal teams."
+                "a": "Precision aircraft and GPS shells target clearly identified military sites.",
+                "b": "Buried roadside IEDs triggered by mobile phones hit patrols across Iraqi and Afghan lanes.",
+                "criterion": "Strike Weapons"
               },
               {
-                "tab_label": "3. Digital War",
-                "date": "Cyber & Social Media",
-                "badge": "New Frontline",
-                "color": "#1d4ed8",
-                "title": "Encrypted Apps & Online Recruitment",
-                "prose": "Guerrilla networks used cheap internet smartphones to ambush patrols, film propaganda clips for global news, and recruit fighters without holding formal military bases."
+                "a": "Heavy airpower alone struggles when enemies melt into crowded streets.",
+                "b": "Armies rely on foot patrols, local trust-building, EOD bomb disposal, armour, and intelligence.",
+                "criterion": "Force Adaptation"
               }
-            ]
+            ],
+            "sides": {
+              "a": "High-Tech Conventional Arsenal",
+              "b": "21st-Century Guerrilla Tactics"
+            },
+            "outcome": "Superior satellites and stealth jets cannot win post-invasion peace without EOD, intelligence, and civilian trust.",
+            "title": "High-Tech Airpower vs 21st-Century Guerrilla Warfare",
+            "placement": "stage",
+            "prose_hash": "892ca1e953da"
           }
         }
       ],
@@ -17489,30 +17355,34 @@ export default {
           "level_4": "In WWI ~16,500 Conscientious Objectors faced harsh tribunal mocking, white feathers of cowardice, and Dartmoor/prison torture; by WWII ~60,000 were treated more calmly and given vital farm, ambulance, or hospital work.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Why did Britain’s state and public treat conscientious objectors far more calmly in 1939 than in 1916?",
+            "layout": "clash",
             "eyebrow": "WWI vs WWII Tolerance",
-            "title": "Comparing Treatment of Conscientious Objectors (1916 vs 1939)",
-            "default_index": 0,
-            "caption": "See why public fury in 1916 gave way to greater state tolerance and practical farm/medical deployment in 1939.",
-            "so_what": "Even while fighting Nazi tyranny, British courts learnt from WWI mistakes and respected sincere conscience more calmly.",
-            "steps": [
+            "rows": [
               {
-                "tab_label": "1. WWI Scorn",
-                "date": "1916–1918 (~16,500)",
-                "badge": "White Feathers",
-                "color": "#b91c1c",
-                "title": "Branded Cowards & Jailed in Brutal Hard Labour",
-                "prose": "In 1916, grieving neighbours handed \"conchies\" white feathers of shame. Local military tribunals bullied applicants; 1,500 \"absolutists\" refusing all war orders suffered solitary prison cells, torture, and lost voting rights until 1926."
+                "a": "~16,500 “conchies” received white feathers in the streets and faced public hostility.",
+                "b": "~60,000 objectors met calmer respect as memories of 1916 cruelty eased hostility.",
+                "criterion": "Numbers & Public Mood"
               },
               {
-                "tab_label": "2. WWII Tribunals",
-                "date": "1939–1945 (~60,000)",
-                "badge": "Civilian Judges",
-                "color": "#047857",
-                "title": "Unbiased Tribunals Offer Non-Violent Service",
-                "prose": "Learning from 1916 shame, Churchill and the 1939 National Service Act appointed civilian judges. Nearly 60,000 objectors took peaceful work farming, driving Friends ambulances, or extinguishing Blitz fires—though ~6,000 absolutists still went to jail."
+                "a": "Hostile army officers bullied applicants before military tribunals.",
+                "b": "Churchill insisted on tolerance; calm civilian judges replaced bullying army officers.",
+                "criterion": "Tribunal Judges"
+              },
+              {
+                "a": "Unyielding absolutists faced hard-labour prisons like Dartmoor and lost voting rights until 1926.",
+                "b": "Courts placed most objectors peacefully in ambulance, farming, or hospital alternatives.",
+                "criterion": "Roles & Punishment"
               }
-            ]
+            ],
+            "sides": {
+              "a": "First World War (1916)",
+              "b": "Second World War (1939)"
+            },
+            "outcome": "Even while fighting total war, Britain shifted from punitive shame to practical civilian alternatives.",
+            "title": "How Treatment of Conscientious Objectors Shifted (1916 vs 1939)",
+            "placement": "stage",
+            "prose_hash": "e714365d4ef2"
           }
         },
         {
@@ -17550,38 +17420,35 @@ export default {
           "level_4": "In WWI and WWII heavy censorship and Ministry of Information propaganda kept morale firm; since 1960s television and live digital reporting, instant casualty images sparked increased concern for casualties and massive protests like 2003 Iraq.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Media & State Spin Shift",
-            "title": "From Tight Wartime Censorship to Live Casualty Scrutiny",
-            "default_index": 0,
-            "caption": "Track how public awareness shifted from secret MOI press filters to 24-hour war footage and protest.",
-            "so_what": "Once television and digital news bypassed state censors, graphic body-bag footage sharply raised public intolerance for casualties.",
-            "steps": [
+            "discussion_prompt": "Did uncensored television reporting make Britain’s democracy stronger or weaken wartime morale?",
+            "shift_nodes": [
               {
-                "tab_label": "1. State Tight Grip",
-                "date": "1914–1945",
-                "badge": "MOI Controls",
-                "color": "#1d4ed8",
-                "title": "Censorship Hides Gloom While Posters Steady Morale",
-                "prose": "Between 1914 and 1945, survival hardened official censorship and Ministry of Information propaganda, hiding heavy casualty totals and WWII shelter tragedies behind upbeat newsreels and posters."
+                "date": "1914–1918",
+                "detail": "Officials withheld gloomy casualty totals and used upbeat films and posters to keep recruits flowing.",
+                "title": "WWI Censorship & Posters"
               },
               {
-                "tab_label": "2. Television Screen Era",
-                "date": "1960s–2003",
-                "badge": "Spin Broken",
-                "color": "#b45309",
-                "title": "Uncensored Images Spark Acute Casualty Concern",
-                "prose": "Over time, Total War survival pressure gave way to professional forces scrutinised closely by satellite television; raw footage from the Falklands, Baghdad, and Afghanistan shattered tidy official narratives."
+                "date": "1939–1945",
+                "detail": "Total War survival hardened censorship, masking wartime shelter crashes behind morale-boosting news and posters.",
+                "title": "WWII Survival & Shelter Secrecy"
               },
               {
-                "tab_label": "3. Mass Street Dissent",
-                "date": "February 2003",
-                "badge": "1M+ Protest",
-                "color": "#b91c1c",
-                "title": "Instant Media Ignites Huge London Anti-War Marches",
-                "prose": "Heightened concern for casualties and sceptical live reporting fuelled mass democratic opposition, bringing over one million demonstrators onto London streets before the 2003 Iraq invasion."
+                "date": "Falklands–2003",
+                "detail": "Live casualty footage from the Falklands, Baghdad, and Afghanistan ended tidy state control over war news.",
+                "title": "Uncensored TV Breaks Spin"
+              },
+              {
+                "date": "2003",
+                "detail": "Heightened concern for casualties pushed over one million demonstrators onto London streets against the Iraq War.",
+                "title": "Mass Anti-War Protest"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Media & State Control",
+            "title": "From Wartime Censorship to Uncensored War Reporting (1914–2003)",
+            "placement": "stage",
+            "continuity_anchor": "Across every era, public support for British wars depended heavily on how casualties were shown at home.",
+            "prose_hash": "1b340b66cde3"
           }
         }
       ],
@@ -18761,30 +18628,34 @@ export default {
           "image_alt": "1918 Imperial War Museum official photograph showing Field Marshal Sir Douglas Haig standing at centre with British Army commanders",
           "caption": "Field Marshal Sir Douglas Haig (centre) pictured with victorious army commanders in 1918: historians debate whether his Somme attrition wore down Germany or wasted lives (IWM Q 9689, Public Domain).",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Debating \"Butcher Haig\"",
-            "title": "Two Sides of the Verdict on Field Marshal Sir Douglas Haig",
-            "default_index": 0,
-            "caption": "Compare harsh 1920s–60s criticisms against modern military historians’ defence of Haig’s Somme decisions.",
-            "so_what": "Haig was neither a blind fool nor spotless genius: he misread 1 July badly, yet adapted technologies and helped bleed Germany dry.",
-            "steps": [
+            "discussion_prompt": "Were 420,000 British Somme casualties a tragic blunder or a brutal necessity of attrition warfare?",
+            "layout": "clash",
+            "eyebrow": "Debating General Haig",
+            "rows": [
               {
-                "tab_label": "1. Critic View",
-                "date": "\"Lions Led by Donkeys\"",
-                "badge": "420k British Losses",
-                "color": "#b91c1c",
-                "title": "Inflexible Tactics & Ignored Wire Warnings",
-                "prose": "Lloyd George and Alan Clark attacked Haig for trusting cavalry breakthroughs hopelessly in 1916, refusing raw soldiers flexible tactics on 1 July, and stretching muddy fighting into November snow for barely six miles gained."
+                "a": "Stretched costly attacks into autumn mud for barely six miles gained.",
+                "b": "Had few options in 1916 attrition and relieved deadly German pressure on Verdun.",
+                "criterion": "Strategic Choice"
               },
               {
-                "tab_label": "2. Defender View",
-                "date": "\"Learning Curve\"",
-                "badge": "German Army Broke",
-                "color": "#047857",
-                "title": "No Easy Options in 1916 Total Attrition",
-                "prose": "Revisionist historians point out Haig had to save collapsing France at Verdun, rushed inexperienced volunteer armies without heavy factories ready, yet kept adapting creeping barrages and tanks—forcing Germany itself to admit its veteran army never recovered after 1916."
+                "a": "Maintained rigid optimism and clung to failed cavalry breakthrough hopes.",
+                "b": "Adapted modern tactics that later helped deliver victory in 1918.",
+                "criterion": "Tactics & Adaptation"
+              },
+              {
+                "a": "British forces suffered 420,000 casualties by November 1916 for tiny territorial gain.",
+                "b": "Bled 450,000 irreplaceable German veterans, forcing Germany onto the Hindenburg Line.",
+                "criterion": "Human Cost & Impact"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Critics of Haig",
+              "b": "Revisionist Defenders"
+            },
+            "outcome": "Haig paid a terrible price in 1916, yet battered German stamina before the 1918 breakthrough.",
+            "title": "Two Verdicts on Sir Douglas Haig at the Somme",
+            "placement": "stage",
+            "prose_hash": "3bf0fbca95ef"
           }
         },
         {
@@ -18803,38 +18674,29 @@ export default {
           "level_4": "Local mourning over wiped-out Pals streets ended regional town battalions forever, cinema crowds wept watching The Battle of the Somme documentary, and hard Somme lessons underpinned Britain’s decisive 1918 combined-arms victory.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Home Front & 1918 Lessons",
-            "title": "How the Somme Forever Changed British Towns and Army Tactics",
-            "default_index": 0,
-            "caption": "See how terrible street-level grief reshaped recruiting while painful attrition forged 1918 victory.",
-            "so_what": "Britain scrapped hometown Pals battalions for good yet used hard Somme tactical tuition to break Germany in 1918.",
-            "steps": [
+            "discussion_prompt": "Could Britain’s army have mastered 1918 combined-arms warfare without suffering the painful lessons of the Somme?",
+            "layout": "ripple",
+            "eyebrow": "Home Front & 1918 Legacy",
+            "title": "How the Somme Reshaped British Streets and Army Tactics",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Pals Bereavement",
-                "date": "July 1916",
-                "badge": "Streets Shattered",
-                "color": "#b91c1c",
-                "title": "Whole Neighbourhoods Mourn Together, Ending Pals",
-                "prose": "Shocking casualty telegrams devastated northern terraced streets where brothers and neighbours had signed up side by side, forcing the War Office to mix later conscripts safely across regiments."
+                "detail": "1 July casualty lists wiped out dozens of young men from single streets in hometown Pals battalions.",
+                "horizon": "July 1916 Shock",
+                "title": "Hometown Pals Battalions Devastated"
               },
               {
-                "tab_label": "2. Cinema Reality",
-                "date": "August 1916",
-                "badge": "20M Audience",
-                "color": "#1d4ed8",
-                "title": "20 Million Watch Raw Somme Film on Home Screens",
-                "prose": "Almost half Britain’s population watched The Battle of the Somme documentary in packed local cinemas, stripping away innocent Edwardian illusions through stark real trench mud and wounded men."
+                "detail": "Around 20 million Britons saw real battlefield mud in The Battle of the Somme, shattering Edwardian myths.",
+                "horizon": "1916 Home Front",
+                "title": "Twenty Million Watch Battlefield Documentary"
               },
               {
-                "tab_label": "3. Road to 1918",
-                "date": "1916–1918",
-                "badge": "Combined Arms",
-                "color": "#047857",
-                "title": "450k German Losses & 1918 Allied Breakthrough",
-                "prose": "Germany lost around 450,000 irreplaceable troops during those five grim months, while Britain’s painful trial-and-error mastery of creeping barrages, tanks, aircraft, and platoon fire delivered 1918 victory."
+                "detail": "Somme attrition bled ~450,000 German troops while creeping barrages, tanks, aerial support, and platoon tactics won 1918.",
+                "horizon": "1916–1918 Victory",
+                "title": "450,000 German Losses & Combined-Arms Mastery"
               }
-            ]
+            ],
+            "prose_hash": "c270ad438580"
           }
         }
       ],
@@ -19995,38 +19857,34 @@ export default {
           "level_4": "Spy satellites, radar-mapping J-STARS aircraft, and unmanned Predator drones watched Iraqi tank movements around the clock even through blinding desert sandstorms, directing smart strikes in minutes.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Which layer mattered most in blinding Iraqi forces: orbital sensors, Predator drones, or radio jamming?",
+            "right_flow": "GPS strikes & jamming flow out",
+            "layout": "pyramid",
             "eyebrow": "Digital Battlefield Advantage",
-            "title": "How Three Layers of High-Tech Surveillance Won the Three-Week Invasion",
-            "default_index": 0,
-            "caption": "Explore how space satellites, drone eyes, and encrypted computers joined to blind Saddam’s regular forces.",
-            "so_what": "Total information dominance meant Iraqi brigades could not even start tank engines or shift units at night without immediate Coalition air attack.",
-            "steps": [
+            "left_flow": "Live target data flows down",
+            "tiers": [
               {
-                "tab_label": "1. Space Eyes",
-                "date": "Satellites & GPS",
-                "badge": "All-Weather Map",
-                "color": "#1d4ed8",
-                "title": "Orbital Imaging Sees Through Thick Desert Sandstorms",
-                "prose": "Military spy satellites and radar-mapping J-STARS aircraft scanned Iraqi armour moving through raging March sandstorms—feeding live digital blue-force tracker screens inside British and American tanks."
+                "rank": "Layer 1",
+                "title": "Orbital Sensors & Radar",
+                "role": "Tracked Iraqi tank convoys straight through raging desert sandstorms to direct GPS-guided bombs.",
+                "badge": "All-Weather Eye"
               },
               {
-                "tab_label": "2. Unmanned Drones",
-                "date": "Predator Feeds",
-                "badge": "Live Loitering",
-                "color": "#047857",
-                "title": "Pilotless Drones Transmit Continuous Target Video",
-                "prose": "Unmanned aerial vehicles (UAVs) hovered quietly above roads for up to twenty-four hours, beaming live video straight to ground commanders and firing Hellfire precision missiles on hidden batteries."
+                "rank": "Layer 2",
+                "title": "Unmanned Predator Drones",
+                "role": "Loitered silently above highways, streaming live target video and firing precision missiles.",
+                "badge": "No Pilot Risk"
               },
               {
-                "tab_label": "3. Cyber Interference",
-                "date": "Comms Blackout",
-                "badge": "Blinded Command",
-                "color": "#b45309",
-                "title": "Electronic Jamming Fractures Enemy Leadership",
-                "prose": "Coalition electronic-warfare jets jammed Iraqi military radio bands and sent targeted emails urging Iraqi officers to park tanks and desert rather than face hopeless precision ruin."
+                "rank": "Layer 3",
+                "title": "Digital Command & Jammers",
+                "role": "Blue Force screens cut friendly fire while airborne jammers drowned Iraqi radio and urged desertion.",
+                "badge": "Info Dominance"
               }
-            ]
+            ],
+            "title": "Three Layers of Coalition Surveillance & Command (2003)",
+            "placement": "stage",
+            "prose_hash": "14dbe199f1b7"
           }
         },
         {
@@ -20064,38 +19922,34 @@ export default {
           "level_4": "High-tech weaponry and surveillance swiftly defeated Saddam’s conventional forces in three weeks, yet lacking post-war reconstruction and anti-IED protection dragged Britain into costly urban insurgency and scarred public trust.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Two-Act Iraq Verdict",
-            "title": "21-Day Conventional Triumph vs Six-Year Insurgency Quagmire",
-            "default_index": 0,
-            "caption": "Separate Saddam’s swift military collapse from the brutal guerrilla aftermath and 2016 Chilcot fallout.",
-            "so_what": "Precision weapons crushed regular tanks swiftly, yet weak post-war planning and WMD doubts reshaped Parliament’s war caution.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. High-Tech Invasion",
-                "date": "21 Days (2003)",
-                "badge": "Conventional Win",
-                "color": "#047857",
-                "title": "Surveillance & Precision Fire Smash Iraqi Army",
-                "prose": "Precision bombs, stealth aircraft, and real-time satellite intelligence destroyed Saddam Hussein’s conventional regular divisions cleanly within just twenty-one days."
+                "badge": "21 Days (2003)",
+                "summary": "Stealth jets, >65% GPS bombs, and surveillance crushed regular Iraqi forces within three weeks.",
+                "title": "Precision Conventional Victory"
               },
               {
-                "tab_label": "2. Guerrilla Limits",
-                "date": "2003–2009",
-                "badge": "IEDs & Civilians",
-                "color": "#b45309",
-                "title": "Insurgents Blend Into Streets Beyond Heavy Airpower",
-                "prose": "Over six years of occupation, insurgents hid in dense cities planting concealed roadside IEDs where heavy airstrikes risked killing innocent neighbours and failing political reconstruction."
+                "badge": "2003–2009 Trap",
+                "summary": "Finding zero WMD and disbanding Iraq’s 400,000-man army fuelled brutal roadside-IED guerrilla fighting.",
+                "title": "Disbanded Army & IEDs"
               },
               {
-                "tab_label": "3. Chilcot & Trust",
-                "date": "2013–2016",
-                "badge": "Political Fallout",
-                "color": "#b91c1c",
-                "title": "WMD Flaws & Chilcot Breed Parliamentary Caution",
-                "prose": "Flawed WMD certainty and hurried post-war planning exposed by the 2016 Chilcot Inquiry deeply damaged public trust—helping push MPs to vote down Syrian strikes in 2013."
+                "badge": "Human Cost",
+                "summary": "Before Britain’s 2009 Basra exit, 179 British personnel and 100,000+ Iraqis died.",
+                "title": "Asymmetric Occupation Toll"
+              },
+              {
+                "badge": "2013–2016 Fallout",
+                "summary": "Flawed WMD claims and post-war planning exposed by the 2016 Chilcot Inquiry saw MPs block 2013 Syria strikes.",
+                "title": "Chilcot & Parliamentary Caution"
               }
-            ]
+            ],
+            "discussion_prompt": "What is the main lesson of Iraq 2003: that high-tech weapons win battles quickly, or that tech cannot fix flawed politics?",
+            "layout": "matrix",
+            "eyebrow": "Two-Act Iraq Verdict",
+            "title": "21-Day Conventional Win vs Six-Year Insurgency & Political Fallout",
+            "placement": "post_stage_5",
+            "prose_hash": "769247ddac78"
           }
         }
       ],
@@ -21441,38 +21295,31 @@ export default {
           "level_4": "Government implementation of plans for evacuation (Operation Pied Piper) moved ~600,000 London children safely away from 1 Sept 1939, though homesickness and the quiet Phoney War brought half back before bombs fell.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Safeguarding Londoners (1939)",
-            "title": "How 1939 Evacuation Unfolded — Successes & Surprise Flaws",
-            "default_index": 0,
-            "caption": "Track how Britain moved hundreds of thousands of London children—and why so many returned right into danger.",
-            "so_what": "Evacuation trains ran smoothly on paper, yet social culture shocks and eight bomb-free Phoney War months undercut the scheme by 1940.",
-            "steps": [
+            "discussion_prompt": "Did Operation Pied Piper fail mainly because of rural-urban culture clashes or the bomb-free Phoney War?",
+            "nodes": [
               {
-                "tab_label": "1. Pied Piper Launch",
-                "date": "1–4 Sept 1939",
-                "badge": "~600k Londoners",
-                "color": "#047857",
-                "title": "Smooth Railway Evacuations With Teachers & Tags",
-                "prose": "Days before war broke out, trains whisked over 600,000 London schoolchildren, mothers, and disabled residents neatly away to countryside villages carrying luggage labels and gas mask boxes."
+                "date": "1 Sept 1939",
+                "title": "Operation Pied Piper Launches",
+                "detail": "Over 600,000 Londoners carried tags onto trains bound for Devon, Norfolk, and Wales.",
+                "hinge": "Smooth railway logistics moved crowds safely, yet rural billeting exposed deep social divides."
               },
               {
-                "tab_label": "2. Culture Clashes",
-                "date": "Autumn 1939",
-                "badge": "Urban vs Rural",
-                "color": "#b45309",
-                "title": "Host Shock Over Slum Poverty & Loneliness",
-                "prose": "Country hosts felt stunned seeing city children arrive with nits, ringworm, and torn shoes—meanwhile East End children missed lively streets, chip shops, and parents deeply."
+                "date": "1939",
+                "title": "Culture Clashes & Poverty Shock",
+                "detail": "Country hosts were stunned by inner-city poverty, poor clothes, and skin and lice health gaps.",
+                "hinge": "Homesickness and rural tensions grew rapidly once expected air raids failed to arrive."
               },
               {
-                "tab_label": "3. Phoney Return",
-                "date": "Dec 1939–May 1940",
-                "badge": "50%+ Returned",
-                "color": "#b91c1c",
-                "title": "No Bombs Fall — So Half Drift Back to London",
-                "prose": "Because no German planes bombed Britain during the quiet \"Phoney War\" winter, nearly half of all London evacuees returned home by spring 1940—leaving hundreds of thousands exposed when Black Saturday struck."
+                "date": "By 1940",
+                "title": "Phoney War Lures Half Home",
+                "detail": "With zero German bombing during the quiet Phoney War, half returned to London."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Safeguarding Londoners (1939–40)",
+            "title": "How Evacuation Unfolded and Unravelled",
+            "placement": "stage",
+            "prose_hash": "ccf479b8ec25"
           }
         },
         {
@@ -22843,38 +22690,30 @@ export default {
           "level_4": "Travelling five times faster than sound down from space without warning sirens, a V2 hit Woolworths on New Cross Road in Deptford on Saturday 25 November 1944—killing 168 shoppers and workers instantaneously.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Comparing 1940–45 Threats",
-            "title": "How German Bombardment Weapons Shifted Between 1940 and 1945",
-            "default_index": 0,
-            "caption": "Compare warning time, defensive counters, and terror felt during each bomb phase on London.",
-            "so_what": "While RAF radar and fighters mastered night bombers and V1 flying bombs, London remained wholly defenceless against supersonic V2 missiles until Allied troops overran Dutch launch sites.",
-            "steps": [
+            "discussion_prompt": "Why were supersonic V2 rockets psychologically harder for Londoners to endure than 1940–41 night bombers?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Blitz Bombs",
                 "date": "1940–41",
-                "badge": "Sirens + Searchlights",
-                "color": "#b45309",
-                "title": "High Explosives, Parachute Mines & Magnesium Firesticks",
-                "prose": "Slow bombers gave sirens minutes to warn citizens into shelters; Spitfires, AA shells, barrage balloons, and street fire-watchers gradually blunted night devastation by May 1941."
+                "detail": "Piloted bombers dropped blast mines and 1,300°C magnesium incendiaries, countered by fire-watchers with sandbags.",
+                "title": "Blitz Bombers & Incendiaries"
               },
               {
-                "tab_label": "2. V1 Doodlebug",
-                "date": "June–Sept 1944",
-                "badge": "5s Cutout Warning",
-                "color": "#1d4ed8",
-                "title": "Pilotless 400-mph Pulse-Jet Flying Bombs",
-                "prose": "Loud engines gave slight notice before gliding down silently. Proximity-fused radar AA guns and fast RAF Tempest fighters eventually shot down over 70% crossing Sussex."
+                "date": "June 1944+",
+                "detail": "400 mph buzzing flying bombs cut out silently, killing 6,000+ until radar guns and fighters downed 70%+.",
+                "title": "Pilotless V1 ‘Doodlebug’ Bombs"
               },
               {
-                "tab_label": "3. Deptford V2",
                 "date": "Sept 1944–Mar 1945",
-                "badge": "Supersonic — Zero Warning",
-                "color": "#b91c1c",
-                "title": "Space-Edge Rockets Strike Woolworths Deptford (25 Nov 1944)",
-                "prose": "Soaring fifty miles high above Dutch pads and screaming down at 3,500 mph faster than sound, V2 rockets exploded BEFORE anyone heard them arrive—killing 168 inside New Cross Woolworths on 25 Nov 1944."
+                "detail": "Plunging at 3,500 mph with zero warning, one V2 killed 168 at Deptford Woolworths before Dutch sites fell.",
+                "title": "Supersonic V2 Rockets (Deptford)"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Comparing 1940–45 Threats",
+            "title": "How German Bombardment Weapons Shifted (1940–45)",
+            "placement": "stage",
+            "continuity_anchor": "From 1940 to 1945, German raids relentlessly targeted London civilians while British defences struggled to keep pace.",
+            "prose_hash": "8aaeebc82030"
           }
         },
         {
@@ -22893,38 +22732,42 @@ export default {
           "level_4": "Between Sept 1940 and March 1945, attacks killed ~30,000 Londoners, badly wounded 50,000+, destroyed or damaged over a million Greater London buildings—especially in Stepney, Poplar, Bermondsey, and the City.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Was censoring V2 damage as 'gas mains burst' justified to protect London morale and hide rocket accuracy?",
+            "layout": "scale",
             "eyebrow": "Toll of Attacks (1940–45)",
-            "title": "Human Cost, Censored Reporting & East End Transformation",
-            "default_index": 0,
-            "caption": "Quantify London’s civilian casualties, press secrecy over V-weapon sites, and devastated dockland housing.",
-            "so_what": "Over 30,000 deaths and a million damaged properties scarred East London’s streets and housing maps for decades after May 1945.",
-            "steps": [
+            "title": "Human Cost & Housing Devastation Across London",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Human & Building Toll",
-                "date": "Sept 1940–Mar 1945",
-                "badge": "30,000+ Dead",
-                "color": "#b91c1c",
-                "title": "30,000 Killed, 50,000 Hurt & One Million Homes Hit",
-                "prose": "Cumulative Luftwaffe Blitz, Little Blitz, V1, and V2 raids killed over 30,000 Londoners, injured more than 50,000, and damaged over a million homes with roughly 116,000 demolished completely."
-              },
-              {
-                "tab_label": "2. \"Gas Mains Burst\"",
-                "date": "V2 Secrecy (1944–45)",
-                "badge": "Deception & Aid",
-                "color": "#1d4ed8",
-                "title": "Censorship Masks Target Coordinates From Germany",
-                "prose": "By blaming sudden V2 explosions on \"gas mains burst\" and withholding exact street names in newspapers, press censorship prevented civilian panic while denying German intelligence aiming feedback."
-              },
-              {
-                "tab_label": "3. Changed Skyline",
-                "date": "May 1945",
-                "badge": "East End Scarred",
                 "color": "#b45309",
-                "title": "Two-Fifths of Stepney & West Ham Housing Lost",
-                "prose": "City lanes around St Paul’s burned flat, docks lay twisted, and Stepney and West Ham lost two-fifths of their homes—permanently remaking East London’s housing maps for generations."
+                "detail": "Over a million properties damaged, including ~116,000 demolished completely and City offices near St Paul’s burned.",
+                "label": "London Homes Damaged",
+                "percent": 100,
+                "value_label": "1,000,000+ hit"
+              },
+              {
+                "color": "#1d4ed8",
+                "detail": "Tens of thousands wounded across five years; censors blamed V2 hits on 'gas mains burst' to block panic.",
+                "label": "Londoners Injured",
+                "percent": 50,
+                "value_label": "50,000+ hurt"
+              },
+              {
+                "color": "#7c2d12",
+                "detail": "East End boroughs suffered heavy destruction, reshaping local docks and housing maps for decades.",
+                "label": "Stepney & West Ham Homes Lost",
+                "percent": 40,
+                "value_label": "Two-fifths (40%)"
+              },
+              {
+                "color": "#b91c1c",
+                "detail": "Cumulative toll from Blitz, Little Blitz, V1, and V2 attacks between September 1940 and March 1945.",
+                "label": "London Civilians Killed",
+                "percent": 30,
+                "value_label": "30,000+ dead"
               }
-            ]
+            ],
+            "prose_hash": "7eebf0400663"
           }
         }
       ],
@@ -24260,46 +24103,37 @@ export default {
           "level_4": "During a March 1943 siren alert, sudden booms from a new nearby anti-aircraft rocket battery panicked crowds hurrying down unlit narrow Bethnal Green Tube steps with a flimsy rope handrail; 173 people suffocated—and heavy censorship sparked bitter rumours.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Four Interlocking Factors",
-            "title": "Why 173 Died on Bethnal Green Steps Without a Single Bomb Strike (1943)",
-            "default_index": 0,
-            "caption": "Trace how poor lighting, rocket noise, narrow Victorian-style exits, and crowd panic turned a refuge into a trap.",
-            "so_what": "Bethnal Green became Britain’s worst single World War Two civilian disaster—proving poorly managed blackout precautions could kill as readily as German bombers.",
-            "steps": [
+            "discussion_prompt": "Did poor shelter design or official press censorship worsen the aftermath of Bethnal Green more?",
+            "nodes": [
               {
-                "tab_label": "1. Sudden Boom",
-                "date": "8:17pm Siren",
-                "badge": "Secret Z-Battery",
-                "color": "#b45309",
-                "title": "New Anti-Aircraft Rocket Battery Fires Loudly Nearby",
-                "prose": "After an air-raid siren rang at 8:17pm on 3 March 1943, nearby Victoria Park’s newly installed anti-aircraft Z-rocket battery fired a shocking screeching salvo that sounded exactly like falling bombs."
+                "date": "3 Mar 1943",
+                "title": "Siren & Z-Rocket Boom",
+                "detail": "Buses emptied crowds just as Victoria Park’s Z-rocket battery fired loudly.",
+                "hinge": "Panicked crowds surged toward an unfinished shelter entrance."
               },
               {
-                "tab_label": "2. Dark Narrow Stairs",
-                "date": "Blackout Bulb",
-                "badge": "Flimsy Rope Rail",
-                "color": "#b91c1c",
-                "title": "Nineteen Unlit Wet Steps With Only a Middle Rope",
-                "prose": "Bethnal Green’s brand-new unfinished Central Line stairwell remained badly lit by one tiny blackout bulb, lacked a central steel crush barrier, and had only a loose rope handrail."
+                "date": "Unfinished Stairs",
+                "title": "Wet Steps & Dim Bulb",
+                "detail": "Crowds rushed wet narrow steps lit by one dim bulb with only a rope handrail.",
+                "hinge": "Pressure from behind pushed the crowd until someone fell."
               },
               {
-                "tab_label": "3. Chain Fall",
-                "date": "10 Seconds",
-                "badge": "173 Suffocated",
-                "color": "#1e293b",
-                "title": "A Woman Holding a Child Trips at the Bottom",
-                "prose": "Pushed onward from dark pavement streets behind as three busloads emptied simultaneously, a woman clutching a baby stumbled on the third-last step—piling hundreds waist-deep in suffocating layers within seconds."
+                "date": "Crush",
+                "title": "173 Suffocate Underground",
+                "detail": "A woman holding a child tripped; 173 died, including 62 children.",
+                "hinge": "Authorities suppressed details to prevent wider civilian panic."
               },
               {
-                "tab_label": "4. Official Cover-Up",
-                "date": "Press Censorship",
-                "badge": "Mass Observation",
-                "color": "#1d4ed8",
-                "title": "Silence Triggers Wild Rumours Across East London",
-                "prose": "Newspaper self-censorship hid the location and number (173 dead, including 62 children) to deny panic—leaving Mass Observation diaries noting furious whispers blaming local wardens or locked ticket barriers."
+                "date": "Aftermath",
+                "title": "Censorship Sparks Rumours",
+                "detail": "Silenced papers backfired as East Enders blamed locked gates or wardens."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Bethnal Green (1943)",
+            "title": "Why 173 Died Without a Single Bomb Strike",
+            "placement": "stage",
+            "prose_hash": "4e0543a7768f"
           }
         },
         {
@@ -24318,38 +24152,29 @@ export default {
           "level_4": "Pressure from Mickey’s Shelter and Tube sit-ins plus shocks at South Hallsville and Bethnal Green forced ministers Herbert Morrison and Ellen Wilkinson to fund deep shelters, bunks, warm Rest Centres, and steel stair barriers.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Were government shelter improvements driven more by East End activism or by tragic disasters?",
+            "layout": "ripple",
             "eyebrow": "Pressure From Below",
-            "title": "How East End Solidarity Forced Sweeping Shelter Reforms",
-            "default_index": 0,
-            "caption": "Follow the chain from citizen sit-ins and Stepney committees to Morrison cages and staircase handrails.",
-            "so_what": "Grassroots defiance and bitter tragedies forced Whitehall away from flimsy surface sheds toward safe deep shelters and Rest Centres.",
-            "steps": [
+            "title": "How East End Solidarity Forced Shelter Reforms",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Citizen Activism",
-                "date": "Sept 1940",
-                "badge": "Press & Sit-Ins",
-                "color": "#b45309",
-                "title": "Tube Protests & Mickey’s Shelter Push Action",
-                "prose": "Ordinary Londoners forcing open Tube gates, press outcry, and Mickey and Doris Davis organising Mickey’s Shelter pressed Churchill to appoint Herbert Morrison and MP Ellen Wilkinson."
+                "detail": "Londoners forced open Tube stations while Mickey and Doris Davis organised Stepney’s cellar clinic and bunks.",
+                "horizon": "Sept 1940 Trigger",
+                "title": "Tube Sit-Ins & Mickey’s Shelter"
               },
               {
-                "tab_label": "2. Upgraded Safety",
-                "date": "1940–1942",
-                "badge": "Shelter Queen",
-                "color": "#047857",
-                "title": "Deep Tunnels, Morrison Tables & Warm Rest Centres",
-                "prose": "Together, Morrison and \"Shelter Queen\" Ellen Wilkinson financed deep tube tunnels, indoor steel Morrison table cages, and upgraded Rest Centres supplying hot meals, medical aid, cash grants, and replacement ration books."
+                "detail": "Herbert Morrison and MP Ellen Wilkinson funded deep tunnels, steel Morrison cages, hot meals, and cash grants.",
+                "horizon": "1940–42 Reforms",
+                "title": "Morrison Cages & Rest Centres"
               },
               {
-                "tab_label": "3. Tragedy Reforms",
-                "date": "After 1943",
-                "badge": "Steel Handrails",
-                "color": "#1d4ed8",
-                "title": "Central Tubular Rails Fitted on Station Stairs",
-                "prose": "Following the fatal 1943 staircase crush at Bethnal Green, London Tube stations permanently installed sturdy central tubular steel handrails dividing broad unlit stairways safely."
+                "detail": "Following Bethnal Green, stations fitted sturdy central steel tubular crush handrails dividing broad underground staircases.",
+                "horizon": "Post-1943 Legacy",
+                "title": "Central Steel Staircase Handrails"
               }
-            ]
+            ],
+            "prose_hash": "46bfa45aca54"
           }
         }
       ],
@@ -25682,38 +25507,34 @@ export default {
           "level_4": "Well-paid war workers and visiting Allied soldiers packed glittering West End dancehalls like Hammersmith Palais and Café de Paris alongside lively local pubs—even after a March 1941 bomb killed 34 dancers at Café de Paris.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Nightlife & Risk (1939–45)",
-            "title": "How Dancehalls, Theatre & Pubs Kept London Sane Under Bombs",
-            "default_index": 0,
-            "caption": "See why young workers, lonely soldiers, and stressed Londoners risked dark blackouts for music and laughter.",
-            "so_what": "Seeking fun in dancehalls and pubs wasn’t carelessness—it helped ordinary people cope emotionally with daily fear of death.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Dancehalls",
-                "date": "Café de Paris Tragedy",
-                "badge": "8 March 1941",
-                "color": "#b91c1c",
-                "title": "Glamour Beneath Chandeliers — And Sudden Strike",
-                "prose": "Hammersmith Palais, Supreme, and underground Café de Paris packed out with swing dancers. When a bomb smashed through Café de Paris roof on 8 March 1941 killing bandleader Snakehips Johnson and 34 guests, resilient London bands kept swinging the next week."
+                "badge": "Dancehalls",
+                "summary": "Crowds danced for emotional escape despite danger; a 1941 bomb hit Café de Paris, killing Ken Johnson.",
+                "title": "Hammersmith Palais & Café de Paris"
               },
               {
-                "tab_label": "2. Pub Sing-Songs",
-                "date": "Wapping & Soho",
-                "badge": "More Young Women",
-                "color": "#b45309",
-                "title": "Bringing Own Glasses Despite Beer Shortages",
-                "prose": "Higher female factory wages and fewer clothes to buy meant more young women joined corner pubs. Despite thin beer and broken glass shortages, pub pianos lifted spirits—even as a 1944 V1 blew up Patsy Duggan’s Wapping local."
+                "badge": "Corner Pubs",
+                "summary": "Young women with war wages joined regulars, bringing jars amid beer and glass shortages as V1s struck Wapping.",
+                "title": "Women Workers & Own Jars"
               },
               {
-                "tab_label": "3. Early Curtain",
-                "date": "Matinees & Comedies",
-                "badge": "Adaptable Drama",
-                "color": "#047857",
-                "title": "Afternoon Plays, Pantomime & Agatha Christie",
-                "prose": "Theatres shifted evening curtains earlier to 5pm so crowds caught home tubes before raids, backing uplifting classics like Shakespeare’s Henry V, pantomimes, and witty comedies."
+                "badge": "West End Stage",
+                "summary": "Noël Coward’s comedies ran for years while the Windmill Theatre stayed open proclaiming 'We Never Closed'.",
+                "title": "Matinees & The Windmill"
+              },
+              {
+                "badge": "Cinema & Music",
+                "summary": "Reopened cinemas showed In Which We Serve while Dame Myra Hess played National Gallery lunchtime concerts.",
+                "title": "Screen Dramas & Lunchtime Recitals"
               }
-            ]
+            ],
+            "discussion_prompt": "Was wartime nightlife reckless distraction or an essential way for Londoners to cope with daily fear?",
+            "layout": "matrix",
+            "eyebrow": "Wartime Leisure (1939–45)",
+            "title": "How Leisure Kept Londoners Resilient Under Bombs",
+            "placement": "stage",
+            "prose_hash": "991087cbbb52"
           }
         },
         {
@@ -25732,38 +25553,34 @@ export default {
           "level_4": "Though Londoners never broke into mass surrender as pre-war fears predicted, Home Intelligence and Mass Observation reports showed real morale cracks: exhaustion, bitter anger at poor East End shelters, black-market buying, and blackout looting.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Does evidence of looting and shelter protests disprove the 'Blitz Spirit', or redefine what endurance meant?",
+            "layout": "clash",
             "eyebrow": "Blitz Morale Reality Check",
-            "title": "Whitehall Panic Fears vs Everyday London Reality",
-            "default_index": 0,
-            "caption": "Balance exaggerated 1939 collapse predictions against real exhaustion, looting, and East End shelter protests.",
-            "so_what": "London neither panicked into surrender nor smiled cheerfully without complaint; endurance came from stubborn routine and anger demanding fairness.",
-            "steps": [
+            "rows": [
               {
-                "tab_label": "1. Wrong 1939 Fear",
-                "date": "Pre-War Myth",
-                "badge": "Zero Surrender",
-                "color": "#047857",
-                "title": "Mass Hysterical Collapse Never Happened",
-                "prose": "Pre-war Whitehall planners feared aerial bombing would trigger three million psychiatric casualties and panic-stricken surrender—yet bombed factories kept running and Londoners held firm."
+                "a": "Experts feared hysterical collapse would shut factories and force instant surrender.",
+                "b": "No collapse occurred; Londoners kept working through bombing and disruption.",
+                "criterion": "Mass Panic"
               },
               {
-                "tab_label": "2. Real Strains Exposed",
-                "date": "Home Intelligence",
-                "badge": "2,500+ Looting Cases",
-                "color": "#b91c1c",
-                "title": "Fatigue, Black Markets & Shelter Class Anger",
-                "prose": "Secret Home Intelligence logs recorded grim cracks: black-market trading, over 2,500 blackout looting cases in 1940 alone, and angry Stepney crowds booing unequal West End hotel shelters."
+                "a": "Cheerful 'Blitz Spirit' posters suggested painless, smiling heroics everywhere.",
+                "b": "Exhaustion caused 2,500+ blackout looting cases in 1940 and black-market trading.",
+                "criterion": "Public Cheerfulness"
               },
               {
-                "tab_label": "3. Gritty Endurance",
-                "date": "Everyday Coping",
-                "badge": "Beyond Heroics",
-                "color": "#1d4ed8",
-                "title": "Work, Cinema, Dancehalls & Fair Rations",
-                "prose": "Londoners were neither fearless superheroes nor broken victims: exhausted citizens vented real frustration yet leaned on jobs, pubs, dancehalls, and fair rationing to endure."
+                "a": "Official messaging implied all citizens shared danger and protection equally.",
+                "b": "Stepney crowds booed slow relief and protested unequal West End hotel shelters.",
+                "criterion": "Class Unity"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Pre-War Myth & Posters",
+              "b": "Home Intelligence Reality"
+            },
+            "outcome": "Londoners endured not through fearless smiles, but via work, leisure, and fair rationing.",
+            "title": "Official Fears & Posters vs Everyday London Reality",
+            "placement": "stage",
+            "prose_hash": "2c589cb64830"
           }
         }
       ],
@@ -27099,46 +26916,34 @@ export default {
           "level_4": "Without back gardens, working-class East Enders formed groups like the Bethnal Green Bombed Sites Producers Association—clearing blast rubble with War Debris lorries to raise rabbits, chickens, and American beans on bombed terrace gaps.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Resourceful City Survival",
-            "title": "Four Ways Londoners Turned Concrete Spaces Into Wartime Larders",
-            "default_index": 0,
-            "caption": "See how rich parks, ancient fortress ditches, back-street bomb sites, and wireless shows solved urban hunger.",
-            "so_what": "Shared digging united Mayfair squares and East End bomb craters in practical everyday patriotism alongside strict ration books.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Historic Moats",
-                "date": "June 1940+",
-                "badge": "Tower of London",
-                "color": "#047857",
-                "title": "Beefeaters & Warders Dig the Medieval Fortress Moat",
-                "prose": "By June 1940, historic dry lawns wrapping the Tower of London produced crisp neat rows of wartime cabbages, leeks, and potatoes tended by garrison yeoman warders."
+                "badge": "Royal Parks & Moat",
+                "summary": "Hyde Park, Kensington Gardens, and the Tower’s dry medieval moat grew wartime potatoes and carrots.",
+                "title": "Hyde Park & Tower of London"
               },
               {
-                "tab_label": "2. Parks & Pigs",
-                "date": "1940–45",
-                "badge": "Victoria Park",
-                "color": "#b45309",
-                "title": "Allotments & Municipal Pig Farms in Bethnal Green",
-                "prose": "Public parks across Hyde Park, Kensington Gardens, and Bethnal Green’s Victoria Park carved lawns into plots—raising pigs on household kitchen peelings inside East End parks."
+                "badge": "East End Park",
+                "summary": "Bethnal Green’s Victoria Park hosted vegetable allotments alongside a municipal pig farm fed on kitchen waste.",
+                "title": "Victoria Park Plots & Pigs"
               },
               {
-                "tab_label": "3. Bomb-Site Plots",
-                "date": "1942–43",
-                "badge": "17 June 1943 Tour",
-                "color": "#1d4ed8",
-                "title": "Bethnal Green Bombed Sites Producers Association",
-                "prose": "Where terraced East End houses lacked gardens, families borrowed War Debris lorries to clear brick rubble and grew American seed beans plus hutches of rabbits—inspected proudly by Queen Elizabeth in June 1943."
+                "badge": "Bomb Craters",
+                "summary": "Locals cleared rubble using War Debris lorries to farm craters, inspected by Queen Elizabeth in June 1943.",
+                "title": "Bethnal Green Bombed Sites"
               },
               {
-                "tab_label": "4. Radio Guides",
-                "date": "Sundays 1941+",
-                "badge": "Leaflet No. 1",
-                "color": "#6d28d9",
-                "title": "Ministry Leaflets & BBC \"In Your Garden\" Shows",
-                "prose": "Because city clerks barely knew how to plant onions, Leaflet No. 1 diagrams, Hyde Park demonstration plots, and Sunday BBC radio tips guided novices weekly."
+                "badge": "State Guidance",
+                "summary": "Leaflet No. 1, Hyde Park model plots, and BBC 'In Your Garden' broadcasts taught city novices.",
+                "title": "Leaflets, Model Plots & BBC"
               }
-            ]
+            ],
+            "discussion_prompt": "Did London’s urban allotments matter more for saving shipping space or for boosting wartime morale?",
+            "layout": "matrix",
+            "eyebrow": "‘Dig for Victory’ in London",
+            "title": "Four Ways Londoners Turned Urban Spaces Into Farms",
+            "placement": "stage",
+            "prose_hash": "099a05e50c51"
           }
         },
         {
@@ -27157,38 +26962,40 @@ export default {
           "level_4": "Staying Royal Family and Cabinet War Rooms preserved vital authority and symbolic equality of sacrifice, while practical ‘Dig for Victory’ use of parks, moats, and bomb sites saved shipping space and sustained working morale.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Which layer mattered most to London’s survival to May 1945: symbolic royal leadership or practical food logistics?",
+            "right_flow": "Practical food & endurance",
+            "layout": "pyramid",
             "eyebrow": "Evaluating London’s Response",
-            "title": "How Symbolism and Practical Logistics Worked Together",
-            "default_index": 0,
-            "caption": "Combine morale solidarity from Whitehall and the Palace with concrete command bunkers and urban allotments.",
-            "so_what": "Shared visible solidarity kept morale steady while secret Cabinet War Rooms and extra allotments assured physical survival through VE Day.",
-            "steps": [
+            "left_flow": "Visible solidarity & command",
+            "tiers": [
               {
-                "tab_label": "1. Visible Solidarity",
-                "date": "1940–1945",
-                "badge": "Morale Shield",
-                "color": "#b45309",
-                "title": "Royal Visits & Churchill Steadied Public Nerve",
-                "prose": "King George VI and Queen Elizabeth staying through Buckingham Palace bombings and Churchill walking East End bomb craters convinced ordinary citizens that danger was shared at the top."
+                "rank": "Tier 1",
+                "title": "Monarchy & Prime Minister",
+                "role": "King George VI, Queen Elizabeth, and Churchill stayed in bombed London, uniting citizens through VE Day.",
+                "badge": "Symbolic Solidarity"
               },
               {
-                "tab_label": "2. Concrete Command",
-                "date": "Whitehall Bunker",
-                "badge": "Survival Engine",
-                "color": "#1d4ed8",
-                "title": "Cabinet War Rooms & Practical Allotments",
-                "prose": "Behind public morale, the protected underground Map Room directed Allied armies round the clock while turning Victoria Park, square lawns, and crater gardens painted by Adrian Allinson into food plots."
+                "rank": "Tier 2",
+                "title": "Westminster & Cabinet War Rooms",
+                "role": "MPs met at Church House while the underground Map Room directed global war around the clock.",
+                "badge": "Bunker Command"
               },
               {
-                "tab_label": "3. Gritty Realism to VE Day",
-                "date": "8 May 1945",
-                "badge": "Whitehall Cheers",
-                "color": "#047857",
-                "title": "Backbreaking Clay Soil Yet Shared Victory Bond",
-                "prose": "Mass Observation captured gripes over pricey seeds and heavy rubble digging alongside thriving harvests—culminating in packed Whitehall crowds cheering the King and Churchill on VE Day."
+                "rank": "Tier 3",
+                "title": "Parks, Leaflets & Radio",
+                "role": "Allotments in Victoria Park and central squares painted by Adrian Allinson boosted vital calories.",
+                "badge": "City Logistics"
+              },
+              {
+                "rank": "Tier 4",
+                "title": "East End Crater Gardeners",
+                "role": "Despite expensive seeds and backbreaking rubble soil noted by Mass Observation, locals grew food.",
+                "badge": "Grassroots Grit"
               }
-            ]
+            ],
+            "title": "How Leadership & Grassroots Action Secured Survival",
+            "placement": "stage",
+            "prose_hash": "c098625fbfbf"
           }
         }
       ],
@@ -28524,38 +28331,34 @@ export default {
           "level_4": "Edexcel KT5.2 local sources include personal accounts, photographs, local newspapers, and local council records (LCC damage maps, ARP logs); national sources include government records, national newspapers, Mass Observation reports, newsreels, and memoirs.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Edexcel KT 5.2 Archival Directory",
-            "title": "Local vs National Sources: Strengths, Blind Spots & Specific Follow-Ups",
-            "default_index": 0,
-            "caption": "Master all nine official KT5.2 source categories so Q2(a) utility and Q2(b) 4-row follow-ups earn full marks every time.",
-            "so_what": "Never write \"books or the internet\" on Paper 1 Q2(b): match your exact question strictly to one named KT5.2 archival record type.",
-            "steps": [
+            "discussion_prompt": "Why are LCC Bomb Damage Maps often more reliable for physical impact than national newspapers or newsreels?",
+            "layout": "clash",
+            "eyebrow": "Paper 1 Section A Sources",
+            "rows": [
               {
-                "tab_label": "1. Local Sources (4)",
-                "date": "Street & Borough Lens",
-                "badge": "4 Official Types",
-                "color": "#047857",
-                "title": "Accounts, Photos, Local Papers & Local Council Records",
-                "prose": "Use personal accounts (letters/oral history) and photographs for lived detail; local newspapers (East London Advertiser) for immediate community impact; and local council records (Stepney/Poplar ARP minutes, LCC Bomb Damage Maps) for objective street-by-street shelter counts and structural blast maps."
+                "a": "Local council records and LCC Bomb Damage Maps drawn by surveyors for real repairs.",
+                "b": "Whitehall government records revealing central Cabinet decisions and official policy.",
+                "criterion": "Official Records"
               },
               {
-                "tab_label": "2. National Sources (5)",
-                "date": "Whitehall & Society Lens",
-                "badge": "5 Official Types",
-                "color": "#1d4ed8",
-                "title": "Gov Records, National Press, Mass Observation, Newsreels & Memoirs",
-                "prose": "Use government records (Cabinet Minutes, Ministry of Health reports, TNA HO files) for policy; national newspapers (The Times/Daily Mirror) and newsreels for censored public mood; memoirs (Colville) for hindsight insights; and Mass Observation reports for candid street diaries and morale rumours."
+                "a": "Local photographs and papers like the East London Advertiser covering street impact.",
+                "b": "National newspapers and cinema newsreels shaped by censorship and morale aims.",
+                "criterion": "Press & Media"
               },
               {
-                "tab_label": "3. Strengths & Limits",
-                "date": "Q2(a) Utility Test",
-                "badge": "Content + Context + Provenance",
-                "color": "#b45309",
-                "title": "Evaluating Every Source Against the Exact Enquiry",
-                "prose": "A \"biased\" propaganda poster or staged milkman photo is STILL highly useful if your question asks how government tried lifting morale—every evaluation ties Content (\"what it shows\"), Context (\"match with 1940–45 facts\"), and Provenance (\"why/when created\")."
+                "a": "Personal accounts capturing direct lived family and neighbourhood experiences.",
+                "b": "Secret Mass Observation diaries and post-war memoirs framing wider national morale.",
+                "criterion": "Personal Voices"
               }
-            ]
+            ],
+            "sides": {
+              "a": "4 Local Source Types",
+              "b": "5 National Source Types"
+            },
+            "outcome": "Combining local street accuracy with national records prevents one-sided historical enquiries.",
+            "title": "Local Street Archives vs National Wartime Records",
+            "placement": "stage",
+            "prose_hash": "b1d4f7adf18d"
           }
         },
         {
@@ -28574,38 +28377,34 @@ export default {
           "level_4": "For Q2(a), judge both Source A and B separately on Content, London context, and Provenance strengths/limitations against the exact enquiry; for Q2(b), link a specific source detail -> targeted question -> named local/national archive -> concrete evidence expected.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "1HI0/12 Section A Blueprint",
-            "title": "How to Score Full Marks on Q1, Q2(a) & Q2(b)",
-            "default_index": 0,
-            "caption": "Step cleanly through Paper 1 Section A’s three distinct mark-scheme skills for London and the Second World War.",
-            "so_what": "Link Content, Context, and Provenance for Q2(a), and chain one exact detail into a real primary archive for Q2(b).",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Q2(a) Three Pillars",
-                "date": "8 Marks",
-                "badge": "Content + NOP",
-                "color": "#1d4ed8",
-                "title": "Analyse Source A & B Without Generalisations",
-                "prose": "Each Q2(a) paragraph must weigh Source Content against accurate London context and Provenance strengths or limits tailored directly to the specific enquiry question."
+                "badge": "Q2(a) Utility",
+                "summary": "Weave source details with accurate London historical context and provenance strengths or limits.",
+                "title": "Content, Context and NOP"
               },
               {
-                "tab_label": "2. Bias Still Useful",
-                "date": "Provenance Key",
-                "badge": "Enquiry Match",
-                "color": "#b45309",
-                "title": "Propaganda Reveals Official Morale Aims",
-                "prose": "Even heavily staged photos like Fred Morley’s 1940 cheerful milkman or upbeat posters stay highly useful whenever an enquiry examines how the Ministry of Information tried to boost morale."
+                "badge": "Q2(a) Bias",
+                "summary": "When investigating official morale aims, staged propaganda bias itself provides direct primary evidence.",
+                "title": "Staged Propaganda Stays Useful"
               },
               {
-                "tab_label": "3. Q2(b) Four-Step Chain",
-                "date": "4 Marks",
-                "badge": "Specific Archive",
-                "color": "#047857",
-                "title": "Detail -> Question -> KT5.2 Archive -> Expected Proof",
-                "prose": "Quote one concrete detail, ask a question testing it, name an authentic local or national primary source (never textbooks or the internet), and state the exact figures or facts it would show."
+                "badge": "Q2(b) Steps 1–2",
+                "summary": "Copy one exact short quote or detail and ask a question testing that detail.",
+                "title": "Quote Detail and Question"
+              },
+              {
+                "badge": "Q2(b) Steps 3–4",
+                "summary": "Pick a concrete Section A primary archive, never textbooks or the internet, and state expected evidence.",
+                "title": "Primary Archive and Evidence"
               }
-            ]
+            ],
+            "discussion_prompt": "Why is Fred Morley’s posed milkman photograph still useful when investigating official Blitz morale aims?",
+            "layout": "matrix",
+            "eyebrow": "Paper 1 Section A Mastery",
+            "title": "Scoring 16/16 on Q2(a) and Q2(b)",
+            "placement": "stage",
+            "prose_hash": "825ba3fd2c8c"
           }
         }
       ],

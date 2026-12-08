@@ -269,82 +269,29 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Rainforest Survival Kit: Water Storage, Terraces and Three Sisters Crops",
-            "default_index": 0,
-            "caption": "Tap each tab to see how Maya engineers and farmers fed tens of thousands of townspeople without metal ploughs or wheeled carts.",
-            "items": [
+            "discussion_prompt": "Which Maya invention would help your town most during a dry summer, and why?",
+            "placement": "stage",
+            "layout": "matrix",
+            "title": "How Maya Farmers Tamed Water and Soil",
+            "eyebrow": "Rainforest Survival Kit",
+            "cards": [
               {
-                "tab_label": "1. Cenotes and Chultuns",
-                "title": "Saving Water Over Porous Limestone",
-                "dates": "c. 1000 BC–AD 900 • Yucatán and Tikal",
-                "badge": "Water Engineering",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "metrics": [
-                  {
-                    "label": "The Rock Challenge",
-                    "value": "Rain sank straight through porous limestone, leaving long dry seasons"
-                  },
-                  {
-                    "label": "Northern Yucatán",
-                    "value": "Towns drew cool freshwater from deep natural cenote sinkholes"
-                  },
-                  {
-                    "label": "Rainforest Tikal",
-                    "value": "Masons lined giant stone reservoirs and underground chultuns with plaster"
-                  }
-                ],
-                "takeaway": "Waterproof lime plaster turned rainy-season storms into safe year-round drinking supplies for tens of thousands of city residents."
+                "badge": "Water",
+                "summary": "Deep cenotes, plastered reservoirs at Tikal, and underground chultuns stored monsoon rain.",
+                "title": "Cenotes and Stone Reservoirs"
               },
               {
-                "tab_label": "2. Terraces and Wetlands",
-                "title": "Shaping Hillsides and Swampy Valleys",
-                "dates": "c. 1000 BC–AD 900 • Lowlands and Hills",
-                "badge": "Land Engineering",
-                "color": "#0d9488",
-                "bg_color": "rgba(13, 148, 136, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Steep Hillsides",
-                    "value": "Stone-walled stepped terraces stopped monsoon storms washing soil away"
-                  },
-                  {
-                    "label": "Swampy Lowlands",
-                    "value": "Farmers dug drainage canals and piled mud high into fertile raised fields"
-                  },
-                  {
-                    "label": "Tools Used",
-                    "value": "Built entirely by hand with stone blades and digging sticks—no iron ploughs"
-                  }
-                ],
-                "takeaway": "Instead of clearing flat plains with oxen, Maya farmers engineered steep slopes and marshy hollows into rich garden plots."
+                "badge": "Land",
+                "summary": "Farmers built raised wetland fields and carved stepped terraces onto hillsides.",
+                "title": "Terraces and Raised Fields"
               },
               {
-                "tab_label": "3. Three Sisters Mound",
-                "title": "Maize, Climbing Beans and Broad-Leaved Squash",
-                "dates": "Domesticated Before 2000 BC • Mesoamerica",
-                "badge": "Companion Farming",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Sister 1: Tall Maize",
-                    "value": "Grew sturdy upright stalks that gave climbing bean vines natural poles"
-                  },
-                  {
-                    "label": "Sister 2: Climbing Beans",
-                    "value": "Twisted up the cornstalks while their roots put vital nutrients back into soil"
-                  },
-                  {
-                    "label": "Sister 3: Wide Squash",
-                    "value": "Spread broad prickly leaves to shade damp earth and block hungry weeds"
-                  }
-                ],
-                "takeaway": "Planting maize, beans, and squash together kept soil rich harvest after harvest and gave every Maya family balanced daily food."
+                "badge": "Crops",
+                "summary": "Tall maize held climbing beans, bean roots enriched soil, and squash leaves blocked weeds.",
+                "title": "Three Sisters Companion Planting"
               }
-            ]
+            ],
+            "prose_hash": "cb17784320e4"
           }
         },
         {
@@ -5206,85 +5153,30 @@
             }
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Did the Maya Vanish? Tracing Change from AD 750 to Living Maya Today",
-            "default_index": 0,
-            "caption": "Slide across three historical eras to see why southern jungle plazas emptied around AD 900 while Maya cities and people endured.",
-            "stops": [
+            "discussion_prompt": "Which clue best proves the Maya people never vanished after AD 900?",
+            "continuity_anchor": "Today, Maya families farm maize, weave huipil blouses, and speak over thirty Mayan languages.",
+            "shift_nodes": [
               {
-                "short_label": "1. Peak Lowland Cities (AD 750)",
-                "label": "Peak Classic Lowland Cities (c. AD 750)",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "summary": "Southern rainforest city-states like Tikal, Palenque, and Copán bustled with tens of thousands of residents, plastered reservoirs, and royal stelae.",
-                "traits": [
-                  {
-                    "category": "Rulers and Monuments",
-                    "glyph": "leader",
-                    "value": "Holy K'uhul Ajaw kings raised tall limestone step-pyramids and carved calendar stelae"
-                  },
-                  {
-                    "category": "Water and Harvests",
-                    "glyph": "people",
-                    "value": "Waterproof reservoirs, chultuns, and Three Sisters farms fed busy stone cities"
-                  },
-                  {
-                    "category": "Trade Networks",
-                    "glyph": "law",
-                    "value": "Porters and river canoes carried cacao beans, jade, salt, cotton, and black obsidian"
-                  }
-                ]
+                "date": "AD 800–950",
+                "detail": "Drought, lost trees, and wars pushed families from Tikal, Palenque, and Copán.",
+                "title": "Southern Plazas Quiet"
               },
               {
-                "short_label": "2. Drought, Trees and War (c. AD 900)",
-                "label": "Drought, Deforestation and Warfare (c. AD 800–950)",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "summary": "Three linked causes struck southern cities together: multi-year droughts dried reservoirs, tree-felling eroded soil, and rival wars blocked trade.",
-                "traits": [
-                  {
-                    "category": "Climate and Soil",
-                    "glyph": "church",
-                    "value": "Severe droughts hit while burning timber for pyramid plaster stripped hillside trees"
-                  },
-                  {
-                    "category": "Rival City Warfare",
-                    "glyph": "leader",
-                    "value": "Fierce battles with obsidian spears cut trade trails and shook trust in southern kings"
-                  },
-                  {
-                    "category": "Families on the Move",
-                    "glyph": "people",
-                    "value": "Southern plazas fell quiet as farming families packed metates and moved towards water"
-                  }
-                ]
+                "date": "AD 950–1520",
+                "detail": "Families moved north to cenote cities like Chichén Itzá, Uxmal, and coastal Tulum.",
+                "title": "Northern Sea Cities"
               },
               {
-                "short_label": "3. Northern Cities and 7M Maya Today",
-                "label": "Northern Sea Cities and Seven Million Living Maya Today",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "summary": "The Maya never disappeared! Northern Yucatán cities boomed until the 1500s, and over seven million Maya people thrive proudly today.",
-                "traits": [
-                  {
-                    "category": "Postclassic North (AD 950–1520)",
-                    "glyph": "leader",
-                    "value": "Cenote cities like Chichén Itzá and cliffside Tulum traded salt, honey, and cotton by sea"
-                  },
-                  {
-                    "category": "Living Languages and Books",
-                    "glyph": "language",
-                    "value": "Over seven million Maya speak more than thirty Mayan languages and read ancient glyphs"
-                  },
-                  {
-                    "category": "Enduring Daily Skills",
-                    "glyph": "clothes",
-                    "value": "Families still farm golden maize and weave bright huipil cloth on backstrap looms"
-                  }
-                ]
+                "date": "AD 1500s–Today",
+                "detail": "Island towns resisted Spanish invaders until 1697, and over seven million Maya thrive today.",
+                "title": "Seven Million Today"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Change and Survival",
+            "title": "Did the Maya Vanish After AD 900?",
+            "prose_hash": "6d0e66ea114c"
           }
         }
       ],

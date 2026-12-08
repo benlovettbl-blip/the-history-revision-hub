@@ -485,40 +485,29 @@
           "text": "<p><span class=\"para-ref\">[2.1]</span> Wherever the Queen stayed—at Whitehall, Hampton Court, Greenwich, or Windsor—<strong>court life</strong> formed England’s true political nerve centre. Up to a thousand nobles, gentry, musicians, and servants crowded the presence chambers. To rise in wealth or status, ambitious families needed <strong>patronage</strong>: valuable royal jobs, tax-collecting posts, land grants, and knighthoods that Elizabeth guarded carefully.</p>\n<p><span class=\"para-ref\">[2.2]</span> Every summer, Elizabeth took court life onto the road through glittering <strong>royal progresses</strong> across southern and Midland counties. Riding in open carriages through cheering towns, she escaped London summer plague and visited noble mansions such as Kenilworth Castle. Progresses turned noblemen into eager, respectful hosts who paid huge banquet costs to keep the Queen’s goodwill.</p>",
           "prose_hash": "04baf8c0d076",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Interactive Court Machinery",
-            "title": "How Elizabeth Kept Nobles Loyal Without a Standing Army",
-            "default_index": 0,
-            "caption": "Tap through the three pillars of Elizabethan court control to see why nobles stayed loyal.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. The Royal Court",
-                "date": "500–1,000 People",
-                "badge": "Moving Centre of Power",
-                "color": "#b45309",
-                "title": "The Travelling Royal Court (Whitehall, Hampton Court & Greenwich)",
-                "prose": "Court life surrounded Elizabeth with roughly five hundred courtiers, servants, ambassadors, and guards. Whoever controlled access to the Queen’s Privy Chamber shaped policy, gossip, and career promotion.",
-                "so_what": "Elizabeth stayed at the centre of power without paying for a permanent royal army."
+                "badge": "Political Nerve Centre",
+                "summary": "Up to a thousand nobles, gentry and servants crowded presence chambers at Whitehall, Hampton Court, Greenwich or Windsor.",
+                "title": "The Royal Court"
               },
               {
-                "tab_label": "2. Patronage",
-                "date": "Offices & Titles",
-                "badge": "Reward & Competition",
-                "color": "#dc2626",
-                "title": "Royal Patronage & Controlled Rivalry",
-                "prose": "Only Elizabeth could hand out lucrative Crown offices, land leases, bishoprics, or trade monopolies. By balancing rival favourites carefully, she ensured no single noble family grew strong enough to rebel.",
-                "so_what": "Ambitious gentry competed for royal smiles instead of plotting treason."
+                "badge": "Reward and Competition",
+                "summary": "Elizabeth controlled royal jobs, tax-collecting posts, land grants and knighthoods, keeping ambitious families competing for her goodwill.",
+                "title": "Guarded Patronage"
               },
               {
-                "tab_label": "3. Royal Progresses",
-                "date": "Every Summer",
-                "badge": "Provincial Propaganda",
-                "color": "#0284c7",
-                "title": "Summer Royal Progresses Across Southern & Midland Shires",
-                "prose": "Each summer Elizabeth left plague-prone London with hundreds of wagons to stay at grand houses like Kenilworth and Burghley. Crowds cheered her gilded carriage while wealthy hosts paid ruinous entertainment bills.",
-                "so_what": "Progresses saved the Crown money while projecting majesty across English counties."
+                "badge": "Summer Tour",
+                "summary": "Summer county tours escaped London plague and made hosts at mansions like Kenilworth pay huge banquet costs.",
+                "title": "Royal Progresses"
               }
-            ]
+            ],
+            "discussion_prompt": "Which pillar—the royal court, patronage, or summer progresses—gave Elizabeth the strongest hold over ambitious nobles?",
+            "layout": "matrix",
+            "eyebrow": "Court Control",
+            "title": "How Elizabeth Kept Nobles Loyal Through Court, Patronage and Progresses",
+            "placement": "stage",
+            "prose_hash": "6c7eb47054ee"
           },
           "content": "<p><span class=\"para-ref\">[2.1]</span> Wherever the Queen stayed—at Whitehall, Hampton Court, Greenwich, or Windsor—<strong>court life</strong> formed England’s true political nerve centre. Up to a thousand nobles, gentry, musicians, and servants crowded the presence chambers. To rise in wealth or status, ambitious families needed <strong>patronage</strong>: valuable royal jobs, tax-collecting posts, land grants, and knighthoods that Elizabeth guarded carefully.</p>\n<p><span class=\"para-ref\">[2.2]</span> Every summer, Elizabeth took court life onto the road through glittering <strong>royal progresses</strong> across southern and Midland counties. Riding in open carriages through cheering towns, she escaped London summer plague and visited noble mansions such as Kenilworth Castle. Progresses turned noblemen into eager, respectful hosts who paid huge banquet costs to keep the Queen’s goodwill.</p>"
         },
@@ -1702,31 +1691,34 @@
           "text": "<p><span class=\"para-ref\">[2.1]</span> Unlike today’s permanent legislature, Tudor <strong>Parliament</strong> met only when the Queen called it. Across forty-four years Elizabeth summoned just thirteen sessions, lasting barely three years altogether. Parliament joined bishops and peers in the House of Lords with roughly four hundred gentry and merchants in the Commons. Usually both Houses cooperated smoothly whenever royal needs matched local priorities.</p>\n<p><span class=\"para-ref\">[2.2]</span> Elizabeth’s chief motive for calling Parliament was extraordinary <strong>taxation</strong>, known as subsidies. Ordinary Crown lands and customs duties covered peacetime bills, yet wars in Scotland, France, the Netherlands, and Ireland drained royal coffers. Because MPs held the purse strings over taxes and statute laws, Privy Councillors like Cecil and Hatton sat in Parliament to steer royal bills safely.</p>",
           "prose_hash": "76c4b1e9cc2a",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Crown Revenue & Commons Power",
-            "title": "Why Elizabeth Needed Parliament Mainly for Extraordinary Subsidies",
-            "default_index": 0,
-            "caption": "Tap to see how ordinary Crown rents differed from parliamentary war subsidies.",
-            "steps": [
+            "discussion_prompt": "Did Elizabeth's need for war subsidies weaken royal authority, or show how smoothly Crown and Commons cooperated?",
+            "layout": "clash",
+            "eyebrow": "Crown and Parliament",
+            "rows": [
               {
-                "tab_label": "1. Ordinary Income",
-                "date": "Peacetime Revenue",
-                "badge": "Without Parliament",
-                "color": "#0369a1",
-                "title": "Crown Lands, Customs Duties & Feudal Dues",
-                "prose": "By running an austere peacetime budget through Lord Burghley’s Exchequer, Elizabeth covered ordinary palace and court bills using royal rents and woollen customs without asking MPs.",
-                "so_what": "Kept Elizabeth politically independent for years between sessions."
+                "a": "Crown lands and customs duties covered ordinary peacetime royal bills.",
+                "b": "Wars in Scotland, France, the Netherlands and Ireland required subsidies.",
+                "criterion": "Income Source"
               },
               {
-                "tab_label": "2. Extraordinary Subsidies",
-                "date": "War & Emergencies",
-                "badge": "Commons Purse Power",
-                "color": "#b45309",
-                "title": "Parliamentary Tax Grants (13 Sessions)",
-                "prose": "When conflicts in Scotland, France, the Netherlands, and Ireland emptied the Exchequer, Elizabeth summoned MPs to grant emergency subsidy taxes and pass nationwide statutes.",
-                "so_what": "Tax leverage gave Commons MPs real bargaining confidence."
+                "a": "Elizabeth summoned just thirteen sessions across forty-four years (barely three years).",
+                "b": "Roughly four hundred Commons MPs controlled taxes and nationwide statute laws.",
+                "criterion": "Calling Sessions"
+              },
+              {
+                "a": "The Queen chose when Parliament met and cooperated on local priorities.",
+                "b": "Councillors Cecil and Hatton sat in Parliament to steer royal bills.",
+                "criterion": "Management"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Royal Independence (Peacetime)",
+              "b": "Commons Leverage (Wartime)"
+            },
+            "outcome": "Parliament remained occasional yet essential whenever foreign wars drained royal coffers.",
+            "title": "Ordinary Revenue vs Extraordinary Parliamentary Subsidies",
+            "placement": "stage",
+            "prose_hash": "8da7913a3a28"
           },
           "content": "<p><span class=\"para-ref\">[2.1]</span> Unlike today’s permanent legislature, Tudor <strong>Parliament</strong> met only when the Queen called it. Across forty-four years Elizabeth summoned just thirteen sessions, lasting barely three years altogether. Parliament joined bishops and peers in the House of Lords with roughly four hundred gentry and merchants in the Commons. Usually both Houses cooperated smoothly whenever royal needs matched local priorities.</p>\n<p><span class=\"para-ref\">[2.2]</span> Elizabeth’s chief motive for calling Parliament was extraordinary <strong>taxation</strong>, known as subsidies. Ordinary Crown lands and customs duties covered peacetime bills, yet wars in Scotland, France, the Netherlands, and Ireland drained royal coffers. Because MPs held the purse strings over taxes and statute laws, Privy Councillors like Cecil and Hatton sat in Parliament to steer royal bills safely.</p>"
         },
@@ -5226,40 +5218,40 @@
           "text": "<p><span class=\"para-ref\">[1.1]</span> Elizabethan people believed God ordered all creation inside a strict ladder called the <strong>Great Chain of Being</strong>. At the peak sat the Queen and roughly fifty titled noble families. Beneath this wealthy <strong>elite</strong> stood country gentlemen, yeomen farmers, craftsmen, and the vast mass of the <strong>labouring poor</strong>. Challenging one’s fixed rank was treated as sin against heaven itself.</p>\n<p><span class=\"para-ref\">[1.2]</span> Everyday <strong>living standards</strong> reflected this steep social divide. Wealthy landowners dined on spiced venison, swan, roast beef, sweet marzipan, and imported wine while wearing velvet. By contrast, farm labourers lived in smoky two-room cottages. They ate coarse rye bread and pea pottage, drank weak ale, and rarely tasted fresh butchered meat.</p>",
           "prose_hash": "fa620025e259",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Interactive Social Ladder",
-            "title": "Inside the Elizabethan Great Chain of Being",
-            "default_index": 0,
-            "caption": "Tap each social rank to compare how living standards differed across Elizabeth’s kingdom.",
-            "steps": [
+            "discussion_prompt": "Why did treating social rank as God-given order make inequality harder for Elizabethan labourers to challenge?",
+            "right_flow": "Rising wealth gap",
+            "layout": "pyramid",
+            "eyebrow": "Social Hierarchy",
+            "left_flow": "God-given authority",
+            "tiers": [
               {
-                "tab_label": "1. Nobles & Gentry",
-                "date": "Top 5% of England",
-                "badge": "Wealthy Elite",
-                "color": "#b45309",
-                "title": "Titled Peers and Country Gentlemen",
-                "prose": "Around fifty noble families held great titles, supported beneath them by thousands of gentry squires who owned country manors, hired servants, and ran county courts.",
-                "so_what": "Falling monastic land into private hands enriched this elite dramatically."
+                "rank": "Peak",
+                "title": "Queen and Nobles",
+                "role": "Sat at the top of God's ladder above all English subjects.",
+                "badge": "~50 Families"
               },
               {
-                "tab_label": "2. Yeomen & Merchants",
-                "date": "Middling Sort",
-                "badge": "Growing Comfort",
-                "color": "#0369a1",
-                "title": "Freehold Farmers and Town Traders",
-                "prose": "Prosperous yeomen farmers and urban cloth merchants benefited from rising grain and wool prices, adding brick chimneys, glass panes, pewter plates, and feather beds to their homes.",
-                "so_what": "Middling families saw the steepest everyday jump in household comfort."
+                "rank": "Upper",
+                "title": "Country Gentlemen",
+                "role": "Dined on spiced venison, swan, marzipan and wine while wearing velvet.",
+                "badge": "Wealthy Landowners"
               },
               {
-                "tab_label": "3. Labouring Poor",
-                "date": "Over Half the Nation",
-                "badge": "Hardship & Hunger",
-                "color": "#991b1b",
-                "title": "Farm Day-Labourers, Cottagers and Servants",
-                "prose": "Daily labourers owned no land, rented one-room mud-and-timber cottages, and spent nearly eighty per cent of their weekly wages on coarse barley or rye bread and vegetable pottage.",
-                "so_what": "When harvests failed in the 1590s, wage workers fell rapidly into hunger."
+                "rank": "Middle",
+                "title": "Yeomen and Craftsmen",
+                "role": "Stood above landless workers inside a strict rank considered sin to challenge.",
+                "badge": "Middling Ranks"
+              },
+              {
+                "rank": "Base",
+                "title": "Labouring Poor",
+                "role": "Ate coarse rye bread and pea pottage in smoky two-room cottages.",
+                "badge": "Vast Mass"
               }
-            ]
+            ],
+            "title": "The Elizabethan Great Chain of Being",
+            "placement": "stage",
+            "prose_hash": "ec9d0ae9f8c0"
           },
           "content": "<p><span class=\"para-ref\">[1.1]</span> Elizabethan people believed God ordered all creation inside a strict ladder called the <strong>Great Chain of Being</strong>. At the peak sat the Queen and roughly fifty titled noble families. Beneath this wealthy <strong>elite</strong> stood country gentlemen, yeomen farmers, craftsmen, and the vast mass of the <strong>labouring poor</strong>. Challenging one’s fixed rank was treated as sin against heaven itself.</p>\n<p><span class=\"para-ref\">[1.2]</span> Everyday <strong>living standards</strong> reflected this steep social divide. Wealthy landowners dined on spiced venison, swan, roast beef, sweet marzipan, and imported wine while wearing velvet. By contrast, farm labourers lived in smoky two-room cottages. They ate coarse rye bread and pea pottage, drank weak ale, and rarely tasted fresh butchered meat.</p>"
         },
@@ -5311,31 +5303,34 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Later writers praised Elizabeth’s reign as a romantic <strong>‘Golden Age’</strong> of peace, poetry, and national pride. Court festivals, portrait symbolism, and writers such as Edmund Spenser encouraged subjects to view Elizabeth as \"Gloriana\", bringing harmony after Mary I’s burnings. England genuinely escaped the bloody religious civil wars tearing France apart, while architecture, music, and drama scaled heights unmatched before.</p>\n<p><span class=\"para-ref\">[5.2]</span> Modern historians, however, stress how unevenly this wealth was shared. Rising population and falling silver value drove relentless food inflation, halving the real spending power of farm wages between 1550 and 1600. Deadly plague epidemics shut London streets repeatedly, religious dissenters faced heavy fines or execution, and 1590s famine starved northern parishes—making England a golden age chiefly for the <strong>wealthy elite</strong>.</p>",
           "prose_hash": "5dc8d372e706",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Historical Interpretation Weigh-Up",
-            "title": "Testing the Elizabethan ‘Golden Age’ Claim",
-            "default_index": 0,
-            "caption": "Compare the achievements celebrated in royal propaganda against everyday realities.",
-            "steps": [
+            "discussion_prompt": "Whose evidence matters more when judging an era as a 'Golden Age'—gentry builders and poets, or struggling farm labourers?",
+            "layout": "clash",
+            "eyebrow": "Historical Debate",
+            "rows": [
               {
-                "tab_label": "Case FOR a Golden Age",
-                "date": "Culture & Stability",
-                "badge": "Elite Achievement",
-                "color": "#047857",
-                "title": "Architecture, Drama, Trade and Relative Peace",
-                "prose": "England avoided brutal foreign religious civil wars, expanded overseas voyages, built Hardwick Hall, raised male gentry literacy, and produced Shakespeare’s plays and brilliant portrait art.",
-                "so_what": "For landlords, merchants, and playwrights, opportunities expanded rapidly."
+                "a": "Gentry built Hardwick Hall; yeomen added glass windows and hearths.",
+                "b": "Food inflation halved farm wages' spending power (1550–1600).",
+                "criterion": "Living Standards"
               },
               {
-                "tab_label": "Case AGAINST a Golden Age",
-                "date": "Poverty & Tension",
-                "badge": "Hidden Hardship",
-                "color": "#b91c1c",
-                "title": "Inflation, Famine, War Costs and Persecution",
-                "prose": "Real wages halved across the century, four harvests failed in 1594–97, plague killed thousands in London, Catholic priests were executed, and bloody English conquest scarred Ireland.",
-                "so_what": "Ordinary labourers often endured falling living standards behind palace splendour."
+                "a": "Over seventy grammar schools, Spenser's poetry, music and drama flourished.",
+                "b": "Poor children worked at seven; most girls lacked formal schooling.",
+                "criterion": "Culture and Schooling"
+              },
+              {
+                "a": "England avoided the bloody religious civil wars dividing France.",
+                "b": "Plague shut London, dissenters faced execution and 1590s famine struck.",
+                "criterion": "Peace and Crisis"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Case FOR a Golden Age",
+              "b": "Case AGAINST a Golden Age"
+            },
+            "outcome": "Prosperity transformed elite and middling lives while millions endured inflation, disease and hunger.",
+            "title": "Testing the Elizabethan 'Golden Age': Myth vs Reality",
+            "placement": "post_stage_5",
+            "prose_hash": "ce7dd051ecab"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Later writers praised Elizabeth’s reign as a romantic <strong>‘Golden Age’</strong> of peace, poetry, and national pride. Court festivals, portrait symbolism, and writers such as Edmund Spenser encouraged subjects to view Elizabeth as \"Gloriana\", bringing harmony after Mary I’s burnings. England genuinely escaped the bloody religious civil wars tearing France apart, while architecture, music, and drama scaled heights unmatched before.</p>\n<p><span class=\"para-ref\">[5.2]</span> Modern historians, however, stress how unevenly this wealth was shared. Rising population and falling silver value drove relentless food inflation, halving the real spending power of farm wages between 1550 and 1600. Deadly plague epidemics shut London streets repeatedly, religious dissenters faced heavy fines or execution, and 1590s famine starved northern parishes—making England a golden age chiefly for the <strong>wealthy elite</strong>.</p>"
         }
@@ -6526,40 +6521,33 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Deeply split <strong>attitudes to the theatre</strong> ran straight down English society. Playhouses survived only through decisive <strong>support from court</strong>. Queen Elizabeth watched plays joyfully every Christmas at Whitehall, appointing her Master of the Revels to read scripts for loyalty before licensing companies. Ministers recognised that public plays glorifying English kings like <em>Henry V</em> stirred national pride cheaply—and allowed noble patrons to showcase prestige.</p>\n<p><span class=\"para-ref\">[5.2]</span> Outside court walls, fierce <strong>opposition from Puritans</strong> and fear among <strong>London authorities</strong> never faded. Puritan preachers condemned stages as dens of sin promoting Sabbath-breaking and cross-dressing boys. Meanwhile, London’s Lord Mayor hated apprentices skipping workshops and noisy crowds attracting pickpockets. Yet stages stayed open unless severe bubonic plague forced the Privy Council to pause plays.</p>",
           "prose_hash": "cf3380ffb476",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Interactive Attitude Balance",
-            "title": "Two Sides of the Elizabethan Theatre Debate",
-            "default_index": 0,
-            "caption": "Explore why Elizabeth’s court championed drama while civic elders and Puritans fought to shut it.",
-            "steps": [
+            "discussion_prompt": "Why did Elizabeth protect public playhouses despite fierce objections from Puritan preachers and London's Lord Mayor?",
+            "layout": "clash",
+            "eyebrow": "Culture Debate",
+            "rows": [
               {
-                "tab_label": "Support from Court",
-                "date": "Queen & Privy Council",
-                "badge": "Royal Protection",
-                "color": "#047857",
-                "title": "Why Elizabeth and Ministers Backed Playhouses",
-                "prose": "Queen Elizabeth loved court performances at Christmas and Shrovetide, using Tudor history plays to glorify monarchy and keep crowds loyal while Privy Councillors shielded their favourite acting companies.",
-                "so_what": "Royal censorship via the Master of the Revels kept plays safe and licensed."
+                "a": "Plays like Henry V stirred national pride cheaply and glorified kings.",
+                "b": "Puritan preachers condemned playhouses as dens of sin and Sabbath-breaking.",
+                "criterion": "Loyalty and Morals"
               },
               {
-                "tab_label": "Opposition from Puritans",
-                "date": "Moral & Religious",
-                "badge": "Sin & Idleness",
-                "color": "#b45309",
-                "title": "Why Puritan Preachers Condemned Drama",
-                "prose": "Puritans denounced theatres as \"chapels of Satan\" because plays ran on Sundays, encouraged drunkenness and swearing, showed boys dressed as women, and distracted apprentices from Bible study.",
-                "so_what": "Preachers argued God sent London plague to punish playgoing."
+                "a": "Noble patrons gained prestige while Elizabeth enjoyed Christmas plays at Whitehall.",
+                "b": "Puritans hated cross-dressing boy actors; the Lord Mayor disliked apprentices skipping work.",
+                "criterion": "Actors and Audiences"
               },
               {
-                "tab_label": "London Authorities",
-                "date": "Mayor & Aldermen",
-                "badge": "Order & Plague",
-                "color": "#991b1b",
-                "title": "Why City Magistrates Feared Crowd Trouble",
-                "prose": "London’s Lord Mayor hated losing apprentices from work, feared political riots like Essex’s 1601 staging of Richard II, and saw packed pits spreading deadly bubonic plague and pickpockets.",
-                "so_what": "City bans forced theatres south to Southwark beyond Mayor jurisdiction."
+                "a": "The Master of the Revels checked scripts for loyalty before licensing.",
+                "b": "Crowds attracted pickpockets, so severe bubonic plague forced the Council to pause plays.",
+                "criterion": "Control and Closure"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Queen and Privy Council",
+              "b": "Puritans and London Authorities"
+            },
+            "title": "Attitudes to the Theatre: Court Support vs Bitter Opposition",
+            "placement": "stage",
+            "prose_hash": "bd6457ab6a66"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Deeply split <strong>attitudes to the theatre</strong> ran straight down English society. Playhouses survived only through decisive <strong>support from court</strong>. Queen Elizabeth watched plays joyfully every Christmas at Whitehall, appointing her Master of the Revels to read scripts for loyalty before licensing companies. Ministers recognised that public plays glorifying English kings like <em>Henry V</em> stirred national pride cheaply—and allowed noble patrons to showcase prestige.</p>\n<p><span class=\"para-ref\">[5.2]</span> Outside court walls, fierce <strong>opposition from Puritans</strong> and fear among <strong>London authorities</strong> never faded. Puritan preachers condemned stages as dens of sin promoting Sabbath-breaking and cross-dressing boys. Meanwhile, London’s Lord Mayor hated apprentices skipping workshops and noisy crowds attracting pickpockets. Yet stages stayed open unless severe bubonic plague forced the Privy Council to pause plays.</p>"
         }
@@ -7694,40 +7682,37 @@
           "text": "<p><span class=\"para-ref\">[2.1]</span> Changing farming practices deepened village distress. Seeking quick wool profits, greedy landowners enclosed shared open fields with hedges—a change called <strong>enclosure</strong>—and replaced crops with sheep. A single shepherd and dog could tend flocks across fields that once employed a dozen ploughmen, while landlords rack-rented remaining tenants off ancestral plots. When rows with Spain shut Antwerp cloth markets, cottage spinners lost spare income too.</p>\n<p><span class=\"para-ref\">[2.2]</span> At the same time, England still felt the shock of the <strong>dissolution of monasteries</strong> carried out by Henry VIII in the 1530s. Abbeys had fed passing travellers, nursed sick elderly villagers, and handed bread at abbey gates. Without monastic relief—and with unpaid wounded soldiers drifting home from European wars—ordinary towns suddenly faced desperate homeless strangers knocking at every door.</p>",
           "prose_hash": "3c85c74c02d4",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Structural Causes Breakdown",
-            "title": "How Land and Trade Changes Created Rural Homelessness",
-            "default_index": 0,
-            "caption": "Tap each structural pressure to see how it removed jobs or charity from ordinary parishes.",
-            "steps": [
+            "discussion_prompt": "Did enclosure or the closure of the monasteries do more to push rural families into homelessness?",
+            "nodes": [
               {
-                "tab_label": "1. Enclosure & Rack-Renting",
-                "date": "Sheep vs Ploughmen",
-                "badge": "Lost Village Jobs",
-                "color": "#b45309",
-                "title": "Fencing Open Fields for Profitable Wool",
-                "prose": "Wealthy landlords fenced common pastures into private sheep runs through enclosure, needing one shepherd where twenty ploughmen once worked, while raising tenant rents sharply.",
-                "so_what": "Displaced families became homeless vagrants seeking parish help."
+                "date": "1530s",
+                "title": "Monasteries Closed",
+                "detail": "Henry VIII's dissolution ended abbey food doles and sick-care for elderly villagers.",
+                "hinge": "Villages lost their safety net before farming changed."
               },
               {
-                "tab_label": "2. Dissolution Legacy",
-                "date": "1536–1540 Onward",
-                "badge": "Missing Safety Net",
-                "color": "#991b1b",
-                "title": "Loss of Monastic Charity and Hospitals",
-                "prose": "When Henry VIII closed monasteries in the 1530s, villages lost daily abbey bread doles, sickhouses, and cheap lodgings—leaving parishes without organised relief when population surged.",
-                "so_what": "Towns and government eventually had to replace church charity with poor taxes."
+                "date": "Farming",
+                "title": "Enclosure for Sheep",
+                "detail": "Hedged sheep runs replaced a dozen ploughmen with one shepherd while landlords rack-rented tenants.",
+                "hinge": "Displaced families lost plots just as cloth income fell."
               },
               {
-                "tab_label": "3. Cloth Slumps & Soldiers",
-                "date": "1560s–1590s",
-                "badge": "Urban Unemployment",
-                "color": "#0369a1",
-                "title": "Antwerp Trade Closures and Disbanded Troops",
-                "prose": "Trade rows with Spain closed Antwerp markets to English woollen cloth spinners, while demobilised wounded soldiers returned from France, the Netherlands, and Ireland with no pensions.",
-                "so_what": "Armed ex-soldiers begging on roads terrified gentry JPs."
+                "date": "Trade",
+                "title": "Antwerp Cloth Slump",
+                "detail": "Disputes with Spain closed Antwerp markets, costing cottage spinners spare income.",
+                "hinge": "Unpaid soldiers soon swelled the crowds on dusty roads."
+              },
+              {
+                "date": "Wars",
+                "title": "Returning Veterans",
+                "detail": "Unpaid wounded soldiers drifted home from European wars, leaving towns facing homeless strangers."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Structural Pressures",
+            "title": "How Land, Trade and Abbey Changes Left Villagers Homeless",
+            "placement": "stage",
+            "prose_hash": "ba3e70438a82"
           },
           "content": "<p><span class=\"para-ref\">[2.1]</span> Changing farming practices deepened village distress. Seeking quick wool profits, greedy landowners enclosed shared open fields with hedges—a change called <strong>enclosure</strong>—and replaced crops with sheep. A single shepherd and dog could tend flocks across fields that once employed a dozen ploughmen, while landlords rack-rented remaining tenants off ancestral plots. When rows with Spain shut Antwerp cloth markets, cottage spinners lost spare income too.</p>\n<p><span class=\"para-ref\">[2.2]</span> At the same time, England still felt the shock of the <strong>dissolution of monasteries</strong> carried out by Henry VIII in the 1530s. Abbeys had fed passing travellers, nursed sick elderly villagers, and handed bread at abbey gates. Without monastic relief—and with unpaid wounded soldiers drifting home from European wars—ordinary towns suddenly faced desperate homeless strangers knocking at every door.</p>"
         },
@@ -7766,40 +7751,34 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> By the late 1590s, the sheer <strong>seriousness of the problem</strong> forced bold national <strong>government action</strong>. Four bad harvests (1594–97) doubled wheat prices, wounded veterans begged along highways, and food riots broke out in Oxfordshire in 1596. Fearing revolt during Spanish war, Parliament codified 1597 measures into the <strong>1601 Elizabethan Poor Law</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Copying Norwich nationwide, the 1601 Act ordered every parish to appoint unpaid Overseers collecting a mandatory poor rate. Deserving elderly and sick villagers received food or shelter. Able jobless adults received parish wool or flax to earn wages, while refusers faced Houses of Correction. This clear framework lasted until 1834.</p>",
           "prose_hash": "c0210c6ee5b6",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "1601 Legislation Blueprint",
-            "title": "How Every Parish Operated the 1601 Poor Law",
-            "default_index": 0,
-            "caption": "Tap through the three pillars enforced by unpaid parish Overseers of the Poor.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Compulsory Poor Rate",
-                "date": "Every Parish Taxed",
-                "badge": "National Finance",
-                "color": "#1e3a8a",
-                "title": "Parish Overseers Collect Mandatory Rates",
-                "prose": "Unpaid local Overseers of the Poor—supervised by county JPs—assessed property owners weekly and jailed anyone refusing to pay the parish poor rate.",
-                "so_what": "Moved welfare permanently from optional charity to enforceable national tax."
+                "badge": "Compulsory Tax",
+                "summary": "Copied from Norwich, every parish appointed unpaid Overseers to collect a mandatory poor rate.",
+                "title": "Unpaid Parish Overseers"
               },
               {
-                "tab_label": "2. Relief & Apprenticeships",
-                "date": "Deserving & Able Poor",
-                "badge": "Food & Work",
-                "color": "#047857",
-                "title": "Food for the Weak, Flax and Wool for Workers",
-                "prose": "Elderly, sick, and orphaned people received cash doles, bread, or almshouse shelter; poor youths learned trades as apprentices; able unemployed adults received parish flax, hemp, or iron to work.",
-                "so_what": "Recognised for the first time that able adults could genuinely lack work."
+                "badge": "Deserving Poor",
+                "summary": "Deserving elderly and sick villagers received parish food or shelter during crises like 1594–97.",
+                "title": "Elderly and Sick"
               },
               {
-                "tab_label": "3. Houses of Correction",
-                "date": "Idle Poor",
-                "badge": "Deterrent Punishment",
-                "color": "#991b1b",
-                "title": "Whipping and Hard Labour for Refusers",
-                "prose": "Able beggars who refused parish work—or wandered outside their home parish without passes—were whipped back home or locked inside regional Houses of Correction to beat hemp.",
-                "so_what": "Balanced compassion for locals with strict deterrence against strangers."
+                "badge": "Work Relief",
+                "summary": "Unemployed villagers were given parish wool or flax to spin and earn honest wages.",
+                "title": "Able Jobless Adults"
+              },
+              {
+                "badge": "Deterrence",
+                "summary": "People who refused parish work faced Houses of Correction under a system lasting until 1834.",
+                "title": "Houses of Correction"
               }
-            ]
+            ],
+            "discussion_prompt": "Did the 1601 Poor Law show genuine compassion for hungry villagers, or mainly fear of food riots during war with Spain?",
+            "layout": "matrix",
+            "eyebrow": "National Reform",
+            "title": "How the 1601 Elizabethan Poor Law Worked in Every Parish",
+            "placement": "stage",
+            "prose_hash": "b120a809cd0f"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> By the late 1590s, the sheer <strong>seriousness of the problem</strong> forced bold national <strong>government action</strong>. Four bad harvests (1594–97) doubled wheat prices, wounded veterans begged along highways, and food riots broke out in Oxfordshire in 1596. Fearing revolt during Spanish war, Parliament codified 1597 measures into the <strong>1601 Elizabethan Poor Law</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Copying Norwich nationwide, the 1601 Act ordered every parish to appoint unpaid Overseers collecting a mandatory poor rate. Deserving elderly and sick villagers received food or shelter. Able jobless adults received parish wool or flax to earn wages, while refusers faced Houses of Correction. This clear framework lasted until 1834.</p>"
         }
@@ -8995,40 +8974,29 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Long-term change came less from risky piracy than from organised <strong>voyages and trade</strong>. Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic <strong>Muscovy Company</strong> (1555), Elizabeth signed treaties with Ottoman Sultan Murad III. Her 1581 <strong>Levant Company</strong> brought Middle Eastern silk, cotton, and currants directly into London.</p>\n<p><span class=\"para-ref\">[5.2]</span> On 31 December 1600, Queen Elizabeth signed the charter creating the <strong>East India Company</strong>. Over two hundred London merchants won sole English rights to trade across Asia past the Cape of Good Hope. James Lancaster’s 1601 expedition to Sumatra broke Portuguese spice monopolies, laying commercial roots for global empire.</p>",
           "prose_hash": "2d9364b8a1ef",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Interactive Trade Network",
-            "title": "England’s Three Great Elizabethan Trading Companies",
-            "default_index": 0,
-            "caption": "Tap each chartered company to see how England bypassed European blockades.",
-            "steps": [
+            "discussion_prompt": "Why did joint-stock companies like the East India Company achieve deeper long-term change than Drake's individual piracy?",
+            "layout": "ripple",
+            "eyebrow": "Global Trade",
+            "title": "From Risky Piracy to Global Joint-Stock Companies (1555–1601)",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. Muscovy Company (1555)",
-                "date": "Northern Route",
-                "badge": "Furs & Naval Hemp",
-                "color": "#0369a1",
-                "title": "Sailing Past Arctic Norway to Tsar Ivan IV’s Russia",
-                "prose": "England’s first major joint-stock company sold English woollen cloth in Moscow and brought back Arctic furs, beeswax, tallow, and vital hemp rope for Tudor naval shipyards.",
-                "so_what": "Proved shared investor stock could fund dangerous distant expeditions."
+                "detail": "Shared-cost joint-stock ventures opened Arctic Muscovy (1555) and Levant silk, cotton and currant trade via Ottoman treaties (1581).",
+                "horizon": "1555–1581 | Early Charters",
+                "title": "Muscovy and Levant Companies"
               },
               {
-                "tab_label": "2. Levant Company (1581)",
-                "date": "Mediterranean Route",
-                "badge": "Ottoman Alliance",
-                "color": "#b45309",
-                "title": "Direct Diplomacy with the Ottoman Sultan in Istanbul",
-                "prose": "Backed by Elizabeth’s letters to Sultan Murad III, English vessels bypassed Venice and traded cloth and tin directly for Persian silk, sweet currants, cotton, and eastern spices.",
-                "so_what": "Opened friendly Muslim-Christian trade ties while fighting Catholic Spain."
+                "detail": "Over two hundred London merchants won Asian trade rights; Lancaster's 1601 Sumatra voyage broke Portuguese spice monopolies.",
+                "horizon": "1600–1601 | Asian Breakthrough",
+                "title": "East India Company"
               },
               {
-                "tab_label": "3. East India Company (1600)",
-                "date": "31 December 1600",
-                "badge": "Asian Spices",
-                "color": "#047857",
-                "title": "Round the Cape of Good Hope to India and Indonesia",
-                "prose": "Granting 218 merchants a fifteen-year Asian monopoly, Elizabeth’s 1600 charter launched four ships led by James Lancaster straight into the pepper and spice ports of Sumatra and Java.",
-                "so_what": "Started over two centuries of English maritime dominance across Asia."
+                "detail": "Organised joint-stock companies replaced risky single-voyage piracy, laying lasting commercial foundations for global empire.",
+                "horizon": "Long-Term | Legacy",
+                "title": "Commercial Empire Roots"
               }
-            ]
+            ],
+            "prose_hash": "b2d93b6891eb"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Long-term change came less from risky piracy than from organised <strong>voyages and trade</strong>. Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic <strong>Muscovy Company</strong> (1555), Elizabeth signed treaties with Ottoman Sultan Murad III. Her 1581 <strong>Levant Company</strong> brought Middle Eastern silk, cotton, and currants directly into London.</p>\n<p><span class=\"para-ref\">[5.2]</span> On 31 December 1600, Queen Elizabeth signed the charter creating the <strong>East India Company</strong>. Over two hundred London merchants won sole English rights to trade across Asia past the Cape of Good Hope. James Lancaster’s 1601 expedition to Sumatra broke Portuguese spice monopolies, laying commercial roots for global empire.</p>"
         }
@@ -10206,40 +10174,35 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter <strong>recusancy laws</strong>. In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585 Priests Act made simply being an overseas priest in England high treason. Even lay helpers faced execution, like York wife <strong>Margaret Clitherow</strong> pressed to death in 1586.</p>\n<p><span class=\"para-ref\">[5.2]</span> Added to a 1593 law confining recusants within five miles of home, repression broke open political resistance. By 1600 under two per cent risked strict recusancy, while many attended parish church outwardly as \"church papists\". Crucially, when Spain’s Armada arrived in 1588, overwhelming majorities of English Catholics backed Queen Elizabeth loyally.</p>",
           "prose_hash": "ae4774115e4b",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Escalating Anti-Catholic Laws",
-            "title": "How Parliament Tightened the Screw (1571–1593)",
-            "default_index": 0,
-            "caption": "Tap each law to trace how penalties rose after Pius V’s 1570 Bull and the Jesuit mission.",
-            "steps": [
+            "discussion_prompt": "Did Parliament's escalating laws between 1581 and 1593 prevent Catholic rebellion, or punish largely loyal subjects unfairly?",
+            "shift_nodes": [
               {
-                "tab_label": "1. 1581 Act of Persuasion",
-                "date": "£20 Monthly Fine",
-                "badge": "Financial Ruin",
-                "color": "#b45309",
-                "title": "Multiplying Absence Fines Twentyfold",
-                "prose": "Parliament raised weekly Sunday absence fines from one shilling to twenty pounds per month—twenty times a farm worker’s yearly pay—and made converting to Rome high treason.",
-                "so_what": "Forced poor believers to attend Anglican church outwardly as \"church papists\"."
+                "date": "1559",
+                "detail": "Act of Uniformity fined weekly absence one shilling; most Catholics conformed quietly while praying at home.",
+                "title": "One-Shilling Fine"
               },
               {
-                "tab_label": "2. 1585 Priests Act",
-                "date": "Automatic Treason",
-                "badge": "Lethal Crackdown",
-                "color": "#991b1b",
-                "title": "Ordained Priests Treated as Traitors",
-                "prose": "Any Catholic priest ordained abroad since 1559 was ordered out within forty days; staying became automatic treason, while sheltering priests like York butcher’s wife Margaret Clitherow meant death.",
-                "so_what": "Over 180 priests and lay helpers died under Elizabeth’s anti-Catholic statutes."
+                "date": "1581",
+                "detail": "After the 1570 Papal Bull and 1580 Jesuit mission, recusancy fines leaped to twenty pounds monthly.",
+                "title": "Twenty-Pound Monthly Fines"
               },
               {
-                "tab_label": "3. 1593 Five Mile Act",
-                "date": "House Confinement",
-                "badge": "Total Containment",
-                "color": "#1e3a8a",
-                "title": "Confining Recusants Near Home Parishes",
-                "prose": "Convicted Catholic recusants were forbidden to travel more than five miles from their registered home without JP licence, preventing national conspiracy meetings.",
-                "so_what": "By 1603 less than two per cent of English people were strict open recusants."
+                "date": "1585–1586",
+                "detail": "The 1585 Priests Act made overseas priests traitors; lay helpers like Margaret Clitherow faced execution.",
+                "title": "Automatic Treason"
+              },
+              {
+                "date": "1593",
+                "detail": "Law confined recusants within five miles of home, leaving under two per cent open recusants by 1600.",
+                "title": "Five-Mile Confinement"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Laws vs Loyalty",
+            "title": "Escalating Anti-Catholic Laws Alongside Lasting Catholic Loyalty",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Despite harsh statutes, many became 'church papists' and overwhelming majorities of English Catholics backed Elizabeth loyally against the 1588 Armada.",
+            "prose_hash": "024835d7834d"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter <strong>recusancy laws</strong>. In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585 Priests Act made simply being an overseas priest in England high treason. Even lay helpers faced execution, like York wife <strong>Margaret Clitherow</strong> pressed to death in 1586.</p>\n<p><span class=\"para-ref\">[5.2]</span> Added to a 1593 law confining recusants within five miles of home, repression broke open political resistance. By 1600 under two per cent risked strict recusancy, while many attended parish church outwardly as \"church papists\". Crucially, when Spain’s Armada arrived in 1588, overwhelming majorities of English Catholics backed Queen Elizabeth loyally.</p>"
         }
@@ -11417,49 +11380,34 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> By 1590, clear <strong>limits</strong> confined the Puritan challenge. Extreme <strong>Separatists</strong>—first Robert Browne and later Henry Barrow and John Greenwood—left parishes to build independent congregations. Secret 1588–89 \"Martin Marprelate\" tracts mocked Anglican bishops coarsely. Sober Puritan MPs recoiled in disgust at such vulgar attacks during wartime Armada tension.</p>\n<p><span class=\"para-ref\">[5.2]</span> When Robert Dudley (1588) and Walsingham (1590) died, radicals lost vital Council shields. Parliament’s 1593 Act against Seditious Sectaries drove hundreds into Dutch exile and executed Barrow and Greenwood. Overall, Puritans failed to topple Elizabeth’s settlement because overwhelming majorities hated anarchy and valued Elizabeth’s protection against Catholic Spain.</p>",
           "prose_hash": "9a0ea84f8433",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Why Puritanism Stalled",
-            "title": "Four Reasons Elizabeth’s Middle Way Survived the Puritan Challenge",
-            "default_index": 0,
-            "caption": "Tap each factor explaining why Puritans never forced Elizabeth to abolish bishops or rewrite her Prayer Book.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Internal Divisions",
-                "date": "Moderates vs Radicals",
-                "badge": "Lack of Unity",
-                "color": "#0369a1",
-                "title": "Moderates Feared Breaking the National Church",
-                "prose": "Most Puritans were loyal parish clergy and MPs who wanted gentle reform from within—never joining extremists like Thomas Cartwright or radical Brownist Separatists breaking away.",
-                "so_what": "Moderate gentlemen refused to support defiance that looked like civil disorder."
+                "badge": "Divided Movement",
+                "summary": "Most Puritans accepted Elizabeth as Supreme Governor, distancing themselves from Cartwright's Presbyterians and tiny Separatist fringes.",
+                "title": "Moderates vs Radicals"
               },
               {
-                "tab_label": "2. Marprelate Backfire",
-                "date": "1588–1589",
-                "badge": "Public Shock",
-                "color": "#b45309",
-                "title": "Satirical Illegal Presses Outraged Respectable Allies",
-                "prose": "Anonymous secret \"Martin Marprelate\" pamphlets mocked Anglican bishops as foolish clowns right during 1588–89 Armada unity, horrifying sober Puritan gentlemen who hated vulgar mockery.",
-                "so_what": "Gave Whitgift public excuse to smash secret presses and jail leaders."
+                "badge": "Public Backlash",
+                "summary": "Coarse secret pamphlets mocking bishops disgusted sober Puritan MPs during wartime Armada tension.",
+                "title": "Marprelate Tracts (1588–89)"
               },
               {
-                "tab_label": "3. Death of Court Allies",
-                "date": "1588–1590",
-                "badge": "Lost Protectors",
-                "color": "#991b1b",
-                "title": "Leicester, Mildmay and Walsingham Passed Away",
-                "prose": "When Robert Dudley (1588) and Francis Walsingham (1590) died alongside Walter Mildmay, Puritans lost their strongest shields inside Elizabeth’s Privy Council against Whitgift.",
-                "so_what": "Parliament’s 1593 Act against Seditious Sectaries executed Separatists Henry Barrow and John Greenwood."
+                "badge": "Lost Shields",
+                "summary": "Whitgift's High Commission, Dudley and Walsingham's deaths (1588–90) and the 1593 Act crushed Separatists.",
+                "title": "Council Deaths and Crackdown"
               },
               {
-                "tab_label": "4. Fear of Catholic Rivals",
-                "date": "Greater Danger",
                 "badge": "Shared Loyalty",
-                "color": "#047857",
-                "title": "Elizabeth Remained Protestantism’s Best Shield",
-                "prose": "Even frustrated Puritans knew Catholic Mary Queen of Scots or Spanish Philip II would burn them as heretics—making loyal support for Elizabeth essential during European crises.",
-                "so_what": "Puritans waited peacefully until 1603 hoping James VI might listen instead."
+                "summary": "Overwhelming majorities hated anarchy and valued Elizabeth's Protestant protection against Catholic Spain.",
+                "title": "Fear of Catholic Spain"
               }
-            ]
+            ],
+            "discussion_prompt": "Which mattered more in defeating Puritanism—Archbishop Whitgift's crackdown, or Puritans' own fear of disorder and Catholic Spain?",
+            "layout": "matrix",
+            "eyebrow": "Limits of Dissent",
+            "title": "Four Reasons Elizabeth's Middle Way Survived the Puritan Challenge",
+            "placement": "post_stage_5",
+            "prose_hash": "34520e2f5e69"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> By 1590, clear <strong>limits</strong> confined the Puritan challenge. Extreme <strong>Separatists</strong>—first Robert Browne and later Henry Barrow and John Greenwood—left parishes to build independent congregations. Secret 1588–89 \"Martin Marprelate\" tracts mocked Anglican bishops coarsely. Sober Puritan MPs recoiled in disgust at such vulgar attacks during wartime Armada tension.</p>\n<p><span class=\"para-ref\">[5.2]</span> When Robert Dudley (1588) and Walsingham (1590) died, radicals lost vital Council shields. Parliament’s 1593 Act against Seditious Sectaries drove hundreds into Dutch exile and executed Barrow and Greenwood. Overall, Puritans failed to topple Elizabeth’s settlement because overwhelming majorities hated anarchy and valued Elizabeth’s protection against Catholic Spain.</p>"
         }
@@ -13795,49 +13743,34 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> English triumph in 1588 united superior <strong>tactics and technology</strong> with Spanish errors and fierce weather. Baker’s fast warships, compact four-wheeled guns, Cadiz sabotage, and Calais fireships broke Spain’s crescent before Gravelines broadsides crippled hulls. Meanwhile, Philip II’s rigid Dunkirk plan lacked a safe port before northern storms wrecked half his Armada.</p>\n<p><span class=\"para-ref\">[5.2]</span> The <strong>significance</strong> of the <strong>defeat of the Spanish Armada</strong> carried immense <strong>political</strong> and religious weight. Elizabeth rode to St Paul’s giving thanks that \"God blew with His winds\". Victory cemented Protestant national pride and boosted overseas sea confidence. Yet Philip rebuilt ships, keeping costly English warfare alive until 1604.</p>",
           "prose_hash": "e53fb2a1ea2a",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Causal Weigh-Up (1588)",
-            "title": "Four Combined Reasons Behind the Defeat of the Spanish Armada",
-            "default_index": 0,
-            "caption": "Tap each factor to weigh human skill against Spanish mistakes and weather.",
-            "steps": [
+            "discussion_prompt": "What decided 1588 most: English naval skill, Spanish errors, or northern storms?",
+            "layout": "clash",
+            "eyebrow": "Causal Weigh-Up • 1588",
+            "rows": [
               {
-                "tab_label": "1. English Tactics & Ships",
-                "date": "Speed & Rapid Fire",
-                "badge": "Naval Innovation",
-                "color": "#0369a1",
-                "title": "Race-Built Galleons and 4-Wheeled Gun Carriages",
-                "prose": "Lower, nimbler ships outmanoeuvred tall Spanish transports, staying just outside grappling-hook reach while compact four-wheeled guns reloaded quickly—sending eight fireships to split the crescent cleanly.",
-                "so_what": "English captains controlled distance, speed, and wind advantage throughout."
+                "a": "Baker’s fast race-built galleons and four-wheeled cannons reloaded three times faster.",
+                "b": "Tall boarding galleons and two-wheeled gun carts struggled against Channel broadsides.",
+                "criterion": "Ships & Guns"
               },
               {
-                "tab_label": "2. Spanish Planning Flaws",
-                "date": "Parma Rendezvous Error",
-                "badge": "Command Breakdown",
-                "color": "#b45309",
-                "title": "Impossible Communication and Cadiz Sabotage",
-                "prose": "Philip II required ships from Lisbon to link smoothly with unready flat-bottomed Dunkirk barges blockaded by Dutch rebels without a deep Channel port, after Drake had already wrecked barrels at Cadiz.",
-                "so_what": "Even without English guns, Parma and Medina Sidonia struggled to meet."
+                "a": "Drake burned thirty Cadiz warships and timber; eight Calais fireships scattered Spain.",
+                "b": "Green water casks rotted while Parma’s Antwerp troops lacked a deep Channel port.",
+                "criterion": "Plans & Supplies"
               },
               {
-                "tab_label": "3. Storms & Geography",
-                "date": "He Blew With His Winds",
-                "badge": "Weather Ruin",
-                "color": "#1e3a8a",
-                "title": "Atlantic Gales and Missing Anchors",
-                "prose": "Cutting anchors at Calais doomed leaking vessels to smash against unmarked Scottish and Irish reefs once fierce late-summer Atlantic gales pinned the fleet northward.",
-                "so_what": "More Spanish ships were destroyed by storms than by English cannonballs."
-              },
-              {
-                "tab_label": "4. Significance of 1588",
-                "date": "Myth vs Reality",
-                "badge": "Gloriana Legend",
-                "color": "#047857",
-                "title": "Protestant Survival Yet Ongoing 16-Year War",
-                "prose": "St Paul’s victory parades and Armada medals turned Elizabeth into God’s chosen Protestant champion while proving England’s maritime strength—yet Philip rebuilt ships and war dragged expensively on until 1604.",
-                "so_what": "Armada victory saved England’s independence without knocking Spain out."
+                "a": "Howard and Drake drove scattered hulls northeast at Gravelines before gales struck.",
+                "b": "Cut anchors and northern storms wrecked ships off Scotland and Ireland; around sixty-seven returned.",
+                "criterion": "Gales & Survival"
               }
-            ]
+            ],
+            "sides": {
+              "a": "English Strengths",
+              "b": "Spanish Weaknesses & Storms"
+            },
+            "outcome": "St Paul’s thanksgiving boosted Protestant pride and sea confidence, yet costly war dragged on until 1604.",
+            "title": "Why Did England Defeat the Spanish Armada?",
+            "placement": "post_stage_5",
+            "prose_hash": "60e3b9a007a2"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> English triumph in 1588 united superior <strong>tactics and technology</strong> with Spanish errors and fierce weather. Baker’s fast warships, compact four-wheeled guns, Cadiz sabotage, and Calais fireships broke Spain’s crescent before Gravelines broadsides crippled hulls. Meanwhile, Philip II’s rigid Dunkirk plan lacked a safe port before northern storms wrecked half his Armada.</p>\n<p><span class=\"para-ref\">[5.2]</span> The <strong>significance</strong> of the <strong>defeat of the Spanish Armada</strong> carried immense <strong>political</strong> and religious weight. Elizabeth rode to St Paul’s giving thanks that \"God blew with His winds\". Victory cemented Protestant national pride and boosted overseas sea confidence. Yet Philip rebuilt ships, keeping costly English warfare alive until 1604.</p>"
         }
@@ -14963,49 +14896,39 @@
           "text": "<p><span class=\"para-ref\">[1.1]</span> Part 4 studies the <strong>historic environment</strong> of <strong>Elizabethan England</strong>, carrying sixteen marks on Paper 2B Question 4 with zero extra SPaG marks. Rather than writing a tourist guidebook, students evaluate a named site using five clear lenses. These examine <strong>location</strong>, intended function, physical <strong>layout</strong>, key people connected with the site, and wider context.</p>\n<p><span class=\"para-ref\">[1.2]</span> Every site’s <strong>architectural</strong> and terrain features reflect Elizabethan <strong>culture, values and fashions</strong>. Physical evidence reveals deep shifts across politics, wealth, religion, poverty, and warfare. Below this lesson, the Interactive Studio opens tours and essays for your <strong>specified</strong> exam year: 2027, 2028, or 2029.</p>",
           "prose_hash": "e1d47b62be46",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Interactive Q4 Exam Toolkit",
-            "title": "The Five Lenses Every AQA Historic Environment Answer Needs",
-            "default_index": 0,
-            "caption": "Tap each exam lens before launching your target 2027, 2028, or 2029 site inside the Interactive Studio below.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Location & Geography",
-                "date": "Where It Stood",
-                "badge": "Strategic Setting",
-                "color": "#0369a1",
-                "title": "Why Position Shaped Success or Danger",
-                "prose": "Explain why exact geography mattered—from the narrow Channel winds and shallow Dunkirk banks of the 1588 Armada, to Midlands Warwick beside royal roads at Kenilworth, to Stamford’s Great North Road bridge.",
-                "so_what": "Location always reveals politics, trade routes, or military defence."
+                "badge": "Lens 1",
+                "summary": "Explain why a site’s exact terrain and geography mattered, rather than writing a guidebook.",
+                "title": "Location"
               },
               {
-                "tab_label": "2. Function & Purpose",
-                "date": "Why It Was Made",
-                "badge": "Changing Uses",
-                "color": "#b45309",
-                "title": "From Medieval Defence to Tudor Display and Welfare",
-                "prose": "Show how site function reflected Elizabethan priorities: royal sea-defence against Spain, luxury palace-courting during progresses at Kenilworth, or structured Protestant poor charity at Burghley’s Almshouses.",
-                "so_what": "Always link physical function to wider Tudor problems."
+                "badge": "Lens 2",
+                "summary": "Identify why the site was created or used across politics, warfare, religion, or poverty.",
+                "title": "Intended Function"
               },
               {
-                "tab_label": "3. Structure & Design",
-                "date": "Culture, Values & Fashions",
-                "badge": "Visual Evidence",
-                "color": "#047857",
-                "title": "Bricks, Windows, Galleons and Gun Decks",
-                "prose": "Prove how design reflected culture, values, and fashions of the time—from low race-built galleon decks and Calais fireships to Kenilworth’s fragile tall glass towers and Stamford’s orderly twelve-bedesman chambers.",
-                "so_what": "Concrete physical details lift essays straight into Level 4."
+                "badge": "Lens 3",
+                "summary": "Use architectural and terrain features as physical evidence of Elizabethan culture, values, and fashions.",
+                "title": "Physical Layout"
               },
               {
-                "tab_label": "4. People & Wider Links",
-                "date": "Actors & Debate",
-                "badge": "16-Mark Judgement",
-                "color": "#991b1b",
-                "title": "Linking Individuals Directly to the Named Factor",
-                "prose": "Connect real figures—Howard, Drake, Medina Sidonia, Robert Dudley, architect William Spicer, or Lord Burghley—directly to the essay’s stated factor (such as religion, patronage, tactics, or poverty) alongside alternative factors.",
-                "so_what": "Never just describe the site: argue which factor mattered most."
+                "badge": "Lens 4",
+                "summary": "Connect the historical people linked to the site directly to its wider Elizabethan significance.",
+                "title": "Key People"
+              },
+              {
+                "badge": "Lens 5",
+                "summary": "Link physical features to deeper shifts across politics, wealth, religion, poverty, and warfare.",
+                "title": "Wider Context"
               }
-            ]
+            ],
+            "discussion_prompt": "Why do Paper 2B Question 4 answers need physical site evidence instead of guidebook description?",
+            "layout": "matrix",
+            "eyebrow": "Paper 2B Q4 • 16 Marks",
+            "title": "The Five Lenses for Every Historic Environment Site",
+            "placement": "stage",
+            "prose_hash": "0c0a34003a15"
           },
           "content": "<p><span class=\"para-ref\">[1.1]</span> Part 4 studies the <strong>historic environment</strong> of <strong>Elizabethan England</strong>, carrying sixteen marks on Paper 2B Question 4 with zero extra SPaG marks. Rather than writing a tourist guidebook, students evaluate a named site using five clear lenses. These examine <strong>location</strong>, intended function, physical <strong>layout</strong>, key people connected with the site, and wider context.</p>\n<p><span class=\"para-ref\">[1.2]</span> Every site’s <strong>architectural</strong> and terrain features reflect Elizabethan <strong>culture, values and fashions</strong>. Physical evidence reveals deep shifts across politics, wealth, religion, poverty, and warfare. Below this lesson, the Interactive Studio opens tours and essays for your <strong>specified</strong> exam year: 2027, 2028, or 2029.</p>"
         },

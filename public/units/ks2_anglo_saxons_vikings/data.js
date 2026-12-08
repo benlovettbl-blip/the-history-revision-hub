@@ -3120,73 +3120,34 @@ window.UNIT_DATA = {
             }
           ],
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "KS2 Interactive Balance Explorer",
-            "title": "AD 871–899: How King Alfred Turned Back the Viking Tide",
-            "default_index": 0,
-            "caption": "Click each milestone tab to see how the balance of power shifted between the Viking Great Heathen Army and King Alfred's Wessex.",
-            "eras": [
+            "discussion_prompt": "Why did Alfred baptise Guthrum and share England instead of fighting on?",
+            "sides": {
+              "a": "Alfred's Lands",
+              "b": "Viking Danelaw"
+            },
+            "rows": [
               {
-                "year": "AD 871–878 Winter at Athelney",
-                "headline": "Guthrum's Midwinter Strike Forces Alfred Into the Marshes",
-                "color": "#dc2626",
-                "summary": "After conquering York, East Anglia, and Mercia, Guthrum seized Chippenham in January AD 878 and drove King Alfred into hiding at Athelney in the Somerset marshes.",
-                "pillars": [
-                  {
-                    "actor": "Viking Great Heathen Army",
-                    "share": 80,
-                    "status": "Holds northern and eastern England plus Chippenham in Wessex",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "King Alfred's Wessex",
-                    "share": 20,
-                    "status": "Small loyal band planning a spring fightback on Athelney",
-                    "color": "#0284c7"
-                  }
-                ]
+                "a": "King Alfred ruled as King of the English.",
+                "b": "Guthrum was baptised Aethelstan, with Alfred as godfather.",
+                "criterion": "Rulers"
               },
               {
-                "year": "May AD 878 Battle of Edington and Danelaw Treaty",
-                "headline": "Shield Wall Victory at Edington Splits England Along Watling Street",
-                "color": "#0284c7",
-                "summary": "Alfred rallied the Wessex fyrd at Egbert's Stone and defeated Guthrum at Edington. Guthrum was baptised as Aethelstan, and their treaty divided England into Saxon lands and the Danelaw.",
-                "pillars": [
-                  {
-                    "actor": "Viking Great Heathen Army",
-                    "share": 50,
-                    "status": "Governs northern and eastern Danelaw farms under Danish law",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "King Alfred's Wessex",
-                    "share": 50,
-                    "status": "Rules Wessex, western Mercia, and walled London from AD 886",
-                    "color": "#0284c7"
-                  }
-                ]
+                "a": "Wessex, western Mercia, and walled London (AD 886).",
+                "b": "Northern and eastern England beyond Roman Watling Street.",
+                "criterion": "Lands"
               },
               {
-                "year": "AD 880s–899 Walled Burhs and Navy",
-                "headline": "33 Fortified Burhs, 60-Oar Warships, and Schools of Learning",
-                "color": "#059669",
-                "summary": "Alfred ringed Wessex with 33 earth-walled burhs no further than 20 miles apart, launched fast 60-oar coastal warships, and opened court schools translating Latin into Old English.",
-                "pillars": [
-                  {
-                    "actor": "Viking Great Heathen Army",
-                    "share": 35,
-                    "status": "Checked by walled burh garrisons and coastal patrol ships",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "King Alfred's Wessex",
-                    "share": 65,
-                    "status": "33 fortified burhs, royal fleet, and strong Saxon kingdom",
-                    "color": "#10b981"
-                  }
-                ]
+                "a": "Protected by loyal Wessex fyrd farmer-warriors.",
+                "b": "Viking villages dotted with -by and -thorpe farms.",
+                "criterion": "Life"
               }
-            ]
+            ],
+            "title": "Two Halves of England (AD 878–886)",
+            "layout": "clash",
+            "eyebrow": "Treaty of Alfred and Guthrum",
+            "placement": "stage",
+            "outcome": "Their treaty split England in two to bring peace.",
+            "prose_hash": "e6fbe6e578dc"
           }
         },
         {
@@ -4162,82 +4123,29 @@ window.UNIT_DATA = {
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Viking Jorvik: Three Trade Webs Linking Britain to the World",
-            "default_index": 0,
-            "caption": "Switch across the three tabs to inspect archaeological clues proving Vikings were far-reaching merchants and ocean navigators.",
-            "items": [
+            "discussion_prompt": "What do these trade finds show about Vikings besides being skilled warriors?",
+            "placement": "stage",
+            "layout": "matrix",
+            "title": "How Viking Jorvik Traded Across the World",
+            "eyebrow": "Jorvik Trade Routes (9th–10th Century AD)",
+            "cards": [
               {
-                "tab_label": "1. Coppergate Finds",
-                "title": "Luxury Imports Uncovered in Jorvik's Wet Peat",
-                "dates": "9th–10th Century AD",
-                "badge": "Jorvik Market Clues",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Byzantium",
-                    "value": "Shimmering woven silk cloth"
-                  },
-                  {
-                    "label": "Baltic and Germany",
-                    "value": "Golden amber beads and wine jars"
-                  },
-                  {
-                    "label": "Red Sea",
-                    "value": "Tropical cowrie shell brought north"
-                  }
-                ],
-                "takeaway": "Objects preserved beneath Coppergate in York prove Jorvik traded peacefully across distant seas."
+                "badge": "Coppergate Port",
+                "summary": "Diggers found silk from Byzantium, Baltic amber, and a Red Sea cowrie shell.",
+                "title": "Treasures in Wet Peat"
               },
               {
-                "tab_label": "2. Eastern River Trade",
-                "title": "Silver Dirham Coins from Baghdad and Samarkand",
-                "dates": "9th–10th Century AD",
-                "badge": "Russian River Routes",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Goods Sold East",
-                    "value": "Warm northern furs and walrus ivory"
-                  },
-                  {
-                    "label": "Coins Brought Back",
-                    "value": "Pure silver Arabic dirham coins"
-                  },
-                  {
-                    "label": "Mint Cities",
-                    "value": "Baghdad and Samarkand in Asia"
-                  }
-                ],
-                "takeaway": "Viking river merchants sailed deep through eastern Europe to trade with wealthy Islamic markets."
+                "badge": "Eastwards",
+                "summary": "Merchants sailed Russian rivers for Arabic silver dirham coins from Baghdad and Samarkand.",
+                "title": "Russian River Traders"
               },
               {
-                "tab_label": "3. Western Knarr Voyages",
-                "title": "Ocean Crossings to Iceland, Greenland, and Vinland",
-                "dates": "9th–10th Century AD",
-                "badge": "North Atlantic Voyagers",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Cargo Ship",
-                    "value": "Wide, deep-bellied wooden knarr"
-                  },
-                  {
-                    "label": "Island Settlements",
-                    "value": "Farms in Iceland and icy Greenland"
-                  },
-                  {
-                    "label": "Furthest Landing",
-                    "value": "Reached Vinland in North America"
-                  }
-                ],
-                "takeaway": "Sturdy knarr cargo vessels carried families, livestock, and timber across stormy open oceans."
+                "badge": "Westwards",
+                "summary": "Sailors steered wide knarr cargo ships to Iceland, Greenland, and Vinland in North America.",
+                "title": "Knarr Ocean Voyages"
               }
-            ]
+            ],
+            "prose_hash": "de7bc37a0178"
           }
         },
         {

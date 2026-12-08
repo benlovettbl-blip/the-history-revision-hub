@@ -454,45 +454,40 @@
           "level_4": "Tudor government centred on the Royal Household and Royal Council for daily advice, unpaid Justices of the Peace for county law enforcement, and occasional Parliaments summoned for taxes and statutes.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Governance Guide",
-            "title": "Four Pillars of Tudor Government in 1509",
-            "default_index": 0,
-            "caption": "Step through each institution to see how Henry VIII ruled England without a standing army or paid police.",
-            "steps": [
+            "discussion_prompt": "With no standing army or paid police, which tier held the greatest real power over daily life in 1509?",
+            "right_flow": "Local Order via Gentry",
+            "layout": "pyramid",
+            "eyebrow": "Tudor Governance Structure",
+            "left_flow": "Royal Will & Patronage",
+            "tiers": [
               {
-                "tab_label": "1. Royal Council",
-                "date": "Daily Executive",
-                "badge": "Advisers to the Crown",
-                "color": "#b45309",
-                "title": "The Royal Council at Westminster and on Progress",
-                "prose": "Around forty nobles, bishops, and trained lawyers held membership of the Royal Council, advising the monarch on foreign treaties, state finance, and high courts of justice."
+                "rank": "1",
+                "title": "Monarch & Privy Chamber",
+                "role": "High-born companions attended Henry personally, competing fiercely for land grants, offices, and royal favour.",
+                "badge": "Court Access"
               },
               {
-                "tab_label": "2. Privy Chamber",
-                "date": "Intimate Access",
-                "badge": "Gentlemen Companions",
-                "color": "#dc2626",
-                "title": "The Royal Court and Private Privy Chamber",
-                "prose": "Because political power followed physical closeness to the king, well-born Gentlemen of the Privy Chamber dressed, hunted, and gambled with Henry, shaping royal patronage."
+                "rank": "2",
+                "title": "The Royal Council",
+                "role": "Nobles, senior churchmen, and royal lawyers advised the king on daily government decisions.",
+                "badge": "Daily Rule"
               },
               {
-                "tab_label": "3. Parliament",
-                "date": "Occasional Summons",
-                "badge": "Statutes & Taxes",
-                "color": "#0284c7",
-                "title": "House of Lords and House of Commons",
-                "prose": "Early Tudor kings did not sit with Parliament all year; Henry summoned Lords and MPs mainly to vote extraordinary war taxes and pass new laws."
+                "rank": "3",
+                "title": "Parliament",
+                "role": "Met only when the monarch needed emergency war taxes or major new statutes.",
+                "badge": "Occasional"
               },
               {
-                "tab_label": "4. Local JPs",
-                "date": "County Law",
-                "badge": "Unpaid Gentry",
-                "color": "#059669",
-                "title": "Justices of the Peace Across Every Shire",
-                "prose": "Every county relied on unpaid wealthy landowners appointed by the Crown as Justices of the Peace to hold Quarter Sessions, fix wages, and punish disorder."
+                "rank": "4",
+                "title": "Justices of the Peace",
+                "role": "Without a standing army or paid police, unpaid gentry kept order across every county.",
+                "badge": "Shire Order"
               }
-            ]
+            ],
+            "title": "How England Was Governed in 1509",
+            "placement": "stage",
+            "prose_hash": "f92c0182d837"
           }
         },
         {
@@ -1751,45 +1746,28 @@
           "level_4": "Replacing outdated fixed medieval taxes, Wolsey introduced the income-assessed Tudor subsidy and the 1522 wealth survey, raising over £322,000 and £260,000 in forced loans before Parliament resisted in 1523.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Financial Policy Stepper",
-            "title": "How Wolsey Overhauled Tudor War Finance (1513–23)",
-            "default_index": 0,
-            "caption": "Compare the medieval quota tax with Wolsey’s assessed subsidy, 1522 national survey, and 1523 Parliamentary clash.",
-            "steps": [
+            "discussion_prompt": "Did Wolsey’s assessed subsidies make Tudor taxation fairer, or simply make royal war demands harder to escape?",
+            "layout": "scale",
+            "eyebrow": "Tudor War Finance",
+            "title": "Wolsey’s New Tax Yields (1513–29)",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. Old Tax Flaw",
-                "date": "Pre-1513 System",
-                "badge": "Frozen 1334 Quotas",
-                "color": "#64748b",
-                "title": "Outdated Fifteenths and Tenths",
-                "prose": "Traditional parliamentary taxes used wealth assessments frozen since 1334, hitting poor towns unfairly while letting newly rich landowners and merchants escape lightly."
-              },
-              {
-                "tab_label": "2. Tudor Subsidy",
-                "date": "1513–1515",
-                "badge": "Assessed on Real Wealth",
                 "color": "#059669",
-                "title": "Royal Commissioners Assess Actual Income and Wages",
-                "prose": "Wolsey created local commissions to assess each taxpayer’s current land income, goods, or wages on a sliding scale, raising roughly £322,000 across his ministry."
+                "detail": "Replaced frozen fourteenth-century valuations by assessing taxpayers directly on real land, goods, or wages.",
+                "label": "Tudor Subsidies (1513–29)",
+                "percent": 100,
+                "value_label": "£320,000+"
               },
               {
-                "tab_label": "3. 1522 Survey",
-                "date": "1522–1523",
-                "badge": "£260,000 Forced Loans",
                 "color": "#0284c7",
-                "title": "Nationwide Military & Wealth Survey Fuels Forced Loans",
-                "prose": "Disguised initially as a militia muster, Wolsey’s 1522 national survey valued lay and clerical wealth accurately to demand £260,000 in unreturned forced loans."
-              },
-              {
-                "tab_label": "4. 1523 Clash",
-                "date": "April–Aug 1523",
-                "badge": "Parliament Pushes Back",
-                "color": "#dc2626",
-                "title": "MPs Halve Wolsey’s £800,000 Demand",
-                "prose": "Already squeezed by unpaid loans, MPs in the 1523 Parliament bitterly resisted Wolsey’s demand for four shillings in the pound, voting barely half what he sought."
+                "detail": "Extracted unpaid after a national wealth survey, pushing gentry MPs to resist demands in 1523.",
+                "label": "1522 Forced Loans",
+                "percent": 81,
+                "value_label": "£260,000"
               }
-            ]
+            ],
+            "prose_hash": "ffd7b25630c0"
           }
         },
         {
@@ -1827,37 +1805,34 @@
           "level_4": "Issued at Eltham Palace in January 1526 officially to cut royal household waste and rowdiness, the 79-chapter Eltham Ordinances allowed Wolsey to halve the Gentlemen of the Privy Chamber from twelve to six and replace Sir William Compton with ally Henry Norris.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Why was controlling access to the Privy Chamber more urgent for Wolsey than saving palace money?",
+            "layout": "clash",
             "eyebrow": "Court Politics Unpacked",
-            "title": "Inside the Eltham Ordinances (January 1526)",
-            "default_index": 0,
-            "caption": "See how Wolsey used household cost-cutting to protect his political monopoly around the King.",
-            "steps": [
+            "rows": [
               {
-                "tab_label": "1. Stated Aim",
-                "date": "Jan 1526",
-                "badge": "79 Household Rules",
-                "color": "#0284c7",
-                "title": "Cutting Palace Waste, Leftovers, and Unruly Retainers",
-                "prose": "Officially, the Eltham Ordinances tackled chaotic royal household spending—banning courtiers’ greyhounds, curbing stolen palace food, and dismissing unneeded servants."
+                "a": "Cut chaotic palace spending across seventy-nine household rules.",
+                "b": "Silence young Privy Chamber ‘minions’ who mocked low-born Wolsey.",
+                "criterion": "Target"
               },
               {
-                "tab_label": "2. Hidden Target",
-                "date": "Privy Chamber Purge",
-                "badge": "12 Gentlemen Cut to 6",
-                "color": "#dc2626",
-                "title": "Removing Young Courtiers (‘Minions’) Closest to Henry",
-                "prose": "Beneath financial thrift lay hard politics: Wolsey halved the Gentlemen of the Privy Chamber from twelve to six so rival nobles could not whisper against him privately."
+                "a": "Dismissed spare servants, banned hunting dogs, and stopped leftover food theft.",
+                "b": "Halved Privy Chamber Gentlemen from twelve to six and replaced Compton with Norris.",
+                "criterion": "Action"
               },
               {
-                "tab_label": "3. Key Office",
-                "date": "Groom of the Stool",
-                "badge": "Compton Replaced by Norris",
-                "color": "#059669",
-                "title": "Securing a Friendly Groom of the Stool",
-                "prose": "Wolsey removed influential courtier Sir William Compton as Groom of the Stool—the King’s most intimate attendant—installing the more cooperative Henry Norris."
+                "a": "Wolsey quietly dropped wider spending cuts once court threats passed.",
+                "b": "Protected his daily political monopoly around Henry inside the palace.",
+                "criterion": "Follow-Through"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Stated Household Cuts",
+              "b": "Hidden Privy Chamber Purge"
+            },
+            "outcome": "Financial economy served as cover for removing rivals closest to the King.",
+            "title": "The Eltham Ordinances: Official Aim vs Hidden Goal (1526)",
+            "placement": "stage",
+            "prose_hash": "9d60c911c857"
           }
         },
         {
@@ -3166,45 +3141,37 @@
           "level_4": "Switching to France via the Treaties of the More (1525) and Westminster (1527) brought diplomatic failures: Imperial troops sacked Rome in May 1527, the 1528 Netherlands trade embargo hurt English clothiers, and France made peace behind Wolsey’s back at Cambrai in August 1529.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "1520s Diplomatic Unravelling",
-            "title": "How Wolsey Lost Leverage Across the Late 1520s",
-            "default_index": 0,
-            "caption": "Trace the chain of setbacks from the 1525 U-turn with France to England’s humiliating exclusion at Cambrai in 1529.",
-            "steps": [
+            "discussion_prompt": "Which setback hurt Wolsey most: losing Antwerp cloth markets or Charles V capturing Pope Clement VII?",
+            "nodes": [
               {
-                "tab_label": "1. Pro-French Pivot",
-                "date": "Aug 1525–Apr 1527",
-                "badge": "More & Westminster",
-                "color": "#0284c7",
-                "title": "Swinging From Habsburg Ally to Pro-French League of Cognac",
-                "prose": "Snubbed after Pavia, Wolsey reversed alliances via the Treaty of the More (1525) and Treaty of Westminster (1527), financing the anti-Habsburg League of Cognac."
+                "date": "1525",
+                "title": "Pro-French Pivot",
+                "detail": "Snubbed by Charles, Wolsey made peace at the More and joined the League of Cognac.",
+                "hinge": "After the Amicable Grant failed, England lacked cash for troops."
               },
               {
-                "tab_label": "2. Sack of Rome",
                 "date": "May 1527",
-                "badge": "Pope Held Captive",
-                "color": "#dc2626",
-                "title": "Mutinous Imperial Troops Sack Rome and Trap Clement VII",
-                "prose": "In May 1527 Charles V’s troops stormed Rome and imprisoned Pope Clement VII in Castel Sant’Angelo—just as Henry ordered Wolsey to win a papal annulment from Charles’s aunt Catherine."
+                "title": "Sack of Rome",
+                "detail": "Charles V’s troops trapped Pope Clement VII just as Henry sought an annulment.",
+                "hinge": "Desperate to free Clement, Wolsey turned to trade pressure."
               },
               {
-                "tab_label": "3. Cloth Embargo",
-                "date": "Jan–Apr 1528",
-                "badge": "Antwerp Trade Halted",
-                "color": "#b45309",
-                "title": "Declaring War on Charles V Cripples English Wool Exports",
-                "prose": "When Wolsey declared war on Charles V and suspended Netherlands cloth trade in early 1528, unemployed English weavers rioted again, forcing a swift commercial truce."
+                "date": "Jan 1528",
+                "title": "Antwerp Cloth Halt",
+                "detail": "Declaring war and halting Antwerp cloth sales caused weaver unemployment, forcing an English climbdown.",
+                "hinge": "Weakened abroad, England could not stop its allies settling alone."
               },
               {
-                "tab_label": "4. Cambrai Snub",
-                "date": "August 1529",
-                "badge": "England Left Out",
-                "color": "#7c3aed",
-                "title": "Treaty of Cambrai Leaves England Diplomatically Isolated",
-                "prose": "Defeated again in Italy at Landriano, Francis I made peace directly with Charles V at Cambrai in August 1529 without even informing Wolsey until the last moment."
+                "date": "Aug 1529",
+                "title": "Treaty of Cambrai",
+                "detail": "France and Charles signed peace behind England’s back, leaving Wolsey with zero leverage."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "1520s Diplomatic Collapse",
+            "title": "How Wolsey Lost Foreign Leverage (1525–29)",
+            "placement": "stage",
+            "prose_hash": "bbb42f6c1b71"
           }
         }
       ],
@@ -4474,45 +4441,34 @@
           "level_4": "Opening at Blackfriars in June 1529, the legatine court collapsed after Catherine knelt dramatically before Henry, appealed directly to Rome, and walked out—allowing Campeggio on 30 July to adjourn for summer recess while Clement VII recalled the case to Rome.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Courtroom Breakdown",
-            "title": "Inside the Blackfriars Legatine Court (June–July 1529)",
-            "default_index": 0,
-            "caption": "Follow the four dramatic steps that destroyed Wolsey’s last chance to secure a papal annulment in England.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Court Opens",
-                "date": "18 June 1529",
-                "badge": "Wolsey & Campeggio",
-                "color": "#0284c7",
-                "title": "Papal Legates Convene at Blackfriars Hall in London",
-                "prose": "After months of delay, Cardinals Wolsey and Campeggio opened the legatine court at Blackfriars, where Henry expected a swift verdict annulling his twenty-year marriage."
+                "badge": "June 1529",
+                "summary": "Cardinals Wolsey and Campeggio opened hearings in London, where Henry expected a swift royal annulment.",
+                "title": "Legatine Court Convened"
               },
               {
-                "tab_label": "2. Catherine Kneels",
-                "date": "21 June 1529",
-                "badge": "Direct Appeal to Rome",
-                "color": "#b45309",
-                "title": "Catherine Pleads on Her Knees, Walks Out, and Appeals to the Pope",
-                "prose": "Kneeling publicly before Henry, Catherine reminded him she had come to his bed a true maid, refused Wolsey as a biased judge, appealed directly to Rome, and swept out."
+                "badge": "21 June 1529",
+                "summary": "Kneeling before Henry, Catherine defended twenty years of loyalty, rejected biased English judges, and appealed to Rome.",
+                "title": "Catherine’s Public Walkout"
               },
               {
-                "tab_label": "3. Summer Trick",
-                "date": "30 July 1529",
-                "badge": "Court Adjourned",
-                "color": "#dc2626",
-                "title": "Campeggio Suspends Proceedings for the Roman Summer Recess",
-                "prose": "With Charles V triumphant over France in Italy, Campeggio stood up on 30 July and announced that Blackfriars must copy Rome’s court calendar by adjourning until October."
+                "badge": "Italy Diplomacy",
+                "summary": "Having crushed French forces in Italy, Charles V allied with Pope Clement VII behind closed doors.",
+                "title": "Treaty of Barcelona"
               },
               {
-                "tab_label": "4. Case Recalled",
-                "date": "July–Aug 1529",
-                "badge": "Revoked to Rome",
-                "color": "#7c3aed",
-                "title": "Treaty of Barcelona & Recall of the Case to Rome",
-                "prose": "Allied freshly with Charles V under the June 1529 Treaty of Barcelona, Pope Clement VII formally revoked Henry’s suit to Rome—dooming any hope of a papal annulment."
+                "badge": "30 July 1529",
+                "summary": "Campeggio paused proceedings for Rome’s summer holiday, and Clement VII recalled the case to Rome.",
+                "title": "Adjourned and Revoked"
               }
-            ]
+            ],
+            "discussion_prompt": "Was Blackfriars doomed by Catherine’s courtroom defiance or by Charles V’s military victory in Italy?",
+            "layout": "matrix",
+            "eyebrow": "Blackfriars Court Breakdown",
+            "title": "Four Forces That Doomed Blackfriars (June–July 1529)",
+            "placement": "stage",
+            "prose_hash": "366c1663652d"
           }
         },
         {
@@ -5947,45 +5903,37 @@
           "level_4": "Seeing Pope Clement VII would never yield, Cromwell shifted jurisdiction from Rome to King-in-Parliament: forcing the Submission of the Clergy (May 1532), cutting papal annates, and drafting the March 1533 Act in Restraint of Appeals so Cranmer annulled Catherine’s marriage in May 1533.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Statutory Breakthrough",
-            "title": "Four Steps in Cromwell’s Handling of the Annulment (1532–33)",
-            "default_index": 0,
-            "caption": "Trace how Cromwell used Commons petitions and parliamentary statutes to solve the King’s Great Matter inside England.",
-            "steps": [
+            "discussion_prompt": "Did Cromwell’s statutes succeed because of legal brilliance, or because Anne’s pregnancy left Henry no choice?",
+            "nodes": [
               {
-                "tab_label": "1. Supplication",
-                "date": "March 1532",
-                "badge": "Commons Petition",
-                "color": "#0284c7",
-                "title": "Supplication Against the Ordinaries Pressures Church Courts",
-                "prose": "Cromwell drafted a House of Commons petition accusing bishops’ courts of corruption and making Church laws without royal consent, backed by threatening the Pope’s annates payments."
+                "date": "Spring 1532",
+                "title": "Supplication Against Ordinaries",
+                "detail": "Cromwell steered a Commons petition against church courts while threatening the Pope’s tax payments.",
+                "hinge": "Combined pressure forced English bishops into formal surrender."
               },
               {
-                "tab_label": "2. Submission",
                 "date": "15 May 1532",
-                "badge": "Clergy Surrender",
-                "color": "#b45309",
-                "title": "Submission of the Clergy & Sir Thomas More’s Resignation",
-                "prose": "On 15 May 1532 English bishops surrendered independent law-making to Henry VIII; appalled Lord Chancellor Sir Thomas More resigned the very next day."
+                "title": "Submission of the Clergy",
+                "detail": "Bishops submitted to royal authority, prompting Sir Thomas More to resign in protest.",
+                "hinge": "Soon afterwards, Henry’s private life created an urgent deadline."
               },
               {
-                "tab_label": "3. Secret Wedding",
-                "date": "Dec 1532–Jan 1533",
-                "badge": "Anne Pregnant",
-                "color": "#dc2626",
-                "title": "Anne Boleyn Conceives & Weds Henry Secretly",
-                "prose": "When Anne Boleyn became pregnant by December 1532 and married Henry secretly on 25 January 1533, Cromwell faced a ticking nine-month clock to legalise the baby."
+                "date": "Jan 1533",
+                "title": "Anne Boleyn’s Secret Marriage",
+                "detail": "Pregnant Anne Boleyn wed Henry secretly, requiring rapid legal proof before their child’s birth.",
+                "hinge": "Cromwell turned to statute law to block papal interference permanently."
               },
               {
-                "tab_label": "4. Appeals Act",
                 "date": "Mar–May 1533",
-                "badge": "Dunstable Verdict",
-                "color": "#059669",
-                "title": "Act in Restraint of Appeals Unlocks Cranmer’s Annulment",
-                "prose": "Cromwell’s March 1533 Act outlawed appeals to Rome in marriage cases, letting new Archbishop Thomas Cranmer declare Catherine’s marriage void at Dunstable on 23 May 1533."
+                "title": "Appeals Act & Dunstable Verdict",
+                "detail": "Outlawing appeals to Rome let Archbishop Cranmer annul Catherine’s marriage on 23 May and crown Anne."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Parliamentary Breakthrough",
+            "title": "How Cromwell Solved the Annulment (1532–33)",
+            "placement": "stage",
+            "prose_hash": "f9bfcde230a1"
           }
         },
         {
@@ -7255,45 +7203,34 @@
           "level_4": "Clashing with Anne over using monastic wealth for royal coffers and seeking an alliance with Charles V—and fearing she would destroy him like Wolsey—Cromwell manufactured an adultery and treason coup in April–May 1536, interrogating Mark Smeaton to execute five men and behead Anne on 19 May.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Anatomy of a Court Coup",
-            "title": "How Cromwell Engineered the Fall of Anne Boleyn (April–May 1536)",
-            "default_index": 0,
-            "caption": "Step through Cromwell’s motives and rapid nineteen-day takedown of Queen Anne and the Boleyn faction.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Policy Clash",
-                "date": "Spring 1536",
-                "badge": "Abbeys & Foreign Policy",
-                "color": "#b45309",
-                "title": "Bitter Clash Over Monastic Money & Charles V",
-                "prose": "Anne and her almoner preached that dissolved abbey funds belonged to schools and charity rather than Henry’s treasury, while pro-French Anne blocked Cromwell’s bid for peace with Charles V."
+                "badge": "Policy Rift",
+                "summary": "Pro-French Anne blocked talks with Charles V while her chaplains claimed dissolved abbey funds for charity.",
+                "title": "Charles V & Abbey Wealth"
               },
               {
-                "tab_label": "2. Interrogation",
-                "date": "30 April 1536",
-                "badge": "Mark Smeaton Breaks",
-                "color": "#dc2626",
-                "title": "Cromwell Detains Court Musician Mark Smeaton at Stepney",
-                "prose": "Gathering household gossip from Lady Wingfield and Lady Rochford, Cromwell interrogated Flemish musician Mark Smeaton at his house for twenty-four hours until Smeaton confessed to adultery with the Queen."
+                "badge": "Survival",
+                "summary": "Seeing Henry court quiet Jane Seymour, Cromwell feared Anne would destroy him just as she ruined Wolsey.",
+                "title": "Fear of Court Rivalry"
               },
               {
-                "tab_label": "3. Five Arrests",
-                "date": "1–2 May 1536",
-                "badge": "Privy Chamber Purged",
-                "color": "#7c3aed",
-                "title": "Norris, Brereton, Weston, Rochford & Anne Sent to the Tower",
-                "prose": "Expanding one confession into a court conspiracy, Cromwell arrested Privy Chamber rivals Henry Norris, William Brereton, Francis Weston, and Anne’s brother George Boleyn alongside the Queen."
+                "badge": "30 April 1536",
+                "summary": "Turning court flirtation into treason, Cromwell interrogated Flemish musician Mark Smeaton until he confessed to adultery.",
+                "title": "Mark Smeaton’s Confession"
               },
               {
-                "tab_label": "4. Execution",
-                "date": "17–19 May 1536",
-                "badge": "Calais Swordsman",
-                "color": "#0f172a",
-                "title": "Cranmer Annuls the Marriage & Anne Dies on Tower Green",
-                "prose": "After all five men were beheaded on 17 May and Cranmer declared Anne’s marriage void anyway, an expert swordsman from Calais beheaded Anne on Tower Green on 19 May 1536."
+                "badge": "May 1536",
+                "summary": "Within days Cromwell arrested Norris, Brereton, Weston, and George Boleyn; innocent Anne was beheaded on 19 May.",
+                "title": "Arrests & Execution"
               }
-            ]
+            ],
+            "discussion_prompt": "Did Cromwell destroy Anne Boleyn mainly over foreign policy, or to save his own career?",
+            "layout": "matrix",
+            "eyebrow": "Court Coup Analysis",
+            "title": "Cromwell’s Takedown of Anne Boleyn (Spring 1536)",
+            "placement": "stage",
+            "prose_hash": "655b2cc74bb6"
           }
         },
         {
@@ -8618,37 +8555,30 @@
           "level_4": "Cromwell reshaped the sprawling 50-plus-member Royal Council into a compact ~20-man professional Privy Council with an official clerk and minute book (by 1540), abolished feudal border immunities via the 1536 Franchises Act and Union with Wales, and reorganised the Council of the North (1537).",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Central & Regional Reform",
-            "title": "How Cromwell Tightened Tudor Government (1536–40)",
-            "default_index": 0,
-            "caption": "Explore the three structural reforms that modernised central decision-making and ended feudal border immunities.",
-            "steps": [
+            "discussion_prompt": "Which mattered more for royal control: shrinking the Privy Council or ending feudal border liberties?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Privy Council",
-                "date": "1536–1540",
-                "badge": "~20 Working Experts",
-                "color": "#0284c7",
-                "title": "From Sprawling Royal Council to Compact Privy Council",
-                "prose": "Replacing the old 50-to-70-man Royal Council dominated by honorary peers and churchmen, a fixed inner board of roughly nineteen to twenty working administrators met daily with a dedicated clerk recording minutes."
+                "date": "1536–40",
+                "detail": "Shrank the old fifty-plus honorary Royal Council into roughly twenty professional administrators with a clerk and minute book.",
+                "title": "Compact Working Privy Council"
               },
               {
-                "tab_label": "2. Liberties Ended",
-                "date": "1536 Statutes",
-                "badge": "Wales & Franchises",
-                "color": "#059669",
-                "title": "Laws in Wales Act & Act Resuming Liberties to the Crown",
-                "prose": "In 1536 Cromwell divided Wales into shires sending MPs to Westminster under English law and stripped semi-independent ‘liberties’ (like Durham and Ely) so royal writs ran everywhere."
+                "date": "1536",
+                "detail": "Abolished feudal franchises like Durham and brought English shires, JPs, and Welsh MPs into Wales.",
+                "title": "Liberties & Wales Integrated"
               },
               {
-                "tab_label": "3. Council of North",
-                "date": "1537 Re-Founded",
-                "badge": "Permanent Base at York",
-                "color": "#b45309",
-                "title": "Reorganised Council of the North Polices Unruly Shires",
-                "prose": "Following the 1536 Pilgrimage of Grace, Cromwell turned the Council of the North at York into a permanent royal court governing Yorkshire, Durham, Northumberland, Cumberland, and Westmorland."
+                "date": "Northern Rule",
+                "detail": "Established York’s permanent royal court to police northern counties under uniform Crown authority.",
+                "title": "Permanent Council of the North"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Central & Border Reform",
+            "title": "Tightening Tudor Government (1536–40)",
+            "placement": "stage",
+            "continuity_anchor": "Every central board and regional council still answered to the King’s will and relied on local gentry JPs.",
+            "prose_hash": "59173866a1ec"
           }
         },
         {
@@ -8686,37 +8616,34 @@
           "level_4": "Cromwell modernised finance, unified Welsh/northern jurisdictions, elevated statute law, and built a Privy Council so self-sustaining Henry never needed another single Chief Minister after 1540—yet patronage, Privy Chamber access, and Henry’s personal whim remained decisive.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Weighing Historical Change",
-            "title": "Two Ways of Seeing Cromwell’s Government Reforms (1534–40)",
-            "default_index": 0,
-            "caption": "Compare the Traditional View of a bureaucratic revolution against the Modern View stressing continuing personal monarchy.",
-            "steps": [
+            "discussion_prompt": "Does governing without a Chief Minister after 1540 prove a lasting Tudor revolution took place?",
+            "layout": "clash",
+            "eyebrow": "Historical Debate",
+            "rows": [
               {
-                "tab_label": "1. Traditional View",
-                "date": "Bureaucratic State",
-                "badge": "Constitutional Shift",
-                "color": "#0284c7",
-                "title": "The Traditional View: A ‘Tudor Revolution in Government’",
-                "prose": "Historians following Geoffrey Elton argued Cromwell replaced medieval household rule by the King’s personal servants with modern, self-running bureaucratic departments, a formal Privy Council, and sovereign statute law."
+                "a": "Audited revenue courts, unified borders, and a clerked Privy Council replaced household rule.",
+                "b": "Many reforms reacted hastily to crises such as the 1536 rebellion.",
+                "criterion": "Institutions"
               },
               {
-                "tab_label": "2. Modern View",
-                "date": "Personal Monarchy",
-                "badge": "Continuity & Faction",
-                "color": "#b45309",
-                "title": "The Modern View: Ad-Hoc Fixes Serving a Personal Monarch",
-                "prose": "Later historians noted many changes reacted piece-by-piece to emergencies like the Dissolution and 1536 rebellion, while Henry still raided Augmentations cash for war and court faction around the Privy Chamber remained lethal."
+                "a": "King-in-Parliament statutes gave royal supremacy unbreakable national legal authority.",
+                "b": "Henry still drained monastic revenues on coastal artillery forts and 1540 rivalries.",
+                "criterion": "Power & Cash"
               },
               {
-                "tab_label": "3. Exam Synthesis",
-                "date": "Balanced Verdict",
-                "badge": "No Next Chief Minister",
-                "color": "#059669",
-                "title": "Why 1540 Proved Both Institutional Change and Royal Supremacy",
-                "prose": "After beheading Cromwell in July 1540, Henry governed through the Privy Council and revenue courts without ever appointing a third Chief Minister—proving institutions matured even while the King’s personal will stayed supreme."
+                "a": "After 1540 Henry governed through the Privy Council without another Chief Minister.",
+                "b": "Minute books never tamed court faction; access to Henry’s ear still killed ministers.",
+                "criterion": "1540 Legacy"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Traditional View (Revolution)",
+              "b": "Modern View (Continuity)"
+            },
+            "outcome": "Institutions matured permanently, yet Tudor government still bent around the monarch’s personal will.",
+            "title": "Cromwell’s Reforms: Tudor Revolution or Personal Monarchy?",
+            "placement": "post_stage_5",
+            "prose_hash": "fedf83c02d62"
           }
         }
       ],
@@ -10006,45 +9933,34 @@
           "level_4": "Condemned without open trial by a Parliamentary Act of Attainder for heresy and treason—kept alive briefly only to write testimony confirming Henry never consummated the Cleves union (annulled 9 July)—Cromwell was beheaded on Tower Hill on 28 July 1540, the very day Henry wed Catherine Howard, though Henry soon regretted his death.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Final Weeks of a Chief Minister",
-            "title": "From Tower Arrest to Royal Regret (June 1540–Early 1541)",
-            "default_index": 0,
-            "caption": "Trace how Cromwell’s own Parliamentary weapon destroyed him—and why Henry soon blamed his remaining councillors.",
-            "steps": [
+            "discussion_prompt": "Why did Cromwell’s enemies use an Act of Attainder, and why did Henry soon regret his death?",
+            "layout": "ripple",
+            "eyebrow": "Staged Consequences",
+            "title": "From Tower Arrest to Royal Regret (1540)",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Attainder",
-                "date": "17–29 June 1540",
-                "badge": "No Courtroom Defence",
-                "color": "#dc2626",
-                "title": "Condemned Unheard by Parliamentary Act of Attainder",
-                "prose": "Rather than risking an open trial where brilliant lawyer Cromwell might shred thin treason charges, Norfolk pushed an Act of Attainder through Parliament declaring him a heretic and traitor without hearing."
+                "detail": "Rivals feared Cromwell’s legal skill in open court, so Parliament condemned him via an Act of Attainder.",
+                "horizon": "June 1540",
+                "title": "Condemned Unheard by Attainder"
               },
               {
-                "tab_label": "2. Cleves Settled",
-                "date": "9 July 1540",
-                "badge": "‘King’s Beloved Sister’",
-                "color": "#0284c7",
-                "title": "Cromwell Testifies & Sensible Anne Accepts Rich Settlement",
-                "prose": "Kept alive in the Tower solely to confirm Henry’s revulsion at Rochester, Cromwell wrote desperate pleas ending ‘Mercy, mercy, mercy’ while wise Anne accepted annulment, £4,000 a year, Hever, and Lewes."
+                "detail": "Kept alive in the Tower, Cromwell gave testimony ending the union; pragmatic Anne became ‘King’s Beloved Sister’.",
+                "horizon": "9 July 1540",
+                "title": "Cleves Marriage Annulled"
               },
               {
-                "tab_label": "3. Tower Hill",
-                "date": "28 July 1540",
-                "badge": "Botched Execution",
-                "color": "#0f172a",
-                "title": "Beheaded on the Same Day Henry Marries Catherine Howard",
-                "prose": "Once the Cleves annulment was safe, Cromwell was beheaded clumsily on Tower Hill on 28 July 1540—the exact day forty-nine-year-old Henry privately married teenager Catherine Howard at Oatlands."
+                "detail": "A clumsy executioner beheaded Thomas Cromwell on Tower Hill, ending the career of Henry’s Chief Minister.",
+                "horizon": "28 July 1540",
+                "title": "Beheaded on Tower Hill"
               },
               {
-                "tab_label": "4. Royal Regret",
-                "date": "Autumn–Winter 1540",
-                "badge": "‘Most Faithful Servant’",
-                "color": "#b45309",
-                "title": "Henry Laments Losing His Best Minister on False Pretexts",
-                "prose": "Within months of July 1540, missing Cromwell’s unmatched administrative grip, irritable Henry berated his Privy Councillors that upon light pretexts they had made him put to death the most faithful servant he ever had."
+                "detail": "Missing Cromwell’s tireless skill, an irritable Henry scolded councillors for making him kill his most faithful servant.",
+                "horizon": "Months Later",
+                "title": "Henry’s Bitter Regret"
               }
-            ]
+            ],
+            "prose_hash": "8d7964821567"
           }
         }
       ],
@@ -11442,45 +11358,37 @@
           "level_4": "Driven initially to bully Pope Clement VII into granting an annulment—then boosted by anticlerical complaints, imperial kingship ideas (Collectanea Satis Copiosa), and hunger for clerical cash—Henry’s 1529–33 campaign cut probate fees, fined clergy £118,840, halted Annates (1532), and banned Rome appeals (1533).",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Escalating Campaign",
-            "title": "Four Stages of Henry’s Campaign Against Rome (1529–33)",
-            "default_index": 0,
-            "caption": "See how a pressure campaign aimed at bullying Clement VII hardened into a permanent jurisdictional break.",
-            "steps": [
+            "discussion_prompt": "Did Henry plan a permanent break from 1529, or did Anne’s pregnancy force his hand?",
+            "nodes": [
               {
-                "tab_label": "1. Anticlericalism",
-                "date": "Nov 1529",
-                "badge": "Probate & Pluralism",
-                "color": "#b45309",
-                "title": "Harnessing Lay Grievances Over Fees, Hunne, and Benefit of Clergy",
-                "prose": "London lawyers and MPs already resented Church burial/probate fees, pluralism, and clerical immunity remembered from London merchant Richard Hunne’s 1514 death inside a bishop’s prison—letting Henry cap clerical fees in 1529."
+                "date": "1529",
+                "title": "Annulment Stalls & Anticlericalism",
+                "detail": "Blackfriars stalled, while MPs resented burial fees, pluralism, and Richard Hunne’s 1514 prison death.",
+                "hinge": "Pressure failed, so Henry sought historical justification."
               },
               {
-                "tab_label": "2. Imperial Texts",
                 "date": "1530–1531",
-                "badge": "Collectanea Dossier",
-                "color": "#0284c7",
-                "title": "Scholars Compile Ancient Proof of Royal Supremacy",
-                "prose": "Cranmer and Edward Foxe presented Henry with the Collectanea Satis Copiosa (1530), arguing English kings had rightfully governed the English Church long before popes usurped jurisdiction, inspiring the 1531 £118,840 Praemunire fine."
+                "title": "Collectanea & Clergy Fine",
+                "detail": "The 1530 Collectanea argued ancient kings ruled England’s Church; clergy paid £118,840 in 1531.",
+                "hinge": "This windfall encouraged Henry to target papal revenue next."
               },
               {
-                "tab_label": "3. Conditional Annates",
-                "date": "Jan–May 1532",
-                "badge": "Financial Squeeze",
-                "color": "#dc2626",
-                "title": "Conditional Restraint of Annates & Submission of the Clergy",
-                "prose": "In early 1532 Cromwell passed a conditional Act threatening to withhold bishops’ first-year taxes (annates) from Rome if the Pope refused to cooperate, followed by forcing English bishops into the May 1532 Submission."
+                "date": "1532",
+                "title": "Threatening Rome’s Annates",
+                "detail": "In 1532, Henry threatened Rome’s annates, hoping financial pressure would make Clement VII yield.",
+                "hinge": "Anne’s pregnancy turned financial pressure into an urgent crisis."
               },
               {
-                "tab_label": "4. Break Point",
-                "date": "Jan–May 1533",
-                "badge": "Appeals Outlawed",
-                "color": "#059669",
-                "title": "Anne’s Pregnancy Turns Pressure Into Permanent Severance",
-                "prose": "Once pregnant Anne married Henry in January 1533, bullying Clement VII was too slow: March’s Act in Restraint of Appeals cut Rome out permanently so Cranmer annulled Catherine’s union in May."
+                "date": "Mar 1533",
+                "title": "The Appeals Act",
+                "detail": "March 1533’s Appeals Act ended papal authority, turning temporary pressure into permanent severance."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Escalating Campaign",
+            "title": "Henry’s Escalating Campaign Against Rome (1529–33)",
+            "placement": "stage",
+            "prose_hash": "719f00dcaf3d"
           }
         },
         {
@@ -11518,37 +11426,40 @@
           "level_4": "To stamp out dissent, Cromwell required every adult male and officeholder to swear the 1534 Oath of Succession (implying rejection of papal authority) and steered the November 1534 Treason Act extending high treason for the first time to malicious spoken words calling Henry a ‘heretic, schismatic, tyrant, infidel, or usurper’.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Policing Tudor Consciences",
-            "title": "Cromwell’s Three-Part Enforcement Net (1534–35)",
-            "default_index": 0,
-            "caption": "Examine how oaths, expanded treason statutes, and pulpit surveillance compelled outward national obedience.",
-            "steps": [
+            "discussion_prompt": "Which deterred opposition more effectively: public oaths of loyalty or punishing spoken words as treason?",
+            "right_flow": "Obedience policed locally",
+            "layout": "pyramid",
+            "eyebrow": "Policing Royal Supremacy",
+            "left_flow": "Statutes & oaths sent down",
+            "tiers": [
               {
-                "tab_label": "1. Oath Test",
-                "date": "Spring 1534",
-                "badge": "Sworn Aloud",
-                "color": "#0284c7",
-                "title": "Oath of Succession Forces Public Choice Over Rome",
-                "prose": "Royal commissioners administered a sworn Oath of Succession across London, universities, monasteries, and shires that repudiated any ‘foreign authority’—trapping anyone who stayed silent like More and Fisher."
+                "rank": "Apex",
+                "title": "King Henry VIII & Cromwell",
+                "role": "As Supreme Head, Henry held full power over clergy, supported by Cromwell’s enforcement statutes.",
+                "badge": "1534 Statutes"
               },
               {
-                "tab_label": "2. Treason Words",
-                "date": "Nov 1534",
-                "badge": "Death for Speech",
-                "color": "#dc2626",
-                "title": "Treason Act Makes Malicious Spoken Words Capital Treason",
-                "prose": "Expanding Edward III’s 1352 statute beyond armed plots, Cromwell’s November 1534 Treason Act made it punishable by hanging, drawing, and quartering maliciously to wish the King harm or call him a heretic, schismatic, or tyrant."
+                "rank": "Agents",
+                "title": "Royal Commissioners",
+                "role": "Dispatched across shires and cloisters to make peers, clergy, monks, and men swear aloud.",
+                "badge": "Spring 1534"
               },
               {
-                "tab_label": "3. Pulpit Watch",
-                "date": "1534–1535",
-                "badge": "Bishops & JPs Police",
-                "color": "#059669",
-                "title": "Scraping the Pope’s Name from Prayer Books & Informer Reports",
-                "prose": "Cromwell ordered bishops and parish priests to cross the ‘Bishop of Rome’ out of every service book, preach Royal Supremacy every Sunday, and had local JPs forward tavern informers’ depositions to Westminster."
+                "rank": "Parishes",
+                "title": "Parish Priests",
+                "role": "Ordered to scratch the Pope’s name out of every prayer book across England.",
+                "badge": "Prayer Books"
+              },
+              {
+                "rank": "Subjects",
+                "title": "Swearing & Spoken-Word Treason",
+                "role": "Oath rejected foreign authority; the Treason Act punished hostile spoken words with brutal execution.",
+                "badge": "Nov 1534"
               }
-            ]
+            ],
+            "title": "How Cromwell Enforced the Break With Rome (1534)",
+            "placement": "stage",
+            "prose_hash": "65e4d8c02f4c"
           }
         },
         {
@@ -12864,45 +12775,35 @@
           "level_4": "Working together between 1536 and 1538, Archbishop Thomas Cranmer and Vicegerent Thomas Cromwell pushed the English Church toward evangelical reform: passing the July 1536 Act of Ten Articles (mentioning only three sacraments), cutting holy days, smashing Thomas Becket’s shrine, and issuing the 1536 and 1538 Royal Injunctions against ‘superstitious’ pilgrimages and relics.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Doctrinal & Parish Shifts",
-            "title": "How Cranmer & Cromwell Reshaped the English Church (1536–39)",
-            "default_index": 0,
-            "caption": "Follow the evangelical advance of 1536–38—and Henry VIII’s sharp conservative brake in 1539.",
-            "steps": [
+            "discussion_prompt": "Did 1530s reforms create a Protestant Church, or merely strip papal trappings from Catholic worship?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Ten Articles",
-                "date": "July 1536",
-                "badge": "3 Core Sacraments",
-                "color": "#0284c7",
-                "title": "Act of Ten Articles & Cutting Summer Holy Days",
-                "prose": "Drafted with Cranmer’s input, July 1536’s Ten Articles explicitly defended only three sacraments as necessary for salvation (Baptism, Penance, Eucharist), questioned purgatory’s certainty, and abolished dozens of saint’s-day holidays."
+                "date": "Jul 1536",
+                "detail": "Defended only three sacraments, questioned purgatory, and abolished dozens of summer saint’s-day holidays.",
+                "title": "The Ten Articles"
               },
               {
-                "tab_label": "2. 1st Injunctions",
-                "date": "Aug 1536",
-                "badge": "Creed in English",
-                "color": "#059669",
-                "title": "Cromwell’s 1536 Injunctions Target Relics and Teach Children in English",
-                "prose": "As Vicegerent, Cromwell ordered parish clergy to stop praising relics and miracles, teach children the Lord’s Prayer, Creed, and Ten Commandments in English, and place an English Bible in church."
+                "date": "1536–1538",
+                "detail": "Mandated English prayers and parish registers, snuffed shrine candles, and stripped Becket’s Canterbury tomb.",
+                "title": "Royal Injunctions & Shrines"
               },
               {
-                "tab_label": "3. 2nd Injunctions",
-                "date": "Sept 1538",
-                "badge": "Shrines Smashed",
-                "color": "#b45309",
-                "title": "1538 Injunctions Snuff Out Shrine Candles & Destroy Becket’s Tomb",
-                "prose": "Going much further in September 1538, Cromwell banned burning candles before statues, started parish registers of baptisms/marriages/burials, and stripped St Thomas Becket’s jewelled Canterbury shrine onto twenty-six carts."
+                "date": "1539",
+                "detail": "Cromwell financed an English Bible for every parish lectern, fulfilling Tyndale’s translated Scripture breakthrough.",
+                "title": "The Great Bible"
               },
               {
-                "tab_label": "4. 1539 Brake",
-                "date": "June 1539",
-                "badge": "Six Articles Swing-Back",
-                "color": "#dc2626",
-                "title": "Bishops’ Book (1537) & 1539 Six Articles Restore Traditional Limits",
-                "prose": "Already restoring the four missing sacraments in 1537’s Bishops’ Book, orthodox Henry slammed on the brakes via June 1539’s Act of Six Articles—forcing married Archbishop Cranmer to send his German wife secretly abroad!"
+                "date": "Jun 1539",
+                "detail": "After restoring seven sacraments in 1537, Henry enforced Catholic doctrine, forcing Cranmer’s wife abroad.",
+                "title": "Act of Six Articles"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Reformation Limits (1536–39)",
+            "title": "How Far Did Cranmer and Cromwell Change English Worship?",
+            "placement": "post_stage_5",
+            "continuity_anchor": "By 1540, England’s Church remained caught halfway: shrines vanished, yet transubstantiation, celibacy, and the Catholic Mass endured.",
+            "prose_hash": "5d831182d8f0"
           }
         },
         {
@@ -14169,37 +14070,34 @@
           "level_4": "Combining Crown greed for £160,000/yr monastic income to fund coastal defences, anger at Carthusian/Observant disloyalty to Supremacy, and evangelical hostility to purgatory, Cromwell sent rapid visitation commissions (Layton and Legh) in autumn 1535 whose biased Compendium Compertorum alleged widespread sexual immorality and fake relics.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Motives & Dossiers",
-            "title": "Why Monasteries Were Targeted & How 1535 Visitors Operated",
-            "default_index": 0,
-            "caption": "Unpack the three core motives and how Cromwell’s fast-moving 1535 commissioners built the case for Parliament.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Crown Cash",
-                "date": "1535 Valor",
-                "badge": "£160,000/Yr Prize",
-                "color": "#b45309",
-                "title": "Financial Independence & Channel Fortifications",
-                "prose": "Having exposed £160,000+ in annual monastic income via the 1535 Valor Ecclesiasticus, Cromwell promised to make Henry the richest prince in Christendom—funding warships and coastal forts without begging Parliament for taxes."
+                "badge": "Financial",
+                "summary": "The 1535 Valor Ecclesiasticus revealed vast monastic wealth to fund coastal castles and bind gentry buyers.",
+                "title": "£160,000+ Annual Income"
               },
               {
-                "tab_label": "2. Loyalty & Faith",
-                "date": "1534–1535",
-                "badge": "Supremacy & Purgatory",
-                "color": "#0284c7",
-                "title": "Crushing Papal Sympathisers & Attacking ‘Superstition’",
-                "prose": "International monastic orders answered historically to Rome—highlighted by Carthusian and Observant resistance—while evangelicals like Cromwell and Cranmer viewed purgatory Masses and saintly relics as corrupt superstition."
+                "badge": "Political",
+                "summary": "Carthusian defiance made international religious orders look dangerously loyal to Rome rather than Henry.",
+                "title": "Disloyal International Orders"
               },
               {
-                "tab_label": "3. 1535 Visitors",
-                "date": "Autumn 1535",
-                "badge": "Layton & Legh",
-                "color": "#dc2626",
-                "title": "Rapid Scandal-Hunting Visitations & Compendium Compertorum",
-                "prose": "Aggressive commissioners Dr Richard Layton and Dr Thomas Legh galloped across dozens of houses in weeks, compiling the biased Compendium Compertorum alleging sexual sins, gambling, and fake relics like five vials of Virgin’s milk."
+                "badge": "Religious",
+                "summary": "Evangelicals detested Masses for dead souls in purgatory and condemned saintly relics as superstition.",
+                "title": "Attacking Purgatory & Relics"
+              },
+              {
+                "badge": "1535 Inspections",
+                "summary": "Fast-riding lawyers compiled the Compendium Compertorum alleging broken celibacy vows, lazy abbots, and fake relics.",
+                "title": "Layton & Legh’s Visitations"
               }
-            ]
+            ],
+            "discussion_prompt": "Did Cromwell’s 1535 commissioners uncover genuine monastic decay, or manufacture excuses for a financial seizure?",
+            "layout": "matrix",
+            "eyebrow": "Motives & Visitations",
+            "title": "Why Were Monasteries Targeted and Investigated in 1535?",
+            "placement": "stage",
+            "prose_hash": "0d932df62370"
           }
         },
         {
@@ -14256,45 +14154,39 @@
           "level_4": "Severe losers included ~2,000 nuns (given tiny £2–£3 pensions, barred from becoming parish priests, and banned from marrying under the 1539 Six Articles), unpensioned friars, sacked monastic servants, tenants facing rack-renting/enclosures, destitute beggars losing charity and hospitals, and England’s medieval heritage of books and architecture.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Counting the Human Cost",
-            "title": "Four Groups of Losers After the Dissolutions (1536–40)",
-            "default_index": 0,
-            "caption": "Compare how nuns, friars, rural tenants, the sick poor, and English learning suffered when 800 houses vanished.",
-            "steps": [
+            "discussion_prompt": "Did securing gentry loyalty justify destroying monastic charity and thousand-year-old libraries?",
+            "layout": "clash",
+            "eyebrow": "Winners & Losers",
+            "rows": [
               {
-                "tab_label": "1. 2,000 Nuns",
-                "date": "£2–£3 Pensions",
-                "badge": "Barred From Pulpits & Marriage",
-                "color": "#dc2626",
-                "title": "Displaced Nuns Hit Harder Than Male Monks",
-                "prose": "Whereas ~6,500 male monks typically received £5–£6 pensions (more for abbots) and could take paid parish livings, roughly 2,000 nuns received tiny £2–£3 pensions, could never become priests, and were legally barred from marrying."
+                "a": "Most male monks received £5 pensions or parish livings.",
+                "b": "2,000 nuns got £2 yearly; 1,800 friars were left landless.",
+                "criterion": "Religious"
               },
               {
-                "tab_label": "2. Friars & Staff",
-                "date": "Zero Pensions",
-                "badge": "Tens of Thousands of Jobs",
-                "color": "#b45309",
-                "title": "Unendowed Mendicant Friars & Lay Servants Cast Adrift",
-                "prose": "Because friaries owned almost no land, ~1,800 friars received virtually zero pensions—just forty shillings—while thousands of monastery cooks, carters, laundresses, and masons lost steady livelihoods."
+                "a": "Nobles and gentry like Sharington (£783 Lacock Abbey) bought manors.",
+                "b": "Thousands of lay servants lost jobs as landlords raised rents.",
+                "criterion": "Estates"
               },
               {
-                "tab_label": "3. Poor & Tenants",
-                "date": "Vagrancy Surge",
-                "badge": "Alms & Hospitals Gone",
-                "color": "#7c3aed",
-                "title": "Sick Travellers, Vagrants, and Rack-Rented Farm Tenants",
-                "prose": "Closing monastic infirmaries, soup kitchens, and northern guest-halls swelled rural vagrancy and left London short of hospitals, while profit-hungry new gentry landlords often raised entry fines or enclosed pastures."
+                "a": "Augmentations funded Deal and Walmer coastal forts.",
+                "b": "Poor families and travellers lost alms, infirmaries, and sanctuary.",
+                "criterion": "Welfare"
               },
               {
-                "tab_label": "4. Lost Heritage",
-                "date": "Libraries Gutted",
-                "badge": "Gothic Ruin",
-                "color": "#0284c7",
-                "title": "Priceless Anglo-Saxon & Medieval Manuscripts Wrapped Around Soap",
-                "prose": "Vast Gothic churches like Glastonbury, Rievaulx, and Fountains became roofless stone quarries while thousands of illuminated monastic manuscripts were burned, sold to grocers to wrap soap, or lost forever."
+                "a": "Cloisters became Tudor manors; plate was melted and lead stripped.",
+                "b": "Roofless Gothic choirs decayed; grocers wrapped candles in library pages.",
+                "criterion": "Culture"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Crown & Lay Buyers",
+              "b": "Nuns, Poor & Heritage"
+            },
+            "outcome": "Lay buyers gained a cash reason to resist Catholic restoration.",
+            "title": "Who Benefited and Lost From Dissolution (1536–40)?",
+            "placement": "stage",
+            "prose_hash": "9e02e419a7ff"
           }
         }
       ],
@@ -15584,45 +15476,34 @@
           "level_4": "Although the largest popular rebellion in Tudor history (~40,000 rebels across Lincoln and the North), its defeat backfired on rebel aims: instead of saving monasteries or ousting Cromwell, it accelerated the total dissolution of great abbeys by 1540, reorganised a permanent Council of the North at York (1537), and proved Henry survived only because southern nobles and Norfolk stayed loyal.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Why did England’s largest Tudor rebellion ultimately strengthen royal control over the North?",
+            "layout": "ripple",
             "eyebrow": "Measuring 1536–40 Impact",
-            "title": "Four Lasting Consequences of the Pilgrimage of Grace",
-            "default_index": 0,
-            "caption": "Evaluate why Tudor England’s gravest popular threat ended up strengthening Crown centralisation by 1540.",
-            "steps": [
+            "title": "Lasting Consequences of the Pilgrimage of Grace",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Threat Scale",
-                "date": "Oct–Dec 1536",
-                "badge": "~40,000 Rebels Total",
-                "color": "#dc2626",
-                "title": "Largest & Best-Organised Rebellion of the Entire Tudor Century",
-                "prose": "Uniting commons, parish clergy, gentry, and peers like Lord Darcy across six northern counties, 30,000–40,000 armed Pilgrims outnumbered Norfolk’s royal force four-to-one—proving deep northern attachment to traditional Catholicism."
+                "detail": "Forty thousand rebels across Lincolnshire and six northern shires outnumbered Norfolk’s force four-to-one.",
+                "horizon": "Oct–Dec 1536",
+                "title": "Tudor England’s Largest Threat"
               },
               {
-                "tab_label": "2. Abbeys Doomed",
-                "date": "1537–1540",
-                "badge": "Opposite of Rebel Aims",
-                "color": "#b45309",
-                "title": "Accelerated Destruction of the Remaining Great Monasteries",
-                "prose": "Far from saving lesser priories, executing implicated northern abbots (Jervaulx, Whalley, Sawley, Bridlington) removed Henry’s hesitation and accelerated total suppression of every abbey by March 1540."
+                "detail": "Bigod’s rising let Henry tear up pardons, execute 178 rebels, and hang Aske in chains.",
+                "horizon": "1537 Crackdown",
+                "title": "Martial Law & Executions"
               },
               {
-                "tab_label": "3. Council of North",
-                "date": "1537 York",
-                "badge": "Permanent Royal Grip",
-                "color": "#0284c7",
-                "title": "Reorganised Council of the North Replaces Feudal Magnates",
-                "prose": "Executing Darcy and Percy conspirators broke northern feudal independence, letting Cromwell establish a permanent salaried Council of the North at York answering directly to Westminster."
+                "detail": "Instead of saving priories, defeat enabled Cromwell to suppress every remaining great abbey by 1540.",
+                "horizon": "By Mar 1540",
+                "title": "Total Monastic Destruction"
               },
               {
-                "tab_label": "4. Elite Lesson",
-                "date": "1536–1540",
-                "badge": "Southern Loyalty Key",
-                "color": "#059669",
-                "title": "Proved the Tudor Monarchy Depended Utterly on Loyal Nobles",
-                "prose": "Without a standing army, Henry survived 1536 solely because southern peers and gentry stayed loyal and Norfolk out-bluffed Aske at Doncaster—reminding Henry he could never afford to alienate the whole landed class."
+                "detail": "Cromwell stayed in power three years while York’s permanent Council tightened King-in-Parliament’s royal grip.",
+                "horizon": "Long-Term",
+                "title": "Council of the North"
               }
-            ]
+            ],
+            "prose_hash": "e5c032e02eb6"
           }
         }
       ],

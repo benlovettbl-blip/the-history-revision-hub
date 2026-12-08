@@ -574,157 +574,34 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1527, Henry VIII faced an urgent royal <strong>succession</strong> crisis. His Spanish wife, Queen Catherine of Aragon, was past forty and had only one surviving child, Princess Mary. Henry feared England would slide back into civil war without a male heir to inherit the Tudor throne.</p><p class=\"prose-p\">Meanwhile, the king had fallen deeply in love with an English court lady named Anne Boleyn. Reading the Bible book of Leviticus, Henry claimed his marriage to his dead brother’s widow, Catherine, was cursed by God. He asked the Pope for an official <strong>annulment</strong> to marry again.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Dynastic Explorer",
-            "title": "Henry VIII’s Six Wives & The Quest for a Son",
-            "default_index": 0,
-            "caption": "Click each queen to see her religion, surviving child, fate, and why she mattered to the Break with Rome.",
-            "items": [
+            "discussion_prompt": "Why did having only a daughter, Princess Mary, feel so dangerous to Henry VIII in 1527?",
+            "placement": "stage",
+            "layout": "matrix",
+            "title": "Henry VIII’s Dynastic Crisis and Quest for an Heir",
+            "eyebrow": "1527 Succession Crisis",
+            "cards": [
               {
-                "tab_label": "1. Aragon",
-                "title": "Catherine of Aragon",
-                "dates": "Married 1509–1533",
-                "badge": "Divorced",
-                "portrait": "/images/monarchy_religion_power/wives/catherine_of_aragon.jpg",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Religion",
-                    "value": "Catholic"
-                  },
-                  {
-                    "label": "Child",
-                    "value": "Girl: Mary"
-                  },
-                  {
-                    "label": "Problem",
-                    "value": "No living son"
-                  }
-                ],
-                "takeaway": "When the Pope refused to end this marriage, Henry broke away from Rome to marry again."
+                "badge": "No Male Heir",
+                "summary": "Henry’s Spanish wife was past forty with only one surviving child, Princess Mary.",
+                "title": "Queen Catherine of Aragon"
               },
               {
-                "tab_label": "2. Boleyn",
-                "title": "Anne Boleyn",
-                "dates": "Married 1533–1536",
-                "badge": "Beheaded",
-                "portrait": "/images/monarchy_religion_power/wives/anne_boleyn.jpg",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Religion",
-                    "value": "Protestant"
-                  },
-                  {
-                    "label": "Child",
-                    "value": "Girl: Elizabeth"
-                  },
-                  {
-                    "label": "Problem",
-                    "value": "No living son"
-                  }
-                ],
-                "takeaway": "Backed English Bibles and the Break with Rome, but was executed on treason charges after failing to bear a son."
+                "badge": "Dynastic Fear",
+                "summary": "Henry feared England would slide back into civil war without a son on the Tudor throne.",
+                "title": "Risk of Civil War"
               },
               {
-                "tab_label": "3. Seymour",
-                "title": "Jane Seymour",
-                "dates": "Married 1536–1537",
-                "badge": "Died",
-                "portrait": "/images/monarchy_religion_power/wives/jane_seymour.jpg",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Religion",
-                    "value": "Traditional"
-                  },
-                  {
-                    "label": "Child",
-                    "value": "Boy: Edward!"
-                  },
-                  {
-                    "label": "Result",
-                    "value": "Male heir born"
-                  }
-                ],
-                "takeaway": "Gave Henry his longed-for male heir, future King Edward VI, before dying twelve days after childbirth."
+                "badge": "New Match",
+                "summary": "The king had fallen deeply in love with this English court lady and wanted to remarry.",
+                "title": "Anne Boleyn"
               },
               {
-                "tab_label": "4. Cleves",
-                "title": "Anne of Cleves",
-                "dates": "Jan–July 1540",
-                "badge": "Divorced",
-                "portrait": "/images/monarchy_religion_power/wives/anne_of_cleves.jpg",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Religion",
-                    "value": "Protestant"
-                  },
-                  {
-                    "label": "Child",
-                    "value": "None"
-                  },
-                  {
-                    "label": "Fallout",
-                    "value": "Cromwell executed"
-                  }
-                ],
-                "takeaway": "Arranged by Thomas Cromwell as a German alliance; Henry ended the marriage quickly and executed Cromwell."
-              },
-              {
-                "tab_label": "5. Howard",
-                "title": "Catherine Howard",
-                "dates": "Married 1540–1542",
-                "badge": "Beheaded",
-                "portrait": "/images/monarchy_religion_power/wives/catherine_howard.jpg",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Religion",
-                    "value": "Catholic family"
-                  },
-                  {
-                    "label": "Child",
-                    "value": "None"
-                  },
-                  {
-                    "label": "Fallout",
-                    "value": "Executed at Tower"
-                  }
-                ],
-                "takeaway": "Teenage cousin of Anne Boleyn backed by Catholic nobles; executed for treasonous adultery in 1542."
-              },
-              {
-                "tab_label": "6. Parr",
-                "title": "Catherine Parr",
-                "dates": "Married 1543–1547",
-                "badge": "Survived",
-                "portrait": "/images/monarchy_religion_power/wives/catherine_parr.jpg",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Religion",
-                    "value": "Protestant"
-                  },
-                  {
-                    "label": "Role",
-                    "value": "United 3 heirs"
-                  },
-                  {
-                    "label": "Legacy",
-                    "value": "Outlived Henry"
-                  }
-                ],
-                "takeaway": "Reunited Henry with daughters Mary and Elizabeth and raised young Prince Edward as a Protestant."
+                "badge": "Bible Argument",
+                "summary": "Claiming marriage to his dead brother’s widow was cursed by God, Henry asked the Pope for an annulment.",
+                "title": "Leviticus and Annulment"
               }
-            ]
+            ],
+            "prose_hash": "3c1524067a94"
           }
         },
         {
@@ -2569,100 +2446,34 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Alongside royal supremacy, the 1559 Act of <strong>Uniformity</strong> established Elizabeth’s famous <strong>Via Media</strong>, or Middle Way. It introduced one shared English prayer book for every parish while keeping traditional robes and church ornaments. Careful communion wording allowed Protestants and moderate Catholics to kneel side by side.</p><p class=\"prose-p\">Sunday church attendance became strictly compulsory across England. Any Catholic <strong>recusant</strong> who stayed away faced a steep 12d fine, roughly a labourer’s daily wage. Even so, Elizabeth refused to \"make windows into men’s souls\" by policing secret thoughts.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Religious Scale",
-            "title": "Elizabeth’s 1559 Middle Way: Catholic ↔ Compromise ↔ Puritan",
-            "default_index": 1,
-            "caption": "Slide or click across the scale to compare what each group wanted inside English parish churches.",
-            "stops": [
+            "discussion_prompt": "Why did Elizabeth choose the title Supreme Governor and keep traditional robes in 1559?",
+            "sides": {
+              "a": "Catholic and Puritan Demands",
+              "b": "Elizabeth’s 1559 Middle Way"
+            },
+            "rows": [
               {
-                "short_label": "1. Strict Catholic",
-                "label": "Strict Catholic",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Obeyed the Pope in Rome and wanted ornate churches with Latin Mass.",
-                "traits": [
-                  {
-                    "category": "Leader",
-                    "glyph": "leader",
-                    "value": "The Pope in Rome"
-                  },
-                  {
-                    "category": "Language",
-                    "glyph": "language",
-                    "value": "Latin Bible & Mass"
-                  },
-                  {
-                    "category": "Inside Church",
-                    "glyph": "church",
-                    "value": "Gold Altar & Statues"
-                  },
-                  {
-                    "category": "Priest’s Clothes",
-                    "glyph": "clothes",
-                    "value": "Rich Gold Robes"
-                  }
-                ]
+                "a": "Catholics backed the Pope; Puritans demanded purging all bishops.",
+                "b": "Took the calmer title Supreme Governor and appointed moderate Protestants.",
+                "criterion": "Church Title"
               },
               {
-                "short_label": "2. Elizabeth’s Middle Way",
-                "label": "Elizabeth’s Middle Way (1559)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.22)",
-                "summary": "Protestant English prayers, but kept bishops and traditional robes for peace.",
-                "traits": [
-                  {
-                    "category": "Leader",
-                    "glyph": "leader",
-                    "value": "Queen (Governor)"
-                  },
-                  {
-                    "category": "Language",
-                    "glyph": "language",
-                    "value": "English Prayer Book"
-                  },
-                  {
-                    "category": "Inside Church",
-                    "glyph": "church",
-                    "value": "Plain Table & Royal Arms"
-                  },
-                  {
-                    "category": "Priest’s Clothes",
-                    "glyph": "clothes",
-                    "value": "White Linen Surplice"
-                  }
-                ]
+                "a": "Catholics wanted Latin prayers; Puritans wanted all Catholic ritual purged.",
+                "b": "Shared English prayer book with careful communion wording, traditional robes, and ornaments.",
+                "criterion": "Prayer and Dress"
               },
               {
-                "short_label": "3. Strict Puritan",
-                "label": "Strict Puritan",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.2)",
-                "summary": "Wanted a plain church stripped of bishops, crosses, and fancy robes.",
-                "traits": [
-                  {
-                    "category": "Leader",
-                    "glyph": "people",
-                    "value": "No Bishops (Elders)"
-                  },
-                  {
-                    "category": "Language",
-                    "glyph": "language",
-                    "value": "Long English Sermons"
-                  },
-                  {
-                    "category": "Inside Church",
-                    "glyph": "church",
-                    "value": "Bare White Walls"
-                  },
-                  {
-                    "category": "Priest’s Clothes",
-                    "glyph": "clothes",
-                    "value": "Plain Black Gown"
-                  }
-                ]
+                "a": "Bitter religious anger after Queen Mary I burned almost three hundred Protestants.",
+                "b": "Compulsory Sunday church with a 12d recusant fine, without policing secret thoughts.",
+                "criterion": "Enforcement"
               }
-            ]
+            ],
+            "title": "Elizabeth’s 1559 Middle Way",
+            "layout": "clash",
+            "eyebrow": "1559 Religious Settlement",
+            "placement": "stage",
+            "outcome": "The 1559 Acts of Supremacy and Uniformity built a lasting Via Media to prevent civil war.",
+            "prose_hash": "d4c69c2291b2"
           }
         },
         {
@@ -8281,143 +8092,40 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The 1688 Glorious Revolution permanently ended Stuart ambitions for absolute royal power. Offering the throne to William III and Mary II under the 1689 Bill of Rights established <strong>constitutional monarchy</strong> in Britain. By earlier using statute law to alter the succession, Henry VIII had turned Parliament into a permanent pillar of sovereign national law.</p><p class=\"prose-p\">The 1689 settlement shifted power decisively from the Crown to Parliament, ending the royal <strong>veto</strong> and unapproved taxes. After 170 years of violent conflict since 1517, Britain was ruled by the King-in-Parliament rather than the personal will of a King.</p>",
           "concept_widget": {
-            "type": "power_seesaw",
-            "eyebrow": "Interactive Constitutional Meter",
-            "title": "Who Ruled Britain? Shifting Power (1517–1689)",
-            "default_index": 4,
-            "caption": "Click each constitutional turning point from 1517 to 1689 to watch legal sovereignty shift across the Pope, the Crown, and Parliament.",
-            "eras": [
+            "discussion_prompt": "How did Henry VIII’s 1530s laws help Parliament win supreme power by 1689?",
+            "continuity_anchor": "Statute law turned Parliament into a permanent pillar of sovereign national law.",
+            "shift_nodes": [
               {
-                "year": "1517",
-                "headline": "Pre-Reformation Christendom",
-                "color": "#ef4444",
-                "summary": "Henry VIII ruled government and war, while the Pope in Rome controlled church courts, Latin doctrine, and royal marriages.",
-                "pillars": [
-                  {
-                    "actor": "Pope in Rome (Church)",
-                    "share": 40,
-                    "status": "Spiritual & Marriage Courts",
-                    "color": "#ef4444"
-                  },
-                  {
-                    "actor": "English Monarch (Crown)",
-                    "share": 48,
-                    "status": "Dominant Feudal Ruler",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "Parliament (Lords & MPs)",
-                    "share": 12,
-                    "status": "Called Only for War Taxes",
-                    "color": "#38bdf8"
-                  }
-                ]
+                "date": "1517–1530s",
+                "detail": "Henry VIII ended papal rule using Parliament’s statute laws, making MPs governing partners.",
+                "title": "Break with Rome"
               },
               {
-                "year": "1534",
-                "headline": "Henry VIII’s Break with Rome",
-                "color": "#f59e0b",
-                "summary": "Act of Supremacy abolished papal authority in England, making the King Supreme Head—passed via statute law in partnership with Parliament.",
-                "pillars": [
-                  {
-                    "actor": "Pope in Rome (Church)",
-                    "share": 0,
-                    "status": "Abolished in England",
-                    "color": "#64748b"
-                  },
-                  {
-                    "actor": "English Monarch (Crown)",
-                    "share": 72,
-                    "status": "Supreme Head of Church & State",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "Parliament (Lords & MPs)",
-                    "share": 28,
-                    "status": "Statute Law Partner",
-                    "color": "#38bdf8"
-                  }
-                ]
+                "date": "1559",
+                "detail": "Shared lawmaking through King-in-Parliament grew stronger alongside a moderate Protestant church.",
+                "title": "Elizabethan Settlement"
               },
               {
-                "year": "1559",
-                "headline": "Elizabeth’s Settlement",
-                "color": "#f59e0b",
-                "summary": "Elizabeth ruled as Supreme Governor through Parliamentary Acts of Supremacy and Uniformity while managing MPs firmly.",
-                "pillars": [
-                  {
-                    "actor": "Pope in Rome (Church)",
-                    "share": 0,
-                    "status": "Excommunicated Queen (1570)",
-                    "color": "#64748b"
-                  },
-                  {
-                    "actor": "English Monarch (Crown)",
-                    "share": 68,
-                    "status": "Supreme Governor",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "Parliament (Lords & MPs)",
-                    "share": 32,
-                    "status": "Taxation & Religious Statutes",
-                    "color": "#38bdf8"
-                  }
-                ]
+                "date": "1603–1640",
+                "detail": "James I and Charles I claimed absolutism, until Scottish rebellion ended Personal Rule.",
+                "title": "Divine Right"
               },
               {
-                "year": "1649",
-                "headline": "Regicide & Commonwealth",
-                "color": "#10b981",
-                "summary": "Charles I executed for treason; monarchy and House of Lords abolished as Rump MPs and the New Model Army ruled a Republic.",
-                "pillars": [
-                  {
-                    "actor": "Pope in Rome (Church)",
-                    "share": 0,
-                    "status": "No Jurisdiction",
-                    "color": "#64748b"
-                  },
-                  {
-                    "actor": "English Monarch (Crown)",
-                    "share": 0,
-                    "status": "Monarchy Abolished (1649–1660)",
-                    "color": "#64748b"
-                  },
-                  {
-                    "actor": "Parliament & Army",
-                    "share": 100,
-                    "status": "Republican Commonwealth",
-                    "color": "#10b981"
-                  }
-                ]
+                "date": "1649",
+                "detail": "The Rump executed Charles I and abolished the monarchy to form a Commonwealth.",
+                "title": "Regicide and Republic"
               },
               {
-                "year": "1689",
-                "headline": "Bill of Rights (Constitutional Monarchy)",
-                "color": "#38bdf8",
-                "summary": "William III and Mary II accepted Parliament’s statutory contract: monarchs cannot cancel laws, levy taxes, or keep an army without MPs.",
-                "pillars": [
-                  {
-                    "actor": "Pope in Rome (Church)",
-                    "share": 0,
-                    "status": "Excluded by Law",
-                    "color": "#64748b"
-                  },
-                  {
-                    "actor": "English Monarch (Crown)",
-                    "share": 25,
-                    "status": "Bound by Statute Law",
-                    "color": "#f59e0b"
-                  },
-                  {
-                    "actor": "Parliament (Lords & MPs)",
-                    "share": 75,
-                    "status": "Supreme Law & Tax Authority",
-                    "color": "#38bdf8"
-                  }
-                ]
+                "date": "1689",
+                "detail": "William III and Mary II accepted constitutional monarchy, ending the royal veto.",
+                "title": "Bill of Rights"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Constitutional Shift (1517–1689)",
+            "title": "Who Ruled? Crown, Church and Parliament",
+            "prose_hash": "a2faab5f3d8d"
           }
         }
       ],

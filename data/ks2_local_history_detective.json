@@ -235,82 +235,30 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive Fieldwork Decoder",
-            "title": "Place-Name Decoder: Roman, Saxon and Viking Endings",
-            "default_index": 0,
-            "caption": "Tap each settler group to crack the secret meaning behind hundreds of UK town, suburb, and village names.",
-            "items": [
+            "discussion_prompt": "Can you spot -ham, -ton, -ford, or -by on signs near our school?",
+            "continuity_anchor": "In 1086, the Domesday Book saved over 13,000 early spellings still seen on signs.",
+            "shift_nodes": [
               {
-                "tab_label": "1. Roman (-chester)",
-                "title": "Walled Roman Army Forts (AD 43–410)",
-                "dates": "Latin \"castra\" • Fortified Towns",
-                "badge": "Roman Clues",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "-chester / -caster",
-                    "value": "Chester, Manchester, Lancaster, Doncaster (walled Roman camps)"
-                  },
-                  {
-                    "label": "-cester / Caer-",
-                    "value": "Cirencester, Gloucester, Worcester, Caerleon, Cardiff"
-                  },
-                  {
-                    "label": "Street / Foss-",
-                    "value": "Stratford, Streatham, Chester-le-Street (beside paved Roman \"strata\" roads)"
-                  }
-                ],
-                "takeaway": "Whenever a British town ends in -chester, -caster, or -cester, look for Roman roads or fortress walls nearby!"
+                "date": "Early Britain",
+                "detail": "Celtic Britons named Avon; Roman castra forts gave Chester and Lancaster.",
+                "title": "Rivers and Roman Forts"
               },
               {
-                "tab_label": "2. Saxon (-ton / -ham)",
-                "title": "Anglo-Saxon Farms, Crossings and Woods (AD 450–1066)",
-                "dates": "Old English • Britain’s Most Common Clues",
-                "badge": "Saxon Clues",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "-ham and -ton",
-                    "value": "Birmingham, Nottingham (-ham homestead); Southampton, Brighton (-ton farmstead)"
-                  },
-                  {
-                    "label": "-ford and -bridge",
-                    "value": "Oxford, Stafford, Stamford (shallow river crossings) and Cambridge"
-                  },
-                  {
-                    "label": "-ley, -hurst, -worth",
-                    "value": "Barnsley, Henley (-leah clearing); Lyndhurst (wooded hill); Tamworth (enclosure)"
-                  }
-                ],
-                "takeaway": "Old English farming and landscape words describe exactly how the land looked 1,300 years ago!"
+                "date": "Anglo-Saxons",
+                "detail": "Farmers left -ham homesteads, -ton farms, -ford crossings, and -ley clearings.",
+                "title": "Farms and Crossings"
               },
               {
-                "tab_label": "3. Viking (-by / -thorpe)",
-                "title": "Viking Danelaw Villages and Valleys (AD 865–1066)",
-                "dates": "Old Norse • North, East and Coastlines",
-                "badge": "Viking Clues",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "metrics": [
-                  {
-                    "label": "-by (Farm / Village)",
-                    "value": "Whitby (\"white village\"), Grimsby (\"Grim’s village\"), Derby, Rugby"
-                  },
-                  {
-                    "label": "-thorpe (Outlying Hamlet)",
-                    "value": "Scunthorpe, Cleethorpes, Mablethorpe across eastern England"
-                  },
-                  {
-                    "label": "-thwaite / -wick",
-                    "value": "Braithwaite (meadow clearing in Cumbria); Lerwick (\"muddy bay\" in Shetland)"
-                  }
-                ],
-                "takeaway": "Plotting -by and -thorpe names on a map traces the exact boundary where Viking families farmed in the Danelaw!"
+                "date": "Vikings",
+                "detail": "Vikings added -by villages like Whitby and -thorpe hamlets.",
+                "title": "Northern and Eastern Villages"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "placement": "stage",
+            "eyebrow": "Place-Name Decoder (AD 43–1086)",
+            "title": "How Settlers Named British Towns",
+            "prose_hash": "37070c32c9ca"
           }
         },
         {
@@ -1302,82 +1250,33 @@
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive Architecture Spotter",
-            "title": "High Street Time-Traveller: Tudor, Georgian and Victorian Clues",
-            "default_index": 0,
-            "caption": "Look above ground-floor shop windows! Tap each era to spot three instant visual clues on any UK walk.",
-            "items": [
+            "discussion_prompt": "Which street style would you spot above shops near you: calm Georgian or colourful Victorian?",
+            "sides": {
+              "a": "Georgian Streets (Bath)",
+              "b": "Victorian Streets (Liverpool)"
+            },
+            "rows": [
               {
-                "tab_label": "1. Tudor (1485–1603)",
-                "title": "Oak Timber Frames and Overhanging Jetties",
-                "dates": "1485–1603 • Hand-Cut Oak & Diamond Glass",
-                "badge": "Tudor Style",
-                "color": "#92400e",
-                "bg_color": "rgba(146, 64, 14, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Walls",
-                    "value": "Exposed dark oak beams filled with white-painted wattle and daub or herringbone brick"
-                  },
-                  {
-                    "label": "Upper Floors",
-                    "value": "Jutting \"jetty\" floors overhanging the pavement below"
-                  },
-                  {
-                    "label": "Windows & Chimneys",
-                    "value": "Tiny diamond-shaped leaded glass panes (casements) and tall twisted brick chimneys"
-                  }
-                ],
-                "takeaway": "Big sheets of glass were expensive in Tudor times, so windows used lots of tiny diamond panes held in lead strips!"
+                "a": "Builders turned to brick and stone after town fires.",
+                "b": "Railways carried cheap machine-made red bricks, Welsh slates, and terracotta.",
+                "criterion": "Materials"
               },
               {
-                "tab_label": "2. Georgian (1714–1837)",
-                "title": "Cool Symmetry, Sash Windows and Fanlights",
-                "dates": "Kings George I–IV • Classical Order",
-                "badge": "Georgian Style",
-                "color": "#0369a1",
-                "bg_color": "rgba(3, 105, 161, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Front Layout",
-                    "value": "Strict mirror-image symmetry inspired by ancient Roman and Greek temples"
-                  },
-                  {
-                    "label": "Windows",
-                    "value": "Tall vertical sliding sash windows (\"six-over-six\" panes), smaller on top floors"
-                  },
-                  {
-                    "label": "Front Doors",
-                    "value": "Panelled wooden doors crowned by a semi-circular glass \"fanlight\" to light the hall"
-                  }
-                ],
-                "takeaway": "Count the window rows! Georgian terraces line windows up like soldiers in neat, calm grids."
+                "a": "Sliding sash windows held small panes in neat rows.",
+                "b": "Large plate-glass bay windows stood under pointed arches.",
+                "criterion": "Windows"
               },
               {
-                "tab_label": "3. Victorian (1837–1901)",
-                "title": "Machine-Made Red Brick, Bay Windows and Turrets",
-                "dates": "Queen Victoria • Railway Age Boom",
-                "badge": "Victorian Style",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Materials",
-                    "value": "Smooth bright red brick, patterned coloured brick bands, Welsh slate roofs, and terracotta"
-                  },
-                  {
-                    "label": "Windows",
-                    "value": "Projecting three-sided \"bay windows\" with huge single sheets of plate glass"
-                  },
-                  {
-                    "label": "Decoration",
-                    "value": "Pointed Gothic arches, carved stone datestones, iron railings, and corner turrets"
-                  }
-                ],
-                "takeaway": "Cheaper Victorian factory glass meant sash windows needed only two big panes instead of twelve tiny ones!"
+                "a": "Houses prized calm symmetry and curved glass door fanlights.",
+                "b": "Towns burst with colour, seen on Liverpool’s 1892 Victoria Building.",
+                "criterion": "Street Style"
               }
-            ]
+            ],
+            "title": "Georgian Calm vs Victorian Colour",
+            "layout": "clash",
+            "eyebrow": "High Street Clues (1714–1901)",
+            "placement": "stage",
+            "prose_hash": "a6b1b4423f08"
           }
         },
         {

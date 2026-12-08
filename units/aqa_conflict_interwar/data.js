@@ -503,37 +503,29 @@ window.UNIT_DATA = {
           "level_4": "David Lloyd George wanted to protect Britain’s Royal Navy and empire while satisfying voters demanding punishment, yet he feared crippling Germany would ruin British trade and spread Russian Communism.",
           "prose_hash": "f445d97f42",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Big Three Comparison Matrix",
-            "title": "Comparing the Aims of the Big Three at Paris (1919)",
-            "default_index": 0,
-            "caption": "Step through each leader’s pressures at home and goals in Paris to see why compromises were unavoidable.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Wilson (USA)",
-                "date": "Idealism",
-                "badge": "Fourteen Points",
-                "color": "#0284c7",
-                "title": "Woodrow Wilson: Lasting Peace Without Revenge",
-                "prose": "Backed by an untouched USA, Wilson wanted a fair peace, national self-determination, disarmament, free trade, and a League of Nations to stop future wars."
+                "badge": "Idealism • USA",
+                "summary": "Led an untouched USA; sought self-determination, disarmament, free trade, and a League of Nations.",
+                "title": "Woodrow Wilson"
               },
               {
-                "tab_label": "2. Clemenceau (France)",
-                "date": "Security",
-                "badge": "The Tiger",
-                "color": "#b91c1c",
-                "title": "Georges Clemenceau: Cripple Germany Permanently",
-                "prose": "Scarred by 1.4 million dead and ruined farmland, Clemenceau demanded massive reparations, Alsace-Lorraine, a tiny German army, and an independent Rhineland."
+                "badge": "Security • France",
+                "summary": "After 1.4 million French dead, demanded reparations, Alsace-Lorraine, crushed German forces, and a Rhineland buffer.",
+                "title": "Georges Clemenceau"
               },
               {
-                "tab_label": "3. Lloyd George (UK)",
-                "date": "Realism",
-                "badge": "Middle Ground",
-                "color": "#b45309",
-                "title": "David Lloyd George: Punish Without Destroying",
-                "prose": "Caught between angry British voters and trade needs, Lloyd George wanted German colonies and navy gone, yet feared a broken Germany would turn Communist."
+                "badge": "Realism • Britain",
+                "summary": "Needed colonies and naval cuts for voters, yet feared ruining Germany's economy or sparking Communism.",
+                "title": "David Lloyd George"
               }
-            ]
+            ],
+            "discussion_prompt": "Whose 1919 aim—Wilson's idealism, Clemenceau's security, or Lloyd George's realism—offered Europe the best chance of peace?",
+            "layout": "matrix",
+            "eyebrow": "Big Three Aims (1919)",
+            "title": "Comparing the Aims of the Big Three",
+            "placement": "stage",
+            "prose_hash": "f445d97f42a5"
           }
         },
         {
@@ -1842,45 +1834,42 @@ window.UNIT_DATA = {
           "level_4": "Germany lost 13% of its European land—including Alsace-Lorraine to France, the Polish Corridor and Danzig to Poland, and the Saar coalfields to League control for 15 years—alongside a strict ban on Anschluss with Austria.",
           "prose_hash": "94086d3287",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Versailles Territorial Breakdown",
-            "title": "Mapping Germany’s Territorial Losses & Restrictions (1919)",
-            "default_index": 0,
-            "caption": "Step through the four main territorial blows to understand why Germans claimed Wilson’s self-determination was applied unfairly.",
-            "steps": [
+            "discussion_prompt": "Which single territorial loss or restriction—the Polish Corridor, Alsace-Lorraine, colonies, or banning Anschluss—caused deepest German anger?",
+            "layout": "scale",
+            "eyebrow": "Versailles Territorial Losses (1919)",
+            "title": "How Much Land, Population and Industry Did Germany Lose?",
+            "placement": "stage",
+            "bars": [
               {
-                "tab_label": "1. West (France)",
-                "date": "Alsace-Lorraine & Saar",
-                "badge": "Coal & Iron",
-                "color": "#b91c1c",
-                "title": "Alsace-Lorraine Returned & Saar Under League",
-                "prose": "Alsace-Lorraine returned to France, while the rich Saar coalfields went under League control for fifteen years so France could take the coal before a 1935 vote."
-              },
-              {
-                "tab_label": "2. East (Poland)",
-                "date": "Polish Corridor",
-                "badge": "Split Reich",
-                "color": "#b45309",
-                "title": "Polish Corridor, Posen & Free City of Danzig",
-                "prose": "To give reborn Poland access to the Baltic Sea, the Polish Corridor cut East Prussia off from mainland Germany, while German-speaking Danzig became a League Free City."
-              },
-              {
-                "tab_label": "3. North & South",
-                "date": "Schleswig & Austria",
-                "badge": "Anschluss Banned",
-                "color": "#7c3aed",
-                "title": "Eupen-Malmedy, North Schleswig & Ban on Anschluss",
-                "prose": "Belgium gained Eupen-Malmedy, Denmark won North Schleswig after a vote, and a strict ban on Anschluss forbade German-speaking Austria from uniting with Germany."
-              },
-              {
-                "tab_label": "4. Overseas",
-                "date": "All Colonies Lost",
-                "badge": "League Mandates",
                 "color": "#0284c7",
-                "title": "Loss of All African & Pacific Colonies",
-                "prose": "Germany surrendered every overseas colony—including Togoland, Cameroon, East Africa, and Pacific islands—which passed mainly to Britain, France, and Japan as mandates."
+                "detail": "Germany lost all African and Pacific colonies, handed over as League of Nations mandates.",
+                "label": "Overseas Colonies Lost",
+                "percent": 100,
+                "value_label": "100% (All colonies)"
+              },
+              {
+                "color": "#b91c1c",
+                "detail": "Alsace-Lorraine returned to France, while the Saar coalfields came under League control for fifteen years.",
+                "label": "Iron Production Lost",
+                "percent": 48,
+                "value_label": "Nearly half"
+              },
+              {
+                "color": "#b45309",
+                "detail": "The Polish Corridor split East Prussia from mainland Germany; Danzig became a League Free City.",
+                "label": "European Land Lost",
+                "percent": 13,
+                "value_label": "13% of land"
+              },
+              {
+                "color": "#7c3aed",
+                "detail": "Eupen-Malmedy went to Belgium and North Schleswig to Denmark; Anschluss with Austria was strictly banned.",
+                "label": "Population Lost",
+                "percent": 10,
+                "value_label": "10% of people"
               }
-            ]
+            ],
+            "prose_hash": "94086d3287f7"
           }
         },
         {
@@ -3234,37 +3223,34 @@ window.UNIT_DATA = {
           "level_4": "Each leader had mixed Allied reactions: Clemenceau gained Alsace-Lorraine yet lost an independent Rhineland; Lloyd George saved the Royal Navy yet feared a harsh peace; Wilson won his League yet the US Senate rejected Versailles.",
           "prose_hash": "fea8af8e47",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Allied Verdict Scorecard (1919–20)",
-            "title": "Why None of the Big Three Left Paris Fully Satisfied",
-            "default_index": 0,
-            "caption": "Explore what pleased and frustrated each victorious leader when the Treaty of Versailles was signed.",
-            "steps": [
+            "discussion_prompt": "Which victorious leader had the strongest reason to feel dissatisfied with the Treaty of Versailles?",
+            "layout": "clash",
+            "eyebrow": "Allied Verdict Scorecard (1919–1920)",
+            "rows": [
               {
-                "tab_label": "1. Clemenceau",
-                "date": "Voted Out (Jan 1920)",
-                "badge": "Too Soft?",
-                "color": "#b91c1c",
-                "title": "France: Partly Satisfied, Deeply Anxious",
-                "prose": "Pleased to regain Alsace-Lorraine, Saar coal, and German disarmament, yet furious that Germany stayed united and the USA later dropped its security guarantee—voters rejected him in 1920."
+                "a": "Regained Alsace-Lorraine, Saar coal, and reduced Germany to a tiny army.",
+                "b": "Germany stayed united; angry French voters ousted him in January 1920.",
+                "criterion": "Clemenceau (France)"
               },
               {
-                "tab_label": "2. Lloyd George",
-                "date": "Hero’s Welcome",
-                "badge": "Fears Next War",
-                "color": "#b45309",
-                "title": "Britain: Public Relief, Private Doubt",
-                "prose": "Satisfied that Germany’s fleet and colonies were gone and British trade could recover, yet privately dissatisfied that millions of Germans under Polish rule threatened future peace."
+                "a": "German navy gone and British empire grew; cheered by London crowds.",
+                "b": "Privately feared harsh eastern borders would trigger another European war.",
+                "criterion": "Lloyd George (Britain)"
               },
               {
-                "tab_label": "3. Wilson",
-                "date": "Senate Rejection",
-                "badge": "Broken Dream",
-                "color": "#0284c7",
-                "title": "USA: Won the League, Lost Congress",
-                "prose": "Proud to anchor the League Covenant inside Versailles, yet bitterly dissatisfied by European colonial grabs—and shattered when the Republican US Senate refused to ratify the treaty."
+                "a": "Anchored his League of Nations inside the Treaty of Versailles.",
+                "b": "Disliked Allied colonial greed; isolationist US Senate refused to ratify Versailles.",
+                "criterion": "Wilson (USA)"
               }
-            ]
+            ],
+            "sides": {
+              "a": "What Pleased Each Leader",
+              "b": "What Left Each Dissatisfied"
+            },
+            "outcome": "Mixed Allied reactions weakened their unity when enforcing Versailles later.",
+            "title": "Why None of the Big Three Left Paris Fully Satisfied",
+            "placement": "stage",
+            "prose_hash": "fea8af8e4724"
           }
         },
         {
@@ -4593,45 +4579,34 @@ window.UNIT_DATA = {
           "level_4": "In the context of 1919, the Big Three worked at breakneck speed amid famine, Spanish flu, revolutions, and grieving democratic electorates while empires had already collapsed on the ground.",
           "prose_hash": "2eadd136e7",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Judging the Peacemakers in Context",
-            "title": "Four Pressures Driving Decisions in the Context of 1919",
-            "default_index": 0,
-            "caption": "Step through the real-world constraints of 1919 before passing judgement on the Treaty of Versailles.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Time & Chaos",
-                "date": "Only 5 Months",
-                "badge": "Famine & Flu",
-                "color": "#b45309",
-                "title": "Drafting Five Treaties in Extreme Urgency",
-                "prose": "With millions starving, Spanish flu raging, and Bolshevik revolts erupting in Hungary and Bavaria, the Big Three had months—not years—to restore order."
+                "badge": "Mass Democracies",
+                "summary": "Unlike nineteenth-century kings, leaders faced millions of bereaved families and loud newspapers demanding visible punishment.",
+                "title": "Grieving Voters and Press"
               },
               {
-                "tab_label": "2. Angry Voters",
-                "date": "Mass Democracies",
-                "badge": "Public Passion",
-                "color": "#b91c1c",
-                "title": "Grieving Electorates Demanded Punishment",
-                "prose": "Unlike monarchs at earlier peace congresses, Wilson, Clemenceau, and Lloyd George answered to millions of bereaved voters and fierce newspapers demanding justice."
+                "badge": "Extreme Urgency",
+                "summary": "Working twelve-hour days across three continents, peacemakers raced to stop Europe sliding into wider civil war.",
+                "title": "Five Treaties in Five Months"
               },
               {
-                "tab_label": "3. Facts on Ground",
-                "date": "Collapsed Empires",
-                "badge": "Already Split",
-                "color": "#047857",
-                "title": "New Nations Had Already Declared Independence",
-                "prose": "Poles, Czechs, and Yugoslavs had already seized territory in autumn 1918; peacemakers largely recognised realities already unfolding across central Europe."
+                "badge": "Famine and Revolt",
+                "summary": "Food supplies had failed while Communist revolts erupted in Berlin, Munich, and Budapest.",
+                "title": "Collapse Across Central Europe"
               },
               {
-                "tab_label": "4. Later Changes",
-                "date": "1924–1929",
-                "badge": "Workable Peace?",
-                "color": "#0284c7",
-                "title": "Versailles Was Revised Peacefully in the 1920s",
-                "prose": "Through the 1924 Dawes Plan, 1925 Locarno Treaties, and 1929 Young Plan, Europe actually cooperated peacefully until the 1929 Wall Street Crash."
+                "badge": "Facts on the Ground",
+                "summary": "Poles, Czechs, and Yugoslavs were already clashing over territory before diplomats drew final lines.",
+                "title": "Borders Already Being Fought Over"
               }
-            ]
+            ],
+            "discussion_prompt": "Given these pressures in 1919, could any leaders have written a fairer peace treaty?",
+            "layout": "matrix",
+            "eyebrow": "Context of 1919",
+            "title": "Four Pressures Shaping the Peacemakers at Paris",
+            "placement": "stage",
+            "prose_hash": "2eadd136e7c8"
           }
         },
         {
@@ -5979,37 +5954,40 @@ window.UNIT_DATA = {
           "level_4": "Under Article 16, the League could issue moral condemnation and impose economic sanctions to cut off an aggressor’s trade, yet it lacked a standing army of its own to enforce decisions by force.",
           "prose_hash": "74838fefa4",
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Could moral pressure and economic sanctions ever stop a major power without a League army?",
+            "right_flow": "Harder to Enforce",
+            "layout": "pyramid",
             "eyebrow": "Article 16 Enforcement Ladder",
-            "title": "How the League Tried to Stop Aggression Without Its Own Army",
-            "default_index": 0,
-            "caption": "Step through the League’s three-stage deterrent ladder to see why powerful dictators later ignored it.",
-            "steps": [
+            "left_flow": "Escalating Pressure",
+            "tiers": [
               {
-                "tab_label": "1. Mitigation",
-                "date": "Step 1: Talks",
-                "badge": "Arbitration",
-                "color": "#0284c7",
-                "title": "Diplomatic Talks & Court Arbitration",
-                "prose": "First, disputing states were expected to submit quarrels to the Council or the Permanent Court of International Justice and wait three months before fighting."
+                "rank": "Apex (Missing)",
+                "title": "Voluntary Military Force",
+                "role": "Relied on war-weary Britain and France volunteering troops for distant disputes.",
+                "badge": "No Standing Army"
               },
               {
-                "tab_label": "2. Condemnation",
-                "date": "Step 2: Shame",
-                "badge": "Moral Pressure",
-                "color": "#b45309",
-                "title": "Public Moral Condemnation",
-                "prose": "If a state still attacked, the League issued formal moral condemnation—hoping public global disapproval would embarrass the aggressor into withdrawing."
+                "rank": "Step 3",
+                "title": "Economic Sanctions",
+                "role": "Members cut trade, loans, and raw materials to starve an aggressor's war machine.",
+                "badge": "Trade Cutoff"
               },
               {
-                "tab_label": "3. Sanctions",
-                "date": "Step 3: Trade Ban",
-                "badge": "No Standing Army",
-                "color": "#b91c1c",
-                "title": "Economic Sanctions (With Zero League Troops)",
-                "prose": "Finally, members could ban trade with the aggressor. Without a standing army—and with the wealthy USA still free to trade—sanctions rarely stopped determined great powers."
+                "rank": "Step 2",
+                "title": "Moral Condemnation",
+                "role": "The Council issued public warnings that world opinion stood against an aggressor.",
+                "badge": "Public Shame"
+              },
+              {
+                "rank": "Step 1",
+                "title": "Geneva Mediation",
+                "role": "The Council brought quarrelling nations to Geneva to settle disputes peacefully.",
+                "badge": "Diplomatic Talks"
               }
-            ]
+            ],
+            "title": "How the League Deterred Aggression Without Its Own Army",
+            "placement": "stage",
+            "prose_hash": "74838fefa457"
           }
         },
         {
@@ -7316,45 +7294,34 @@ window.UNIT_DATA = {
           "level_4": "When a Polish army seized Lithuania’s capital Vilna in 1920, the League protested but took no action because France wanted Poland as an eastern ally against Germany and Britain refused to send troops alone.",
           "prose_hash": "00031e1e48",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "1920s Disputes Scorecard",
-            "title": "Why Did Some 1920s Disputes Succeed While Others Failed?",
-            "default_index": 0,
-            "caption": "Compare the five classic 1920s League disputes to spot the clear pattern behind Geneva’s mixed record.",
-            "steps": [
+            "discussion_prompt": "Did the 1920s disputes prove the League worked well, or expose fatal weaknesses?",
+            "layout": "clash",
+            "eyebrow": "1920s Disputes (1920–1925)",
+            "rows": [
               {
-                "tab_label": "1. Vilna (1920)",
-                "date": "Failure ❌",
-                "badge": "French Ally",
-                "color": "#b91c1c",
-                "title": "Poland Kept Lithuania’s Capital Vilna",
-                "prose": "Polish troops seized Vilna; France refused to punish its Polish ally against Germany and Britain would not act alone, leaving Poland in possession."
+                "a": "Aaland Islands (1921): Sweden and Finland invited arbitration and accepted Geneva's verdict.",
+                "b": "Vilna (1920): Poland seized Lithuania's capital and defied League withdrawal orders.",
+                "criterion": "Arbitration"
               },
               {
-                "tab_label": "2. Aaland & Silesia",
-                "date": "Success ✅",
-                "badge": "Mutual Consent",
-                "color": "#047857",
-                "title": "Sweden/Finland & Germany/Poland (1921)",
-                "prose": "When smaller or exhausted states accepted League mediation and plebiscites, fair compromises prevented bloodshed and lasted."
+                "a": "Upper Silesia (1921): Divided after a plebiscite, keeping peace for eighteen years.",
+                "b": "Corfu (1923): Mussolini bypassed Geneva; Greece paid 50 million lire.",
+                "criterion": "Force vs Votes"
               },
               {
-                "tab_label": "3. Corfu (1923)",
-                "date": "Failure ❌",
-                "badge": "Great Power Bully",
-                "color": "#b91c1c",
-                "title": "Mussolini Bombarded Greek Corfu",
-                "prose": "Italy ignored the League, bypassed Geneva via the Conference of Ambassadors, and forced innocent Greece to pay 50 million lire."
-              },
-              {
-                "tab_label": "4. Bulgaria (1925)",
-                "date": "Success ✅",
-                "badge": "Small State Obeyed",
-                "color": "#047857",
-                "title": "Greece Ordered Out of Bulgaria",
-                "prose": "When Greek troops invaded Bulgaria, the League swiftly threatened sanctions—forcing Greece to pull back, though Greeks bitterly noted the double standard after Corfu."
+                "a": "Bulgaria (1925): League threatened sanctions; Greece withdrew and paid £45,000.",
+                "b": "Double standards: Britain and France shielded allies and great powers.",
+                "criterion": "Power Gap"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Geneva Succeeded",
+              "b": "Geneva Failed"
+            },
+            "outcome": "Geneva succeeded with consenting or smaller states, yet folded before great powers.",
+            "title": "Why Did Some 1920s Disputes Succeed While Others Failed?",
+            "placement": "post_stage_5",
+            "prose_hash": "1ab0e2b6ac3e"
           }
         },
         {
@@ -8740,45 +8707,34 @@ window.UNIT_DATA = {
           "level_4": "Depression despair drove voters and generals toward aggression: Japan’s silk export collapse pushed army leaders to eye Manchuria’s resources, Mussolini sought colonial glory to distract from poverty, and six million jobless Germans propelled Hitler to power in 1933.",
           "prose_hash": "6e8bb05e5a",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "How Depression Bred Aggression (1929–33)",
-            "title": "Tracing the Economic Domino Effect Across Four Powers",
-            "default_index": 0,
-            "caption": "See how the exact same global slump simultaneously strengthened aggressors and paralysed the peacemakers.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Japan",
-                "date": "Silk Collapse",
-                "badge": "Manchuria (1931)",
-                "color": "#b91c1c",
-                "title": "Japan: Tariffs & Army Conquest",
-                "prose": "US tariffs wrecked Japan’s vital silk exports; ambitious Japanese army generals argued conquering resource-rich Manchuria was the only way to feed Japan’s economy."
+                "badge": "Japan",
+                "summary": "US tariffs wrecked silk exports; army commanders argued seizing coal-rich Chinese land could save Japan.",
+                "title": "Silk Collapse and Invasion"
               },
               {
-                "tab_label": "2. Germany",
-                "date": "6m Jobless",
-                "badge": "Hitler (Jan 1933)",
-                "color": "#b91c1c",
-                "title": "Germany: Weimar Collapse & Hitler",
-                "prose": "US loan recalls threw six million Germans out of work, destroying moderate Weimar parties and helping Adolf Hitler become Chancellor in January 1933 promising to smash Versailles."
+                "badge": "Germany",
+                "summary": "Recalled US Dawes loans shattered Weimar democracy, helping Hitler become Chancellor in January 1933.",
+                "title": "Six Million Jobless"
               },
               {
-                "tab_label": "3. Italy",
-                "date": "Poverty & Pride",
-                "badge": "Abyssinia (1935)",
-                "color": "#b45309",
-                "title": "Italy: Empire as Distraction",
-                "prose": "Economic hardship at home encouraged Benito Mussolini to build weapons and plan a glorious African empire in Abyssinia to distract Italian workers."
+                "badge": "Italy",
+                "summary": "Falling wages led Mussolini to boost arms spending and dream of African conquest to distract citizens.",
+                "title": "Arms and Empire"
               },
               {
-                "tab_label": "4. UK & France",
-                "date": "Defence Cuts",
-                "badge": "Sanctions Fear",
-                "color": "#0284c7",
-                "title": "Britain & France: Too Poor to Police",
-                "prose": "Facing mass unemployment at home, London and Paris cut military spending and hated risking League trade sanctions that might destroy British and French jobs."
+                "badge": "Britain and France",
+                "summary": "Both slashed defence budgets and dreaded League sanctions that might cost their own export jobs.",
+                "title": "Cuts and Sanctions Fear"
               }
-            ]
+            ],
+            "discussion_prompt": "Without the 1929 Wall Street Crash, could 1920s international cooperation have kept the peace?",
+            "layout": "matrix",
+            "eyebrow": "Great Depression Impact (1929–1933)",
+            "title": "How Economic Slump Fuelled Aggressors and Paralysed Democracies",
+            "placement": "stage",
+            "prose_hash": "6e8bb05e5ab7"
           }
         },
         {
@@ -10083,45 +10039,37 @@ window.UNIT_DATA = {
           "level_4": "Leaked in December 1935, the secret Hoare-Laval Pact showed Britain and France scheming to hand Mussolini two-thirds of Abyssinia behind the League’s back—shattering Geneva’s credibility while Mussolini still conquered all Abyssinia and signed the 1936 Rome-Berlin Axis.",
           "prose_hash": "1bb2e47780",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "How Abyssinia Killed the League (1935–36)",
-            "title": "Five Fatal Steps From Stresa Front to Rome-Berlin Axis",
-            "default_index": 0,
-            "caption": "Follow how Britain and France tried to keep Mussolini as an ally against Hitler—and lost BOTH the League and Italy.",
-            "steps": [
+            "discussion_prompt": "Did Britain and France kill the League over Abyssinia through cowardice or fear of Hitler?",
+            "nodes": [
               {
-                "tab_label": "1. Stresa (Apr 35)",
-                "date": "Anti-Hitler Deal",
-                "badge": "Wrong Signal",
-                "color": "#0284c7",
-                "title": "Britain & France Court Mussolini at Stresa",
-                "prose": "Worried about Hitler’s rearmament, Britain and France signed the Stresa Front with Italy—never warning Mussolini off Abyssinia."
+                "date": "Apr 1935",
+                "title": "Stresa Front",
+                "detail": "Britain and France courted Italy against Hitler without blocking Abyssinia.",
+                "hinge": "Mussolini invaded Abyssinia using bombers and mustard gas."
               },
               {
-                "tab_label": "2. Half-Sanctions",
-                "date": "Oct–Nov 1935",
-                "badge": "No Oil / Suez Open",
-                "color": "#b45309",
-                "title": "Weak Sanctions Leave Italy’s War Machine Running",
-                "prose": "The League banned arms and rubber sales to Italy yet kept the Suez Canal open and refused to ban oil, coal, or steel."
+                "date": "1935",
+                "title": "Weak Sanctions",
+                "detail": "Britain and France kept Suez open and refused an oil ban.",
+                "hinge": "Dreading war with Italy, ministers drafted a secret deal."
               },
               {
-                "tab_label": "3. Hoare-Laval",
-                "date": "December 1935",
-                "badge": "Secret Betrayal",
-                "color": "#b91c1c",
-                "title": "Secret Plan to Give Mussolini Two-Thirds of Ethiopia",
-                "prose": "British and French ministers Samuel Hoare and Pierre Laval secretly offered Mussolini Ethiopia’s best land—provoking outrage when French papers leaked it."
+                "date": "Dec 1935",
+                "title": "Hoare-Laval Leak",
+                "detail": "Secretly offered Mussolini two-thirds of Abyssinia before leaks forced resignations.",
+                "hinge": "League authority collapsed while Hitler entered the Rhineland."
               },
               {
-                "tab_label": "4. Axis (1936)",
-                "date": "May–Nov 1936",
-                "badge": "Total Backfire",
-                "color": "#991b1b",
-                "title": "Addis Ababa Falls & Mussolini Joins Hitler",
-                "prose": "While Geneva hesitated, Hitler marched into the Rhineland (March 1936); Mussolini took Addis Ababa (May) and signed the Rome-Berlin Axis with Hitler in autumn 1936."
+                "date": "May–Autumn 1936",
+                "title": "Axis Formed",
+                "detail": "Mussolini took Addis Ababa and joined Hitler in the Rome-Berlin Axis."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Abyssinian Crisis Chain (1935–1936)",
+            "title": "How Abyssinia Destroyed the League and Forged the Axis",
+            "placement": "stage",
+            "prose_hash": "1bb2e4778078"
           }
         },
         {
@@ -11482,45 +11430,35 @@ window.UNIT_DATA = {
           "caption": "Reference Map: Hitler’s expansion steps from the Saar (1935) and Rhineland (March 1936) through Austria, Munich, and Poland (Hub GIS Studio).",
           "image_align": "right",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Testing the Waters (1933–36)",
-            "title": "How Hitler Escalated Step by Step Without Triggering Allied War",
-            "default_index": 0,
-            "caption": "Track Hitler’s careful escalation from cautious 1934 retreat to bold March 1936 gamble.",
-            "steps": [
+            "discussion_prompt": "Which single turning point between 1933 and 1936 gave Britain and France their best chance to stop Hitler?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Exit (Oct 33)",
-                "date": "Geneva Walkout",
-                "badge": "Secret Rearm",
-                "color": "#0284c7",
-                "title": "Quitting Disarmament Conference & League (1933)",
-                "prose": "Hitler blamed French refusal to disarm and walked out of Geneva, beginning secret expansion of the German army and air force."
+                "date": "1933–1934",
+                "detail": "Quit Geneva in 1933 to rearm secretly, then backed down when Mussolini guarded Austria.",
+                "title": "Covert Expansion and Retreat"
               },
               {
-                "tab_label": "2. Dollfuss (Jul 34)",
-                "date": "Setback ❌",
-                "badge": "Italy Blocks",
-                "color": "#047857",
-                "title": "Mussolini Halts Hitler in Austria (1934)",
-                "prose": "When Austrian Nazis murdered Chancellor Dollfuss, Mussolini rushed Italian troops to the Brenner Pass—proving firm deterrence still forced Hitler to retreat."
+                "date": "Jan–Mar 1935",
+                "detail": "Ninety per cent Saar vote aided Hitler's unveiling of the Luftwaffe and 550,000-man conscription.",
+                "title": "Saar Vote and Open Rearmament"
               },
               {
-                "tab_label": "3. 1935 Triumphs",
-                "date": "Saar & Naval Pact",
-                "badge": "Open Rearmament",
-                "color": "#b45309",
-                "title": "Saar Vote, Conscription & British Naval Deal",
-                "prose": "90% of Saarlanders voted German (Jan 1935); Hitler announced conscription and the Luftwaffe (Mar); Britain undermined Versailles via the Naval Agreement (Jun)."
+                "date": "Jun 1935",
+                "detail": "Britain privately let Germany build 35 per cent of its fleet, breaking Stresa unity.",
+                "title": "Anglo-German Naval Agreement"
               },
               {
-                "tab_label": "4. Rhineland (Mar 36)",
-                "date": "The Big Gamble",
-                "badge": "Allied Inaction",
-                "color": "#b91c1c",
-                "title": "22,000 Troops March In Unopposed (March 1936)",
-                "prose": "Exploiting the Abyssinian distraction, Hitler remilitarised the Rhineland with orders to retreat if France fought—yet Britain and France did nothing."
+                "date": "7 Mar 1936",
+                "detail": "Just 22,000 soldiers crossed the Rhine; Allied inaction convinced Hitler democracies would never fight.",
+                "title": "Unopposed Rhineland Gamble"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Testing the Waters (1933–1936)",
+            "title": "How Hitler Shifted from Caution to Open Defiance",
+            "placement": "stage",
+            "continuity_anchor": "Throughout every shift, Hitler followed his Mein Kampf goals to destroy Versailles while Britain and France avoided war.",
+            "prose_hash": "73e95c3fa738"
           }
         }
       ],
@@ -12814,45 +12752,29 @@ window.UNIT_DATA = {
           "level_4": "German troops marched unopposed into Austria on 12 March 1938, securing a rigged 99.7% plebiscite under SS terror; British and French reactions stayed limited to verbal protests because both viewed union as self-determination and feared war.",
           "prose_hash": "00b96b0e8d",
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Did Austria's absorption make a European war over Czechoslovakia unavoidable, or could firmness still have deterred Hitler?",
+            "layout": "ripple",
             "eyebrow": "Consequences of Anschluss (March 1938)",
-            "title": "Four Strategic Gains Hitler Won Overnight in Austria",
-            "default_index": 0,
-            "caption": "See why absorbing Austria was not just symbolic—it radically tilted military power in central Europe.",
-            "steps": [
+            "title": "How Absorbing Austria Reshaped Power Across Central Europe",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. Versailles Smashed",
-                "date": "Ban Broken",
-                "badge": "Grossdeutschland",
-                "color": "#b91c1c",
-                "title": "Destroyed Versailles’s Explicit Ban on Union",
-                "prose": "Achieved Hitler’s dream of Grossdeutschland by absorbing seven million German-speaking Austrians without firing a single shot."
+                "detail": "Gestapo arrested 70,000 opponents and persecuted Jewish citizens; a rigged vote delivered 99.7 per cent.",
+                "horizon": "Immediate (Austria)",
+                "title": "Versailles Broken Without Resistance"
               },
               {
-                "tab_label": "2. Wealth & Army",
-                "date": "Gold & 100k Men",
-                "badge": "War Economy",
-                "color": "#b45309",
-                "title": "Seized Austria’s Gold Reserves, Iron & Army",
-                "prose": "Added 100,000 Austrian soldiers, rich iron ore mines, and Vienna’s treasury directly to Nazi Germany’s straining rearmament budget."
+                "detail": "Hitler gained Austria's gold reserves, iron ore, and 100,000-man army while Allies only protested.",
+                "horizon": "Strategic Resources",
+                "title": "Gold, Iron and Troops"
               },
               {
-                "tab_label": "3. Czech Trap",
-                "date": "3-Side Encirclement",
-                "badge": "Sudetenland Next",
-                "color": "#991b1b",
-                "title": "Outflanked Czechoslovakia’s Mountain Defences",
-                "prose": "Absorbing Austria meant Germany now wrapped around Czechoslovakia on three sides—leaving its southern border completely undefended."
-              },
-              {
-                "tab_label": "4. Allied Passivity",
-                "date": "Verbal Protests Only",
-                "badge": "Confidence Surge",
-                "color": "#0284c7",
-                "title": "Confirmed Democracies Would Not Fight",
-                "prose": "Mild British and French reactions convinced Hitler he could next target Czechoslovakia’s Sudetenland without triggering war."
+                "detail": "Germany now encircled Czechoslovakia on three sides, sparking Henlein's Sudetenland crisis over three million Germans.",
+                "horizon": "Next Target",
+                "title": "Czechoslovakia Surrounded"
               }
-            ]
+            ],
+            "prose_hash": "c64744475705"
           }
         },
         {
@@ -14178,37 +14100,29 @@ window.UNIT_DATA = {
           "level_4": "The exclusion of Czechoslovakia stripped Prague of its mountain forts and 35-division army without consent, while excluding the USSR convinced Stalin that Britain and France hoped to steer Hitler’s aggression eastward toward Russia.",
           "prose_hash": "f508503137",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "The Hidden Price of Munich (Sep 1938)",
-            "title": "Why Excluding Czechoslovakia and the USSR Backfired Catastrophically",
-            "default_index": 0,
-            "caption": "See why Munich cost Britain and France far more strategically than a distant border strip.",
-            "steps": [
+            "discussion_prompt": "Why was excluding Stalin from Munich just as dangerous for Britain and France as betraying Czechoslovakia?",
+            "layout": "ripple",
+            "eyebrow": "The Price of Exclusion (Sep 1938)",
+            "title": "Consequences of Shutting Out Prague and Moscow",
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Prague Betrayed",
-                "date": "Locked Outside",
-                "badge": "Forts & Škoda Lost",
-                "color": "#b91c1c",
-                "title": "Czechoslovakia Left Defenceless Without a Say",
-                "prose": "Czech diplomats were forced to wait in a hotel room while Munich stripped away all border mountain forts, railways, and much of Czechoslovakia’s heavy industry."
+                "detail": "Diplomats waited in a Munich hotel as Beneš lost mountain fortifications, railways, and coalmines.",
+                "horizon": "Overnight",
+                "title": "Czechoslovakia Left Defenceless"
               },
               {
-                "tab_label": "2. France Weakened",
-                "date": "35 Divisions Gone",
-                "badge": "Broken Treaty",
-                "color": "#b45309",
-                "title": "France Broke Its Mutual Defence Pact",
-                "prose": "Abandoning Czechoslovakia cost the Allies a brave, modern 35-division Czech army and destroyed French credibility across eastern Europe."
+                "detail": "Uninvited despite a Czech defence treaty, Stalin suspected Britain and France steered Hitler east.",
+                "horizon": "At Munich",
+                "title": "Soviet Alliance Snubbed"
               },
               {
-                "tab_label": "3. Stalin Alarmed",
-                "date": "USSR Snubbed",
-                "badge": "Nazi-Soviet Seed",
-                "color": "#7c3aed",
-                "title": "USSR Excluded Despite Its Czech Alliance",
-                "prose": "Not even invited to Munich, Joseph Stalin concluded capitalist Britain and France were deliberately nudging Hitler eastward toward the Soviet Union—laying the psychological seed for August 1939."
+                "detail": "Watching Western capitalists hand land to an anti-Communist dictator, Stalin quietly explored a deal with Berlin.",
+                "horizon": "From Oct 1938",
+                "title": "Stalin Explores a Berlin Deal"
               }
-            ]
+            ],
+            "prose_hash": "f50850313777"
           }
         },
         {
@@ -15489,37 +15403,34 @@ window.UNIT_DATA = {
           "level_4": "Despite being bitter ideological enemies, the August 1939 Nazi-Soviet Pact served cynical motives: Hitler avoided a two-front war to crush Poland freely, while Stalin bought time to rebuild his purged Red Army and gained eastern Poland through a secret Polish partition.",
           "prose_hash": "85d6674a4a",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Cynical Bargain of the Century (23 Aug 1939)",
-            "title": "Why Sworn Enemies Hitler and Stalin Signed the Nazi-Soviet Pact",
-            "default_index": 0,
-            "caption": "Explore what both dictators wanted publicly and secretly—and why neither trusted the other for a second.",
-            "steps": [
+            "discussion_prompt": "Who gained the bigger short-term advantage from the Nazi-Soviet Pact in August 1939: Hitler or Stalin?",
+            "layout": "clash",
+            "eyebrow": "The Nazi-Soviet Pact (23 Aug 1939)",
+            "rows": [
               {
-                "tab_label": "1. Hitler’s Motive",
-                "date": "Avoid 2-Front War",
-                "badge": "Free Hand in Poland",
-                "color": "#b91c1c",
-                "title": "Hitler: Smash Poland Without Fighting Russia",
-                "prose": "Avoided repeating Imperial Germany’s fatal 1914 two-front war, convinced Britain and France would back down without a Soviet ally, and gained vital Soviet oil and grain."
+                "a": "Wanted to avoid repeating Germany’s fatal 1914 two-front war.",
+                "b": "Purges had gutted the Red Army officer corps, requiring years to rearm.",
+                "criterion": "Immediate Problem"
               },
               {
-                "tab_label": "2. Stalin’s Motive",
-                "date": "Buy Time & Buffer",
-                "badge": "Purged Red Army",
-                "color": "#7c3aed",
-                "title": "Stalin: Time to Rearm & Western Buffer Zone",
-                "prose": "Having recently purged thousands of Red Army officers, Stalin needed years to rearm, hoped Germany and the West would exhaust each other, and grabbed buffer land."
+                "a": "Crush Poland freely, betting Britain and France would cave in without Russia.",
+                "b": "Gain a western buffer zone, hoping Germany and the democracies would bleed each other dry.",
+                "criterion": "Strategic Gamble"
               },
               {
-                "tab_label": "3. Secret Protocol",
-                "date": "Secret Partition",
-                "badge": "Poland Divided",
-                "color": "#991b1b",
-                "title": "The Secret Polish Partition Clause",
-                "prose": "Publicly a ten-year non-aggression treaty, a hidden protocol carved Poland cleanly in half between Berlin and Moscow while granting Stalin Baltic states and Bessarabia."
+                "a": "Publicly promised ten years of non-aggression while secretly carving independent Poland in half.",
+                "b": "Received secret control over eastern Poland and the Baltic states.",
+                "criterion": "Secret Partition"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Hitler (Nazi Germany)",
+              "b": "Stalin (Communist USSR)"
+            },
+            "outcome": "Signed on 23 August 1939, the Molotov-Ribbentrop Pact shocked Europe with public peace and secret partition.",
+            "title": "Why Sworn Enemies Hitler and Stalin Made a Deal",
+            "placement": "stage",
+            "prose_hash": "85d6674a4a48"
           }
         },
         {

@@ -303,85 +303,31 @@ window.UNIT_DATA = {
             }
           ],
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "How Melting Ice Drowned Doggerland and Made Britain an Island",
-            "default_index": 0,
-            "caption": "Slide or tap across the three stages to trace how rising meltwater flooded Doggerland around 6500 BC.",
-            "stops": [
+            "discussion_prompt": "How would life change once families could no longer walk from Europe?",
+            "placement": "stage",
+            "layout": "domino",
+            "nodes": [
               {
-                "short_label": "1. Green Land Bridge",
-                "label": "Before 7000 BC: Walking Across Green Doggerland",
-                "color": "#16a34a",
-                "bg_color": "rgba(22, 163, 74, 0.2)",
-                "summary": "Wide grassy valleys, rivers, and marshes joined Britain straight to mainland Europe so Stone Age families walked across on dry land.",
-                "traits": [
-                  {
-                    "category": "Landscape",
-                    "glyph": "law",
-                    "value": "Low green plains, rivers, and reed marshes linking Britain to Europe."
-                  },
-                  {
-                    "category": "Everyday Life",
-                    "glyph": "people",
-                    "value": "Families camped beside marshes to spear eels, net ducks, and trap beavers."
-                  },
-                  {
-                    "category": "How People Crossed",
-                    "glyph": "leader",
-                    "value": "Hunters walked dry-footed all the way from mainland Europe into Britain."
-                  }
-                ]
+                "date": "Before 6500 BC",
+                "title": "Green Land Bridge",
+                "detail": "Hunters walked from Europe to spear eels, net ducks, and trap beavers.",
+                "hinge": "Melting northern ice sheets poured water into the sea."
               },
               {
-                "short_label": "2. Rising Meltwater",
-                "label": "c. 7000–6500 BC: Melting Ice Pours Into the Sea",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "As giant northern ice sheets melted, huge amounts of water poured into the sea and crept across low-lying marshes.",
-                "traits": [
-                  {
-                    "category": "Landscape",
-                    "glyph": "law",
-                    "value": "Rising tides and fierce storms turned low river valleys into salty mudflats."
-                  },
-                  {
-                    "category": "Everyday Life",
-                    "glyph": "people",
-                    "value": "Hunter-gatherer bands moved camp onto higher hills as hunting grounds flooded."
-                  },
-                  {
-                    "category": "How People Crossed",
-                    "glyph": "leader",
-                    "value": "Dry paths vanished under water and left muddy islands behind."
-                  }
-                ]
+                "date": "c. 6500 BC",
+                "title": "Waves Flood Doggerland",
+                "detail": "Rising waves drowned low Doggerland beneath the North Sea.",
+                "hinge": "Floods cut Britain off from mainland Europe."
               },
               {
-                "short_label": "3. Island Britain",
-                "label": "c. 6500 BC: Doggerland Sinks Under the North Sea",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "summary": "Rising waves flooded low Doggerland forever around 6500 BC, cutting Britain off from mainland Europe as an island.",
-                "traits": [
-                  {
-                    "category": "Landscape",
-                    "glyph": "law",
-                    "value": "Deep North Sea waves covered the old green land bridge forever."
-                  },
-                  {
-                    "category": "Everyday Life",
-                    "glyph": "people",
-                    "value": "Modern fishing boats still pull mammoth teeth and flint tools from the sea floor."
-                  },
-                  {
-                    "category": "How People Crossed",
-                    "glyph": "leader",
-                    "value": "Every later newcomer to island Britain now had to cross the sea by boat."
-                  }
-                ]
+                "date": "After 6500 BC",
+                "title": "Britain Becomes an Island",
+                "detail": "Britain became an island, where boats still pull up mammoth teeth and flint tools."
               }
-            ]
+            ],
+            "eyebrow": "Doggerland • c. 6500 BC",
+            "title": "How Melting Ice Drowned Doggerland",
+            "prose_hash": "c351119c629f"
           }
         }
       ],
@@ -5091,82 +5037,29 @@ window.UNIT_DATA = {
             }
           ],
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "KS2 Interactive History Explorer",
-            "title": "Three Ages of Prehistoric Tools: Flint, Bronze, and Iron",
-            "default_index": 0,
-            "caption": "Tap each tab to compare how prehistoric toolmakers moved from chipped stone to cast bronze and hammered iron.",
-            "items": [
+            "discussion_prompt": "Which Iron Age tool helped Celtic families most: the plough, saw, or quern?",
+            "placement": "stage",
+            "layout": "matrix",
+            "title": "Tools, Farms, and Homes in Iron Age Britain",
+            "eyebrow": "Iron Age Life • c. 800–400 BC",
+            "cards": [
               {
-                "tab_label": "1. Stone Age Flint",
-                "title": "Chipped Flint and Polished Stone",
-                "dates": "c. 850,000–2400 BC",
-                "badge": "Chipped and Ground",
-                "color": "#64748b",
-                "bg_color": "rgba(100, 116, 139, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Raw Material",
-                    "value": "Hard flint nodules and tough quarry stones gathered from rivers and chalk."
-                  },
-                  {
-                    "label": "How Makers Shaped It",
-                    "value": "Struck by flint knapping for sharp flakes or rubbed smooth on wet sandstone."
-                  },
-                  {
-                    "label": "Strengths and Limits",
-                    "value": "Razor-sharp for meat and trees, but a snapped stone axe could never be melted down."
-                  }
-                ],
-                "takeaway": "Clever flint handaxes and polished stone axes helped hunters and first farmers survive long before metal arrived."
+                "badge": "Clay Furnaces",
+                "summary": "Smiths heated reddish iron ore in clay furnaces to hammer saws, swords, and ploughshares.",
+                "title": "Blacksmiths Hammered Tough Iron"
               },
               {
-                "tab_label": "2. Bronze Age Metal",
-                "title": "Cast Copper and Tin Bronze",
-                "dates": "c. 2400–800 BC",
-                "badge": "Poured in Moulds",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Raw Material",
-                    "value": "Nine parts copper rock from Wales melted with one part tin ore from Cornwall."
-                  },
-                  {
-                    "label": "How Makers Shaped It",
-                    "value": "Smelted over hot charcoal fires and poured as glowing liquid into two-piece stone moulds."
-                  },
-                  {
-                    "label": "Strengths and Limits",
-                    "value": "Cleared woodland faster and broken blades could be remelted, though copper and tin were rare."
-                  }
-                ],
-                "takeaway": "Mixing copper and tin gave Bronze Age communities gleaming axes, shields, and swords that could be cast again."
+                "badge": "Bumper Wheat",
+                "summary": "Iron ploughs sliced heavy clay soil, while stone rotary querns ground grain into flour.",
+                "title": "Iron Ploughs and Stone Querns"
               },
               {
-                "tab_label": "3. Iron Age Furnaces",
-                "title": "Hammered Red-Hot Iron",
-                "dates": "c. 800 BC–AD 43",
-                "badge": "Forged by Blacksmiths",
-                "color": "#0284c7",
-                "bg_color": "rgba(2, 132, 199, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Raw Material",
-                    "value": "Common reddish iron ore dug straight from British hills and bogs."
-                  },
-                  {
-                    "label": "How Makers Shaped It",
-                    "value": "Heated in roaring clay furnaces until glowing hot, then hammered into shape by blacksmiths."
-                  },
-                  {
-                    "label": "Strengths and Limits",
-                    "value": "Tougher than bronze and plentiful across Britain, making strong ploughshares that sliced heavy clay soil."
-                  }
-                ],
-                "takeaway": "Tough iron ploughshares helped Celtic farmers grow bumper wheat harvests that supported busy tribes and giant hillforts."
+                "badge": "Wattle and Daub",
+                "summary": "Celtic families lived behind wattle-and-daub walls and wove bright wool on upright looms.",
+                "title": "Thatched Roundhouses"
               }
-            ]
+            ],
+            "prose_hash": "9c371b1b0d3a"
           }
         },
         {

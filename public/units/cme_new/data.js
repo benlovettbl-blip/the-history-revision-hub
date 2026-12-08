@@ -6525,30 +6525,31 @@ export default {
           "isReversed": true,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In late October 1956, British Prime Minister **Sir Anthony Eden** and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the **secret Sèvres agreement** at the heart of the **Suez Crisis**. Under their plot, Israel would attack across Sinai in 1956 so Britain and France could step in as \"peacekeepers\" and seize the canal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October 1956, Israel launched **Operation Kadesh**, the Israeli military invasion of the **Sinai** Peninsula. Paratroopers dropped near the Mitla Pass as columns advanced rapidly toward the Suez Canal. Right on cue, London and Paris ordered both armies back; when Nasser refused, Anglo-French bombers struck Egyptian airfields and paratroopers landed at **Port Said**.</p>",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Secret Collusion (October 1956)",
-            "title": "How the Secret Sèvres Plot Worked in Three Steps",
-            "caption": "Tap through the three stages agreed secretly outside Paris to see how Britain, France, and Israel disguised canal seizure as peacekeeping.",
-            "steps": [
+            "discussion_prompt": "Why did Britain and France disguise their invasion as peacekeeping instead of attacking Egypt openly?",
+            "nodes": [
               {
-                "kicker": "22–24 Oct 1956 • Villa Outside Paris",
-                "heading": "Secret Collusion at Sèvres",
-                "body": "British, French, and Israeli leaders met in strict secrecy near Paris and signed a hidden pact to topple Nasser and retake control of the Suez Canal.",
-                "so_what": "Bypassing Washington in secret fatally alienated President Eisenhower once the collusion came to light."
+                "date": "Late Oct 1956",
+                "title": "Secret Sèvres Agreement",
+                "detail": "Anthony Eden, French ministers, and David Ben-Gurion secretly agreed outside Paris to seize the Suez Canal.",
+                "hinge": "Israel needed to strike first so Britain and France could pose as peacekeepers."
               },
               {
-                "kicker": "29 Oct 1956 • Operation Kadesh",
-                "heading": "Israel Strikes Across Sinai First",
-                "body": "Israeli paratroopers and tanks advanced rapidly across Sinai toward the canal to create the planned military crisis.",
-                "so_what": "Demonstrated Israeli military speed in Sinai and aimed to reopen the blockaded Straits of Tiran."
+                "date": "29 Oct 1956",
+                "title": "Operation Kadesh",
+                "detail": "Israeli paratroopers dropped near the Mitla Pass as Israeli columns advanced rapidly toward the Suez Canal.",
+                "hinge": "The Sinai advance gave London and Paris their planned pretext to demand a pullback."
               },
               {
-                "kicker": "30 Oct – 5 Nov 1956 • Pretext Intervention",
-                "heading": "Anglo-French “Peacekeeping” Ultimatum",
-                "body": "London and Paris ordered both sides back from the canal, knowing Nasser would refuse on Egyptian soil so British and French troops could land at Port Said.",
-                "so_what": "Triggered global outrage and US financial pressure that ended British and French dominance in the Middle East."
+                "date": "After 29 Oct 1956",
+                "title": "Ultimatum & Port Said",
+                "detail": "When Nasser rejected Anglo-French orders to retreat, bombers hit Egyptian airfields and paratroopers landed at Port Said."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Secret Collusion • Oct–Nov 1956",
+            "title": "How the Secret Sèvres Plot Triggered Invasion",
+            "placement": "stage",
+            "prose_hash": "1670c5eaae26"
           },
           "stage_hook_map": {
             "id": "cme-l3-suez-map",
@@ -8242,30 +8243,34 @@ export default {
             ]
           },
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Northern Escalation (1965–1966)",
-            "title": "How Fatah Raids and Syrian Backing Destabilised the Borders",
-            "caption": "Tap each card to trace how guerrilla raids from Syria and Jordan drew reluctant neighbours toward the 1967 crisis.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "Jan 1965 • Guerrilla Strategy",
-                "heading": "Fatah Launches Armed Sabotage",
-                "body": "Impatient with cautious Arab governments, Yasser Arafat’s Fatah planted mines and targeted Israeli water pumps, hoping fierce reprisals would spark wider Arab war.",
-                "so_what": "Put armed Palestinian groups—not just Arab governments—at the centre of border tension with Israel."
+                "badge": "Diplomacy • 1964",
+                "summary": "Nasser warned thirteen Arab leaders against premature war and backed Shukeiri’s PLO under Arab League control.",
+                "title": "Cautious Arab Summit"
               },
               {
-                "kicker": "Feb 1966 • Damascus Coup",
-                "heading": "Syria Arms and Shelters Fatah",
-                "body": "A radical new Syrian government gave Fatah weapons, money, and training camps while Syrian gunners on the high Golan Heights shelled Israeli farms below.",
-                "so_what": "Turned Israel’s northern frontier into a flashpoint and drew Nasser into a November 1966 defence pact with Syria."
+                "badge": "Resources • 1964–66",
+                "summary": "Israel’s National Water Carrier sparked rival Arab diversion canals until Israeli tanks and jets shelled Syrian bulldozers.",
+                "title": "River Jordan Water Clash"
               },
               {
-                "kicker": "Nov 1966 • Cross-Border Trap",
-                "heading": "Jordan Caught in the Crossfire",
-                "body": "Because Syrian-backed fighters often crossed into Israel via the Jordanian West Bank, Israel’s heavy retaliatory raid hit Jordan’s village of Samu instead.",
-                "so_what": "Destabilised King Hussein’s moderate rule and pressured Jordan to join Egypt’s military alliance in May 1967."
+                "badge": "Guerrillas • Jan 1965",
+                "summary": "Arafat’s Fatah planted landmines and hit water pumps, aiming for Israeli reprisals that would spark wider war.",
+                "title": "Fatah’s Sabotage Strategy"
+              },
+              {
+                "badge": "Escalation • Feb 1966",
+                "summary": "A Ba’athist coup gave Fatah weapons and camps while Syrian gunners on the Golan shelled Israeli kibbutzim.",
+                "title": "Radical Syria Arms Fatah"
               }
-            ]
+            ],
+            "discussion_prompt": "Which factor made war harder to prevent by 1966: River Jordan water disputes or Fatah raids?",
+            "layout": "matrix",
+            "eyebrow": "Northern Tensions • 1964–1966",
+            "title": "Four Pressures Driving Border Escalation Before 1967",
+            "placement": "stage",
+            "prose_hash": "95f655301125"
           }
         },
         {
@@ -10041,30 +10046,37 @@ export default {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Israel’s encirclement tightened on **30 May 1967** when Jordan’s King Hussein flew to Cairo and signed a mutual **Joint Defence Pact**. Jordanian forces came under an Egyptian general while Iraqi troops entered Jordan. Meanwhile, the USA urged restraint, yet **President Johnson** failed to assemble an international naval convoy to reopen the Straits of Tiran.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Surrounded on three borders while full reserve call-ups froze the economy, anxious citizens dug trenches in Tel Aviv parks. On 1 June 1967, Prime Minister Levi Eshkol formed a national unity cabinet and appointed war hero **Moshe Dayan** Minister of Defence. Convinced diplomacy had stalled and Washington would not block action, ministers voted for a pre-emptive strike.</p>",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "May 1967 Brinkmanship",
-            "title": "Why Diplomacy Collapsed Between 13 May and 4 June 1967",
-            "caption": "Tap each step to trace how Soviet misinformation, Egyptian brinkmanship, and Arab defence pacts convinced Israel to strike first.",
-            "steps": [
+            "discussion_prompt": "Did Nasser’s Tiran blockade or the false Soviet warning make war more unavoidable?",
+            "nodes": [
               {
-                "kicker": "13–22 May 1967 • Sinai & Tiran",
-                "heading": "False Soviet Report & Tiran Blockade",
-                "body": "Acting on a false Soviet claim that Israel was massing troops near Syria, Nasser expelled UN peacekeepers from Sinai and closed the Straits of Tiran to Israeli shipping.",
-                "so_what": "Removed the post-1956 UN buffer and crossed the red line Israel had long declared an act of war."
+                "date": "13–16 May",
+                "title": "False Warning & UNEF Exit",
+                "detail": "After a false Soviet report, Nasser sent 100,000 troops into Sinai and expelled UNEF.",
+                "hinge": "Egyptian paratroopers then occupied Sharm el-Sheikh."
               },
               {
-                "kicker": "30 May 1967 • Encirclement",
-                "heading": "Jordan Signs Cairo Defence Pact",
-                "body": "King Hussein flew to Cairo to place Jordan’s army under Egyptian command as Iraqi troops entered Jordan, leaving Israel surrounded on three borders.",
-                "so_what": "Turned a southern Sinai crisis into a three-front threat just miles from Israeli cities."
+                "date": "22 May",
+                "title": "Tiran Blockade",
+                "detail": "Nasser closed the Straits of Tiran to Israeli shipping, crossing Israel’s 1957 red line.",
+                "hinge": "Washington failed to assemble a naval convoy to reopen it."
               },
               {
-                "kicker": "1–4 June 1967 • Israeli Decision",
-                "heading": "Unity Cabinet Votes to Strike First",
-                "body": "With reserves mobilised, Washington unable to reopen Tiran by naval convoy, and Moshe Dayan appointed Defence Minister, Israel’s cabinet voted for a pre-emptive air strike.",
-                "so_what": "Led directly to Operation Focus on 5 June, deciding the Six-Day War in its opening hours."
+                "date": "30 May",
+                "title": "Jordan Defence Pact",
+                "detail": "King Hussein joined Egypt’s command as Iraqi troops entered Jordan, encircling three Israeli borders.",
+                "hinge": "Reserve call-ups froze Israel’s economy while diplomacy stalled."
+              },
+              {
+                "date": "1 June",
+                "title": "Unity Cabinet Vote",
+                "detail": "Levi Eshkol named Moshe Dayan Defence Minister, and ministers voted for a pre-emptive strike."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "May–June 1967",
+            "title": "How Brinkmanship Led to Israel’s Strike Vote",
+            "placement": "stage",
+            "prose_hash": "26e67fd3bcf9"
           }
         },
         {
@@ -11788,30 +11800,34 @@ export default {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Shaken by catastrophic territorial losses—including **Syria** losing the Golan Heights—eight Arab heads of state met in Sudan’s capital, **Khartoum**, in late August 1967. Hardline Damascus boycotted the summit to demand immediate guerrilla war against Israel. Meanwhile, oil-rich Gulf monarchies lifted their brief oil boycott and pledged generous financial subsidies so Egypt and Jordan could rebuild their shattered armies.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On 1 September 1967, delegates passed the **Khartoum Resolution** built around the uncompromising **Three Noes**: \"No peace with Israel, no recognition of Israel, no negotiations with Israel.\" In Jerusalem, that blunt refusal hardened Israeli opinion and ended immediate hopes of trading land for peace. Diplomatic deadlock deepened across the entire region.</p>",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Post-1967 Deadlock",
-            "title": "Why “Land for Peace” Stalled After June 1967",
-            "caption": "Compare the three incompatible positions that froze peace talks between June and November 1967.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "Sept 1967 • Khartoum Summit",
-                "heading": "Arab Leaders Declare the “Three Noes”",
-                "body": "Humiliated by defeat, Arab states met at Khartoum and vowed no peace with Israel, no recognition of Israel, and no direct negotiations before withdrawal.",
-                "so_what": "Convinced Israeli leaders that Arab neighbours would reject land-for-peace compromises."
+                "badge": "1 Sept 1967",
+                "summary": "Eight Arab leaders vowed no peace, no recognition, and no negotiations, hardening Israeli opposition to concessions.",
+                "title": "Khartoum “Three Noes”"
               },
               {
-                "kicker": "Nov 1967 • UN Resolution 242",
-                "heading": "Competing Readings of “Territories Occupied”",
-                "body": "UN Resolution 242 traded Israeli withdrawal for secure recognition, yet omitting the word “the” in English let Israel argue it need not return every inch of land.",
-                "so_what": "Created the core diplomatic benchmark for future peace talks while leaving room for rival interpretations."
+                "badge": "22 Nov 1967",
+                "summary": "Lord Caradon’s English text omitted “the” before “territories occupied”, letting Israel argue for defensible border adjustments.",
+                "title": "Israel’s Reading of 242"
               },
               {
-                "kicker": "Nov 1967 • Palestinian Reaction",
-                "heading": "PLO Rejects “Refugee Problem” Label",
-                "body": "Palestinians rejected Resolution 242 because it treated stateless millions merely as a humanitarian refugee issue rather than a nation entitled to its own state.",
-                "so_what": "Kept the PLO outside UN diplomacy for twenty-one years until Arafat’s 1988 Geneva speech."
+                "badge": "22 Nov 1967",
+                "summary": "Arab governments cited the French translation requiring withdrawal from all occupied territories captured in June 1967.",
+                "title": "Arab Reading of 242"
+              },
+              {
+                "badge": "PLO Rejection",
+                "summary": "The PLO rejected Resolution 242 outright because it treated Palestinians merely as “the refugee problem”.",
+                "title": "Not Just Refugees"
               }
-            ]
+            ],
+            "discussion_prompt": "Did Resolution 242’s deliberate ambiguity help diplomats agree in 1967 or guarantee decades of stalemate?",
+            "layout": "matrix",
+            "eyebrow": "Deadlock • Sept–Nov 1967",
+            "title": "Why “Land for Peace” Stalled After June 1967",
+            "placement": "post_stage_5",
+            "prose_hash": "3eecf380ff58"
           }
         },
         {
@@ -13519,30 +13535,34 @@ export default {
             ]
           },
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Jordanian Crisis (1968–1970)",
-            "title": "How Armed PLO Bases Sparked Civil War Inside Jordan",
-            "caption": "Trace how guerrilla prestige after Karameh escalated into an open challenge to King Hussein’s throne.",
-            "steps": [
+            "discussion_prompt": "Could King Hussein and an armed PLO have shared Jordan peacefully after Dawson’s Field?",
+            "layout": "clash",
+            "eyebrow": "Jordanian Crisis • 1968–1971",
+            "rows": [
               {
-                "kicker": "1968–1969 • After Karameh",
-                "heading": "Recruits Flood Into Jordanian Camps",
-                "body": "Fatah’s defiant stand against Israeli tanks at Karameh drew thousands of young volunteers into refugee camps across Jordan and made Yasser Arafat PLO Chairman.",
-                "so_what": "Shifted leadership of the Palestinian struggle from Arab states to independent guerrilla fighters."
+                "a": "Royal police and Hashemite sovereignty",
+                "b": "Armed checkpoints and rival taxes",
+                "criterion": "Rule in Amman"
               },
               {
-                "kicker": "1969–Mid 1970 • State Within a State",
-                "heading": "Armed Checkpoints Defy Royal Rule",
-                "body": "Uniformed Palestinian fighters set up roadblocks in Amman, collected their own taxes, and launched raids that provoked punishing Israeli strikes on Jordan.",
-                "so_what": "Threatened King Hussein’s sovereignty and alienated the Jordanian army."
+                "a": "Feared punishing Israeli retaliatory strikes",
+                "b": "PFLP blew up three jets at Dawson’s Field",
+                "criterion": "Border & Air Tactics"
               },
               {
-                "kicker": "6–16 Sept 1970 • Dawson’s Field",
-                "heading": "Triple Hijacking Triggers Royal Crackdown",
-                "body": "When PFLP militants blew up three hijacked Western airliners at Dawson’s Field in front of world cameras, King Hussein ordered his army to expel the militias.",
-                "so_what": "Sparked Black September, driving the PLO out of Jordan into southern Lebanon by 1971."
+                "a": "Loyal Bedouin army crushed camps, repelled Syria",
+                "b": "Syrian tank columns entered northern Jordan",
+                "criterion": "Sept 1970 Showdown"
               }
-            ]
+            ],
+            "sides": {
+              "a": "King Hussein’s State",
+              "b": "PLO & PFLP Militias"
+            },
+            "outcome": "Ten days of Black September killed thousands and expelled the PLO to Lebanon by mid-1971.",
+            "title": "Why King Hussein Crushed Armed Palestinian Militias",
+            "placement": "post_stage_5",
+            "prose_hash": "2cf94ea23dd1"
           }
         },
         {
@@ -15203,30 +15223,30 @@ export default {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Nasser died suddenly of a heart attack in September 1970, his successor **Anwar Sadat** inherited a drained Egyptian economy. In February 1971, Sadat offered to reopen the Suez Canal if Israel pulled its forces back in Sinai. Confident in Israeli military superiority, Prime Minister **Golda Meir**—later forced to resign in 1974 over the war’s fallout—brushed Sadat’s peace proposal aside.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Frustrated that Moscow valued superpower détente above helping Egypt retake Sinai, Sadat stunned Washington in July 1972 by expelling **15,000 Soviet military advisers**. Secretly, he forged a limited war plan with Syria. Egyptian troops would advance beneath mobile surface-to-air (**SAM**) missile batteries and wire-guided anti-tank missiles to neutralise Israeli air and armoured superiority.</p>",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Sadat’s Strategic Gamble (1971–1973)",
-            "title": "Why Sadat Expelled Soviet Advisers and Planned a Limited War",
-            "caption": "Tap through the three steps that led Anwar Sadat from rejected peace offers in 1971 to the surprise crossing of October 1973.",
-            "steps": [
+            "discussion_prompt": "Why did expelling 15,000 Soviet advisers make an Egyptian attack more likely rather than less?",
+            "shift_nodes": [
               {
-                "kicker": "Feb 1971 • Rejected Peace Offer",
-                "heading": "Israel Dismisses Sadat’s Canal Proposal",
-                "body": "Inheriting a battered Egyptian economy, Sadat offered to reopen the Suez Canal if Israel pulled back in Sinai, but Golda Meir’s confident government refused.",
-                "so_what": "Convinced Sadat that Israel would never return Sinai while diplomatic deadlock looked painless."
+                "date": "1969–Aug 1970",
+                "detail": "Nasser shelled canal bunkers with Soviet missile and pilot support until a US-brokered ceasefire.",
+                "title": "War of Attrition"
               },
               {
-                "kicker": "July 1972 • Break With Moscow",
-                "heading": "15,000 Soviet Advisers Sent Home",
-                "body": "Frustrated that Moscow cared more about superpower détente with Washington than helping Egypt retake Sinai, Sadat expelled 15,000 Soviet military advisers.",
-                "so_what": "Freed Egypt to launch war on its own timetable and signalled openness to future US mediation."
+                "date": "Feb 1971",
+                "detail": "Sadat offered to reopen the Suez Canal for an Israeli pullback, which Golda Meir dismissed.",
+                "title": "Rejected Canal Offer"
               },
               {
-                "kicker": "1972–Oct 1973 • Missile Shield",
-                "heading": "A Limited War to Force Negotiations",
-                "body": "Teaming up secretly with Syria, Sadat planned to cross the canal beneath mobile SAM anti-aircraft and anti-tank missiles to shatter Israeli complacency and force US diplomacy.",
-                "so_what": "Broke the myth of Israeli invincibility in 1973 and unlocked Kissinger’s shuttle diplomacy."
+                "date": "July 1972",
+                "detail": "Frustrated by superpower détente, Sadat sent Soviet advisers home and planned limited war with Syria.",
+                "title": "15,000 Advisers Expelled"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Egyptian Strategy • 1969–1972",
+            "title": "How Sadat Pivoted From Soviet Backing to Limited War",
+            "placement": "stage",
+            "continuity_anchor": "Throughout every shift, Egypt refused to let the 1967 Suez line harden into a permanent border.",
+            "prose_hash": "c6fce3e0cb64"
           }
         },
         {
@@ -17605,30 +17625,33 @@ export default {
             ]
           },
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Importance For Regional Relations (1979–1981)",
-            "title": "Why the 1979 Peace Treaty Mattered—In Sinai and Across the Arab World",
-            "caption": "Tap each card to weigh the importance of the Egypt–Israel Peace Treaty for Israeli security, Arab unity, and Sadat’s survival.",
-            "steps": [
+            "discussion_prompt": "Did the 1979 peace treaty bring lasting stability or simply shift regional conflict northwards?",
+            "layout": "clash",
+            "eyebrow": "Treaty Impact • 1979–1982",
+            "rows": [
               {
-                "kicker": "Important For • Israel–Egypt Relations",
-                "heading": "Peace on Israel’s Southern Border",
-                "body": "Egypt recovered the entire Sinai Peninsula, reopened diplomatic and trade ties, and received billions in annual US aid, removing the largest Arab army from future wars.",
-                "so_what": "Ended thirty years of war between Israel and Egypt, allowing Israel to focus north toward Lebanon."
+                "a": "Egypt regained Sinai in three phases; southern war ended",
+                "b": "Palestinians remained stateless; July 1980 Jerusalem Law froze talks",
+                "criterion": "Borders & Security"
               },
               {
-                "kicker": "Important For • Arab World Relations",
-                "heading": "Egypt Expelled From the Arab League",
-                "body": "Furious that Palestinians had been left without a state, Arab states suspended Egypt, cut financial aid, and moved Arab League headquarters from Cairo to Tunis.",
-                "so_what": "Shattered pan-Arab unity and left the PLO feeling betrayed without an independent Palestinian state."
+                "a": "Embassies, trade, and billions in annual US aid",
+                "b": "Arab League suspended Egypt and moved HQ to Tunis",
+                "criterion": "Regional Standing"
               },
               {
-                "kicker": "Important For • Domestic Extremism",
-                "heading": "Extremists Assassinate Anwar Sadat",
-                "body": "Outraged by peace with Israel, Islamist soldiers shot Sadat dead at a military parade, though his successor Hosni Mubarak preserved the Sinai peace treaty.",
-                "so_what": "Showed the personal cost of compromise for Arab leaders, even as cold peace with Israel endured."
+                "a": "Hosni Mubarak preserved the Sinai peace after 1981",
+                "b": "Egyptian Islamic Jihad soldiers assassinated Sadat on 6 October 1981",
+                "criterion": "Leadership Fate"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Israel–Egypt Peace Gains",
+              "b": "Arab & Islamist Backlash"
+            },
+            "title": "Sinai Peace Versus Arab and Islamist Backlash",
+            "placement": "stage",
+            "prose_hash": "e31b50ad9173"
           }
         }
       ],
@@ -18942,30 +18965,29 @@ export default {
             }
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Importance For Israel & The PLO (1982–1985)",
-            "title": "Why the 1982 Invasion of Lebanon Mattered Long-Term",
-            "caption": "Tap through the three cards to judge the importance of the 1982 Lebanon invasion for PLO strategy, Israel’s reputation, and border security.",
-            "steps": [
+            "discussion_prompt": "Overall, did the 1982 invasion leave Israel’s northern border more or less secure by 1985?",
+            "layout": "ripple",
+            "eyebrow": "Lebanon Fallout • 1982–1985",
+            "title": "Short-Term Gains Versus Long-Term Costs in Lebanon",
+            "placement": "stage",
+            "bands": [
               {
-                "kicker": "Important For • Weakening the PLO",
-                "heading": "PLO Expelled to Distant Tunis",
-                "body": "Evacuating Arafat and 14,000 fighters across the Mediterranean ended PLO artillery raids from Lebanon and cut the PLO leadership off from Israel’s borders.",
-                "so_what": "Cost the PLO its last frontline guerrilla base and eventually nudged Arafat toward diplomacy."
+                "detail": "Sea evacuation stranded Arafat over a thousand miles away and halted PLO rocket attacks from Lebanon.",
+                "horizon": "Short-Term • Aug 1982",
+                "title": "PLO Expelled to Tunis"
               },
               {
-                "kicker": "Important For • Israel’s Reputation",
-                "heading": "Global Outrage & Israeli Protest",
-                "body": "Bombing West Beirut and failing to stop the Sabra and Shatila camp killings drew sharp international condemnation, divided Israeli voters, and forced Ariel Sharon to resign.",
-                "so_what": "Damaged Israel’s moral standing abroad and sparked mass anti-war protests inside Israel itself."
+                "detail": "Up to 3,500 camp deaths sparked global outrage, Tel Aviv protests, and Sharon’s Kahan Commission resignation.",
+                "horizon": "Immediate Shock • 1982–1983",
+                "title": "Sabra and Shatila Backlash"
               },
               {
-                "kicker": "Important For • Northern Security",
-                "heading": "Southern Buffer Zone & Rise of Hezbollah",
-                "body": "When Israel withdrew only to a southern security strip in 1985 as Lebanon’s civil war raged on, a fierce new Islamist militia—Hezbollah—emerged to fight Israeli troops.",
-                "so_what": "Replaced the departed PLO on Israel’s northern border with a determined new enemy backed by Iran and Syria."
+                "detail": "Israel’s 1984 treaty collapsed, troops held a southern buffer zone, and Iran-backed Hezbollah rose.",
+                "horizon": "Long-Term • 1984–1985",
+                "title": "Buffer Zone & Hezbollah"
               }
-            ]
+            ],
+            "prose_hash": "7ec5aa8ae35f"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the short term, Israel felt safer along its northern border because PLO rocket attacks from Lebanon stopped. Arafat’s PLO headquarters now sat stranded over a thousand miles away in **Tunis**. Yet Israel’s attempt to sign a lasting peace treaty with Lebanon collapsed in 1984 as civil war worsened. Israeli soldiers pulled back in **January 1985**, keeping a narrow **security buffer zone** across southern Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ultimately, the **invasion of Lebanon** in **1982** carried severe long-term costs for Israel. Heavy civilian suffering in Beirut and Sabra and Shatila damaged Israel’s moral standing among Western allies. It also divided Israeli society over a costly foreign war. Worse still, occupying southern Lebanon gave rise to a dangerous new Islamist guerrilla enemy backed by Iran: **Hezbollah**.</p>"
         }
@@ -20341,30 +20363,35 @@ export default {
             }
           ],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Importance Of The First Intifada (1987–1993)",
-            "title": "Why the First Intifada Was Important Across Three Fronts",
-            "caption": "Tap each card to trace the importance of the Intifada for Palestinian leadership, Israeli politics, and US attitudes.",
-            "steps": [
+            "discussion_prompt": "Why did television images of stones against tanks shift Western opinion more than military crackdowns stopped unrest?",
+            "layout": "scale",
+            "eyebrow": "Intifada Toll • 1987–1993",
+            "title": "Human Cost and Political Impact of the First Intifada",
+            "placement": "stage",
+            "bars": [
               {
-                "kicker": "Important For • Palestinian Leadership",
-                "heading": "Empowered Grassroots & Pressured Tunis",
-                "body": "Despite heavy casualties, curfews, and hardship, UNLU boycotts and strikes united local Palestinians, hurt Israeli businesses, and forced Tunis-based PLO leaders to change tactics.",
-                "so_what": "Pushed Arafat to endorse a two-state compromise in 1988—while rival Hamas emerged rejecting any peace."
+                "color": "#b91c1c",
+                "detail": "Rabin’s Iron Fist used curfews, home demolitions, and live ammunition; TV images shifted Western sympathy.",
+                "label": "Palestinians Killed by Israeli Forces",
+                "percent": 100,
+                "value_label": "~1,200"
               },
               {
-                "kicker": "Important For • Israeli Politics",
-                "heading": "Soaring Costs & A Divided Public",
-                "body": "Policing civilian towns proved expensive and ineffective, splitting Israeli voters between hardliners demanding tougher force and moderates convinced occupation needed a political deal.",
-                "so_what": "Convinced growing numbers of Israelis—including Yitzhak Rabin by 1992—that military force alone could not end the uprising."
+                "color": "#d97706",
+                "detail": "Internal suspicion rose as strikes, boycotts, and Gaza’s newly founded Hamas reshaped Palestinian politics.",
+                "label": "Alleged Collaborators Killed",
+                "percent": 67,
+                "value_label": "800+"
               },
               {
-                "kicker": "Important For • US & World Opinion",
-                "heading": "Stone-Throwers vs Tanks Shifts Sympathy",
-                "body": "Television footage of teenagers throwing stones at armed soldiers eroded Israel’s traditional support in Western media and led Washington to rethink its refusal to engage the PLO.",
-                "so_what": "Put international pressure on Israel and prepared Washington to open talks once Arafat renounced terrorism."
+                "color": "#1d4ed8",
+                "detail": "Soaring security costs and street clashes hurt both economies and deeply divided Israelis.",
+                "label": "Israelis Killed",
+                "percent": 13,
+                "value_label": "160"
               }
-            ]
+            ],
+            "prose_hash": "f17cc81178dd"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>"
         },
@@ -20423,30 +20450,30 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s speech at the UN in **1988** was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the **USA** immediately opened official talks with the **PLO** and pressed Israel to negotiate as well. Arafat’s international standing rose sharply—including an audience at the Vatican—and by 1989 **over 80 countries** had promised to recognise the proclaimed State of Palestine.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On the ground, however, peace did not follow at once. Extremists inside **Hamas** and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel. Continuing militant attacks made Israel’s government distrust PLO promises and reject talks. Even so, without the Intifada’s pressure and Arafat’s 1988 shift to a two-state policy, the peace talks of **1991–93** could never have happened.</p>",
           "sources": [],
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Importance Of December 1988",
-            "title": "Why Arafat’s 1988 UN Speech Was Important—and Its Limits",
-            "caption": "Tap through the three cards to judge the importance of December 1988 for US relations, global diplomacy, and the road to Oslo.",
-            "steps": [
+            "discussion_prompt": "Was Arafat’s December 1988 UN speech a genuine turning point or only a first diplomatic step?",
+            "shift_nodes": [
               {
-                "kicker": "Important For • US–PLO Relations",
-                "heading": "USA Ends Its 13-Year Boycott of the PLO",
-                "body": "Accepting UN Resolution 242, Israel’s right to exist, and total renunciation of terrorism satisfied Washington’s conditions, opening official US–PLO dialogue within hours.",
-                "so_what": "Brought the world’s decisive mediator into direct contact with Palestinian leaders for the first time."
+                "date": "July 1988",
+                "detail": "King Hussein gave up Jordan’s West Bank claim, clearing space for an independent Palestinian state.",
+                "title": "Jordan Drops Claim"
               },
               {
-                "kicker": "Important For • International Standing",
-                "heading": "Over 80 States Back Two-State Peace",
-                "body": "Speaking as the moderate voice of Palestinians boosted Arafat’s global standing and won recognition for a future Palestinian state from more than eighty countries.",
-                "so_what": "Reframed the PLO internationally from an armed guerrilla group into a recognised diplomatic partner."
+                "date": "Nov–Dec 1988",
+                "detail": "Arafat endorsed a two-state solution, accepted Resolution 242, and renounced terrorism at the UN.",
+                "title": "Geneva UN Speech"
               },
               {
-                "kicker": "Limits • Why Peace Still Waited",
-                "heading": "Hamas Rejection & Israeli Distrust",
-                "body": "Militant attacks by Hamas and radical factions continued and Israel’s government still refused PLO talks—until the end of the Cold War and 1991 Gulf War shifted leverage.",
-                "so_what": "Showed words alone were not enough until 1991–92 superpower and election shifts led to Oslo."
+                "date": "1988–1989",
+                "detail": "Washington opened official PLO dialogue and over eighty countries pledged to recognise Palestine.",
+                "title": "US Talks & Recognition"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Diplomatic Shift • 1988–1989",
+            "title": "How Arafat’s 1988 Pivot Unlocked US Talks—Yet Left Obstacles",
+            "placement": "stage",
+            "continuity_anchor": "Yet Hamas and Islamic Jihad kept attacking, leaving Israel’s government distrustful of PLO promises until 1991–93.",
+            "prose_hash": "81ce00c0c95d"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s speech at the UN in **1988** was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the **USA** immediately opened official talks with the **PLO** and pressed Israel to negotiate as well. Arafat’s international standing rose sharply—including an audience at the Vatican—and by 1989 **over 80 countries** had promised to recognise the proclaimed State of Palestine.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On the ground, however, peace did not follow at once. Extremists inside **Hamas** and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel. Continuing militant attacks made Israel’s government distrust PLO promises and reject talks. Even so, without the Intifada’s pressure and Arafat’s 1988 shift to a two-state policy, the peace talks of **1991–93** could never have happened.</p>"
         }
@@ -22154,30 +22181,34 @@ export default {
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Deadlock eased in June 1992 when Israelis elected the Labour Party led by **Yitzhak Rabin**. Labour campaigned on halting settlement construction and reaching an interim peace deal with the Palestinians. While official Washington talks stalled before reporters, Foreign Minister **Shimon Peres** quietly backed secret backchannel negotiations between Israeli academics and PLO officials in **Oslo**, Norway.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hosted by Norwegian diplomats in secluded country houses across fourteen secret rounds in 1993, small negotiating teams built rare personal trust completely away from media posturing. Together they drafted a phased five-year bargain: mutual diplomatic recognition on paper first, followed by Palestinian interim self-government beginning in **Gaza and Jericho**.</p>",
           "concept_widget": {
-            "type": "stepper_cards",
-            "eyebrow": "Importance For The Peace Process (1989–1993)",
-            "title": "Why Superpower Shifts and Secret Oslo Talks Unlocked 1993",
-            "caption": "Tap through the three steps to see why the end of the Cold War, Israel’s 1992 election, and Norwegian mediation produced Oslo I.",
-            "steps": [
+            "cards": [
               {
-                "kicker": "Important For • Superpower Leverage",
-                "heading": "Cold War Ends & PLO Loses Gulf Backing",
-                "body": "Soviet collapse cost Arab states and the PLO their superpower patron, while Arafat’s backing for Iraq in the 1991 Gulf War bankrupted the PLO and pushed Arab states closer to the USA.",
-                "so_what": "Left the USA as sole superpower broker and forced a weakened Arafat to seek a deal to survive."
+                "badge": "1989–1991 • Superpowers",
+                "summary": "Soviet collapse cost the PLO its sponsor, leaving US President George H. W. Bush with unrivalled leverage.",
+                "title": "Soviet Collapse and US Leverage"
               },
               {
-                "kicker": "Important For • Israeli Compromises",
-                "heading": "Yitzhak Rabin Elected on Peace Mandate",
-                "body": "Tired of five years of the Intifada and pressed by Washington over settlement loans, Israeli voters replaced Shamir with Labour leader Yitzhak Rabin, who was ready to compromise.",
-                "so_what": "Brought to power an Israeli Prime Minister willing to lift the ban on PLO contact and trade land for peace."
+                "badge": "1991 • PLO Weakness",
+                "summary": "Arafat's backing for Baghdad in the 1991 Gulf War cost the PLO vital Gulf funding.",
+                "title": "Gulf War Funding Loss"
               },
               {
-                "kicker": "Important For • Direct PLO–Israel Talks",
-                "heading": "Norwegian Mediators Broker Mutual Recognition",
-                "body": "Away from television cameras in Norway, small Israeli and PLO teams agreed mutual recognition and a five-year Palestinian Authority interim plan starting in Gaza and Jericho.",
-                "so_what": "Produced the first direct mutual recognition between Israel and the PLO in September 1993."
+                "badge": "June 1992 • Israeli Politics",
+                "summary": "Labour leader Yitzhak Rabin replaced Likud's Shamir, campaigning to halt settlement construction and negotiate interim peace.",
+                "title": "Yitzhak Rabin's Election"
+              },
+              {
+                "badge": "1993 • Secret Diplomacy",
+                "summary": "Backed by Shimon Peres, Israeli academics and PLO officials built trust and drafted Gaza and Jericho self-government.",
+                "title": "Fourteen Secret Oslo Rounds"
               }
-            ]
+            ],
+            "discussion_prompt": "Which shift mattered most in unlocking Oslo: the PLO's weakened position or Rabin's 1992 election?",
+            "layout": "matrix",
+            "eyebrow": "Causes Of The Breakthrough • 1989–1993",
+            "title": "Why Superpower Shifts and Secret Oslo Talks Unlocked Peace",
+            "placement": "stage",
+            "prose_hash": "ee9539925dd7"
           }
         },
         {

@@ -479,45 +479,40 @@ window.UNIT_DATA = {
           "level_4": "Backed by over three million trade unionists, the Social Democratic Party (SPD) won 110 seats in 1912 to become the largest Reichstag party, demanding true parliamentary government and fairer wealth distribution.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Constitutional Map",
-            "title": "How the Imperial German Constitution Worked (1890–1914)",
-            "default_index": 0,
-            "caption": "Step through the four power centres of Imperial Germany to see why Kaiser Wilhelm II clashed with the Reichstag.",
-            "steps": [
+            "discussion_prompt": "How democratic was Imperial Germany when one in three voters backed the SPD in 1912 yet ministers answered only to the Kaiser?",
+            "right_flow": "SPD votes push upward",
+            "layout": "pyramid",
+            "eyebrow": "Constitutional Power Hierarchy",
+            "left_flow": "Imperial authority flows downward",
+            "tiers": [
               {
-                "tab_label": "1. The Kaiser",
-                "date": "Supreme Ruler",
-                "badge": "Personal Rule",
-                "color": "#b45309",
-                "title": "Kaiser Wilhelm II (Hereditary Emperor)",
-                "prose": "Commanded the armed forces, directed foreign policy, appointed or dismissed the Chancellor at will, and could dissolve the Reichstag whenever deputies defied him."
+                "rank": "Tier 1",
+                "title": "Kaiser Wilhelm II",
+                "role": "Appointed and sacked Chancellors, directed foreign policy, and commanded the armed forces.",
+                "badge": "Personal Rule"
               },
               {
-                "tab_label": "2. Chancellor",
-                "date": "Chief Minister",
-                "badge": "Appointed by Kaiser",
-                "color": "#dc2626",
-                "title": "Imperial Chancellor (e.g. Bülow & Bethmann-Hollweg)",
-                "prose": "Ran daily government and drafted budgets, answering strictly to the Kaiser rather than to elected deputies—yet still needed Reichstag votes to pass taxes."
+                "rank": "Tier 2",
+                "title": "Imperial Chancellor",
+                "role": "Led government after Bismarck's 1890 dismissal without answering to elected Reichstag deputies.",
+                "badge": "Kaiser's Choice"
               },
               {
-                "tab_label": "3. Bundesrat",
-                "date": "Upper House",
-                "badge": "Prussian Veto",
-                "color": "#7c3aed",
-                "title": "The Bundesrat (58 State Delegates)",
-                "prose": "Represented the twenty-five German states; conservative Prussia held seventeen seats—enough to veto any constitutional reform it disliked."
+                "rank": "Tier 3",
+                "title": "The Bundesrat",
+                "role": "State council led by conservative Prussia that could veto democratic bills.",
+                "badge": "25 States"
               },
               {
-                "tab_label": "4. Reichstag",
-                "date": "Elected Parliament",
-                "badge": "SPD = 110 Seats (1912)",
-                "color": "#0284c7",
-                "title": "The Reichstag (Universal Male Suffrage)",
-                "prose": "Elected by men aged twenty-five and over; could reject budgets and tax bills, turning the rising SPD into a constant brake on imperial spending."
+                "rank": "Tier 4",
+                "title": "The Reichstag",
+                "role": "Elected by men over twenty-five; could not choose ministers yet challenged elites.",
+                "badge": "110 SPD Seats (1912)"
               }
-            ]
+            ],
+            "title": "Power Centres of Imperial Germany (1890–1914)",
+            "placement": "stage",
+            "prose_hash": "23751437e246"
           }
         },
         {
@@ -1935,45 +1930,34 @@ window.UNIT_DATA = {
           "level_4": "Because German armies still stood on foreign soil when civilians signed the November 1918 armistice, nationalist generals invented the Dolchstoss (\"stab in the back\") myth blaming \"November Criminals\" for betraying an undefeated army.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Myth vs Reality Forensics",
-            "title": "Exposing the \"Stab in the Back\" Myth (Dolchstoss, 1918–19)",
-            "default_index": 0,
-            "caption": "Step through the evidence to compare what German generals claimed with what actually happened in autumn 1918.",
-            "steps": [
+            "discussion_prompt": "Why did millions of Germans find the 'November Criminals' myth easier to accept than military defeat?",
+            "layout": "clash",
+            "eyebrow": "Myth vs Evidence",
+            "rows": [
               {
-                "tab_label": "1. Battlefield Truth",
-                "date": "Aug–Oct 1918",
-                "badge": "Military Defeat",
-                "color": "#b45309",
-                "title": "Germany Lost Militarily on the Western Front",
-                "prose": "After the failed Spring Offensive, Allied troops broke the Hindenburg Line while 250,000 fresh US troops arrived each month; General Ludendorff himself demanded an immediate armistice in late September 1918."
+                "a": "Generals claimed an undefeated army was betrayed from behind.",
+                "b": "Allied tanks and US armies pushed starving regiments back; Ludendorff urged peace.",
+                "criterion": "Military Position"
               },
               {
-                "tab_label": "2. Civilian Scapegoats",
-                "date": "11 Nov 1918",
-                "badge": "Generals Step Back",
-                "color": "#dc2626",
-                "title": "Civilians Sent to Sign at Compiègne",
-                "prose": "Instead of signing their own surrender, Hindenburg and Ludendorff let Centre Party politician Matthias Erzberger sign the armistice in Marshal Foch’s railway carriage."
+                "a": "Nationalists attacked Ebert's ministers as treacherous 'November Criminals'.",
+                "b": "Matthias Erzberger signed at Compiègne after Austria-Hungary and Turkey had surrendered.",
+                "criterion": "Signing Peace"
               },
               {
-                "tab_label": "3. The Dolchstoss Lie",
-                "date": "1919 Onwards",
-                "badge": "Right-Wing Propaganda",
-                "color": "#7c3aed",
-                "title": "Blaming \"November Criminals\" for Betrayal",
-                "prose": "Because no Allied soldier had crossed onto German soil, nationalists claimed socialists, communists, and Jews at home had stabbed an unbeaten army in the back."
-              },
-              {
-                "tab_label": "4. Democratic Poison",
-                "date": "1919–1933",
-                "badge": "Lasting Damage",
-                "color": "#0284c7",
-                "title": "Why the Myth Weakened Weimar Democracy",
-                "prose": "Millions of angry veterans believed the lie, attacking the new Weimar Republic as a cowardly regime born from treason—a grievance Adolf Hitler later exploited ruthlessly."
+                "a": "Right-wingers blamed socialists and Jews at home for surrender.",
+                "b": "Blockade starvation, Kiel mutinies, and the Kaiser's abdication ended Germany's war effort.",
+                "criterion": "Domestic Collapse"
               }
-            ]
+            ],
+            "sides": {
+              "a": "The Dolchstoss Myth",
+              "b": "Battlefield & Home-Front Reality"
+            },
+            "outcome": "Hindenburg and Ludendorff hid their own failure, turning citizens against Ebert's new republic.",
+            "title": "Exposing the 'Stab in the Back' Myth (1918)",
+            "placement": "stage",
+            "prose_hash": "a528e29083bc"
           }
         },
         {
@@ -4941,45 +4925,39 @@ window.UNIT_DATA = {
           "level_4": "Rural conservatives, churches, and nationalists mounted fierce traditionalist opposition against Berlin cabaret and Bauhaus modernism, while falling farm prices, weak coalitions, and Hindenburg’s 1925 election exposed deep cracks.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Balance Sheet Evaluator",
-            "title": "Was 1924–1929 a Genuine \"Golden Age\"? (Successes vs Cracks)",
-            "default_index": 0,
-            "caption": "Weigh the achievements of the Stresemann era against the hidden economic, political, and cultural weaknesses.",
-            "steps": [
+            "discussion_prompt": "Was 1924–1929 genuine recovery for Weimar Germany or borrowed stability?",
+            "layout": "clash",
+            "eyebrow": "Golden Age Balance Sheet",
+            "rows": [
               {
-                "tab_label": "1. Economy",
-                "date": "Loans vs Farming",
-                "badge": "Mixed Picture",
-                "color": "#059669",
-                "title": "Industrial Boom vs Agricultural Depression",
-                "prose": "Factory output passed 1913 levels and wages rose after 1924, yet German farmers suffered falling crop prices from 1927 and recovery depended completely on short-term US loans."
+                "a": "Rentenmark ended hyperinflation; US loans lifted output past 1913 levels.",
+                "b": "Short-term US loans risked recall; farmers faced falling prices from 1927.",
+                "criterion": "Economy"
               },
               {
-                "tab_label": "2. Politics",
-                "date": "Votes vs Presidency",
-                "badge": "Fragile Calm",
-                "color": "#0284c7",
-                "title": "Moderate Majorities vs President Hindenburg",
-                "prose": "Extremist parties fell sharply—the Nazis won only 2.6% in 1928—yet coalition cabinets still changed often, and monarchist war hero Hindenburg won the presidency in 1925."
+                "a": "Moderate parties led in 1928; Nazis held just twelve seats.",
+                "b": "Monarchist Field Marshal Hindenburg was elected President in 1925.",
+                "criterion": "Politics"
               },
               {
-                "tab_label": "3. Diplomacy",
-                "date": "Peace vs Resentment",
-                "badge": "Strongest Gain",
-                "color": "#b45309",
-                "title": "Locarno & League vs Nationalist Fury",
-                "prose": "Germany regained great-power respect at Locarno and Geneva, yet right-wing groups like the DNVP and Nazis raged that Stresemann had surrendered Alsace-Lorraine and accepted reparations."
+                "a": "Locarno, League entry, and Kellogg-Briand Pact rebuilt European trust.",
+                "b": "Nationalists raged against reparations under the 1929 Young Plan.",
+                "criterion": "Diplomacy"
               },
               {
-                "tab_label": "4. Culture",
-                "date": "Berlin vs Countryside",
-                "badge": "Sharp Divide",
-                "color": "#dc2626",
-                "title": "Modernist Pride vs Traditionalist Backlash",
-                "prose": "Cities celebrated Bauhaus, cinema, and cabaret, while rural Protestants, Catholics, and nationalists condemned Berlin culture as immoral, un-German decay."
+                "a": "Bauhaus, Metropolis, cabaret, and 'New Women' transformed city life.",
+                "b": "Churches and veterans condemned Berlin jazz as un-German moral decay.",
+                "criterion": "Culture"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Achievements",
+              "b": "Hidden Cracks"
+            },
+            "outcome": "Stresemann warned Germany was 'dancing on a volcano' before dying in 1929.",
+            "title": "Was 1924–1929 a Genuine 'Golden Age'?",
+            "placement": "post_stage_5",
+            "prose_hash": "1012469bfef8"
           }
         }
       ],
@@ -6503,45 +6481,37 @@ window.UNIT_DATA = {
           "level_4": "Hermann Müller’s coalition collapsed in March 1930 over unemployment benefit funding, while Heinrich Brüning raised taxes and cut benefits by decree—earning hatred as the \"Hunger Chancellor\" without lowering joblessness.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Interactive Domino Chain",
-            "title": "Four Falling Weimar Governments (1930–1933)",
-            "default_index": 0,
-            "caption": "Step through all four Depression-era Chancellors to see how parliamentary democracy gave way to presidential decree rule.",
-            "steps": [
+            "discussion_prompt": "Did Weimar democracy collapse in March 1930 with Müller's resignation or through Brüning's Article 48 rule?",
+            "nodes": [
               {
-                "tab_label": "1. Müller (SPD)",
-                "date": "Mar 1930 Collapse",
-                "badge": "Last Majority Cabinet",
-                "color": "#0284c7",
-                "title": "Hermann Müller’s Grand Coalition Splits",
-                "prose": "When unemployment soared, the SPD demanded higher employer contributions to protect jobless benefits, while business-backed parties demanded cuts; Müller resigned in March 1930."
+                "date": "Mar 1930",
+                "title": "Müller's Coalition Splits",
+                "detail": "SPD and right-wing partners clashed over jobless benefit cuts; Müller resigned.",
+                "hinge": "Ending the last parliamentary majority forced Hindenburg to pick minority Chancellors."
               },
               {
-                "tab_label": "2. Brüning",
                 "date": "1930–May 1932",
-                "badge": "\"Hunger Chancellor\"",
-                "color": "#b45309",
-                "title": "Heinrich Brüning Cuts Benefits via Article 48",
-                "prose": "Lacking a Reichstag majority, Centre Party Chancellor Brüning raised taxes, slashed wages and dole payments, and relied on Hindenburg’s Article 48 decrees—deepening poverty."
+                "title": "Brüning's 'Hunger' Decrees",
+                "detail": "Brüning raised taxes and slashed benefits using Article 48 before being sacked.",
+                "hinge": "Harsh cuts worsened misery, pushing Hindenburg toward unelected insiders."
               },
               {
-                "tab_label": "3. Von Papen",
-                "date": "May–Nov 1932",
-                "badge": "Cabinet of Barons",
-                "color": "#dc2626",
-                "title": "Franz von Papen Fails to Win Support",
-                "prose": "Aristocrat Franz von Papen led an unelected right-wing cabinet with almost zero Reichstag backing, lifting the SA ban and calling fresh elections that doubled Nazi strength."
+                "date": "May 1932",
+                "title": "Papen's Cabinet of Barons",
+                "detail": "Aristocrat Franz von Papen ruled without Reichstag backing as parliament barely met.",
+                "hinge": "With no popular support, Hindenburg replaced Papen with army general Schleicher."
               },
               {
-                "tab_label": "4. Schleicher",
-                "date": "Dec 1932–Jan 1933",
-                "badge": "57-Day Stalemate",
-                "color": "#7c3aed",
-                "title": "Kurt von Schleicher’s Failed Split Scheme",
-                "prose": "Army general Schleicher tried unsuccessfully to split the Nazi Party and win union backing; denied emergency powers by Hindenburg, he resigned in late January 1933."
+                "date": "1932",
+                "title": "Schleicher's Hollow Rule",
+                "detail": "Kurt von Schleicher also lacked support, leaving Weimar democracy hollowed out from within."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Parliamentary Collapse Chain",
+            "title": "Four Falling Weimar Governments (1930–1932)",
+            "placement": "post_stage_5",
+            "prose_hash": "827edf937085"
           }
         },
         {
@@ -6579,45 +6549,42 @@ window.UNIT_DATA = {
           "level_4": "As moderate parties failed to stop 6 million unemployed and ruled through hated Article 48 cuts, desperate voters abandoned the centre for the Communist KPD or the Nazi Party’s bold promises.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Statistical Shift Tracker",
-            "title": "How Unemployment Fuelled Extremist Votes (1928–1932)",
-            "default_index": 0,
-            "caption": "Track the parallel rise in German unemployment and extremist Reichstag seats across three decisive years.",
-            "steps": [
+            "discussion_prompt": "Which figure best explains why ordinary Germans lost faith in Weimar democracy by July 1932?",
+            "layout": "scale",
+            "eyebrow": "Depression Impact Indicators",
+            "title": "How Economic Crash Paralysed Weimar Democracy (1929–1932)",
+            "placement": "post_stage_5",
+            "bars": [
               {
-                "tab_label": "1928 Calm",
-                "date": "May 1928",
-                "badge": "1.3m Jobless • 12 Nazi Seats",
-                "color": "#059669",
-                "title": "Before the Crash: Extremists on the Margins",
-                "prose": "During Stresemann’s calm years, unemployment averaged 1.3 million; moderate pro-democracy parties dominated, the Nazis held just 12 seats (2.6%), and the KPD held 54 seats."
+                "color": "#0284c7",
+                "detail": "Recalled US loans and lost exports shrank German factory output between 1929 and 1932.",
+                "label": "Industrial Production Fall",
+                "percent": 40,
+                "value_label": "Over 40% drop"
               },
               {
-                "tab_label": "1930 Shock",
-                "date": "Sept 1930",
-                "badge": "3.1m Jobless • 107 Nazi Seats",
                 "color": "#b45309",
-                "title": "First Depression Breakthrough",
-                "prose": "After Brüning called snap elections in September 1930 with 3.1 million unemployed, the Nazis stunned Germany by jumping from 12 to 107 seats (18.3%), while the KPD rose to 77 seats."
+                "detail": "After Danat Bank collapsed in 1931, nearly one in three workers lost their jobs.",
+                "label": "Unemployed Workforce (1932)",
+                "percent": 33,
+                "value_label": "6 million (nearly 1 in 3)"
               },
               {
-                "tab_label": "July 1932 Peak",
-                "date": "July 1932",
-                "badge": "6.0m Jobless • 230 Nazi Seats",
-                "color": "#dc2626",
-                "title": "Anti-Democratic Majority in Parliament",
-                "prose": "With unemployment peaking near 6 million, the Nazis won 230 seats (37.3%) to become the largest party, while the KPD won 89—meaning anti-democratic parties now held over half the Reichstag."
-              },
-              {
-                "tab_label": "Result",
-                "date": "Late 1932",
-                "badge": "Deadlock",
                 "color": "#7c3aed",
-                "title": "Parliamentary Government Paralysed",
-                "prose": "Because Nazis and Communists hated each other yet both wanted to destroy Weimar, no democratic coalition could command a majority, trapping Hindenburg in backstairs intrigue."
+                "detail": "Presidential decrees replaced parliament as the Reichstag met just thirteen days.",
+                "label": "Article 48 Share of Laws (1932)",
+                "percent": 93,
+                "value_label": "66 decrees vs 5 laws"
+              },
+              {
+                "color": "#dc2626",
+                "detail": "Rising from 107 Nazi and 77 Communist seats in 1930, extremists paralysed parliament.",
+                "label": "Anti-Democratic Seats (July 1932)",
+                "percent": 55,
+                "value_label": "Over 50% of Reichstag"
               }
-            ]
+            ],
+            "prose_hash": "827edf937085"
           }
         }
       ],
@@ -7971,45 +7938,34 @@ window.UNIT_DATA = {
           "level_4": "Middle classes sought protection for savings and traditional values, indebted farmers wanted debt relief and food tariffs, wealthy industrialists feared communism and trade unions, and some unemployed workers trusted promises of \"Work and Bread\".",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Voter Coalition Breakdown",
-            "title": "Who Voted Nazi in 1930–1932 — and Why?",
-            "default_index": 0,
-            "caption": "Step through the four key social groups to see what drew each group toward Adolf Hitler’s Nazi Party.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Middle Classes",
-                "date": "Strongest Base",
-                "badge": "Shopkeepers & Clerks",
-                "color": "#b45309",
-                "title": "The Middle Classes (Mittelstand)",
-                "prose": "Hit twice by 1923 hyperinflation and 1931 bank failures, small shopkeepers, clerks, and white-collar staff backed Hitler to protect savings, curb big department stores, and restore traditional moral order."
+                "badge": "Core Voters",
+                "summary": "Shopkeepers, teachers, and clerks feared poverty and disliked Berlin cabaret culture.",
+                "title": "Protestant Middle Classes"
               },
               {
-                "tab_label": "2. Farmers",
-                "date": "Rural North & East",
-                "badge": "Protestant Heartland",
-                "color": "#059669",
-                "title": "Indebted Protestant Farmers",
-                "prose": "Battered by falling crop prices since 1927 and bank foreclosures, Protestant farmers backed Hitler’s \"Blood and Soil\" praise of rural life, promise of higher food prices, and pledge to cancel farm debts."
+                "badge": "Rural Vote",
+                "summary": "Backed 'Blood and Soil' praise and tariff promises to lift crop prices.",
+                "title": "Indebted Northern Farmers"
               },
               {
-                "tab_label": "3. Industrialists",
-                "date": "Party Funding",
-                "badge": "Business Elites",
-                "color": "#0284c7",
-                "title": "Wealthy Industrialists (Thyssen, Krupp Circle)",
-                "prose": "Steel and coal tycoons feared a Communist takeover and powerful trade unions; financing the Nazis promised crushed unions, lower wages, and future rearmament contracts."
+                "badge": "Party Donors",
+                "summary": "Tycoons such as Fritz Thyssen funded Hitler to crush unions and protect private factories.",
+                "title": "Wealthy Industrialists"
               },
               {
-                "tab_label": "4. Unemployed",
-                "date": "Mixed Support",
-                "badge": "\"Work and Bread\"",
-                "color": "#dc2626",
-                "title": "Unemployed Workers & Youth",
-                "prose": "While most organised union workers stayed loyal to the SPD or switched to the KPD, millions of non-unionised, rural, and young unemployed workers responded to Nazi \"Work and Bread\" slogans and SA hostels."
+                "badge": "Mixed Workers",
+                "summary": "Trusted 'Work and Bread' pledges, though union workers, devout Catholics, and Marxists resisted.",
+                "title": "Non-Unionised Unemployed"
               }
-            ]
+            ],
+            "discussion_prompt": "Why could the Nazis unite middle-class shopkeepers, indebted farmers, and wealthy industrialists despite conflicting interests?",
+            "layout": "matrix",
+            "eyebrow": "1932 Support Base",
+            "title": "Why Different Social Groups Backed the Nazis",
+            "placement": "stage",
+            "prose_hash": "d6e8e4e7972a"
           }
         },
         {
@@ -9515,45 +9471,37 @@ window.UNIT_DATA = {
           "level_4": "The electoral breakthroughs of 1930 (107 seats) and July 1932 (230 seats, 37.3%) plus 13 million votes in the 1932 presidential race made Hitler leader of Germany’s largest party—yet never gave him a majority.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "1932 Election Rollercoaster",
-            "title": "Five Crucial Turning Points From March 1932 to January 1933",
-            "default_index": 0,
-            "caption": "Follow the rapid twists of 1932–33 to see why Hitler became Chancellor even after losing two million votes.",
-            "steps": [
+            "discussion_prompt": "Did Hitler reach power through Nazi votes or conservative elites' miscalculation?",
+            "nodes": [
               {
-                "tab_label": "Apr 1932",
-                "date": "Presidential Vote",
-                "badge": "Hindenburg 53% vs Hitler 37%",
-                "color": "#0284c7",
-                "title": "Hitler Loses to Hindenburg Yet Gains 13.4m Votes",
-                "prose": "Although eighty-four-year-old Hindenburg won re-election with 19.3 million votes, Hitler’s 13.4 million proved he was the sole mass challenger to the republic."
+                "date": "July 1932",
+                "title": "Peak Yet Refused",
+                "detail": "Winning 230 seats (37.3 per cent), Hitler demanded power, but Hindenburg kept Papen.",
+                "hinge": "Parliament backed a 512-to-42 no-confidence vote, forcing November elections."
               },
               {
-                "tab_label": "July 1932",
-                "date": "Reichstag Peak",
-                "badge": "230 Nazi Seats (37.3%)",
-                "color": "#dc2626",
-                "title": "Nazis Become Largest Party—Hindenburg Refuses Hitler",
-                "prose": "Hitler demanded the Chancellorship after winning 230 seats, but aristocratic President Hindenburg despised the \"Bohemian corporal\" and refused to appoint him."
+                "date": "Nov 1932",
+                "title": "Nazi Setback",
+                "detail": "Nazis fell to 196 seats and faced bankruptcy, yet deadlock stayed unbroken.",
+                "hinge": "Fearing civil war, Hindenburg replaced Papen with Kurt von Schleicher."
               },
               {
-                "tab_label": "Nov 1932",
-                "date": "Nazi Setback",
-                "badge": "196 Seats (−2m Votes)",
-                "color": "#059669",
-                "title": "Nazi Support Drops & Party Runs Out of Money",
-                "prose": "Exhausted by constant elections, the Nazis lost two million votes and 34 seats in November 1932, plunging the party into debt and internal despair."
+                "date": "Jan 1933",
+                "title": "Schleicher Resigns",
+                "detail": "Schleicher failed to split Nazis via Strasser and resigned on 28 January.",
+                "hinge": "Angry at Schleicher, Papen struck a Cologne deal clearing Nazi debts."
               },
               {
-                "tab_label": "Jan 1933",
-                "date": "Backstairs Deal",
-                "badge": "Hitler Appointed Chancellor",
-                "color": "#b45309",
-                "title": "Papen Rescues Hitler in Secret Talks",
-                "prose": "Just as Nazi momentum faded, Franz von Papen struck a secret deal in Cologne and persuaded Hindenburg on 30 January 1933 that conservatives could \"box Hitler in\"."
+                "date": "30 Jan 1933",
+                "title": "Hitler Appointed",
+                "detail": "Conservatives promised to box Hitler in, yet Nazis gained key police powers."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Path to Chancellorship",
+            "title": "From Electoral Peak to Backstairs Deal (1932–1933)",
+            "placement": "post_stage_5",
+            "prose_hash": "a44c51544b0d"
           }
         },
         {
@@ -10964,45 +10912,34 @@ window.UNIT_DATA = {
           "level_4": "Using Enabling Act powers for Gleichschaltung (\"coordination\"), Hitler abolished state parliaments, banned trade unions in May 1933 (replacing them with the DAF), and outlawed all rival political parties in July 1933.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Four Pillars of Gleichschaltung",
-            "title": "How the Nazis Coordinated Every Layer of Germany (Spring–Summer 1933)",
-            "default_index": 0,
-            "caption": "Step through the rapid legal blows that eliminated every democratic institution within six months of January 1933.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Camps & Police",
-                "date": "March 1933",
-                "badge": "Dachau Opens",
-                "color": "#dc2626",
-                "title": "First Concentration Camp at Dachau",
-                "prose": "Heinrich Himmler opened Dachau near Munich in March 1933 to detain political prisoners—Communists, socialists, and unionists—outside normal court scrutiny."
+                "badge": "Spring 1933",
+                "summary": "Himmler opened Dachau for political prisoners while Jewish and democratic officials were purged.",
+                "title": "Dachau & Civil Service"
               },
               {
-                "tab_label": "2. State Governments",
-                "date": "March–April 1933",
-                "badge": "Federal Power Gone",
-                "color": "#b45309",
-                "title": "Nazi Reich Governors Replace State Parliaments",
-                "prose": "Hitler abolished Germany’s independent state governments (Länder) and installed loyal Nazi governors to enforce Berlin’s commands nationwide."
+                "badge": "Spring 1933",
+                "summary": "Nazi Reich Governors took over Germany's regional state parliaments, ending local independence.",
+                "title": "Regional State Parliaments"
               },
               {
-                "tab_label": "3. Trade Unions",
-                "date": "2 May 1933",
-                "badge": "Unions Smashed",
-                "color": "#7c3aed",
-                "title": "Banning of Trade Unions & Creation of the DAF",
-                "prose": "The day after declaring May Day a holiday, SA squads raided union offices, seized funds, jailed leaders, and forced workers into the Nazi German Labour Front (DAF) with strikes outlawed."
+                "badge": "2 May 1933",
+                "summary": "SA squads seized union funds, banned strikes, and forced workers into Robert Ley's DAF.",
+                "title": "Trade Unions Crushed"
               },
               {
-                "tab_label": "4. Political Parties",
-                "date": "14 July 1933",
-                "badge": "One-Party Dictatorship",
-                "color": "#0284c7",
-                "title": "Banning of All Rival Political Parties",
-                "prose": "After banning the SPD in June and pressuring nationalist and Centre parties to dissolve, the Law Against the Formation of New Parties made the NSDAP Germany’s sole legal party."
+                "badge": "14 July 1933",
+                "summary": "After outlawing the SPD and dissolving rivals, a decree made NSDAP Germany's sole party.",
+                "title": "One-Party Dictatorship"
               }
-            ]
+            ],
+            "discussion_prompt": "Which step—crushing unions, replacing state governments, or opening Dachau—did most to silence ordinary opposition in 1933?",
+            "layout": "matrix",
+            "eyebrow": "Four Pillars of Gleichschaltung",
+            "title": "Bringing Germany Into Line (Spring–Summer 1933)",
+            "placement": "stage",
+            "prose_hash": "4a159299a456"
           }
         },
         {
@@ -12584,45 +12521,34 @@ window.UNIT_DATA = {
           "level_4": "From 1939, the Second World War brought strict food and clothes rationing; after defeats in Russia from 1941–43, Goebbels declared total war, closing non-essential shops as severe labour shortages drew in women and millions of forced foreign workers.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Wartime Home Front Timeline",
-            "title": "How the Second World War Transformed German Daily Life (1939–1945)",
-            "default_index": 0,
-            "caption": "Track the dramatic shift from early Blitzkrieg confidence to total collapse between 1939 and 1945.",
-            "steps": [
+            "discussion_prompt": "When did Nazi home-front life turn decisively from early confidence to unbearable hardship?",
+            "layout": "ripple",
+            "eyebrow": "Wartime Impact Ripples",
+            "title": "How War Transformed German Daily Life (1939–1945)",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1939–41 Early War",
-                "date": "Sept 1939–1941",
-                "badge": "Rationing Begins",
-                "color": "#0284c7",
-                "title": "Strict Rationing Offset by Plundered Conquests",
-                "prose": "Food and clothing rationing began immediately in 1939 (only 500g of meat weekly at first), yet quick victories in Poland and France brought looted goods into German shops, keeping morale calm."
+                "detail": "Families used food and soap coupons, while luxuries looted from France kept early morale steady.",
+                "horizon": "1939–1941 • Early War",
+                "title": "Strict Rationing Softened by Plunder"
               },
               {
-                "tab_label": "1942–43 Stalingrad",
-                "date": "Jan–Feb 1943",
-                "badge": "Total War Declared",
-                "color": "#b45309",
-                "title": "Goebbels’s Total War Speech & Speer’s Factories",
-                "prose": "After catastrophic defeat at Stalingrad in February 1943, Goebbels declared Total War: hairdressers, cafes, and sweet shops shut, working weeks hit 60 hours, and Armaments Minister Albert Speer tripled arms output."
+                "detail": "After Stalingrad, shops shut as Speer used sixty-hour weeks, three million women, and seven million forced workers.",
+                "horizon": "1941–1943 • Total War",
+                "title": "Eastern Losses & Sixty-Hour Shifts"
               },
               {
-                "tab_label": "1943–45 Bombing",
-                "date": "Hamburg & Dresden",
-                "badge": "Cities Shattered",
-                "color": "#dc2626",
-                "title": "Allied Bombing & Millions Homeless",
-                "prose": "Day-and-night British and US bombing raids devastated industrial cities like Hamburg (July 1943) and Dresden (Feb 1945), killing roughly 500,000 civilians and destroying 3.6 million homes."
+                "detail": "RAF and US raids killed roughly half a million civilians, including Hamburg and Dresden, destroying 3.6 million homes.",
+                "horizon": "1942–1945 • Air War",
+                "title": "Allied Bombing & Firestorms"
               },
               {
-                "tab_label": "1944–45 Collapse",
-                "date": "Winter 1944–May 1945",
-                "badge": "Refugees & Volkssturm",
-                "color": "#7c3aed",
-                "title": "Refugees, Forced Labour & Final Surrender",
-                "prose": "Over seven million enslaved foreign workers and POWs kept factories running while millions of German refugees fled advancing Soviet troops before surrender in May 1945."
+                "detail": "Power and rations failed while millions fled Soviet troops and boys fought before May 1945 surrender.",
+                "horizon": "1944–1945 • Collapse",
+                "title": "Refugees, Volkssturm & Surrender"
               }
-            ]
+            ],
+            "prose_hash": "017394906d9f"
           }
         },
         {
@@ -13957,45 +13883,30 @@ window.UNIT_DATA = {
           "level_4": "Even before 1939 rearmament created labour shortages, forcing the Nazis to scrap the job-leaving rule on marriage loans in 1937 and later call up millions of women into munitions factories and auxiliary duties during the war.",
           "isReversed": true,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Policy U-Turn Tracker",
-            "title": "Women in Nazi Germany: Ideology (1933) vs Wartime Reversal (1937–1945)",
-            "default_index": 0,
-            "caption": "Step through how military rearmament and Total War forced the Nazi regime to contradict its own \"Kinder, Küche, Kirche\" creed.",
-            "steps": [
+            "discussion_prompt": "Did Nazi policies on women fail because of war pressures, or because ideology contradicted Germany's economic needs from the start?",
+            "shift_nodes": [
               {
-                "tab_label": "1933–36 Push Home",
-                "date": "Early Ideal",
-                "badge": "Out of Professions",
-                "color": "#b45309",
-                "title": "Pushing Women Out of Jobs Into the Home",
-                "prose": "Marriage loans required brides to quit work, female judges and doctors were sacked, and Propaganda Minister Goebbels declared that a woman’s mission was strictly home and motherhood."
+                "date": "1933–1936",
+                "detail": "Female doctors and judges were sacked; 1,000-mark marriage loans required brides to quit paid work.",
+                "title": "Pushed Back to the Home"
               },
               {
-                "tab_label": "1937–39 U-Turn Begins",
-                "date": "Rearmament Boom",
-                "badge": "Duty Year Added",
-                "color": "#0284c7",
-                "title": "Rearmament Forces Women Back Into Factories",
-                "prose": "With men conscripted into the army, factories ran short of hands; in 1937 the Nazis dropped the marriage-loan work ban and introduced a compulsory Duty Year on farms or households."
+                "date": "1937–1939",
+                "detail": "Rearmament drained men into the army, ending the loan work ban and lifting female employment to 14.6 million.",
+                "title": "Rearmament Reverses Work Ban"
               },
               {
-                "tab_label": "1943 Total War",
-                "date": "Jan 1943 Decree",
-                "badge": "Mandatory Registration",
-                "color": "#dc2626",
-                "title": "Three Million Women Mobilised for War Work",
-                "prose": "During Total War, women aged 17–45 had to register for work; millions ran trams, farmed fields, built shells in munitions factories, and served as Wehrmacht air-defence auxiliaries."
-              },
-              {
-                "tab_label": "Result",
-                "date": "1933–45 Verdict",
-                "badge": "Ideology Failed",
-                "color": "#7c3aed",
-                "title": "Birth Rates Peaked Early Then Fell in War",
-                "prose": "Although births rose from 970,000 (1933) to 1.41 million (1939), war separated couples and left German women carrying both heavy factory work and family survival alone."
+                "date": "1943–1945",
+                "detail": "Women aged seventeen to forty-five registered for war work, adding three million workers in munitions and trams.",
+                "title": "Mandatory War Mobilisation"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Policy Shift & Continuity",
+            "title": "Women in Nazi Germany: Ideology vs War (1933–1945)",
+            "placement": "stage",
+            "continuity_anchor": "Throughout every shift, Nazi ideals still glorified motherhood via Mother's Cross medals while mothers bore rationing and bombing survival.",
+            "prose_hash": "2e098980f406"
           }
         },
         {
@@ -15576,45 +15487,35 @@ window.UNIT_DATA = {
           "level_4": "During Kristallnacht (9–10 November 1938), Nazi-organised mobs murdered nearly 100 Jews, burned over 250 synagogues, smashed 7,500 shops, sent 30,000 Jewish men to camps, and fined the Jewish community one billion Reichsmarks.",
           "isReversed": false,
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Ladder of Escalation (1933–1945)",
-            "title": "Four Grim Stages From Exclusion to the Final Solution",
-            "default_index": 0,
-            "caption": "Trace how Nazi antisemitic persecution escalated step by step from boycotts in 1933 to industrial genocide in 1942–45.",
-            "steps": [
+            "discussion_prompt": "Which shift—the 1935 Nuremberg Laws, Kristallnacht, or invading the Soviet Union—marked the point of no return?",
+            "shift_nodes": [
               {
-                "tab_label": "1933–35 Isolation",
-                "date": "Legal Exclusion",
-                "badge": "Boycotts & Nuremberg",
-                "color": "#b45309",
-                "title": "Economic Boycotts & Loss of Citizenship",
-                "prose": "Jewish Germans were sacked from professions in 1933, humiliated by boycotts, and stripped of citizenship and marriage rights by the September 1935 Nuremberg Laws."
+                "date": "1933–1935",
+                "detail": "SA shop boycotts, job bans, and September 1935 Nuremberg Laws stripped German Jews of citizenship.",
+                "title": "Boycotts and Nuremberg Laws"
               },
               {
-                "tab_label": "Nov 1938 Violence",
-                "date": "Kristallnacht",
-                "badge": "State-Directed Pogrom",
-                "color": "#dc2626",
-                "title": "Kristallnacht & Forced Emigration",
-                "prose": "On 9–10 November 1938, Nazi mobs burned synagogues, wrecked 7,500 shops, arrested 30,000 Jewish men, and banned Jewish children from state schools—pushing families to flee if foreign visas allowed."
+                "date": "Nov 1938",
+                "detail": "Goebbels unleashed SA and SS squads, burning over 250 synagogues and arresting 30,000 Jewish men.",
+                "title": "Kristallnacht State Terror"
               },
               {
-                "tab_label": "1939–41 Ghettos & Shooting",
-                "date": "Wartime Escalation",
-                "badge": "Poland & USSR",
-                "color": "#7c3aed",
-                "title": "Walled Ghettos & Einsatzgruppen Shootings",
-                "prose": "Invading Poland (1939) brought three million Jews under Nazi rule, walled into starving ghettos; invading the USSR (1941) unleashed SS Einsatzgruppen mobile killing squads shooting over one million victims."
+                "date": "1939–1941",
+                "detail": "War trapped three million Polish Jews in starving ghettos; Einsatzgruppen shot over one million.",
+                "title": "Ghettos and Einsatzgruppen"
               },
               {
-                "tab_label": "1942–45 Final Solution",
-                "date": "Wannsee Conference",
-                "badge": "Extermination Camps",
-                "color": "#0f172a",
-                "title": "Wannsee (Jan 1942) & Industrial Murder",
-                "prose": "Coordinated at Wannsee in January 1942, SS death camps across occupied Poland—including Auschwitz-Birkenau and Treblinka—murdered six million European Jews in gas chambers."
+                "date": "1942–1945",
+                "detail": "Heydrich’s 1942 Wannsee Conference coordinated six Polish extermination camps, murdering six million Jews.",
+                "title": "Wannsee and Extermination Camps"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Escalating Persecution (1933–1945)",
+            "title": "From Legal Exclusion to the Final Solution",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Hitler’s false \"Aryan\" master-race myth and core antisemitism remained constant, driving every shift from boycotts to mass murder.",
+            "prose_hash": "f102008833a7"
           }
         },
         {

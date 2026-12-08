@@ -443,82 +443,40 @@
           "level_4": "Great earls ruled huge earldoms like Wessex, Mercia, and Northumbria, while the king’s shire reeves ran local government across shires and hundreds to collect taxes and muster troops.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Governance Chain",
-            "title": "Anglo-Saxon Local Government: From Earldom to Hundred (c1060)",
-            "default_index": 0,
-            "caption": "Select each tier to trace how King Edward balanced regional earls with royal officials across forty shires.",
-            "items": [
+            "discussion_prompt": "Did creating mighty regional earldoms strengthen King Edward's rule or invite rivals to challenge the Crown?",
+            "right_flow": "Taxes, court fines, and fyrd troops flow up",
+            "layout": "pyramid",
+            "eyebrow": "Power and Local Governance",
+            "left_flow": "Royal writs and geld orders flow down",
+            "tiers": [
               {
-                "tab_label": "1. Great Earldoms",
-                "title": "Regional Earls (Wessex, Mercia, Northumbria & East Anglia)",
-                "dates": "Top Regional Governors",
-                "badge": "Third Penny Share",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Military Duty",
-                    "value": "Led Elite Housecarls & Regional Fyrd"
-                  },
-                  {
-                    "label": "Financial Reward",
-                    "value": "Kept One-Third of Shire Court Fines"
-                  },
-                  {
-                    "label": "Political Risk",
-                    "value": "Could Rival a Weak King if United"
-                  }
-                ],
-                "takeaway": "Created under King Cnut to defend England, great earls governed vast territories in the king’s name."
+                "rank": "Tier 1",
+                "title": "The King and Witan",
+                "role": "Issued national laws, levied the geld land tax, and sent writs across England.",
+                "badge": "60 Royal Mints"
               },
               {
-                "tab_label": "2. Shires & Sheriffs",
-                "title": "Forty Shires & the King’s Shire Reeve (Sheriff)",
-                "dates": "Direct Royal Agent",
-                "badge": "Crown Revenue & Writs",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Tax Collection",
-                    "value": "Gathered Royal Demesne Rents & Geld"
-                  },
-                  {
-                    "label": "Royal Justice",
-                    "value": "Presided Twice Yearly at Shire Courts"
-                  },
-                  {
-                    "label": "Militia Muster",
-                    "value": "Called Out Select Fyrd (1 Man per 5 Hides)"
-                  }
-                ],
-                "takeaway": "Unlike earls, shire reeves answered directly to the king, ensuring royal writs reached every county."
+                "rank": "Tier 2",
+                "title": "Great Earldoms",
+                "role": "Governed Wessex, Mercia, Northumbria, and East Anglia; commanded housecarls and kept one-third of court profits.",
+                "badge": "Third Penny"
               },
               {
-                "tab_label": "3. Hundreds & Tithings",
-                "title": "Hundreds (Wapentakes in the North) & Village Tithings",
-                "dates": "100 Hides Per Hundred",
-                "badge": "Monthly Local Courts",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Hundred Court",
-                    "value": "Met Every Four Weeks Under a Bailiff"
-                  },
-                  {
-                    "label": "Tithing Group",
-                    "value": "Ten Men Aged 12+ Bound for Each Other"
-                  },
-                  {
-                    "label": "Self-Policing",
-                    "value": "Zero Paid Police; Neighbours Enforced Law"
-                  }
-                ],
-                "takeaway": "Everyday order relied on monthly hundred courts and mutual neighbourhood responsibility."
+                "rank": "Tier 3",
+                "title": "Forty Shires and Sheriffs",
+                "role": "Royal shire reeves collected rents and geld, enforced writs, and mustered the select fyrd.",
+                "badge": "1 per 5 Hides"
+              },
+              {
+                "rank": "Tier 4",
+                "title": "Hundreds and Wapentakes",
+                "role": "Local shire districts, called wapentakes in the former Danelaw, holding courts every month.",
+                "badge": "Monthly Courts"
               }
-            ]
+            ],
+            "title": "Anglo-Saxon Government: Crown to Hundred (c1060)",
+            "placement": "stage",
+            "prose_hash": "3be84df35c2c"
           }
         },
         {
@@ -1794,82 +1752,37 @@
           "level_4": "Northumbrians rebelled against Tostig in October 1065 over heavy taxes, southern laws, Scottish raids, and murdered northern nobles; Harold refused to fight a civil war for him, forcing Tostig into angry exile.",
           "isReversed": true,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Rebellion Anatomy",
-            "title": "The Rising Against Tostig (October–November 1065)",
-            "default_index": 0,
-            "caption": "Explore why Northumbria rose up in 1065 and why Harold chose Morcar over his own brother.",
-            "items": [
+            "discussion_prompt": "Was Harold right to sacrifice his brother Tostig to prevent a north-south civil war in 1065?",
+            "nodes": [
               {
-                "tab_label": "1. Northern Anger",
-                "title": "Why Northumbria Hated Earl Tostig (1055–65)",
-                "dates": "Southern Outsider in the Danelaw",
-                "badge": "Tax & Murder Grievances",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Cultural Clash",
-                    "value": "Wessex Saxon Imposing Southern Laws on Danelaw"
-                  },
-                  {
-                    "label": "Abuse of Power",
-                    "value": "Heavy Geld Taxes & Seizing Church Lands"
-                  },
-                  {
-                    "label": "Final Spark",
-                    "value": "Assassination of Nobles Gospatric, Gamal & Ulf"
-                  }
-                ],
-                "takeaway": "While failing to retaliate against King Malcolm III’s 1061 Scottish raid, Tostig murdered rival northern lords under safe-conduct."
+                "date": "1065",
+                "title": "Northern Anger at Tostig",
+                "detail": "Away at court, Tostig ignored Scottish raids, imposed steep geld, and murdered Gospatric and Gamal.",
+                "hinge": "Fury boiled over into armed rebellion in York"
               },
               {
-                "tab_label": "2. York Seizure",
-                "title": "200 Rebels Seize York & Invite Morcar (Oct 1065)",
-                "dates": "October 1065",
-                "badge": "Mercian Alliance",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Rebel Action",
-                    "value": "Killed 200 of Tostig’s Housecarls & Took Treasury"
-                  },
-                  {
-                    "label": "Chosen Earl",
-                    "value": "Invited Morcar (Brother of Earl Edwin of Mercia)"
-                  },
-                  {
-                    "label": "March South",
-                    "value": "Armed Rebels Advanced to Northampton"
-                  }
-                ],
-                "takeaway": "Uniting Northumbria with Edwin’s Mercia threatened to split England in half if Edward used force."
+                "date": "Oct 1065",
+                "title": "York Seizure and Morcar",
+                "detail": "Two hundred rebels seized York, slew Tostig's guards, and invited Mercian noble Morcar as earl.",
+                "hinge": "Northumbria and Mercia united, threatening civil war"
               },
               {
-                "tab_label": "3. Harold’s Choice",
-                "title": "Oxford Settlement & Tostig’s Exile (Nov 1065)",
-                "dates": "1 November 1065",
-                "badge": "Fatal Family Breach",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "King’s Wish",
-                    "value": "Furious Edward Ordered Army Raised"
-                  },
-                  {
-                    "label": "Harold’s Calculation",
-                    "value": "Avoided Civil War With Dying King on Throne"
-                  },
-                  {
-                    "label": "Outcome",
-                    "value": "Morcar Confirmed; Tostig Exiled to Flanders"
-                  }
-                ],
-                "takeaway": "Tostig accused Harold of plotting the revolt to win northern backing for the crown, vowing bloody revenge."
+                "date": "Oct–Nov 1065",
+                "title": "Harold Chooses Compromise",
+                "detail": "At Northampton and Oxford, Harold convinced Edward that fighting both northern earldoms would wreck England.",
+                "hinge": "Edward yielded, shattering the Godwin brothers' unity"
+              },
+              {
+                "date": "1 Nov 1065",
+                "title": "Tostig Exiled to Flanders",
+                "detail": "Edward confirmed Morcar and exiled Tostig, who blamed Harold and sailed away plotting bitter revenge."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Causal Chain of Crisis",
+            "title": "The Rising Against Tostig (October–November 1065)",
+            "placement": "stage",
+            "prose_hash": "6fde8a0bfaf5"
           }
         },
         {
@@ -1888,60 +1801,34 @@
           "level_4": "When childless Edward the Confessor died on 5 January 1066, Anglo-Saxon succession rules had no automatic first-born rule, pitting Edward’s deathbed bequest to Harold against Edgar Aethling, William, and Hardrada.",
           "isReversed": false,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Constitutional Dilemma",
-            "title": "Succession Rules on 5 January 1066: Anglo-Saxon Custom vs Norman Custom",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Which carried greater legitimacy in January 1066: a deathbed bequest before English witnesses or a relic-sworn oath?",
+            "layout": "clash",
+            "eyebrow": "Constitutional Clash",
+            "rows": [
               {
-                "short_label": "1. Anglo-Saxon Custom",
-                "label": "Novissima Verba (Deathbed Bequest) + Witan Election",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Under English custom, a dying king’s final words before witnesses carried overriding weight, provided the Witan judged the candidate strong enough to defend the realm.",
-                "traits": [
-                  {
-                    "category": "Final Words",
-                    "glyph": "law",
-                    "value": "5 Jan 1066: Entrusted Kingdom & Edith to Harold"
-                  },
-                  {
-                    "category": "Witan Priority",
-                    "glyph": "people",
-                    "value": "Proven Adult General Needed Against Invasions"
-                  },
-                  {
-                    "category": "Weakness of Edgar",
-                    "glyph": "leader",
-                    "value": "Teenaged Boy With Zero Following or Wealth"
-                  }
-                ]
+                "a": "Dying Edward commended Edith and England to Harold before Queen Edith and Stigand.",
+                "b": "Norman writers claimed Edward had earlier promised the throne to Duke William.",
+                "criterion": "Royal Authority"
               },
               {
-                "short_label": "2. Norman Custom",
-                "label": "Earlier Sworn Designation (1051 & 1064) Backed by Sacred Relics",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "summary": "Under Norman custom, a formal promise made in full health and confirmed by a vassal’s sacred oath on saints’ relics could never be cancelled on a deathbed.",
-                "traits": [
-                  {
-                    "category": "Prior Promise",
-                    "glyph": "church",
-                    "value": "1051 Promise Renewed by 1064 Bayeux Oath"
-                  },
-                  {
-                    "category": "Papal Leverage",
-                    "glyph": "law",
-                    "value": "Branded Harold an Oath-Breaker & Usurper"
-                  },
-                  {
-                    "category": "Outcome",
-                    "glyph": "leader",
-                    "value": "No Peaceful Compromise Possible in 1066"
-                  }
-                ]
+                "a": "A forced promise in Normandy carried no legal weight against the English Witan.",
+                "b": "Harold swore on Bayeux relics in 1064; breaking it meant damning perjury.",
+                "criterion": "Oaths and Law"
+              },
+              {
+                "a": "Fourteen-year-old Edgar Aethling had no warriors; England needed deputy king Harold.",
+                "b": "Edward and Edith left no children, leaving William as rightful designated heir.",
+                "criterion": "Fitness to Rule"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Anglo-Saxon Custom (Harold)",
+              "b": "Norman Claim (William)"
+            },
+            "outcome": "With war clouds gathering across two seas, no peaceful compromise remained possible.",
+            "title": "Succession Claims on 5 January 1066: English Custom vs Norman Claim",
+            "placement": "post_stage_5",
+            "prose_hash": "f75ab7f974b3"
           }
         }
       ],
@@ -3124,105 +3011,34 @@
           "level_4": "Four rival claimants competed in 1066: Harold Godwinson had Edward’s deathbed bequest and Witan backing, teenaged Edgar Aethling had royal blood, William of Normandy had 1051/1064 promises, and Harald Hardrada cited an old Viking pact.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Claimant Comparison",
-            "title": "The Four Rival Claimants for the English Throne (January 1066)",
-            "default_index": 0,
-            "caption": "Compare bloodline, legal basis, and military strength across all four contenders in January 1066.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Harold Godwinson",
-                "title": "Earl of Wessex & Sub-Regulus (Age ~44)",
-                "dates": "Chosen by Witan • 6 Jan 1066",
-                "badge": "Strongest Inside England",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Claim Basis",
-                    "value": "Edward’s 5 Jan Deathbed Words + Witan Election"
-                  },
-                  {
-                    "label": "Military Strength",
-                    "value": "Richest Earl + Veteran Housecarls + Fyrd"
-                  },
-                  {
-                    "label": "Vulnerability",
-                    "value": "Zero Royal Blood & 1064 Normandy Relic Oath"
-                  }
-                ],
-                "takeaway": "On the spot at Westminster with proven command, Harold offered immediate defence."
+                "badge": "Home Advantage",
+                "summary": "Held Edward's deathbed nomination, vast Wessex wealth, and proven command, yet lacked royal blood.",
+                "title": "Harold Godwinson"
               },
               {
-                "tab_label": "2. Edgar Aethling",
-                "title": "Grandson of King Edmund Ironside (Age ~14)",
-                "dates": "Closest Royal Bloodline",
-                "badge": "Passed Over for Youth",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Claim Basis",
-                    "value": "Direct Royal Wessex Bloodline (Title: Aethling)"
-                  },
-                  {
-                    "label": "Military Strength",
-                    "value": "Born in Hungary; Zero Estates or Retinue"
-                  },
-                  {
-                    "label": "Vulnerability",
-                    "value": "Too Young to Lead Armies Against William/Hardrada"
-                  }
-                ],
-                "takeaway": "Legitimate by blood, yet the Witan could not risk a boy king facing foreign warlords."
+                "badge": "Royal Blood",
+                "summary": "King Edmund Ironside's fourteen-year-old grandson held the purest bloodline, but no estates or housecarls.",
+                "title": "Edgar Aethling"
               },
               {
-                "tab_label": "3. William of Normandy",
-                "title": "Duke of Normandy (Age ~38)",
-                "dates": "Distant Cousin via Emma of Normandy",
-                "badge": "Papal Banner Backing",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Claim Basis",
-                    "value": "1051 Promise by Edward + Harold’s 1064 Oath"
-                  },
-                  {
-                    "label": "Military Strength",
-                    "value": "Heavy Cavalry Knights + Papal Banner"
-                  },
-                  {
-                    "label": "Vulnerability",
-                    "value": "Required risky Channel Crossing With Horses"
-                  }
-                ],
-                "takeaway": "Backed by Pope Alexander II, William recruited knights across Normandy, Brittany, and Flanders."
+                "badge": "Papal Banner",
+                "summary": "Invoked Edward's 1051 promise and Harold's 1064 relic oath, winning Pope Alexander II's banner.",
+                "title": "William of Normandy"
               },
               {
-                "tab_label": "4. Harald Hardrada",
-                "title": "King of Norway (\"Hard-Ruler\", Age ~50)",
-                "dates": "Feared Former Varangian Commander",
-                "badge": "300-Ship Northern Fleet",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124,58,237,0.2)",
-                "metrics": [
-                  {
-                    "label": "Claim Basis",
-                    "value": "1038 Pact Between Magnus of Norway & Harthacnut"
-                  },
-                  {
-                    "label": "Key Ally",
-                    "value": "Joined by Exiled Tostig & Northern Danelaw Links"
-                  },
-                  {
-                    "label": "Vulnerability",
-                    "value": "Weak Indirect Legal Claim Outside the North"
-                  }
-                ],
-                "takeaway": "Hardrada saw Tostig’s invitation and England’s division as a chance to recreate Cnut’s empire."
+                "badge": "Viking Treaty",
+                "summary": "Norwegian king claiming through a 1038 Magnus-Harthacnut pact, urged to strike by exiled Tostig.",
+                "title": "Harald Hardrada"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did proven command outweigh pure royal blood when the Witan weighed England's rivals in January 1066?",
+            "layout": "matrix",
+            "eyebrow": "Claimant Comparison",
+            "title": "The Four Rival Claimants in January 1066",
+            "placement": "stage",
+            "prose_hash": "3e10a0a5de5c"
           }
         },
         {
@@ -3298,61 +3114,35 @@
           "level_4": "Although Stamford Bridge destroyed the Viking threat, the northern battles weakened Edwin and Morcar’s levies, killed elite housecarls, left the south coast unguarded when William landed on 28 September, and bred fatal haste.",
           "isReversed": false,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Strategic Assessment",
-            "title": "The Significance of Gate Fulford & Stamford Bridge (September 1066)",
-            "default_index": 0,
-            "caption": "Compare Harold’s immediate northern victory against its costly impact on the Battle of Hastings.",
-            "stops": [
+            "discussion_prompt": "Did Stamford Bridge save England from Scandinavia only to lose the south to Duke William?",
+            "layout": "scale",
+            "eyebrow": "Strategic Balance Sheet",
+            "title": "Fleet Scale and Strategic Toll (September 1066)",
+            "placement": "post_stage_5",
+            "bars": [
               {
-                "short_label": "1. Immediate Triumph",
-                "label": "Total Destruction of the Scandinavian Invasion Threat",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Stamford Bridge proved the speed of Anglo-Saxon mobilisation and Harold’s decisive generalship, eliminating Europe’s most feared warrior and exiled Tostig in a single afternoon.",
-                "traits": [
-                  {
-                    "category": "Northern Security",
-                    "glyph": "leader",
-                    "value": "Hardrada & Tostig Killed; Truce Signed"
-                  },
-                  {
-                    "category": "Logistical Speed",
-                    "glyph": "law",
-                    "value": "185 Miles Covered in Five Days"
-                  },
-                  {
-                    "category": "Prestige Boost",
-                    "glyph": "people",
-                    "value": "Proved Witan Chose an Able General"
-                  }
-                ]
+                "color": "#7c3aed",
+                "detail": "Brought 9,000 warriors; shattered Edwin and Morcar's 5,000 northern troops at Gate Fulford.",
+                "label": "Norwegian Fleet (20 Sept)",
+                "percent": 43,
+                "value_label": "300 ships"
               },
               {
-                "short_label": "2. Fatal Cost for Oct 14",
-                "label": "Exhausted Elite Troops, Unopposed Landing & Overconfident Rush",
+                "color": "#059669",
+                "detail": "Harold marched 185 miles in five days, killing Hardrada and Tostig but draining housecarls.",
+                "label": "Viking Survivors (25 Sept)",
+                "percent": 3,
+                "value_label": "24 ships"
+              },
+              {
                 "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "summary": "Fighting two bloody battles inside five days stripped England of northern reinforcements, thinned Harold’s veteran housecarls, and pulled the King 250 miles away from Sussex.",
-                "traits": [
-                  {
-                    "category": "Northern Losses",
-                    "glyph": "people",
-                    "value": "Edwin & Morcar’s Shattered Levies Stayed Behind"
-                  },
-                  {
-                    "category": "Channel Timing",
-                    "glyph": "church",
-                    "value": "28 Sept: William Landed Unopposed at Pevensey"
-                  },
-                  {
-                    "category": "Tactical Trap",
-                    "glyph": "leader",
-                    "value": "Bred Overconfidence in Surprise Forced Marches"
-                  }
-                ]
+                "detail": "Landed unopposed at Pevensey while Harold stood 250 miles north without northern reinforcements.",
+                "label": "Norman Fleet (28 Sept)",
+                "percent": 100,
+                "value_label": "700 ships"
               }
-            ]
+            ],
+            "prose_hash": "086f4f8481fc"
           }
         }
       ],
@@ -4590,82 +4380,34 @@
           "level_4": "William adapted with two deliberate feigned retreats that lured defenders off the ridge, combined high-arching arrow volleys with cavalry strikes, and broke the thinned shield wall at dusk when Harold, Gyrth, and Leofwine were all killed.",
           "isReversed": true,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Battlefield Verdict",
-            "title": "Four Reasons Why Duke William Won the Battle of Hastings (14 Oct 1066)",
-            "default_index": 0,
-            "caption": "Inspect how Norman tactics, leadership skills, troop mix, and autumn luck interacted on Senlac Hill.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Norman Tactics",
-                "title": "Feigned Retreats & High-Angled Archer Volleys",
-                "dates": "Afternoon Breakthrough",
-                "badge": "Combined-Arms Skill",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Feigned Flight",
-                    "value": "Twice Pretended Retreat to Lure Fyrd Off Crest"
-                  },
-                  {
-                    "label": "Arrow Plunge",
-                    "value": "High-Angled Volleys Forced Shields Overhead"
-                  },
-                  {
-                    "label": "Shock Charge",
-                    "value": "Knights Exploited Gaps Once Wall Thinned"
-                  }
-                ],
-                "takeaway": "Only disciplined, stirrup-trained cavalry could fake panic at a gallop and wheel back on command."
+                "badge": "Combined Arms",
+                "summary": "Two deliberate feigned retreats lured fyrd downhill, while plunging arrows exposed flanks to 2,000 knights.",
+                "title": "Feigned Retreats and Archers"
               },
               {
-                "tab_label": "2. Leadership Skills",
-                "title": "William’s Mounted Command vs Harold’s Foot Command",
-                "dates": "Strategic & Battlefield Contrast",
-                "badge": "Command Mobility",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "William’s Edge",
-                    "value": "3 Horses Killed Under Him; Rallied Panic Unmasked"
-                  },
-                  {
-                    "label": "Harold’s Gamble",
-                    "value": "Rushed From London Before Full Levies/Archers"
-                  },
-                  {
-                    "label": "Foot Limitation",
-                    "value": "Pinned at Centre Banner; Could Not Halt Pursuits"
-                  }
-                ],
-                "takeaway": "William improvised mid-battle on horseback, whereas Harold’s static defensive plan allowed zero recovery once thinned."
+                "badge": "Command",
+                "summary": "William unmasked his helmet beside Bishop Odo to rally troops; foot-bound Harold could not halt pursuits.",
+                "title": "Mounted vs Foot Leadership"
               },
               {
-                "tab_label": "3. Luck & Attrition",
-                "title": "Wind Timing, Yorkshire Losses & Godwin Deaths",
-                "dates": "Sept–Oct 1066",
-                "badge": "Chance Multiplier",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124,58,237,0.2)",
-                "metrics": [
-                  {
-                    "label": "Channel Weather",
-                    "value": "Delayed William Until Fyrd Disbanded & Harold Went North"
-                  },
-                  {
-                    "label": "375-Mile Fatigue",
-                    "value": "Stamford Bridge Drained Elite Housecarls"
-                  },
-                  {
-                    "label": "Decapitation",
-                    "value": "Deaths of Gyrth, Leofwine & Harold Ended Resistance"
-                  }
-                ],
-                "takeaway": "Luck gave William his opening, yet disciplined Norman tactics and leadership turned chance into victory."
+                "badge": "Troop Mix",
+                "summary": "Ignoring Gyrth's advice after marching 190 miles, Harold fought without archers or full shire levies.",
+                "title": "Harold's Hasty Gamble"
+              },
+              {
+                "badge": "Turning Point",
+                "summary": "Once Gyrth, Leofwine, and Harold fell after eight hours, the leaderless shield wall collapsed.",
+                "title": "Deaths Beneath the Banner"
               }
-            ]
+            ],
+            "discussion_prompt": "Was Hastings decided more by William's tactical skill or by Harold's decision to fight without waiting in London?",
+            "layout": "matrix",
+            "eyebrow": "Causal Verdict",
+            "title": "Four Reasons William Won at Hastings (14 October 1066)",
+            "placement": "stage",
+            "prose_hash": "614915444699"
           }
         },
         {
@@ -4684,60 +4426,37 @@
           "level_4": "When the Witan chose Edgar Aethling instead of surrendering immediately after Hastings, William conducted a destructive March on London via Dover, Canterbury, Winchester, and Wallingford until English leaders submitted at Berkhamsted.",
           "isReversed": false,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Campaign Trace",
-            "title": "Why England Did Not Surrender Immediately on 15 October 1066",
-            "default_index": 0,
-            "stops": [
+            "discussion_prompt": "Why did terror and supply-line encirclement defeat London faster than a bloody siege?",
+            "nodes": [
               {
-                "short_label": "1. London Defiance",
-                "label": "Mid-October 1066: Witan Proclaims Young Edgar Aethling",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "summary": "Expecting English envoys to surrender at Hastings, William waited in vain while Earls Edwin and Morcar, Stigand, and Ealdred rallied behind teenaged Edgar Aethling inside walled London.",
-                "traits": [
-                  {
-                    "category": "Walled Barrier",
-                    "glyph": "law",
-                    "value": "Fortified London Bridge Blocked Direct Assault"
-                  },
-                  {
-                    "category": "Army Sickness",
-                    "glyph": "people",
-                    "value": "Dysentery Struck William & Troops at Dover"
-                  },
-                  {
-                    "category": "Strategic Choice",
-                    "glyph": "leader",
-                    "value": "Encircle & Intimidate Rather Than Storm Walls"
-                  }
-                ]
+                "date": "Mid-Oct 1066",
+                "title": "London Proclaims Edgar Aethling",
+                "detail": "The Witan, Edwin, and Morcar proclaimed young Edgar ruler, holding fortified London Bridge against William.",
+                "hinge": "Dysentery and stout walls ruled out a direct assault"
               },
               {
-                "short_label": "2. Ring of Terror",
-                "label": "Nov–Dec 1066: Wide Scorched-Earth Loop to Berkhamsted",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "summary": "Securing Dover’s cliffs and Winchester’s royal treasury first, William burned Southwark, crossed the Thames at Wallingford, and ravaged manors north-west to Berkhamsted.",
-                "traits": [
-                  {
-                    "category": "Supply Lifeline",
-                    "glyph": "church",
-                    "value": "Captured Cinque Ports & Royal Treasury"
-                  },
-                  {
-                    "category": "Economic Pressure",
-                    "glyph": "people",
-                    "value": "Torched Farms Cut Food Reaching London"
-                  },
-                  {
-                    "category": "Final Outcome",
-                    "glyph": "leader",
-                    "value": "Dec 1066: Edgar, Earls & Bishops Submitted"
-                  }
-                ]
+                "date": "Oct–Nov 1066",
+                "title": "Ports and Royal Treasury Seized",
+                "detail": "William punished Romney, took Dover and Canterbury, and secured England's royal treasury at Winchester.",
+                "hinge": "Control of gold and Channel ports isolated London"
+              },
+              {
+                "date": "Nov 1066",
+                "title": "Southwark Burned, Wallingford Crossed",
+                "detail": "William torched Southwark and looped west across the Thames at Wallingford, where Stigand submitted.",
+                "hinge": "Scorched estates severed London's food supply"
+              },
+              {
+                "date": "Dec 1066",
+                "title": "Submission at Berkhamsted",
+                "detail": "With estates burned up to Berkhamsted, Edgar, Edwin, Morcar, and Ealdred rode out and bowed."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Campaign Dominoes",
+            "title": "From Hastings to Berkhamsted: The March on London (1066)",
+            "placement": "stage",
+            "prose_hash": "9cd8e1e4991e"
           }
         }
       ],
@@ -6118,82 +5837,30 @@
           "level_4": "William claimed only estates of Harold and rebels killed at Hastings to reward followers and levied heavy geld tax to pay mercenaries, while letting Edwin, Morcar, and Waltheof keep titles as gilded hostages in Normandy.",
           "isReversed": true,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Post-Coronation Strategy",
-            "title": "Carrot and Stick: How William Consolidated Power (1066–67)",
-            "default_index": 0,
-            "caption": "Trace how William satisfied greedy foreign knights while neutralising surviving English nobles in spring 1067.",
-            "items": [
+            "discussion_prompt": "Was William's 1067 blend of Old English writs and Norman hostages genuine conciliation or temporary survival?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Legal Continuity",
-                "title": "Claiming Lawful Inheritance From Edward the Confessor",
-                "dates": "Jan–March 1067",
-                "badge": "Conciliation Move",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Surviving Earls",
-                    "value": "Edwin, Morcar & Waltheof Kept Titles"
-                  },
-                  {
-                    "label": "Church Continuity",
-                    "value": "Even Stigand Temporarily Retained Office"
-                  },
-                  {
-                    "label": "Royal Charters",
-                    "value": "Confirmed London’s Old English Liberties by Writ"
-                  }
-                ],
-                "takeaway": "Presenting himself as Edward’s true heir encouraged undecided English thegns to buy back their estates peacefully."
+                "date": "25 Dec 1066",
+                "detail": "Anointed by Ealdred, William promised just rule while nervous guards burned houses outside the abbey.",
+                "title": "Westminster Coronation in Terror"
               },
               {
-                "tab_label": "2. Rewarding Troops",
-                "title": "Forfeited Godwin Lands & Heavy Geld Tax",
-                "dates": "Winter 1066–67",
-                "badge": "Mercenary Payoff",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Rebel Forfeiture",
-                    "value": "Seized All Lands of Harold, Gyrth & Leofwine"
-                  },
-                  {
-                    "label": "Cash Wages",
-                    "value": "Heavy Geld Tax Paid Off Flemish/Breton Mercenaries"
-                  },
-                  {
-                    "label": "Papal Gifts",
-                    "value": "Sent Gold Banners & Reliquaries to Rome"
-                  }
-                ],
-                "takeaway": "Confiscating Wessex and East Anglian Godwin manors gave William vast land to reward loyal Norman barons."
+                "date": "Winter 1066–67",
+                "detail": "William branded Senlac fighters traitors, gave Godwin estates to barons, and taxed England for mercenaries.",
+                "title": "Confiscations and Heavy Geld"
               },
               {
-                "tab_label": "3. Gilded Hostages",
-                "title": "March 1067: Taking English Leaders to Normandy",
-                "dates": "March–Dec 1067",
-                "badge": "Security Lever",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124,58,237,0.2)",
-                "metrics": [
-                  {
-                    "label": "Taken Overseas",
-                    "value": "Edgar Aethling, Edwin, Morcar, Waltheof & Stigand"
-                  },
-                  {
-                    "label": "Left in Charge",
-                    "value": "Regents Bishop Odo & William FitzOsbern"
-                  },
-                  {
-                    "label": "Impact",
-                    "value": "Deprived England of National Rebel Leaders in 1067"
-                  }
-                ],
-                "takeaway": "Parading English earls in Rouen displayed triumph abroad while preventing coordinated revolt at home."
+                "date": "March 1067",
+                "detail": "William took Edgar, Edwin, Morcar, Waltheof, and Stigand overseas, leaving England without potential rebel leaders.",
+                "title": "Normandy Hostage Tour"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Change and Continuity",
+            "title": "Securing the Crown: Rewards, Writs, and Hostages (1066–67)",
+            "placement": "stage",
+            "continuity_anchor": "Edwin, Morcar, and Waltheof kept their titles, thegns bought back lands, and London retained its Old English trading writs.",
+            "prose_hash": "4811bb7c5019"
           }
         },
         {
@@ -6250,59 +5917,34 @@
           "level_4": "Unlike public Anglo-Saxon burhs that sheltered whole towns, Norman castles were private fortresses that demolished English homes, sheltered mobile cavalry garrisons to strike rebels fast, and projected psychological dominance.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Fortification Contrast",
-            "title": "Anglo-Saxon Burhs vs Norman Motte-and-Bailey Castles",
-            "default_index": 0,
-            "caption": "Compare purpose, architecture, and impact to see why chronicler Orderic Vitalis blamed England’s lack of castles for rebel failure.",
-            "items": [
+            "discussion_prompt": "Did Norman castles succeed mainly as military launchpads for knights or as psychological symbols of terror?",
+            "layout": "clash",
+            "eyebrow": "Fortification Clash",
+            "rows": [
               {
-                "tab_label": "1. Saxon Burhs",
-                "title": "Public Communal Town Ramparts (Pre-1066)",
-                "dates": "Protected Local Townsfolk",
-                "badge": "Public Refuge",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Purpose",
-                    "value": "Sheltered Entire Town Population & Markets"
-                  },
-                  {
-                    "label": "Perimeter Size",
-                    "value": "Wide Earthwork Banks Requiring Hundreds to Man"
-                  },
-                  {
-                    "label": "Fire Risk",
-                    "value": "Crowded Timber Houses Easy to Torch"
-                  }
-                ],
-                "takeaway": "Burhs defended English communities against outside Viking raids rather than controlling the local population."
+                "a": "Communal town ramparts sheltering English families and markets from outside Viking raids.",
+                "b": "Small private strongholds built with forced labour to dominate conquered local subjects.",
+                "criterion": "Core Purpose"
               },
               {
-                "tab_label": "2. Norman Castles",
-                "title": "Private Compact Strongholds Controlling Hostile Subjects",
-                "dates": "1066–87 (~500 Built)",
-                "badge": "Garrison Base",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Urban Clearance",
-                    "value": "166 Houses Demolished in Lincoln; 113 in Norwich"
-                  },
-                  {
-                    "label": "Offensive Reach",
-                    "value": "20–30 Mounted Knights Patrolled a Day’s Ride"
-                  },
-                  {
-                    "label": "Siege Endurance",
-                    "value": "Wet Earth Mounds Resisted Fire; Retreated Up Motte"
-                  }
-                ],
-                "takeaway": "Even if rebels overran a town, a tiny castle garrison held out until William marched up with relief."
+                "a": "Wide earthworks enclosing entire towns such as London, York, and Winchester.",
+                "b": "Cleared English quarters, flattening 166 houses in Lincoln and 113 in Norwich.",
+                "criterion": "Urban Footprint"
+              },
+              {
+                "a": "Passive defensive shelters guarding townsfolk and trade against external invaders.",
+                "b": "Thirty knights rode twenty miles out, or retreated up damp five-to-ten-metre mottes.",
+                "criterion": "Military Use"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Anglo-Saxon Burhs",
+              "b": "Norman Castles (~500 Built)"
+            },
+            "outcome": "Every looming keep reminded two million subjects daily that fewer than ten thousand Normans ruled.",
+            "title": "Anglo-Saxon Burhs vs Norman Motte-and-Bailey Castles",
+            "placement": "post_stage_5",
+            "prose_hash": "633a46b0c9df"
           }
         }
       ],
@@ -7502,82 +7144,29 @@
           "level_4": "Angry over lost lands, harsh taxes, and William breaking a promise to let Edwin marry his daughter, Edwin and Morcar rebelled in 1068, yet surrendered immediately when William built Warwick Castle and marched rapidly toward York.",
           "isReversed": true,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Rebellion Breakdown",
+            "discussion_prompt": "Did Edwin and Morcar's revolt fail because of their own hesitation or William's swift castle-building?",
+            "layout": "ripple",
+            "eyebrow": "Rebellion Ripples",
             "title": "The Revolt of Earls Edwin and Morcar (Summer 1068)",
-            "default_index": 0,
-            "caption": "Trace why England’s two senior surviving earls fled William’s court in 1068—and why their nerve failed at Warwick.",
-            "items": [
+            "placement": "stage",
+            "bands": [
               {
-                "tab_label": "1. Noble Grievances",
-                "title": "Why Edwin & Morcar Fled Court in Spring 1068",
-                "dates": "Mercia & Northumbria Trimmed",
-                "badge": "Status & Land Loss",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Broken Promise",
-                    "value": "William Withheld Promised Daughter From Edwin"
-                  },
-                  {
-                    "label": "Shrinking Power",
-                    "value": "Marcher Earls Carved Lands From Edwin’s Mercia"
-                  },
-                  {
-                    "label": "Northern Rival",
-                    "value": "Gospatric Bought Northern Northumbria From William"
-                  }
-                ],
-                "takeaway": "Having been paraded as hostages in 1067, both brothers saw their real power steadily hollowed out."
+                "detail": "Losing western Mercia to Marcher earls, northern Northumbria to Gospatric, and a promised royal marriage, the brothers rebelled.",
+                "horizon": "Immediate Spark",
+                "title": "Humiliated Earls Flee Court"
               },
               {
-                "tab_label": "2. Divided Aims",
-                "title": "Broad Coalition With Conflicting Goals",
-                "dates": "Summer 1068",
-                "badge": "Weak Coordination",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Allies",
-                    "value": "Welsh Prince Bleddyn, Gospatric & Edgar Aethling"
-                  },
-                  {
-                    "label": "Edwin & Morcar",
-                    "value": "Wanted Old Earldom Power Restored Under William"
-                  },
-                  {
-                    "label": "Edgar’s Backers",
-                    "value": "Wanted William Overthrown Completely"
-                  }
-                ],
-                "takeaway": "Whereas northern rebels wanted Edgar crowned king, Edwin and Morcar mainly sought better personal terms."
+                "detail": "Joining Bleddyn, Eadric the Wild, Gospatric, and Edgar Aethling, the earls lost nerve once Warwick Castle rose.",
+                "horizon": "Summer 1068",
+                "title": "Coalition Crumbles at Warwick"
               },
               {
-                "tab_label": "3. Castle March",
-                "title": "William’s Rapid Advance: Warwick, Nottingham & York",
-                "dates": "Late Summer 1068",
-                "badge": "Instant Collapse",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Warwick Castle",
-                    "value": "Built Immediately on Edwin’s Doorstep; Brothers Knelt"
-                  },
-                  {
-                    "label": "Northern Flight",
-                    "value": "Edgar Aethling & Gospatric Fled to Malcolm III"
-                  },
-                  {
-                    "label": "Castle Chain",
-                    "value": "Castles Planted at Nottingham, York, Lincoln & Huntingdon"
-                  }
-                ],
-                "takeaway": "Planting castles along every northern road severed Mercia from Northumbria and cowed York."
+                "detail": "Edwin and Morcar begged pardon, Edgar fled to Scotland, and William locked down Nottingham, York, and Lincoln.",
+                "horizon": "Strategic Aftermath",
+                "title": "Northern Castle Chain Planted"
               }
-            ]
+            ],
+            "prose_hash": "bd35877bf57f"
           }
         },
         {
@@ -7634,61 +7223,34 @@
           "level_4": "Anglo-Saxon resistance failed because risings in Exeter, Mercia, York, and Ely never struck under one united leader, Danish fleets preferred silver bribes to conquest, and William combined rapid marches, castles, diplomacy, and terror.",
           "isReversed": false,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Synthesis Verdict",
-            "title": "Why Anglo-Saxon Rebellions Failed (1068–71): Rebel Weakness vs William’s Skill",
-            "default_index": 0,
-            "caption": "Compare fragmented rebel aims against William’s combined military and diplomatic strategy across 1068–71.",
-            "stops": [
+            "discussion_prompt": "Did resistance fail more through rebel division or William’s ruthless adaptability?",
+            "layout": "clash",
+            "eyebrow": "Key Topic 2 Synthesis • 1068–71",
+            "rows": [
               {
-                "short_label": "1. Rebel Weaknesses",
-                "label": "Regional Fragmentation, Divided Aims & Unreliable Danes",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "summary": "Rebellions erupted one region at a time with conflicting goals—Gytha in Devon (1068), Edwin and Morcar in Mercia (1068), Edgar in York (1069), and Hereward in the Fens (1070–71).",
-                "traits": [
-                  {
-                    "category": "Piecemeal Timing",
-                    "glyph": "people",
-                    "value": "Never Coordinated a Single Nationwide Strike"
-                  },
-                  {
-                    "category": "Weak Figureheads",
-                    "glyph": "leader",
-                    "value": "Teenage Edgar; Wavering Edwin & Morcar"
-                  },
-                  {
-                    "category": "Danish Priority",
-                    "glyph": "law",
-                    "value": "Sweyn Took Bribes & Plunder Twice (1069 & 1070)"
-                  }
-                ]
+                "a": "Gytha defended Devon, Edwin and Morcar hesitated, and Eadric fought border feuds.",
+                "b": "William led rapid winter campaigns in person across every season.",
+                "criterion": "Leadership"
               },
               {
-                "short_label": "2. William’s Mastery",
-                "label": "Rapid Marches, Strategic Castles, Cash Bribes & Ruthless Force",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "summary": "William tailored every response shrewdly: paying Danes in silver to split coalitions, sparing Exeter when politic, building castles along roads, and crushing Yorkshire mercilessly.",
-                "traits": [
-                  {
-                    "category": "Divide & Rule",
-                    "glyph": "law",
-                    "value": "Bought Off Danes Before Crushing Isolated English"
-                  },
-                  {
-                    "category": "Castle Network",
-                    "glyph": "church",
-                    "value": "Rougemont, Warwick, York & Lincoln Locked Roads"
-                  },
-                  {
-                    "category": "English Troops",
-                    "glyph": "people",
-                    "value": "Southern Fyrd Fought Loyally for William at Exeter"
-                  }
-                ]
+                "a": "Regional risings struck piecemeal across 1068–71 without one shared plan.",
+                "b": "Crossroads castles and southern fyrd levies isolated and crushed each revolt.",
+                "criterion": "Coordination"
+              },
+              {
+                "a": "Sweyn’s fleets wanted silver and Peterborough treasure, not Edgar crowned.",
+                "b": "William paid off Danish fleets to leave English rebels alone.",
+                "criterion": "Danish Allies"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Rebel Weaknesses",
+              "b": "William’s Adaptability"
+            },
+            "outcome": "Rebel division gave William isolated targets to defeat one by one.",
+            "title": "Why Anglo-Saxon Resistance Failed",
+            "placement": "post_stage_5",
+            "prose_hash": "e612c8fd548b"
           }
         }
       ],
@@ -8871,59 +8433,37 @@
           "level_4": "Outraged by the York massacre and determined to deny Danish fleets or Edgar Aethling any northern supply base, William sent mobile troops from Humber to Tees in winter 1069–70 to burn crops, seed, tools, and livestock.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Strategic & Human Analysis",
-            "title": "The Harrying of the North (Winter 1069–70): Causes & Methods",
-            "default_index": 0,
-            "caption": "Examine the strategic triggers and systematic winter methods behind William’s devastation between the Humber and Tees.",
-            "items": [
+            "discussion_prompt": "Was the Harrying driven more by cold strategy or royal vengeance?",
+            "nodes": [
               {
-                "tab_label": "1. Strategic Triggers",
-                "title": "Why William Abandoned Conciliation in Late 1069",
-                "dates": "Autumn–Dec 1069",
-                "badge": "Denial of Supply Base",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Revenge & Deterrence",
-                    "value": "Punish Slaughter of Cumin (700) & York Garrison (3,000)"
-                  },
-                  {
-                    "label": "Guerrilla Refusal",
-                    "value": "Rebels Melted Into Hills Whenever William Approached"
-                  },
-                  {
-                    "label": "Danish Threat",
-                    "value": "Starve Out Any Future Anglo-Danish Army in Danelaw"
-                  }
-                ],
-                "takeaway": "William calculated that turning Yorkshire into an uninhabitable desert would permanently strip Danes and Scots of an English base."
+                "date": "Late 1069",
+                "title": "York Massacre and Guerrillas",
+                "detail": "Outraged by the York massacre, William saw northern guerrillas melt into hills whenever armies approached.",
+                "hinge": "Conventional pursuit failed, so William targeted their supply base."
               },
               {
-                "tab_label": "2. Winter Methods",
-                "title": "Systematic Destruction of Next Year’s Survival",
-                "dates": "Dec 1069–March 1070",
-                "badge": "Deliberate Famine",
-                "color": "#7c2d12",
-                "bg_color": "rgba(124,45,18,0.2)",
-                "metrics": [
-                  {
-                    "label": "Target Zone",
-                    "value": "Yorkshire to Durham (Humber to Tees) + Cheshire/Staffordshire"
-                  },
-                  {
-                    "label": "Infrastructure Hit",
-                    "value": "Burned Barns, Seed-Corn, Ploughs & Slaughtered Livestock"
-                  },
-                  {
-                    "label": "Crown Symbolism",
-                    "value": "Wore Royal Crown Amid Ruined York on Christmas Day 1069"
-                  }
-                ],
-                "takeaway": "Destroying seed-corn and ox-teams in midwinter guaranteed multi-year famine rather than a single raid."
+                "date": "Winter 1069",
+                "title": "Denying a Supply Base",
+                "detail": "Having paid Denmark’s fleet to winter quietly, William aimed to starve Edgar and future Danes.",
+                "hinge": "Hunting bands swept from the Humber across the Pennines."
+              },
+              {
+                "date": "Winter 1069–70",
+                "title": "Systematic Winter Ruin",
+                "detail": "Bands burned barns, killed cattle and plough-oxen, and smashed tools and seed-corn into Cheshire and Staffordshire.",
+                "hinge": "Ruined York then staged William’s public show of kingship."
+              },
+              {
+                "date": "25 Dec 1069",
+                "title": "Crown-Wearing Amid Ruins",
+                "detail": "On Christmas Day, William wore his royal crown inside ruined York in grim triumph."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Royal Strategy • Winter 1069–70",
+            "title": "The Harrying of the North",
+            "placement": "stage",
+            "prose_hash": "79da2c7f2d29"
           }
         },
         {
@@ -8999,61 +8539,34 @@
           "level_4": "Alongside military strength and castles, William maintained royal power through royal journeys, public crown-wearings three times a year at Winchester, Westminster, and Gloucester, uniform silver pennies, sealed writs, and collective oaths.",
           "isReversed": false,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Legitimacy Balance",
-            "title": "How William I Maintained Royal Power (1066–87): Force vs Legitimacy",
-            "default_index": 0,
-            "caption": "Slide between military deterrence and sacred Anglo-Saxon royal ceremonies to see how William secured obedience.",
-            "stops": [
+            "cards": [
               {
-                "short_label": "1. Visible Might",
-                "label": "Military Reputation, Castles, Patronage & Terror",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "summary": "Unbeaten at Hastings, Exeter, York, and Ely, William convinced contemporaries God favoured his sword while castles and patronage bound barons to his survival.",
-                "traits": [
-                  {
-                    "category": "Battlefield Aura",
-                    "glyph": "leader",
-                    "value": "Crushed Every Rebellion (1068–75)"
-                  },
-                  {
-                    "category": "Land Leverage",
-                    "glyph": "law",
-                    "value": "Controlled Reliefs, Marriages & Forfeitures"
-                  },
-                  {
-                    "category": "Harsh Deterrent",
-                    "glyph": "people",
-                    "value": "Harrying Proved Cost of Defiance"
-                  }
-                ]
+                "badge": "Deterrence",
+                "summary": "Winter devastation in 1069–70 crushed northern revolt so deeply that Northumbria never rebelled again.",
+                "title": "Unbeaten Force"
               },
               {
-                "short_label": "2. Sacred Legitimacy",
-                "label": "Crown-Wearings, Royal Coinage, Writs & Salisbury Oath",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "summary": "Rather than ruling solely as a foreign conqueror, William deliberately kept Anglo-Saxon royal symbols so subjects saw him as Edward the Confessor’s lawful successor.",
-                "traits": [
-                  {
-                    "category": "3 Crown-Wearings",
-                    "glyph": "church",
-                    "value": "Easter (Winchester), Whitsun (Westminster), Xmas (Gloucester)"
-                  },
-                  {
-                    "category": "Coins & Seal",
-                    "glyph": "law",
-                    "value": "Royal Mints Re-Struck Pennies Every 2–3 Years"
-                  },
-                  {
-                    "category": "Royal Progress",
-                    "glyph": "people",
-                    "value": "Constant Itinerant Court & Mass Fealty Oaths"
-                  }
-                ]
+                "badge": "Land Law",
+                "summary": "Owning every acre, William tied barons to military service, cash reliefs, and instant forfeiture.",
+                "title": "Conditional Tenure"
+              },
+              {
+                "badge": "Kingship",
+                "summary": "Church anointing, Edward’s laws, and three yearly crown-wearings at Winchester, Westminster, and Gloucester proved legitimacy.",
+                "title": "Sacred Ceremonies"
+              },
+              {
+                "badge": "Administration",
+                "summary": "Royal progress across shires, Latin sealed writs after 1070, and re-stamped pennies projected daily authority.",
+                "title": "Progress, Writs, Coinage"
               }
-            ]
+            ],
+            "discussion_prompt": "Could William have held England for twenty-one years through terror alone without sacred kingship?",
+            "layout": "matrix",
+            "eyebrow": "Royal Authority • 1066–87",
+            "title": "How William I Held Power",
+            "placement": "post_stage_5",
+            "prose_hash": "1dde11e7dd18"
           }
         }
       ],
@@ -10236,82 +9749,29 @@
           "level_4": "At an unauthorised wedding feast at Exning in 1075, Earls Ralph de Gael of East Anglia and Roger de Breteuil of Hereford resented William shrinking the lands and powers their fathers had held, drawing in last Saxon Earl Waltheof.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Conspiracy Dossier",
-            "title": "The Three Conspirators of the Exning Bridal Plot (Spring 1075)",
-            "default_index": 0,
-            "caption": "Inspect each earl’s background and grievance to see why second-generation barons turned against King William.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Ralph de Gael",
-                "title": "Earl of East Anglia (Anglo-Breton Son of Ralph the Staller)",
-                "dates": "Groom at Exning",
-                "badge": "Trimmed Estate & Breton Ties",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Grievance",
-                    "value": "Inherited Smaller, Less Powerful Earldom Than Father"
-                  },
-                  {
-                    "label": "Defiance",
-                    "value": "Married Roger’s Sister Emma Without Royal Permission"
-                  },
-                  {
-                    "label": "Foreign Link",
-                    "value": "Held Castles in Brittany Hostile to William"
-                  }
-                ],
-                "takeaway": "Resented losing wealth and privilege compared with his father’s pre-1069 East Anglian earldom."
+                "badge": "East Anglia",
+                "summary": "Anglo-Breton earl resenting a smaller inheritance than his father, who wed Roger’s sister Emma without consent.",
+                "title": "Ralph de Gael"
               },
               {
-                "tab_label": "2. Roger de Breteuil",
-                "title": "Earl of Hereford (Younger Son of William FitzOsbern)",
-                "dates": "Inherited Hereford 1071",
-                "badge": "Sheriff Interference",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Father’s Giant Shoes",
-                    "value": "FitzOsbern Had Died in Flanders in 1071"
-                  },
-                  {
-                    "label": "Grievance",
-                    "value": "Royal Sheriffs Now Interfered Inside His Marcher Courts"
-                  },
-                  {
-                    "label": "Reduced Land",
-                    "value": "Denied His Father’s Full Wessex/Isle of Wight Power"
-                  }
-                ],
-                "takeaway": "Furious that William sent royal sheriffs into Herefordshire once the immediate Welsh crisis eased."
+                "badge": "Hereford",
+                "summary": "Norman earl furious at receiving smaller estates than his father and sheriffs entering his Marcher courts.",
+                "title": "Roger de Breteuil"
               },
               {
-                "tab_label": "3. Earl Waltheof",
-                "title": "Earl of Northumbria (Last Surviving Anglo-Saxon Earl)",
-                "dates": "Son of Siward; Married Judith",
-                "badge": "Reluctant Conspirator",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Past Pardon",
-                    "value": "Pardoned After 1069 York Revolt & Wed William’s Niece"
-                  },
-                  {
-                    "label": "Temptation",
-                    "value": "Offered One-Third of England + Danish Fleet Tie"
-                  },
-                  {
-                    "label": "Second Thoughts",
-                    "value": "Soon Lost Nerve & Confessed Plot to Lanfranc"
-                  }
-                ],
-                "takeaway": "Ralph and Roger needed Waltheof’s English name and old Anglo-Danish links to invite King Sweyn’s son Cnut."
+                "badge": "Northumbria",
+                "summary": "England’s last major Anglo-Saxon noble, recruited over wine to split England and summon 200 Danish ships.",
+                "title": "Earl Waltheof"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did disgruntled Norman earls need an Anglo-Saxon noble and Danish ships to challenge William?",
+            "layout": "matrix",
+            "eyebrow": "Conspiracy Dossier • Spring 1075",
+            "title": "The Exning Bridal Plotters",
+            "placement": "stage",
+            "prose_hash": "d4980d9b7f6c"
           }
         },
         {
@@ -10387,61 +9847,30 @@
           "level_4": "Between 1076 and 1087 England saw zero internal revolts because 500 castles, northern devastation, 95% Norman landownership, Lanfranc’s regency, and Waltheof’s execution convinced both Saxons and Norman barons that rebellion could not succeed.",
           "isReversed": false,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Key Topic 2 Synthesis",
-            "title": "Securing the Kingdom (1066–87): Comparing 1068–71 vs 1075",
-            "default_index": 0,
-            "caption": "Compare the popular Anglo-Saxon risings of 1068–71 with the isolated baronial plot of 1075.",
-            "stops": [
+            "discussion_prompt": "Did 1075 prove English communities now preferred Lanfranc’s royal peace to baronial civil war?",
+            "shift_nodes": [
               {
-                "short_label": "1. 1068–71 Risings",
-                "label": "Mass Anglo-Saxon Resistance Needed William in Person",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "summary": "Across Exeter, Mercia, York, and Ely, dispossessed English subjects rallied around Godwin kin, Edgar Aethling, and Hereward—requiring William’s personal winter campaigns.",
-                "traits": [
-                  {
-                    "category": "Rebel Base",
-                    "glyph": "people",
-                    "value": "Anglo-Saxon Earls, Thegns & Townsfolk"
-                  },
-                  {
-                    "category": "Royal Response",
-                    "glyph": "leader",
-                    "value": "William Led Sieges & Harrying in Person"
-                  },
-                  {
-                    "category": "Aftermath",
-                    "glyph": "law",
-                    "value": "Triggered 95% Land Transfer to Normans"
-                  }
-                ]
+                "date": "1068–71",
+                "detail": "Popular English risings from Exeter to York and Ely forced William to march in person.",
+                "title": "Personal Winter Campaigns"
               },
               {
-                "short_label": "2. 1075 Revolt",
-                "label": "Isolated Baronial Plot Crushed Without William Returning",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "By 1075 Norman castles, Lanfranc’s regency, and English war-weariness were so entrenched that rebel earls were contained before William even left Normandy.",
-                "traits": [
-                  {
-                    "category": "Rebel Base",
-                    "glyph": "leader",
-                    "value": "Disgruntled Second-Generation Norman Earls"
-                  },
-                  {
-                    "category": "English Stance",
-                    "glyph": "people",
-                    "value": "Wulfstan & Fyrd Actively Blocked Rebels"
-                  },
-                  {
-                    "category": "Proof of Grip",
-                    "glyph": "church",
-                    "value": "William Spent ~75% of 1076–87 Safely in Normandy"
-                  }
-                ]
+                "date": "1075",
+                "detail": "Castles, sheriffs, Lanfranc, and English fyrd levies defeated rebel earls before William even sailed home.",
+                "title": "Regency and Fyrd Victory"
+              },
+              {
+                "date": "1076–87",
+                "detail": "Leaving vacant earldoms boosted sheriffs, letting William spend three-quarters of his final decade in Normandy.",
+                "title": "Zero Internal Rebellions"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Key Topic 2 Synthesis • 1066–87",
+            "title": "How William’s Grip Hardened",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Throughout 1066–87, royal castles, sheriffs, and English taxes flowing into Winchester anchored Crown supremacy.",
+            "prose_hash": "7ccfe117c11d"
           }
         }
       ],
@@ -11740,82 +11169,40 @@
           "level_4": "Under the feudal system, King William owned all land and granted fiefs to ~190 baronial and church tenants-in-chief who knelt in homage and swore fealty, sub-letting manors to knights while forfeiture punished disloyalty.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Feudal Pyramid",
-            "title": "The Norman Feudal Hierarchy (1066–88)",
-            "default_index": 0,
-            "caption": "Click each rung from King William down to unfree villeins to trace land grants upward and military/labour duties upward.",
-            "items": [
+            "discussion_prompt": "Who gained and who lost most from William’s shift from free ceorls to feudal service?",
+            "right_flow": "Loyalty, service, and labour owed upward",
+            "layout": "pyramid",
+            "eyebrow": "Norman Feudalism • 1066–88",
+            "left_flow": "Land and protection granted downward",
+            "tiers": [
               {
-                "tab_label": "1. King William I",
-                "title": "Supreme Owner of Every Acre in England",
-                "dates": "20% Kept as Royal Demesne",
-                "badge": "Apex of Hierarchy",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Direct Share",
-                    "value": "Kept One-Fifth of All Land as Royal Demesne"
-                  },
-                  {
-                    "label": "Control Levers",
-                    "value": "Set Reliefs, Wardships, Marriages & Forfeiture"
-                  },
-                  {
-                    "label": "Salisbury 1086",
-                    "value": "All Landholders Swore Direct Fealty to King"
-                  }
-                ],
-                "takeaway": "Unlike France, where vassals sometimes obeyed dukes against the king, William demanded overriding loyalty."
+                "rank": "Tier 1",
+                "title": "King William I",
+                "role": "Owned all land, kept one-fifth as royal demesne, and fixed reliefs and forfeitures.",
+                "badge": "One-Fifth Demesne"
               },
               {
-                "tab_label": "2. Tenants-in-Chief",
-                "title": "~190 Barons, Bishops & Abbots Holding Directly From King",
-                "dates": "~50% Lay Barons • ~25% Church",
-                "badge": "Homage & Quotas",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Ritual Bond",
-                    "value": "Knelt Bareheaded in Public Homage & Fealty Oath"
-                  },
-                  {
-                    "label": "Military Quota",
-                    "value": "Supplied Fixed Servitium Debitum of Knights"
-                  },
-                  {
-                    "label": "Administrative Role",
-                    "value": "Attended Royal Councils & Ran Baronial Honours"
-                  }
-                ],
-                "takeaway": "Even great abbots and bishops held baronies owing fixed quotas of armed knights to the Crown."
+                "rank": "Tier 2",
+                "title": "Tenants-in-Chief",
+                "role": "Swore bareheaded homage for fiefs, owing counsel, reliefs, and knight quotas.",
+                "badge": "~190 Lords and Clergy"
               },
               {
-                "tab_label": "3. Knights & Villeins",
-                "title": "~5,000 Sub-Tenant Knights & Unfree Peasant Farmers",
-                "dates": "40 Days Knight Service • Week-Work",
-                "badge": "Army & Food Base",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Under-Tenants",
-                    "value": "Granted Manors via Subinfeudation for 40 Days Service"
-                  },
-                  {
-                    "label": "Villeins/Bordars",
-                    "value": "Worked Lord’s Demesne 2–3 Days Weekly (Labour Service)"
-                  },
-                  {
-                    "label": "Mobility Loss",
-                    "value": "Legally Tied to Manor; Needed Licence to Leave"
-                  }
-                ],
-                "takeaway": "Peasant labour service fed the knights whose forty-day service garrisoned castles and fought wars."
+                "rank": "Tier 3",
+                "title": "Sub-Tenant Knights",
+                "role": "Sub-let manors to supply forty days of unpaid war or castle-guard yearly.",
+                "badge": "~5,000 Warriors"
+              },
+              {
+                "rank": "Tier 4",
+                "title": "Villeins, Bordars and Thralls",
+                "role": "Worked lords’ manors two to three days weekly; free ceorls fell to twelve per cent.",
+                "badge": "Peasant Base"
               }
-            ]
+            ],
+            "title": "The Feudal Hierarchy",
+            "placement": "post_stage_5",
+            "prose_hash": "8964afa0c957"
           }
         },
         {
@@ -11872,61 +11259,30 @@
           "level_4": "Replacing English shire reeves by c1071 with powerful Norman barons who often commanded the royal castle too, the office of sheriff eclipsed earls, enforced feudal and Forest law, and kept surplus profits from ‘farming’ shire revenues.",
           "isReversed": true,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Institutional Comparison",
-            "title": "The Office of Sheriff: Anglo-Saxon Shire Reeve vs Norman Sheriff",
-            "default_index": 0,
-            "caption": "Compare the pre-1066 shire reeve with the unchecked Norman baron-sheriff after 1070.",
-            "stops": [
+            "discussion_prompt": "Did shire farming make Norman sheriffs vital royal agents or dangerously unaccountable bullies?",
+            "shift_nodes": [
               {
-                "short_label": "1. Saxon Shire Reeve",
-                "label": "Middle-Ranking Official Balanced by Great Regional Earls",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Before 1066, English shire reeves answered to the king on taxes and writs, yet stood clearly below mighty regional earls like Harold or Edwin in shire courts and fyrd command.",
-                "traits": [
-                  {
-                    "category": "Social Rank",
-                    "glyph": "people",
-                    "value": "Local English Thegns Rooted in the Shire"
-                  },
-                  {
-                    "category": "Check on Power",
-                    "glyph": "law",
-                    "value": "Balanced by Powerful Earls & Bishops in Court"
-                  },
-                  {
-                    "category": "Military Role",
-                    "glyph": "leader",
-                    "value": "Mustered Fyrd Under the Earl’s Leadership"
-                  }
-                ]
+                "date": "1066–70",
+                "detail": "William initially kept local English shire reeves in office after the Conquest.",
+                "title": "English Reeves Retained"
               },
               {
-                "short_label": "2. Norman Sheriff",
-                "label": "Powerful Baron-Castellan Unchecked by Shrunken Earldoms",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "summary": "By c1071 almost every English sheriff had been replaced by an ambitious Norman baron who answered solely to William, commanded the shire castle, and farmed county revenues for personal profit.",
-                "traits": [
-                  {
-                    "category": "No Rival Earl",
-                    "glyph": "leader",
-                    "value": "With Earldoms Gone/Shrunk, Sheriff Ruled Shire"
-                  },
-                  {
-                    "category": "Castle Link",
-                    "glyph": "church",
-                    "value": "Often Served Simultaneously as Royal Castellan"
-                  },
-                  {
-                    "category": "Shire Farming",
-                    "glyph": "law",
-                    "value": "Paid Fixed Sum to King & Pocketed Extra Fines/Rents"
-                  }
-                ]
+                "date": "By 1071",
+                "detail": "Tough Normans like Urse d’Abetot and Picot replaced nearly every English reeve.",
+                "title": "Norman Replacement"
+              },
+              {
+                "date": "Post-1071",
+                "detail": "With earldoms shrunk and church courts separated, baron-sheriffs held castles and pocketed extra shire profits.",
+                "title": "Unrivalled Shire Farming"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Local Government • 1066–71",
+            "title": "From Shire Reeve to Sheriff",
+            "placement": "stage",
+            "continuity_anchor": "The Crown kept the Anglo-Saxon office itself to enforce writs, muster troops, and collect demesne revenues.",
+            "prose_hash": "85b7ddc07562"
           }
         },
         {
@@ -13165,59 +12521,34 @@
           "level_4": "Although devout and paying traditional Peter’s Pence, William strictly controlled Church-state relations: he appointed bishops and abbots himself, barred papal letters or excommunications without royal consent, and politely refused Pope Gregory VII’s 1080 demand for fealty.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Constitutional Boundary",
-            "title": "Church-State Relations: William’s \"Customs\" vs Pope Gregory VII (1073–87)",
-            "default_index": 0,
-            "caption": "Inspect how William and Lanfranc promoted moral church reform while blocking papal interference over royal power.",
-            "items": [
+            "discussion_prompt": "How did William protect royal supremacy in 1080 without provoking a papal breach?",
+            "layout": "clash",
+            "eyebrow": "Constitutional Boundary • 1070–87",
+            "rows": [
               {
-                "tab_label": "1. Royal Customs",
-                "title": "Three Rules Enforced by King William Over the Church",
-                "dates": "Recorded by Chronicler Eadmer",
-                "badge": "Crown Supremacy",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "metrics": [
-                  {
-                    "label": "Papal Letters",
-                    "value": "No Pope Recognised or Letter Read Without Royal Nod"
-                  },
-                  {
-                    "label": "Synod Decrees",
-                    "value": "Lanfranc’s Councils Needed King’s Prior Approval"
-                  },
-                  {
-                    "label": "Baronial Immunity",
-                    "value": "No Baron/Official Excommunicated Without King’s Leave"
-                  }
-                ],
-                "takeaway": "Because bishops and abbots held 25% of English land as feudal tenants-in-chief, William treated appointments as vital state security."
+                "a": "Bishops and abbots held a quarter of England supplying knights.",
+                "b": "Reformer Gregory VII claimed supreme authority over kings after 1073.",
+                "criterion": "Power Base"
               },
               {
-                "tab_label": "2. Gregory VII (1080)",
-                "title": "Refusing Fealty to Reformist Pope Gregory VII",
-                "dates": "1080 Firm Royal Reply",
-                "badge": "Peter’s Pence Only",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Papal Demand",
-                    "value": "Gregory VII Claimed Papal Banner Implied Fealty"
-                  },
-                  {
-                    "label": "William’s Refusal",
-                    "value": "\"I Have Not Sworn Fealty, Nor Did Predecessors\""
-                  },
-                  {
-                    "label": "Smart Compromise",
-                    "value": "Paid Arrears of Peter’s Pence Tax Promptly"
-                  }
-                ],
-                "takeaway": "Because William and Lanfranc genuinely stamped out simony and clerical corruption, Gregory VII accepted William’s independence rather than quarrelling."
+                "a": "William chose prelates and barred synods, papal letters, or excommunications unapproved.",
+                "b": "Papal supremacy collided with royal control over English clergy.",
+                "criterion": "Royal Customs"
+              },
+              {
+                "a": "William paid Peter’s Pence arrears, yet flatly refused fealty.",
+                "b": "Needing allies against Germany’s emperor, Gregory VII backed down.",
+                "criterion": "1080 Standoff"
               }
-            ]
+            ],
+            "sides": {
+              "a": "William’s Royal Customs",
+              "b": "Pope Gregory VII’s Claims"
+            },
+            "outcome": "Tackling simony with Lanfranc preserved Crown supremacy without breaking from Rome.",
+            "title": "Church-State Relations Under William I",
+            "placement": "stage",
+            "prose_hash": "afb2bf420d23"
           }
         },
         {
@@ -13255,61 +12586,37 @@
           "level_4": "William’s maternal half-brother Bishop Odo fought at Hastings, commissioned the Bayeux Tapestry, became Earl of Kent and second-richest landholder after the King, yet was arrested in 1082 as ‘Earl of Kent’ for tyranny and recruiting knights for Rome.",
           "isReversed": false,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Biographical Arc",
-            "title": "Bishop Odo of Bayeux (c1036–97): Second Man in the Realm to Royal Prisoner",
-            "default_index": 0,
-            "caption": "Trace Odo’s rise as Earl of Kent and Tapestry patron to his 1082 arrest and imprisonment.",
-            "stops": [
+            "discussion_prompt": "Why was William careful to arrest Odo as Earl of Kent rather than as a bishop?",
+            "nodes": [
               {
-                "short_label": "1. Meteoric Rise",
-                "label": "1049–81: Half-Brother, Earl of Kent, Regent & Tapestry Patron",
-                "color": "#b45309",
-                "bg_color": "rgba(180,83,9,0.2)",
-                "summary": "Made Bishop of Bayeux as a teenager, Odo contributed 100 ships to 1066, rallied troops at Hastings, received Kent and manors across 22 shires worth £3,000+ yearly, and commissioned the Bayeux Tapestry.",
-                "traits": [
-                  {
-                    "category": "Wealth Rank",
-                    "glyph": "law",
-                    "value": "Second Richest Landholder in England After King"
-                  },
-                  {
-                    "category": "Regent Power",
-                    "glyph": "leader",
-                    "value": "Co-Regent (1067) & Crushed 1075 Rebels"
-                  },
-                  {
-                    "category": "Cultural Legacy",
-                    "glyph": "church",
-                    "value": "Commissioned 70-Metre Bayeux Tapestry in Kent"
-                  }
-                ]
+                "date": "1066 Onward",
+                "title": "Second-Richest Lord",
+                "detail": "Supplying 100 ships and fighting at Hastings won Odo Kent, estates in twenty-two shires, and £3,000 yearly.",
+                "hinge": "Vast wealth fed land grabs that clashed with the Church."
               },
               {
-                "short_label": "2. Overreach & Fall",
-                "label": "1076–87: Canterbury Land Trial, Papal Plot & 1082 Arrest",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "summary": "Forced at the 1076 Trial of Penenden Heath to return stolen Canterbury lands to Lanfranc, Odo crossed the final line in 1082 by illegally recruiting royal knights to march to Italy and buy the papacy.",
-                "traits": [
-                  {
-                    "category": "Penenden Heath",
-                    "glyph": "law",
-                    "value": "1076: Forced to Return Seized Church Estates"
-                  },
-                  {
-                    "category": "Clever Legal Arrest",
-                    "glyph": "leader",
-                    "value": "1082: Arrested as \"Earl of Kent\", Not as Bishop!"
-                  },
-                  {
-                    "category": "Outcome",
-                    "glyph": "people",
-                    "value": "Imprisoned in Rouen Until Deathbed Release (1087)"
-                  }
-                ]
+                "date": "1076",
+                "title": "Penenden Heath Trial",
+                "detail": "Angered by Odo’s seizures, Lanfranc forced him to return twenty-five stolen Canterbury estates.",
+                "hinge": "Checked in England, Odo looked abroad toward Rome."
+              },
+              {
+                "date": "1082",
+                "title": "Unauthorised Papal Plot",
+                "detail": "Odo crossed the line by recruiting royal knights for an expedition to make himself Pope.",
+                "hinge": "Using royal knights forced King William to act directly."
+              },
+              {
+                "date": "1082",
+                "title": "Arrested as Earl",
+                "detail": "William arrested Odo personally, declaring he seized the secular Earl of Kent, not the bishop."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Aristocratic Overreach • 1066–82",
+            "title": "Rise and Fall of Bishop Odo",
+            "placement": "stage",
+            "prose_hash": "cf4a35616cc8"
           }
         }
       ],
@@ -14529,82 +13836,37 @@
           "level_4": "After King Knut IV of Denmark and Count Robert of Flanders threatened invasion in 1085—forcing William to billet thousands of mercenaries across England—William met his council at Gloucester at Christmas 1085 and sent commissioners across seven circuits using mixed Anglo-French juries.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Survey Pipeline",
-            "title": "How Domesday Book Was Compiled in Under Nine Months (Dec 1085–Aug 1086)",
-            "default_index": 0,
-            "caption": "Trace the four-stage administrative machine that audited 13,418 English settlements between Christmas 1085 and August 1086.",
-            "items": [
+            "discussion_prompt": "Why did William combine outsider commissioners with half-English hundred juries in 1086?",
+            "nodes": [
               {
-                "tab_label": "1. 1085 Trigger",
-                "title": "Danish Invasion Scare & Gloucester Council (Xmas 1085)",
-                "dates": "Summer–Dec 1085",
-                "badge": "Military & Tax Crisis",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Foreign Threat",
-                    "value": "King Knut IV of Denmark + Flanders Planned Invasion"
-                  },
-                  {
-                    "label": "Mercenary Cost",
-                    "value": "William Brought Huge French Mercenary Army to Billet"
-                  },
-                  {
-                    "label": "Deep Speech",
-                    "value": "Christmas 1085 at Gloucester: Ordered Full Audit"
-                  }
-                ],
-                "takeaway": "William needed to know exactly who held every hide, how many knights could be quartered, and whether geld tax was underpaid."
+                "date": "1085",
+                "title": "Danish Threat and Mercenaries",
+                "detail": "Knut IV’s threatened invasion forced William to billet thousands of French mercenaries across English estates.",
+                "hinge": "Billeting and taxing troops required an exact wealth audit."
               },
               {
-                "tab_label": "2. Seven Circuits",
-                "title": "Outsider Commissioners & Three-Date Questionnaire",
-                "dates": "Jan–Summer 1086",
-                "badge": "Zero Local Bias",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "7 Shires Groups",
-                    "value": "4 Commissioners Assigned to Shires Where They Owned Zero Land"
-                  },
-                  {
-                    "label": "3 Time Snapshots",
-                    "value": "1066 (King Edward), When Granted, & Now in 1086"
-                  },
-                  {
-                    "label": "Potential Check",
-                    "value": "Asked Could This Manor Be Worth Even More?"
-                  }
-                ],
-                "takeaway": "Sending outsider bishops and barons stopped local sheriffs or tenants-in-chief hiding wealth."
+                "date": "Christmas 1085",
+                "title": "Gloucester Council Order",
+                "detail": "At Gloucester, William and his council ordered a complete survey of England’s wealth.",
+                "hinge": "Outsider commissioners rode out across seven circuits south of the Tees."
               },
               {
-                "tab_label": "3. Mixed Juries",
-                "title": "Public Hundred Inquests & Winchester Scribe",
-                "dates": "By 1 August 1086",
-                "badge": "13,418 Settlements",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Sworn Verification",
-                    "value": "Sheriff, Priest, Reeve + 6 Villagers (Half French, Half English)"
-                  },
-                  {
-                    "label": "Two Volumes",
-                    "value": "Little Domesday (Essex/Norfolk/Suffolk) & Great Domesday"
-                  },
-                  {
-                    "label": "Omitted Zones",
-                    "value": "London, Winchester & North of Tees (Durham/Northumberland)"
-                  }
-                ],
-                "takeaway": "One master Anglo-Norman scribe wrote up Great Domesday cleanly in Latin sorted by shire and tenant-in-chief."
+                "date": "1086",
+                "title": "Three-Date Audit",
+                "detail": "Bishops and barons checked hides, ploughs, villagers, and values across 1066, grant date, and 1086.",
+                "hinge": "Local courts had to swear every claim was accurate."
+              },
+              {
+                "date": "1086",
+                "title": "Mixed Juries and Great Domesday",
+                "detail": "Priests, reeves, three Frenchmen, and three Englishmen verified returns before one scribe wrote Great Domesday."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Survey Pipeline • 1085–86",
+            "title": "How Domesday Book Was Compiled",
+            "placement": "stage",
+            "prose_hash": "06e53b9d2d39"
           }
         },
         {
@@ -14642,82 +13904,34 @@
           "level_4": "On 1 August 1086 at Salisbury (Old Sarum), as draft Domesday returns arrived, William summoned not only tenants-in-chief but every significant sub-tenant knight across England to swear direct fealty to him above their immediate lord.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Three-Pillar Synthesis",
-            "title": "Financial, Legal & Military Significance of Domesday Book (1086)",
-            "default_index": 0,
-            "caption": "Review all three exam pillars—Financial, Legal, and Military—alongside the 1 August 1086 Oath of Salisbury.",
-            "items": [
+            "cards": [
               {
-                "tab_label": "1. Financial",
-                "title": "Maximising Geld Tax, Demesne Rents & Feudal Incidents",
-                "dates": "1066 vs 1086 Values",
-                "badge": "Revenue Blueprint",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Geld Reassessment",
-                    "value": "Ended Secret Baronial Tax Exemptions"
-                  },
-                  {
-                    "label": "Feudal Reliefs",
-                    "value": "Exact Manor Values Priced Heir Reliefs & Wardships"
-                  },
-                  {
-                    "label": "Waste Check",
-                    "value": "Distinguished Genuine Northern Waste From Tax Evasion"
-                  }
-                ],
-                "takeaway": "Allowed William and William Rufus to extract massive cash revenues immediately in 1086–88."
+                "badge": "Financial",
+                "summary": "Exposed rising manor values since 1066, ended wrongful baronial exemptions, and maximised geld, shire farms, and reliefs.",
+                "title": "Maximising Crown Taxes and Reliefs"
               },
               {
-                "tab_label": "2. Legal",
-                "title": "Unappealable Title Register & Dispute Arbitration",
-                "dates": "\"Book of Judgement\"",
-                "badge": "Legal Finality",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Clamores",
-                    "value": "Settled Thousands of Sheriff & Baron Land Disputes"
-                  },
-                  {
-                    "label": "Mixed Juries",
-                    "value": "Incorporated English Local Memory Into Law"
-                  },
-                  {
-                    "label": "Conquest Seal",
-                    "value": "Legally Erased Pre-1066 Saxon Claims Forever"
-                  }
-                ],
-                "takeaway": "Turned messy post-Conquest seizures into indisputable written royal law."
+                "badge": "Legal",
+                "summary": "Hundred juries of English and French men settled thousands of land disputes in clamores appendices with unappealable Latin verdicts.",
+                "title": "Final Written Judgement"
               },
               {
-                "tab_label": "3. Military",
-                "title": "Billeting Capacity & Oath of Salisbury (1 Aug 1086)",
-                "dates": "Old Sarum Assembly",
-                "badge": "Direct Knight Fealty",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "1085 Lesson",
-                    "value": "Mapped Exact Capacity to Quarter Mercenary Troops"
-                  },
-                  {
-                    "label": "Knight Audit",
-                    "value": "Showed Every Tenant-in-Chief’s Sub-Tenant Knights"
-                  },
-                  {
-                    "label": "Salisbury Oath",
-                    "value": "Sub-Tenants Swore Direct Loyalty to King Over Baron"
-                  }
-                ],
-                "takeaway": "Stopped rebel barons ordering their sub-tenant knights to fight against the Crown."
+                "badge": "Military",
+                "summary": "Mapped every manor to show how many mercenaries estates could feed and checked barons kept full knight quotas.",
+                "title": "Mercenary and Knight Audit"
+              },
+              {
+                "badge": "1 Aug 1086",
+                "summary": "Thousands of sub-tenant knights swore direct loyalty to King William above their own feudal barons.",
+                "title": "Oath of Salisbury at Old Sarum"
               }
-            ]
+            ],
+            "discussion_prompt": "Which pillar—taxation, legal finality, or direct knight loyalty—made William’s grip on England strongest by 1086?",
+            "layout": "matrix",
+            "eyebrow": "Three-Pillar Synthesis",
+            "title": "Significance of Domesday Book and the Oath of Salisbury (1086)",
+            "placement": "stage",
+            "prose_hash": "8a0c4b08a350"
           }
         }
       ],
@@ -15898,61 +15112,34 @@
           "level_4": "Hardened by surviving childhood assassinations as illegitimate Duke of Normandy, William’s character and personality combined iron willpower, faithful devotion to Queen Matilda, and genuine Church piety with terrifying sternness, Forest cruelty, and love of gold.",
           "isReversed": false,
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Contemporary Obituary",
-            "title": "Judging William I’s Character & Personality (The 1087 Chronicle Verdict)",
-            "default_index": 0,
-            "caption": "Weigh the strengths admired and flaws condemned in the eyewitness 1087 Peterborough obituary.",
-            "stops": [
+            "discussion_prompt": "Did William’s firm peace and piety outweigh his Forest cruelty and refusal to share power?",
+            "layout": "clash",
+            "eyebrow": "1087 Chronicle Verdict",
+            "rows": [
               {
-                "short_label": "1. Strengths Admired",
-                "label": "Wise, Dignified, Faithful to Matilda & Law-Enforcing",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "summary": "Even the conquered Peterborough chronicler praised William’s wisdom, religious devotion, faithful marriage to Matilda of Flanders, and the ‘good peace’ that let travellers carry gold unmolested.",
-                "traits": [
-                  {
-                    "category": "Personal Grit",
-                    "glyph": "leader",
-                    "value": "Survived Illegitimate Boyhood & 1047 Val-ès-Dunes"
-                  },
-                  {
-                    "category": "Sincere Piety",
-                    "glyph": "church",
-                    "value": "Heard Mass Daily; Built Caen & Battle Abbeys"
-                  },
-                  {
-                    "category": "Public Order",
-                    "glyph": "law",
-                    "value": "Crushed Banditry & Abolished Death Penalty (Save Treason)"
-                  }
-                ]
+                "a": "Survived murdered guardians, secured Normandy at Val-ès-Dunes (1047), and showed iron self-control.",
+                "b": "Condemned for stark harshness and a stubborn refusal to share power.",
+                "criterion": "Rule and Grit"
               },
               {
-                "short_label": "2. Flaws Condemned",
-                "label": "Harsh, Unforgiving, Obsessed With Deer & Greedy for Gold",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "summary": "The same eyewitness monk warned that William was \"very stark and fierce\" beyond measure to anyone resisting his will, avaricious in squeezing rents to the highest bidder, and cruel over Yorkshire and the Forest.",
-                "traits": [
-                  {
-                    "category": "Avarice",
-                    "glyph": "law",
-                    "value": "Let Estates to Highest Bidder Regardless of Hardship"
-                  },
-                  {
-                    "category": "Wrath",
-                    "glyph": "people",
-                    "value": "1069–70 Harrying Starved Innocents With Guilty"
-                  },
-                  {
-                    "category": "Control Freak",
-                    "glyph": "leader",
-                    "value": "Refused to Share Real Power With Eldest Son Robert"
-                  }
-                ]
+                "a": "Kept firm peace so travellers could walk safely carrying a chest of gold.",
+                "b": "Criticised by English chroniclers for his greed for gold.",
+                "criterion": "Order and Gold"
+              },
+              {
+                "a": "Heard Mass daily, backed Church reform, and stayed faithful to Matilda until 1083.",
+                "b": "Inflicted Forest cruelty that shocked observers despite his daily religious devotion.",
+                "criterion": "Faith and Forest"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Strengths Admired",
+              "b": "Flaws Condemned"
+            },
+            "outcome": "William’s 1087 obituary balances admiration for his firm peace against anger at his harshness.",
+            "title": "Judging William I’s Character and Personality",
+            "placement": "stage",
+            "prose_hash": "a0af51bf2ce5"
           }
         },
         {
@@ -16028,82 +15215,37 @@
           "level_4": "Backed by Lanfranc and nearly all English bishops, William Rufus won over Roger de Montgomery through diplomacy, rallied the English fyrd by promising lower taxes, fair laws, and milder Forest rules, starved Pevensey and diseased Rochester into surrender while Robert failed to sail, and exiled Odo forever.",
           "isReversed": false,
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Victory Breakdown",
-            "title": "Four Reasons Why William Rufus Defeated Robert & Odo (Summer 1088)",
-            "default_index": 0,
-            "caption": "Trace how Rufus turned a terrifying baronial coalition into total royal victory inside three months.",
-            "items": [
+            "discussion_prompt": "Did Rufus win in 1088 through his own speed or Robert’s failure to sail?",
+            "nodes": [
               {
-                "tab_label": "1. English Fyrd & Church",
-                "title": "Popular Alliance With the English Nation & Bishops",
-                "dates": "Spring 1088",
-                "badge": "Decisive Manpower",
-                "color": "#059669",
-                "bg_color": "rgba(5,150,105,0.2)",
-                "metrics": [
-                  {
-                    "label": "Church Loyalty",
-                    "value": "Lanfranc, Wulfstan & Nearly All Bishops Backed Rufus"
-                  },
-                  {
-                    "label": "Popular Promises",
-                    "value": "Promised Fair Laws, Lower Taxes & Free Hunting Rights"
-                  },
-                  {
-                    "label": "Threatened Stigma",
-                    "value": "Branded Anyone Ignoring Fyrd Call as \"Nithing\" (Coward)"
-                  }
-                ],
-                "takeaway": "Thousands of English infantry marched eagerly to crush hated Bishop Odo—even shouting against sparing his life at Rochester!"
+                "date": "1088",
+                "title": "Church Backing and Dividing Rebels",
+                "detail": "Backed by Lanfranc, Wulfstan, and bishops, Rufus won over Roger de Montgomery with private promises.",
+                "hinge": "Weakened Odo’s coalition while Rufus gathered English support."
               },
               {
-                "tab_label": "2. Pinpoint Strategy",
-                "title": "Splitting Montgomery & Striking Kent Directly",
-                "dates": "May–July 1088",
-                "badge": "Generals’ Contrast",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185,28,28,0.2)",
-                "metrics": [
-                  {
-                    "label": "Divide & Rule",
-                    "value": "Detached Mighty Roger de Montgomery With Promises"
-                  },
-                  {
-                    "label": "Pevensey Starved",
-                    "value": "Six-Week Blockade Captured Mortain & Odo"
-                  },
-                  {
-                    "label": "Rochester Siege",
-                    "value": "Built Counter-Castles Until Flies & Plague Broke Garrison"
-                  }
-                ],
-                "takeaway": "Instead of chasing scattered raids in the West, Rufus struck straight at Odo’s Channel landing beaches."
+                "date": "1088",
+                "title": "Summoning the English Fyrd",
+                "detail": "Threatening absentees as nithing, Rufus promised lower taxes, fair laws, and eased Forest rules.",
+                "hinge": "Delivered the troops needed to strike straight at Kent."
               },
               {
-                "tab_label": "3. Robert’s Failure",
-                "title": "Duke Robert Curthose Never Set Foot in England",
-                "dates": "Summer 1088",
-                "badge": "Fatal Lethargy",
-                "color": "#0284c7",
-                "bg_color": "rgba(2,132,199,0.2)",
-                "metrics": [
-                  {
-                    "label": "Cash Squandered",
-                    "value": "Spent Loans on Luxury While Preparing Slowly"
-                  },
-                  {
-                    "label": "Small Advance Ship",
-                    "value": "English Sailors Guarding Channel Drowned Vanguard"
-                  },
-                  {
-                    "label": "Aftermath",
-                    "value": "Odo Stripped of Kent & Exiled From England Forever"
-                  }
-                ],
-                "takeaway": "While Rufus pardoned penitent barons like Mortain to heal his realm, Odo marched out of Rochester to jeering English trumpets, never to return."
+                "date": "1088",
+                "title": "Channel Victory and Pevensey",
+                "detail": "English sailors sank Robert’s advance force as Rufus starved Pevensey out in six weeks.",
+                "hinge": "Robert never sailed from Normandy, isolating Odo in Rochester."
+              },
+              {
+                "date": "1088",
+                "title": "Rochester Surrenders and Odo Exiled",
+                "detail": "Rufus besieged plague-struck Rochester until Odo surrendered, lost Kent, and was banished forever."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "1088 Victory Sequence",
+            "title": "How William Rufus Defeated Robert and Odo (1088)",
+            "placement": "stage",
+            "prose_hash": "6e72ec8e6776"
           }
         }
       ],

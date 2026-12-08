@@ -562,37 +562,34 @@
           "text": "<p><span class=\"para-ref\">[4.1]</span> Becoming one of England’s licensed <strong>medieval doctors</strong> required seven to ten years of expensive university study at Oxford, Cambridge, Paris, or Bologna. Students spent their years memorising Latin translations of Hippocrates, Galen, and Islamic scholars. Practical training barely existed. When a rare dissection happened, a barber cut the body while the professor read Galen aloud from a high desk.</p>\n<p><span class=\"para-ref\">[4.2]</span> Because fewer than a hundred university physicians practised in medieval England, only royalty and rich nobles could pay their fees. At the bedside, a physician rarely touched wounds. Instead, he held a glass urine flask up to the light and matched its colour against a <strong>urine chart</strong>. He also felt the pulse and checked astrology tables before planning a humoral cure.</p>",
           "prose_hash": "9cd9278aec",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Medieval Diagnosis Toolkit",
-            "title": "How a University-Trained Medieval Physician Examined a Patient",
-            "default_index": 0,
-            "caption": "Step through the four book-based tools a medieval doctor used before prescribing treatment.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Urine Chart",
-                "date": "Uroscopy",
-                "badge": "Primary Tool",
-                "color": "#b45309",
-                "title": "Inspecting Colour, Smell & Taste of Urine",
-                "prose": "Physicians poured urine into a glass flask called a matula and matched its shade against a 20-colour urine wheel to judge which of the Four Humours was unbalanced."
+                "badge": "7–10 Years",
+                "summary": "Students at Oxford, Cambridge, Paris, or Bologna memorised Latin texts by Hippocrates, Galen, and Islamic scholars.",
+                "title": "Book Learning First"
               },
               {
-                "tab_label": "2. Astrology",
-                "date": "Zodiac Man",
+                "badge": "Rare Dissection",
+                "summary": "A barber cut the body during rare dissections while the professor read Galen aloud from a high desk.",
+                "title": "Theory Above Practice"
+              },
+              {
+                "badge": "Urine & Pulse",
+                "summary": "Physicians rarely touched wounds; they checked the pulse and compared a glass urine flask against a urine chart.",
+                "title": "No-Touch Diagnosis"
+              },
+              {
                 "badge": "Star Charts",
-                "color": "#1d4ed8",
-                "title": "Checking Planets & Birth Signs",
-                "prose": "Doctors consulted folding almanacs showing the Zodiac Man to calculate whether the moon and planets favoured bleeding or purging on that exact day."
-              },
-              {
-                "tab_label": "3. Pulse & Books",
-                "date": "7-Year Study",
-                "badge": "Galen First",
-                "color": "#047857",
-                "title": "Matching Symptoms to Latin Texts",
-                "prose": "After seven years reading Galen and Avicenna at Oxford, Cambridge, or Bologna, physicians trusted written authority over practical dissections, which were rare and supervised."
+                "summary": "Physicians consulted astrology tables before treating; fewer than a hundred served royalty and rich nobles across England.",
+                "title": "Astrology & Elite Fees"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did seven to ten years of university training make doctors trust old books more than bedside observation?",
+            "layout": "matrix",
+            "eyebrow": "Medieval Physician Training",
+            "title": "How University-Trained Doctors Studied and Diagnosed",
+            "placement": "stage",
+            "prose_hash": "9cd9278aec65"
           },
           "content": "<p><span class=\"para-ref\">[4.1]</span> Becoming one of England’s licensed <strong>medieval doctors</strong> required seven to ten years of expensive university study at Oxford, Cambridge, Paris, or Bologna. Students spent their years memorising Latin translations of Hippocrates, Galen, and Islamic scholars. Practical training barely existed. When a rare dissection happened, a barber cut the body while the professor read Galen aloud from a high desk.</p>\n<p><span class=\"para-ref\">[4.2]</span> Because fewer than a hundred university physicians practised in medieval England, only royalty and rich nobles could pay their fees. At the bedside, a physician rarely touched wounds. Instead, he held a glass urine flask up to the light and matched its colour against a <strong>urine chart</strong>. He also felt the pulse and checked astrology tables before planning a humoral cure.</p>"
         },
@@ -1990,37 +1987,34 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Because university doctors were scarce and costly, most medieval townspeople turned to <strong>apothecaries</strong>. Trained through guild apprenticeships, apothecaries mixed imported spices, tree resins, and local plants into syrups, poultices, and ointments. Although physicians looked down on them as mere shopkeepers, apothecaries gave busy craftsmen practical advice and affordable medicines without seven years of Latin theory.</p>\n<p><span class=\"para-ref\">[5.2]</span> In the countryside, mothers, midwives, and local <strong>wise women</strong> provided nearly all everyday medical care. Barred from attending medieval universities, women handed down <strong>herbal remedies</strong> from mother to daughter. In early English manuscripts such as Bald’s Leechbook (c950–1000), Anglo-Saxon healers brewed garlic, onion, and oxgall eye salves that modern tests show killed bacteria. Honey slowed wound infection, plantain and aloe soothed burns, and willow bark eased feverish aches far more safely than aggressive bloodletting.</p>",
           "prose_hash": "be91495db8",
           "concept_widget": {
-            "type": "causal_stepper",
+            "discussion_prompt": "Why were village wise women often safer for ordinary patients than costly university-trained doctors?",
+            "right_flow": "Everyday Village Access",
+            "layout": "pyramid",
             "eyebrow": "Everyday Medieval Healthcare",
-            "title": "Who Treated Ordinary Medieval Britons Outside Elite Universities?",
-            "default_index": 0,
-            "caption": "Explore the practical healers who actually cared for 95% of medieval English families.",
-            "steps": [
+            "left_flow": "Cost & Latin Status",
+            "tiers": [
               {
-                "tab_label": "1. Apothecaries",
-                "date": "Town Shops",
-                "badge": "Spice & Herb Mixers",
-                "color": "#b45309",
-                "title": "Mixing Herbal Remedies & Ointments",
-                "prose": "Trained through seven-year apprenticeships, town apothecaries ground imported spices and native herbs into syrups, ointments, and plasters at a fraction of a physician’s fee."
+                "rank": "Tier 1",
+                "title": "University Doctors",
+                "role": "Seven years of Latin theory; looked down on apothecaries as mere shopkeepers and ordered aggressive bloodletting.",
+                "badge": "Scarce & Costly"
               },
               {
-                "tab_label": "2. Wise Women",
-                "date": "Village Healers",
-                "badge": "Generational Skill",
-                "color": "#047857",
-                "title": "Local Mothers, Healers & Midwives",
-                "prose": "Barred from universities, village wise women and midwives delivered almost every baby and passed down herbal cures using honey (antibacterial), garlic, plantain, and willow bark."
+                "rank": "Tier 2",
+                "title": "Town Apothecaries",
+                "role": "Mixed imported spices, resins, and plants into affordable syrups and ointments for busy craftsmen.",
+                "badge": "Guild Apprenticeships"
               },
               {
-                "tab_label": "3. Practical Value",
-                "date": "Mixed Success",
-                "badge": "Real Relief",
-                "color": "#1d4ed8",
-                "title": "Why Some Medieval Herbs Actually Worked",
-                "prose": "Modern tests show garlic-and-onion eye salves killed MRSA bacteria, honey prevented wound germs, and meadowsweet eased pain—far safer than draining a patient’s blood!"
+                "rank": "Tier 3",
+                "title": "Wise Women & Midwives",
+                "role": "Barred from universities; handed down herbal cures using garlic, honey, plantain, and willow bark safely.",
+                "badge": "Village Healers"
               }
-            ]
+            ],
+            "title": "Who Treated Ordinary Medieval Britons?",
+            "placement": "stage",
+            "prose_hash": "be91495db845"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Because university doctors were scarce and costly, most medieval townspeople turned to <strong>apothecaries</strong>. Trained through guild apprenticeships, apothecaries mixed imported spices, tree resins, and local plants into syrups, poultices, and ointments. Although physicians looked down on them as mere shopkeepers, apothecaries gave busy craftsmen practical advice and affordable medicines without seven years of Latin theory.</p>\n<p><span class=\"para-ref\">[5.2]</span> In the countryside, mothers, midwives, and local <strong>wise women</strong> provided nearly all everyday medical care. Barred from attending medieval universities, women handed down <strong>herbal remedies</strong> from mother to daughter. In early English manuscripts such as Bald’s Leechbook (c950–1000), Anglo-Saxon healers brewed garlic, onion, and oxgall eye salves that modern tests show killed bacteria. Honey slowed wound infection, plantain and aloe soothed burns, and willow bark eased feverish aches far more safely than aggressive bloodletting.</p>"
         }
@@ -3350,37 +3344,34 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Medieval rulers did not ignore urban filth completely. Alarmed by stench and plague, <strong>town councils</strong> fined householders who threw chamber-pots from windows or left dung heaps outside doors. English monarchs also issued <strong>king’s ordinances</strong> on street cleanliness. In 1349 King Edward III ordered London’s Mayor to clear rotting refuse, and Parliament’s 1388 Statute of Cambridge fined anyone dumping animal guts into town rivers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Even so, these measures achieved only patchy results. Without regular local taxation, councils lacked the wealth that monasteries enjoyed to build lead water pipes or pave muddy streets. With no permanent police force or sanitary inspectors, fines went unpaid once an epidemic passed. Above all, because medieval Britons blamed miasma rather than invisible germs, laws tackled bad smells while leaking cesspits kept poisoning drinking water.</p>",
           "prose_hash": "47d0e1ddd0",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Why Urban Reforms Struggled",
-            "title": "Four Limits Facing Medieval Town Councils & Royal Ordinances",
-            "default_index": 0,
-            "caption": "Explore why repeated medieval clean-up laws failed to keep towns permanently hygienic.",
-            "steps": [
+            "discussion_prompt": "Which barrier mattered most in keeping medieval towns dirty: low taxes, weak policing, or miasma theory?",
+            "layout": "clash",
+            "eyebrow": "Urban Reform Limits",
+            "rows": [
               {
-                "tab_label": "1. No Tax Funds",
-                "date": "Low Budgets",
-                "badge": "Money",
-                "color": "#b91c1c",
-                "title": "Councils Could Not Afford Sewers",
-                "prose": "Medieval citizens resisted paying regular local taxes, leaving town councils unable to build expensive abbey-style lead pipes or employ enough rakers."
+                "a": "Edward III (1349) and the 1388 Statute of Cambridge ordered clean streets.",
+                "b": "Without regular local taxes, councils could not fund lead pipes or paved streets.",
+                "criterion": "Money"
               },
               {
-                "tab_label": "2. Weak Policing",
-                "date": "Enforcement",
-                "badge": "Officials",
-                "color": "#b45309",
-                "title": "Too Few Inspectors to Catch Offenders",
-                "prose": "Royal orders like Edward III’s 1349 street-cleaning command and the 1388 Statute of Cambridge relied on unpaid local juries and small fines that tradesmen often ignored."
+                "a": "Councils fined householders for throwing chamber-pots or dumping dung and guts.",
+                "b": "Without permanent police or sanitary inspectors, fines went unpaid after epidemics.",
+                "criterion": "Policing"
               },
               {
-                "tab_label": "3. No Germ Theory",
-                "date": "Miasma Only",
-                "badge": "Knowledge",
-                "color": "#1d4ed8",
-                "title": "Clear Water Looked Safe Even When Polluted",
-                "prose": "Because people blamed smells (miasma) rather than invisible microbes, officials ignored cesspits leaking clear-looking sewage underground into neighbourhood wells."
+                "a": "Ordinances fought foul smells and rotting refuse blamed for plague.",
+                "b": "Blaming miasma missed invisible germs, so leaking cesspits kept poisoning water.",
+                "criterion": "Knowledge"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Clean-Up Laws",
+              "b": "Why Filth Persisted"
+            },
+            "outcome": "Results remained patchy whenever fear faded.",
+            "title": "Clean-Up Laws vs Medieval Urban Reality",
+            "placement": "stage",
+            "prose_hash": "47d0e1ddd0de"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Medieval rulers did not ignore urban filth completely. Alarmed by stench and plague, <strong>town councils</strong> fined householders who threw chamber-pots from windows or left dung heaps outside doors. English monarchs also issued <strong>king’s ordinances</strong> on street cleanliness. In 1349 King Edward III ordered London’s Mayor to clear rotting refuse, and Parliament’s 1388 Statute of Cambridge fined anyone dumping animal guts into town rivers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Even so, these measures achieved only patchy results. Without regular local taxation, councils lacked the wealth that monasteries enjoyed to build lead water pipes or pave muddy streets. With no permanent police force or sanitary inspectors, fines went unpaid once an epidemic passed. Above all, because medieval Britons blamed miasma rather than invisible germs, laws tackled bad smells while leaking cesspits kept poisoning drinking water.</p>"
         }
@@ -4661,45 +4652,34 @@
           "text": "<p><span class=\"para-ref\">[2.1]</span> Terrified by death on an unimaginable scale, medieval Britons searched desperately for explanations. Above all, bishops and villagers blamed <strong>God</strong>, convinced that pride, greed, and sin had provoked divine punishment. University scholars also pointed to <strong>planets</strong>: professors in Paris blamed a rare alignment of Saturn, Jupiter, and Mars in March 1345 for corrupting the atmosphere.</p>\n<p><span class=\"para-ref\">[2.2]</span> Natural theories operated side by side with faith. Doctors blamed clouds of poisonous <strong>miasma</strong> blown from rotting rubbish, swamps, or distant earthquakes. Once breathed in, this bad air supposedly poisoned the patient’s <strong>humours</strong>, causing dark, corrupted blood to gather inside painful buboes. Across continental Europe, desperate fear even sparked cruel scapegoating against Jewish communities—though England had expelled its Jews in 1290.</p>",
           "prose_hash": "73d9326d0d",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "1348 Cause Theories",
-            "title": "Four Explanations Medieval Britons Blamed for the Black Death",
-            "default_index": 0,
-            "caption": "Step through the four overlapping supernatural and natural beliefs of 1348–1349.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. God’s Wrath",
-                "date": "Supernatural",
-                "badge": "Most Widely Held",
-                "color": "#b91c1c",
-                "title": "Divine Punishment for Wicked Sin",
-                "prose": "Archbishops and ordinary villagers believed an angry God had unleashed the pestilence to punish greed, swearing, gambling, and immoral living."
+                "badge": "Supernatural",
+                "summary": "Bishops and villagers believed pride, greed, and sin had provoked divine punishment from God.",
+                "title": "God’s Anger at Sin"
               },
               {
-                "tab_label": "2. Planets",
-                "date": "March 1345",
                 "badge": "Astrology",
-                "color": "#7c3aed",
-                "title": "Unusual Alignment of Mars, Jupiter & Saturn",
-                "prose": "Paris University scholars blamed a rare March 1345 conjunction of Saturn, Jupiter, and Mars for drawing poisonous vapours out of the earth."
+                "summary": "Paris University scholars blamed a rare alignment of Saturn, Jupiter, and Mars for corrupting the air.",
+                "title": "March 1345 Planets"
               },
               {
-                "tab_label": "3. Miasma",
-                "date": "Bad Air",
-                "badge": "Natural",
-                "color": "#047857",
-                "title": "Poisonous Clouds of Foul-Smelling Air",
-                "prose": "Citizens blamed stinking miasma drifting from earthquakes, marshes, and filthy town dunghills for corrupting the air people breathed."
+                "badge": "Bad Air",
+                "summary": "Doctors blamed foul air blown from swamps, rotting rubbish, or distant earthquakes.",
+                "title": "Poisonous Miasma"
               },
               {
-                "tab_label": "4. Humours",
-                "date": "Galenic",
-                "badge": "Physicians",
-                "color": "#b45309",
-                "title": "Rotting Imbalance Inside the Body",
-                "prose": "University physicians argued foul air poisoned a victim’s Four Humours, creating toxic excess blood that swelled into dark buboes."
+                "badge": "Internal Balance",
+                "summary": "Healers argued inhaled bad air corrupted blood and humours inside painful buboes.",
+                "title": "Poisoned Humours"
               }
-            ]
+            ],
+            "discussion_prompt": "Why did medieval people combine religious blame with natural ideas like planets, miasma, and humours instead of choosing just one?",
+            "layout": "matrix",
+            "eyebrow": "1348 Cause Theories",
+            "title": "How Medieval Britons Explained the Black Death",
+            "placement": "stage",
+            "prose_hash": "73d9326d0d12"
           },
           "content": "<p><span class=\"para-ref\">[2.1]</span> Terrified by death on an unimaginable scale, medieval Britons searched desperately for explanations. Above all, bishops and villagers blamed <strong>God</strong>, convinced that pride, greed, and sin had provoked divine punishment. University scholars also pointed to <strong>planets</strong>: professors in Paris blamed a rare alignment of Saturn, Jupiter, and Mars in March 1345 for corrupting the atmosphere.</p>\n<p><span class=\"para-ref\">[2.2]</span> Natural theories operated side by side with faith. Doctors blamed clouds of poisonous <strong>miasma</strong> blown from rotting rubbish, swamps, or distant earthquakes. Once breathed in, this bad air supposedly poisoned the patient’s <strong>humours</strong>, causing dark, corrupted blood to gather inside painful buboes. Across continental Europe, desperate fear even sparked cruel scapegoating against Jewish communities—though England had expelled its Jews in 1290.</p>"
         },
@@ -6051,37 +6031,35 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Despite these brilliant discoveries, ordinary sick Britons saw surprisingly little immediate improvement in everyday treatment. Conservative doctors attacked Harvey as \"crack-brained,\" and frightened patients stopped hiring him. Even after Harvey’s death, universities took decades to drop Galenic textbooks. Because microscopes were still too weak, Harvey could not even prove how arteries joined veins until Italian scientist Marcello Malpighi spotted tiny <strong>capillaries</strong> in 1661.</p>\n<p><span class=\"para-ref\">[5.2]</span> Above all, better anatomy and blood circulation did not explain what caused infectious diseases. Doctors still blamed unbalanced humours and bad air, so bloodletting and purging remained routine—indeed, royal physicians bled dying King Charles II in 1685. Yet in the long term, Vesalius, Paré, and Harvey changed history forever: they shattered blind obedience to ancient books and proved observation and experiment were the keys to progress.</p>",
           "prose_hash": "be8abcda8f",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Short-Term vs Long-Term Impact",
-            "title": "Why Renaissance Discoveries Changed Textbooks Faster Than Sickrooms",
-            "default_index": 0,
-            "caption": "Compare the immediate limits of 1543–1660 with the long-term revolution these pioneers unlocked.",
-            "steps": [
+            "discussion_prompt": "Were Vesalius, Paré, and Harvey a true medical revolution if ordinary patients were still bled in 1685?",
+            "shift_nodes": [
               {
-                "tab_label": "1. Conservative Doctors",
-                "date": "Opposition",
-                "badge": "Tradition",
-                "color": "#b91c1c",
-                "title": "Older Physicians Defended Galen Fiercely",
-                "prose": "Many doctors called Harvey \"crack-brained\" and his private practice shrank because patients feared a physician who rejected ancient remedies; medical schools took fifty years to teach circulation."
+                "date": "1543",
+                "detail": "Human dissections exposed over 300 Galenic mistakes on jawbones, breastbones, and heart walls.",
+                "title": "Vesalius Corrected Anatomy"
               },
               {
-                "tab_label": "2. Missing Tools",
-                "date": "No Microscopes",
-                "badge": "Technology",
-                "color": "#b45309",
-                "title": "Harvey Could Not Yet See Capillaries",
-                "prose": "Harvey predicted tiny links joined arteries and veins, yet lenses were too weak to prove it until Italian scientist Marcello Malpighi spotted capillaries in 1661."
+                "date": "1536–1575",
+                "detail": "Soothing ointment and silk ligatures replaced boiling oil, though unwashed silk carried germs.",
+                "title": "Paré Improved Wound Care"
               },
               {
-                "tab_label": "3. Everyday Treatment",
-                "date": "Continuity",
-                "badge": "Long-Term Foundation",
-                "color": "#047857",
-                "title": "Still No Cure for Infection — Yet Galen Was Broken",
-                "prose": "Knowing blood circulated did not stop infection or explain germs, so bloodletting continued. Yet breaking blind trust in Galen made every future breakthrough possible."
+                "date": "1628",
+                "detail": "Experiments proved the heart pumped one fixed blood supply, despite fierce opposition.",
+                "title": "Harvey Proved Circulation"
+              },
+              {
+                "date": "1661",
+                "detail": "Stronger lenses finally showed how arteries joined veins, completing Harvey’s proof.",
+                "title": "Malpighi Found Capillaries"
               }
-            ]
+            ],
+            "layout": "continuity",
+            "eyebrow": "Renaissance Impact",
+            "title": "Why Discoveries Changed Textbooks Faster Than Sickrooms",
+            "placement": "post_stage_5",
+            "continuity_anchor": "Everyday cures barely changed: doctors still blamed humours and miasma, even bleeding dying King Charles II in 1685.",
+            "prose_hash": "9337efcf7961"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Despite these brilliant discoveries, ordinary sick Britons saw surprisingly little immediate improvement in everyday treatment. Conservative doctors attacked Harvey as \"crack-brained,\" and frightened patients stopped hiring him. Even after Harvey’s death, universities took decades to drop Galenic textbooks. Because microscopes were still too weak, Harvey could not even prove how arteries joined veins until Italian scientist Marcello Malpighi spotted tiny <strong>capillaries</strong> in 1661.</p>\n<p><span class=\"para-ref\">[5.2]</span> Above all, better anatomy and blood circulation did not explain what caused infectious diseases. Doctors still blamed unbalanced humours and bad air, so bloodletting and purging remained routine—indeed, royal physicians bled dying King Charles II in 1685. Yet in the long term, Vesalius, Paré, and Harvey changed history forever: they shattered blind obedience to ancient books and proved observation and experiment were the keys to progress.</p>"
         }
@@ -8719,37 +8697,34 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Even with Hunter’s brilliance, eighteenth-century surgery faced brutal limits. Surgeons still had no safe <strong>anaesthetics</strong> to stop agony, so patients had to be strapped down while surgeons raced to finish amputations in seconds before shock killed them. Equally deadly, nobody understood germs: surgeons wore old blood-encrusted coats proudly and wiped knives on rags, leaving up to half of hospital surgery patients dying from post-operative infection.</p>\n<p><span class=\"para-ref\">[5.2]</span> Professionalisation also carried a social cost. As the Company of Surgeons and medical schools raised entry rules, women were formally barred from medical qualifications. Even in childbirth, wealthy families began hiring male \"man-midwives\" armed with steel forceps, pushing experienced female midwives out of lucrative practice. Surgery now had scientific ambition—yet awaited nineteenth-century breakthroughs to become truly safe.</p>",
           "prose_hash": "09f8696d4a",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Weighing Progress by 1800",
-            "title": "How Far Had Surgery Actually Advanced by the Year 1800?",
-            "default_index": 0,
-            "caption": "Balance John Hunter’s scientific breakthroughs against the three unsolved killers that remained in 1800.",
-            "steps": [
+            "discussion_prompt": "Did John Hunter transform surgery by 1800, or did pain and infection still keep it deadly?",
+            "layout": "clash",
+            "eyebrow": "Surgery by 1800",
+            "rows": [
               {
-                "tab_label": "1. Pain & Speed",
-                "date": "No Anaesthetic",
-                "badge": "Barrier 1",
-                "color": "#b91c1c",
-                "title": "Patients Remained Wide Awake on the Table",
-                "prose": "With only brandy or opium available, patients screamed and struggled while assistants held them down, forcing surgeons to amputate limbs in under two minutes."
+                "a": "Royal College of Surgeons (1800) and hospital wards lifted surgical status.",
+                "b": "Women were barred from qualifications; male \"man-midwives\" pushed midwives aside.",
+                "criterion": "Training"
               },
               {
-                "tab_label": "2. Silent Infection",
-                "date": "No Antiseptics",
-                "badge": "Barrier 2",
-                "color": "#b45309",
-                "title": "Dirty Frock Coats Carried Deadly Germs",
-                "prose": "Surgeons wore blood-stiffened coats as badges of experience and reused unwashed knives, meaning nearly half of hospital amputation patients died of gangrene or sepsis."
+                "a": "John Hunter cured a 1785 knee aneurysm and collected 14,000 specimens.",
+                "b": "Without safe anaesthetics, strapped patients endured amputations raced in seconds.",
+                "criterion": "Pain"
               },
               {
-                "tab_label": "3. Women Excluded",
-                "date": "Gender Barrier",
-                "badge": "Social Limit",
-                "color": "#7c3aed",
-                "title": "Male Colleges Squeezed Out Female Healers",
-                "prose": "As medical guilds professionalised in the 1700s, women were barred from surgical licences and wealthy families increasingly hired male \"man-midwives\" with forceps instead of female midwives."
+                "a": "Edinburgh and Hunter championed testing theories carefully before cutting.",
+                "b": "Unwashed knives and blood-encrusted coats meant half of hospital patients died of infection.",
+                "criterion": "Infection"
               }
-            ]
+            ],
+            "sides": {
+              "a": "Scientific Gains",
+              "b": "Limits in 1800"
+            },
+            "outcome": "Surgery gained science, yet stayed agonising and deadly.",
+            "title": "Surgical Advances vs Deadly Limits",
+            "placement": "post_stage_5",
+            "prose_hash": "6348d7cddc25"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Even with Hunter’s brilliance, eighteenth-century surgery faced brutal limits. Surgeons still had no safe <strong>anaesthetics</strong> to stop agony, so patients had to be strapped down while surgeons raced to finish amputations in seconds before shock killed them. Equally deadly, nobody understood germs: surgeons wore old blood-encrusted coats proudly and wiped knives on rags, leaving up to half of hospital surgery patients dying from post-operative infection.</p>\n<p><span class=\"para-ref\">[5.2]</span> Professionalisation also carried a social cost. As the Company of Surgeons and medical schools raised entry rules, women were formally barred from medical qualifications. Even in childbirth, wealthy families began hiring male \"man-midwives\" armed with steel forceps, pushing experienced female midwives out of lucrative practice. Surgery now had scientific ambition—yet awaited nineteenth-century breakthroughs to become truly safe.</p>"
         }
@@ -12713,37 +12688,29 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Germ Theory stood as the single greatest intellectual turning point in British medical history. Within forty years, Pasteur, Koch, and Ehrlich swept away two thousand years of Four Humours, bad air, and spontaneous generation. Knowing exact microbes existed transformed surgery through Lister and aseptic theatres, gave Parliament undeniable proof to pass compulsory clean-water laws, and unlocked life-saving vaccines against anthrax, rabies, and typhoid.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet historians also note crucial limits by 1910. Identifying a germ did not automatically provide a safe cure. Salvarsan 606 tackled only syphilis and carried harsh arsenic side-effects, while viruses stayed too small for optical microscopes. Ordinary Britons still died in thousands from tuberculosis, pneumonia, and blood poisoning. Full mastery over bacterial cures awaited the second magic bullet, Prontosil (1932), and penicillin in the 1940s.</p>",
           "prose_hash": "b760204359",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Evaluating the Germ Theory Turning Point",
-            "title": "What Changed Immediately After 1861 — and What Still Took Decades?",
-            "default_index": 0,
-            "caption": "Weigh the revolutionary breakthroughs unlocked by Germ Theory against its remaining limits in 1900.",
-            "steps": [
+            "discussion_prompt": "Was Germ Theory already a full medical revolution by 1900, even before antibiotics cured everyday infections?",
+            "layout": "ripple",
+            "eyebrow": "The Germ Theory Turning Point",
+            "title": "From Pasteur (1861) to Chemical Cures (1940s)",
+            "placement": "post_stage_5",
+            "bands": [
               {
-                "tab_label": "1. Understanding",
-                "date": "1861–1883",
-                "badge": "Total Revolution",
-                "color": "#047857",
-                "title": "Smashed Humours, Miasma & Spontaneous Generation",
-                "prose": "For the first time in human history, doctors knew the true biological cause of infectious killers like anthrax, TB, cholera, and wound sepsis."
+                "detail": "Pasteur’s Germ Theory and Koch’s stained bacteria proved specific microbes caused anthrax, sepsis, TB, and cholera.",
+                "horizon": "Immediate (1861–1883)",
+                "title": "True Causes Identified"
               },
               {
-                "tab_label": "2. Surgery & Sewers",
-                "date": "1865–1890s",
-                "badge": "Fast Impact",
-                "color": "#1d4ed8",
-                "title": "Vindicated Lister & Ended Laissez-Faire Excuses",
-                "prose": "Germ Theory directly inspired Lister’s antiseptics, Bergmann’s aseptic theatres, and compulsory clean water and sewerage laws across Britain."
+                "detail": "Inspired Lister’s antiseptics, clean-water laws, vaccines for rabies and typhoid, plus Ehrlich and Hata’s Salvarsan 606.",
+                "horizon": "Medium-Term (1865–1909)",
+                "title": "Antiseptics, Vaccines & First Magic Bullet"
               },
               {
-                "tab_label": "3. Everyday Cures",
-                "date": "Still Limited 1900",
-                "badge": "Wait for Penicillin",
-                "color": "#b45309",
-                "title": "Few Safe Chemical Cures Until 1930s–40s",
-                "prose": "Apart from Salvarsan 606 (1909) and diphtheria antitoxin, doctors in 1910 still could not cure pneumonia, meningitis, or infected cuts until Prontosil (1932) and penicillin (1940s)."
+                "detail": "By 1910 TB, pneumonia, and viruses lacked safe cures until Prontosil (1932) and penicillin (1940s).",
+                "horizon": "Long-Term (1932–1940s)",
+                "title": "Safe Everyday Cures Arrived Decades Later"
               }
-            ]
+            ],
+            "prose_hash": "61af8140078d"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Germ Theory stood as the single greatest intellectual turning point in British medical history. Within forty years, Pasteur, Koch, and Ehrlich swept away two thousand years of Four Humours, bad air, and spontaneous generation. Knowing exact microbes existed transformed surgery through Lister and aseptic theatres, gave Parliament undeniable proof to pass compulsory clean-water laws, and unlocked life-saving vaccines against anthrax, rabies, and typhoid.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet historians also note crucial limits by 1910. Identifying a germ did not automatically provide a safe cure. Salvarsan 606 tackled only syphilis and carried harsh arsenic side-effects, while viruses stayed too small for optical microscopes. Ordinary Britons still died in thousands from tuberculosis, pneumonia, and blood poisoning. Full mastery over bacterial cures awaited the second magic bullet, Prontosil (1932), and penicillin in the 1940s.</p>"
         }
@@ -15390,37 +15357,37 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Together, the reforms of 1875 marked the decisive <strong>end of laissez-faire</strong> in British public health. Parliament had finally accepted that protecting ordinary citizens from preventable disease outweighed landlords’ freedom to rent filthy slums or dodge local taxes. Over the next twenty-five years, councils across Britain built reservoirs, piped clean water into working-class streets, paved muddy lanes, and replaced overflowing cesspits with flushed sewers.</p>\n<p><span class=\"para-ref\">[5.2]</span> The results were unmistakable. Cholera vanished permanently from Britain, typhoid and scarlet fever deaths fell steeply, and average British life expectancy climbed from forty in 1850 to nearly fifty by 1900. Yet clean streets alone could not cure poverty, hunger, or unaffordable doctors’ bills. That unfinished battle set the stage for twentieth-century poverty surveys, Liberal Social Reforms, and the NHS.</p>",
           "prose_hash": "f05b221502",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Weighing the 1875 Turning Point",
-            "title": "How Four AQA Factors Combined to End Laissez-Faire by 1875",
-            "default_index": 0,
-            "caption": "See how Individuals, Science, Communication, and Government worked together to transform Britain’s cities.",
-            "steps": [
+            "discussion_prompt": "Which pushed Parliament harder to end laissez-faire: fear of smell in 1858 or working-class votes in 1867?",
+            "nodes": [
               {
-                "tab_label": "1. Individuals",
-                "date": "1842–1865",
-                "badge": "Catalysts",
-                "color": "#b45309",
-                "title": "Chadwick, Snow & Bazalgette Led the Way",
-                "prose": "Edwin Chadwick exposed the cost of filth (1842), John Snow proved cholera was waterborne (1854), and Joseph Bazalgette engineered London’s 83-mile sewer triumph (1858–65)."
+                "date": "July 1858",
+                "title": "The Great Stink Forced Action",
+                "detail": "Heat baked Thames sewage outside Parliament; MPs rushed £3 million in 18 days.",
+                "hinge": "Funded Bazalgette’s sewers."
               },
               {
-                "tab_label": "2. Science",
-                "date": "1861–1883",
-                "badge": "Irrefutable Proof",
-                "color": "#047857",
-                "title": "Pasteur & Koch Destroyed Miasma Excuses",
-                "prose": "Germ Theory (1861) proved dirty water bred deadly microbes, while Portland cement and steam pumps made vast underground sewers technically possible."
+                "date": "1858–1866",
+                "title": "Bazalgette Built 83-Mile Sewers",
+                "detail": "Portland cement tunnels and steam pumps removed sewage; cholera vanished.",
+                "hinge": "Northern towns still lacked rules."
               },
               {
-                "tab_label": "3. Government",
-                "date": "1867–1875",
-                "badge": "Compulsion",
-                "color": "#1d4ed8",
-                "title": "1867 Votes + 1875 Law Ended Laissez-Faire",
-                "prose": "The 1867 Reform Act made slum voters matter, and Disraeli’s compulsory 1875 Public Health Act turned scientific knowledge into legally binding national cleanliness."
+                "date": "1861 & 1867",
+                "title": "Germ Theory & Working-Class Votes",
+                "detail": "Pasteur proved microbes caused illness; 1867 gave urban working men votes.",
+                "hinge": "Parties competed on sanitary reform."
+              },
+              {
+                "date": "1875",
+                "title": "Compulsory Public Health Acts",
+                "detail": "Disraeli forced councils to supply clean water, sewers, and inspectors—ending laissez-faire."
               }
-            ]
+            ],
+            "layout": "domino",
+            "eyebrow": "Ending Laissez-Faire",
+            "title": "How 1858–1875 Ended Laissez-Faire",
+            "placement": "post_stage_5",
+            "prose_hash": "d5ecaf245dd8"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Together, the reforms of 1875 marked the decisive <strong>end of laissez-faire</strong> in British public health. Parliament had finally accepted that protecting ordinary citizens from preventable disease outweighed landlords’ freedom to rent filthy slums or dodge local taxes. Over the next twenty-five years, councils across Britain built reservoirs, piped clean water into working-class streets, paved muddy lanes, and replaced overflowing cesspits with flushed sewers.</p>\n<p><span class=\"para-ref\">[5.2]</span> The results were unmistakable. Cholera vanished permanently from Britain, typhoid and scarlet fever deaths fell steeply, and average British life expectancy climbed from forty in 1850 to nearly fifty by 1900. Yet clean streets alone could not cure poverty, hunger, or unaffordable doctors’ bills. That unfinished battle set the stage for twentieth-century poverty surveys, Liberal Social Reforms, and the NHS.</p>"
         }
@@ -20708,45 +20675,34 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Looking back across a thousand years shows that none of AQA’s seven factors acted in isolation. In medieval Britain, <strong>Superstition and Religion</strong> preserved books and built hospitals yet kept Galen unchallenged. From 1500 onwards, <strong>Role of the Individual</strong> (Vesalius, Paré, Harvey, Hunter, Jenner, Snow, Lister, Fleming, Bevan) shattered old dogmas. They relied on <strong>Communication</strong>—the printing press, <em>The Lancet</em>, and <em>Punch</em>—to spread discoveries.</p>\n<p><span class=\"para-ref\">[5.2]</span> Above all, four modern forces interlocked to transform British health. <strong>Chance</strong> supplied lucky sparks (Paré’s oil, Pasteur’s weak germs, Fleming’s mould), while <strong>War</strong> acted as a fierce accelerator (WWI blood banks, Gillies, McIndoe, WWII penicillin). Yet <strong>Science and Technology</strong> supplied the decisive breakthroughs from Germ Theory to DNA and scanners. Finally, <strong>Government</strong> provided the compulsory laws and funding (1875 Act, 1948 NHS) that delivered modern medicine to all.</p>",
           "prose_hash": "9293c8c84f",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "AQA Paper 2A Q4 Master Framework",
-            "title": "Weighing All Seven AQA Factors Across c1000–Present",
-            "default_index": 0,
-            "caption": "Review how AQA’s 7 named factors supported or hindered one another across all four Parts of the course.",
-            "steps": [
+            "cards": [
               {
-                "tab_label": "1. Science & Tech",
-                "date": "Core Driver",
-                "badge": "Breakthroughs",
-                "color": "#047857",
-                "title": "Science & Technology Unlocked True Causes & Cures",
-                "prose": "Microscopes enabled Pasteur (1861) and Koch (1876–83), Portland cement built Bazalgette’s sewers, and physics/computing delivered X-rays, DNA (1953), CT/MRI scanners, and keyhole robots."
+                "badge": "Religion & Chance",
+                "summary": "Religion built hospitals yet protected Galen; chance sparked Paré’s oil, Pasteur’s weak germs, and Fleming’s mould.",
+                "title": "Superstition, Religion & Chance"
               },
               {
-                "tab_label": "2. Government",
-                "date": "National Scale",
-                "badge": "Funding & Law",
-                "color": "#1d4ed8",
-                "title": "Government Turned Breakthroughs Into Universal Care",
-                "prose": "Moving from weak 1388 laws and Victorian laissez-faire to the 1853 Vaccination Act, compulsory 1875 Public Health Act, 1906–11 Liberal Reforms, 1948 NHS, and 2007 smoking ban."
+                "badge": "People & Print",
+                "summary": "Pioneers from Vesalius to Bevan relied on printing, The Lancet, and Punch to spread new ideas.",
+                "title": "Individuals & Communication"
               },
               {
-                "tab_label": "3. Individuals & Comm.",
-                "date": "Sparks & Spread",
-                "badge": "Catalysts",
-                "color": "#b45309",
-                "title": "Role of the Individual & Communication",
-                "prose": "Pioneers (Arderne, Vesalius, Harvey, Hunter, Jenner, Snow, Lister, Fleming, Bevan) relied on communication—Islamic translations, printing press, Royal Society, The Lancet, and Punch."
+                "badge": "War & Science",
+                "summary": "War accelerated blood banks, Gillies, McIndoe, and penicillin; science delivered Germ Theory, DNA, and modern scanners.",
+                "title": "War & Science / Technology"
               },
               {
-                "tab_label": "4. War, Chance & Religion",
-                "date": "Accelerators & Limits",
-                "badge": "Context",
-                "color": "#b91c1c",
-                "title": "War, Chance & Superstition / Religion",
-                "prose": "Religion built 1,100 medieval hospitals yet froze Galen; Chance sparked Paré (1536), Pasteur (1879), and Fleming (1928); War drove Paré, Boer reforms, WWI blood banks, WWII penicillin, and Beveridge."
+                "badge": "Law & Funding",
+                "summary": "Compulsory laws and state funding—like the 1875 Act and 1948 NHS—turned breakthroughs into care for all.",
+                "title": "Government Action"
               }
-            ]
+            ],
+            "discussion_prompt": "Which factor acted as the single biggest driver of change between 1000 and today: Science, Government, or Individuals?",
+            "layout": "matrix",
+            "eyebrow": "AQA Factor Synthesis",
+            "title": "How Seven Factors Interlocked Across 1,000 Years",
+            "placement": "stage",
+            "prose_hash": "9293c8c84f84"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Looking back across a thousand years shows that none of AQA’s seven factors acted in isolation. In medieval Britain, <strong>Superstition and Religion</strong> preserved books and built hospitals yet kept Galen unchallenged. From 1500 onwards, <strong>Role of the Individual</strong> (Vesalius, Paré, Harvey, Hunter, Jenner, Snow, Lister, Fleming, Bevan) shattered old dogmas. They relied on <strong>Communication</strong>—the printing press, <em>The Lancet</em>, and <em>Punch</em>—to spread discoveries.</p>\n<p><span class=\"para-ref\">[5.2]</span> Above all, four modern forces interlocked to transform British health. <strong>Chance</strong> supplied lucky sparks (Paré’s oil, Pasteur’s weak germs, Fleming’s mould), while <strong>War</strong> acted as a fierce accelerator (WWI blood banks, Gillies, McIndoe, WWII penicillin). Yet <strong>Science and Technology</strong> supplied the decisive breakthroughs from Germ Theory to DNA and scanners. Finally, <strong>Government</strong> provided the compulsory laws and funding (1875 Act, 1948 NHS) that delivered modern medicine to all.</p>"
         }
