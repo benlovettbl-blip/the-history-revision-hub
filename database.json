@@ -495973,7 +495973,7 @@
                 "question": "Who were the three rival claimants fighting for the English crown?",
                 "para_ref": "[1.2]",
                 "paraRef": "[1.2]",
-                "prose_hash": "95df87891f"
+                "prose_hash": "b2969d05e5"
               },
               {
                 "step": 3,
@@ -496273,7 +496273,7 @@
             {
               "act": 2,
               "title": "The Three Claimants (1066)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In spring 1066, **Halley’s Comet** blazed across the night sky like a fiery warning as two foreign rulers challenged King Harold II. Across the Channel, **Duke William of Normandy** claimed Edward had promised him England in 1051. William also insisted that Harold had sworn on **holy relics**—sacred saints’ bones—in 1064.</p><p class=\"prose-p\">Backed by **Pope Alexander II**’s papal banner, William built a huge invasion fleet in Normandy. Meanwhile in Scandinavia, feared Viking king **Harald Hardrada** of Norway claimed the crown under an older royal pact. Threatened from two directions, Harold mobilised England’s armies at once.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In spring 1066, **Halley’s Comet** blazed across the night sky like a fiery omen as two foreign rulers challenged King Harold II. Across the Channel, **Duke William of Normandy** claimed Edward had promised him England in 1051. William also insisted Harold had sworn an oath on **holy relics** in 1064.</p><p class=\"prose-p\">Backed by **Pope Alexander II**’s papal banner, William built a huge invasion fleet in Normandy. Meanwhile in Scandinavia, feared Viking warrior **Harald Hardrada** of Norway claimed the crown under an older royal pact. Facing two threats, Harold mobilised England’s armies at once.</p>",
               "image": "/images/medieval_england/plate_1_1_bayeux_edward_confessor.jpg",
               "image_alt": "Opening scene of the Bayeux Tapestry inscribed EDVVARD REX showing crowned King Edward the Confessor enthroned inside Westminster palace conferring with Harold Godwinson",
               "caption": "Bayeux Tapestry Scene 1 (EDVVARD REX, c. 1070s, Musée de la Tapisserie de Bayeux): King Edward the Confessor enthroned in royal council with Harold Godwinson before the 1066 succession crisis erupted.",
@@ -496320,7 +496320,7 @@
                 },
                 "source_context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship."
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In spring 1066, **Halley’s Comet** blazed across the night sky like a fiery warning as two foreign rulers challenged King Harold II. Across the Channel, **Duke William of Normandy** claimed Edward had promised him England in 1051. William also insisted that Harold had sworn on **holy relics**—sacred saints’ bones—in 1064.</p><p class=\"prose-p\">Backed by **Pope Alexander II**’s papal banner, William built a huge invasion fleet in Normandy. Meanwhile in Scandinavia, feared Viking king **Harald Hardrada** of Norway claimed the crown under an older royal pact. Threatened from two directions, Harold mobilised England’s armies at once.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In spring 1066, **Halley’s Comet** blazed across the night sky like a fiery omen as two foreign rulers challenged King Harold II. Across the Channel, **Duke William of Normandy** claimed Edward had promised him England in 1051. William also insisted Harold had sworn an oath on **holy relics** in 1064.</p><p class=\"prose-p\">Backed by **Pope Alexander II**’s papal banner, William built a huge invasion fleet in Normandy. Meanwhile in Scandinavia, feared Viking warrior **Harald Hardrada** of Norway claimed the crown under an older royal pact. Facing two threats, Harold mobilised England’s armies at once.</p>"
             },
             {
               "act": 3,
@@ -497605,7 +497605,7 @@
               "model_sentence": "Harold's crown was immediately challenged by Duke William, who cited sacred oaths on holy relics, and Harald Hardrada's invasion fleet, forcing a desperate two-front defence.",
               "modelSentence": "Harold's crown was immediately challenged by Duke William, who cited sacred oaths on holy relics, and Harald Hardrada's invasion fleet, forcing a desperate two-front defence.",
               "question": "Who were the three rival claimants fighting for the English crown?",
-              "prose_hash": "95df87891f"
+              "prose_hash": "b2969d05e5"
             },
             {
               "stage": 3,
@@ -498007,7 +498007,7 @@
                 "question": "Why did the Normans replace wooden forts with giant stone keeps?",
                 "para_ref": "[2.3]",
                 "paraRef": "[2.3]",
-                "prose_hash": "8c52379a8b"
+                "prose_hash": "80833694e6"
               },
               {
                 "step": 4,
@@ -498033,7 +498033,7 @@
                 "question": "What did the Domesday survey show about who owned English land?",
                 "para_ref": "[2.5]",
                 "paraRef": "[2.5]",
-                "prose_hash": "581cffc534"
+                "prose_hash": "6b5fe099fb"
               }
             ]
           },
@@ -498357,7 +498357,7 @@
               "id": "block_3",
               "decimal": "[2.3]",
               "title": "Stone Keeps and Portchester Castle (1070–1100)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber forts with giant **stone keeps**—thick square towers—to project permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to build a limestone keep rising **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy. Across every shire, white stone towers warned towns that Norman rule was permanent.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square **stone keeps** that withstood fire and projected permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to raise a limestone keep **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy and warned every town that Norman rule was here to stay.</p>",
               "image": "/images/upgraded/ks3-early/med_l2_b2_portchester_keep.jpg",
               "image_alt": "Towering twelfth-century four-storey grey limestone Norman Great Keep of Portchester Castle rising inside third-century Roman flint curtain walls beside Portsmouth Harbour",
               "caption": "The four-storey twelfth-century Norman limestone Great Keep at Portchester Castle, Hampshire: Built inside massive Roman shore-fort walls overlooking Portsmouth Harbour to secure royal supply lines to Normandy and project permanent Norman authority.",
@@ -498384,7 +498384,7 @@
                   "source_context": "At Christmas 1085, William commissioned a complete survey of his kingdom. By August 1086, royal clerks compiled data from every shire, producing an unparalleled administrative record."
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber forts with giant **stone keeps**—thick square towers—to project permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to build a limestone keep rising **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy. Across every shire, white stone towers warned towns that Norman rule was permanent.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square **stone keeps** that withstood fire and projected permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to raise a limestone keep **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy and warned every town that Norman rule was here to stay.</p>"
             },
             {
               "id": "block_4",
@@ -498423,7 +498423,7 @@
               "id": "block_5",
               "decimal": "[2.5]",
               "title": "Feudal Hierarchy and Land Dispossession (1086)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** proved that English landownership had changed hands completely. Dispossessed **Anglo-Saxon thegns**, England’s old local landowners, lost their estates. Over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this **feudal system**—a strict pyramid trading land for loyalty—William owned all England and leased manors to barons for supplying military knights. Twenty years after Hastings, sword, stone, and parchment had remade England forever.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** revealed a sweeping transfer of English landownership. Native **Anglo-Saxon thegns** lost their estates as over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this strict **feudal system**, William legally owned all of England and leased manors to barons in return for military knights. Twenty years after Hastings, sword, stone, and parchment had remade the kingdom forever.</p>",
               "theme_heading": "Feudal Hierarchy and Land Dispossession (1086)",
               "sources": [
                 {
@@ -498448,7 +498448,7 @@
                   "citation": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853), p. 412; Internet Archive (Public Domain)."
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** proved that English landownership had changed hands completely. Dispossessed **Anglo-Saxon thegns**, England’s old local landowners, lost their estates. Over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this **feudal system**—a strict pyramid trading land for loyalty—William owned all England and leased manors to barons for supplying military knights. Twenty years after Hastings, sword, stone, and parchment had remade England forever.</p>",
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** revealed a sweeping transfer of English landownership. Native **Anglo-Saxon thegns** lost their estates as over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this strict **feudal system**, William legally owned all of England and leased manors to barons in return for military knights. Twenty years after Hastings, sword, stone, and parchment had remade the kingdom forever.</p>",
               "concept_widget": {
                 "type": "profile_deck",
                 "eyebrow": "Year 7 Power & Land Control • 1066–1086",
@@ -499590,7 +499590,7 @@
               "model_sentence": "At strategic coastal sites like Portchester, the Normans reused ancient Roman walls, constructing a thick limestone keep and deep warship harbour against French seaborne invasion.",
               "modelSentence": "At strategic coastal sites like Portchester, the Normans reused ancient Roman walls, constructing a thick limestone keep and deep warship harbour against French seaborne invasion.",
               "question": "Why did the Normans replace wooden forts with giant stone keeps?",
-              "prose_hash": "8c52379a8b"
+              "prose_hash": "80833694e6"
             },
             {
               "stage": 4,
@@ -499664,7 +499664,7 @@
               "model_sentence": "Local records such as the Hundred of Fareham survey reveal how English landlords were kicked out, allowing Norman barons to take over the manors and establish feudal dominance.",
               "modelSentence": "Local records such as the Hundred of Fareham survey reveal how English landlords were kicked out, allowing Norman barons to take over the manors and establish feudal dominance.",
               "question": "What did the Domesday survey show about who owned English land?",
-              "prose_hash": "581cffc534"
+              "prose_hash": "6b5fe099fb"
             }
           ],
           "visual_story_sheet": {
@@ -499914,7 +499914,7 @@
                 "question": "Why did King Henry II make his close friend Thomas Becket Archbishop?",
                 "para_ref": "[3.1]",
                 "paraRef": "[3.1]",
-                "prose_hash": "463df9fd79"
+                "prose_hash": "f62ffa080f"
               },
               {
                 "step": 2,
@@ -499927,7 +499927,7 @@
                 "question": "How did Becket change his daily life once he became Archbishop in 1162?",
                 "para_ref": "[3.2]",
                 "paraRef": "[3.2]",
-                "prose_hash": "920e52526b"
+                "prose_hash": "aa8e2d389c"
               },
               {
                 "step": 3,
@@ -499940,7 +499940,7 @@
                 "question": "Why did King Henry II and Becket clash at Clarendon in 1164?",
                 "para_ref": "[3.3]",
                 "paraRef": "[3.3]",
-                "prose_hash": "8a4fb1cf52"
+                "prose_hash": "ae42293f1b"
               },
               {
                 "step": 4,
@@ -499953,7 +499953,7 @@
                 "question": "How did Henry’s angry outburst lead to murder in Canterbury Cathedral?",
                 "para_ref": "[3.4]",
                 "paraRef": "[3.4]",
-                "prose_hash": "96f94774ed"
+                "prose_hash": "ba3042d786"
               },
               {
                 "step": 5,
@@ -499966,7 +499966,7 @@
                 "question": "Why did King Henry II walk barefoot through Canterbury in 1174?",
                 "para_ref": "[3.5]",
                 "paraRef": "[3.5]",
-                "prose_hash": "f295f7bed6"
+                "prose_hash": "081be287e6"
               }
             ]
           },
@@ -500079,7 +500079,7 @@
               "id": "block_1",
               "decimal": "[3.1]",
               "title": "Worldly Chancellor to Archbishop (1154–1162)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Crowned in **1154**, energetic young **King Henry II** appointed his close hunting friend **Thomas Becket** as **Lord Chancellor**, his chief minister. A London merchant’s son, Becket wore fine silk robes, hosted grand feasts, and enforced royal orders strictly across England.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome rather than Westminster, weakening royal justice at home. After elderly **Archbishop Theobald** died in 1161, Henry made Becket **Archbishop of Canterbury**. He hoped for an easy puppet to unite church and crown authority.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **1154**, the energetic young **King Henry II** appointed his close hunting and drinking friend, **Thomas Becket**, as **Lord Chancellor** of England. Wearing fine silk robes, hosting lavish feasts, and enforcing royal orders ruthlessly, the London merchant’s son proved himself the king’s most trusted minister.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome rather than Westminster, weakening royal justice inside England. After **Archbishop Theobald** died in 1161, Henry made Becket **Archbishop of Canterbury**. He hoped an easy puppet would unite Church and Crown under royal control.</p>",
               "image_alt": "Thirteenth-century illuminated manuscript miniature from The Becket Leaves (BL Loan MS 88 f. 2v) showing crowned Kings Henry II and Louis VII on horseback on the left confronting mitred Archbishop Thomas Becket on horseback on the right",
               "caption": "The Becket Leaves (c. 1220–1240, British Library Loan MS 88, f. 2v): Thirteenth-century illumination depicting crowned King Henry II (left) confronting his former friend and Chancellor, Archbishop Thomas Becket (right).",
               "theme_heading": "Worldly Chancellor to Archbishop (1154–1162)",
@@ -500106,14 +500106,14 @@
                   "citation": "William of Canterbury, Miracula S. Thomae (c. 1172–1177), trans. Edwin A. Abbott, St. Thomas of Canterbury, Vol. II (London: A. & C. Black, 1898), p. 219; Internet Archive (Public Domain)."
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Crowned in **1154**, energetic young **King Henry II** appointed his close hunting friend **Thomas Becket** as **Lord Chancellor**, his chief minister. A London merchant’s son, Becket wore fine silk robes, hosted grand feasts, and enforced royal orders strictly across England.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome rather than Westminster, weakening royal justice at home. After elderly **Archbishop Theobald** died in 1161, Henry made Becket **Archbishop of Canterbury**. He hoped for an easy puppet to unite church and crown authority.</p>",
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In **1154**, the energetic young **King Henry II** appointed his close hunting and drinking friend, **Thomas Becket**, as **Lord Chancellor** of England. Wearing fine silk robes, hosting lavish feasts, and enforcing royal orders ruthlessly, the London merchant’s son proved himself the king’s most trusted minister.</p><p class=\"prose-p\">Yet separate Church courts answered to the Pope in Rome rather than Westminster, weakening royal justice inside England. After **Archbishop Theobald** died in 1161, Henry made Becket **Archbishop of Canterbury**. He hoped an easy puppet would unite Church and Crown under royal control.</p>",
               "image": "/images/ks3_med7/med7_l3_b0_henry_ii_and_becket_leaves.jpg"
             },
             {
               "id": "block_2",
               "decimal": "[3.2]",
               "title": "Becket’s Metamorphosis and Spiritual Allegiance (1162)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Crowned with holy oil as Archbishop in June **1162**, Becket stunned the court by resigning the **Chancellorship** at once. Throwing off his fine silk robes, he secretly wore a scratchy **goat hairshirt** infested with lice beneath his vestments.</p><p class=\"prose-p\">Every dawn inside cold stone cloisters at Canterbury, Becket knelt to wash the feet of **thirteen paupers**—poor beggars—before praying in tears. Declaring his highest loyalty belonged to God and the **Pope in Rome**, Henry’s old friend became a fearless champion of Church independence.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In June **1162**, Becket was **consecrated** as Archbishop and stunned the king by resigning the **Chancellorship** at once. Throwing off his fine silk robes, he secretly wore a scratchy **goat hairshirt** infested with lice beneath his vestments.</p><p class=\"prose-p\">Every dawn inside Canterbury’s cold stone cloisters, Becket knelt to wash the feet of **thirteen paupers** before praying in tears. Declaring supreme allegiance to God and the **Pope in Rome**, Henry’s old friend placed Catholic Church authority above the English Crown.</p>",
               "image": "/images/upgraded/ks3-early/med_l3_b1_becket_leaves_pope.jpg",
               "image_alt": "Thirteenth-century illuminated miniature from The Becket Leaves showing Archbishop Thomas Becket on horseback embracing Pope Alexander III while an attendant holds the archiepiscopal cross",
               "caption": "The Becket Leaves (c. 1220–1240, British Library Loan MS 88): Consecrated Archbishop of Canterbury in June 1162, Thomas Becket cast off royal luxury and pledged supreme spiritual obedience to Pope Alexander III.",
@@ -500143,13 +500143,13 @@
                   "studio_voice_label": "Edward Grim (1162)"
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Crowned with holy oil as Archbishop in June **1162**, Becket stunned the court by resigning the **Chancellorship** at once. Throwing off his fine silk robes, he secretly wore a scratchy **goat hairshirt** infested with lice beneath his vestments.</p><p class=\"prose-p\">Every dawn inside cold stone cloisters at Canterbury, Becket knelt to wash the feet of **thirteen paupers**—poor beggars—before praying in tears. Declaring his highest loyalty belonged to God and the **Pope in Rome**, Henry’s old friend became a fearless champion of Church independence.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In June **1162**, Becket was **consecrated** as Archbishop and stunned the king by resigning the **Chancellorship** at once. Throwing off his fine silk robes, he secretly wore a scratchy **goat hairshirt** infested with lice beneath his vestments.</p><p class=\"prose-p\">Every dawn inside Canterbury’s cold stone cloisters, Becket knelt to wash the feet of **thirteen paupers** before praying in tears. Declaring supreme allegiance to God and the **Pope in Rome**, Henry’s old friend placed Catholic Church authority above the English Crown.</p>"
             },
             {
               "id": "block_3",
               "decimal": "[3.3]",
               "title": "The Constitutions of Clarendon and Criminous Clerks (1164)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their quarrel centred on Church courts governed by Catholic **Canon Law**, the Church’s own legal system. Those courts banned bloodshed and punished serious crimes only with **defrocking**—stripping a priest of his post—or a pilgrimage. Under **Benefit of Clergy**, literate churchmen whom Henry called **\"criminous clerks\"** escaped royal hanging simply by reading a Latin verse.</p><p class=\"prose-p\">In January 1164, Henry issued the **Constitutions of Clarendon** to force defrocked priests before royal judges. Becket refused to seal those rules and fled across the Channel into six years of exile in France.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their quarrel ignited over separate Church courts governed by **Canon Law**. Those courts forbade shedding blood and punished violent crimes only with **defrocking** or a pilgrimage. Claiming **Benefit of Clergy**, literate churchmen whom Henry called **\"criminous clerks\"** escaped royal hanging simply by reading a Latin psalm.</p><p class=\"prose-p\">In January 1164, Henry summoned the bishops and issued the **Constitutions of Clarendon**, demanding royal trials for defrocked priests. Becket furiously refused to seal the document and fled across the Channel into six years of exile in France.</p>",
               "theme_heading": "The Constitutions of Clarendon and Criminous Clerks (1164)",
               "sources": [
                 {
@@ -500176,7 +500176,7 @@
                   "studio_voice_label": "The Constitutions of Clarendon (…"
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their quarrel centred on Church courts governed by Catholic **Canon Law**, the Church’s own legal system. Those courts banned bloodshed and punished serious crimes only with **defrocking**—stripping a priest of his post—or a pilgrimage. Under **Benefit of Clergy**, literate churchmen whom Henry called **\"criminous clerks\"** escaped royal hanging simply by reading a Latin verse.</p><p class=\"prose-p\">In January 1164, Henry issued the **Constitutions of Clarendon** to force defrocked priests before royal judges. Becket refused to seal those rules and fled across the Channel into six years of exile in France.</p>",
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their quarrel ignited over separate Church courts governed by **Canon Law**. Those courts forbade shedding blood and punished violent crimes only with **defrocking** or a pilgrimage. Claiming **Benefit of Clergy**, literate churchmen whom Henry called **\"criminous clerks\"** escaped royal hanging simply by reading a Latin psalm.</p><p class=\"prose-p\">In January 1164, Henry summoned the bishops and issued the **Constitutions of Clarendon**, demanding royal trials for defrocked priests. Becket furiously refused to seal the document and fled across the Channel into six years of exile in France.</p>",
               "concept_widget": {
                 "type": "spectrum_slider",
                 "eyebrow": "Year 7 Church vs State Showdown • January 1164",
@@ -500278,7 +500278,7 @@
               "id": "block_4",
               "decimal": "[3.4]",
               "title": "Murder in Canterbury Cathedral (1170)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Returning from exile in **France** in December 1170, Becket **excommunicated** the bishops who had supported King Henry II, expelling them from the Church. Told the news in Normandy, Henry raged, \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Four royal knights treated that angry outburst as an order and crossed the Channel to **Canterbury Cathedral** on **29 December 1170**. Beside the **altar of St Benedict**, Becket refused to yield, and the knights hacked him down on the cathedral stones.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Returning from six years of exile in **France** in December 1170, Becket immediately **excommunicated** the bishops who had backed King Henry II. Told the news at his Christmas court in Normandy, Henry raged: \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Treating that outburst as an order, four royal knights crossed the Channel and burst into **Canterbury Cathedral** at twilight on **29 December 1170**. Beside the **altar of St Benedict**, Becket refused to yield. Monk Edward Grim raised his arm in vain before the knights’ swords hacked Becket down.</p>",
               "image_alt": "Twelfth-century Limoges gilded copper and blue champlevé enamel reliquary casket (châsse) showing four sword-wielding knights striking Archbishop Thomas Becket beside the altar below and his entombment above",
               "caption": "Limoges champlevé enamel and gilt-copper reliquary châsse of Saint Thomas Becket (c. 1190–1200, British Museum / V&A): The lower panel depicts the four Norman knights striking down Becket beside Canterbury’s altar on 29 December 1170, while angels receive the martyr above.",
               "theme_heading": "Murder in Canterbury Cathedral (1170)",
@@ -500304,14 +500304,14 @@
                   "source_context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry."
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Returning from exile in **France** in December 1170, Becket **excommunicated** the bishops who had supported King Henry II, expelling them from the Church. Told the news in Normandy, Henry raged, \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Four royal knights treated that angry outburst as an order and crossed the Channel to **Canterbury Cathedral** on **29 December 1170**. Beside the **altar of St Benedict**, Becket refused to yield, and the knights hacked him down on the cathedral stones.</p>",
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Returning from six years of exile in **France** in December 1170, Becket immediately **excommunicated** the bishops who had backed King Henry II. Told the news at his Christmas court in Normandy, Henry raged: \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Treating that outburst as an order, four royal knights crossed the Channel and burst into **Canterbury Cathedral** at twilight on **29 December 1170**. Beside the **altar of St Benedict**, Becket refused to yield. Monk Edward Grim raised his arm in vain before the knights’ swords hacked Becket down.</p>",
               "image": "/images/ks3_med7/med7_l3_b3_becket_limoges_reliquary_chasse.jpg"
             },
             {
               "id": "block_5",
               "decimal": "[3.5]",
               "title": "Barefoot Royal Penance and Papal Compromise (1174)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Murdering an archbishop inside his own cathedral shocked kings and ordinary believers across Christian Europe. Sick pilgrims soon reported healing miracles at Becket’s bloodstained tomb. **Pope Alexander III** **canonised** him—officially declaring him a saint—just three years later.</p><p class=\"prose-p\">Needing public forgiveness in **July 1174**, King Henry walked barefoot through Canterbury and knelt at the shrine. There he allowed **eighty monks** to scourge, or whip, his bare back with birch rods. Humble penance saved Henry’s crown, yet Church courts kept their privileges intact for nearly four centuries.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>",
               "image": "/images/medieval_england/plate_3_2_henry_ii_penance_becket.jpg",
               "image_alt": "Nineteenth-century engraving showing bare-backed, barefoot King Henry II kneeling in repentance before Thomas Becket’s stone tomb in Canterbury Cathedral as monks raise birch scourges",
               "caption": "King Henry II’s barefoot public penance at Canterbury Cathedral (12 July 1174): Stripped to a woollen penitent’s tunic, Henry knelt at Thomas Becket’s shrine to be whipped by eighty Canterbury monks, forcing the Crown to abandon trials of criminous clerks.",
@@ -500339,7 +500339,7 @@
                   "image_alt": "Full-folio early thirteenth-century illumination from British Library Harley MS 5102 f. 32 showing four mail-clad knights striking kneeling Archbishop Thomas Becket on the head with swords before the altar while clerk Edward Grim holds the cross"
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Murdering an archbishop inside his own cathedral shocked kings and ordinary believers across Christian Europe. Sick pilgrims soon reported healing miracles at Becket’s bloodstained tomb. **Pope Alexander III** **canonised** him—officially declaring him a saint—just three years later.</p><p class=\"prose-p\">Needing public forgiveness in **July 1174**, King Henry walked barefoot through Canterbury and knelt at the shrine. There he allowed **eighty monks** to scourge, or whip, his bare back with birch rods. Humble penance saved Henry’s crown, yet Church courts kept their privileges intact for nearly four centuries.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>"
             }
           ],
           "tasks": [
@@ -501331,7 +501331,7 @@
               "model_sentence": "Henry II appointed his close hunting friend Thomas Becket as Chancellor; Becket enjoyed silk robes and luxury, leading Henry to appoint him Archbishop hoping for a compliant puppet.",
               "modelSentence": "Henry II appointed his close hunting friend Thomas Becket as Chancellor; Becket enjoyed silk robes and luxury, leading Henry to appoint him Archbishop hoping for a compliant puppet.",
               "question": "Why did King Henry II make his close friend Thomas Becket Archbishop?",
-              "prose_hash": "463df9fd79"
+              "prose_hash": "f62ffa080f"
             },
             {
               "stage": 2,
@@ -501368,7 +501368,7 @@
               "model_sentence": "Once consecrated Archbishop in 1162, Becket underwent a radical transformation: he cast off silk robes, donned a scratchy hairshirt, and declared his loyalty only to the Pope in Rome.",
               "modelSentence": "Once consecrated Archbishop in 1162, Becket underwent a radical transformation: he cast off silk robes, donned a scratchy hairshirt, and declared his loyalty only to the Pope in Rome.",
               "question": "How did Becket change his daily life once he became Archbishop in 1162?",
-              "prose_hash": "920e52526b"
+              "prose_hash": "aa8e2d389c"
             },
             {
               "stage": 3,
@@ -501405,7 +501405,7 @@
               "model_sentence": "Henry sought to stop criminous priests escaping punishment in lenient bishop's courts via Benefit of Clergy, demanding royal trials under the Constitutions of Clarendon.",
               "modelSentence": "Henry sought to stop criminous priests escaping punishment in lenient bishop's courts via Benefit of Clergy, demanding royal trials under the Constitutions of Clarendon.",
               "question": "Why did King Henry II and Becket clash at Clarendon in 1164?",
-              "prose_hash": "8a4fb1cf52"
+              "prose_hash": "ae42293f1b"
             },
             {
               "stage": 4,
@@ -501442,7 +501442,7 @@
               "model_sentence": "When Becket excommunicated royal bishops, King Henry exploded in fury; four knights galloped to Canterbury, where their swords struck Becket down at the cathedral altar in 1170.",
               "modelSentence": "When Becket excommunicated royal bishops, King Henry exploded in fury; four knights galloped to Canterbury, where their swords struck Becket down at the cathedral altar in 1170.",
               "question": "How did Henry’s angry outburst lead to murder in Canterbury Cathedral?",
-              "prose_hash": "96f94774ed"
+              "prose_hash": "ba3042d786"
             },
             {
               "stage": 5,
@@ -501479,7 +501479,7 @@
               "model_sentence": "Becket was revered as a holy martyr across Europe; in 1174, King Henry performed public penance, walking barefoot and enduring whipping from monks while church courts remained intact.",
               "modelSentence": "Becket was revered as a holy martyr across Europe; in 1174, King Henry performed public penance, walking barefoot and enduring whipping from monks while church courts remained intact.",
               "question": "Why did King Henry II walk barefoot through Canterbury in 1174?",
-              "prose_hash": "f295f7bed6"
+              "prose_hash": "081be287e6"
             }
           ],
           "visual_story_sheet": {
@@ -501768,7 +501768,7 @@
                 "question": "What new legal right did Clause 39 of Magna Carta establish in 1215?",
                 "para_ref": "[4.4]",
                 "paraRef": "[4.4]",
-                "prose_hash": "78e9cf2584"
+                "prose_hash": "b4f0c6206c"
               },
               {
                 "step": 5,
@@ -501781,7 +501781,7 @@
                 "question": "Why did civil war break out right after Magna Carta was sealed?",
                 "para_ref": "[4.5]",
                 "paraRef": "[4.5]",
-                "prose_hash": "8ca1becd29"
+                "prose_hash": "9d7a87ba93"
               }
             ]
           },
@@ -502051,7 +502051,7 @@
             {
               "act": 4,
               "title": "The Clauses of Runnymede (15 June 1215)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> With the capital in rebel hands, King John met the armed barons on 15 June 1215 at **Runnymede** beside the **River Thames**. Cornered in the water-meadow, John sealed **Magna Carta**—Latin for the ‘Great Charter’—containing 63 clauses. Several rules banned unfair fines and protected wealthy widows from being forced into unwanted remarriages.</p><p class=\"prose-p\">Crucially, **Clause 39** promised that no free man could be imprisoned without lawful judgement of his equals. Written for wealthy barons, that famous promise placed even the English king beneath the law.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> With the capital in rebel hands, King John met the armed barons on 15 June 1215 at **Runnymede** beside the **River Thames**. Cornered in the water-meadow, John sealed **Magna Carta**, the ‘Great Charter’ of 63 clauses. Several rules banned unfair fines and protected wealthy widows from forced remarriages.</p><p class=\"prose-p\">Crucially, **Clause 39** promised that no free man could be imprisoned without lawful judgement of his equals or the law of the land. Written for wealthy barons, that famous promise placed even the English king beneath the law.</p>",
               "image": "/images/ks3_med7/med7_l4_b3_king_john_magna_carta_runnymede_1215.jpg",
               "image_alt": "1864 colour wood-engraving by James William Edmund Doyle and Edmund Evans showing King John seated in crimson mantle at a cloth-draped table at Runnymede affixing his assent to Magna Carta before Archbishop Stephen Langton and mail-clad rebel barons",
               "caption": "James William Edmund Doyle, John Signs the Great Charter (A Chronicle of England, 1864): Surrounded by armed rebel barons led by Robert Fitzwalter and Archbishop Stephen Langton at Runnymede on 15 June 1215, King John grants the 63 clauses of Magna Carta.",
@@ -502100,12 +502100,12 @@
                 "source_context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
                 "image_alt": "High-resolution photograph of the original 15 June 1215 Latin sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106) densely inscribed in iron-gall chancery script"
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> With the capital in rebel hands, King John met the armed barons on 15 June 1215 at **Runnymede** beside the **River Thames**. Cornered in the water-meadow, John sealed **Magna Carta**—Latin for the ‘Great Charter’—containing 63 clauses. Several rules banned unfair fines and protected wealthy widows from being forced into unwanted remarriages.</p><p class=\"prose-p\">Crucially, **Clause 39** promised that no free man could be imprisoned without lawful judgement of his equals. Written for wealthy barons, that famous promise placed even the English king beneath the law.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> With the capital in rebel hands, King John met the armed barons on 15 June 1215 at **Runnymede** beside the **River Thames**. Cornered in the water-meadow, John sealed **Magna Carta**, the ‘Great Charter’ of 63 clauses. Several rules banned unfair fines and protected wealthy widows from forced remarriages.</p><p class=\"prose-p\">Crucially, **Clause 39** promised that no free man could be imprisoned without lawful judgement of his equals or the law of the land. Written for wealthy barons, that famous promise placed even the English king beneath the law.</p>"
             },
             {
               "act": 5,
               "title": "Civil War and the Survival of the Charter (1215–1225)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Runnymede brought immediate civil war rather than peace across England. Within ten weeks, John persuaded **Pope Innocent III** to annul—officially cancel—Magna Carta as an illegal bargain forced at sword-point. Furious rebel barons invited **Prince Louis of France** to invade England and claim the crown in 1216.</p><p class=\"prose-p\">In October 1216, fast tides swallowed John’s treasure carts in the Wash days before the feverish king died. Wise regent **William Marshal** swiftly reissued **Magna Carta** for nine-year-old **Henry III**, turning a failed peace deal into a lasting limit on royal power.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Runnymede brought immediate civil war rather than peace across England. Within ten weeks, John persuaded **Pope Innocent III** to annul **Magna Carta** as an illegal bargain forced at sword-point. Furious rebel barons invited **Prince Louis of France** to invade England and claim the crown in 1216.</p><p class=\"prose-p\">In October 1216, fast tides swallowed John’s treasure carts in the Wash days before the feverish king died. Wise regent **William Marshal** swiftly reissued the charter for nine-year-old **Henry III**, turning a failed peace deal into a lasting limit on royal power.</p>",
               "sources": [
                 {
                   "id": "medieval_england_l4_src_e",
@@ -502150,7 +502150,7 @@
                 "source_context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
                 "image_alt": "Exterior view of the towering twelfth-century stone Great Keep of Rochester Castle in Kent showing its square Norman turrets alongside the rebuilt cylindrical turret where King John undermined the corner in 1215"
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Runnymede brought immediate civil war rather than peace across England. Within ten weeks, John persuaded **Pope Innocent III** to annul—officially cancel—Magna Carta as an illegal bargain forced at sword-point. Furious rebel barons invited **Prince Louis of France** to invade England and claim the crown in 1216.</p><p class=\"prose-p\">In October 1216, fast tides swallowed John’s treasure carts in the Wash days before the feverish king died. Wise regent **William Marshal** swiftly reissued **Magna Carta** for nine-year-old **Henry III**, turning a failed peace deal into a lasting limit on royal power.</p>",
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Runnymede brought immediate civil war rather than peace across England. Within ten weeks, John persuaded **Pope Innocent III** to annul **Magna Carta** as an illegal bargain forced at sword-point. Furious rebel barons invited **Prince Louis of France** to invade England and claim the crown in 1216.</p><p class=\"prose-p\">In October 1216, fast tides swallowed John’s treasure carts in the Wash days before the feverish king died. Wise regent **William Marshal** swiftly reissued the charter for nine-year-old **Henry III**, turning a failed peace deal into a lasting limit on royal power.</p>",
               "image": "/images/ks3_med7/med7_l4_b4_dover_castle_barons_war_1216.jpg",
               "image_alt": "Massive square twelfth-century ragstone Great Tower keep and corner turrets of Dover Castle standing beneath a clear blue sky in Kent",
               "caption": "The Great Tower Keep of Dover Castle, Kent: Besieged by French Prince Louis and rebel barons during the 1216 First Barons’ War after Pope Innocent III annulled Magna Carta, before King John’s death allowed regent William Marshal to reissue the charter for nine-year-old Henry III."
@@ -503183,7 +503183,7 @@
               "model_sentence": "In May 1215, rebel barons drew their swords and captured London, forcing John to seal Magna Carta at Runnymede, guaranteeing that no freeman could be imprisoned without fair trial.",
               "modelSentence": "In May 1215, rebel barons drew their swords and captured London, forcing John to seal Magna Carta at Runnymede, guaranteeing that no freeman could be imprisoned without fair trial.",
               "question": "What new legal right did Clause 39 of Magna Carta establish in 1215?",
-              "prose_hash": "78e9cf2584"
+              "prose_hash": "b4f0c6206c"
             },
             {
               "stage": 5,
@@ -503220,7 +503220,7 @@
               "model_sentence": "John had no intention of honouring the charter; Pope Innocent III annulled it within weeks, sparking the First Barons' War, during which John died of dysentery after losing his baggage in the Wash.",
               "modelSentence": "John had no intention of honouring the charter; Pope Innocent III annulled it within weeks, sparking the First Barons' War, during which John died of dysentery after losing his baggage in the Wash.",
               "question": "Why did civil war break out right after Magna Carta was sealed?",
-              "prose_hash": "8ca1becd29"
+              "prose_hash": "9d7a87ba93"
             }
           ],
           "visual_story_sheet": {
@@ -503537,7 +503537,7 @@
                 "question": "What happened when King Richard II met Wat Tyler’s rebels at Smithfield?",
                 "para_ref": "[5.5]",
                 "paraRef": "[5.5]",
-                "prose_hash": "28c3da0324"
+                "prose_hash": "5cb07fc8d1"
               }
             ]
           },
@@ -504029,7 +504029,7 @@
               "id": "block_5",
               "decimal": "[5.5]",
               "title": "Showdown at Smithfield and the End of Serfdom (1381)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In June 1381, Kentish soldier **Wat Tyler** led over 30,000 peasants and town craftworkers—including London haberdashers—marching into the capital. At Blackheath, radical priest **John Ball** asked, \"When Adam delved and Eve span, who was then the gentleman?\" On 15 June, fourteen-year-old **King Richard II** rode out to Smithfield to meet Tyler.</p><p class=\"prose-p\">During tense talks, London’s Mayor stabbed Tyler dead, yet young Richard rode forward and promised freedom to calm the rebel archers. Although royal judges soon broke those promises and hanged rebel leaders, **Poll Taxes** ended and English serfdom slowly died out.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In June 1381, Kentish soldier **Wat Tyler** led over 30,000 peasants and town craftworkers into London, burning tax rolls and storming the Tower. At Blackheath, radical priest **John Ball** asked, \"When Adam delved and Eve span, who was then the gentleman?\"</p><p class=\"prose-p\">On 15 June, fourteen-year-old **King Richard II** rode out to Smithfield to meet Tyler. During tense talks, London’s Mayor stabbed Tyler dead, yet young Richard rode forward and promised freedom to calm the rebel archers. Although royal judges soon broke those promises and hanged rebel leaders, **Poll Taxes** ended and English serfdom slowly withered away.</p>",
               "image_alt": "1784 copperplate portrait engraving by Richard Godfrey inscribed Sr William Walworth Knt showing Lord Mayor of London William Walworth in fur-trimmed civic robes and gold chain holding the dagger used against Wat Tyler at Smithfield",
               "caption": "Sir William Walworth Holding the Smithfield Dagger (engraved by Richard Godfrey, 1 November 1784, after the Fishmongers’ Hall civic portrait): Depicting the Lord Mayor of London who fatally stabbed rebel leader Wat Tyler during King Richard II’s 15 June 1381 confrontation at Smithfield.",
               "theme_heading": "Showdown at Smithfield and the End of Serfdom (1381)",
@@ -504056,7 +504056,7 @@
                   "image_alt": "Full-folio illuminated miniature from Jean Froissart’s Chroniques (BL Royal MS 18 E I f. 175v, c. 1475–1483) showing Mayor William Walworth striking Wat Tyler with a sword on the left while fourteen-year-old King Richard II rides in blue robes on the right to address the massed peasant archers"
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In June 1381, Kentish soldier **Wat Tyler** led over 30,000 peasants and town craftworkers—including London haberdashers—marching into the capital. At Blackheath, radical priest **John Ball** asked, \"When Adam delved and Eve span, who was then the gentleman?\" On 15 June, fourteen-year-old **King Richard II** rode out to Smithfield to meet Tyler.</p><p class=\"prose-p\">During tense talks, London’s Mayor stabbed Tyler dead, yet young Richard rode forward and promised freedom to calm the rebel archers. Although royal judges soon broke those promises and hanged rebel leaders, **Poll Taxes** ended and English serfdom slowly died out.</p>",
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In June 1381, Kentish soldier **Wat Tyler** led over 30,000 peasants and town craftworkers into London, burning tax rolls and storming the Tower. At Blackheath, radical priest **John Ball** asked, \"When Adam delved and Eve span, who was then the gentleman?\"</p><p class=\"prose-p\">On 15 June, fourteen-year-old **King Richard II** rode out to Smithfield to meet Tyler. During tense talks, London’s Mayor stabbed Tyler dead, yet young Richard rode forward and promised freedom to calm the rebel archers. Although royal judges soon broke those promises and hanged rebel leaders, **Poll Taxes** ended and English serfdom slowly withered away.</p>",
               "image": "/images/ks3_med7/med7_l5_b4_walworth_smithfield_dagger_1381.jpg"
             }
           ],
@@ -505130,7 +505130,7 @@
               "model_sentence": "Under Wat Tyler and radical priest John Ball, peasants swarmed the capital and burned the Savoy Palace; at Smithfield, King Richard II promised concessions before Tyler was struck down by the Mayor of London.",
               "modelSentence": "Under Wat Tyler and radical priest John Ball, peasants swarmed the capital and burned the Savoy Palace; at Smithfield, King Richard II promised concessions before Tyler was struck down by the Mayor of London.",
               "question": "What happened when King Richard II met Wat Tyler’s rebels at Smithfield?",
-              "prose_hash": "28c3da0324"
+              "prose_hash": "5cb07fc8d1"
             }
           ],
           "visual_story_sheet": {
