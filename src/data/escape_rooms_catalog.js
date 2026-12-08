@@ -261,45 +261,6 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
       'article 48 weimar republic game',
     ],
   },
-  {
-    id: 'cme_courtyard',
-    published: false,
-    slug: 'courtyard-of-two-keys-conflict-middle-east',
-    aliases: ['courtyard-of-two-keys', 'middle-east-gcse-game', 'cme-archival-atlas'],
-    emoji: '🗝️',
-    title: 'Courtyard of Two Keys: Two Families, One Land',
-    shortTitle: 'Courtyard of Two Keys',
-    subtitle: '12-Chapter Voiced Dual-Perspective Graphic Novel & Archival Atlas',
-    era: '1914–1995',
-    playtime: '20 mins',
-    category: 'simulation',
-    categoryLabel: 'Story Prototype',
-    badge: 'RESEARCH LAB PROTOTYPE · UNDER REVIEW',
-    accent: '#d9a05b',
-    keyStages: ['GCSE'],
-    isKs2Safe: false,
-    isSensitive: true,
-    defaultUnitId: 'cme_new',
-    featuredUnits: ['cme_new'],
-    boardTags: ['Edexcel GCSE Conflict in the Middle East'],
-    curriculumFocus:
-      'Balfour & Mandate Palestine, 1948, 1967 Six-Day War, 1973 Yom Kippur, Camp David & 1993 Oslo Accords',
-    desc: 'Explore 22 paired Palestinian and Israeli scenes (1914–1995) — switch anytime between animated graphic-novel artwork and authentic archival photographs paired with a clean evidence desk.',
-    coverImage: '/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg',
-    coverPosition: 'center 35%',
-    coverAlt: 'Historic photograph of Damascus Gate in Jerusalem during the British Mandate period',
-    seoTitle:
-      'Courtyard of Two Keys: Conflict in the Middle East (1945–1995) Interactive Atlas | Edexcel GCSE | The History Revision Hub',
-    metaDescription:
-      'Free online Edexcel GCSE Conflict in the Middle East (1945–1995) dual-perspective archival atlas & voiced primary-source exploration covering 1947 UN Partition, 1948, Suez 1956, 1967, 1973, Camp David & Oslo.',
-    keywords: [
-      'conflict in the middle east gcse game',
-      'edexcel gcse middle east revision',
-      'courtyard of two keys history',
-      'israel palestine gcse primary sources',
-      'edexcel option p5 middle east interactive',
-    ],
-  },
 
   // ── 3 KS2 INTERACTIVE ARCHAEOLOGY LABS ───────────────────────────────────────
   {

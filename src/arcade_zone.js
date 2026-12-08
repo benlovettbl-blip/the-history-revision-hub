@@ -170,9 +170,6 @@ function lazyShowcaseMount(loader) {
 }
 
 const SHOWCASE_MOUNTS = {
-  cme_courtyard: lazyShowcaseMount(() =>
-    import('./arcade/games/cme_courtyard/index.js').then((m) => m.mountCmeCourtyard),
-  ),
   quacks: lazyShowcaseMount(() =>
     import('./arcade/games/quacks_and_cures.js').then((m) => m.mountQuacksAndCures),
   ),
@@ -783,11 +780,7 @@ export async function renderArcadeView(options = {}) {
       </header>
     `;
 
-    const activeEscapeLabSlug = activeEscapeMeta
-      ? activeEscapeMeta.category === 'escape'
-        ? 'escape-rooms'
-        : 'story-sims'
-      : '';
+    const activeEscapeLabSlug = activeEscapeMeta ? 'escape-rooms' : '';
     const canRateActivePrototype = Boolean(activeEscapeMeta && isLabFeedbackAllowed());
     const activeProtoFeedbackHtml = canRateActivePrototype
       ? `
@@ -804,17 +797,11 @@ export async function renderArcadeView(options = {}) {
         ${renderLabFeedbackStripHtml({
           labId: activeEscapeLabSlug,
           caseId: activeEscapeMeta.id,
-          title:
-            activeEscapeMeta.id === 'cme_courtyard'
-              ? 'Is this format clear, respectful, and balanced?'
-              : 'How is this prototype working?',
+          title: 'How is this prototype working?',
           compact: true,
           profile: 'prototype',
-          isSensitive: Boolean(activeEscapeMeta.isSensitive || activeEscapeMeta.id === 'cme_courtyard'),
-          reviewNote:
-            activeEscapeMeta.id === 'cme_courtyard'
-              ? 'We are testing whether an interactive dual-perspective format handles Conflict in the Middle East with the seriousness and balance it deserves.'
-              : '',
+          isSensitive: Boolean(activeEscapeMeta.isSensitive),
+          reviewNote: '',
         })}
       </div>
     `

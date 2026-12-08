@@ -397,7 +397,6 @@ export async function renderResearchLabsGallery(options = {}) {
       )
     : [];
   const escapeRoomsList = allowedPrototypes.filter((item) => item.category === 'escape');
-  const storySimsList = allowedPrototypes.filter((item) => item.category !== 'escape');
 
   const urlParams =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
@@ -436,13 +435,7 @@ export async function renderResearchLabsGallery(options = {}) {
                   requestedLabRaw === 'missions') &&
                 escapeRoomsList.length > 0
               ? 'escape'
-              : (requestedLabRaw === 'story-sims' ||
-                    requestedLabRaw === 'story_sims' ||
-                    requestedLabRaw === 'story' ||
-                    requestedLabRaw === 'prototypes') &&
-                  storySimsList.length > 0
-                ? 'story'
-                : 'overview';
+              : 'overview';
   const filterState = {
     activeLab: initialLab,
     stage: String(options.stage || 'all').toUpperCase() === 'KS3'
@@ -548,7 +541,6 @@ export async function renderResearchLabsGallery(options = {}) {
     const isHcutTab = filterState.activeLab === 'hcut';
     const isXarchTab = filterState.activeLab === 'xarch';
     const isEscapeTab = filterState.activeLab === 'escape';
-    const isStoryTab = filterState.activeLab === 'story';
     if (isXarchTab && !filterState.xarchData && !filterState.xarchLoading && !filterState.xarchError) {
       ensureXarchLoaded();
     }
@@ -982,7 +974,7 @@ export async function renderResearchLabsGallery(options = {}) {
     const heroSubtitle = isOverviewTab
       ? `An open pedagogical testbed where teachers, pupils, and enthusiasts try <strong>experimental ways of teaching history</strong> across three clear R&amp;D stages before they join the core Hub. Zero logins — inspect our research &amp; build logs, tap honest feedback, and vote on what we build next.`
       : activeLabMeta?.heroSubtitle || '';
-    const totalLabsCount = 3 + (escapeRoomsList.length > 0 ? 1 : 0) + (storySimsList.length > 0 ? 1 : 0);
+    const totalLabsCount = 3 + (escapeRoomsList.length > 0 ? 1 : 0);
     const heroProgress = isOverviewTab
       ? `${totalLabsCount} Active Labs · 3 R&amp;D Stages`
       : isXarchTab
@@ -991,9 +983,7 @@ export async function renderResearchLabsGallery(options = {}) {
           ? `${hcutCompletedCount} / ${allHcutCases.length} Investigations Completed`
           : isEscapeTab
             ? `${escapeRoomsList.length} Escape Room${escapeRoomsList.length === 1 ? '' : 's'} in Trial`
-            : isStoryTab
-              ? `${storySimsList.length} Story Prototype${storySimsList.length === 1 ? '' : 's'} · Tone &amp; Ethics Review`
-              : `${auditCompletedCount} / ${allCases.length} Audits Completed`;
+            : `${auditCompletedCount} / ${allCases.length} Audits Completed`;
 
     const stageLegendHtml = `
       <div class="hh-rlab-legend-wrap" role="region" aria-label="Research Labs 3-Stage R&amp;D Lifecycle">
@@ -1066,18 +1056,7 @@ export async function renderResearchLabsGallery(options = {}) {
         </div>
         ${testingCalloutHtml}
       `
-          : isStoryTab
-            ? `
-        <div class="hh-rlab-hcut-intro">
-          <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-          <div>
-            <strong>Educator Tone &amp; Ethics Review:</strong>
-            These prototypes carry zero XP or game points. While testing, open <em>Rate Prototype</em> in the top bar (or tap below) to tell us if the format feels respectful, balanced, and historically worthwhile.
-          </div>
-        </div>
-        ${testingCalloutHtml}
-      `
-            : testingCalloutHtml;
+          : testingCalloutHtml;
 
     const xarchPoolBadge = filterState.xarchData ? xarchSources.length.toLocaleString() : '2,056';
     const activeLabSlug = isOverviewTab ? 'research-labs-hub' : activeLabMeta?.labSlug || 'evidence-audit';
@@ -1205,19 +1184,16 @@ export async function renderResearchLabsGallery(options = {}) {
     const featuredHcutCase = allHcutCases[0] || null;
     const featuredEscapeItem =
       escapeRoomsList.find((r) => r.id === 'elizabeth_mary_escape') || escapeRoomsList[0] || null;
-    const featuredStoryItem = storySimsList[0] || null;
 
     const labCountByTab = {
       audit: String(allCases.length),
       xarch: xarchPoolBadge,
       escape: String(escapeRoomsList.length),
       hcut: String(allHcutCases.length),
-      story: String(storySimsList.length),
     };
 
     const visibleRegistryLabs = RESEARCH_LABS_REGISTRY.filter((lab) => {
       if (lab.tabId === 'escape') return escapeRoomsList.length > 0;
-      if (lab.tabId === 'story') return storySimsList.length > 0;
       return true;
     });
 
@@ -1271,20 +1247,6 @@ export async function renderResearchLabsGallery(options = {}) {
           </button>
         `;
       }
-      if (lab.tabId === 'story') {
-        return `
-          ${
-            featuredStoryItem
-              ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch-proto="${escHtml(featuredStoryItem.id)}" data-rlab-proto-unit="${escHtml(featuredStoryItem.defaultUnitId)}">
-                   Open ${escHtml(featuredStoryItem.shortTitle)} <i class="fa-solid fa-play" aria-hidden="true"></i>
-                 </button>`
-              : ''
-          }
-          <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="story">
-            Review Details
-          </button>
-        `;
-      }
       return '';
     };
 
@@ -1335,7 +1297,7 @@ export async function renderResearchLabsGallery(options = {}) {
           <div class="hh-rlab-proto-grid">
             ${items
               .map((item) => {
-                const isUnderReview = item.id === 'cme_courtyard' || Boolean(labMeta?.reviewFlag);
+                const isUnderReview = Boolean(labMeta?.reviewFlag);
                 const coverUrl = item.coverImage ? getAssetUrl(item.coverImage) : '';
                 const tagsHtml = (item.boardTags || [])
                   .slice(0, 3)
@@ -1474,7 +1436,7 @@ export async function renderResearchLabsGallery(options = {}) {
     const activeTabResearchLogHtml =
       !isOverviewTab && activeLabMeta ? renderResearchLogDrawerHtml(activeLabMeta, { compact: false }) : '';
 
-    const showCatalogFilters = !isOverviewTab && !isEscapeTab && !isStoryTab;
+    const showCatalogFilters = !isOverviewTab && !isEscapeTab;
 
     container.innerHTML = `
       <section class="hh-rlab-page" aria-labelledby="hh-rlab-hero-title">
@@ -1544,9 +1506,7 @@ export async function renderResearchLabsGallery(options = {}) {
             ? `${overviewHtml}${labNotesDrawerHtml}`
             : isEscapeTab
               ? `${activeTabResearchLogHtml}${renderPrototypeCardsHtml(escapeRoomsList, activeLabMeta)}`
-              : isStoryTab
-                ? `${activeTabResearchLogHtml}${renderPrototypeCardsHtml(storySimsList, activeLabMeta)}`
-                : `${activeTabResearchLogHtml}${labNotesDrawerHtml}`
+              : `${activeTabResearchLogHtml}${labNotesDrawerHtml}`
         }
 
         ${
@@ -1706,8 +1666,7 @@ export async function renderResearchLabsGallery(options = {}) {
         rawTab === 'overview' ||
         rawTab === 'hcut' ||
         rawTab === 'xarch' ||
-        rawTab === 'escape' ||
-        rawTab === 'story'
+        rawTab === 'escape'
           ? rawTab
           : 'audit';
       if (nextLab === filterState.activeLab) return;

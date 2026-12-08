@@ -1405,16 +1405,6 @@ export default defineConfig({
               priority: 65,
             },
             {
-              name: 'cme-courtyard-data',
-              test: /src[\\/]arcade[\\/]games[\\/]cme_courtyard[\\/](episodes_kt|adventure_immersion_data|directors_cut_data|courtyard_gis_paths)/,
-              priority: 60,
-            },
-            {
-              name: 'cme-courtyard-engine',
-              test: /src[\\/]arcade[\\/]games[\\/]cme_courtyard/,
-              priority: 55,
-            },
-            {
               name: 'chess-club-modes',
               test: /src[\\/]chess_(?:club_modes|data|bots_and_review|play|community|realtime)\.js/,
               priority: 52,

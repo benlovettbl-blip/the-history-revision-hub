@@ -781,9 +781,6 @@ export function initCmeMapHotkeys() {
         window.closeCmeTheaterMapModal();
         return;
       }
-      if (document.querySelector('.cme-ct-root')) {
-        return;
-      }
       if (window.currentUnitId === 'cme_new') {
         const hasLesson =
           typeof window.currentLessonIndex === 'number' &&
@@ -817,33 +814,6 @@ export function initCmeMapHotkeys() {
   });
 }
 
-export function launchCmeCourtyardFromAtlas() {
-  const eraToEp = {
-    '1922': 0,
-    '1947': 1,
-    '1949': 2,
-    '1956': 3,
-    '1967': 6,
-    '1973': 8,
-    '1978': 10,
-    '1982': 10,
-    '1995': 11,
-    live: 11,
-  };
-  const targetEp = eraToEp[currentMapKey] ?? 1;
-  closeCmeTheaterMapModal();
-
-  // If Courtyard of Two Keys is already mounted underneath the Atlas modal, switch chapter seamlessly
-  if (typeof window.jumpCmeCourtyardEpisode === 'function') {
-    window.jumpCmeCourtyardEpisode(targetEp, true);
-    return;
-  }
-
-  if (typeof window.launchUnitArcade === 'function') {
-    window.launchUnitArcade('cme_new', targetEp, 'cme_courtyard');
-  }
-}
-
 // Global window registrations
 window.openCmeTheaterMapModal = openCmeTheaterMapModal;
 window.closeCmeTheaterMapModal = closeCmeTheaterMapModal;
@@ -852,4 +822,3 @@ window.zoomCmeMap = zoomCmeMap;
 window.resetCmeMapZoom = resetCmeMapZoom;
 window.renderFloatingCmeMapButton = renderFloatingCmeMapButton;
 window.removeFloatingCmeMapButton = removeFloatingCmeMapButton;
-window.launchCmeCourtyardFromAtlas = launchCmeCourtyardFromAtlas;

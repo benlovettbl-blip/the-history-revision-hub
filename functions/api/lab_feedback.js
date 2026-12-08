@@ -13,7 +13,6 @@ const VALID_LABS = new Set([
   'historians-cut',
   'cross-archive',
   'escape-rooms',
-  'story-sims',
   'research-labs-hub',
 ]);
 

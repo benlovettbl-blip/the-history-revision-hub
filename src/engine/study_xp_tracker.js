@@ -1343,7 +1343,7 @@ export function initStudyXpTracker() {
     if (['daily_login', 'active_reading', 'browsing', 'recall_blitz', 'literary_reading'].includes(src)) return;
 
     let mode = 'quiz';
-    if (['blitz_enigma', 'cme_courtyard', 'quacks_and_cures', 'weimar_desk'].includes(src)) {
+    if (['blitz_enigma', 'quacks_and_cures', 'weimar_desk'].includes(src)) {
       mode = 'escape_room';
     } else if (src === 'arcade') {
       mode = 'arcade';

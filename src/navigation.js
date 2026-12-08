@@ -1927,12 +1927,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
                       rawLabLower === 'escape' ||
                       rawLabLower === 'missions'
                     ? 'escape-rooms'
-                    : rawLabLower === 'story-sims' ||
-                        rawLabLower === 'story_sims' ||
-                        rawLabLower === 'story' ||
-                        rawLabLower === 'prototypes'
-                      ? 'story-sims'
-                      : 'evidence-audit';
+                    : 'evidence-audit';
           if (normLab === 'overview') {
             url.searchParams.delete('lab');
           } else {
@@ -2129,7 +2124,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
           view: 'research-labs',
           unitId: null,
           shortLabel: 'Research Labs',
-          opts: { lab: escapeMeta?.category === 'escape' ? 'escape-rooms' : 'story-sims' },
+          opts: { lab: 'escape-rooms' },
         };
       }
       const globalNav = document.getElementById('sidebar-global-nav');

@@ -645,7 +645,7 @@
   margin-top: auto;
 }
 
-/* Prototype Cover Cards (Escape Rooms & Story Prototypes) */
+/* Prototype Cover Cards (Escape Rooms) */
 .hh-rlab-proto-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));

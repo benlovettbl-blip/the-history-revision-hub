@@ -221,57 +221,6 @@ export const RESEARCH_LABS_REGISTRY = [
       ],
     },
   },
-  {
-    tabId: 'story',
-    labSlug: 'story-sims',
-    title: 'Interactive Story Prototypes',
-    tabLabel: 'Story Prototypes',
-    icon: 'fa-book-open-reader',
-    iconTone: 'is-rose',
-    stage: 'prototype',
-    reviewFlag: {
-      label: 'Tone & Ethics Review',
-      shortLabel: 'Ethics Review',
-      cssClass: 'is-review',
-    },
-    feedbackProfile: 'prototype',
-    isSensitive: true,
-    reviewNote:
-      'We are testing whether interactive story formats handle Conflict in the Middle East with the seriousness and balance it deserves.',
-    overviewSummary:
-      'Dual-perspective chronicles like Courtyard of Two Keys (Conflict in the Middle East). Zero XP or points — tell us if the tone and balance work.',
-    heroSubtitle:
-      'Experimental dual-perspective chronicles and crisis simulations currently under <strong>active ethical and classroom review</strong>. We are testing whether interactive story formats handle complex, sensitive history with the seriousness and balance it deserves.',
-    testingQuestion:
-      'Does the dual-perspective format with Illustrated/Archival toggle handle Conflict in the Middle East with the seriousness, balance, and statutory impartiality classrooms require?',
-    researchLog: {
-      hypothesis:
-        'Teaching emotive, contested 20th-century history requires showing lived human experience on both sides without gamifying trauma or taking a partisan stance. Courtyard of Two Keys removes all XP and points, pairs Israeli and Palestinian scenes (1914–1995), and lets teachers switch between graphic-novel panels and authentic archival photographs.',
-      grounding: [
-        'Education Act 1996 (ss. 406–407) & DfE Political impartiality in schools (2022, updated Mar 2025): Scenario C balanced, dispassionate presentation of contested modern history.',
-        "Historical Association T.E.A.C.H. Report (2007) & Alison Stephen (Teaching History 120): moving pupils past 'black and white' binaries into evidence-led enquiry.",
-        'Parallel Histories: side-by-side dual-narrative primary source methodology for GCSE learners.',
-        'Solutions Not Sides & Facing History: humanisation, separating governments/factions from civilian communities, and strict zero-XP dignified framing.',
-      ],
-      evolution: [
-        {
-          version: 'v1',
-          date: '2026',
-          note: 'Built initial 12-chapter voiced dual-perspective chronicle (1914–1995) for Edexcel GCSE Option P5.',
-        },
-        {
-          version: 'v2',
-          date: 'Dec 2026',
-          note: 'Removed all XP, points, and arcade framing; added tone & balance educator feedback tags.',
-        },
-        {
-          version: 'v3',
-          date: 'Dec 2026',
-          note: 'Restored 41 graphic-novel scenes alongside an instant Illustrated / Archival Photograph toggle; flagged for active Tone & Ethics Review.',
-        },
-      ],
-    },
-  },
 ];
 
 export const RESEARCH_LAB_BY_TAB = Object.fromEntries(
