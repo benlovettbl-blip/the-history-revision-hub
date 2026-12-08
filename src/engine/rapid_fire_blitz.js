@@ -327,8 +327,15 @@ export async function submitRecallBlitzScore({
   accuracy,
   relicsCount,
   unitId,
+  allowLegacy = false,
 }) {
-  const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(callsign) ? callsign : '';
+  const rawCs = String(callsign || '').trim();
+  const isOfficial = MASTER_HISTORICAL_CALLSIGNS.includes(rawCs);
+  const cleanCallsign = isOfficial
+    ? rawCs
+    : allowLegacy && rawCs && rawCs.toLowerCase() !== 'sophie scholl'
+      ? rawCs
+      : '';
   if (!cleanCallsign) return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
   if (!SIEGE_HOUSES[house]) return { ok: false, error: 'Please select your House.' };
   const cleanPin = String(claimPin || '').replace(/\D/g, '');
@@ -340,7 +347,9 @@ export async function submitRecallBlitzScore({
     return { ok: false, error: 'Score at least 60% first-try accuracy to post to the Leaderboard!' };
   }
 
-  savePupilProfile({ callsign: cleanCallsign, house, yearGroup, claimPin: cleanPin });
+  if (isOfficial) {
+    savePupilProfile({ callsign: cleanCallsign, house, yearGroup, claimPin: cleanPin });
+  }
 
   const local = readLocalRecallBoard();
   const localTag = `${cleanCallsign.toLowerCase()}_${yearGroup}_${house}_${cleanPin}`;
@@ -795,9 +804,11 @@ function finalizeBlitzRunIfNeeded() {
   const completedCleanly = blitzState.masteredOrigIndices.size >= blitzState.totalInitial;
 
   const savedPassport = loadUnifiedPupilPassport(blitzState.isKs2);
+  const activeCallsign = savedPassport.callsign || savedPassport.legacyCallsign || '';
+  const isLegacy = !savedPassport.callsign && Boolean(savedPassport.legacyCallsign);
   const willAutoBankBlitzLadder = Boolean(
     accuracy >= 60 &&
-      savedPassport.callsign &&
+      activeCallsign &&
       /^\d{4}$/.test(savedPassport.claimPin) &&
       !blitzState.lastSubmitStatus?.ok,
   );
@@ -837,7 +848,7 @@ function finalizeBlitzRunIfNeeded() {
   // (Desktop/laptop/Chromebook screens >= 933px have staff-mode-active by default, so gate on logged-in Callsign+PIN.)
   if (willAutoBankBlitzLadder) {
     submitRecallBlitzScore({
-      callsign: savedPassport.callsign,
+      callsign: activeCallsign,
       yearGroup: savedPassport.yearGroup,
       house: savedPassport.house,
       claimPin: savedPassport.claimPin,
@@ -846,12 +857,14 @@ function finalizeBlitzRunIfNeeded() {
       maxCombo: blitzState.maxCombo,
       relicsCount: Object.keys(stats.unlockedRelics || {}).length,
       unitId: blitzState.unitId,
+      allowLegacy: isLegacy,
     }).then((res) => {
       if (!blitzState) return;
       if (res.ok) {
         blitzState.lastSubmitStatus = {
           ok: true,
           autoBanked: true,
+          isLegacy,
           grantedLadderPts: res.grantedLadderPts,
           grantedHousePts: res.grantedHousePts,
           dailyCapped: res.dailyCapped,
@@ -1087,6 +1100,11 @@ function renderEndSummaryHTML() {
           st.dailyCapped
             ? 'Daily point cap reached for today — great extra practice!'
             : `Earned <strong>+${st.grantedLadderPts} Academic Blitz Pts</strong> &amp; <strong>+${st.grantedHousePts} House Pts</strong>!`
+        }
+        ${
+          st.isLegacy
+            ? ` <button type="button" onclick="window.openSchoolRankingsPage ? window.openSchoolRankingsPage({ openPassport: true }) : (window.switchView && window.switchView('rankings'));" style="border:none;background:none;color:#fbbf24;font-weight:800;padding:0;margin-left:6px;cursor:pointer;text-decoration:underline;">Swap to a new Historical Title &rarr;</button>`
+            : ''
         }
       </div>
     `;

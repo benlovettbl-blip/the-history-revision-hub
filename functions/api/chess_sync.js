@@ -1480,6 +1480,18 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     return board;
   }
 
+  async function resolveAcceptedSubmissionCallsign(rawCallsign, boardOverride = null) {
+    const trimmed = String(rawCallsign || '').trim();
+    if (!trimmed || trimmed.toLowerCase() === 'sophie scholl') return '';
+    if (ALLOWED_JOIN_CALLSIGNS.has(trimmed)) return trimmed;
+    const b = boardOverride || (await readAndNormalizeSchoolBoard());
+    const lower = trimmed.toLowerCase();
+    const match = (Array.isArray(b?.entries) ? b.entries : []).find(
+      (e) => e && e.callsign && String(e.callsign).trim().toLowerCase() === lower,
+    );
+    return match ? String(match.callsign).trim() : '';
+  }
+
   async function readAndNormalizeSiegeBoard() {
     let sBoard = await readStoreOrMemory(kv, siegeBoardKey, {
       rebalanceVersion: 3,
@@ -1595,9 +1607,10 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         nextHouseTotals[house] = (nextHouseTotals[house] || 0) + housePts;
       }
 
-      if (ALLOWED_JOIN_CALLSIGNS.has(callsign) && xp > 0) {
+      const cleanName = callsign.trim();
+      if (cleanName && cleanName.toLowerCase() !== 'sophie scholl' && xp > 0) {
         const matchIdx = sEntries.findIndex(
-          (e) => e && e.callsign && e.callsign.toLowerCase() === callsign.toLowerCase(),
+          (e) => e && e.callsign && e.callsign.toLowerCase() === cleanName.toLowerCase(),
         );
         if (matchIdx >= 0) {
           const prev = sEntries[matchIdx];
@@ -1606,12 +1619,12 @@ Return ONLY the spoken script text with no quotes or markdown.`;
             chessPts: (Number(prev.chessPts) || 0) + xp,
             updatedAt: Date.now(),
           };
-        } else {
+        } else if (ALLOWED_JOIN_CALLSIGNS.has(cleanName)) {
           sEntries.push({
             id: `sr_ch_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
-            slotKey: `cs:${callsign.toLowerCase()}::UNSET`,
+            slotKey: `cs:${cleanName.toLowerCase()}::UNSET`,
             pinHash: '',
-            callsign,
+            callsign: cleanName,
             initials: '',
             house,
             yearGroup: 'Y9',
@@ -1729,12 +1742,13 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     multiDeviceFlagAt = 0,
     extraBoardUpdates = null,
   }) {
-    if (!callsign || !ALLOWED_JOIN_CALLSIGNS.has(callsign)) {
+    const cleanCallsign = String(callsign || '').trim();
+    if (!cleanCallsign || cleanCallsign.toLowerCase() === 'sophie scholl') {
       return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
     }
     const board = await readAndNormalizeSchoolBoard();
     const pinHash = await computeDigest(`school_pin_v1:${rawPin}`);
-    const slotKey = computePassportSlotKey(callsign, yearGroup);
+    const slotKey = computePassportSlotKey(cleanCallsign, yearGroup);
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
 
     // Enforce school-wide uniqueness per Historical Callsign: locate ANY existing row with this Callsign
@@ -1744,11 +1758,14 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         (e) =>
           e &&
           e.callsign &&
-          e.callsign.toLowerCase() === callsign.toLowerCase(),
+          e.callsign.toLowerCase() === cleanCallsign.toLowerCase(),
       );
     }
 
     const existingEntry = existingIdx >= 0 ? entries[existingIdx] : null;
+    if (!ALLOWED_JOIN_CALLSIGNS.has(cleanCallsign) && (!existingEntry || source === 'passport')) {
+      return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
+    }
     const isCurrentlyLocked = Boolean(existingEntry && existingEntry.pinHash);
 
     // Returning Player login against an unclaimed handle
@@ -3609,57 +3626,60 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         processedIds: [...processedSet].slice(-300),
       });
 
-      // Mirror Chess Club XP into Whole-School Rankings if Callsign is valid (creates unclaimed PIN slot if new!)
-      if (ALLOWED_JOIN_CALLSIGNS.has(callsign) && ALLOWED_HOUSES.has(house) && (grantedXp > 0 || housePtsAwarded > 0)) {
+      // Mirror Chess Club XP into Whole-School Rankings if Callsign is valid or already on the board (creates unclaimed PIN slot if new)
+      const cleanChessCallsign = String(callsign || '').trim();
+      if (cleanChessCallsign && cleanChessCallsign.toLowerCase() !== 'sophie scholl' && ALLOWED_HOUSES.has(house) && (grantedXp > 0 || housePtsAwarded > 0)) {
         const sBoard = await readAndNormalizeSchoolBoard();
         const sEntries = Array.isArray(sBoard.entries) ? [...sBoard.entries] : [];
         const matchIdx = sEntries.findIndex(
-          (e) => e && e.callsign && e.callsign.toLowerCase() === callsign.toLowerCase(),
+          (e) => e && e.callsign && e.callsign.toLowerCase() === cleanChessCallsign.toLowerCase(),
         );
-        if (matchIdx >= 0) {
-          const prev = sEntries[matchIdx];
-          // Chess XP is tracked strictly on the dedicated Chess tab (never mixed into Academic seasonPts!)
-          sEntries[matchIdx] = {
-            ...prev,
-            chessPts: (Number(prev.chessPts) || 0) + grantedXp,
-            updatedAt: Date.now(),
+        if (matchIdx >= 0 || ALLOWED_JOIN_CALLSIGNS.has(cleanChessCallsign)) {
+          if (matchIdx >= 0) {
+            const prev = sEntries[matchIdx];
+            // Chess XP is tracked strictly on the dedicated Chess tab (never mixed into Academic seasonPts!)
+            sEntries[matchIdx] = {
+              ...prev,
+              chessPts: (Number(prev.chessPts) || 0) + grantedXp,
+              updatedAt: Date.now(),
+            };
+          } else {
+            sEntries.push({
+              id: `sr_ch_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+              slotKey: `cs:${cleanChessCallsign.toLowerCase()}::UNSET`,
+              pinHash: '', // Protected by Reserved Chess Roster until Teacher opens 10-Min Claim Window!
+              callsign: cleanChessCallsign,
+              initials: '',
+              house,
+              yearGroup: 'Y9',
+              seasonPts: 0,
+              weeklyPts: 0,
+              blitzPts: 0,
+              siegePts: 0,
+              studyPts: 0,
+              lessonsRead: 0,
+              chessPts: grantedXp,
+              runs: 1,
+              createdAt: Date.now(),
+              updatedAt: Date.now(),
+            });
+          }
+          const nextHouseTotals = {
+            victory: Number(sBoard.houseTotals?.victory) || 0,
+            warrior: Number(sBoard.houseTotals?.warrior) || 0,
+            dreadnought: Number(sBoard.houseTotals?.dreadnought) || 0,
+            invincible: Number(sBoard.houseTotals?.invincible) || 0,
           };
-        } else {
-          sEntries.push({
-            id: `sr_ch_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
-            slotKey: `cs:${callsign.toLowerCase()}::UNSET`,
-            pinHash: '', // Protected by Reserved Chess Roster until Teacher opens 10-Min Claim Window!
-            callsign,
-            initials: '',
-            house,
-            yearGroup: 'Y9',
-            seasonPts: 0,
-            weeklyPts: 0,
-            blitzPts: 0,
-            siegePts: 0,
-            studyPts: 0,
-            lessonsRead: 0,
-            chessPts: grantedXp,
-            runs: 1,
-            createdAt: Date.now(),
+          if (housePtsAwarded > 0) {
+            nextHouseTotals[house] = (nextHouseTotals[house] || 0) + housePtsAwarded;
+          }
+          await writeStoreAndMemory(kv, schoolBoardKey, {
+            ...sBoard,
+            entries: sEntries,
+            houseTotals: nextHouseTotals,
             updatedAt: Date.now(),
           });
         }
-        const nextHouseTotals = {
-          victory: Number(sBoard.houseTotals?.victory) || 0,
-          warrior: Number(sBoard.houseTotals?.warrior) || 0,
-          dreadnought: Number(sBoard.houseTotals?.dreadnought) || 0,
-          invincible: Number(sBoard.houseTotals?.invincible) || 0,
-        };
-        if (housePtsAwarded > 0) {
-          nextHouseTotals[house] = (nextHouseTotals[house] || 0) + housePtsAwarded;
-        }
-        await writeStoreAndMemory(kv, schoolBoardKey, {
-          ...sBoard,
-          entries: sEntries,
-          houseTotals: nextHouseTotals,
-          updatedAt: Date.now(),
-        });
       }
 
       if ((outcome === 'win' || outcome === 'draw') && ALLOWED_HOUSES.has(house)) {
@@ -4331,7 +4351,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     // Public PIN-Verified Stealth Mode Toggle (Mystery Scholar mask in Top 10)
     if (effectiveAction === 'passport_stealth') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
-      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
       const nextStealth = Boolean(parsedPayload.stealth);
 
@@ -4592,7 +4612,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     // (+5 pts daily login check-in + +15 pts per unique lesson/view explored, max 8 unique pages/day)
     if (effectiveAction === 'study_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
-      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
       const house = String(parsedPayload.house || '').trim().toLowerCase();
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
@@ -4692,7 +4712,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     // Public Anti-Spam Literary Companion Read-Aloud XP (+25 Reading Pts per unique story, max 4 stories/day)
     if (effectiveAction === 'reading_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
-      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
       const house = String(parsedPayload.house || '').trim().toLowerCase();
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
@@ -4796,7 +4816,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     // - Arcade & Escape Rooms: Separate 120 pts/day cap so pure revision always leads.
     if (effectiveAction === 'quiz_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
-      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
       const house = String(parsedPayload.house || '').trim().toLowerCase();
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
@@ -5043,7 +5063,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     // Public Safeguarding-Validated Siege Defense Season Ladder Submission (100% Callsign-Only + 4-digit Claim PIN)
     if (effectiveAction === 'siege_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
-      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
       const house = String(parsedPayload.house || '').trim().toLowerCase();
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
@@ -5224,7 +5244,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     // Public Safeguarding-Validated Recall Blitz Leaderboard Submission (100% Callsign-Only + 4-digit PIN)
     if (effectiveAction === 'recall_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
-      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
       const house = String(parsedPayload.house || '').trim().toLowerCase();
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');

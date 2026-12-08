@@ -44,6 +44,7 @@ import { initShareUtilsGlobals, shareCurrentPage } from './engine/share_utils.js
 import { initIosAudioUnlock } from './engine/ios_audio_unlock.js';
 import { yieldToMain } from './engine/yield_helper.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
+import { MASTER_HISTORICAL_CALLSIGNS } from './data/historical_callsigns.js';
 import { initMobileAppShell } from './mobile_app_shell.js';
 import './mobile_app_shell.css';
 import './mobile_revision_tools.css';
@@ -112,7 +113,9 @@ if (typeof window !== 'undefined') {
       }
     } catch (_) {}
 
-    const hasHandle = Boolean(passport && passport.callsign);
+    const rawCallsign = String(passport?.callsign || '').trim();
+    const hasHandle = Boolean(rawCallsign && rawCallsign.toLowerCase() !== 'sophie scholl');
+    const isLegacyHandle = hasHandle && !MASTER_HISTORICAL_CALLSIGNS.includes(rawCallsign);
     const streakHtml =
       gami.streak > 0 ? `<span class="hh-hp-streak">🔥${gami.streak}d</span>` : '';
 
@@ -126,7 +129,7 @@ if (typeof window !== 'undefined') {
           (e) =>
             e &&
             e.callsign &&
-            e.callsign.toLowerCase() === String(passport.callsign).toLowerCase(),
+            e.callsign.toLowerCase() === rawCallsign.toLowerCase(),
         );
         if (match) {
           seasonPts = Math.max(
@@ -135,7 +138,8 @@ if (typeof window !== 'undefined') {
               (Number(match.blitzPts) || 0) +
                 (Number(match.siegePts) || 0) +
                 (Number(match.quizPts) || 0) +
-                (Number(match.studyPts) || 0),
+                (Number(match.studyPts) || 0) +
+                (Number(match.readingPts) || 0),
             ),
           );
           chessPts = Math.max(0, Math.floor(Number(match.chessPts) || 0));
@@ -144,11 +148,16 @@ if (typeof window !== 'undefined') {
 
       const displayPts = seasonPts > 0 ? seasonPts : chessPts > 0 ? chessPts : gami.xp;
       const ptsSuffix = seasonPts > 0 ? 'pts' : chessPts > 0 ? 'Chess XP' : 'XP';
+      const legacyBadgeHtml = isLegacyHandle
+        ? `<span class="hh-hp-legacy" style="background:#f59e0b;color:#111827;padding:1px 6px;border-radius:999px;font-size:0.68rem;font-weight:800;margin-left:4px;">Swap Title</span>`
+        : '';
 
       btn.classList.add('is-logged-in');
       btn.removeAttribute('aria-label');
-      btn.title = `Logged in as ${passport.callsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
-      textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(passport.callsign)}</span><span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()}<span class="hh-hp-unit"> ${ptsSuffix}</span></span>${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}`;
+      btn.title = isLegacyHandle
+        ? `Logged in as ${rawCallsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix} — your points are still banking! Click to swap to a new Historical Title with zero point loss.`
+        : `Logged in as ${rawCallsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
+      textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(rawCallsign)}</span><span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()}<span class="hh-hp-unit"> ${ptsSuffix}</span></span>${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}${legacyBadgeHtml}`;
     } else {
       btn.classList.remove('is-logged-in');
       if (gami.xp > 0 || gami.streak > 0) {

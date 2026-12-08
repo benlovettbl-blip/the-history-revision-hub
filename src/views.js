@@ -43,6 +43,7 @@ import {
   applySchoolBrandingAndNavGuards,
 } from './engine/school_config.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
+import { MASTER_HISTORICAL_CALLSIGNS } from './data/historical_callsigns.js';
 import { getCleanPathForLesson as buildCleanLessonPath } from './data/seo_routes.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import './engine/modals.js'; // Side-effect: registers window.renderQuizQuestion, openGallery, etc.
@@ -91,9 +92,11 @@ export function renderDashboard() {
   try {
     savedPassport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
   } catch (_) {}
-  const hasPassportClaimed = Boolean(savedPassport && savedPassport.callsign);
+  const rawPassportCallsign = String(savedPassport?.callsign || '').trim();
+  const hasPassportClaimed = Boolean(rawPassportCallsign && rawPassportCallsign.toLowerCase() !== 'sophie scholl');
+  const isLegacyPassport = hasPassportClaimed && !MASTER_HISTORICAL_CALLSIGNS.includes(rawPassportCallsign);
   const passportLabel = hasPassportClaimed
-    ? `${savedPassport.callsign} • ${savedPassport.yearGroup || ''}`
+    ? `${rawPassportCallsign} • ${savedPassport.yearGroup || ''}`
     : '';
 
   let isChallengeDismissed = false;
@@ -116,14 +119,16 @@ export function renderDashboard() {
         </div>
         <p class="hh-rail-challenge-copy">
           ${
-            hasPassportClaimed
-              ? `Playing as <strong>${passportLabel}</strong> &mdash; earn points via Quizzing, Rapid Blitz &amp; Siege Defense to hold <strong>#1</strong> by term end.`
-              : `Pick a Historical Callsign, earn points via <strong>Quizzing</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong>, and hold <strong>#1</strong> to win a <strong>Large Chocolate Bar</strong>.`
+            isLegacyPassport
+              ? `Playing as <strong>${passportLabel}</strong> &mdash; your points are still banking safely! Swap to a new Historical Title whenever you’re ready (all points &amp; PIN carry straight across).`
+              : hasPassportClaimed
+                ? `Playing as <strong>${passportLabel}</strong> &mdash; earn points via Quizzing, Rapid Blitz &amp; Siege Defense to hold <strong>#1</strong> by term end.`
+                : `Pick a Historical Callsign, earn points via <strong>Quizzing</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong>, and hold <strong>#1</strong> to win a <strong>Large Chocolate Bar</strong>.`
           }
         </p>
         <button type="button" class="hh-rail-challenge-cta" onclick="window.switchView ? window.switchView('rankings') : (window.openSchoolRankingsModal && window.openSchoolRankingsModal());">
           <i class="fa-solid fa-trophy"></i>
-          <span>${hasPassportClaimed ? 'View School Rankings' : 'Claim Handle &amp; Rankings'}</span>
+          <span>${isLegacyPassport ? 'Swap Title &amp; View Rankings' : hasPassportClaimed ? 'View School Rankings' : 'Claim Handle &amp; Rankings'}</span>
         </button>
       </div>
   `

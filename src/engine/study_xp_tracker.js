@@ -18,6 +18,7 @@ import {
   fetchWholeSchoolRankings,
   formatOrdinalRank,
   getCallsignDossierSync,
+  getEffectiveBankingCallsign,
   loadCallsignDossiers,
   loadUnifiedPupilPassport,
   readLocalSchoolBoard,
@@ -64,8 +65,12 @@ function getTodayIso() {
 
 function readDailyRetrievalLog() {
   const today = getTodayIso();
+  let carriedPending = [];
   try {
     const parsed = JSON.parse(localStorage.getItem(DAILY_RETRIEVAL_KEY) || 'null');
+    if (parsed && Array.isArray(parsed.pendingCloud)) {
+      carriedPending = parsed.pendingCloud.slice(-10);
+    }
     if (parsed && parsed.date === today) {
       const legacyPts = Math.max(0, Number(parsed.ptsToday) || 0);
       return {
@@ -78,7 +83,7 @@ function readDailyRetrievalLog() {
         arcadePtsToday: Math.max(0, Number(parsed.arcadePtsToday) || 0),
         flashcardPtsToday: Math.max(0, Number(parsed.flashcardPtsToday) || 0),
         lastSubmitAt: Math.max(0, Number(parsed.lastSubmitAt) || 0),
-        pendingCloud: Array.isArray(parsed.pendingCloud) ? parsed.pendingCloud : [],
+        pendingCloud: carriedPending,
       };
     }
   } catch (_) {}
@@ -89,7 +94,7 @@ function readDailyRetrievalLog() {
     arcadePtsToday: 0,
     flashcardPtsToday: 0,
     lastSubmitAt: 0,
-    pendingCloud: [],
+    pendingCloud: carriedPending,
   };
 }
 
@@ -572,7 +577,8 @@ function shouldSuppressRankingsToast() {
   // On desktop/classroom smartboards (Staff Mode), never pop up XP or Callsign prompts unless a pupil Callsign+PIN is signed in
   if (document.body.classList.contains('staff-mode-active')) {
     const passport = loadUnifiedPupilPassport();
-    const hasSignedInPupil = Boolean(passport.callsign && /^\d{4}$/.test(passport.claimPin));
+    const activeCallsign = getEffectiveBankingCallsign(passport);
+    const hasSignedInPupil = Boolean(activeCallsign && /^\d{4}$/.test(passport.claimPin));
     if (!hasSignedInPupil) return true;
   }
   return false;
@@ -695,6 +701,11 @@ async function computeRivalOvertakeNote(prevSnap, callsign) {
     : `You just passed ${overtaken.callsign} for ${ordinal} on School Rankings.`;
 }
 
+function appendLegacySwapPrompt(subline, isLegacyCallsign = false) {
+  if (!isLegacyCallsign) return subline;
+  return `${subline} &bull; <button type="button" onclick="window.openSchoolRankingsPage ? window.openSchoolRankingsPage({ openPassport: true }) : (window.switchView && window.switchView('rankings'));" style="border:none;background:none;color:#fbbf24;font-weight:800;padding:0;cursor:pointer;text-decoration:underline;">Swap to a new title &rarr;</button>`;
+}
+
 function showRetrievalXpToast({
   grantedPts = 0,
   grantedHousePts = 0,
@@ -704,6 +715,7 @@ function showRetrievalXpToast({
   isFlashcardMode = false,
   isRepetitionBonus = false,
   hasPassport = false,
+  isLegacyCallsign = false,
   queuedPts = 0,
   overtakeNote = '',
 }) {
@@ -741,7 +753,8 @@ function showRetrievalXpToast({
     showRankingsSyncToast({
       icon: '🔁',
       headline: `+${grantedPts} Repetition Mastery Pts${grantedHousePts > 0 ? ` & +${grantedHousePts} House Pt` : ''}!`,
-      subline: `Spaced repetition banked to School Rankings (${dailyTotal} Quiz Pts today)`,
+      subline: appendLegacySwapPrompt(`Spaced repetition banked to School Rankings (${dailyTotal} Quiz Pts today)`, isLegacyCallsign),
+      durationMs: isLegacyCallsign ? 5600 : 4200,
     });
     return;
   }
@@ -753,8 +766,8 @@ function showRetrievalXpToast({
   showRankingsSyncToast({
     icon: isFlashcardMode ? '🃏' : '🏆',
     headline: `🧠 +${grantedPts} Academic Pts${grantedHousePts > 0 ? ` & +${grantedHousePts} House Pt` : ''}!`,
-    subline: overtakeNote || baseSub,
-    durationMs: overtakeNote ? 5600 : 4200,
+    subline: appendLegacySwapPrompt(overtakeNote || baseSub, isLegacyCallsign),
+    durationMs: overtakeNote || isLegacyCallsign ? 5600 : 4200,
   });
 }
 
@@ -813,7 +826,9 @@ export async function recordRetrievalXp({
   }
 
   const passport = loadUnifiedPupilPassport();
-  const hasPassport = Boolean(passport.callsign && /^\d{4}$/.test(passport.claimPin));
+  const activeCallsign = getEffectiveBankingCallsign(passport);
+  const isLegacyCallsign = !passport.callsign && Boolean(passport.legacyCallsign);
+  const hasPassport = Boolean(activeCallsign && /^\d{4}$/.test(passport.claimPin));
 
   if (!hasPassport) {
     const log = readDailyRetrievalLog();
@@ -852,8 +867,9 @@ export async function recordRetrievalXp({
     return { ok: true, queued: true, queuedPts: grantedLocal, grantedPts: grantedLocal };
   }
 
-  const prevStanding = snapshotAcademicStanding(passport.callsign);
-  const res = await postRetrievalSessionToCloud(passport, session);
+  const effectivePassport = { ...passport, callsign: activeCallsign };
+  const prevStanding = snapshotAcademicStanding(activeCallsign);
+  const res = await postRetrievalSessionToCloud(effectivePassport, session);
   if (res.ok) {
     if (!res.duplicate && !res.cooldown) {
       if (alsoAwardLocalXp && res.grantedPts > 0) {
@@ -866,9 +882,10 @@ export async function recordRetrievalXp({
           });
         } catch (_) {}
       }
-      const overtakeNote = res.grantedPts > 0 ? await computeRivalOvertakeNote(prevStanding, passport.callsign) : '';
+      const overtakeNote = res.grantedPts > 0 ? await computeRivalOvertakeNote(prevStanding, activeCallsign) : '';
       showRetrievalXpToast({
         hasPassport: true,
+        isLegacyCallsign,
         grantedPts: res.grantedPts,
         grantedHousePts: res.grantedHousePts,
         dailyCapped: res.dailyCapped,
@@ -882,7 +899,7 @@ export async function recordRetrievalXp({
     return res;
   }
 
-  if (res.networkError) {
+  if (res.networkError || isLegacyCallsign) {
     const log = readDailyRetrievalLog();
     const grantedOffline = flashcardMode
       ? Math.min(expectedPts, Math.max(0, DAILY_FLASHCARD_CAP - log.flashcardPtsToday))
@@ -903,6 +920,9 @@ export async function recordRetrievalXp({
             skipCloudSync: true,
           });
         } catch (_) {}
+      }
+      if (!res.networkError && isLegacyCallsign) {
+        showRetrievalXpToast({ hasPassport: false, queuedPts: grantedOffline });
       }
     }
   }
@@ -1056,7 +1076,9 @@ export async function recordLiteraryCompanionXp({
   const cleanKey = String(storyKey || `lc:${cleanUnit}__${cleanIdx}`).trim();
 
   const passport = loadUnifiedPupilPassport(cleanUnit.toLowerCase().startsWith('ks2_'));
-  const hasPassport = Boolean(passport.callsign && /^\d{4}$/.test(passport.claimPin));
+  const activeCallsign = getEffectiveBankingCallsign(passport);
+  const isLegacyCallsign = !passport.callsign && Boolean(passport.legacyCallsign);
+  const hasPassport = Boolean(activeCallsign && /^\d{4}$/.test(passport.claimPin));
 
   if (!hasPassport) {
     const pending = readPendingReadingStories();
@@ -1077,12 +1099,13 @@ export async function recordLiteraryCompanionXp({
     return { ok: true, queued: true, queuedPts: READING_PTS_PER_STORY, storyKey: cleanKey };
   }
 
-  if (isReadingStoryCreditedForCallsign(passport.callsign, cleanKey)) {
-    return { ok: true, alreadyCredited: true, grantedPts: 0, callsign: passport.callsign, storyKey: cleanKey };
+  if (isReadingStoryCreditedForCallsign(activeCallsign, cleanKey)) {
+    return { ok: true, alreadyCredited: true, grantedPts: 0, callsign: activeCallsign, storyKey: cleanKey };
   }
 
-  const prevStanding = snapshotAcademicStanding(passport.callsign);
-  const res = await postReadingStoryToCloud(passport, cleanKey, cleanUnit);
+  const effectivePassport = { ...passport, callsign: activeCallsign };
+  const prevStanding = snapshotAcademicStanding(activeCallsign);
+  const res = await postReadingStoryToCloud(effectivePassport, cleanKey, cleanUnit);
   if (res.ok) {
     if (res.grantedPts > 0) {
       if (alsoAwardLocalXp) {
@@ -1095,30 +1118,35 @@ export async function recordLiteraryCompanionXp({
           });
         } catch (_) {}
       }
-      const overtakeNote = await computeRivalOvertakeNote(prevStanding, passport.callsign);
+      const overtakeNote = await computeRivalOvertakeNote(prevStanding, activeCallsign);
       showRankingsSyncToast({
         icon: '📖',
         headline: `+${res.grantedPts} Reading Pts${res.grantedHousePts > 0 ? ` & +${res.grantedHousePts} House Pt` : ''}!`,
-        subline: overtakeNote || `Banked to ${passport.callsign} for completing the Read-Aloud!`,
-        durationMs: overtakeNote ? 5400 : 4000,
+        subline: appendLegacySwapPrompt(
+          overtakeNote || `Banked to ${activeCallsign} for completing the Read-Aloud!`,
+          isLegacyCallsign,
+        ),
+        durationMs: overtakeNote || isLegacyCallsign ? 5400 : 4000,
       });
     }
-    return { ...res, callsign: passport.callsign, storyKey: cleanKey };
+    return { ...res, callsign: activeCallsign, storyKey: cleanKey };
   }
 
-  if (res.networkError) {
+  if (res.networkError || isLegacyCallsign) {
     const pending = readPendingReadingStories();
     if (!pending.some((item) => item && item.storyKey === cleanKey)) {
       pending.push({ storyKey: cleanKey, unitId: cleanUnit });
       writePendingReadingStories(pending);
     }
   }
-  return { ...res, callsign: passport.callsign, storyKey: cleanKey };
+  return { ...res, callsign: activeCallsign, storyKey: cleanKey };
 }
 
 async function syncOneTimePreLoginLocalXpCatchup(passport) {
-  if (!passport?.callsign || !/^\d{4}$/.test(passport.claimPin)) return;
-  const callsignLower = passport.callsign.trim().toLowerCase();
+  const activeCallsign = getEffectiveBankingCallsign(passport);
+  if (!activeCallsign || !/^\d{4}$/.test(passport?.claimPin || '')) return;
+  const effectivePassport = { ...passport, callsign: activeCallsign };
+  const callsignLower = activeCallsign.toLowerCase();
   try {
     const alreadyCaughtUp = localStorage.getItem(LOCAL_CATCHUP_KEY) || '';
     if (alreadyCaughtUp.toLowerCase() === callsignLower) return;
@@ -1141,7 +1169,7 @@ async function syncOneTimePreLoginLocalXpCatchup(passport) {
     }
 
     const catchupPts = Math.max(5, Math.min(45, localXp - existingQuizPts));
-    const res = await postRetrievalSessionToCloud(passport, {
+    const res = await postRetrievalSessionToCloud(effectivePassport, {
       mode: 'local_catchup',
       accuracy: 100,
       score: 5,
@@ -1158,12 +1186,13 @@ async function syncOneTimePreLoginLocalXpCatchup(passport) {
 
 export async function runDailyLoginCheckIn() {
   const passport = loadUnifiedPupilPassport();
-  if (!passport.callsign || !/^\d{4}$/.test(passport.claimPin)) return;
+  const activeCallsign = getEffectiveBankingCallsign(passport);
+  if (!activeCallsign || !/^\d{4}$/.test(passport.claimPin)) return;
 
   const log = readDailyStudyLog();
   if (log.lessons.includes('__daily_login__')) return;
 
-  const res = await postStudyItemToCloud(passport, '__daily_login__', '');
+  const res = await postStudyItemToCloud({ ...passport, callsign: activeCallsign }, '__daily_login__', '');
   if (res.ok && res.grantedPts > 0) {
     try {
       awardXp({
@@ -1178,9 +1207,11 @@ export async function runDailyLoginCheckIn() {
 
 export async function flushPendingStudyXpToCloud() {
   const passport = loadUnifiedPupilPassport();
-  if (!passport.callsign || !/^\d{4}$/.test(passport.claimPin)) {
+  const activeCallsign = getEffectiveBankingCallsign(passport);
+  if (!activeCallsign || !/^\d{4}$/.test(passport.claimPin)) {
     return;
   }
+  const effectivePassport = { ...passport, callsign: activeCallsign };
 
   // 1. Flush queued active-retrieval / game sessions
   const rLog = readDailyRetrievalLog();
@@ -1188,7 +1219,7 @@ export async function flushPendingStudyXpToCloud() {
     const remaining = [];
     for (const session of rLog.pendingCloud) {
       if (!session || typeof session !== 'object') continue;
-      const res = await postRetrievalSessionToCloud(passport, session);
+      const res = await postRetrievalSessionToCloud(effectivePassport, session);
       if (!res.ok && res.networkError) {
         remaining.push(session);
       }
@@ -1206,7 +1237,7 @@ export async function flushPendingStudyXpToCloud() {
       const lessonKey = typeof item === 'string' ? item : item?.lessonKey || '';
       const unitId = typeof item === 'object' ? item?.unitId || '' : '';
       if (!lessonKey) continue;
-      const res = await postStudyItemToCloud(passport, lessonKey, unitId);
+      const res = await postStudyItemToCloud(effectivePassport, lessonKey, unitId);
       if (!res.ok && res.networkError) {
         remainingPages.push(item);
       }
@@ -1225,7 +1256,7 @@ export async function flushPendingStudyXpToCloud() {
       const sKey = typeof item === 'string' ? item : item?.storyKey || '';
       const uId = typeof item === 'object' ? item?.unitId || '' : '';
       if (!sKey) continue;
-      const res = await postReadingStoryToCloud(passport, sKey, uId);
+      const res = await postReadingStoryToCloud(effectivePassport, sKey, uId);
       if (res.ok && res.grantedPts > 0) {
         bankedCount += 1;
       } else if (!res.ok && res.networkError) {
@@ -1238,14 +1269,14 @@ export async function flushPendingStudyXpToCloud() {
     if (bankedCount > 0 && typeof window !== 'undefined') {
       window.dispatchEvent(
         new CustomEvent('hh-reading-xp-banked', {
-          detail: { callsign: passport.callsign, bankedCount },
+          detail: { callsign: activeCallsign, bankedCount },
         }),
       );
     }
   }
 
   // 3. One-time catch-up for pupils who earned local +15 XP before logging into their Callsign
-  await syncOneTimePreLoginLocalXpCatchup(passport);
+  await syncOneTimePreLoginLocalXpCatchup(effectivePassport);
 }
 
 function detectCurrentBrowseContext() {

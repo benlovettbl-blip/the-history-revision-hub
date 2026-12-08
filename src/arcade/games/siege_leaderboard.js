@@ -90,20 +90,24 @@ export function loadSavedPupilProfile(isKs2 = false) {
     const rawLegacy = JSON.parse(localStorage.getItem(PROFILE_STORAGE_KEY) || 'null');
     const raw = rawPassport || rawLegacy || {};
     const check = checkSafeThreeInitials(raw.initials || '');
-    const callsign = MASTER_HISTORICAL_CALLSIGNS.includes(raw.callsign) ? raw.callsign : '';
+    const rawCs = String(raw.callsign || '').trim();
+    const isPurged = rawCs.toLowerCase() === 'sophie scholl';
+    const callsign = !isPurged && MASTER_HISTORICAL_CALLSIGNS.includes(rawCs) ? rawCs : '';
+    const legacyCallsign = !isPurged && !callsign && rawCs ? rawCs : '';
     const house = SIEGE_HOUSES[raw.house] ? raw.house : 'victory';
     const validYears = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
     const yearGroup = validYears.includes(raw.yearGroup) ? raw.yearGroup : defaultYear;
     const claimPin = /^\d{4}$/.test(String(raw.claimPin || '')) ? String(raw.claimPin) : generateClaimPin();
     return {
       callsign,
+      legacyCallsign,
       initials: check.valid ? check.clean : '',
       house,
       yearGroup,
       claimPin,
     };
   } catch (_) {
-    return { callsign: '', initials: '', house: 'victory', yearGroup: defaultYear, claimPin: generateClaimPin() };
+    return { callsign: '', legacyCallsign: '', initials: '', house: 'victory', yearGroup: defaultYear, claimPin: generateClaimPin() };
   }
 }
 
@@ -216,8 +220,15 @@ export async function submitSiegeScore({
   wave,
   accuracy,
   unitId,
+  allowLegacy = false,
 }) {
-  const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(callsign) ? callsign : '';
+  const rawCs = String(callsign || '').trim();
+  const isOfficial = MASTER_HISTORICAL_CALLSIGNS.includes(rawCs);
+  const cleanCallsign = isOfficial
+    ? rawCs
+    : allowLegacy && rawCs && rawCs.toLowerCase() !== 'sophie scholl'
+      ? rawCs
+      : '';
   if (!cleanCallsign) return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
   if (!SIEGE_HOUSES[house]) return { ok: false, error: 'Please pick your House.' };
   const cleanPin = String(claimPin || '').replace(/\D/g, '');
@@ -230,7 +241,9 @@ export async function submitSiegeScore({
     return { ok: false, error: 'Reach at least 60% quiz accuracy to earn Season Ladder & House Points!' };
   }
 
-  savePupilProfile({ callsign: cleanCallsign, house, yearGroup, claimPin: cleanPin });
+  if (isOfficial) {
+    savePupilProfile({ callsign: cleanCallsign, house, yearGroup, claimPin: cleanPin });
+  }
 
   const local = readLocalBoard();
   const localTag = `${cleanCallsign.toLowerCase()}_${yearGroup}_${house}_${cleanPin}`;

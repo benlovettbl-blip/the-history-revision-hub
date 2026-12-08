@@ -1955,6 +1955,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     modalEl.scrollTop = 0;
     const saved = loadSavedPupilProfile(isKs2);
     let pickedCallsign = saved.callsign || '';
+    const autoBankCallsign = saved.callsign || saved.legacyCallsign || '';
+    const autoBankIsLegacy = !saved.callsign && Boolean(saved.legacyCallsign);
     let pickedHouse = saved.house;
     let pickedYear = saved.yearGroup;
     let currentPin = saved.claimPin;
@@ -2155,11 +2157,11 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     if (
       rewards.eligible &&
       !hasSubmittedThisRun &&
-      pickedCallsign &&
+      autoBankCallsign &&
       /^\d{4}$/.test(String(currentPin || ''))
     ) {
       const autoRes = await submitSiegeScore({
-        callsign: pickedCallsign,
+        callsign: autoBankCallsign,
         house: pickedHouse,
         yearGroup: pickedYear,
         claimPin: currentPin,
@@ -2167,14 +2169,16 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         wave: Math.max(1, wave),
         accuracy: acc,
         unitId: ctx.unitId,
+        allowLegacy: autoBankIsLegacy,
       });
       if (!destroyed && autoRes.ok) {
         hasSubmittedThisRun = true;
         cachedBoard = autoRes.board;
+        const legacyNote = autoBankIsLegacy ? ' (Swap to a new Historical Title in Rankings whenever you’re ready!)' : '';
         const msg = autoRes.dailyCapped
-          ? `✅ Run logged! (You've reached today's 3-run Siege cap — try Quizzing or Rapid Blitz to stack more!)`
-          : `✅ Automatically banked +${autoRes.grantedLadderPts} Academic Pts & +${autoRes.grantedHousePts} House Pts to School Rankings!`;
-        renderEndModal(`${pickedCallsign}_${pickedYear}_${pickedHouse}`, msg);
+          ? `✅ Run logged! (You've reached today's 3-run Siege cap — try Quizzing or Rapid Blitz to stack more!)${legacyNote}`
+          : `✅ Automatically banked +${autoRes.grantedLadderPts} Academic Pts & +${autoRes.grantedHousePts} House Pts to School Rankings!${legacyNote}`;
+        renderEndModal(`${autoBankCallsign}_${pickedYear}_${pickedHouse}`, msg);
       }
     }
   }

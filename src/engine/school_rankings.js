@@ -211,6 +211,11 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
   }
 }
 
+export function getEffectiveBankingCallsign(passport) {
+  if (!passport) return '';
+  return String(passport.callsign || passport.legacyCallsign || '').trim();
+}
+
 export function saveUnifiedPupilPassport(passport) {
   const clean = {
     callsign: MASTER_HISTORICAL_CALLSIGNS.includes(passport?.callsign) ? passport.callsign : '',
