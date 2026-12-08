@@ -1411,8 +1411,8 @@ export const UNIT_RESOURCES_CATALOG = {
     workbook: {
       title: 'Industrialisation, Power & Protest Pupil Workbook',
       label: 'Pupil Workbook',
-      pages: '16 Pages',
-      desc: 'Double-page enquiry spreads with 5-stage chronological spines and structured writing scaffolds.',
+      pages: '28 Pages',
+      desc: '7 A3 saddle-stitch sheets with Open-Cornell 2-page note spreads, Deep Thinking Labs, Wyld vs Doré Contrasting Artworks Centrefold & Home Read-Aloud Passport.',
       htmlUrl: '/units/industrialisation_and_empire/pupil_workbook.html',
       pdfUrl: '/pdfs/industrialisation_and_empire_pupil_workbook.pdf',
       downloadName: 'KS3_Industrialisation_Pupil_Workbook.pdf',
@@ -3841,6 +3841,16 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/richard_and_john/quiz_pack.html',
       pdfUrl: '/pdfs/richard_and_john_retrieval_companion.pdf',
       downloadName: 'GCSE_Richard_I_and_King_John_Retrieval_Companion.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
+    quickStoryPack: {
+      title: 'Richard I and King John Guided Quick Story Pack (16p)',
+      label: 'Guided Quick Story Pack',
+      pages: '16 Pages',
+      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 12 lessons (Angevin England, Third Crusade & Magna Carta) with bare-bones Caviglioli word diagrams, first-letter blanks, Answer Key & 3-Step Checklist.',
+      htmlUrl: '/pdfs/richard_and_john/richard_and_john_Guided_Quick_Story_Pack.pdf',
+      pdfUrl: '/pdfs/richard_and_john/richard_and_john_Guided_Quick_Story_Pack.pdf',
+      downloadName: 'GCSE_Richard_I_and_King_John_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     masteryExamPack: {

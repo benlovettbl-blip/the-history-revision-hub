@@ -1768,7 +1768,38 @@ export default {
       "enquiryQuestion": "How did steam power and Hampshire ironmaking drive Britain’s Industrial Revolution?",
       "banner_caption": "Thomas Frederick Burney’s watercolour of The Iron Bridge at Coalbrookdale (c. 1780s), the world’s first major cast-iron arch bridge spanning the River Severn Gorge in Shropshire.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "causal_pie",
+        "live_lab": true,
+        "codePrefix": "FUNTLEY",
+        "kicker": "Thinking Lab • Causal Pie Judgement",
+        "title": "Why Did Cort’s 1784 Funtley Breakthrough Succeed?",
+        "cornellBridge": "Weigh Notes [1.1]–[1.5] from p. 2 to divide 100% causal responsibility across four drivers before writing p. 5.",
+        "question": "Divide 100% across [A]–[D] to show why Henry Cort’s Hampshire puddling breakthrough transformed British ironmaking by 1787:",
+        "factors": [
+          {
+            "code": "A",
+            "label": "Oak & Swedish Crisis",
+            "hint": "Charcoal deforestation & 50,000 tons of Swedish imports [1.1]"
+          },
+          {
+            "code": "B",
+            "label": "Watt’s Rotary Steam",
+            "hint": "1769 condenser & 1781 rotary shaft freed works [1.2]"
+          },
+          {
+            "code": "C",
+            "label": "Puddling & Rollers",
+            "hint": "1784 arched furnace + 1783 Meon grooved rollers [1.3–1.4]"
+          },
+          {
+            "code": "D",
+            "label": "Portsmouth Navy Trials",
+            "hint": "1787 Admiralty hammer tests proved toughness [1.5]"
+          }
+        ]
+      }
     },
     {
       "id": "lesson_2",
@@ -2831,74 +2862,41 @@ export default {
       "hook_text": "Dawn breaks over Leeds in 1830 as factory horns pierce the darkness. In cold attics, eight-year-old children hurry awake, terrified of arriving late and facing the overseer's leather strap. Once, families spun wool peacefully at home; now, deafening steam powerlooms rule their lives. How did the factory system transform everyday working life?",
       "tasks": [
         {
-          "id": "ie_l2_two_features_child_labour",
-          "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "question": "Describe two features of working conditions for child labourers in Victorian textile mills.",
-          "feature_1": {
-            "prompt": "Feature 1: Identify one dangerous physical hazard or task endured by child mill workers and provide supporting detail.",
-            "starter": "One key feature of working conditions was... Specifically, this involved...",
-            "model": "One key feature was the extreme danger of unguarded machinery in hot, dust-filled rooms. Tiny child scavengers crawled underneath moving spinning mules to sweep loose cotton scraps, risking crushed fingers or scalping, while cotton dust caused deadly lung illnesses like byssinosis."
-          },
-          "feature_2": {
-            "prompt": "Feature 2: Identify a second feature regarding working hours, fatigue, or draconian factory discipline.",
-            "starter": "A second key feature was... For example, this meant that...",
-            "model": "A second key feature was exhausting shifts enforced by harsh punishment. Children like Matthew Crabtree worked fourteen to sixteen hours a day from age eight, and overlookers beat tired youngsters with leather straps."
-          },
-          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature was the extreme danger of unguarded machinery in hot, dust-filled rooms. Tiny child scavengers crawled underneath moving spinning mules to sweep loose cotton scraps, risking crushed fingers or scalping, while cotton dust caused deadly lung illnesses like byssinosis.\n\nA second key feature was exhausting shifts enforced by harsh punishment. Children like Matthew Crabtree worked fourteen to sixteen hours a day from age eight, and overlookers beat tired youngsters with leather straps.",
-          "model": "One key feature was the extreme danger of unguarded machinery in hot, dust-filled rooms. Tiny child scavengers crawled underneath moving spinning mules to sweep loose cotton scraps, risking crushed fingers or scalping, while cotton dust caused deadly lung illnesses like byssinosis.\n\nA second key feature was exhausting shifts enforced by harsh punishment. Children like Matthew Crabtree worked fourteen to sixteen hours a day from age eight, and overlookers beat tired youngsters with leather straps.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One key feature was that factory machines were very dangerous and injured young children.\n\nA second key feature was that children worked long shifts and were hit if they slowed down.",
-              "verdict": "Names two valid features (danger and long shifts), but lacks specific lesson details like scavengers, spinning mules, exact hours, or leather straps."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One key feature was the danger from unguarded factory machines. Children worked as scavengers, crawling under moving frames to sweep up cotton, which could easily crush their fingers.\n\nA second key feature was the exhausting hours and harsh punishment. Youngsters worked fourteen-hour days and were beaten with straps by overlookers.",
-              "verdict": "Describes two clear features with some supporting details such as scavengers and fourteen-hour days, though adding named testimony or lung disease facts would make it stronger."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key feature was the extreme danger of unguarded machinery in hot, dust-filled rooms. Tiny child scavengers crawled underneath moving spinning mules to sweep loose cotton scraps, risking crushed fingers or scalping, while cotton dust caused deadly lung illnesses like byssinosis.\n\nA second key feature was exhausting shifts enforced by harsh punishment. Children like Matthew Crabtree worked fourteen to sixteen hours a day from age eight, and overlookers beat tired youngsters with leather straps.",
-              "verdict": "Two distinct features backed by precise lesson details (scavengers under spinning mules, byssinosis, Matthew Crabtree, 14–16 hour shifts, and leather straps)."
-            }
-          }
-        },
-        {
-          "id": "ie_l2_consequence_factory_act",
+          "id": "ie_l2_explain_why_factory_act",
           "type": "extended_writing",
-          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "question": "Explain one consequence of the 1833 Factory Act for working children in Britain.",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why Parliament eventually passed the 1833 Factory Act despite resistance from mill owners.",
+          "stimulus": [
+            "Matthew Crabtree’s 1832 testimony to Michael Sadler’s parliamentary committee",
+            "Lord Ashley’s campaign and the appointment of four statutory factory inspectors"
+          ],
           "hints": [
-            "Point: State how the 1833 Factory Act established the legal principle of state regulation over private manufacturing.",
-            "Evidence: Cite specific statutory terms—banning work for children under nine, limiting 9–13 year olds to eight hours, and creating four factory inspectors.",
-            "Explanation: Explain why appointing independent government inspectors broke the unrestricted authority of mill owners."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Step 1: Point & Evidence",
-                "prompt": "State the key consequence of the 1833 Factory Act: banning mill work under age nine, capping ages 9–13 at eight hours, and appointing four factory inspectors."
+                "col": "PEEL Paragraph 1: Shocking Evidence of Mill Cruelty",
+                "prompt": "Explain how child scavengers under spinning mules, cotton-dust byssinosis, leather-strap beatings, and Matthew Crabtree’s 1832 Sadler Committee testimony shocked MPs [2.2–2.4]."
               },
               {
-                "col": "Step 2: Explain & Link",
-                "prompt": "Explain why independent government inspectors mattered—ending \"leave-alone\" (laissez-faire) factory rule and proving the state could protect child workers."
+                "col": "PEEL Paragraph 2: Parliamentary Campaigning & Enforcement",
+                "prompt": "Explain how Lord Ashley, Earl of Shaftesbury, turned public shame into the 1833 Factory Act, banning under-nines and appointing four statutory factory inspectors [2.5]."
               }
             ],
             "sentence_starters": [
-              "One consequence of this was...",
+              "One major reason Parliament passed the 1833 Factory Act was...",
               "For example, ...",
-              "As a result, ..."
+              "This shocked MPs into acting because...",
+              "Another decisive reason was..."
             ],
             "connective_bank": [
-              "One key reason...",
+              "One reason...",
               "For example...",
               "This meant that...",
               "Furthermore...",
@@ -2906,38 +2904,39 @@ export default {
             ],
             "word_bank": [
               "1833 Factory Act",
-              "child piecers",
-              "textile mills",
-              "eight-hour workday",
-              "factory inspectors",
-              "Sadler Committee",
-              "state regulation",
-              "Lord Ashley (Shaftesbury)"
+              "Michael Sadler",
+              "Matthew Crabtree",
+              "Lord Shaftesbury",
+              "spinning mules",
+              "pauper apprentices",
+              "overlookers",
+              "byssinosis",
+              "leather strap",
+              "four factory inspectors"
             ]
           },
-          "model_answer": "One major consequence of the 1833 Factory Act was that Parliament finally stepped in to protect working children with real legal limits. Led by Lord Shaftesbury, the law banned children under nine from textile mills, capped nine- to thirteen-year-olds at eight-hour shifts with two hours of daily schooling, and created four inspectors to check factories unannounced. Even though four inspectors could scarcely watch four thousand mills, this ended bosses’ unchecked rule and created lasting protections for working children in Britain.",
-          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "model_answer": "One major reason Parliament passed the 1833 Factory Act was the shocking evidence given to Michael Sadler’s 1832 committee. Former mill worker Matthew Crabtree testified that at age eight he walked two miles for sixteen-hour shifts and endured leather-strap beatings from overlookers. Other witnesses revealed pauper apprentices crawling under moving spinning mules and breathing choking cotton dust that caused fatal byssinosis. Consequently, this undeniable record convinced MPs that unchecked textile factories needed legal rules.\n\nAnother decisive reason was the Westminster campaign led by Lord Ashley, Earl of Shaftesbury. Overcoming bosses’ opposition, Shaftesbury steered the 1833 Factory Act into law, banning children under nine, limiting nine- to thirteen-year-olds to eight-hour shifts with daily schooling, and appointing four factory inspectors. Therefore, harrowing eyewitness testimony combined with determined parliamentary leadership finally pushed Parliament to curb mill owners’ power in 1833.",
+          "model": "One major reason Parliament passed the 1833 Factory Act was the shocking evidence given to Michael Sadler’s 1832 committee. Former mill worker Matthew Crabtree testified that at age eight he walked two miles for sixteen-hour shifts and endured leather-strap beatings from overlookers. Other witnesses revealed pauper apprentices crawling under moving spinning mules and breathing choking cotton dust that caused fatal byssinosis. Consequently, this undeniable record convinced MPs that unchecked textile factories needed legal rules.\n\nAnother decisive reason was the Westminster campaign led by Lord Ashley, Earl of Shaftesbury. Overcoming bosses’ opposition, Shaftesbury steered the 1833 Factory Act into law, banning children under nine, limiting nine- to thirteen-year-olds to eight-hour shifts with daily schooling, and appointing four factory inspectors. Therefore, harrowing eyewitness testimony combined with determined parliamentary leadership finally pushed Parliament to curb mill owners’ power in 1833.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One consequence of the 1833 Factory Act was that very young children were no longer allowed to work in textile mills. Older children also got shorter workdays and time for school, which improved their daily lives.",
-              "verdict": "Identifies a basic consequence for children’s hours and age limits, but leaves out exact ages, schooling hours, and the four factory inspectors."
+              "text": "One reason Parliament passed the 1833 Factory Act was because people heard how badly young children were treated inside noisy cotton mills. Workers told MPs about long shifts and dangerous machines.\n\nAnother reason was that politicians wanted to put rules on factory bosses. The new law stopped very young children from working and brought in inspectors to check mills.",
+              "verdict": "Identifies two basic reasons (harsh treatment and new rules), but needs named facts like Michael Sadler, Matthew Crabtree, Lord Shaftesbury, and exact age or hour limits."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One consequence of the 1833 Factory Act was that Parliament put legal limits on child labour in textile mills. Children under nine were banned from working, while children aged nine to thirteen were limited to eight-hour workdays and got two hours of schooling each day. This helped protect young children from the worst factory abuse.",
-              "verdict": "Includes accurate details like the ban under age nine and eight-hour limits, but misses the four factory inspectors and needs a stronger link explaining why this broke owners’ power."
+              "text": "One reason Parliament passed the 1833 Factory Act was the evidence heard by Michael Sadler’s 1832 committee. Matthew Crabtree told MPs about starting at age eight for sixteen-hour days where overlookers beat exhausted children with leather straps, while pauper apprentices risked injury crawling beneath moving spinning mules.\n\nAnother reason was Lord Shaftesbury’s campaign inside Westminster. He overcame mill owners’ objections by backing a law that banned children under nine, restricted shifts to eight hours with two hours of daily schooling, and appointed four statutory inspectors to police textile mills.",
+              "verdict": "Uses accurate lesson facts (Sadler Committee, Crabtree, Shaftesbury, under-nines ban, 4 inspectors), though adding byssinosis and explaining how these broke laissez-faire objections would sharpen the causal link."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One major consequence of the 1833 Factory Act was that Parliament finally stepped in to protect working children with real legal limits. Led by Lord Shaftesbury, the law banned children under nine from textile mills, capped nine- to thirteen-year-olds at eight-hour shifts with two hours of daily schooling, and created four inspectors to check factories unannounced. Even though four inspectors could scarcely watch four thousand mills, this ended bosses’ unchecked rule and created lasting protections for working children in Britain.",
-              "verdict": "A focused PEEL paragraph citing exact terms of the 1833 Act (under-nines banned, 8-hour limit, 2 hours schooling, 4 inspectors) and explaining how it broke bosses’ unchecked power."
+              "text": "One major reason Parliament passed the 1833 Factory Act was the shocking evidence given to Michael Sadler’s 1832 committee. Former mill worker Matthew Crabtree testified that at age eight he walked two miles for sixteen-hour shifts and endured leather-strap beatings from overlookers. Other witnesses revealed pauper apprentices crawling under moving spinning mules and breathing choking cotton dust that caused fatal byssinosis. Consequently, this undeniable record convinced MPs that unchecked textile factories needed legal rules.\n\nAnother decisive reason was the Westminster campaign led by Lord Ashley, Earl of Shaftesbury. Overcoming bosses’ opposition, Shaftesbury steered the 1833 Factory Act into law, banning children under nine, limiting nine- to thirteen-year-olds to eight-hour shifts with daily schooling, and appointing four factory inspectors. Therefore, harrowing eyewitness testimony combined with determined parliamentary leadership finally pushed Parliament to curb mill owners’ power in 1833.",
+              "verdict": "Two crisp PEEL paragraphs grounded in exact lesson testimony and statute law (Sadler 1832, Matthew Crabtree, pauper apprentices, byssinosis, Lord Shaftesbury, under-9 ban, 4 inspectors) with clear causal links."
             }
-          },
-          "model": "One major consequence of the 1833 Factory Act was that Parliament finally stepped in to protect working children with real legal limits. Led by Lord Shaftesbury, the law banned children under nine from textile mills, capped nine- to thirteen-year-olds at eight-hour shifts with two hours of daily schooling, and created four inspectors to check factories unannounced. Even though four inspectors could scarcely watch four thousand mills, this ended bosses’ unchecked rule and created lasting protections for working children in Britain."
+          }
         }
       ],
       "prologue": "Dawn breaks over Leeds in 1830 as factory horns pierce the darkness. In cold attics, eight-year-old children hurry awake, terrified of arriving late and facing the overseer's leather strap. Once, families spun wool peacefully at home; now, deafening steam powerlooms rule their lives. How did the factory system transform everyday working life?",
@@ -3301,7 +3300,22 @@ export default {
       "enquiryQuestion": "How harsh was factory life, and why did Parliament pass the 1833 Act?",
       "banner_caption": "Quarry Bank Mill, Styal, Cheshire (founded by Samuel Greg in 1784): Preserved multi-storey red-brick textile factory where waterwheels, Boulton & Watt steam engines, and pauper apprentices drove relentless cotton production.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "weighing_pyramid",
+        "live_lab": false,
+        "kicker": "Thinking Lab • Priority Pyramid & Mill Contrasts",
+        "title": "What Finally Forced Parliament to Pass the 1833 Factory Act?",
+        "cornellBridge": "Rank all six historical pressures from Notes [2.1]–[2.5] (p. 6) in the pyramid, then complete Mill Contrasts (2C) for p. 9.",
+        "cards": [
+          "1. Bosses’ Resistance (Overlookers fined & locked mill doors)",
+          "2. Exhausting 14–16 Hour Shifts & Leather Strap Beatings",
+          "3. Pauper Apprentices Crawling Under Moving Spinning Mules",
+          "4. Sadler’s 1832 Committee & Matthew Crabtree’s Evidence",
+          "5. Lord Shaftesbury’s Moral Campaign Inside Westminster",
+          "6. Under-9 Ban & Four Travelling Factory Inspectors (1833)"
+        ]
+      }
     },
     {
       "id": "lesson_3",
@@ -4360,113 +4374,81 @@ export default {
       "hook_text": "In July 1858, a suffocating heatwave struck London. The River Thames, choked with raw sewage from three million residents, turned into a bubbling cesspool. The stench inside Parliament became so unbearable that MPs soaked curtains in lime to breathe. How did this environmental catastrophe force the greatest sewer engineering project in history?",
       "tasks": [
         {
-          "id": "ie_l3_two_features_slums",
-          "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "question": "Describe two features of back-to-back housing in 19th-century industrial towns.",
-          "feature_1": {
-            "prompt": "Feature 1: Identify one structural or architectural feature of back-to-back houses and describe its impact on living conditions.",
-            "starter": "One key feature of back-to-back housing was... Specifically, this meant that...",
-            "model": "One key feature of back-to-back housing was cramped building that trapped dampness and blocked fresh air. Houses shared brick walls on three sides down narrow, sunless courts in towns like Manchester, while poor families rented flooded earthen cellars."
-          },
-          "feature_2": {
-            "prompt": "Feature 2: Identify a second feature concerning sanitation, privies, or water supply.",
-            "starter": "A second key feature was... For instance, this involved...",
-            "model": "A second key feature was filthy shared sanitation. Dozens of households shared one overflowing wooden privy over an unlined pit, and rain washed human waste straight into local drinking water wells."
-          },
-          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature of back-to-back housing was cramped building that trapped dampness and blocked fresh air. Houses shared brick walls on three sides down narrow, sunless courts in towns like Manchester, while poor families rented flooded earthen cellars.\n\nA second key feature was filthy shared sanitation. Dozens of households shared one overflowing wooden privy over an unlined pit, and rain washed human waste straight into local drinking water wells.",
-          "model": "One key feature of back-to-back housing was cramped building that trapped dampness and blocked fresh air. Houses shared brick walls on three sides down narrow, sunless courts in towns like Manchester, while poor families rented flooded earthen cellars.\n\nA second key feature was filthy shared sanitation. Dozens of households shared one overflowing wooden privy over an unlined pit, and rain washed human waste straight into local drinking water wells.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One key feature was that back-to-back houses were packed tightly together with almost no light or fresh air inside.\n\nA second key feature was that families had no indoor toilets and had to share dirty outdoor privies.",
-              "verdict": "Gives two simple features (cramped dark rooms and shared outdoor toilets), but needs specific building and sanitation details from the lesson."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One key feature was the poor building design. Houses shared brick walls on three sides down narrow courts, which blocked out sunlight and fresh air while trapping damp.\n\nA second key feature was the shared toilets. Dozens of families queued for one overflowing outdoor privy that leaked waste onto the ground.",
-              "verdict": "Clear descriptions of three shared walls and overflowing outdoor privies, though adding details like flooded cellars or polluted water wells would lift it higher."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key feature of back-to-back housing was cramped building that trapped dampness and blocked fresh air. Houses shared brick walls on three sides down narrow, sunless courts in towns like Manchester, while poor families rented flooded earthen cellars.\n\nA second key feature was filthy shared sanitation. Dozens of households shared one overflowing wooden privy over an unlined pit, and rain washed human waste straight into local drinking water wells.",
-              "verdict": "Two clear features supported by precise lesson details (shared walls on three sides, flooded cellars, one shared wooden privy, and polluted drinking wells)."
-            }
-          }
-        },
-        {
-          "id": "ie_l3_consequence_great_stink",
+          "id": "ie_l3_explain_why_sanitary_reform",
           "type": "extended_writing",
-          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "question": "Explain one consequence of the 1858 Great Stink for public health in Victorian London.",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why politicians eventually abandoned laissez-faire and funded major sanitary reform in Victorian cities between 1831 and 1865.",
+          "stimulus": [
+            "Asiatic cholera outbreaks (from 1831) and Edwin Chadwick’s 1842 Sanitary Report",
+            "The July 1858 Great Stink at Westminster and Joseph Bazalgette’s interceptor sewers"
+          ],
           "hints": [
-            "Point: State how the intolerable midsummer stench of the Thames forced Parliament to abandon laissez-faire and fund Joseph Bazalgette’s sewer network.",
-            "Evidence: Cite the 18-day passage of the Metropolis Local Management Amendment Act granting £3 million to build 82 miles of brick interceptor sewers.",
-            "Explanation: Explain how redirecting 400 million gallons of sewage away from the Thames permanently banished waterborne cholera from the capital."
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Step 1: Point & Evidence",
-                "prompt": "State the key consequence: MPs overwhelmed by the June 1858 Thames stench voted £3 million in just 18 days for Joseph Bazalgette’s sewer network."
+                "col": "PEEL Paragraph 1: Cholera Fear & Chadwick’s Financial Proof",
+                "prompt": "Explain how Asiatic cholera struck affluent districts alongside slums, while Edwin Chadwick’s 1842 Sanitary Report proved poor sanitation drained Poor Law taxes [3.3, 3.4]."
               },
               {
-                "col": "Step 2: Explain & Link",
-                "prompt": "Explain how Bazalgette’s 82 miles of brick interceptor sewers carried waste downstream away from drinking water, ending cholera outbreaks in central London."
+                "col": "PEEL Paragraph 2: The July 1858 Great Stink & Parliament’s Vote",
+                "prompt": "Explain how raw Thames sewage drove MPs from Westminster Palace in July 1858, prompting a £3 million vote in eighteen days for Joseph Bazalgette’s sewers [3.5]."
               }
             ],
             "sentence_starters": [
-              "One consequence of this was...",
+              "One key reason politicians abandoned laissez-faire was...",
               "For example, ...",
-              "As a result, ..."
+              "This changed wealthy attitudes because...",
+              "Another turning point came in 1858 when..."
             ],
             "connective_bank": [
-              "One key reason...",
+              "One reason...",
               "For example...",
               "This meant that...",
-              "Furthermore...",
+              "Consequently...",
               "Therefore..."
             ],
             "word_bank": [
-              "Great Stink (1858)",
-              "River Thames",
-              "Sir Joseph Bazalgette",
-              "interceptor sewers",
-              "cholera epidemics",
+              "laissez-faire",
+              "Asiatic cholera",
+              "miasma",
+              "nightsoil",
               "Edwin Chadwick",
-              "House of Commons",
-              "public health"
+              "1842 Sanitary Report",
+              "Poor Law taxes",
+              "Great Stink",
+              "£3 million",
+              "Joseph Bazalgette"
             ]
           },
-          "model_answer": "One major consequence of the 1858 Great Stink was that Parliament finally abandoned its hands-off approach and paid for London’s modern sewer network. In July 1858, baking sewage in the Thames filled Westminster Palace with choking fumes, forcing MPs to flee even with disinfectant-soaked curtains. Terrified politicians voted £3 million within eighteen days, letting engineer Joseph Bazalgette build 82 miles of brick interceptor tunnels and 1,100 miles of street drains that carried waste downstream and banished cholera, transforming public health in Victorian London.",
-          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "model_answer": "One major reason politicians abandoned laissez-faire was cholera panic combined with Edwin Chadwick’s cost data. Arriving at Sunderland in October 1831, waterborne Asiatic cholera killed across class lines, striking wealthy suburbs alongside dark back-to-back slums. Chadwick’s 1842 Sanitary Report then mapped graves street by street, showing Manchester workers lived nineteen years on average while epidemics drained Poor Law taxes. Consequently, ratepayers began accepting that clean sewers would save public money as well as lives.\n\nA second trigger was the July 1858 Great Stink, which forced Westminster MPs into action. Summer heat fermented raw sewage in the Thames, filling Parliament with choking fumes despite curtains soaked in chloride of lime. Panicked MPs voted £3 million within eighteen days for Joseph Bazalgette to build eighty-two miles of interceptor tunnels. Therefore, medical fear and the Great Stink finally overturned laissez-faire.",
+          "model": "One major reason politicians abandoned laissez-faire was cholera panic combined with Edwin Chadwick’s cost data. Arriving at Sunderland in October 1831, waterborne Asiatic cholera killed across class lines, striking wealthy suburbs alongside dark back-to-back slums. Chadwick’s 1842 Sanitary Report then mapped graves street by street, showing Manchester workers lived nineteen years on average while epidemics drained Poor Law taxes. Consequently, ratepayers began accepting that clean sewers would save public money as well as lives.\n\nA second trigger was the July 1858 Great Stink, which forced Westminster MPs into action. Summer heat fermented raw sewage in the Thames, filling Parliament with choking fumes despite curtains soaked in chloride of lime. Panicked MPs voted £3 million within eighteen days for Joseph Bazalgette to build eighty-two miles of interceptor tunnels. Therefore, medical fear and the Great Stink finally overturned laissez-faire.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One consequence of the 1858 Great Stink was that the awful smell from the River Thames made politicians finally agree to build proper sewers in London, which helped make the city much cleaner and healthier.",
-              "verdict": "Spots the basic link between the smell and new sewers, but omits exact details like the £3 million grant, Joseph Bazalgette, and ending cholera."
+              "text": "One reason politicians paid for clean towns was because deadly cholera spread from dirty slums into richer neighbourhoods, making leaders frightened for their own families.\n\nAnother reason was the Great Stink of 1858, when the River Thames smelled so terrible that MPs finally agreed to pay for new underground sewers.",
+              "verdict": "Identifies two valid reasons (cholera reaching rich areas and the 1858 Great Stink), but lacks named figures, statistics, and exact dates like Chadwick, Sunderland, £3 million, or Bazalgette."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One consequence of the 1858 Great Stink was that MPs finally paid for new underground sewers in London. Because raw sewage in the Thames smelled so awful during the hot summer of 1858, politicians voted £3 million for Joseph Bazalgette to build brick tunnels that carried waste away and stopped dangerous diseases.",
-              "verdict": "Includes key facts like the £3 million grant and Joseph Bazalgette, but could specify the 18-day vote, 82 miles of tunnels, and the end of cholera."
+              "text": "One reason politicians abandoned laissez-faire was fear of cholera alongside Edwin Chadwick’s 1842 Sanitary Report. After reaching Sunderland in October 1831, cholera spread into wealthy districts, while Chadwick used grave statistics to show Manchester workers lived nineteen years on average and cost ratepayers heavy Poor Law taxes.\n\nAnother turning point was the July 1858 Great Stink in London. When fermenting sewage in the River Thames filled Westminster Palace with terrible fumes, terrified MPs voted £3 million in eighteen days for Joseph Bazalgette to build new brick interceptor tunnels.",
+              "verdict": "Strong chronological evidence (1831 Sunderland, Chadwick 1842, nineteen years, 1858 Great Stink, £3 million, Bazalgette), though expanding on Bazalgette’s tunnel network and why laissez-faire broke down reaches the top tier."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One major consequence of the 1858 Great Stink was that Parliament finally abandoned its hands-off approach and paid for London’s modern sewer network. In July 1858, baking sewage in the Thames filled Westminster Palace with choking fumes, forcing MPs to flee even with disinfectant-soaked curtains. Terrified politicians voted £3 million within eighteen days, letting engineer Joseph Bazalgette build 82 miles of brick interceptor tunnels and 1,100 miles of street drains that carried waste downstream and banished cholera, transforming public health in Victorian London.",
-              "verdict": "A tight PEEL paragraph combining exact evidence (July 1858 heatwave, £3 million in 18 days, Bazalgette’s 82 miles of brick tunnels) with a clear causal link to public health."
+              "text": "One major reason politicians abandoned laissez-faire was cholera panic combined with Edwin Chadwick’s cost data. Arriving at Sunderland in October 1831, waterborne Asiatic cholera killed across class lines, striking wealthy suburbs alongside dark back-to-back slums. Chadwick’s 1842 Sanitary Report then mapped graves street by street, showing Manchester workers lived nineteen years on average while epidemics drained Poor Law taxes. Consequently, ratepayers began accepting that clean sewers would save public money as well as lives.\n\nA second trigger was the July 1858 Great Stink, which forced Westminster MPs into action. Summer heat fermented raw sewage in the Thames, filling Parliament with choking fumes despite curtains soaked in chloride of lime. Panicked MPs voted £3 million within eighteen days for Joseph Bazalgette to build eighty-two miles of interceptor tunnels. Therefore, medical fear and the Great Stink finally overturned laissez-faire.",
+              "verdict": "Two rigorous PEEL paragraphs uniting medical panic, economic arguments (Chadwick’s 1842 data and Poor Law taxes), and the 1858 Great Stink turning point (£3 million in 18 days, Bazalgette’s 82-mile network)."
             }
-          },
-          "model": "One major consequence of the 1858 Great Stink was that Parliament finally abandoned its hands-off approach and paid for London’s modern sewer network. In July 1858, baking sewage in the Thames filled Westminster Palace with choking fumes, forcing MPs to flee even with disinfectant-soaked curtains. Terrified politicians voted £3 million within eighteen days, letting engineer Joseph Bazalgette build 82 miles of brick interceptor tunnels and 1,100 miles of street drains that carried waste downstream and banished cholera, transforming public health in Victorian London."
+          }
         }
       ],
       "prologue": "In July 1858, a suffocating heatwave struck London. The River Thames, choked with raw sewage from three million residents, turned into a bubbling cesspool. The stench inside Parliament became so unbearable that MPs soaked curtains in lime to breathe. How did this environmental catastrophe force the greatest sewer engineering project in history?",
@@ -4838,7 +4820,48 @@ export default {
       "enquiryQuestion": "Did rapid industrial growth make Victorian cities unlivable—and how did they change?",
       "banner_caption": "William Wyld’s Manchester from Kersal Moor (1852), showing scores of coal-fired cotton-mill chimneys smoking across 'Cottonopolis' as rapid industrial urbanisation transformed northern England.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "living_graph",
+        "live_lab": true,
+        "codePrefix": "CHOLERA",
+        "kicker": "Thinking Lab • Living Crisis Graph & Court Design",
+        "title": "Did Industrial Towns Become Unlivable Before Sanitary Reform?",
+        "cornellBridge": "Plot Notes [3.1]–[3.5] (p. 10) across 1800–1865 to track when urban filth and panic peaked before writing p. 13.",
+        "stepHint": "health crisis severity (0–10)",
+        "pinStepLabel": "4. Circle the 1858 Turning Point",
+        "yAxisTitle": "URBAN HEALTH CRISIS SEVERITY (0–10)",
+        "yAxisLabels": {
+          "0": "0 — Safe City",
+          "2": "2 — Early Reform",
+          "4": "4 — Rising Strain",
+          "6": "6 — Severe Filth",
+          "8": "8 — Epidemic Terror",
+          "10": "10 — System Breakdown"
+        },
+        "events": [
+          {
+            "stage": "Stage 1 (1800s)",
+            "label": "Back-to-Back & Cellar Slums"
+          },
+          {
+            "stage": "Stage 2 (1820s)",
+            "label": "Cesspools & Polluted Wells"
+          },
+          {
+            "stage": "Stage 3 (1831)",
+            "label": "Cholera & Rich Panic"
+          },
+          {
+            "stage": "Stage 4 (1842)",
+            "label": "Chadwick Report & Grave Maps"
+          },
+          {
+            "stage": "Stage 5 (1858–65)",
+            "label": "Great Stink & Bazalgette Sewers"
+          }
+        ]
+      }
     },
     {
       "id": "lesson_4",
@@ -5969,46 +5992,6 @@ export default {
       "hook_text": "In 1830, threatening letters signed by the mysterious 'Captain Swing' arrived at manor houses across southern England. Starving farm labourers, displaced by mechanical threshing machines, assembled at midnight with hammers and firebrands. As burning hayricks lit the night sky, landowners panicked. Why did rural workers risk the gallows to smash farm machinery?",
       "tasks": [
         {
-          "id": "ie_l4_two_features_swing_riots",
-          "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "question": "Describe two features of the 1830 Hampshire Swing Riots.",
-          "feature_1": {
-            "prompt": "Feature 1: Identify the methods and tactics used by agricultural machine-breakers (e.g. nocturnal arson, sledgehammers, and threatening letters).",
-            "starter": "One key feature of the Hampshire Swing Riots was... Specifically, this involved...",
-            "model": "One key feature of the Hampshire Swing Riots was night-time machine-breaking and arson. Farmworkers facing winter hunger sent threatening letters signed \"Captain Swing\" demanding two shillings a day, then smashed threshing machines with sledgehammers and burned landlords’ hayricks."
-          },
-          "feature_2": {
-            "prompt": "Feature 2: Identify the state’s draconian judicial response at the Winchester Special Assizes.",
-            "starter": "A second key feature was... For example, this meant that...",
-            "model": "A second key feature was harsh state punishment at the December 1830 Winchester trials. Judges tried three hundred Hampshire workers, hanged nineteen-year-old Henry Cook, and transported over four hundred farmhands to Australia."
-          },
-          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature of the Hampshire Swing Riots was night-time machine-breaking and arson. Farmworkers facing winter hunger sent threatening letters signed \"Captain Swing\" demanding two shillings a day, then smashed threshing machines with sledgehammers and burned landlords’ hayricks.\n\nA second key feature was harsh state punishment at the December 1830 Winchester trials. Judges tried three hundred Hampshire workers, hanged nineteen-year-old Henry Cook, and transported over four hundred farmhands to Australia.",
-          "model": "One key feature of the Hampshire Swing Riots was night-time machine-breaking and arson. Farmworkers facing winter hunger sent threatening letters signed \"Captain Swing\" demanding two shillings a day, then smashed threshing machines with sledgehammers and burned landlords’ hayricks.\n\nA second key feature was harsh state punishment at the December 1830 Winchester trials. Judges tried three hundred Hampshire workers, hanged nineteen-year-old Henry Cook, and transported over four hundred farmhands to Australia.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One key feature was that angry farmworkers broke new farming machines and set fire to haystacks at night.\n\nA second key feature was that judges punished the rioters very harshly in court afterwards.",
-              "verdict": "Identifies two valid features (machine-breaking and harsh court punishments), but needs specific names like Captain Swing, Winchester, Henry Cook, and transportation."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One key feature was smashing farm machines at night. Farmworkers sent warning letters signed \"Captain Swing\" demanding better pay, then broke threshing machines with sledgehammers.\n\nA second key feature was the harsh trials at Winchester. Judges put three hundred workers on trial and sent hundreds away to Australia in chains.",
-              "verdict": "Uses accurate lesson facts like Captain Swing letters, threshing machines, and Winchester trials, though adding the two-shilling wage demand and Henry Cook would make it complete."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key feature of the Hampshire Swing Riots was night-time machine-breaking and arson. Farmworkers facing winter hunger sent threatening letters signed \"Captain Swing\" demanding two shillings a day, then smashed threshing machines with sledgehammers and burned landlords’ hayricks.\n\nA second key feature was harsh state punishment at the December 1830 Winchester trials. Judges tried three hundred Hampshire workers, hanged nineteen-year-old Henry Cook, and transported over four hundred farmhands to Australia.",
-              "verdict": "Two crisp features packed with exact lesson details (Captain Swing letters, two shillings a day, threshing machines, Winchester trials, Henry Cook, and Australian transportation)."
-            }
-          }
-        },
-        {
           "id": "ie_l4_narrative_account_protest",
           "type": "narrative_account",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
@@ -6445,7 +6428,39 @@ export default {
       "enquiryQuestion": "Why did working people protest between 1811 and 1834, and how did rulers respond?",
       "banner_caption": "Richard Carlile, St Peter’s Field, Manchester, 16 August 1819 (October 1819): Manchester Yeomanry cavalry charging with drawn sabres into 60,000 unarmed men, women, and children gathered around Henry Hunt’s hustings to demand parliamentary reform.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "map_and_source",
+        "live_lab": false,
+        "kicker": "Thinking Lab • Protest Geography & Dorchester Record",
+        "title": "Mapping Protest From Northern Looms to Southern Villages",
+        "cornellBridge": "Combine Notes [4.1]–[4.5] (p. 16) with the protest map and George Loveless’s 1834 statement before writing p. 19.",
+        "mapTask": {
+          "map_svg_url": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
+          "map_alt": "Map of British protest flashpoints, rotten boroughs, and transportation ports from Manchester and Yorkshire to Winchester and Tolpuddle",
+          "prompt": "Study the protest and reform map alongside [4.1]–[4.5], then log the contrast between northern mill towns and southern rural parishes:",
+          "boxes": [
+            {
+              "leg": "1. Northern Flashpoints (1811–1819)",
+              "placeholder": "Locate Luddite mills (Notts/Yorks) & 60,000 at St Peter’s Field, Manchester..."
+            },
+            {
+              "leg": "2. Southern Swing & Winchester (1830)",
+              "placeholder": "Trace Captain Swing threshing raids & Winchester Special Assizes (300 tried)..."
+            },
+            {
+              "leg": "3. Tolpuddle to Portsmouth (1834–1836)",
+              "placeholder": "Note Dorset unionists exiled via 1797 naval oaths law & pardoned after marches..."
+            }
+          ]
+        },
+        "sourceTask": {
+          "badge": "Trial Record • Dorchester Assizes (1834)",
+          "highlightPrompt": "Underline Two Phrases Proving Loveless Rejected Violence",
+          "attribution": "George Loveless, Statement upon Sentencing at Dorchester Assizes (March 1834):",
+          "extract": "“We have injured no man’s reputation, character, person, or property. We were uniting together to preserve ourselves, our wives, and our children from utter starvation, having had our wages reduced from nine shillings to six shillings a week. We have violated no just law, and if we are to be transported for seeking an honest living, we submit to our fate in the firm belief that justice will one day prevail.”"
+        }
+      }
     },
     {
       "id": "lesson_5",
@@ -7699,7 +7714,7 @@ export default {
               "title": "Top Model ★",
               "level": "Full Understanding",
               "text": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice.",
-              "verdict": "Strong balanced Year 7 essay weighing both sides with exact lesson evidence (Bristol, Days of May, Old Sarum, Manchester, £10 property rule) and sustaining a clear, well-reasoned verdict."
+              "verdict": "Strong balanced Year 8 essay weighing both sides with exact lesson evidence (Bristol, Days of May, Old Sarum, Manchester, £10 property rule) and sustaining a clear, well-reasoned verdict."
             }
           },
           "model": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice."
@@ -8063,7 +8078,28 @@ export default {
       "enquiryQuestion": "How did protest and reform gradually expand the right to vote by 1872?",
       "banner_caption": "Sir George Hayter’s The House of Commons, 1833, commemorating the opening session of Britain’s newly reformed Parliament at Westminster in February 1833 after the Great Reform Act.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "historiography_spectrum",
+        "live_lab": true,
+        "codePrefix": "REFORM",
+        "kicker": "Thinking Lab • Historiography Spectrum",
+        "title": "Was Democratic Reform Won by Bottom-Up Protest or Top-Down Fear?",
+        "cornellBridge": "Weigh both interpretations against Notes [5.1]–[5.5] (p. 20) before writing your balanced judgement on p. 23.",
+        "spectrumPrompt": "Plot View A [P], View B [C], and your own historical verdict [X] on the 0–10 spectrum:",
+        "leftPole": "0 = Bottom-Up Working-Class Pressure",
+        "rightPole": "10 = Top-Down Elite Self-Preservation",
+        "interp1": {
+          "label": "View A • Bottom-Up Pressure [P]",
+          "author": "Labour & Radical History Perspective",
+          "extract": "“Without Bristol’s riots, Francis Place’s Days of May bank run, and Chartism’s three million-strong petitions, landowners would never have surrendered Old Sarum or open hustings.”"
+        },
+        "interp2": {
+          "label": "View B • Elite Self-Preservation [C]",
+          "author": "High-Politics Establishment Perspective",
+          "extract": "“Whig ministers passed the 1832 Act to bring in £10 middle-class mill owners, deliberately shut out workers, and held off secret ballots until Gladstone’s 1872 ministry.”"
+        }
+      }
     }
   ],
   "glossary": [

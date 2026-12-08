@@ -646,7 +646,7 @@ async function runSync(preferDataJs = false) {
         });
       }
       if (unitId === 'industrialisation_and_empire') {
-        console.log(`\n📚 Compiling 16-page pupil workbook for [industrialisation_and_empire]...`);
+        console.log(`\n📚 Compiling 28-page pupil workbook for [industrialisation_and_empire]...`);
         execSync(`node scripts/render_industrialisation_workbook.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,

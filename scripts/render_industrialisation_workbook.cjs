@@ -1,1713 +1,1674 @@
+/**
+ * 28-Page (7 A3 Saddle-Stitch Sheets) Pupil Workbook Compiler
+ * Unit: Industrialisation, Power & Protest (1750–1872) (`industrialisation_and_empire`)
+ *
+ * Gold-Standard KS3 Open-Cornell + Deep Thinking Labs + Contrasting Artworks Centrefold:
+ *   Page 1        — Colour Diptych Front Cover (White-Label Customizer + 5-Enquiry Directory)
+ *   Pages 2–5     — Enquiry 1: Steam, Coal & Henry Cort’s Iron Revolution (1750–1800) [incl. Worked Model]
+ *   Pages 6–9     — Enquiry 2: Factory Mills, Child Labour & The 1833 Factory Act
+ *   Pages 10–13   — Enquiry 3: Industrial Boomtowns, Cholera & Sanitary Reform (1800–1865)
+ *   Pages 14–15   — Centrefold Artworks & Audio-Guide Spread: Wyld (1852) vs Doré (1872)
+ *   Pages 16–19   — Enquiry 4: Luddites, Peterloo, Swing Riots & Tolpuddle (1811–1834)
+ *   Pages 20–23   — Enquiry 5: Rotten Boroughs, Chartism & Winning the Vote (1800–1872)
+ *   Pages 24–25   — Pure #000000 Chronological Mind-Map Spine (1769–1872)
+ *   Pages 26–27   — Exercise Book Synthesis Notes Spread (28 borderless 8.5mm ruled lines/page)
+ *   Page 28       — Editorial Back Cover + Home Read-Aloud Passport & Band Columns
+ */
+
 const fs = require('fs');
 const path = require('path');
-const QRCode = require('qrcode');
+const http = require('http');
 const puppeteer = require('puppeteer');
-const { renderVersoLessonQr } = require('./components/render_verso_lesson_qr.cjs');
+
+const {
+  getKs3EditorialBackCoverCss,
+  getKs3BackCoverCustomizerScript,
+  renderKs3EditorialBackCover,
+} = require('./components/render_ks3_editorial_back_cover.cjs');
+const {
+  getKs3CornellSpreadCss,
+  renderKs3CornellSpread,
+} = require('./components/render_ks3_cornell_spread.cjs');
 const {
   renderKs3CentrefoldSpine,
   assertPdfPageCount,
 } = require('./components/render_ks3_centrefold_spine.cjs');
-const { renderKs2Ks3BackCover } = require('./components/render_ks2_ks3_back_cover.cjs');
+const {
+  generateQrSvg,
+  getCoverAutoFitScript,
+} = require('./components/render_standard_cover.cjs');
+const {
+  loadCanonicalUnitLessons,
+  applyCanonicalStageOverrides,
+} = require('./components/canonical_stage_loader.cjs');
+const { sliceWorkbookLessons } = require('./lib/slice_workbook_lessons.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+const UNIT_ID = 'industrialisation_and_empire';
+const TOTAL_PAGES = 28;
+const UNIT_LABEL = 'KS3 Year 8 • Industrialisation, Power & Protest (1750–1872)';
 
-function esc(s) {
-  return String(s ?? '')
+const HTML_OUTPUT_PATH = path.join(PUBLIC_DIR, 'units', UNIT_ID, 'pupil_workbook.html');
+const LEGACY_HTML_OUTPUT_PATH = path.join(ROOT_DIR, 'units', UNIT_ID, 'pupil_workbook.html');
+const PDF_OUTPUT_PATH = path.join(PUBLIC_DIR, 'pdfs', `${UNIT_ID}_pupil_workbook.pdf`);
+const UNIT_SLICED_DIR = path.join(PUBLIC_DIR, 'pdfs', UNIT_ID);
+
+const canonicalLessons = loadCanonicalUnitLessons(UNIT_ID);
+if (canonicalLessons.length < 5) {
+  throw new Error(`[render_industrialisation_workbook] Expected 5 canonical lessons, found ${canonicalLessons.length}`);
+}
+
+const MIME_TYPES = {
+  '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.woff2': 'font/woff2',
+  '.woff': 'font/woff',
+  '.ttf': 'font/ttf',
+};
+
+function esc(str) {
+  return String(str || '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+    .replace(/"/g, '&quot;');
 }
 
-function getBase64Image(relPath) {
-  if (!relPath) return null;
-  const clean = relPath.replace(/^\//, '');
-  const candidates = [
-    path.join(ROOT_DIR, 'public', clean),
-    path.join(ROOT_DIR, clean),
-    path.join(ROOT_DIR, 'public', 'images', path.basename(clean)),
-    path.join(ROOT_DIR, 'images', path.basename(clean)),
-  ];
-
-  for (const cand of candidates) {
-    if (fs.existsSync(cand) && fs.statSync(cand).isFile()) {
-      const ext = path.extname(cand).toLowerCase();
-      let mime = 'image/jpeg';
-      if (ext === '.png') mime = 'image/png';
-      else if (ext === '.webp') mime = 'image/webp';
-      else if (ext === '.svg') mime = 'image/svg+xml';
-      const buf = fs.readFileSync(cand);
-      return `data:${mime};base64,${buf.toString('base64')}`;
-    }
+function toRelativePublicUrl(assetUrl) {
+  const clean = String(assetUrl || '').trim();
+  if (!clean) return '';
+  if (clean.startsWith('/')) {
+    return `../..${clean}`;
   }
-  return null;
+  return clean;
 }
 
-function generateQrSvg(url) {
-  const qr = QRCode.create(url, { margin: 1 });
-  const size = qr.modules.size;
-  const data = qr.modules.data;
-  let pathD = '';
-  for (let r = 0; r < size; r++) {
-    for (let c = 0; c < size; c++) {
-      if (data[r * size + c]) {
-        pathD += `M${c},${r}h1v1h-1z `;
-      }
-    }
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" style="width: 100%; height: 100%;"><path fill="#ffffff" d="M0,0h${size}v${size}H0z"/><path fill="#000000" d="${pathD.trim()}"/></svg>`;
+function renderOpenLines(count) {
+  return Array.from({ length: count })
+    .map(() => '<div class="open-line"></div>')
+    .join('\n');
 }
 
-// ============================================================================
-// 5 Dedicated Industrialisation, Empire & Power Enquiry Configurations
-// Gold-Standard Christine Counsell 5-Act Decimal Standard
-// ============================================================================
-const enquiryConfigs = [
+function renderFooterStrip(pageNum, rightText, opts = {}) {
+  const isMono = opts.mono !== false;
+  const pageLabel = `Page ${pageNum} of ${TOTAL_PAGES}`;
+  return `
+    <div class="page-footer-strip ${isMono ? 'footer-mono' : 'footer-cover'}">
+      <div class="footer-brand">The History Revision Hub &bull; Year 8 Industrialisation</div>
+      <div class="footer-right">
+        <span class="footer-quip">${rightText}</span>
+        <span class="footer-page-num">${pageLabel}</span>
+      </div>
+    </div>`;
+}
+
+// ---------------------------------------------------------------------------
+// Enquiry Configurations (Synced 1-to-1 with data/industrialisation_and_empire.json)
+// ---------------------------------------------------------------------------
+const ENQUIRY_CONFIGS = [
   {
-    lessonNum: 1,
     id: 'lesson_1',
-    title: 'Enquiry 1: The Iron & Steam Revolution: Henry Cort & Funtley Works',
-    enquiryQuestion:
-      'How did Henry Cort’s breakthrough at Funtley Ironworks transform Britain into an industrial and naval superpower?',
-    specAnchor:
-      'Energy transition from wood and charcoal to coal; James Watt’s rotary steam engine (1769–1781); Henry Cort at Funtley Ironworks, Fareham (1775–1784); puddling furnace & grooved rolling mill; Admiralty naval trials at Portsmouth Royal Dockyard (1787); ending dependence on Baltic Orgrounds iron.',
-    stages: [
-      {
-        step: 1,
-        date: '1750–1770',
-        paraRef: '[1.1]',
-        questionHeading:
-          'Why was Britain’s early iron industry crippled by charcoal and timber shortages?',
-        bullets: [
-          'Deforestation of English Oaks',
-          'Brittle Impure Pig Iron',
-          'Dependence on Swedish Imports',
-        ],
-        focusClue:
-          'Why was Britain forced to import expensive wrought iron from Sweden and Russia for Royal Navy warships?',
-      },
-      {
-        step: 2,
-        date: '1769–1781',
-        paraRef: '[1.2]',
-        questionHeading:
-          'How did James Watt’s rotary steam engine revolutionise heavy industrial manufacturing?',
-        bullets: [
-          'Separate Condenser Efficiency',
-          'Rotary Shaft Motion',
-          'Liberation from River Valleys',
-        ],
-        focusClue:
-          'How did Watt’s steam engine enable continuous, heavy mechanical manufacturing far from seasonal river valleys?',
-      },
-      {
-        step: 3,
-        date: '1775–1784',
-        paraRef: '[1.3]',
-        questionHeading:
-          'How did Henry Cort’s puddling furnace at Funtley chemically refine molten iron?',
-        bullets: [
-          'Reverberatory Furnace Chamber',
-          'Stirring Molten Decarburisation',
-          'Eliminating Harmful Sulphur',
-        ],
-        focusClue:
-          'How did keeping pig iron separate from burning coal prevent sulfur contamination and burn away brittle impurities?',
-      },
-      {
-        step: 4,
-        date: '1783–1784',
-        paraRef: '[1.4]',
-        questionHeading:
-          'Why were Cort’s patented grooved rollers fifteen times faster than traditional trip hammers?',
-        bullets: [
-          'Mechanical Grooved Cylinders',
-          'Squeezing Out Slag Impurities',
-          'Uniform Naval Bar Production',
-        ],
-        focusClue:
-          'Why did squeezing spongy iron blooms between heavy grooved rollers produce tougher, standardized naval iron?',
-      },
-      {
-        step: 5,
-        date: '1787',
-        paraRef: '[1.5]',
-        questionHeading:
-          'How did the Portsmouth Dockyard naval trials confirm Cort’s triumph for the Royal Navy?',
-        bullets: [
-          'Admiralty Smith Forge Tests',
-          'Shatter-Resistant Anchors',
-          'Complete Naval Independence',
-        ],
-        focusClue:
-          'Why did Admiralty master smiths declare Funtley iron superior to the finest Swedish imports for His Majesty’s Fleet?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Wrought Iron</strong> and explain why Cort’s puddling process at Funtley was vital for Royal Navy warships:',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 2: Explain Why [12 marks &bull; 15 mins]',
-      examStem:
-        'Explain why Henry Cort achieved his metallurgical breakthrough in wrought iron production at Funtley in 1784. [12 marks]',
-      stimulus: [
-        'The urgent naval demand for tough iron from Portsmouth Royal Dockyard',
-        'The innovative combination of the puddling furnace and grooved rollers',
-      ],
-      connectives:
-        'A decisive factor was... &bull; Furthermore, this was significant because... &bull; On the other hand, another important factor was... &bull; In conclusion, the main reason why...',
-      wordBank:
-        'Henry Cort &bull; Funtley Ironworks &bull; River Meon &bull; puddling furnace &bull; grooved rollers &bull; wrought iron &bull; Portsmouth Dockyard &bull; Royal Navy &bull; naval self-sufficiency',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        '<strong>Milestones 1 &amp; 2 (1784–1787):</strong> Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out Cort&rsquo;s 1784 Funtley puddling furnace, the 1787 Portsmouth Dockyard naval trials, and domestic wrought iron self-sufficiency.',
+    lessonIndex: 0,
+    lessonNum: 1,
+    startPage: 2,
+    nextSpreadLabel: 'Next &rarr; p. 4 Thinking Lab',
+    workedStage1Model: {
+      cues: '1750 oak cuts -> charcoal gone\nCoal pit iron -> brittle\n50,000t Sweden = Navy risk',
+      notes: 'Heavy charcoal burning cleared English oak forests needed for Royal Navy warships. Burning cheap pit coal left carbon + sulphur inside pig iron so bars snapped, forcing 50,000t of Swedish imports.',
+      summaryLeft: 'Timber running out + coal made weak brittle iron -> Royal Navy had to rely on costly foreign metal.',
     },
-    leftPageQuip:
-      'Fareham ironmaster Henry Cort produced the tough wrought iron that built the Royal Navy’s fighting ships along Hampshire’s River Meon.',
-    rightPageQuip:
-      'Without Henry Cort’s Funtley ironworks, Britain would have had no iron warships, no railway revolution, and no industrial supremacy.',
+    stages: [
+      { stageNum: 1, paraRef: '[1.1]', date: '1750', title: 'The Charcoal Bottleneck & Pig Iron Crisis', question: 'Why could English ironworks neither burn timber nor coal cleanly in 1750?', bullets: ['Charcoal deforestation vs oak ships', 'Coal sulphur -> brittle pig iron', '50,000 tons Swedish imports'] },
+      { stageNum: 2, paraRef: '[1.2]', date: '1769–1781', title: 'James Watt & The Rotary Steam Engine', question: 'How did Watt and Boulton free factories from river valleys by 1781?', bullets: ['1769 separate condenser cut coal', 'Soho Manufactory + Boulton', '1781 rotary shaft motion'] },
+      { stageNum: 3, paraRef: '[1.3]', date: '1775–1784', title: 'Cort’s Reverberatory Puddling Furnace', question: 'How did Henry Cort turn brittle pig iron into wrought iron at Funtley?', bullets: ['1775 Funtley Hampshire forge', 'Arched brick roof deflected smoke', 'Puddlers stirred out sulphur'] },
+      { stageNum: 4, paraRef: '[1.4]', date: '1783', title: 'Patented Grooved Rollers & Slag Squeezing', question: 'Why did Cort’s 1783 grooved rollers defeat water-powered forge hammers?', bullets: ['River Meon water rollers', '15x faster than trip-hammers', 'Squeezed glassy slag waste out'] },
+      { stageNum: 5, paraRef: '[1.5]', date: '1787', title: 'Portsmouth Dockyard Admiralty Trials', question: 'How did the 1787 Portsmouth trials prove Hampshire iron’s strength?', bullets: ['1787 naval smithy hammer tests', 'Outperformed Swedish iron', 'Supplied warship anchors & hulls'] },
+    ],
+    subPromptB: {
+      code: '1B • DEFEND YOUR BIGGEST SLICE',
+      prompt: 'Which driver [A]–[D] deserves your largest share of 100%, and why would the iron breakthrough fail without it? Cite [1.1–1.5].',
+      lines: 3,
+    },
+    subPromptC: {
+      code: '1C • WATT & CORT SYNERGY',
+      prompt: 'Trace two connections linking Watt’s Birmingham rotary steam engine (1781) with Cort’s Funtley ironworks and Portsmouth Dockyard.',
+      lines: 3,
+    },
   },
   {
-    lessonNum: 2,
     id: 'lesson_2',
-    title: 'Enquiry 2: Factory Work & Child Labour: Progress or Punishment?',
-    enquiryQuestion:
-      'Was industrial factory work a triumph of productive progress or a system of child exploitation?',
-    specAnchor:
-      'The factory system; textile mills; transition from the domestic system; factory clock, overtime & draconian fines; child labour (piecers and scavengers); physical hazards and unguarded machinery; 1832 Sadler Committee; Matthew Crabtree testimony; 1833 Factory Act & four factory inspectors; limits of legislative reform.',
+    lessonIndex: 1,
+    lessonNum: 2,
+    startPage: 6,
+    nextSpreadLabel: 'Next &rarr; p. 8 Thinking Lab',
+    workedStage1Model: null,
     stages: [
-      {
-        step: 1,
-        date: '1780–1820',
-        paraRef: '[2.1]',
-        questionHeading:
-          'How did the factory system displace traditional domestic craft production?',
-        bullets: [
-          'Domestic Home Handlooms',
-          'Centralised Steam Factories',
-          'Relentless Machine Speed',
-        ],
-        focusClue:
-          'Why did steam-powered textile mills force artisan weavers to abandon home cottages for centralized urban factories?',
-      },
-      {
-        step: 2,
-        date: '1800–1830',
-        paraRef: '[2.2]',
-        questionHeading:
-          'How did the factory clock and draconian fines enforce strict industrial discipline?',
-        bullets: [
-          'Rigid Fourteen-Hour Shifts',
-          'Pence-Deduction Lateness Fines',
-          'Choking Dust & Locked Doors',
-        ],
-        focusClue:
-          'Why did mill owners impose strict fines for opening windows, whistling, or being two minutes late to work?',
-      },
-      {
-        step: 3,
-        date: '1810–1832',
-        paraRef: '[2.3]',
-        questionHeading:
-          'Why were pauper apprentice children systematically exploited in northern textile mills?',
-        bullets: [
-          'Workhouse Apprentice Trafficking',
-          'Crawling Under Spinning Mules',
-          'Crushed Fingers & Hair Scalpings',
-        ],
-        focusClue:
-          'Why did factory masters employ tiny children as piecers and scavengers beneath fast-moving, unguarded spinning mules?',
-      },
-      {
-        step: 4,
-        date: '1832',
-        paraRef: '[2.4]',
-        questionHeading:
-          'What shocking physical abuses did Matthew Crabtree reveal to the Sadler Committee?',
-        bullets: [
-          'Sixteen-Hour Daily Fatigue',
-          'Overlooker Leather Strap Beatings',
-          'Permanent Spinal Stunting',
-        ],
-        focusClue:
-          'How did 22-year-old former child worker Matthew Crabtree prove that mill labour caused permanent bodily deformity?',
-      },
-      {
-        step: 5,
-        date: '1833',
-        paraRef: '[2.5]',
-        questionHeading:
-          'How did the 1833 Factory Act introduce the first legal regulation of child labour?',
-        bullets: [
-          'Ban on Children Under Nine',
-          'Eight-Hour Workday Limits',
-          'Four Statutory Factory Inspectors',
-        ],
-        focusClue:
-          'Why did the appointment of four government inspectors establish the precedent of state intervention in private factories?',
-      },
+      { stageNum: 1, paraRef: '[2.1]', date: '1770–1830', title: 'The Rise of the Factory System', question: 'How did steam-powered mills destroy rural domestic cottage weaving?', bullets: ['Cottage weavers set own hours', 'Multi-storey iron powerlooms', 'Undercut home weavers’ prices'] },
+      { stageNum: 2, paraRef: '[2.2]', date: '1800–1833', title: 'The Tyranny of the Factory Clock', question: 'What made daily shift conditions inside spinning mills so punishing?', bullets: ['14-hour bell & 80°F heat', 'Overlookers’ wage fines', 'Dust lung disease (byssinosis)'] },
+      { stageNum: 3, paraRef: '[2.3]', date: '1800–1832', title: 'Pauper Apprentice Exploitation', question: 'Why were parish pauper apprentices forced into lethal scavenging work?', bullets: ['Southern workhouse orphans north', 'Unpaid legal indentures', 'Crawled under moving mules'] },
+      { stageNum: 4, paraRef: '[2.4]', date: '1832', title: 'Matthew Crabtree & The Sadler Committee', question: 'What did Matthew Crabtree’s 1832 testimony reveal to MPs in Westminster?', bullets: ['Michael Sadler chaired inquiry', 'Started age 8, 16-hr shifts', 'Leather straps & stunted legs'] },
+      { stageNum: 5, paraRef: '[2.5]', date: '1833', title: 'Lord Shaftesbury & The 1833 Factory Act', question: 'How far did the 1833 Factory Act curb mill owners’ unchecked power?', bullets: ['Banned children under age 9', '8-hr limit + 2 hrs schooling', '4 inspectors vs 4,000 mills'] },
     ],
-    vocabPrompt:
-      'Define <strong>The Factory System</strong> and explain why mill owners enforced rigid clockwork discipline:',
-    rightPage: {
-      type: 'split',
-      partA: {
-        tariff: 'Question 1: Describe Two Features [4 marks &bull; 5 mins]',
-        badge: 'FEATURE DRILL',
-        question:
-          'Describe two features of working conditions for child labourers in Victorian textile mills. [4 marks]',
-        stems:
-          'One key feature was... &bull; Specifically, this involved... &bull; A second key feature was... &bull; For example, this meant that...',
-      },
-      partB: {
-        tariff: 'Question 2: Explain One Consequence [4 marks &bull; 5 mins]',
-        badge: 'STRUCTURED WRITING',
-        question:
-          'Explain one consequence of the 1833 Factory Act for working children in Britain. [4 marks]',
-        hint: 'Focus on how banning work for children under nine and creating government inspectors established state regulation of private factory conditions.',
-        stems:
-          'One consequence was that... &bull; Specifically, this meant that... &bull; This affected child workers because... &bull; As a result, factory masters...',
-        connectives:
-          'One key consequence was that... &bull; For example, this meant that... &bull; This directly led to... &bull; As a result...',
-        wordBank:
-          'Factory Act (1833) &bull; child piecers &bull; textile mills &bull; eight-hour day &bull; factory inspectors &bull; Sadler Committee &bull; state regulation',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        '<strong>Milestone 5 (1832):</strong> Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out 14-hour mill shifts, the 1832 Sadler Committee eyewitness report, and the 1833 Factory Act state inspectorate.',
+    subPromptB: {
+      code: '2B • JUSTIFY YOUR #1 PEAK DRIVER',
+      prompt: 'Name your #1 Peak Card above and prove why it overcame bosses’ resistance better than any single lower card.',
+      lines: 3,
     },
-    leftPageQuip:
-      'Child piecers in northern textile mills often walked up to thirty miles a day between spinning frames.',
-    rightPageQuip:
-      'The 1833 Factory Act established the revolutionary legal principle that the state has a duty to protect vulnerable children from industrial exploitation.',
+    subPromptC: {
+      code: '2C • MILL CONTRASTS BEFORE 1833',
+      prompt: 'Identify two physical dangers (such as spinning mules or dust) and two rulebook punishments children faced in cotton mills.',
+      lines: 3,
+    },
   },
   {
-    lessonNum: 3,
     id: 'lesson_3',
-    title: 'Enquiry 3: Urban Slums & Public Health: Did Towns Become Unlivable?',
-    enquiryQuestion:
-      'Did rapid industrial urbanisation create an unlivable catastrophe of disease and filth for British workers?',
-    specAnchor:
-      'Explosive urban demographic growth (Manchester, Leeds, Birmingham); back-to-back housing & damp cellar dwellings; shared privies, nightsoil heaps & water contamination; 1831–1854 cholera epidemics; miasma theory vs contagion; Edwin Chadwick’s 1842 Sanitary Report; Dr John Snow & 1854 Broad Street water pump; 1858 Great Stink of the River Thames; Sir Joseph Bazalgette’s London interceptor sewer network.',
+    lessonIndex: 2,
+    lessonNum: 3,
+    startPage: 10,
+    nextSpreadLabel: 'Next &rarr; p. 12 Thinking Lab',
+    workedStage1Model: null,
     stages: [
-      {
-        step: 1,
-        date: '1800–1830',
-        paraRef: '[3.1]',
-        questionHeading:
-          'How did explosive urban population growth create deadly back-to-back slums?',
-        bullets: [
-          'Unregulated Speculative Building',
-          'Windowless Shared Party Walls',
-          'Flooded Earthen Cellars',
-        ],
-        focusClue:
-          'Why did cities grow tenfold without building regulations, trapping working families in airless, lightless brick courts?',
-      },
-      {
-        step: 2,
-        date: '1830–1840',
-        paraRef: '[3.2]',
-        questionHeading:
-          'Why did primitive sanitation turn working-class courts into festering cesspools?',
-        bullets: [
-          'Shared Privy Overflow',
-          'Towering Nightsoil Dunghills',
-          'Seeping Groundwater Wells',
-        ],
-        focusClue:
-          'How did hundreds of residents sharing a single open privy contaminate the shallow pump wells used for daily drinking water?',
-      },
-      {
-        step: 3,
-        date: '1831–1848',
-        paraRef: '[3.3]',
-        questionHeading:
-          'Why did terrifying cholera epidemics shatter complacent beliefs in laissez-faire?',
-        bullets: [
-          'Waterborne Bacterial Agony',
-          'Blue-Skinned Twelve-Hour Collapse',
-          'Terrified Wealthy Elites',
-        ],
-        focusClue:
-          'Why did sudden cholera outbreaks killing thousands in days force Victorian authorities to confront public squalor?',
-      },
-      {
-        step: 4,
-        date: '1842',
-        paraRef: '[3.4]',
-        questionHeading:
-          'How did Edwin Chadwick’s 1842 Report prove that filth caused disease and premature death?',
-        bullets: [
-          'Statistical Lifespan Comparison',
-          'Nineteen-Year Manchester Average',
-          'Economic Cost of Epidemics',
-        ],
-        focusClue:
-          'How did Chadwick use mortality statistics to prove that dirty water and rotting sewage cost taxpayers more than building sewers?',
-      },
-      {
-        step: 5,
-        date: '1858–1865',
-        paraRef: '[3.5]',
-        questionHeading:
-          'How did the 1858 Great Stink compel Parliament to fund Joseph Bazalgette’s sewers?',
-        bullets: [
-          'Midsummer Thames Fermentation',
-          'Commons Chloride Curtains',
-          'Bazalgette Interceptor Tunnels',
-        ],
-        focusClue:
-          'Why did Parliament pass sewer legislation in eighteen days only after toxic river stench invaded the House of Commons?',
-      },
+      { stageNum: 1, paraRef: '[3.1]', date: '1800–1850', title: 'The Urban Population Explosion & Slums', question: 'Why did rapid migration create dark, damp back-to-back slums and cellars?', bullets: ['Migrants flooded Manchester/Leeds', 'Three-walled brick courts', 'Flooded earthen cellars'] },
+      { stageNum: 2, paraRef: '[3.2]', date: '1800–1845', title: 'Cesspools & Contaminated Water Pumps', question: 'How did shared outdoor privies poison Victorian towns’ drinking water?', bullets: ['One privy for dozens of homes', 'Unpaid pits -> nightsoil heaps', 'Rain washed waste into wells'] },
+      { stageNum: 3, paraRef: '[3.3]', date: '1831–1854', title: 'The Blue Terror: Cholera Pandemics', question: 'Why did the 1831 cholera outbreak finally alarm wealthy laissez-faire leaders?', bullets: ['Sunderland ship Oct 1831', 'Miasma myth vs water bacteria', 'Struck wealthy districts too'] },
+      { stageNum: 4, paraRef: '[3.4]', date: '1842', title: 'Edwin Chadwick’s 1842 Sanitary Report', question: 'How did Edwin Chadwick convince ratepayers that filth drained public wealth?', bullets: ['1842 statistical grave maps', 'Manchester avg lifespan: 19 yrs', 'Drained Poor Law taxes'] },
+      { stageNum: 5, paraRef: '[3.5]', date: '1858–1865', title: 'The Great Stink & Bazalgette’s Sewers', question: 'How did the 1858 Great Stink trigger London’s £3 million sewer network?', bullets: ['July 1858 Thames heatwave', '£3m voted in 18 days', 'Bazalgette’s 82-mile tunnels'] },
     ],
-    vocabPrompt:
-      'Define <strong>Back-to-Back Housing</strong> and explain why rapid urbanisation created catastrophic sanitary hazards:',
-    rightPage: {
-      type: 'split',
-      partA: {
-        tariff: 'Question 1: Describe Two Features [4 marks &bull; 5 mins]',
-        badge: 'FEATURE DRILL',
-        question:
-          'Describe two features of back-to-back housing in 19th-century industrial towns. [4 marks]',
-        stems:
-          'One key feature was... &bull; Specifically, this meant that... &bull; A second key feature was... &bull; For instance, this involved...',
-      },
-      partB: {
-        tariff: 'Question 2: Explain One Consequence [4 marks &bull; 5 mins]',
-        badge: 'STRUCTURED WRITING',
-        question:
-          'Explain one consequence of the 1858 Great Stink for public health in Victorian London. [4 marks]',
-        hint: 'Focus on how the intolerable stench of the River Thames forced Parliament to fund Joseph Bazalgette’s monumental underground interceptor sewer network.',
-        stems:
-          'One consequence was that... &bull; Specifically, this meant that... &bull; This affected public health because... &bull; As a result, waterborne disease...',
-        connectives:
-          'One key consequence was that... &bull; For example, this meant that... &bull; This directly led to... &bull; As a result...',
-        wordBank:
-          'Great Stink (1858) &bull; River Thames &bull; Joseph Bazalgette &bull; interceptor sewers &bull; cholera &bull; Edwin Chadwick &bull; public health',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        '<strong>Milestone 7 (1858):</strong> Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out back-to-back slum cesspools, Chadwick &amp; John Snow&rsquo;s cholera breakthroughs, and the 1858 Great Stink &amp; Bazalgette&rsquo;s sewers.',
+    subPromptB: {
+      code: '3B • DEFEND YOUR 1858 TURNING POINT',
+      prompt: 'Record the score (0–10) you gave Stages 3, 4, and 5—and why July 1858 forced Parliament to act within eighteen days.',
+      lines: 2,
     },
-    leftPageQuip:
-      'During the 1832 cholera epidemic, life expectancy for labourers in industrial Manchester dropped to just 19 years.',
-    rightPageQuip:
-      'Sir Joseph Bazalgette’s 82 miles of underground brick interceptor sewers permanently banished waterborne cholera from London.',
+    subPromptC: {
+      code: '3C • SLUM COURT ARCHITECTURE & WATER',
+      prompt: 'Trace how back-to-back brick layouts, shared wooden privies, and rain drainage combined to turn court wells lethal.',
+      lines: 2,
+    },
   },
   {
-    lessonNum: 4,
     id: 'lesson_4',
-    title: 'Enquiry 4: Blood, Machines & Ballots: Radical Protest & The Swing Riots',
-    enquiryQuestion:
-      'Why did British workers turn to machine-breaking and secret oaths to resist starvation and oppression?',
-    specAnchor:
-      'Post-Napoleonic economic distress & 1815 Corn Laws; Luddite machine-breaking raids (1811–1816); Peterloo Massacre at St Peter’s Field, Manchester (1819); Yeomanry cavalry sabre charge & repressive Six Acts; 1830 Hampshire Swing Riots in the Meon Valley (Selborne, Headley, Fareham); threshing machine destruction & rick-burning; Winchester Special Assizes trials & Australian penal transportation; 1834 Tolpuddle Martyrs & unlawful secret oaths.',
+    lessonIndex: 3,
+    lessonNum: 4,
+    startPage: 16,
+    nextSpreadLabel: 'Next &rarr; p. 18 Thinking Lab',
+    workedStage1Model: null,
     stages: [
-      {
-        step: 1,
-        date: '1811–1816',
-        paraRef: '[4.1]',
-        questionHeading:
-          'Why did textile croppers and knitters turn to nocturnal machine-breaking under "General Ludd"?',
-        bullets: [
-          'Powerloom Wage Collapses',
-          'Sledgehammer Midnight Raids',
-          'Capital Frame-Breaking Act',
-        ],
-        focusClue:
-          'Why did skilled handloom weavers destroy automated spinning frames that slashed their wages and made craft skills worthless?',
-      },
-      {
-        step: 2,
-        date: 'Aug 1819',
-        paraRef: '[4.2]',
-        questionHeading:
-          'Why did the Peterloo Massacre ignite widespread working-class fury against the state?',
-        bullets: [
-          'Peaceful St Peter’s Field Crowd',
-          'Manchester Yeomanry Sabre Charge',
-          'Repressive Tory Six Acts',
-        ],
-        focusClue:
-          'Why did magistrates order cavalry to charge 60,000 peaceful cotton workers listening to orator Henry Hunt in Manchester?',
-      },
-      {
-        step: 3,
-        date: 'Nov 1830',
-        paraRef: '[4.3]',
-        questionHeading:
-          'How did the "Captain Swing" riots sweep through Hampshire and the Meon Valley?',
-        bullets: [
-          'Starvation Winter Destitution',
-          'Sledgehammer Threshing Destruction',
-          'Nocturnal Hayrick Arson',
-        ],
-        focusClue:
-          'Why did starving farm labourers in Selborne and the Meon Valley smash threshing machines that stole their winter wages?',
-      },
-      {
-        step: 4,
-        date: 'Dec 1830',
-        paraRef: '[4.4]',
-        questionHeading:
-          'How brutally did the Winchester Special Assizes punish Hampshire machine-breakers?',
-        bullets: [
-          'Winchester Great Hall Trials',
-          'Micheldever Youth Execution',
-          'Australian Penal Transportation',
-        ],
-        focusClue:
-          'Why did the British state impose draconian death and transportation sentences on 101 Hampshire agricultural workers?',
-      },
-      {
-        step: 5,
-        date: '1834',
-        paraRef: '[4.5]',
-        questionHeading:
-          'Why did the harsh punishment of the Tolpuddle Martyrs provoke a national outcry?',
-        bullets: [
-          'Friendly Society Mutual Aid',
-          'Obscure Secret Oaths Law',
-          'Massive London Protest Marches',
-        ],
-        focusClue:
-          'Why did sentencing six peaceful Dorset farm labourers to Australian exile spark the first national trade union solidarity movement?',
-      },
+      { stageNum: 1, paraRef: '[4.1]', date: '1811–1816', title: 'The Luddite Rebellion & Machine-Breaking', question: 'Why did Nottinghamshire and Yorkshire Luddites smash frames, and how did Parliament reply?', bullets: ['Wages cut 25s -> 5s weekly', 'General Ned Ludd night raids', '1812 Frame-Breaking hanging law'] },
+      { stageNum: 2, paraRef: '[4.2]', date: '1819', title: 'The Peterloo Massacre', question: 'What turned a peaceful Manchester rally into the 1819 Peterloo Massacre?', bullets: ['60,000 heard Henry Hunt', 'Yeomanry cavalry sabre charge', '18 killed -> Tory Six Acts'] },
+      { stageNum: 3, paraRef: '[4.3]', date: '1830', title: 'Captain Swing & The Hampshire Harvest Riots', question: 'Why did southern farmhands launch Captain Swing machine-breaking in 1830?', bullets: ['Mechanical threshers cut winter pay', 'Sledgehammers & hayrick arson', 'Demanded two shillings a day'] },
+      { stageNum: 4, paraRef: '[4.4]', date: 'Dec 1830', title: 'The Winchester Special Assizes', question: 'How harshly did Winchester Special Assizes judges punish Swing protesters?', bullets: ['Winchester Great Hall: 300 tried', 'Henry Cook (19) hanged', '400+ transported in chains'] },
+      { stageNum: 5, paraRef: '[4.5]', date: '1834–1836', title: 'The Tolpuddle Martyrs & Trade Unionism', question: 'Why were six peaceful Tolpuddle farmworkers exiled, and how did they win pardons?', bullets: ['George Loveless’s 1834 union', '1797 naval secret oaths law', '100,000 march -> 1836 pardons'] },
     ],
-    vocabPrompt:
-      'Define <strong>Captain Swing</strong> and explain why agricultural workers across Hampshire turned to machine-breaking in 1830:',
-    rightPage: {
-      type: 'split',
-      partA: {
-        tariff: 'Question 1: Describe Two Features [4 marks &bull; 5 mins]',
-        badge: 'FEATURE DRILL',
-        question: 'Describe two features of the 1830 Hampshire Swing Riots. [4 marks]',
-        stems:
-          'One key feature was... &bull; Specifically, this involved... &bull; A second key feature was... &bull; For example, this meant that...',
-      },
-      partB: {
-        tariff: 'Question 2: Narrative Account [8 marks &bull; 10 mins]',
-        badge: 'STRUCTURED WRITING',
-        question:
-          'Write a narrative account analysing the key events leading from the Peterloo Massacre (1819) and Hampshire Swing Riots (1830) to the Tolpuddle Martyrs (1834). [8 marks]',
-        stimulus: [
-          'The cavalry charge at St Peter’s Field, Manchester (1819)',
-          'The destruction of threshing machines across Hampshire (1830)',
-        ],
-        connectives:
-          'The sequence began when... &bull; This led to conflict because... &bull; A decisive turning point occurred when... &bull; As a result, this culminated in...',
-        wordBank:
-          'Peterloo (1819) &bull; Six Acts &bull; Hampshire Swing Riots (1830) &bull; threshing machines &bull; Winchester Assizes &bull; Tolpuddle Martyrs (1834) &bull; penal transportation &bull; trade unions',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        '<strong>Milestones 3 &amp; 4 (1819 &amp; 1830):</strong> Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 1819 Peterloo Massacre &amp; Six Acts alongside the 1830 Hampshire Swing Riots and Winchester Assizes transportations.',
+    subPromptB: {
+      code: '4B • DORCHESTER PROOF CHECK',
+      prompt: 'Quote two words from Loveless’s 1834 statement showing how Tolpuddle differed from Captain Swing night arson.',
+      lines: 2,
     },
-    leftPageQuip:
-      'At the 1830 Winchester Assizes, 19-year-old Henry Cook of Micheldever was hanged for striking a magistrate’s hat during the Swing Riots.',
-    rightPageQuip:
-      'The public outrage over the Tolpuddle Martyrs forced the British government to grant full royal pardons within two years.',
+    subPromptC: {
+      code: '4C • PROTEST TACTICS & COURTS CONTRAST',
+      prompt: 'Compare Captain Swing tactics in 1830 Hampshire villages against Winchester Special Assizes verdicts and Tolpuddle exile.',
+      lines: 2,
+    },
   },
   {
-    lessonNum: 5,
     id: 'lesson_5',
-    title: 'Enquiry 5: The Road to Democracy: Rotten Boroughs to the Secret Ballot',
-    enquiryQuestion:
-      'How did the British people dismantle the corrupt unreformed parliament to win democratic rights?',
-    specAnchor:
-      'The unreformed House of Commons; rotten boroughs (Old Sarum, Dunwich, Newtown); industrial disenfranchisement (Manchester, Birmingham, Leeds); 1831–1832 Reform crisis & Bristol riots; "Days of May" run on the Bank of England; 1832 Great Reform Act (£10 borough qualification & 56 abolished rotten boroughs); working-class exclusion & betrayal; open-air hustings & landlord intimidation; 1838–1848 People’s Charter & three monster petitions; 1872 Ballot Act at Pontefract; incremental enfranchisement (1867 & 1884 Acts).',
+    lessonIndex: 4,
+    lessonNum: 5,
+    startPage: 20,
+    nextSpreadLabel: 'Next &rarr; p. 22 Thinking Lab',
+    workedStage1Model: null,
     stages: [
-      {
-        step: 1,
-        date: '1800–1830',
-        paraRef: '[5.1]',
-        questionHeading:
-          'Why was Britain’s unreformed parliamentary system condemned as a corrupt oligarchy?',
-        bullets: [
-          'Under-Five-Percent Electorate',
-          'Old Sarum & Newtown Rotten Boroughs',
-          'Unrepresented Industrial Cities',
-        ],
-        focusClue:
-          'Why did uninhabited grassy mounds send two MPs to Westminster while industrial powerhouses like Manchester had zero?',
-      },
-      {
-        step: 2,
-        date: '1831–1832',
-        paraRef: '[5.2]',
-        questionHeading:
-          'How did public rebellion and economic panic force the passage of the 1832 Great Reform Act?',
-        bullets: [
-          'Bristol Reform Riots & Fires',
-          '"Days of May" Bank Run Gold Panic',
-          'Tory House of Lords Surrender',
-        ],
-        focusClue:
-          'Why was the middle-class run on the Bank of England ("Stop the Duke, Go for Gold!") more terrifying than street riots?',
-      },
-      {
-        step: 3,
-        date: '1832',
-        paraRef: '[5.3]',
-        questionHeading:
-          'Which industrial cities were granted MPs, and why did workers call the Act the "Great Betrayal"?',
-        bullets: [
-          'Manchester, Birmingham & Leeds MPs',
-          'Ten-Pound Property Qualification',
-          'Deliberate Working-Class Exclusion',
-        ],
-        focusClue:
-          'How did Earl Grey "reform in order to preserve", enfranchising the wealthy middle class while locking out working men?',
-      },
-      {
-        step: 4,
-        date: '1838–1848',
-        paraRef: '[5.4]',
-        questionHeading:
-          'How did the Chartist movement unite millions of workers behind the Six Points?',
-        bullets: [
-          'Universal Male Suffrage & Secret Ballot',
-          'Abolition of Property Requirements',
-          'Three Mammoth Rejected Petitions',
-        ],
-        focusClue:
-          'How did William Lovett and Feargus O’Connor mobilize millions of signatures demanding salaries for working MPs?',
-      },
-      {
-        step: 5,
-        date: '1872',
-        paraRef: '[5.5]',
-        questionHeading:
-          'How did the 1872 Secret Ballot Act at Pontefract destroy landlord political coercion?',
-        bullets: [
-          'Abolition of Public Hustings',
-          'Private Booths & Liquorice Wax Seals',
-          'Freedom from Landlord Eviction',
-        ],
-        focusClue:
-          'Why did casting votes in private booths prevent factory bosses and landowners from intimidating working voters?',
-      },
+      { stageNum: 1, paraRef: '[5.1]', date: '1830', title: 'The Unreformed Parliament & Rotten Boroughs', question: 'Why was Britain’s electoral map in 1830 so corrupt and unrepresentative?', bullets: ['Under 5% adults could vote', 'Old Sarum & Newtown -> 2 MPs', 'Manchester & Leeds had zero'] },
+      { stageNum: 2, paraRef: '[5.2]', date: '1831–1832', title: 'The Reform Crisis & The Days of May', question: 'How did the Bristol riots and Days of May force the House of Lords to yield?', bullets: ['Lords blocked Earl Grey’s bill', 'Bristol Queen Square burned', 'Francis Place: "Go for gold"'] },
+      { stageNum: 3, paraRef: '[5.3]', date: '1832', title: 'The 1832 Reform Act & The "Great Betrayal"', question: 'Why did working radicals denounce the 1832 Great Reform Act as a betrayal?', bullets: ['56 rotten boroughs abolished', 'Industrial cities gained MPs', '£10 property rule barred workers'] },
+      { stageNum: 4, paraRef: '[5.4]', date: '1838–1848', title: 'Chartism & The Six Points for Democracy', question: 'What did William Lovett’s People’s Charter demand, and what did three petitions achieve?', bullets: ['May 1838 Six Points Charter', '1839, 1842, 1848 mammoth rolls', 'Rejected, yet proved unity'] },
+      { stageNum: 5, paraRef: '[5.5]', date: '1872', title: 'The 1872 Secret Ballot Act', question: 'How did Gladstone’s 1872 Secret Ballot Act protect voters from landlord pressure?', bullets: ['Replaced shouted open hustings', 'Tested at 1872 Pontefract poll', 'Confidential booths & wax seals'] },
     ],
-    vocabPrompt:
-      'Define <strong>Rotten Borough</strong> and explain why the 1832 Great Reform Act was seen as a historic breakthrough by the middle class:',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 3: Evaluative Statement Essay [12 marks &bull; 15 mins]',
-      examStem:
-        '“The 1832 Great Reform Act was passed because the ruling aristocracy feared violent revolution, rather than from a desire for democratic justice.” How far do you agree with this statement? Explain your answer. [12 marks]',
-      stimulus: [
-        'The burning of Bristol and the "Days of May" run on the Bank of England (1831–1832)',
-        'Earl Grey’s £10 property qualification deliberately excluding the working class',
-      ],
-      rubricCards: [
-        {
-          col: '1. FEAR OF ARMED REVOLUTION',
-          text: 'Explain how the Bristol riots, the burning of Nottingham Castle, and the £1.5m gold bank run terrified ruling elites into passing reform.',
-        },
-        {
-          col: '2. ARISTOCRATIC COMPROMISE',
-          text: 'Explain how Earl Grey standardized the £10 franchise to attach the wealthy middle class to the constitution while shutting out working men.',
-        },
-        {
-          col: '3. COMPARATIVE VERDICT',
-          text: 'Weigh whether the Act was a reluctant aristocratic concession to preserve oligarchy or a vital stepping stone toward democracy.',
-        },
-      ],
-      connectives:
-        'A central argument is that... &bull; In particular, this mattered because... &bull; On the other hand, an alternative perspective is... &bull; In conclusion, the decisive reason was...',
-      wordBank:
-        'Earl Grey &bull; Great Reform Act (1832) &bull; rotten boroughs &bull; Old Sarum &bull; Manchester &amp; Birmingham &bull; £10 property qualification &bull; Bristol riots &bull; Days of May &bull; People’s Charter &bull; Secret Ballot (1872)',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        '<strong>Milestones 6 &amp; 8 (1832 &amp; 1872):</strong> Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 1832 Great Reform Act abolishing 56 rotten boroughs, Chartism&rsquo;s People&rsquo;s Charter, and the 1872 Secret Ballot Act.',
+    subPromptB: {
+      code: '5B • JUSTIFY YOUR SPECTRUM VERDICT [X]',
+      prompt: 'State your score [0–10] and name one event pushing you toward View A [P] plus one proving View B [C].',
+      lines: 3,
     },
-    leftPageQuip:
-      'Before 1832, Old Sarum was an empty mound that sent two MPs to Parliament, while industrial Manchester had zero.',
-    rightPageQuip:
-      'The 1872 Secret Ballot Act at Pontefract permanently ended open-air hustings and landlord intimidation in British elections.',
+    subPromptC: {
+      code: '5C • SECRET BALLOT MECHANICS (1872)',
+      prompt: 'Contrast voting on open tavern hustings before 1872 with Pontefract’s confidential wax-sealed ballot booths.',
+      lines: 3,
+    },
   },
 ];
-require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('industrialisation_and_empire', enquiryConfigs);
 
-const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
-applyCanonicalStageOverrides('industrialisation_and_empire', enquiryConfigs);
+// Overlay canonical stages + lesson titles/enquiries directly from data/industrialisation_and_empire.json
+applyCanonicalStageOverrides(UNIT_ID, ENQUIRY_CONFIGS);
+ENQUIRY_CONFIGS.forEach((cfg) => {
+  const cLesson = canonicalLessons[cfg.lessonIndex];
+  if (!cLesson) return;
+  cfg.title = cLesson.title;
+  cfg.enquiry = cLesson.enquiry_question;
+  cfg.vocab = (cLesson.vocab || []).slice(0, 4).map((v) => ({ term: v.term, def: v.definition }));
+  cfg.workbook_recto = cLesson.workbook_recto;
+  cfg.task = Array.isArray(cLesson.tasks) && cLesson.tasks[0] ? cLesson.tasks[0] : null;
+});
 
-
-// ============================================================================
-// HELPER RENDERERS
-// ============================================================================
-function renderFooterStrip(pageNum, quip, totalPages = 16) {
-  const isEven = pageNum % 2 === 0;
-  const isCover = pageNum === 1 || pageNum === totalPages;
-  const borderColor = isCover ? '#0f284e' : '#000000';
-  const textColor = isCover ? '#0f284e' : '#000000';
-
-  if (isEven) {
-    return `
-      <div class="page-footer-strip" style="border-top: 0.8px solid ${borderColor};">
-        <span class="footer-page-num" style="margin-right: 8px; color: ${textColor};">${pageNum}/${totalPages}</span>
-        <span class="footer-quip" style="text-align: right; flex: 1; color: ${textColor};">${quip}</span>
-      </div>`;
-  } else {
-    return `
-      <div class="page-footer-strip" style="border-top: 0.8px solid ${borderColor};">
-        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px; color: ${textColor};">${quip}</span>
-        <span class="footer-page-num" style="color: ${textColor};">${pageNum}/${totalPages}</span>
-      </div>`;
-  }
-}
-
-// Helper to render a dedicated Lined Notes Page with margin (Pages 14 & 15 of 16-page workbook)
-function renderNotesPage(pageNum, quip) {
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  // 32 ruled lines for standard ~8mm pitch filling the page perfectly
-  const numLines = 23;
-  let linesHtml = '';
-  for (let i = 0; i < numLines; i++) {
-    linesHtml += `          <div class="note-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>\n`;
-  }
-
+// ---------------------------------------------------------------------------
+// Base Global CSS + Monochrome Typography Rules
+// ---------------------------------------------------------------------------
+function getGlobalCss() {
   return `
-  <!-- PAGE ${pageNum}: NOTES PAGE (MONOCHROME REPROGRAPHICS) -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Notes Header -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
-        <h2 style="margin: 0; font-family: 'Inter', sans-serif; font-size: 13pt; color: #000000; text-transform: uppercase; font-weight: 900; letter-spacing: 0.5px;">
-          Notes &bull; Revision &amp; Assessment Planning
-        </h2>
-      </div>
-
-      <!-- Ruled Lined Canvas with Left Margin (Exercise Book Standard) -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; position: relative; border-top: 1.2px solid #000000; margin-bottom: 4px;">
-        <!-- Vertical Margin Line (26mm from left edge of lines) - British Exercise Book Red Margin -->
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.5px; background: #dc2626; z-index: 2;"></div>
-        
-        <!-- Ruled Horizontal Lines (Standard 8mm school pitch, flex-filled) -->
-        <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-${linesHtml}        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, quip, 16)}
-    </div>
-  </div>`;
-}
-
-// ============================================================================
-// LEFT PAGE RENDERER: 5-STAGE CHRONOLOGICAL INQUIRY SPINE (STRICTLY MONOCHROME)
-// ============================================================================
-function renderSpinePage(cfg, pageNum) {
-  const isThematic = cfg.spineMode === 'thematic';
-  const stagesHtml = cfg.stages
-    .map((st, sIdx) => {
-      const rawQ = (st.questionHeading || st.question || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
-      const stageNum = st.step || sIdx + 1;
-      const questionText = rawQ;
-      const pillText = isThematic
-        ? st.theme || st.date || st.dates || ''
-        : st.date || st.dates || '';
-      const combinedLen = questionText.length + (pillText ? String(pillText).length : 0);
-      const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
-      const badgeHtml = pillText
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.4px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-        : '';
-
-      return `
-        <!-- STAGE ${stageNum} CONTAINER (FULL-WIDTH CME/EEE GOLDEN STANDARD — ZERO TRIGGER COLUMN) -->
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2px 6px; display: flex; align-items: center; border-bottom: 1.3px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; padding: 0.8px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                Stage ${stageNum}
-              </span>
-              ${badgeHtml}
-              ${pillText ? '<span style="color: #000000; font-size: 8.2pt; font-weight: 900; flex-shrink: 0;">&bull;</span>' : ''}
-              <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', Georgia, serif; font-size: ${qFontSize}; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
-              </span>
-            </div>
-          </div>
-          <div class="stage-writing-col" style="padding: 0 5px;">
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div></div>
-        </div>`;
-    })
-    .join('');
-
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CHRONOLOGICAL INQUIRY SPINE (MONOCHROME) -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title & 14mm Micro-QR -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 2px 8px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              YEAR 8 &bull; INDUSTRIALISATION, EMPIRE &amp; POWER (1750–1901)
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 13.0pt; color: #000000; margin: 2px 0 2px 0; font-weight: 900; line-height: 1.22;">
-            ${cfg.enquiryQuestion}
-          </h2>
-        </div>
-        ${renderVersoLessonQr({ unitId: 'industrialisation_and_empire', lessonId: cfg.id || `lesson_${cfg.lessonNum}` })}
-      </div>
-
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 1px;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, cfg.leftPageQuip, 16)}
-    </div>
-  </div>`;
-}
-
-function renderSpellingsStrip() {
-  return `
-      <div class="spellings-strip" style="border-top: 1px solid #000000; padding: 2.5px 2px 1.5px 2px; margin-top: 2px; display: flex; align-items: baseline; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #000000; flex-shrink: 0;">
-        <strong style="font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap;">Key Terms / Spellings:</strong>
-        <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>1.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-        <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>2.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-        <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>3.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-        <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>4.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-      </div>`;
-}
-
-// ============================================================================
-// RIGHT PAGE RENDERER: ROTATING DISCIPLINARY SKILLS WRITING (STRICTLY MONOCHROME)
-// ============================================================================
-function renderRightPage(cfg, pageNum) {
-  const rp = cfg.rightPage;
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  if (rp.type === 'single_12') {
-    // 12-MARK EVALUATIVE ESSAY WRITING
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • 12-MARK EXTENDED ESSAY (MONOCHROME) -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Exam Header -->
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 12.0pt; color: #000000; margin: 0; font-weight: 900;">
-          ${rp.tariff}
-        </h2>
-        <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: #000000; color: #ffffff; padding: 2px 7px; border-radius: 2px;">
-          Extended Writing Practice
-        </span>
-      </div>
-
-      <!-- Question Stem & Stimulus Box -->
-      <div style="border: 1px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 5px 9px; background: #ffffff; margin-bottom: 5px;">
-        <div style="font-family: 'Playfair Display', serif; font-size: 11.6pt; font-weight: 900; color: #000000; margin-bottom: 4px; line-height: 1.3;">
-          ${rp.examStem}
-        </div>
-        <div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-size: 8.2pt; color: #000000;">
-          <strong style="color: #000000;">Stimulus:</strong>
-          <span style="border: 1.2px solid #000000; padding: 2px 8px; border-radius: 2px; font-weight: 800; color: #000000; background: #ffffff;">${rp.stimulus[0]}</span>
-          <span style="border: 1.2px solid #000000; padding: 2px 8px; border-radius: 2px; font-weight: 800; color: #000000; background: #ffffff;">${rp.stimulus[1]}</span>
-          <span style="font-style: italic; color: #000000;">(Support each factor with your own precise historical evidence)</span>
-        </div>
-      </div>
-
-      <!-- Connectives & Key Vocabulary Bank -->
-      <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 5px 9px; background: #ffffff; margin-bottom: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
-        <div>
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; text-transform: uppercase; display: block; margin-bottom: 2px; color: #000000;">Analytical Connectives:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.6pt; font-style: italic; line-height: 1.26; display: block; color: #000000;">${rp.connectives}</span>
-        </div>
-        <div>
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; text-transform: uppercase; display: block; margin-bottom: 2px; color: #000000;">Key Vocabulary Bank:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.6pt; line-height: 1.26; display: block; color: #000000;">${rp.wordBank}</span>
-        </div>
-      </div>
-
-      <!-- Ruled Writing Lines (21 Lines for 12-Mark Extended Essay) -->
-      <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-style: italic; color: #000000; margin-bottom: 2px;">
-        <strong style="color: #000000;">Task:</strong> Using the vocabulary and connectives above, write your analytical response below:
-      </div>
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; border-top: 1.2px solid #000000; margin-bottom: 4px;">
-        ${Array(21)
-          .fill(
-            '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>',
-          )
-          .join('\n        ')}
-      </div>
-
-      <!-- Teacher Feedback Strip -->
-      <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 3px 6px; background: #ffffff; display: flex; justify-content: space-between; align-items: center;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; color: #000000;">
-          Teacher Check &bull; Progress Category:
-        </span>
-        <div style="display: flex; gap: 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000;">
-          <span>[ ] Emerging</span>
-          <span>[ ] Emerging+</span>
-          <span>[ ] Expected</span>
-          <span>[ ] Expected+</span>
-          <span>[ ] Greater Depth</span>
-        </div>
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-  }
-
-  if (rp.type === 'interpretations') {
-    // INTERPRETATIONS PAGE (ENQUIRY 4 - STRICTLY MONOCHROME)
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CONTRASTING INTERPRETATIONS (MONOCHROME) -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Header -->
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 0; font-weight: 900;">
-          ${rp.tariff}
-        </h2>
-        <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: #ffffff; color: #000000; border: 1.2px solid #000000; font-weight: 900; padding: 1.5px 6px; border-radius: 2px;">
-          HISTORIOGRAPHICAL ANALYSIS
-        </span>
-      </div>
-
-      <!-- Competing Historical Interpretations Box -->
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 4px;">
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px;">
-            Interpretation 1 &bull; ${rp.interpretation1.author}
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #000000; line-height: 1.22;">
-            ${rp.interpretation1.text}
-          </div>
-        </div>
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px;">
-            Interpretation 2 &bull; ${rp.interpretation2.author}
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #000000; line-height: 1.22;">
-            ${rp.interpretation2.text}
-          </div>
-        </div>
-      </div>
-
-      <!-- Task B: Question 3(b) -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-bottom: 2px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000;">
-            ${rp.questionB}
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; background: #ffffff; color: #000000; border: 1.2px solid #000000; font-weight: 900; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            PART B
-          </span>
-        </div>
-        ${rp.stemsB ? `<div style="border: 1px solid #000000; border-radius: 2px; padding: 2px 5px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; line-height: 1.2; margin-bottom: 2px;"><strong style="color: #000000;">Sentence Stems:</strong> <span style="color: #000000;">${rp.stemsB}</span></div>` : ''}
-        <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0;">
-          ${Array(7)
-            .fill(
-              '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>',
-            )
-            .join('')}
-        </div>
-      </div>
-
-      <!-- Clean Separator -->
-      <div style="border-top: 1.2px solid #000000; margin: 3px 0;"></div>
-
-      <!-- Task C: Question 3(c) -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-bottom: 2px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000;">
-            ${rp.questionC}
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; background: #ffffff; color: #000000; border: 1.2px solid #000000; font-weight: 900; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            PART C
-          </span>
-        </div>
-        ${rp.stemsC ? `<div style="border: 1px solid #000000; border-radius: 2px; padding: 2px 5px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; line-height: 1.2; margin-bottom: 2px;"><strong style="color: #000000;">Sentence Stems:</strong> <span style="color: #000000;">${rp.stemsC}</span></div>` : ''}
-        <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0;">
-          ${Array(7)
-            .fill(
-              '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>',
-            )
-            .join('')}
-        </div>
-      </div>
-
-      <!-- Teacher Feedback Strip -->
-      <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 3px 6px; background: #ffffff; display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; color: #000000;">
-          Teacher Check &bull; Progress Category:
-        </span>
-        <div style="display: flex; gap: 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000;">
-          <span>[ ] Emerging</span>
-          <span>[ ] Emerging+</span>
-          <span>[ ] Expected</span>
-          <span>[ ] Expected+</span>
-          <span>[ ] Greater Depth</span>
-        </div>
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-  }
-
-  // SPLIT TASKS (ENQUIRIES 2 & 3 - STRICTLY MONOCHROME)
-  return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • GUIDED DISCIPLINARY TASKS (MONOCHROME) -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- PART A: SHORT-FORM DISCIPLINARY DRILL [4 OR 8 MARKS] -->
-      <div style="border-bottom: 1.5px solid #000000; padding-bottom: 3px; margin-bottom: 3px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 11.0pt; color: #000000; margin: 0; font-weight: 900;">
-            ${rp.partA.tariff}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px; text-transform: uppercase;">
-            ${rp.partA.badge || 'DISCIPLINARY DRILL'}
-          </span>
-        </div>
-        <div style="font-family: 'Playfair Display', serif; font-size: 9.8pt; font-weight: 900; color: #000000; line-height: 1.24; margin-bottom: 2px;">
-          ${rp.partA.question}
-        </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-style: italic; color: #000000; line-height: 1.2; margin-bottom: 3px;">
-          ${rp.partA.stems}
-        </div>
-        <div class="ruled-lines-block">
-          <div class="task-line" style="height: 7.8mm; border-bottom: 1.2px solid #000000;"></div>
-          <div class="task-line" style="height: 7.8mm; border-bottom: 1.2px solid #000000;"></div>
-          <div class="task-line" style="height: 7.8mm; border-bottom: 1.2px solid #000000;"></div>
-          <div class="task-line" style="height: 7.8mm; border-bottom: 1.2px solid #000000;"></div>
-        </div>
-      </div>
-
-      <!-- PART B: EXTENDED SKILL WRITING [4 OR 8 MARKS] -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-        <div>
-          <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 10.5pt; color: #000000; margin: 0; font-weight: 900;">
-              ${rp.partB.tariff}
-            </h2>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px; text-transform: uppercase;">
-              ${rp.partB.badge || 'STRUCTURED WRITING'}
-            </span>
-          </div>
-          <div style="font-family: 'Playfair Display', serif; font-size: 9.8pt; font-weight: 900; color: #000000; line-height: 1.26; margin-bottom: 3px;">
-            ${rp.partB.question}
-          </div>
-          ${
-            rp.partB.stimulus
-              ? `
-          <div style="display: flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #000000; margin-bottom: 3px;">
-            <strong style="color: #000000;">Stimulus:</strong>
-            <span style="border: 1px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 800; color: #000000; background: #ffffff;">${rp.partB.stimulus[0]}</span>
-            <span style="border: 1px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 800; color: #000000; background: #ffffff;">${rp.partB.stimulus[1]}</span>
-          </div>`
-              : ''
-          }
-          <div style="border: 1px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff; margin-bottom: 4px; font-family: 'Inter', sans-serif; font-size: 8.4pt; line-height: 1.28;">
-            ${rp.partB.connectives ? `<div><strong style="color: #000000;">Analytical Connectives:</strong> <em style="color: #000000;">${rp.partB.connectives}</em></div>` : ''}
-            ${rp.partB.wordBank ? `<div style="margin-top: 2px;"><strong style="color: #000000;">Key Terms:</strong> <span style="color: #000000;">${rp.partB.wordBank}</span></div>` : ''}
-          </div>
-        </div>
-
-        <!-- Ruled Writing Lines (Calibrated ~9.2mm GCSE pitch: 21 Lines) -->
-        <div style="display: flex; flex-direction: column; gap: 0; margin-bottom: 3px; flex: 1; min-height: 0;">
-          ${Array(21)
-            .fill(
-              '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>',
-            )
-            .join('')}
-        </div>
-
-        <!-- Teacher Feedback Strip -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 2.5px 6px; background: #ffffff; display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; color: #000000;">
-            Teacher Check &bull; Progress Category:
-          </span>
-          <div style="display: flex; gap: 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000;">
-            <span>[ ] Emerging</span>
-            <span>[ ] Emerging+</span>
-            <span>[ ] Expected</span>
-            <span>[ ] Expected+</span>
-            <span>[ ] Greater Depth</span>
-          </div>
-        </div>
-
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-}
-
-// ============================================================================
-// MAIN COMPILATION FUNCTION
-// ============================================================================
-function compileIndustrialisationWorkbook() {
-  const coverImgBase64 =
-    getBase64Image('/images/coalbrookdale_by_night.jpg') ||
-    getBase64Image('public/images/coalbrookdale_by_night.jpg') ||
-    '';
-
-  let html = `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Industrialisation, Empire &amp; Power (1750–1901) &bull; Pupil Workbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Georgia:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <style>
     @page {
       size: A4 portrait;
       margin: 0;
     }
-    *, *:before, *:after {
+    * {
       box-sizing: border-box;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
-    body {
+    html, body {
       margin: 0;
       padding: 0;
-      background: #eaedf2;
+      background: #ffffff;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       color: #000000;
-      font-family: 'Inter', sans-serif;
-      font-size: 8.5pt;
-      line-height: 1.32;
     }
-    .page, .page-container {
+    svg g {
+      opacity: 1 !important;
+    }
+    .page-container {
       width: 210mm;
       height: 297mm;
-      box-sizing: border-box;
-      margin: 0 auto;
-      overflow: hidden;
-      position: relative;
-      page-break-after: always;
+      background: #ffffff;
+      margin: 0;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 4mm 6mm;
-      background: #ffffff;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      position: relative;
+      color: #000000;
     }
-    .page:last-child, .page-container:last-child {
-      page-break-after: auto;
+    @media screen {
+      html, body {
+        background: #e2e8f0;
+      }
+      .page-container {
+        margin: 10px auto;
+        box-shadow: 0 8px 30px rgba(15, 23, 42, 0.16);
+      }
+    }
+    @media print {
+      html, body {
+        background: #ffffff !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .page-container {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+    }
+    .page-container:last-of-type {
+      page-break-after: auto !important;
+      break-after: avoid !important;
+    }
+    /* Single-layer mirrored A3 booklet margins */
+    .verso-page {
+      padding: 7mm 9mm 7mm 6mm;
+    }
+    .recto-page {
+      padding: 7mm 6mm 7mm 9mm;
     }
     .page-body-full {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      height: 100%;
-    }
-    .task-line {
-      border-bottom: 1.2px solid #000000;
-      height: 7.8mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .stage-trigger-col {
-      width: 26mm;
-      flex-shrink: 0;
-      background: #f8fafc;
-      display: flex;
-      flex-direction: column;
-      border-right: 1.2px solid #000000;
-      box-sizing: border-box;
-    }
-    .trigger-fact-cell {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      padding: 0 3px;
-    }
-    .stage-writing-col {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
-      box-sizing: border-box;
-    }
-    .ruled-line {
-      flex: 1;
+      flex: 1 1 auto;
       min-height: 0;
-      border-bottom: 0.85px solid #000000;
-      box-sizing: border-box;
-    }
-    .ruled-line:last-child {
-      border-bottom: none;
-    }
-    .note-line {
-      flex: 1;
-      min-height: 0;
-      border-bottom: 1.2px solid #000000;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .ruled-lines-block .task-line { height: 9.0mm; }
-    .ruled-lines-block {
       display: flex;
       flex-direction: column;
-      gap: 0;
-      margin: 1px 0;
+      overflow: hidden;
     }
+
+    /* Footer strip */
     .page-footer-strip {
+      flex-shrink: 0;
+      margin-top: auto;
+      padding-top: 2mm;
+      border-top: 1.2px solid #000000;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-top: 0.8px solid #000000;
-      padding-top: 1.5px;
-      margin-top: 2px;
       font-family: 'Inter', sans-serif;
-      font-size: 6.2pt;
-      line-height: 1.15;
+      font-size: 7.0pt;
+      font-weight: 700;
       color: #000000;
     }
-    .footer-quip {
-      font-style: italic;
-      color: #000000;
+    .page-footer-strip.footer-cover {
+      border-top-color: #cbd5e1;
+      color: #334155;
+    }
+    .footer-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+    .footer-brand {
       white-space: nowrap;
     }
     .footer-page-num {
-      font-family: 'Inter', sans-serif;
-      font-weight: 800;
+      font-weight: 900;
       white-space: nowrap;
-      color: #000000;
-      font-size: 6.8pt;
-      flex-shrink: 0;
+      letter-spacing: 0.2px;
     }
-  </style>
-</head>
-<body>
-`;
 
-  // ====================================================================
-  // PAGE 1: FRONT COVER (Full Colour Oxford Navy Standard)
-  // ====================================================================
-  html += `
-  <div class="page page-container recto-page" id="page-1" style="padding: 4mm 6mm;">
+    /* Borderless 8.5mm Open Lines */
+    .open-lines-zone {
+      flex: 1 1 auto;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      overflow: hidden;
+    }
+    .open-line {
+      height: 8.5mm;
+      flex: 0 0 8.5mm;
+      border-bottom: 1.05px solid #000000;
+      width: 100%;
+    }
+
+    /* Front Cover Styles (Full Editorial Colour) */
+    .cover-page {
+      padding: 8mm 8.5mm 7mm 9mm;
+      background: #ffffff;
+      color: #0f172a;
+    }
+    .cover-masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2.5px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 6px;
+    }
+    .cover-brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Inter', sans-serif;
+      font-size: 7.6pt;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: #0f284e;
+    }
+    .cover-badge-right {
+      background: #9a3412;
+      color: #ffffff;
+      font-size: 7.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 2.5px 9px;
+      border-radius: 3px;
+    }
+    .cover-title-block {
+      margin-bottom: 6px;
+    }
+    .cover-eyebrow {
+      font-size: 7.6pt;
+      font-weight: 800;
+      color: #9a3412;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 2px;
+    }
+    .cover-h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 21pt;
+      line-height: 1.08;
+      font-weight: 900;
+      color: #0f284e;
+      margin: 0 0 2px 0;
+    }
+    .cover-subtitle {
+      font-family: 'Inter', sans-serif;
+      font-size: 9.0pt;
+      font-weight: 700;
+      color: #334155;
+      margin: 0;
+    }
+    .cover-diptych {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .diptych-card {
+      border: 1.6px solid #0f284e;
+      border-radius: 4px;
+      overflow: hidden;
+      background: #0f172a;
+      display: flex;
+      flex-direction: column;
+    }
+    .diptych-img-wrap {
+      height: 52mm;
+      width: 100%;
+      overflow: hidden;
+      background: #0f172a;
+    }
+    .diptych-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+      display: block;
+    }
+    .diptych-cap {
+      background: #0f284e;
+      color: #ffffff;
+      padding: 4px 7px;
+      font-size: 7.5pt;
+      line-height: 1.24;
+      font-weight: 600;
+    }
+    .diptych-cap strong {
+      color: #fdba74;
+      font-weight: 800;
+    }
+    .cover-blurb-box {
+      background: #fff7ed;
+      border-left: 3.5px solid #9a3412;
+      border-top: 1px solid #fed7aa;
+      border-right: 1px solid #fed7aa;
+      border-bottom: 1px solid #fed7aa;
+      padding: 5.5px 9px;
+      border-radius: 0 4px 4px 0;
+      margin-bottom: 6px;
+    }
+    .cover-blurb {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.4pt;
+      line-height: 1.38;
+      color: #1e293b;
+      margin: 0;
+    }
+    .cover-id-row {
+      display: grid;
+      grid-template-columns: 1fr 22mm;
+      gap: 8px;
+      align-items: center;
+      border: 1.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 5px 8px;
+      margin-bottom: 6px;
+      background: #f8fafc;
+    }
+    .id-fields {
+      display: grid;
+      grid-template-columns: 1.2fr 0.7fr 1.1fr;
+      gap: 7px 10px;
+      align-items: end;
+    }
+    .id-field {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .id-field-label {
+      font-size: 7.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #0f284e;
+    }
+    .id-field .line {
+      display: block;
+      height: 5.5mm;
+      border-bottom: 1.2px solid #0f172a;
+      width: 100%;
+    }
+    .cover-qr-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .cover-qr-square {
+      width: 17mm;
+      height: 17mm;
+      border: 1.2px solid #0f284e;
+      padding: 1px;
+      background: #ffffff;
+    }
+    .cover-qr-label {
+      font-size: 5.8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #0f284e;
+      margin-top: 2px;
+      text-align: center;
+      letter-spacing: 0.2px;
+    }
+    .cover-contents-box {
+      flex: 1 1 auto;
+      min-height: 0;
+      border: 1.5px solid #0f284e;
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 5px;
+    }
+    .cover-contents-head {
+      background: #0f284e;
+      color: #ffffff;
+      padding: 3.5px 9px;
+      font-size: 7.6pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .cover-contents-table {
+      width: 100%;
+      border-collapse: collapse;
+      flex: 1 1 auto;
+    }
+    .cover-contents-table td {
+      padding: 3.5px 8px;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 7.9pt;
+      line-height: 1.2;
+      vertical-align: middle;
+    }
+    .cover-contents-table tr:last-child td {
+      border-bottom: none;
+    }
+    .cover-contents-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .toc-badge {
+      display: inline-block;
+      background: #0f284e;
+      color: #ffffff;
+      font-size: 7.5pt;
+      font-weight: 800;
+      padding: 1.5px 5.5px;
+      border-radius: 2.5px;
+      white-space: nowrap;
+    }
+    .toc-badge.special {
+      background: #9a3412;
+    }
+    .toc-title {
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .toc-sub {
+      color: #475569;
+      font-size: 7.6pt;
+      font-weight: 600;
+    }
+    .toc-pages {
+      font-weight: 900;
+      color: #0f284e;
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    /* Monochrome Page P+2 Thinking Lab & Page P+3 Writing Recto */
+    .recto-top-bar {
+      border-bottom: 2px solid #000000;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    .recto-pill {
+      display: inline-block;
+      background: #000000;
+      color: #ffffff;
+      font-size: 7.2pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 1.5px 7px;
+      border-radius: 2px;
+      margin-bottom: 2px;
+    }
+    .recto-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 12.2pt;
+      font-weight: 900;
+      color: #000000;
+      margin: 0;
+      line-height: 1.15;
+    }
+    .recto-bridge {
+      font-size: 7.4pt;
+      font-weight: 700;
+      color: #000000;
+      background: #ffffff;
+      border: 1px solid #000000;
+      border-left: 3px solid #000000;
+      padding: 3px 7px;
+      margin-bottom: 5px;
+      line-height: 1.28;
+    }
+    .tlab-graphic-box {
+      border: 1.4px solid #000000;
+      padding: 6px 8px;
+      margin-bottom: 6px;
+      background: #ffffff;
+    }
+    .tlab-subprompt-block {
+      margin-bottom: 5px;
+    }
+    .tlab-subprompt-label {
+      font-size: 7.2pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      margin-bottom: 1.5px;
+      color: #000000;
+    }
+    .tlab-subprompt-text {
+      font-size: 8.1pt;
+      font-weight: 700;
+      line-height: 1.26;
+      color: #000000;
+      margin-bottom: 2px;
+    }
+
+    /* Extended Writing Recto (Page P+3) */
+    .recto-task-stem {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 10.6pt;
+      font-weight: 800;
+      line-height: 1.28;
+      color: #000000;
+      border: 1.6px solid #000000;
+      border-left: 4.5px solid #000000;
+      padding: 5.5px 9px;
+      margin-bottom: 5px;
+      background: #ffffff;
+    }
+    .stimulus-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .stimulus-chip {
+      border: 1px solid #000000;
+      padding: 3px 6.5px;
+      font-size: 7.3pt;
+      line-height: 1.22;
+      font-weight: 600;
+    }
+    .stimulus-chip strong {
+      text-transform: uppercase;
+      font-size: 6.6pt;
+      letter-spacing: 0.3px;
+      display: block;
+      margin-bottom: 1px;
+    }
+    .scaffold-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 5px;
+      margin-bottom: 5px;
+    }
+    .scaffold-grid.three-col {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .scaffold-card {
+      border: 1px solid #000000;
+      padding: 3.5px 6px;
+      font-size: 7.1pt;
+      line-height: 1.22;
+    }
+    .scaffold-card-head {
+      font-weight: 900;
+      font-size: 6.9pt;
+      text-transform: uppercase;
+      border-bottom: 1px solid #000000;
+      padding-bottom: 1.5px;
+      margin-bottom: 2px;
+    }
+    .bank-strip {
+      border: 1px solid #000000;
+      padding: 3px 7px;
+      font-size: 7.1pt;
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+    .bank-strip strong {
+      text-transform: uppercase;
+      font-size: 6.7pt;
+      letter-spacing: 0.3px;
+      margin-right: 4px;
+    }
+    .connective-strip {
+      font-size: 7.0pt;
+      font-weight: 700;
+      padding: 2.5px 7px;
+      border: 1px dashed #000000;
+      margin-bottom: 4px;
+      line-height: 1.25;
+    }
+
+    /* Centrefold Artworks Spread (pp. 14-15) */
+    .cf-plate-frame {
+      border: 1.8px solid #000000;
+      background: #ffffff;
+      padding: 4px;
+      margin-bottom: 5px;
+    }
+    .cf-plate-img {
+      width: 100%;
+      height: 82mm;
+      object-fit: contain;
+      display: block;
+      background: #ffffff;
+      filter: grayscale(100%) contrast(1.06);
+    }
+    .cf-caption-bar {
+      border-top: 1px solid #000000;
+      padding-top: 3px;
+      margin-top: 3px;
+      font-size: 7.1pt;
+      line-height: 1.25;
+      font-weight: 600;
+    }
+    .cf-tour-row {
+      display: grid;
+      grid-template-columns: 1fr 22mm;
+      gap: 8px;
+      align-items: center;
+      border: 1.4px solid #000000;
+      padding: 5px 8px;
+      margin-bottom: 5px;
+    }
+    .cf-task-box {
+      border-top: 1.5px solid #000000;
+      padding-top: 4px;
+      margin-bottom: 2px;
+    }
+    .cf-step-head {
+      font-size: 7.5pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      margin-bottom: 1.5px;
+    }
+    .cf-step-q {
+      font-size: 8.1pt;
+      font-weight: 700;
+      line-height: 1.28;
+      margin-bottom: 2px;
+    }
+    ${getKs3CornellSpreadCss()}
+    ${getKs3EditorialBackCoverCss()}
+  `;
+}
+
+// ---------------------------------------------------------------------------
+// Page 1: Full-Colour Diptych Front Cover
+// ---------------------------------------------------------------------------
+function renderFrontCover() {
+  const unitHubQr = generateQrSvg(`https://historyrevisionhub.co.uk/?unit=${UNIT_ID}`);
+
+  const tocRows = [
+    { badge: 'Enq 1', title: 'Steam, Coal & Henry Cort’s Iron Revolution (1750–1800)', sub: 'Cornell Notes + Causal Pie + PEEL Essay', pages: 'pp. 2–5' },
+    { badge: 'Enq 2', title: 'Factory Mills, Child Labour & The 1833 Factory Act', sub: 'Cornell Notes + Priority Pyramid + PEEL Essay', pages: 'pp. 6–9' },
+    { badge: 'Enq 3', title: 'Industrial Boomtowns, Cholera & Sanitary Reform (1800–1865)', sub: 'Cornell Notes + Living Graph + PEEL Essay', pages: 'pp. 10–13' },
+    { badge: 'Gallery', special: true, title: 'Centrefold Paintings & Audio Tours: Wyld (1852) vs Doré (1872)', sub: 'Look &rarr; Listen &rarr; Prove &bull; Contrasting Victorian Cities', pages: 'pp. 14–15' },
+    { badge: 'Enq 4', title: 'Luddites, Peterloo, Swing Riots & Tolpuddle (1811–1834)', sub: 'Cornell Notes + Map & Dorchester Record + Narrative', pages: 'pp. 16–19' },
+    { badge: 'Enq 5', title: 'Rotten Boroughs, Chartism & Winning the Vote (1800–1872)', sub: 'Cornell Notes + Historiography + Judgement Essay', pages: 'pp. 20–23' },
+    { badge: 'Spine', special: true, title: 'Master Chronological Mind-Map Spine & Synthesis Notes', sub: 'Causation Overview (1769–1872) + Exercise Book Canvas', pages: 'pp. 24–27' },
+    { badge: 'Home', special: true, title: 'Home Read-Aloud Literary Passport & Attainment Tracker', sub: '3-Voice Literary Companion + Target-to-Working Bands', pages: 'p. 28' },
+  ];
+
+  return `
+  <div class="page page-container cover-page" id="page-1" data-department-name="The History Department">
     <div class="page-body-full">
-      <!-- Top Departmental Branding with Customizer Hook -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 8px;">
-        <div data-department-name="The History Department">
-          <span style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 1px;">
-            <span class="school-brand-target">The History Department</span>
-          </span>
+      <div class="cover-masthead">
+        <div class="cover-brand-pill">
+          <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+          <span>&bull;</span>
+          <span>The History Revision Hub</span>
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #0f284e;">
-          KEY STAGE 3 HISTORICAL STUDIES &bull; YEAR 8
-        </div>
+        <div class="cover-badge-right">Year 8 KS3 Pupil Workbook &bull; 1750–1872</div>
       </div>
 
-      <!-- Pupil Details Strip -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 6px 12px; background: #ffffff; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; align-items: center; margin-bottom: 8px;">
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Pupil Name:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
-        </div>
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Class:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
-        </div>
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Teacher:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
-        </div>
+      <div class="cover-title-block">
+        <div class="cover-eyebrow">Key Stage 3 Historical Enquiry &bull; Industrialisation, Power &amp; Protest</div>
+        <h1 class="cover-h1">The Industrial Revolution (1750–1872)</h1>
+        <p class="cover-subtitle">Coal, Funtley Iron, Mill Children, Sanitary Cities, Popular Protest &amp; Winning the Secret Ballot</p>
       </div>
 
-      <!-- Main Title Block -->
-      <div style="text-align: center; margin: 2px 0 6px 0;">
-        <div style="display: inline-block; border: 1.5px solid #0f284e; color: #ffffff; background: #0f284e; font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 800; padding: 2px 10px; border-radius: 3px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px;">
-          Year 8 Enquiry &bull; 1750–1901
-        </div>
-        <h1 style="font-family: 'Playfair Display', serif; font-size: 21pt; line-height: 1.15; color: #0f284e; margin: 2px 0 3px 0; font-weight: 900;">
-          Industrialisation, Empire &amp; Power: 1750–1901
-        </h1>
-        <div style="font-family: 'Georgia', serif; font-size: 10pt; color: #334155; font-style: italic; font-weight: 600;">
-          Energy, Exploitation, Democracy &amp; Global Supremacy
-        </div>
-      </div>
-
-      <!-- Prominent Primary Visual Source Centerpiece (Landscape Showcase + Underneath Analytical Deck) -->
-      <div style="margin: 2px 0 4px 0; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff;">
-        
-        <!-- 1. Top Artwork Showcase (Full-Width Cinematic Landscape Banner) -->
-        <div style="background: #fcfbf9; border-bottom: 1.5px solid #0f284e; display: flex; justify-content: center; align-items: center; padding: 4px 6px; height: 95mm; box-sizing: border-box;">
-          <img src="${coverImgBase64}" alt="Coalbrookdale by Night 1801" style="height: 100%; width: auto; max-width: 100%; object-fit: contain; display: block; margin: 0 auto; border: 1.2px solid #0f284e; border-radius: 2px; box-shadow: 0 2px 6px rgba(15,40,78,0.22);">
-        </div>
-
-        <!-- 2. Analytical Decomposition Deck (Arranged Underneath in Clean Dual Columns) -->
-        <div style="padding: 5px 8px; background: #ffffff; display: grid; grid-template-columns: 1.15fr 1fr; gap: 8px; box-sizing: border-box;">
-          
-          <!-- Left Column: Context & 4 Core Features -->
-          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 3px;">
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #0f284e; padding-bottom: 1.5px;">
-              <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: #0f284e; letter-spacing: 0.5px;">
-                Visual Decoding &bull; 4 Core Features
-              </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 700; color: #64748b;">
-                Philip James de Loutherbourg, RA (1801)
-              </span>
-            </div>
-            
-            <p style="font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.2; color: #1e293b; margin: 0;">
-              In 1801, Philip James de Loutherbourg captured the Madeley Wood (Bedlam) blast furnaces in Shropshire illuminating the night sky—the definitive visual monument of Britain’s industrial dawn:
-            </p>
-
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 6px;">
-              <div style="border-left: 2px solid #0f284e; padding-left: 4px;">
-                <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #0f284e; display: block;">1. Coke Blast Furnaces:</strong>
-                <div style="font-family: 'Georgia', serif; font-size: 6.6pt; line-height: 1.15; color: #222222;">
-                  Flames erupt from open furnace tops, symbolising the substitution of timber by coal smelting.
-                </div>
-              </div>
-              <div style="border-left: 2px solid #0f284e; padding-left: 4px;">
-                <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #0f284e; display: block;">2. Choking Plumes &amp; Sky:</strong>
-                <div style="font-family: 'Georgia', serif; font-size: 6.6pt; line-height: 1.15; color: #222222;">
-                  Dense black smoke obscures the night sky, capturing the Sublime power of heavy industry.
-                </div>
-              </div>
-              <div style="border-left: 2px solid #0f284e; padding-left: 4px;">
-                <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #0f284e; display: block;">3. Boilers, Pipes &amp; Slag:</strong>
-                <div style="font-family: 'Georgia', serif; font-size: 6.6pt; line-height: 1.15; color: #222222;">
-                  Cast cylindrical steam engine boilers and cooling slag illustrate mass metallurgical output.
-                </div>
-              </div>
-              <div style="border-left: 2px solid #0f284e; padding-left: 4px;">
-                <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #0f284e; display: block;">4. Carter &amp; Workhorses:</strong>
-                <div style="font-family: 'Georgia', serif; font-size: 6.6pt; line-height: 1.15; color: #222222;">
-                  Workhorses hauling iron mark the historic threshold between muscle and steam power.
-                </div>
-              </div>
-            </div>
+      <div class="cover-diptych">
+        <div class="diptych-card">
+          <div class="diptych-img-wrap">
+            <img src="../../images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg" alt="Philip James de Loutherbourg, Coalbrookdale by Night, 1801" style="object-position: center 45%;">
           </div>
-
-          <!-- Right Column: 3-Pillar Matrix + Significance + Hinge Question -->
-          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 3px;">
-            <!-- Three-Pillar Visual Matrix -->
-            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px;">
-              <div style="border: 1px solid #0f284e; border-radius: 2px; padding: 2px 4px; background: #f0f4f9;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Fossil &amp; Steam</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.3pt; line-height: 1.12; color: #1e293b; margin-top: 1px;">Coal, coke smelting &amp; Watt engines.</div>
-              </div>
-              <div style="border: 1px solid #0f284e; border-radius: 2px; padding: 2px 4px; background: #f0f4f9;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Metallurgy</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.3pt; line-height: 1.12; color: #1e293b; margin-top: 1px;">Cort’s puddling &amp; rolling at Funtley.</div>
-              </div>
-              <div style="border: 1px solid #0f284e; border-radius: 2px; padding: 2px 4px; background: #f0f4f9;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Class Struggle</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.3pt; line-height: 1.12; color: #1e293b; margin-top: 1px;">Swing Riots, child labour &amp; democracy.</div>
-              </div>
-            </div>
-
-            <!-- Disciplinary Significance Anchor -->
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #1e293b; line-height: 1.2; background: #f0f4f9; border-left: 2.5px solid #0f284e; padding: 2px 6px;">
-              <strong style="text-transform: uppercase; color: #0f284e;">Disciplinary Significance:</strong> Loutherbourg’s masterpiece captures the Industrial Sublime—a fusion of awe and terror—symbolizing the dawn of an Anthropocene era where human technology eclipsed biological limits.
-            </div>
-
-            <!-- Targeted Disciplinary Hinge Question -->
-            <div style="background: #ffffff; border: 1.2px solid #0f284e; border-radius: 3px; padding: 2.5px 6px;">
-              <div style="display: flex; justify-content: space-between; align-items: baseline;">
-                <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Key Discussion Question:</span>
-                <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 700; color: #64748b; text-transform: uppercase;">Evaluation</span>
-              </div>
-              <div style="font-family: 'Georgia', serif; font-size: 6.9pt; font-style: italic; color: #1e293b; line-height: 1.18; margin-top: 1px;">
-                Does Loutherbourg depict Coalbrookdale as an apocalyptic vision of hell and human suffering, or as a heroic celebration of British technological mastery and industrial progress?
-              </div>
-            </div>
+          <div class="diptych-cap">
+            <strong>PLATE A &bull; INDUSTRIAL FIRE:</strong> Philip James de Loutherbourg, <em>Coalbrookdale by Night</em> (1801). Coal furnaces remade iron and work.
           </div>
         </div>
-
-        <!-- 3. Bottom Museum Provenance Banner -->
-        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; color: #ffffff; padding: 2.5px 8px; border-top: 1.5px solid #0f284e; background: #0f284e;">
-          <span><strong>Primary Visual Evidence:</strong> <em>Coalbrookdale by Night</em> (1801) &bull; Philip James de Loutherbourg, RA</span>
-          <span style="font-weight: 700; color: #93c5fd; white-space: nowrap;">SCIENCE MUSEUM, LONDON &bull; OBJECT NO. 1952-452 &bull; OIL ON CANVAS</span>
+        <div class="diptych-card">
+          <div class="diptych-img-wrap">
+            <img src="../../images/upgraded/ks3-empire-gw/ind_l4_banner_peterloo_st_peters_field_1819.jpg" alt="Contemporary print of the Peterloo Massacre at St Peter's Field, Manchester, 16 August 1819" style="object-position: center 35%;">
+          </div>
+          <div class="diptych-cap">
+            <strong>PLATE B &bull; POPULAR PROTEST:</strong> St Peter’s Field, Manchester (<em>Peterloo</em>, 16 Aug 1819). Crowds demanding votes and bread.
+          </div>
         </div>
       </div>
 
-      <!-- Course Specification Curriculum Tracking Table -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin: 2px 0 2px 0;">
-        <table style="width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
-          <thead>
-            <tr style="border-bottom: 1.5px solid #0f284e; background: #0f284e;">
-              <th style="padding: 7px 10px; text-align: left; font-size: 8.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; border-right: 1.2px solid rgba(255,255,255,0.25); color: #ffffff;">
-                Course Specification &bull; Key Enquiry Sequence
-              </th>
-              <th style="padding: 7px 4px; width: 64px; text-align: center; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; border-right: 1.2px solid rgba(255,255,255,0.25); color: #ffffff;">
-                Learnt
-              </th>
-              <th style="padding: 7px 4px; width: 64px; text-align: center; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #ffffff;">
-                Revised
-              </th>
-            </tr>
-          </thead>
+      <div class="cover-blurb-box">
+        <p class="cover-blurb" id="cover-synopsis">
+          Between 1750 and 1872, coal-fired steam engines and Hampshire ironworks turned Britain into the workshop of the world, yet crowded factory mills and cholera slums carried a fierce human price. Across these five enquiries you will judge how industrial change, medical fear, popular protest from Luddites and Hampshire Swing rioters to Tolpuddle and Chartists, and parliamentary battles gradually won factory laws, clean sewers, and the secret ballot.
+        </p>
+      </div>
+
+      <div class="cover-id-row">
+        <div class="id-fields">
+          <div class="id-field">
+            <span class="id-field-label">Pupil Name</span>
+            <span class="line"></span>
+          </div>
+          <div class="id-field">
+            <span class="id-field-label">Form / Set</span>
+            <span class="line"></span>
+          </div>
+          <div class="id-field">
+            <span class="id-field-label">History Teacher</span>
+            <span class="line"></span>
+          </div>
+        </div>
+        <div class="cover-qr-box">
+          <div class="cover-qr-square">${unitHubQr}</div>
+          <div class="cover-qr-label">Audio &amp; Quizzes</div>
+        </div>
+      </div>
+
+      <div class="cover-contents-box">
+        <div class="cover-contents-head">
+          <span>Enquiry &amp; Thinking-Lab Route Map (Open-Cornell Workbook)</span>
+          <span>28 Pages &bull; 7 Folded A3 Sheets</span>
+        </div>
+        <table class="cover-contents-table" id="cover-toc-table">
           <tbody>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 10.6px 10px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.5pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 1: The Iron &amp; Steam Revolution: Henry Cort &amp; Funtley Works
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.8pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.2;">
-                  How did Henry Cort’s breakthrough at Funtley Ironworks transform Britain into an industrial and naval superpower?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 10.6px 10px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.5pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 2: The Dark Satanic Mills: Child Labour, Slums &amp; Public Health
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.8pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.2;">
-                  Was industrialisation a triumph of human progress or a catastrophe of urban suffering for the working class?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 10.6px 10px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.5pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 3: Blood, Machines &amp; Ballots: The Hampshire Swing Riots to Chartism
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.8pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.2;">
-                  Why did British workers turn to machine-breaking and mass petitions to demand a political voice?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 10.6px 10px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.5pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 4: Steam, Steel &amp; Empire: HMS Warrior &amp; The 1857 Indian Rebellion
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.8pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.2;">
-                  How did industrial technology sustain the British Empire, and why did Indian soldiers rebel in 1857?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr>
-              <td style="padding: 10.6px 10px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.5pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 5: The Victorian Verdict: Workshop of the World or Age of Exploitation?
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.8pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.2;">
-                  Did the Industrial Revolution bring unprecedented progress or human catastrophe to the British people?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 15px; height: 15px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
+            ${tocRows
+              .map(
+                (r) => `
+              <tr>
+                <td style="width: 12%;"><span class="toc-badge ${r.special ? 'special' : ''}">${r.badge}</span></td>
+                <td style="width: 75%;">
+                  <div class="toc-title">${r.title}</div>
+                  <div class="toc-sub">${r.sub}</div>
+                </td>
+                <td class="toc-pages" style="width: 13%;">${r.pages}</td>
+              </tr>`,
+              )
+              .join('')}
           </tbody>
         </table>
       </div>
-
-      ${renderFooterStrip(1, 'Fareham ironmaster Henry Cort and Portsmouth Dockyard provided the metallurgical foundation that built Britain’s industrial and naval empire.', 16)}
     </div>
+    ${renderFooterStrip(1, 'Open Page 2 to begin Enquiry 1 &rarr;', { mono: false })}
+  </div>`;
+}
+
+// ---------------------------------------------------------------------------
+// Page P+2: Thinking Lab Graphic Renderers (Synced 1-to-1 with workbook_recto)
+// ---------------------------------------------------------------------------
+function renderThinkingLabGraphicHtml(cfg) {
+  const r = cfg.workbook_recto;
+  if (!r) return '';
+
+  if (r.archetype === 'causal_pie') {
+    const factors = r.factors || [];
+    return `
+      <div class="tlab-graphic-box">
+        <div style="display: grid; grid-template-columns: 44mm 1fr; gap: 8px; align-items: center;">
+          <div style="text-align: center;">
+            <svg viewBox="0 0 212 175" style="width: 43mm; height: auto; display: block; margin: 0 auto;">
+              <circle cx="106" cy="88" r="60" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+              <line x1="106" y1="28" x2="106" y2="148" stroke="#000000" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="46" y1="88" x2="166" y2="88" stroke="#000000" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="63.6" y1="45.6" x2="148.4" y2="130.4" stroke="#000000" stroke-width="0.7" stroke-dasharray="2 3"/>
+              <line x1="148.4" y1="45.6" x2="63.6" y2="130.4" stroke="#000000" stroke-width="0.7" stroke-dasharray="2 3"/>
+              <circle cx="106" cy="88" r="3" fill="#000000"/>
+              <text x="106" y="18" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#000000">0%</text>
+              <text x="174" y="91" text-anchor="start" font-family="Inter,sans-serif" font-size="9" font-weight="800" fill="#000000">25%</text>
+              <text x="106" y="166" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" font-weight="800" fill="#000000">50%</text>
+              <text x="38" y="91" text-anchor="end" font-family="Inter,sans-serif" font-size="9" font-weight="800" fill="#000000">75%</text>
+            </svg>
+            <div style="font-size: 6.7pt; font-weight: 800; line-height: 1.2;">Slice 100% into 4 shaded wedges<br>using [A]&ndash;[D] + write % labels</div>
+          </div>
+          <div>
+            <div style="font-size: 7.9pt; font-weight: 800; margin-bottom: 5px; line-height: 1.25;">${esc(r.question)}</div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px;">
+              ${factors
+                .map(
+                  (f) => `
+                <div style="border: 1.2px solid #000000; padding: 4.5px 6px;">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+                    <span style="font-size: 7.7pt; font-weight: 900;">[${esc(f.code)}] ${esc(f.label)}</span>
+                    <span style="border: 1px solid #000000; width: 10.5mm; height: 4.8mm; font-size: 6.5pt; font-weight: 800; text-align: right; padding-right: 2px;">%</span>
+                  </div>
+                  <div style="font-size: 6.9pt; line-height: 1.22;">${esc(f.hint)}</div>
+                </div>`,
+                )
+                .join('')}
+            </div>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  if (r.archetype === 'weighing_pyramid') {
+    const cards = r.cards || [];
+    return `
+      <div class="tlab-graphic-box">
+        <div style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 4px;">
+          Part A &bull; Rank All Six Drivers (1&ndash;6) Inside Your 3-Tier Priority Pyramid
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-bottom: 6px;">
+          ${cards
+            .map(
+              (c) => `
+            <div style="border: 1px solid #000000; padding: 3.5px 6px; font-size: 7.3pt; font-weight: 800; line-height: 1.2;">
+              ${esc(c)}
+            </div>`,
+            )
+            .join('')}
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 2px;">
+          <div style="width: 58mm; border: 1.8px solid #000000; padding: 4px 6px; text-align: center; font-size: 7.3pt; font-weight: 900; height: 10.5mm;">
+            #1 PEAK CAUSE (Write Card # &amp; Title): ______________________
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; width: 112mm;">
+            <div style="border: 1.4px solid #000000; padding: 3.5px 5px; text-align: center; font-size: 7.0pt; font-weight: 800; height: 9.5mm;">
+              #2 SUPPORTING: _________________
+            </div>
+            <div style="border: 1.4px solid #000000; padding: 3.5px 5px; text-align: center; font-size: 7.0pt; font-weight: 800; height: 9.5mm;">
+              #3 SUPPORTING: _________________
+            </div>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; width: 100%;">
+            <div style="border: 1.1px solid #000000; padding: 3px 4px; text-align: center; font-size: 6.8pt; font-weight: 700; height: 8.5mm;">#4 BASE: _____________</div>
+            <div style="border: 1.1px solid #000000; padding: 3px 4px; text-align: center; font-size: 6.8pt; font-weight: 700; height: 8.5mm;">#5 BASE: _____________</div>
+            <div style="border: 1.1px solid #000000; padding: 3px 4px; text-align: center; font-size: 6.8pt; font-weight: 700; height: 8.5mm;">#6 BASE: _____________</div>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  if (r.archetype === 'living_graph') {
+    const events = r.events || [];
+    return `
+      <div class="tlab-graphic-box">
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 7.1pt; font-weight: 800; margin-bottom: 4px; border-bottom: 1px solid #000000; padding-bottom: 2.5px;">
+          <span><strong>Steps:</strong> 1. Dot ${esc(r.stepHint || 'severity (0–10)')} for Stages 1&ndash;5 &bull; 2. Join with ruler &bull; 3. Label 1 proof fact/dot</span>
+          <span style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-size: 6.7pt;">${esc(r.pinStepLabel || '4. Circle Peak')}</span>
+        </div>
+        <svg viewBox="0 0 920 315" style="width: 100%; height: 67mm; display: block;">
+          ${Array.from({ length: 11 })
+            .map((_, idx) => {
+              const val = 10 - idx;
+              const y = 14 + idx * 24;
+              const isEven = val % 2 === 0;
+              const customY = (r.yAxisLabels && r.yAxisLabels[String(val)]) || String(val);
+              return `
+                <line x1="150" y1="${y}" x2="900" y2="${y}" stroke="#000000" stroke-width="${val === 0 ? '2' : isEven ? '0.9' : '0.45'}" ${val === 0 ? '' : isEven ? 'stroke-dasharray="4 3"' : 'stroke-dasharray="2 4"'}/>
+                <text x="142" y="${y + 3.5}" font-family="Inter,sans-serif" font-size="${isEven ? '10.2' : '8.5'}" font-weight="${isEven ? '800' : '600'}" text-anchor="end" fill="#000000">${esc(customY)}</text>`;
+            })
+            .join('')}
+          <line x1="150" y1="10" x2="150" y2="256" stroke="#000000" stroke-width="2.2"/>
+          <text x="15" y="135" font-family="Inter,sans-serif" font-size="10.2" font-weight="900" text-anchor="middle" transform="rotate(-90 15,135)" fill="#000000">${esc(r.yAxisTitle || 'CRISIS SEVERITY (0–10)')}</text>
+          ${events
+            .map((ev, idx) => {
+              const x = 225 + idx * 155;
+              const parts = String(ev.label || '').split('&').map((s) => s.trim());
+              return `
+                <line x1="${x}" y1="14" x2="${x}" y2="262" stroke="#000000" stroke-width="1.1"/>
+                <circle cx="${x}" cy="254" r="3.4" fill="#000000"/>
+                <text x="${x}" y="276" font-family="Inter,sans-serif" font-size="10.2" font-weight="900" text-anchor="middle" fill="#000000">${esc(ev.stage)}</text>
+                <text x="${x}" y="292" font-family="Inter,sans-serif" font-size="9.4" font-weight="700" text-anchor="middle" fill="#000000">${esc(parts[0] || '')}</text>
+                ${parts[1] ? `<text x="${x}" y="306" font-family="Inter,sans-serif" font-size="9.4" font-weight="700" text-anchor="middle" fill="#000000">&amp; ${esc(parts[1])}</text>` : ''}`;
+            })
+            .join('')}
+        </svg>
+      </div>`;
+  }
+
+  if (r.archetype === 'map_and_source') {
+    const mapTask = r.mapTask || {};
+    const boxes = mapTask.boxes || [];
+    const srcTask = r.sourceTask || {};
+    const mapRelUrl = toRelativePublicUrl(mapTask.map_svg_url);
+    return `
+      <div class="tlab-graphic-box">
+        <div style="font-size: 7.4pt; font-weight: 800; margin-bottom: 4px; line-height: 1.25;">${esc(mapTask.prompt)}</div>
+        <div style="display: grid; grid-template-columns: 79mm 1fr; gap: 7px; align-items: stretch; margin-bottom: 6px;">
+          <div style="border: 1.2px solid #000000; padding: 2px; background: #ffffff; display: flex; align-items: center; justify-content: center;">
+            <img src="${esc(mapRelUrl)}" alt="${esc(mapTask.map_alt)}" style="width: 100%; height: 61mm; object-fit: contain; display: block;">
+          </div>
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 4px;">
+            ${boxes
+              .map(
+                (bx) => `
+              <div style="border: 1.2px solid #000000; padding: 3.5px 6px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+                <div style="font-size: 7.2pt; font-weight: 900;">${esc(bx.leg)}</div>
+                <div style="font-size: 6.4pt; color: #333333; margin-bottom: 1px;">${esc(bx.placeholder)}</div>
+                <div style="border-bottom: 0.9px solid #000000; height: 4.5mm;"></div>
+              </div>`,
+              )
+              .join('')}
+          </div>
+        </div>
+        <div style="border-top: 1.4px solid #000000; padding-top: 4px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+            <span style="background: #000000; color: #ffffff; font-size: 6.6pt; font-weight: 900; padding: 1px 6px; text-transform: uppercase;">${esc(srcTask.badge)}</span>
+            <span style="font-size: 7.0pt; font-weight: 900;">${esc(srcTask.highlightPrompt)}</span>
+          </div>
+          <div style="font-size: 7.0pt; font-weight: 700; margin-bottom: 2px;">${esc(srcTask.attribution)}</div>
+          <div style="font-family: 'Lora', Georgia, serif; font-size: 7.8pt; line-height: 1.32; border-left: 2.5px solid #000000; padding-left: 7px;">
+            ${esc(srcTask.extract)}
+          </div>
+        </div>
+      </div>`;
+  }
+
+  if (r.archetype === 'historiography_spectrum') {
+    const interps = [r.interp1, r.interp2].filter(Boolean);
+    return `
+      <div class="tlab-graphic-box">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 7px;">
+          ${interps
+            .map(
+              (ip) => `
+            <div style="border: 1.4px solid #000000; padding: 5.5px 7px; display: flex; flex-direction: column;">
+              <div style="background: #000000; color: #ffffff; font-size: 6.7pt; font-weight: 900; padding: 1.5px 6px; text-transform: uppercase; align-self: flex-start; margin-bottom: 3px;">
+                ${esc(ip.label)}
+              </div>
+              <div style="font-size: 7.2pt; font-weight: 800; margin-bottom: 3px;">${esc(ip.author)}</div>
+              <div style="font-family: 'Lora', Georgia, serif; font-size: 8.1pt; line-height: 1.32;">${esc(ip.extract)}</div>
+            </div>`,
+            )
+            .join('')}
+        </div>
+        <div style="border-top: 1.2px solid #000000; padding-top: 5px;">
+          <div style="font-size: 7.7pt; font-weight: 900; margin-bottom: 4px;">${esc(r.spectrumPrompt)}</div>
+          <svg viewBox="0 0 540 42" style="width: 100%; height: 11mm; display: block;">
+            <line x1="25" y1="15" x2="515" y2="15" stroke="#000000" stroke-width="2.2"/>
+            ${Array.from({ length: 11 })
+              .map((_, i) => {
+                const x = 25 + i * 49;
+                const h = i % 5 === 0 ? 8 : 5;
+                return `<line x1="${x}" y1="${15 - h}" x2="${x}" y2="${15 + h}" stroke="#000000" stroke-width="${i % 5 === 0 ? '2' : '1.2'}"/>
+                  <text x="${x}" y="35" font-family="Inter,sans-serif" font-size="10" font-weight="800" text-anchor="middle" fill="#000000">${i}</text>`;
+              })
+              .join('')}
+          </svg>
+          <div style="display: flex; justify-content: space-between; font-size: 6.9pt; font-weight: 900; text-transform: uppercase;">
+            <span>${esc(r.leftPole)}</span>
+            <span>${esc(r.rightPole)}</span>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  return '';
+}
+
+function renderThinkingLabPage(cfg, pageNum) {
+  const r = cfg.workbook_recto;
+  const openLineCount = r.archetype === 'map_and_source' ? 7 : r.archetype === 'living_graph' ? 10 : 13;
+  const nextWritePage = pageNum + 1;
+
+  return `
+  <div class="page page-container recto-page" id="page-${pageNum}">
+    <div class="page-body-full">
+      <div class="recto-top-bar">
+        <div>
+          <div class="recto-pill">Enquiry ${cfg.lessonNum} &bull; ${esc(r.kicker)}</div>
+          <h2 class="recto-title">${esc(r.title)}</h2>
+        </div>
+        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
+          Pre-Write Analysis<br>&rarr; Write Essay p. ${nextWritePage}
+        </div>
+      </div>
+
+      <div class="recto-bridge">
+        <strong>Bridge From Cornell Notes (pp. ${cfg.startPage}&ndash;${cfg.startPage + 1}):</strong> ${esc(r.cornellBridge)}
+      </div>
+
+      ${renderThinkingLabGraphicHtml(cfg)}
+
+      <div class="tlab-subprompt-block">
+        <div class="tlab-subprompt-label">${esc(cfg.subPromptB.code)}</div>
+        <div class="tlab-subprompt-text">${esc(cfg.subPromptB.prompt)}</div>
+      </div>
+      <div class="tlab-subprompt-block">
+        <div class="tlab-subprompt-label">${esc(cfg.subPromptC.code)}</div>
+        <div class="tlab-subprompt-text">${esc(cfg.subPromptC.prompt)}</div>
+      </div>
+
+      <div class="open-lines-zone">
+        ${renderOpenLines(openLineCount)}
+      </div>
+    </div>
+    ${renderFooterStrip(pageNum, `Use these notes directly on p. ${nextWritePage} &rarr;`)}
+  </div>`;
+}
+
+// ---------------------------------------------------------------------------
+// Page P+3: Extended Writing Page (Strictly 1 .recto-task-stem per page)
+// ---------------------------------------------------------------------------
+function renderExtendedWritingRectoPage(cfg, pageNum) {
+  const task = cfg.task;
+  if (!task) {
+    throw new Error(`[render_industrialisation_workbook] Missing task[0] on lesson ${cfg.id}`);
+  }
+  const stim = Array.isArray(task.stimulus) ? task.stimulus.slice(0, 2) : [];
+  const strip = Array.isArray(task.scaffolding?.structure_strip) ? task.scaffolding.structure_strip : [];
+  const wordBank = Array.isArray(task.scaffolding?.word_bank) ? task.scaffolding.word_bank : [];
+  const connectives = Array.isArray(task.scaffolding?.connective_bank) ? task.scaffolding.connective_bank : [];
+  const isThreeCol = strip.length >= 3;
+  const lineCount = isThreeCol ? 20 : 22;
+
+  return `
+  <div class="page page-container recto-page" id="page-${pageNum}">
+    <div class="page-body-full">
+      <div class="recto-top-bar">
+        <div>
+          <div class="recto-pill">Enquiry ${cfg.lessonNum} &bull; ${esc(task.tariff || 'Extended Writing')}</div>
+          <h2 class="recto-title">${esc(cfg.title)}</h2>
+        </div>
+        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
+          Notes pp. ${cfg.startPage}&ndash;${cfg.startPage + 1}<br>Lab p. ${pageNum - 1}
+        </div>
+      </div>
+
+      <div class="recto-task-stem">${esc(task.question)}</div>
+
+      ${
+        stim.length > 0
+          ? `<div class="stimulus-row">
+               ${stim
+                 .map(
+                   (s, idx) => `
+                 <div class="stimulus-chip">
+                   <strong>You May Use Stimulus Point ${idx + 1}</strong>
+                   ${esc(s)}
+                 </div>`,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
+
+      ${
+        strip.length > 0
+          ? `<div class="scaffold-grid ${isThreeCol ? 'three-col' : ''}">
+               ${strip
+                 .map(
+                   (step) => `
+                 <div class="scaffold-card">
+                   <div class="scaffold-card-head">${esc(step.col)}</div>
+                   <div>${esc(step.prompt)}</div>
+                 </div>`,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
+
+      <div class="bank-strip">
+        <strong>Grounded Key Terms:</strong>
+        ${wordBank.map((w) => esc(w)).join(' &bull; ')}
+      </div>
+
+      ${
+        connectives.length > 0
+          ? `<div class="connective-strip">
+               <strong style="text-transform: uppercase;">Sentence Connectives:</strong>
+               ${connectives.map((c) => esc(c)).join(' &bull; ')}
+             </div>`
+          : ''
+      }
+
+      <div class="open-lines-zone">
+        ${renderOpenLines(lineCount)}
+      </div>
+    </div>
+    ${renderFooterStrip(pageNum, `Completed Enquiry ${cfg.lessonNum} Essay? Self-check Word Bank terms.`)}
+  </div>`;
+}
+
+// ---------------------------------------------------------------------------
+// Pages 14–15: Centrefold Artworks & Audio-Guide Spread (Wyld 1852 vs Doré 1872)
+// ---------------------------------------------------------------------------
+function renderCentrefoldArtworksSpread() {
+  const qrLeft = generateQrSvg(`https://historyrevisionhub.co.uk/?unit=${UNIT_ID}&lesson=3&tour=iae_cf_cottonopolis_1852`);
+  const qrRight = generateQrSvg(`https://historyrevisionhub.co.uk/?unit=${UNIT_ID}&lesson=3&tour=iae_cf_over_london_1872`);
+
+  return `
+  <!-- PAGE 14: CENTREFOLD LEFT — WYLD COTTONOPOLIS (1852) -->
+  <div class="page page-container verso-page" id="page-14">
+    <div class="page-body-full">
+      <div class="recto-top-bar">
+        <div>
+          <div class="recto-pill">Centrefold Artworks &bull; Work A (Royal Panorama)</div>
+          <h2 class="recto-title">Industrial Splendour: <em>Manchester from Kersal Moor</em> (1852)</h2>
+        </div>
+        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
+          Facing Comparison<br>Turn Eyes Right &rarr; p. 15
+        </div>
+      </div>
+
+      <div class="cf-plate-frame">
+        <img class="cf-plate-img" src="../../images/upgraded/ks3-empire-gw/ind_l3_banner_manchester_cottonopolis_1852.jpg" alt="William Wyld, Manchester from Kersal Moor, 1852">
+        <div class="cf-caption-bar">
+          <strong>Work A:</strong> William Wyld, <em>Manchester from Kersal Moor (“Cottonopolis”)</em>, 1852 watercolour. Royal Collection Trust RCIN 920223 (Public Domain).
+        </div>
+      </div>
+
+      <div class="cf-tour-row">
+        <div>
+          <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; margin-bottom: 2px;">
+            Scan Audio Guide A &bull; Male Historian (William Wyld, 1852)
+          </div>
+          <div style="font-size: 7.5pt; line-height: 1.3;">
+            Listen closely as the narrator guides your eyes from the sunny slope on Kersal Moor across the Irwell to the smoking mill chimneys of booming Cottonopolis.
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center;">
+          <div style="width: 17mm; height: 17mm; border: 1.2px solid #000000; padding: 1px;">${qrLeft}</div>
+          <span style="font-size: 5.2pt; font-weight: 900; text-transform: uppercase; margin-top: 1.5px;">Audio Tour A</span>
+        </div>
+      </div>
+
+      <div class="cf-task-box">
+        <div class="cf-step-head">1. LOOK &rarr; DESCRIBE THE ARTIST’S VIEWPOINT</div>
+        <div class="cf-step-q">Where did William Wyld place the viewer in 1852, and what peaceful foreground details balance the distant mill chimneys?</div>
+      </div>
+      <div class="open-lines-zone" style="flex: 0 0 auto; margin-bottom: 4px;">
+        ${renderOpenLines(5)}
+      </div>
+
+      <div class="cf-task-box" style="border-top: none; padding-top: 2px;">
+        <div class="cf-step-head">2. LISTEN &rarr; SPOT WHAT THE ROYAL WATERCOLOUR LEAVES OUT</div>
+        <div class="cf-step-q">Commissioned by Queen Victoria, what everyday realities from Enquiry 3 [3.1&ndash;3.3] are invisible from Kersal Moor?</div>
+      </div>
+      <div class="open-lines-zone">
+        ${renderOpenLines(7)}
+      </div>
+    </div>
+    ${renderFooterStrip(14, 'Compare Work A (1852) with Work B (1872) &rarr;')}
   </div>
-`;
 
-  // ====================================================================
-  // PAGES 2–3: ENQUIRY 1 (HENRY CORT & FUNTLEY IRONWORKS)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[0], 2);
-  html += renderRightPage(enquiryConfigs[0], 3);
+  <!-- PAGE 15: CENTREFOLD RIGHT — DORÉ OVER LONDON BY RAIL (1872) -->
+  <div class="page page-container recto-page" id="page-15">
+    <div class="page-body-full">
+      <div class="recto-top-bar">
+        <div>
+          <div class="recto-pill">Centrefold Artworks &bull; Work B (Urban Engraving)</div>
+          <h2 class="recto-title">Lived Reality: <em>Over London by Rail</em> (1872)</h2>
+        </div>
+        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
+          Across the Staple<br>&larr; Contrast p. 14
+        </div>
+      </div>
 
-  // ====================================================================
-  // PAGES 4–5: ENQUIRY 2 (CHILD LABOUR, SLUMS & PUBLIC HEALTH)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[1], 4);
-  html += renderRightPage(enquiryConfigs[1], 5);
+      <div class="cf-plate-frame">
+        <img class="cf-plate-img" src="../../images/ks3_ind/ind_l3_s0_dore_over_london_by_rail_1872.jpg" alt="Gustave Dore, Over London by Rail, 1872">
+        <div class="cf-caption-bar">
+          <strong>Work B:</strong> Gustave Doré, <em>Over London by Rail</em>, from <em>London: A Pilgrimage</em> (1872). Yale Center for British Art / Archive (Public Domain).
+        </div>
+      </div>
 
-  // ====================================================================
-  // PAGES 6–7: ENQUIRY 3 (HAMPSHIRE SWING RIOTS TO CHARTISM)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[2], 6);
-  html += renderRightPage(enquiryConfigs[2], 7);
+      <div class="cf-tour-row">
+        <div>
+          <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; margin-bottom: 2px;">
+            Scan Audio Guide B &bull; Female Historian (Gustave Doré, 1872)
+          </div>
+          <div style="font-size: 7.5pt; line-height: 1.3;">
+            Follow the viaduct arches down into the soot-darkened walled backyards, hanging laundry lines, and solitary figures boxed beneath the railway track.
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: center;">
+          <div style="width: 17mm; height: 17mm; border: 1.2px solid #000000; padding: 1px;">${qrRight}</div>
+          <span style="font-size: 5.2pt; font-weight: 900; text-transform: uppercase; margin-top: 1.5px;">Audio Tour B</span>
+        </div>
+      </div>
 
-  // ====================================================================
-  // PAGES 8–9: CENTREFOLD CURRICULUM MIND-MAP CANVAS
-  // ====================================================================
-  html += renderKs3CentrefoldSpine({
-    unitId: 'industrialisation_and_empire',
-    leftPageNum: 8,
-    rightPageNum: 9,
-    totalPages: 16,
-    part1KickerRight: 'YEAR 8 &bull; INDUSTRIAL BRITAIN: 1784–1830',
-    part1Heading: 'Metallurgy, Machine Power &amp; Radical Protest (1784–1830)',
-    part1ContinueLabel: 'Continue to Part 2 (1832–1872) on Facing Page',
-    part1FooterQuip:
-      'Centrefold Mind-Map Canvas: Connecting metallurgy, machine discipline, and radical protest builds durable historical memory.',
-    part2KickerRight: 'YEAR 8 &bull; INDUSTRIAL BRITAIN: 1832–1872',
-    part2Heading: 'Factory Reform, Slum Sanitation &amp; The Secret Ballot (1832–1872)',
-    part2CompleteLabel: 'Spine Complete (1784–1872)',
-    part2FooterQuip:
-      'Between 1784 and 1872, British power was transformed by industrial metallurgy, political protest, and democratic expansion.',
+      <div class="cf-task-box">
+        <div class="cf-step-head">3. PROVE &rarr; VISUAL EVIDENCE FROM WORK B</div>
+        <div class="cf-step-q">Record three specific details Doré engraved to show how railway progress collided with working-class housing:</div>
+      </div>
+      <div class="open-lines-zone" style="flex: 0 0 auto; margin-bottom: 4px;">
+        ${renderOpenLines(5)}
+      </div>
+
+      <div class="cf-task-box" style="border-top: none; padding-top: 2px;">
+        <div class="cf-step-head">4. COMPARE &rarr; WEIGHING BOTH WORKS AS SOURCES</div>
+        <div class="cf-step-q">Together, why do Wyld’s 1852 panorama and Doré’s 1872 engraving both reveal something essential about industrial Britain?</div>
+      </div>
+      <div class="open-lines-zone">
+        ${renderOpenLines(7)}
+      </div>
+    </div>
+    ${renderFooterStrip(15, 'Turn to p. 16 for Enquiry 4: Protest &rarr;')}
+  </div>`;
+}
+
+// ---------------------------------------------------------------------------
+// Pages 24–25: Chronological Mind-Map Spine (Shared Component)
+// ---------------------------------------------------------------------------
+function renderChronologicalMindMapSpread() {
+  return renderKs3CentrefoldSpine({
+    unitId: UNIT_ID,
+    leftPageNum: 24,
+    rightPageNum: 25,
+    totalPages: TOTAL_PAGES,
+    part1KickerRight: 'Technological &amp; Urban Transformation (1750&ndash;1865)',
+    part1Heading: 'Industrial Power, Mill Conditions &amp; Sanitary Cities',
+    part1ContinueLabel: 'Timeline continues on p. 25',
+    part1FooterQuip: 'Annotate causes on the left &amp; consequences on the right',
+    part2KickerRight: 'Popular Protest &amp; Winning the Vote (1811&ndash;1872)',
+    part2Heading: 'Machine-Breakers, Martyrs, Chartists &amp; The Ballot',
+    part2CompleteLabel: 'Turn to pp. 26&ndash;27 for Exercise Notes',
+    part2FooterQuip: 'Draw causal arrows linking protest to Westminster reform',
+    renderFooterStrip,
+    pagePadding: '6mm 7.5mm',
     spineLeft: [
-      {
-        date: '1784',
-        title: 'Cort’s Funtley Puddling Furnace',
-        enq: 'Enq 1',
-        leftCue: '← Baltic Iron Dependence',
-        rightCue: 'Grooved Rollers &amp; Wrought Iron →',
-      },
-      {
-        date: '1787',
-        title: 'Portsmouth Naval Dockyard Trials',
-        enq: 'Enq 1',
-        leftCue: '← Admiralty Anchor Tests',
-        rightCue: 'Royal Navy Self-Sufficiency →',
-      },
-      {
-        date: '1819',
-        title: 'Peterloo Massacre in Manchester',
-        enq: 'Enq 4',
-        leftCue: '← 60,000 Suffrage Marchers',
-        rightCue: 'Cavalry Charge &amp; Six Acts →',
-      },
-      {
-        date: '1830',
-        title: 'Hampshire Captain Swing Riots',
-        enq: 'Enq 4',
-        leftCue: '← Threshing Machines &amp; Hunger',
-        rightCue: '101 Transported at Winchester →',
-      },
+      { date: '1769–81', title: 'Watt Rotary Steam Engine', enq: 'Enq 1', leftCue: 'Condenser saved coal', rightCue: 'Freed mills from rivers' },
+      { date: '1783–87', title: 'Cort’s Funtley Iron &amp; Navy Trials', enq: 'Enq 1', leftCue: 'Oak shortage + Swedish iron', rightCue: 'Portsmouth Navy toughness' },
+      { date: '1832–33', title: 'Sadler Report &amp; 1833 Factory Act', enq: 'Enq 2', leftCue: 'Crabtree &amp; pauper shifts', rightCue: 'Under-9 ban + 4 inspectors' },
+      { date: '1831–65', title: 'Cholera, Chadwick &amp; Great Stink', enq: 'Enq 3', leftCue: 'Back-to-backs &amp; laissez-faire', rightCue: 'Bazalgette’s 82-mi tunnels' },
     ],
     spineRight: [
-      {
-        date: '1832',
-        title: 'Sadler Committee Child Labour Report',
-        enq: 'Enq 2',
-        leftCue: '← 14-Hour Mill Shifts',
-        rightCue: '1833 Factory Act Inspectors →',
-      },
-      {
-        date: '1832',
-        title: 'Passage of the Great Reform Act',
-        enq: 'Enq 5',
-        leftCue: '← 56 Rotten Boroughs',
-        rightCue: 'City Seats &amp; £10 Franchise →',
-      },
-      {
-        date: '1858',
-        title: 'Great Stink &amp; Bazalgette’s Sewers',
-        enq: 'Enq 3',
-        leftCue: '← Cholera &amp; Thames Sewage',
-        rightCue: '82-Mile Brick Sewer Network →',
-      },
-      {
-        date: '1872',
-        title: 'Secret Ballot Act at Pontefract',
-        enq: 'Enq 5',
-        leftCue: '← Corrupt Open Hustings',
-        rightCue: 'Private Booths &amp; Free Vote →',
-      },
+      { date: '1811–19', title: 'Luddites &amp; Peterloo Massacre', enq: 'Enq 4', leftCue: 'Wage cuts + St Peter’s Field', rightCue: 'Hanging act + Tory Six Acts' },
+      { date: '1830–34', title: 'Swing Riots &amp; Tolpuddle Martyrs', enq: 'Enq 4', leftCue: 'Threshers + peaceful union', rightCue: 'Winchester + 1836 pardons' },
+      { date: '1832', title: 'Great Reform Act &amp; £10 Rule', enq: 'Enq 5', leftCue: 'Bristol + Days of May gold run', rightCue: '56 rotten boroughs cut; betrayal' },
+      { date: '1838–72', title: 'People’s Charter &amp; Secret Ballot Act', enq: 'Enq 5', leftCue: 'William Lovett’s 6 Points', rightCue: '1872 Pontefract private vote' },
     ],
-    renderFooterStrip,
   });
+}
 
-  // ====================================================================
-  // PAGES 10–11: ENQUIRY 4 (HMS WARRIOR & 1857 INDIAN REBELLION)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[3], 10);
-  html += renderRightPage(enquiryConfigs[3], 11);
+// ---------------------------------------------------------------------------
+// Pages 26–27: Exercise Book Synthesis Notes Spread
+// ---------------------------------------------------------------------------
+function renderExerciseBookSpread() {
+  return `
+  <div class="page page-container verso-page" id="page-26">
+    <div class="page-body-full">
+      <div class="recto-top-bar">
+        <div>
+          <div class="recto-pill">Synthesis Notes &bull; Part 1</div>
+          <h2 class="recto-title">Extended Exercise-Book Notes &amp; Redrafting Space</h2>
+        </div>
+        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
+          Standard 8.5mm Pitch<br>Teacher-Directed Tasks
+        </div>
+      </div>
+      <div class="open-lines-zone">
+        ${renderOpenLines(28)}
+      </div>
+    </div>
+    ${renderFooterStrip(26, 'Topic: _______________________________________  Date: ____________')}
+  </div>
 
-  // ====================================================================
-  // PAGES 12–13: ENQUIRY 5 (THE VICTORIAN VERDICT)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[4], 12);
-  html += renderRightPage(enquiryConfigs[4], 13);
+  <div class="page page-container recto-page" id="page-27">
+    <div class="page-body-full">
+      <div class="recto-top-bar">
+        <div>
+          <div class="recto-pill">Synthesis Notes &bull; Part 2</div>
+          <h2 class="recto-title">Revision Retrieval, Vocabulary &amp; Essay Extension</h2>
+        </div>
+        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
+          Continues From p. 26<br>Turn to Back Cover p. 28
+        </div>
+      </div>
+      <div class="open-lines-zone">
+        ${renderOpenLines(28)}
+      </div>
+    </div>
+    ${renderFooterStrip(27, 'Keep clean notes aligned with your margin &amp; enquiry dates.')}
+  </div>`;
+}
 
-  // ====================================================================
-  // PAGES 14–15: DEDICATED RULED NOTES PAGES (EXERCISE BOOK RULING WITH MARGIN)
-  // ====================================================================
-  html += renderNotesPage(
-    14,
-    'Notes: Record key causal links, essay plans, and teacher feedback for this unit.',
-  );
-  html += renderNotesPage(
-    15,
-    'Notes: Record key causal links, essay plans, and teacher feedback for this unit.',
-  );
-
-  // ====================================================================
-  // PAGE 16: OUTSIDE BACK COVER (PUPIL PROGRESS & ASSESSMENT RECORD)
-  // ====================================================================
-  html += renderKs2Ks3BackCover({
-    unitId: 'industrialisation_and_empire',
-    pageNum: 16,
-    totalPages: 16,
-    mode: 'ks3',
-    keyStageBadge: 'KEY STAGE 3 HISTORY &bull; YEAR 8',
-    pagePadding: '4mm 6mm',
-    checkpoints: [
-          {
-                "title": "Enquiry 1: Henry Cort & Ironworks Innovation",
-                "focus": "Explain Why: Naval Metallurgy & Steam Power (1775–1787)"
-          },
-          {
-                "title": "Enquiry 2: Factory Work & Child Labour",
-                "focus": "Feature Drill & Consequence: Sadler Report & 1833 Factory Act"
-          },
-          {
-                "title": "Enquiry 3: Urban Slums & Public Health",
-                "focus": "Feature Drill & Consequence: Back-to-Backs & Bazalgette Sewers"
-          },
-          {
-                "title": "Enquiry 4: Radical Protest & The Swing Riots",
-                "focus": "Feature Drill & Narrative: Peterloo, Swing Riots & Tolpuddle"
-          },
-          {
-                "title": "Enquiry 5: The Road to Democracy",
-                "focus": "Evaluative Essay: Rotten Boroughs, 1832 Reform Act & Ballot"
-          },
-          {
-                "title": "Independent Study & Notes Portfolio",
-                "focus": "Pages 14–15 Enquiry Notes, Reflection & Revision Tasks"
-          },
-          {
-                "title": "Teacher-Designated Assessment Task",
-                "focus": "Synoptic Industrial Britain Assessment Task"
-          }
+// ---------------------------------------------------------------------------
+// Page 28: Editorial Back Cover (Shared Component + Customizer)
+// ---------------------------------------------------------------------------
+function renderBackCover() {
+  return renderKs3EditorialBackCover({
+    unitId: UNIT_ID,
+    pageNum: 28,
+    totalPages: TOTAL_PAGES,
+    yearLabel: 'Year 8 &bull; Key Stage 3',
+    unitTitle: 'The Industrial Revolution (1750–1872)',
+    keyStageSub: 'Industrialisation, Power, Protest &amp; Reform &bull; Home Read-Aloud Passport',
+    enquiries: ENQUIRY_CONFIGS.map((c) => ({
+      num: c.lessonNum,
+      title: c.title,
+      pages: `pp. ${c.startPage}&ndash;${c.startPage + 3}`,
+    })),
+    anchorDates: [
+      { date: '1769–81', event: 'Watt’s Condenser &amp; Rotary Steam' },
+      { date: '1783–87', event: 'Cort’s Funtley Iron &amp; Navy Trials' },
+      { date: '1819', event: 'Peterloo Massacre (Manchester)' },
+      { date: '1832–33', event: 'Great Reform Act &amp; Factory Act' },
+      { date: '1838–48', event: 'People’s Charter &amp; Petitions' },
+      { date: '1858–72', event: 'Great Stink Sewers &amp; Secret Ballot' },
     ],
-    footerQuip: "The History Revision Hub • KS3 Industrialisation, Power & Protest Workbook • Independent Curriculum Resource",
-    renderFooterStrip,
   });
+}
 
-  html += `
+// ---------------------------------------------------------------------------
+// Assemble Full 28-Page HTML Document
+// ---------------------------------------------------------------------------
+function buildHtmlDocument() {
+  const [e1, e2, e3, e4, e5] = ENQUIRY_CONFIGS;
+
+  const spread = (cfg) => {
+    const cornellHtml = renderKs3CornellSpread({
+      unitId: UNIT_ID,
+      lessonId: cfg.id,
+      lessonNum: cfg.lessonNum,
+      startPage: cfg.startPage,
+      totalPages: TOTAL_PAGES,
+      title: cfg.title,
+      enquiry: cfg.enquiry,
+      stages: cfg.stages,
+      vocab: cfg.vocab,
+      workedStage1Model: cfg.workedStage1Model,
+      versoRows: 26,
+      rectoRows: 28,
+      unitLabel: UNIT_LABEL,
+      nextSpreadLabel: cfg.nextSpreadLabel,
+      renderFooterStrip,
+    });
+    const tlabHtml = renderThinkingLabPage(cfg, cfg.startPage + 2);
+    const writeHtml = renderExtendedWritingRectoPage(cfg, cfg.startPage + 3);
+    return `${cornellHtml}\n${tlabHtml}\n${writeHtml}`;
+  };
+
+  const pagesHtml = [
+    renderFrontCover(),
+    spread(e1),
+    spread(e2),
+    spread(e3),
+    renderCentrefoldArtworksSpread(),
+    spread(e4),
+    spread(e5),
+    renderChronologicalMindMapSpread(),
+    renderExerciseBookSpread(),
+    renderBackCover(),
+  ].join('\n');
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Industrial Revolution (1750–1872) — Pupil Workbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Lora:ital,wght@0,500;0,700;1,500&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <style>${getGlobalCss()}</style>
+</head>
+<body>
+  ${pagesHtml}
+  <script>
+    ${getCoverAutoFitScript()}
+    ${getKs3BackCoverCustomizerScript()}
+    window.addEventListener('DOMContentLoaded', () => {
+      if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
+    });
+    window.addEventListener('load', () => {
+      if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
+    });
+  </script>
 </body>
 </html>`;
-
-  return html;
 }
 
-// ============================================================================
-// MAIN COMPILATION SCRIPT
-// ============================================================================
-async function main() {
-  console.log(
-    'Rendering 16-Page A4 Pupil Workbook (Christine Counsell Standard): Industrialisation, Empire & Power: 1750–1901...',
-  );
+// ---------------------------------------------------------------------------
+// Local Static Server for Clean Puppeteer Rendering + PDF Compilation
+// ---------------------------------------------------------------------------
+function startPublicServer() {
+  return new Promise((resolve) => {
+    const server = http.createServer((req, res) => {
+      const urlPath = (req.url || '/').split('?')[0];
+      const safeRel = path.normalize(decodeURIComponent(urlPath)).replace(/^(\.\.[/\\])+/, '');
+      const fullPath = path.join(PUBLIC_DIR, safeRel);
+      if (!fullPath.startsWith(PUBLIC_DIR) || !fs.existsSync(fullPath) || fs.statSync(fullPath).isDirectory()) {
+        res.statusCode = 404;
+        res.end('Not found');
+        return;
+      }
+      const ext = path.extname(fullPath).toLowerCase();
+      res.setHeader('Content-Type', MIME_TYPES[ext] || 'application/octet-stream');
+      fs.createReadStream(fullPath).pipe(res);
+    });
+    server.listen(0, '127.0.0.1', () => {
+      const addr = server.address();
+      resolve({ server, port: addr.port });
+    });
+  });
+}
 
-  const outDir = path.join(ROOT_DIR, 'public', 'units', 'industrialisation_and_empire');
-  if (!fs.existsSync(outDir)) {
-    fs.mkdirSync(outDir, { recursive: true });
-  }
+async function compileWorkbook() {
+  fs.mkdirSync(path.dirname(HTML_OUTPUT_PATH), { recursive: true });
+  fs.mkdirSync(path.dirname(LEGACY_HTML_OUTPUT_PATH), { recursive: true });
+  fs.mkdirSync(path.dirname(PDF_OUTPUT_PATH), { recursive: true });
+  fs.mkdirSync(UNIT_SLICED_DIR, { recursive: true });
 
-  const outHtmlPath = path.join(outDir, 'pupil_workbook.html');
-  const html = compileIndustrialisationWorkbook();
-  fs.writeFileSync(outHtmlPath, html, 'utf8');
-  console.log(`[OK] HTML written to: ${outHtmlPath}`);
+  const html = buildHtmlDocument();
+  fs.writeFileSync(HTML_OUTPUT_PATH, html, 'utf8');
+  fs.writeFileSync(LEGACY_HTML_OUTPUT_PATH, html, 'utf8');
+  console.log(`✅ Wrote 28-page workbook HTML: ${HTML_OUTPUT_PATH}`);
 
-  const altUnitsDir = path.join(ROOT_DIR, 'units', 'industrialisation_and_empire');
-  if (fs.existsSync(altUnitsDir)) {
-    fs.writeFileSync(path.join(altUnitsDir, 'pupil_workbook.html'), html, 'utf8');
-    console.log(`[OK] HTML mirrored to: ${path.join(altUnitsDir, 'pupil_workbook.html')}`);
-  }
-
-  // Compile PDFs via Puppeteer
-  const pdfDir = path.join(ROOT_DIR, 'public', 'pdfs');
-  if (!fs.existsSync(pdfDir)) {
-    fs.mkdirSync(pdfDir, { recursive: true });
-  }
-  const outPdfPath = path.join(pdfDir, 'industrialisation_and_empire_pupil_workbook.pdf');
-
-  console.log('Launching Puppeteer to generate high-resolution print PDF...');
-  const chromePath =
-    process.env.PUPPETEER_EXECUTABLE_PATH ||
-    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
-      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
-      : undefined);
-
+  const { server, port } = await startPublicServer();
+  const chromeExe = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
   const browser = await puppeteer.launch({
+    ...(fs.existsSync(chromeExe) ? { executablePath: chromeExe } : {}),
     headless: 'new',
-    executablePath: chromePath,
-    args: ['--no-sandbox', '--disable-setuid-sandbox'],
+    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
   });
 
-  const page = await browser.newPage();
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+    const targetUrl = `http://127.0.0.1:${port}/units/${UNIT_ID}/pupil_workbook.html`;
+    await page.goto(targetUrl, { waitUntil: 'networkidle0', timeout: 60000 });
+    await page.evaluate(() => document.fonts.ready);
+    await new Promise((r) => setTimeout(r, 400));
 
-  // Wait for web fonts to load
-  await page.evaluateHandle('document.fonts.ready');
+    // Zero-Overflow DOM Check across all 28 pages
+    const overflows = await page.evaluate(() => {
+      const results = [];
+      const pages = document.querySelectorAll('.page-container');
+      pages.forEach((p, idx) => {
+        const diff = Math.round(p.scrollHeight - p.clientHeight);
+        if (diff > 2) {
+          results.push({ page: idx + 1, id: p.id, overflowPx: diff });
+        }
+      });
+      return { pageCount: pages.length, overflows: results };
+    });
 
-  await page.pdf({
-    path: outPdfPath,
-    format: 'A4',
-    printBackground: true,
-    margin: {
-      top: '0mm',
-      right: '0mm',
-      bottom: '0mm',
-      left: '0mm',
-    },
-  });
+    console.log(`📏 DOM Page Count: ${overflows.pageCount} | Overflows (>2px): ${overflows.overflows.length}`);
+    if (overflows.overflows.length > 0) {
+      console.error('❌ Overflow detected:', JSON.stringify(overflows.overflows));
+      throw new Error('DOM overflow detected on workbook pages.');
+    }
 
-  await browser.close();
-  await assertPdfPageCount(outPdfPath, 16);
-  const unitMirrorPdf = path.join(ROOT_DIR, 'public', 'units', 'industrialisation_and_empire', 'workbook.pdf');
-  if (fs.existsSync(path.dirname(unitMirrorPdf))) {
-    fs.copyFileSync(outPdfPath, unitMirrorPdf);
+    // Optional visual PNG screenshot export for Eyes-First verification
+    const screenshotDir = process.env.SCREENSHOT_DIR;
+    if (screenshotDir) {
+      fs.mkdirSync(screenshotDir, { recursive: true });
+      const requestedPages = (process.env.SCREENSHOT_PAGES || '1,2,3,4,5,8,9,12,13,14,15,18,19,22,23,24,26,28')
+        .split(',')
+        .map((n) => parseInt(n.trim(), 10))
+        .filter((n) => Number.isFinite(n) && n >= 1 && n <= TOTAL_PAGES);
+      for (const pNum of requestedPages) {
+        const el = await page.$(`#page-${pNum}`);
+        if (el) {
+          const outPng = path.join(screenshotDir, `new_page_${String(pNum).padStart(2, '0')}.png`);
+          await el.screenshot({ path: outPng });
+        }
+      }
+      console.log(`📸 Captured ${requestedPages.length} PNG previews in ${screenshotDir}`);
+    }
+
+    await page.pdf({
+      path: PDF_OUTPUT_PATH,
+      format: 'A4',
+      printBackground: true,
+      margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
+      preferCSSPageSize: true,
+    });
+    console.log(`✅ Compiled PDF: ${PDF_OUTPUT_PATH}`);
+  } finally {
+    await browser.close();
+    server.close();
   }
-  console.log(`[OK] Single canonical PDF compiled: ${outPdfPath}`);
-}
 
-if (require.main === module) {
-  main().catch((err) => {
-    console.error('Fatal error during workbook compilation:', err);
-    process.exit(1);
+  await assertPdfPageCount(PDF_OUTPUT_PATH, TOTAL_PAGES);
+
+  await sliceWorkbookLessons({
+    masterPdfPath: PDF_OUTPUT_PATH,
+    unitId: UNIT_ID,
+    titlePrefix: 'KS3 Industrial Revolution',
+    lessons: ENQUIRY_CONFIGS.map((cfg) => ({
+      lessonNum: cfg.lessonNum,
+      title: cfg.title,
+      startPage: cfg.startPage,
+      endPage: cfg.startPage + 3,
+    })),
   });
 }
 
-module.exports = { compileIndustrialisationWorkbook };
+compileWorkbook().catch((err) => {
+  console.error('❌ Workbook compilation failed:', err);
+  process.exit(1);
+});

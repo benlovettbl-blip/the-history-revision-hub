@@ -611,6 +611,95 @@
           "text": "Once that brass lock clicked shut, no landlord or factory boss could see how a worker voted — fulfilling a key Chartist demand."
         }
       ]
+    },
+    {
+      "id": "iae_cf_cottonopolis_1852",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "iae_cf_cottonopolis_1852"
+      ],
+      "matchImageSubstrings": [
+        "ind_l3_banner_manchester_cottonopolis_1852"
+      ],
+      "title": "Industrial Splendour: Manchester from Kersal Moor (1852)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • WILLIAM WYLD, 1852",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l3_banner_manchester_cottonopolis_1852.jpg",
+      "credit": "William Wyld, Manchester from Kersal Moor (1852) • Royal Collection Trust RCIN 920223 (Public Domain)",
+      "styleSuffix": "speaking with calm documentary authority as a historian unpacking an industrial panorama",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Golden Kersal Moor",
+          "scale": 1.95,
+          "originX": 16,
+          "originY": 68,
+          "text": "Start on the left slope of Kersal Moor. Well-dressed strollers pause in warm golden sunlight above the winding River Irwell, enjoying a calm hillside view."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forest of Chimneys",
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 52,
+          "text": "Now scan across the far horizon. Dozens of tall brick mill chimneys pump coal smoke into the sky above the booming factory city nicknamed Cottonopolis."
+        },
+        {
+          "id": "b3",
+          "label": "3. Distance From the Slums",
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 60,
+          "text": "Commissioned as a royal view in 1852, this lofty panorama keeps distance from Manchester’s cramped cellar dwellings, overflowing privies, and cholera-stricken lanes down below."
+        }
+      ]
+    },
+    {
+      "id": "iae_cf_over_london_1872",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "iae_l3_src_a",
+        "iae_cf_over_london_1872"
+      ],
+      "matchImageSubstrings": [
+        "ind_l3_s0_dore_over_london_by_rail_1872"
+      ],
+      "title": "Lived Reality: Over London by Rail (1872)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • GUSTAVE DORÉ, 1872",
+      "image": "/images/ks3_ind/ind_l3_s0_dore_over_london_by_rail_1872.jpg",
+      "credit": "Gustave Doré, Over London by Rail from London: A Pilgrimage (1872) • Yale Center for British Art / Heritage Archive (Public Domain)",
+      "styleSuffix": "speaking with quiet dignity and solemn documentary precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Viaduct Overhead",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 22,
+          "text": "Look high across the upper arches. A giant brick railway viaduct slices past crowded rooftops while steam locomotives pour pale smoke over Victorian London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Boxed Back-to-Backs",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 64,
+          "text": "Now drop your gaze into repeated rows of tiny walled yards below. Washing lines dangle just feet from smoking chimneys and cramped brick privies."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shadowed Lives Below",
+          "scale": 2.05,
+          "originX": 25,
+          "originY": 78,
+          "text": "Look closely into the shadowed yards near the front. Tiny solitary figures sit boxed between identical soot-blackened walls, capturing everyday life beneath railway-age triumph."
+        }
+      ]
     }
   ]
 }
