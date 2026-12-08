@@ -1114,6 +1114,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'schools') currentSectionLabel = 'For Schools & Departments';
     else if (viewName === 'escape-rooms') currentSectionLabel = 'Research Labs';
     else if (viewName === 'department-portal') currentSectionLabel = 'Department Portal';
+    else if (viewName === 'homework-studio') currentSectionLabel = 'Homework Studio & Diary';
     else if (viewName === 'competitions') currentSectionLabel = 'Competitions & Awards';
     else if (viewName === 'chess') currentSectionLabel = 'Chess Club';
     else if (viewName === 'rankings') currentSectionLabel = 'School Rankings & House Cup';
@@ -1473,6 +1474,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName = 'masterpiece';
   } else if (rawView === 'textbook-reader') {
     viewName = 'reader';
+  } else if (
+    rawView === 'homework-studio' ||
+    rawView === 'homework_studio' ||
+    rawView === 'homework' ||
+    rawView === 'hw'
+  ) {
+    viewName = 'homework-studio';
+    param = null;
   }
 
   if (
@@ -1511,6 +1520,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'profile',
       'curriculum',
       'department-portal',
+      'homework-studio',
       'competitions',
       'chess',
       'masterpiece',
@@ -2010,6 +2020,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   }
 
   // Clean up unit-specific sidebar navigation on global views
+  const prevUnitBeforeGlobal = state.selectedUnitId || window.currentUnitId || null;
   const isGlobalView =
     viewName === 'dashboard' ||
     viewName === 'schools' ||
@@ -2019,6 +2030,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'profile' ||
     viewName === 'curriculum' ||
     viewName === 'department-portal' ||
+    viewName === 'homework-studio' ||
     viewName === 'competitions' ||
     viewName === 'chess' ||
     viewName === 'masterpiece' ||
@@ -2284,6 +2296,17 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     await loadUnit(targetUnit);
     const { renderGcseExamSpecHub } = await import('./gcse_exam_spec_hub.js');
     await renderGcseExamSpecHub(targetUnit, { ...(options || {}), initialTab: 'spec' });
+  } else if (viewName === 'homework-studio') {
+    const { renderHomeworkStudioView } = await import('./homework_studio.js');
+    const mainArea = document.getElementById('main-content') || document.getElementById('content-area');
+    await renderHomeworkStudioView(mainArea, {
+      ...(options || {}),
+      unitId:
+        (options && options.unitId) ||
+        (options && options.seedState && options.seedState.unitId) ||
+        prevUnitBeforeGlobal ||
+        undefined,
+    });
   } else {
     const fallbackUnit = param || state.selectedUnitId || window.currentUnitId;
     if (fallbackUnit === 'ks2_ww2') {
@@ -2357,6 +2380,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         document.title = unitTitleClean
           ? `Marking Bank & Answers — ${unitTitleClean}`
           : 'Marking Bank & Answers — The History Revision Hub';
+      } else if (viewName === 'homework-studio') {
+        document.title = 'Homework Studio & Diary — The History Revision Hub';
       } else if (viewName === 'lessons' && unitTitleClean) {
         document.title = `${unitTitleClean} — The History Revision Hub`;
       }

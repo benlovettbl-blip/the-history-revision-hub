@@ -156,12 +156,14 @@ export function injectClassroomLocatorAndSpotlightStyles() {
   style.id = 'hh-classroom-locator-spotlight-styles';
   style.textContent = `
     body.hh-mobile-pupil-mode:not(.staff-mode-active) .classroom-desk-locator-strip,
-    body.hh-mobile-pupil-mode:not(.staff-mode-active) .stage-spotlight-btn {
+    body.hh-mobile-pupil-mode:not(.staff-mode-active) .stage-spotlight-btn,
+    body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-hw-trigger-btn {
       display: none !important;
     }
     @media (max-width: 932px) {
       body:not(.staff-mode-active) .classroom-desk-locator-strip,
-      body:not(.staff-mode-active) .stage-spotlight-btn {
+      body:not(.staff-mode-active) .stage-spotlight-btn,
+      body:not(.staff-mode-active) .hh-hw-trigger-btn {
         display: none !important;
       }
     }
@@ -305,6 +307,30 @@ export function injectClassroomLocatorAndSpotlightStyles() {
     .cdl-pill-ws:hover {
       background: #dcfce7;
       color: #14532d;
+    }
+    .cdl-pill-hw {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+    .cdl-pill-hw:hover {
+      background: #dbeafe;
+      color: #1e3a8a;
+    }
+    .cdl-hero-hw-btn {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(37, 99, 235, 0.22);
+      border: 1px solid rgba(96, 165, 250, 0.55);
+      border-radius: 999px;
+      padding: 2px 9px;
+      color: #eff6ff;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 800;
+      cursor: pointer;
     }
 
     .stage-spotlight-btn {
@@ -647,7 +673,7 @@ export function renderClassroomDeskLocatorHTML({
   const wbTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, safeIdx);
   const wbUrl = resolveWorkbookPdfForLesson(unitId, tbLoc);
 
-  if (!tbLoc && !wbAnchor) return '';
+  if (!tbLoc && !wbAnchor && !inlineHero) return '';
 
   let wbDisplayLabel = '';
   if (wbAnchor) {
@@ -692,16 +718,22 @@ export function renderClassroomDeskLocatorHTML({
         `<button type="button" class="cdl-hero-quiet-link" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${escHtml(lesson.id)}', ${safeIdx}, '${escHtml(unitId)}')" title="Open Printable A4 Companion Worksheet for Lesson ${safeIdx + 1}">Worksheet L${safeIdx + 1}</button>`,
       );
     }
-    if (!quietLinks.length) return '';
+    const heroHwBtnHtml = `<button type="button" class="cdl-hero-hw-btn hh-hw-trigger-btn" onclick="event.stopPropagation(); window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${escHtml(unitId)}', lessonIndex: ${safeIdx} })" title="Set Homework or Revision Guide for VLE (Firefly, ClassCharts, Teams, Google Classroom)"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> <span>HW</span></button>`;
     return `
       <div class="classroom-desk-locator-strip is-hero-inline no-print" role="region" aria-label="Classroom Desk Page Locator">
-        <span class="cdl-kicker">
-          <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
-          <span>Desk copies:</span>
-        </span>
-        <div class="cdl-hero-quiet-links">
-          ${quietLinks.join('<span class="cdl-hero-sep" aria-hidden="true">&middot;</span>')}
-        </div>
+        ${
+          quietLinks.length
+            ? `<span class="cdl-kicker">
+                <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+                <span>Desk copies:</span>
+              </span>
+              <div class="cdl-hero-quiet-links">
+                ${quietLinks.join('<span class="cdl-hero-sep" aria-hidden="true">&middot;</span>')}
+                <span class="cdl-hero-sep hh-hw-trigger-btn" aria-hidden="true">&middot;</span>
+                ${heroHwBtnHtml}
+              </div>`
+            : `<div class="cdl-hero-quiet-links">${heroHwBtnHtml}</div>`
+        }
       </div>
     `;
   }
@@ -772,6 +804,10 @@ export function renderClassroomDeskLocatorHTML({
         ${tbHtml}
         ${wbHtml}
         ${wsHtml}
+        <button type="button" class="cdl-pill-btn cdl-pill-hw hh-hw-trigger-btn" onclick="window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${escHtml(unitId)}', lessonIndex: ${safeIdx} })" title="Set Homework or Revision Guide for VLE">
+          <i class="fa-solid fa-clipboard-list" style="color: #2563eb;"></i>
+          <span>Set HW</span>
+        </button>
       </div>
     </div>
   `;

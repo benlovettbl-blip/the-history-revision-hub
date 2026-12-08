@@ -567,6 +567,19 @@ const UNIT_HEALTH_DATA = [
   },
   {
     year: 'GCSE (9–1)',
+    ks: 'AQA Paper 2A',
+    uid: 'aqa_power_people',
+    name: 'Britain: Power & the People (c1170–Present)',
+    enquiries: '16 Lessons',
+    hours: '32 Hours',
+    workbookText: '4 × 16p Era Workbooks + 4 Mark Schemes',
+    textbookText: '4 × 12p Pure Narrative Era Textbooks',
+    mapText: '4-Era Magna Carta, Reformers & Rights GIS Atlas',
+    workbookPdf: '/pdfs/aqa_power_people_pupil_workbook_part1.pdf',
+    textbookPdf: '/pdfs/aqa_power_people_textbook_part1.pdf',
+  },
+  {
+    year: 'GCSE (9–1)',
     ks: 'AQA Paper 2B',
     uid: 'aqa_elizabethan_england',
     name: 'Elizabethan England (c1568–1603)',
@@ -1203,6 +1216,24 @@ function renderGovernanceTab(container) {
           </div>
           <button type="button" onclick="window.openEmergencyCoverModal && window.openEmergencyCoverModal()" style="width: 100%; padding: 8px 12px; background: #d97706; color: #ffffff; border: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
             <i class="fa-solid fa-bolt"></i> Generate Cover Lesson
+          </button>
+        </div>
+
+        <!-- Card 6: Homework Studio & Diary -->
+        <div style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+              <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(59,130,246,0.22); color: #93c5fd; display: flex; align-items: center; justify-content: center; font-size: 1.1rem;">
+                <i class="fa-solid fa-clipboard-list"></i>
+              </div>
+              <h4 style="margin: 0; font-size: 0.95rem; font-weight: 800; color: #ffffff;">Homework Studio &amp; Diary</h4>
+            </div>
+            <p style="margin: 0 0 14px 0; font-size: 0.82rem; color: #cbd5e1; line-height: 1.45;">
+              Build hyperlinked lesson &amp; active-revision homeworks for Firefly, ClassCharts, Teams &amp; Google Classroom, with class diary &amp; spaced unit mixing.
+            </p>
+          </div>
+          <button type="button" onclick="window.openHomeworkStudio && window.openHomeworkStudio()" style="width: 100%; padding: 8px 12px; background: #2563eb; color: #ffffff; border: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> Open Homework Studio
           </button>
         </div>
       </div>

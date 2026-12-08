@@ -945,6 +945,12 @@ export function renderAncientLesson(lesson, unitData, unitId) {
     ? lesson.causal_domino_spine.stages
     : [];
   const isThematic = lesson.spine_mode === 'thematic';
+  const currentLessonIdx = Array.isArray(unitData?.lessons)
+    ? Math.max(
+        0,
+        unitData.lessons.findIndex((l) => l === lesson || (l && lesson.id && l.id === lesson.id)),
+      )
+    : Number(window.currentLessonIndex || 0);
   const sources = Array.isArray(lesson.sources) ? lesson.sources : [];
   const vocab = Array.isArray(lesson.vocab) ? lesson.vocab : [];
 
@@ -1179,6 +1185,9 @@ export function renderAncientLesson(lesson, unitData, unitId) {
           <a href="#ocr-exam-practice-station" class="ocr-dock-btn" style="text-decoration:none;">
             <i class="fa-solid fa-pen-nib"></i> <span>Exam Qs ↓</span>
           </a>
+          <button type="button" class="ocr-dock-btn hh-hw-trigger-btn" onclick="window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${esc(unitId)}', lessonIndex: ${currentLessonIdx} })" title="Set Homework or Revision Guide for VLE (Firefly, ClassCharts, Teams, Google Classroom)" style="border-color:#93c5fd;color:#1d4ed8;background:#eff6ff;">
+            <i class="fa-solid fa-clipboard-list"></i> <span>Set HW</span>
+          </button>
         </div>
       </div>
 
@@ -1418,6 +1427,26 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   window._ocrActiveLessonSources = sources;
   window._ocrActiveUnitId = unitId;
   window._ocrActiveUnitData = unitData;
+
+  setTimeout(() => {
+    try {
+      const cleanUrl = new URL(window.location.href);
+      const urlStage = cleanUrl.searchParams.get('stage');
+      if (urlStage) {
+        const stageToJump = parseInt(urlStage, 10);
+        cleanUrl.searchParams.delete('stage');
+        try {
+          window.history.replaceState(window.history.state || {}, '', cleanUrl);
+        } catch (_) {}
+        if (stageToJump && typeof window.jumpToNarrativeBlock === 'function') {
+          window.jumpToNarrativeBlock(stageToJump);
+        }
+      }
+      if (typeof window.runPendingQuestionDeepLink === 'function') {
+        window.runPendingQuestionDeepLink();
+      }
+    } catch (_) {}
+  }, 120);
 }
 
 if (typeof window !== 'undefined') {

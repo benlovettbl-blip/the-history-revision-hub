@@ -4,21 +4,45 @@
  */
 
 import { SITE_ORIGIN, getCleanPathForLesson, getCleanPathForUnit } from '../data/seo_routes.js';
+import { state } from '../state.js';
 
-function getActiveLessonContext(explicitUnitId = null, explicitLessonIndex = null) {
+function getActiveLessonContext(
+  explicitUnitId = null,
+  explicitLessonIndex = null,
+  explicitUnitData = null,
+) {
   const unitId =
     explicitUnitId ||
+    state.selectedUnitId ||
     (typeof window !== 'undefined' &&
       ((window.appStore && window.appStore.state && window.appStore.state.selectedUnitId) ||
         window.currentUnitId ||
         (window.state && window.state.selectedUnitId))) ||
     '';
 
+  const dbEntry =
+    (unitId && state.db && state.db[unitId]) ||
+    (unitId && typeof window !== 'undefined' && window.db && window.db[unitId]) ||
+    null;
+  const dbUnitData =
+    dbEntry && !dbEntry._isIndexStub ? dbEntry.data || (dbEntry.lessons ? dbEntry : null) : null;
+
+  const activeUnitMatches =
+    !unitId ||
+    state.selectedUnitId === unitId ||
+    (state.activeUnitData && state.activeUnitData.id === unitId);
+
   const unitData =
-    (typeof window !== 'undefined' &&
+    explicitUnitData ||
+    dbUnitData ||
+    (activeUnitMatches && state.activeUnitData) ||
+    (activeUnitMatches &&
+      typeof window !== 'undefined' &&
       ((window.appStore && window.appStore.state && window.appStore.state.activeUnitData) ||
-        window.currentUnitData ||
-        (typeof window.getUnitData === 'function' ? window.getUnitData(unitId) : null))) ||
+        window.currentUnitData)) ||
+    (typeof window !== 'undefined' && typeof window.getUnitData === 'function'
+      ? window.getUnitData(unitId)
+      : null) ||
     {};
 
   const lessons = unitData.lessons || unitData.subtopics || [];
@@ -40,10 +64,15 @@ function getActiveLessonContext(explicitUnitId = null, explicitLessonIndex = nul
 export function buildPublicShareUrl({
   unitId = null,
   lessonIndex = null,
+  unitData = null,
   questionNum = null,
   examQuestionNum = null,
+  stageNum = null,
+  taskNum = null,
+  section = null,
+  tab = null,
 } = {}) {
-  const ctx = getActiveLessonContext(unitId, lessonIndex);
+  const ctx = getActiveLessonContext(unitId, lessonIndex, unitData);
   const isLocal =
     typeof window !== 'undefined' &&
     (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
@@ -69,10 +98,20 @@ export function buildPublicShareUrl({
     urlObj = new URL('/', SITE_ORIGIN);
   }
 
-  if (examQuestionNum && Number(examQuestionNum) > 0) {
-    urlObj.searchParams.set('eq', String(examQuestionNum));
+  if (stageNum && Number(stageNum) > 0) {
+    urlObj.searchParams.set('stage', String(Number(stageNum)));
+  } else if (examQuestionNum && Number(examQuestionNum) > 0) {
+    urlObj.searchParams.set('eq', String(Number(examQuestionNum)));
+  } else if (taskNum && Number(taskNum) > 0) {
+    urlObj.searchParams.set('task', String(Number(taskNum)));
   } else if (questionNum && Number(questionNum) > 0) {
-    urlObj.searchParams.set('q', String(questionNum));
+    urlObj.searchParams.set('q', String(Number(questionNum)));
+  }
+  if (section) {
+    urlObj.searchParams.set('section', String(section));
+  }
+  if (tab) {
+    urlObj.searchParams.set('tab', String(tab));
   }
   return urlObj.toString();
 }
@@ -383,30 +422,88 @@ export function shareHubChallengeScore(btnEl, mode = 'quiz', score = 0, total = 
 export function runPendingQuestionDeepLink() {
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
   try {
-    const params = new URLSearchParams(window.location.search);
+    const cleanUrl = new URL(window.location.href);
+    const params = cleanUrl.searchParams;
+    const sectionRaw = (params.get('section') || '').toLowerCase();
+    const tabRaw = (params.get('tab') || '').toLowerCase();
+    const taskRaw = params.get('task');
     const qRaw = params.get('eq') || params.get('q');
-    if (!qRaw) return;
-    const qNum = parseInt(qRaw, 10);
-    if (isNaN(qNum) || qNum < 1) return;
 
-    const examCards = Array.from(document.querySelectorAll('.met-question-card'));
-    const allStrips =
-      examCards.length > 0
-        ? examCards
-        : Array.from(document.querySelectorAll('details.wb-question-strip'));
-    const targetStrip = allStrips[qNum - 1] || allStrips[0];
-    if (!targetStrip) return;
-
-    if (targetStrip.tagName === 'DETAILS') targetStrip.open = true;
-    setTimeout(() => {
-      targetStrip.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      const prevOutline = targetStrip.style.boxShadow;
-      targetStrip.style.transition = 'box-shadow 0.35s ease';
-      targetStrip.style.boxShadow = '0 0 0 3px #f59e0b, 0 10px 26px rgba(245, 158, 11, 0.25)';
+    const highlightTarget = (el, color = '#f59e0b', rgb = '245, 158, 11') => {
+      if (!el) return;
+      if (el.tagName === 'DETAILS') el.open = true;
+      const parentDetails = el.closest && el.closest('details');
+      if (parentDetails) parentDetails.open = true;
       setTimeout(() => {
-        targetStrip.style.boxShadow = prevOutline || '';
-      }, 2800);
-    }, 140);
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const prevOutline = el.style.boxShadow;
+        el.style.transition = 'box-shadow 0.35s ease';
+        el.style.boxShadow = `0 0 0 3px ${color}, 0 10px 26px rgba(${rgb}, 0.25)`;
+        setTimeout(() => {
+          el.style.boxShadow = prevOutline || '';
+        }, 2800);
+      }, 150);
+    };
+
+    let handled = false;
+
+    if (sectionRaw === 'consolidate') {
+      const masthead =
+        document.querySelector('[id^="station-masthead-"]') ||
+        document.querySelector('.consolidate-station-card');
+      if (masthead) {
+        if (tabRaw && typeof window.switchConsolidateTab === 'function') {
+          const idMatch = String(masthead.id || '').match(/^station-masthead-(.+)$/);
+          const lessonId = idMatch ? idMatch[1] : null;
+          if (lessonId) {
+            try {
+              window.switchConsolidateTab(lessonId, tabRaw);
+            } catch (_) {}
+          }
+        }
+        highlightTarget(masthead.closest('.consolidate-station-card') || masthead, '#2563eb', '37, 99, 235');
+        handled = true;
+      }
+    } else if (taskRaw) {
+      const tNum = parseInt(taskRaw, 10);
+      if (!isNaN(tNum) && tNum >= 1) {
+        const taskCards = Array.from(
+          document.querySelectorAll('.extended-writing-task-card, .task-box'),
+        );
+        const fallbackCards =
+          taskCards.length > 0
+            ? taskCards
+            : Array.from(document.querySelectorAll('.met-question-card, details.wb-question-strip'));
+        const targetTask = fallbackCards[tNum - 1] || fallbackCards[0];
+        if (targetTask) {
+          highlightTarget(targetTask);
+          handled = true;
+        }
+      }
+    } else if (qRaw) {
+      const qNum = parseInt(qRaw, 10);
+      if (!isNaN(qNum) && qNum >= 1) {
+        const examCards = Array.from(
+          document.querySelectorAll('.met-question-card, #ocr-exam-practice-station details'),
+        );
+        const allStrips =
+          examCards.length > 0
+            ? examCards
+            : Array.from(document.querySelectorAll('details.wb-question-strip'));
+        const targetStrip = allStrips[qNum - 1] || allStrips[0];
+        if (targetStrip) {
+          highlightTarget(targetStrip);
+          handled = true;
+        }
+      }
+    }
+
+    if (handled) {
+      ['section', 'tab', 'task', 'eq', 'q'].forEach((k) => cleanUrl.searchParams.delete(k));
+      try {
+        window.history.replaceState(window.history.state || {}, '', cleanUrl);
+      } catch (_) {}
+    }
   } catch (e) {}
 }
 

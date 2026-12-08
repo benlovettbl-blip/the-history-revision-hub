@@ -482,6 +482,38 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
   user-select: none;
 }
 
+.classroom-desk-locator-strip.is-hero-inline .cdl-hero-hw-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(37, 99, 235, 0.22);
+  border: 1px solid rgba(96, 165, 250, 0.55);
+  border-radius: 999px;
+  padding: 2px 9px;
+  color: #eff6ff;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.classroom-desk-locator-strip.is-hero-inline .cdl-hero-hw-btn:hover {
+  background: #2563eb;
+  border-color: #93c5fd;
+  color: #ffffff;
+}
+
+body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-hw-trigger-btn {
+  display: none !important;
+}
+@media (max-width: 932px) {
+  body:not(.staff-mode-active) .hh-hw-trigger-btn {
+    display: none !important;
+  }
+}
+
 /* Scope hero artwork caption tooltip to hovering the right-hand artwork only */
 @media (hover: hover) {
   body.hh-lesson-route-active .lesson-hero.lesson-hero-split .lesson-hero-bottom-tools .lesson-banner-tooltip {

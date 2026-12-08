@@ -94,6 +94,7 @@ export const AQA_GCSE_CANONICAL_UNITS = [
   'aqa_conflict_interwar',
   'aqa_cold_war',
   'aqa_health_people',
+  'aqa_power_people',
   'aqa_elizabethan_england',
   'aqa_norman_england',
 ];
@@ -1381,6 +1382,8 @@ export function jumpToNarrativeBlock(stageNum, targetPara = null) {
   if (!target) {
     target =
       document.getElementById(`para-${num}`) ||
+      document.getElementById(`narrative-block-${num}`) ||
+      document.querySelector(`[data-stage-num="${num}"]`) ||
       document.getElementById(`stage-banner-${num}`) ||
       document.getElementById(`para-l4-${num}`) ||
       document.querySelector(`.standard-narrative-container:nth-of-type(${num})`) ||
@@ -1395,10 +1398,10 @@ export function jumpToNarrativeBlock(stageNum, targetPara = null) {
     target.scrollIntoView({ behavior: 'smooth', block: 'center' });
     target.style.transition = 'box-shadow 0.35s ease';
     target.style.borderRadius = '8px';
-    target.style.boxShadow = '0 0 0 3px rgba(2, 132, 199, 0.35)';
+    target.style.boxShadow = '0 0 0 3px rgba(37, 99, 235, 0.45), 0 8px 24px rgba(37, 99, 235, 0.18)';
     setTimeout(() => {
       target.style.boxShadow = '';
-    }, 1500);
+    }, 2400);
     return true;
   }
   return false;

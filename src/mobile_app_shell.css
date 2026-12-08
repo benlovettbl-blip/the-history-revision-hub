@@ -342,6 +342,7 @@
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .teacher-only-plenary-btn,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-teacher-guidance-launcher,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .teacher-only-guidance-drawer,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-hw-trigger-btn,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-cover-modal,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-fullwidth-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-ks2-worksheet-launcher,

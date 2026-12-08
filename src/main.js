@@ -800,6 +800,14 @@ const bootHistoryHubApp = async () => {
       normUnit = normUnit || 'cme_new';
     } else if (normView === 'textbook-reader') {
       normView = 'reader';
+    } else if (
+      normView === 'homework-studio' ||
+      normView === 'homework_studio' ||
+      normView === 'homework' ||
+      normView === 'hw'
+    ) {
+      normView = 'homework-studio';
+      normUnit = null;
     } else if (!normView && normUnit) {
       normView = 'lessons';
     } else if (!normView) {
@@ -1045,7 +1053,13 @@ const bootHistoryHubApp = async () => {
           window.jumpToNarrativeBlock(stageParam);
         }, 220);
       }
-      if (urlParams.get('q') && typeof window.runPendingQuestionDeepLink === 'function') {
+      if (
+        (urlParams.get('q') ||
+          urlParams.get('eq') ||
+          urlParams.get('task') ||
+          urlParams.get('section')) &&
+        typeof window.runPendingQuestionDeepLink === 'function'
+      ) {
         setTimeout(() => {
           window.runPendingQuestionDeepLink();
         }, 240);
@@ -1100,6 +1114,30 @@ const bootHistoryHubApp = async () => {
     setTimeout(() => {
       window.openEmergencyCoverModal(uId);
     }, 150);
+  }
+
+  if (typeof window !== 'undefined') {
+    window.openLessonHomeworkDrawer = async (opts = {}) => {
+      const m = await import('./homework_studio.js');
+      return m.openLessonHomeworkDrawer(opts);
+    };
+    window.openHomeworkStudio = (opts = {}) => {
+      if (typeof window.switchView === 'function') {
+        window.switchView('homework-studio', null, false, opts);
+      }
+    };
+  }
+
+  let hasActiveHwMission = Boolean(urlParams.get('hw'));
+  if (!hasActiveHwMission) {
+    try {
+      hasActiveHwMission = Boolean(sessionStorage.getItem('hh_active_hw_mission_v1'));
+    } catch (_) {}
+  }
+  if (hasActiveHwMission) {
+    import('./homework_studio.js')
+      .then((m) => m.initPupilHomeworkMissionBanner?.())
+      .catch(() => {});
   }
 
   // Direct Guided Audio Source Tour QR Deep-Link (?unit=...&tour=...)

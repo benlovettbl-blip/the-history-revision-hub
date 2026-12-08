@@ -583,6 +583,10 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
               </button>`
                 : ''
             }
+            <button type="button" class="hh-hw-trigger-btn" onclick="window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${unitId}', lessonIndex: null, initialTab: 'revision' })" style="background: #1e3a8a; color: #eff6ff; border: 1px solid #60a5fa; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Set Unit Revision Homework or Homework Diary for VLE">
+              <i class="fa-solid fa-clipboard-list" style="color: #93c5fd;"></i>
+              <span>Set HW</span>
+            </button>
           </div>
         </div>
       </div>
