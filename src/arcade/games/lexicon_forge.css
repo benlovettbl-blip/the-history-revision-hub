@@ -1,0 +1,830 @@
+/* ==========================================================================
+   Lexicon Forge — BDA (2023) Accessible Speech-to-Print Orthographic Builder
+   Single-column 390px-first layout, soft cream #FBF9F4 surface, charcoal ink
+   #2D2924, CVD-safe blue/amber/slate states, zero timers, zero italics.
+   ========================================================================== */
+
+.lf-shell {
+  --lf-bg: #fbf9f4;
+  --lf-card: #fffdf9;
+  --lf-card-alt: #f5f1e6;
+  --lf-ink: #2d2924;
+  --lf-muted: #57534e;
+  --lf-border: #d6cfc2;
+  --lf-border-strong: #b8ae9e;
+  --lf-primary: #1d4ed8;
+  --lf-primary-dark: #1e40af;
+  --lf-primary-soft: #eff6ff;
+  --lf-primary-border: #93c5fd;
+  --lf-amber: #d97706;
+  --lf-amber-bg: #fef3c7;
+  --lf-amber-ink: #92400e;
+  --lf-sapphire: #1e3a8a;
+  --lf-sapphire-soft: #dbeafe;
+  --lf-tracking: 0.12em;
+  --lf-hit-min: 44px;
+
+  background: var(--lf-bg);
+  color: var(--lf-ink);
+  border: 1px solid var(--lf-border);
+  border-radius: 16px;
+  padding: 18px 18px 24px;
+  max-width: 780px;
+  margin: 0 auto;
+  font-family: Verdana, 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  text-align: left;
+  font-style: normal;
+  box-sizing: border-box;
+  color-scheme: light;
+}
+
+.lf-shell *,
+.lf-shell *::before,
+.lf-shell *::after {
+  box-sizing: border-box;
+  font-style: normal;
+}
+
+.lf-shell.lf-ks2,
+.lf-shell.lf-extra-support {
+  --lf-tracking: 0.15em;
+  --lf-hit-min: 48px;
+}
+
+.lf-shell.lf-spacing-wide {
+  --lf-tracking: 0.15em;
+}
+
+.lf-shell.lf-spacing-extra {
+  --lf-tracking: 0.20em;
+}
+
+.lf-shell.lf-font-sans {
+  font-family: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.lf-shell.lf-font-verdana {
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+.lf-shell.lf-font-lexend {
+  font-family: 'Lexend', Verdana, system-ui, sans-serif;
+}
+
+.lf-shell :where(button, input, a):focus-visible {
+  outline: 3px solid var(--lf-primary);
+  outline-offset: 3px;
+}
+
+.lf-visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Top Control & Progress Bar */
+.lf-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--lf-border);
+  margin-bottom: 14px;
+}
+
+.lf-burst-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.lf-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: var(--lf-card);
+  border: 1px solid var(--lf-border-strong);
+  color: var(--lf-ink);
+}
+
+.lf-pill--stage {
+  background: var(--lf-primary-soft);
+  border-color: var(--lf-primary-border);
+  color: var(--lf-primary-dark);
+}
+
+.lf-pill--streak {
+  background: var(--lf-amber-bg);
+  border-color: #fcd34d;
+  color: var(--lf-amber-ink);
+}
+
+.lf-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.lf-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: var(--lf-hit-min);
+  min-width: var(--lf-hit-min);
+  padding: 8px 13px;
+  border-radius: 10px;
+  border: 1.5px solid var(--lf-border-strong);
+  background: var(--lf-card);
+  color: var(--lf-ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lf-ctrl-btn:hover {
+  background: var(--lf-card-alt);
+}
+
+.lf-ctrl-btn[aria-pressed='true'] {
+  background: var(--lf-primary);
+  border-color: var(--lf-primary-dark);
+  color: #ffffff;
+}
+
+/* Calm Progress & SPaG Readiness Strip */
+.lf-progress-wrap {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.lf-progress-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #e7e0d2;
+  overflow: hidden;
+}
+
+.lf-progress-fill {
+  height: 100%;
+  background: var(--lf-primary);
+  border-radius: 999px;
+  width: 0%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lf-progress-fill {
+    transition: width 0.25s ease;
+  }
+}
+
+.lf-readiness-label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--lf-muted);
+  white-space: nowrap;
+}
+
+/* Main Card */
+.lf-card {
+  background: var(--lf-card);
+  border: 1.5px solid var(--lf-border);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(45, 41, 36, 0.04);
+}
+
+.lf-stage-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.lf-stage-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--lf-primary-dark);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.lf-word-class-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--lf-card-alt);
+  color: var(--lf-muted);
+  border: 1px solid var(--lf-border);
+}
+
+.lf-audio-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.lf-audio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--lf-hit-min);
+  padding: 10px 16px;
+  border-radius: 11px;
+  border: 1.5px solid var(--lf-primary);
+  background: var(--lf-primary-soft);
+  color: var(--lf-primary-dark);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lf-audio-btn:hover {
+  background: #dbeafe;
+}
+
+.lf-audio-btn--secondary {
+  border-color: var(--lf-border-strong);
+  background: var(--lf-card-alt);
+  color: var(--lf-ink);
+}
+
+.lf-audio-btn--secondary:hover {
+  background: #ebe4d3;
+}
+
+.lf-context-box {
+  background: var(--lf-bg);
+  border: 1px solid var(--lf-border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.lf-context-sentence {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--lf-ink);
+  max-width: 62ch;
+}
+
+.lf-blank-slot {
+  display: inline-block;
+  min-width: 82px;
+  padding: 0 8px;
+  margin: 0 2px;
+  border-bottom: 2.5px solid var(--lf-primary);
+  color: var(--lf-primary-dark);
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: var(--lf-tracking);
+}
+
+.lf-blank-slot.is-filled {
+  background: var(--lf-sapphire-soft);
+  border-bottom-color: var(--lf-sapphire);
+  border-radius: 6px;
+}
+
+.lf-def-toggle-wrap {
+  margin-top: 10px;
+}
+
+.lf-def-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--lf-border-strong);
+  background: var(--lf-card);
+  color: var(--lf-muted);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lf-definition-text {
+  margin: 8px 0 0;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: var(--lf-muted);
+}
+
+.lf-confusable-note {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  border-radius: 9px;
+  background: var(--lf-amber-bg);
+  color: var(--lf-amber-ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+  border: 1px solid #fcd34d;
+}
+
+/* Stage 1: Study / Anchor Card */
+.lf-study-card {
+  background: var(--lf-card-alt);
+  border: 1.5px solid var(--lf-border-strong);
+  border-radius: 12px;
+  padding: 18px 16px;
+  margin-bottom: 16px;
+}
+
+.lf-word-segments {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.lf-segment-chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: var(--lf-card);
+  border: 1.5px solid var(--lf-border-strong);
+}
+
+.lf-segment-chip.is-tricky {
+  background: var(--lf-amber-bg);
+  border-color: var(--lf-amber);
+}
+
+.lf-segment-text {
+  font-size: clamp(24px, 4vw, 32px);
+  font-weight: 800;
+  letter-spacing: var(--lf-tracking);
+  line-height: 1.25;
+  color: var(--lf-ink);
+}
+
+.lf-segment-chip.is-tricky .lf-segment-text {
+  color: var(--lf-amber-ink);
+}
+
+.lf-segment-gloss {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--lf-muted);
+  margin-top: 2px;
+}
+
+.lf-segment-dot {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--lf-muted);
+}
+
+.lf-cue-line {
+  margin: 0 0 14px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--lf-ink);
+}
+
+/* Stage 1 & 2: Chunk Assembly */
+.lf-assembled-tray {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-height: 60px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 2px dashed var(--lf-border-strong);
+  background: var(--lf-bg);
+  margin-bottom: 14px;
+}
+
+.lf-assembled-placeholder {
+  font-size: 0.92rem;
+  color: var(--lf-muted);
+}
+
+.lf-assembled-chunk {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--lf-hit-min);
+  padding: 6px 14px;
+  border-radius: 9px;
+  background: var(--lf-primary-soft);
+  border: 1.5px solid var(--lf-primary);
+  color: var(--lf-primary-dark);
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: var(--lf-tracking);
+  cursor: pointer;
+}
+
+.lf-tile-pool {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.lf-tile-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--lf-hit-min);
+  min-width: 64px;
+  padding: 10px 16px;
+  border-radius: 11px;
+  border: 2px solid var(--lf-border-strong);
+  background: var(--lf-card);
+  color: var(--lf-ink);
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: var(--lf-tracking);
+  cursor: pointer;
+}
+
+.lf-tile-btn:hover:not(:disabled) {
+  background: var(--lf-primary-soft);
+  border-color: var(--lf-primary);
+}
+
+.lf-tile-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.lf-tile-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: var(--lf-card-alt);
+  color: var(--lf-muted);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+/* Stage 3 & 4: Input Forms */
+.lf-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lf-label {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--lf-ink);
+}
+
+.lf-tricky-frame {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--lf-bg);
+  border: 1.5px solid var(--lf-border-strong);
+  font-size: clamp(22px, 4vw, 28px);
+  font-weight: 800;
+  letter-spacing: var(--lf-tracking);
+}
+
+.lf-frame-static {
+  color: var(--lf-ink);
+}
+
+.lf-input {
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 14px;
+  border-radius: 11px;
+  border: 2px solid var(--lf-border-strong);
+  background: #ffffff;
+  color: var(--lf-ink);
+  font-family: inherit;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: var(--lf-tracking);
+}
+
+.lf-input--inline {
+  width: auto;
+  min-width: 150px;
+  max-width: 100%;
+  flex: 1 1 160px;
+}
+
+.lf-input.is-fade-clear {
+  border-color: var(--lf-amber);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lf-input {
+    transition: opacity 0.2s ease, border-color 0.2s ease;
+  }
+  .lf-input.is-nudge {
+    animation: lf-amber-nudge 0.25s ease;
+  }
+  .lf-input.is-fade-clear {
+    opacity: 0;
+  }
+}
+
+@keyframes lf-amber-nudge {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.lf-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.lf-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--lf-hit-min);
+  padding: 10px 20px;
+  border-radius: 11px;
+  border: 1.5px solid var(--lf-primary-dark);
+  background: var(--lf-primary);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lf-btn-primary:hover:not(:disabled) {
+  background: var(--lf-primary-dark);
+}
+
+.lf-btn-primary[aria-disabled='true'],
+.lf-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.lf-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: var(--lf-hit-min);
+  padding: 10px 16px;
+  border-radius: 11px;
+  border: 1.5px solid var(--lf-border-strong);
+  background: var(--lf-card-alt);
+  color: var(--lf-ink);
+  font-size: 0.94rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Surgical Error-Correction Card (§3.3) */
+.lf-repair-card {
+  background: var(--lf-bg);
+  border: 2px solid var(--lf-amber);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.lf-repair-eyebrow {
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--lf-amber-ink);
+  margin-bottom: 10px;
+}
+
+.lf-repair-model {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: clamp(24px, 4vw, 30px);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.lf-repair-plain {
+  color: var(--lf-ink);
+}
+
+.lf-repair-spot {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: var(--lf-amber-bg);
+  color: var(--lf-amber-ink);
+  border: 1.5px solid var(--lf-amber);
+  font-weight: 800;
+}
+
+.lf-repair-cue {
+  margin: 0 0 12px;
+  font-size: 0.94rem;
+  color: var(--lf-ink);
+  font-weight: 600;
+}
+
+/* Clean Success Feedback */
+.lf-success-banner {
+  background: var(--lf-sapphire-soft);
+  border: 1.5px solid var(--lf-primary-border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-top: 12px;
+  color: var(--lf-sapphire);
+}
+
+.lf-success-head {
+  font-weight: 800;
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.lf-success-detail {
+  font-size: 0.9rem;
+  color: var(--lf-ink);
+  margin-bottom: 12px;
+}
+
+/* Summary & Word Wall */
+.lf-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 14px 0 18px;
+}
+
+.lf-stat-box {
+  background: var(--lf-bg);
+  border: 1px solid var(--lf-border);
+  border-radius: 11px;
+  padding: 12px;
+}
+
+.lf-stat-val {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--lf-primary-dark);
+}
+
+.lf-stat-lbl {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--lf-muted);
+}
+
+.lf-summary-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lf-summary-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--lf-bg);
+  border: 1px solid var(--lf-border);
+}
+
+.lf-state-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.lf-state-pill.is-unmapped {
+  background: var(--lf-card);
+  border: 1.5px solid var(--lf-border-strong);
+  color: var(--lf-muted);
+}
+
+.lf-state-pill.is-forging {
+  background: #e0f2fe;
+  border: 1.5px solid #38bdf8;
+  color: #0369a1;
+}
+
+.lf-state-pill.is-tempered {
+  background: #dbeafe;
+  border: 1.5px solid #2563eb;
+  color: #1d4ed8;
+}
+
+.lf-state-pill.is-mastered {
+  background: #1e3a8a;
+  border: 1.5px solid #1e3a8a;
+  color: #ffffff;
+}
+
+.lf-tricky-chip {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 7px;
+  background: var(--lf-amber-bg);
+  color: var(--lf-amber-ink);
+}
+
+.lf-wall-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.lf-wall-card {
+  background: var(--lf-bg);
+  border: 1px solid var(--lf-border);
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lf-wall-term {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--lf-ink);
+}
+
+@media (pointer: coarse) {
+  .lf-shell {
+    --lf-hit-min: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .lf-shell {
+    padding: 12px 10px 18px;
+    border-radius: 12px;
+  }
+  .lf-card {
+    padding: 14px 12px;
+  }
+  .lf-progress-wrap {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .lf-tile-btn {
+    flex: 1 1 auto;
+  }
+}

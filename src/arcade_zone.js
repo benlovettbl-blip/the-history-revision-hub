@@ -21,6 +21,7 @@ import { mountBossSprint } from './arcade/games/boss_sprint.js';
 import { mountArchiveDetective } from './arcade/games/archive_detective.js';
 import { mountRedPen } from './arcade/games/red_pen.js';
 import { mountDominoChain } from './arcade/games/domino_chain.js';
+import { mountLexiconForge } from './arcade/games/lexicon_forge.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import {
   isUnitAllowedForSchool,
@@ -291,6 +292,18 @@ const ARCADE_GAMES_CATALOG = [
     countFn: (p) => `${p.dominoPool.length} Chains`,
     mount: mountDominoChain,
   },
+  {
+    id: 'lexicon_forge',
+    emoji: '⚒️',
+    icon: 'fa-spell-check',
+    title: 'Lexicon Forge',
+    subtitle: 'Speech-to-Print Spelling & SPaG',
+    skillLabel: 'Spelling & SPaG',
+    accent: '#0f766e',
+    desc: 'Hear key terms aloud, snap morpheme and syllable chunks, master tricky spots, and spell from memory with zero timers.',
+    countFn: (p) => `${(p.lexiconForgePool || []).length} Terms`,
+    mount: mountLexiconForge,
+  },
 ];
 
 const ALL_MOUNTABLE_GAMES = [...VISUAL_SHOWCASES, ...ARCADE_GAMES_CATALOG];
@@ -357,6 +370,16 @@ function getArcadeGameMeta(g, isKs2 = false) {
       skillLabel: 'Cause & Effect',
       desc: 'Snap the story dominoes into the right cause-and-effect order to watch them topple!',
       countFn: (p) => `${p.dominoPool.length} Chains`,
+    };
+  }
+  if (g.id === 'lexicon_forge') {
+    return {
+      ...g,
+      title: 'Word Builder',
+      subtitle: 'Listen, Snap & Spell',
+      skillLabel: 'Spelling',
+      desc: 'Hear each History word aloud, snap its sound chunks together, and practise spelling tricky words with no timer!',
+      countFn: (p) => `${(p.lexiconForgePool || []).length} Words`,
     };
   }
   return g;

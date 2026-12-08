@@ -1,0 +1,156 @@
+#!/usr/bin/env node
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const assert = require('assert');
+const { pathToFileURL } = require('url');
+
+async function main() {
+  const engineUrl = pathToFileURL(
+    path.resolve(__dirname, '../src/arcade/games/lexicon_forge_engine.js'),
+  ).href;
+  const engine = await import(engineUrl);
+
+  const {
+    CURATED_HISTORY_WORDS,
+    SAFE_AFFIX_FOILS,
+    analyzeSpellingTerm,
+    validateSpellingWord,
+    getCohortConfig,
+    applyWordAttemptResult,
+    assembleForgeBurst,
+    computeUnitSpagReadiness,
+    getWordProgressKey,
+  } = engine;
+
+  let passed = 0;
+
+  // 1. Validate 100% of CURATED_HISTORY_WORDS
+  const curatedKeys = Object.keys(CURATED_HISTORY_WORDS);
+  assert(curatedKeys.length >= 60, `Expected >= 60 curated words, found ${curatedKeys.length}`);
+  for (const key of curatedKeys) {
+    const entry = CURATED_HISTORY_WORDS[key];
+    const item = analyzeSpellingTerm({
+      term: entry.term,
+      coreTerm: entry.term,
+      definition: entry.default_def || `Historical key term: ${entry.term}.`,
+      lessonTitle: 'Curated Check',
+    });
+    assert(item, `Curated word failed eligibility: ${entry.term}`);
+    const res = validateSpellingWord(item);
+    assert(res.ok, `Curated CI guardrail failed for ${entry.term}: ${res.errors.join('; ')}`);
+    passed += 1;
+  }
+
+  // 2. Validate ALL real unit glossary pools in data/glossary/*.json (KS2 + GCSE)
+  const glossaryDir = path.resolve(__dirname, '../data/glossary');
+  const glossaryFiles = fs.readdirSync(glossaryDir).filter((f) => f.endsWith('.json'));
+  assert(glossaryFiles.length >= 20, `Expected >= 20 glossary files, found ${glossaryFiles.length}`);
+
+  for (const fname of glossaryFiles) {
+    const unitId = fname.replace(/\.json$/, '');
+    const glossaryPath = path.join(glossaryDir, fname);
+    const parsedJson = JSON.parse(fs.readFileSync(glossaryPath, 'utf8'));
+    const rawList = Array.isArray(parsedJson)
+      ? parsedJson
+      : Array.isArray(parsedJson?.terms)
+        ? parsedJson.terms
+        : Array.isArray(parsedJson?.glossary)
+          ? parsedJson.glossary
+          : Object.values(parsedJson || {}).flat();
+    const unitPool = [];
+
+    for (const entry of rawList) {
+      const rawTerm = String(entry.term || '').trim();
+      const coreTerm = rawTerm.replace(/\s*\([^)]*\)/g, '').replace(/^(?:The|A|An)\s+/i, '').trim();
+      const item = analyzeSpellingTerm({
+        term: rawTerm,
+        coreTerm,
+        definition: entry.definition || '',
+        lessonTitle: unitId,
+      });
+      if (!item) continue;
+      const check = validateSpellingWord(item);
+      assert(check.ok, `Unit ${unitId} failed CI guardrail for ${item.term}: ${check.errors.join('; ')}`);
+      if (item.word_class === 'opaque_proper_noun') {
+        assert.strictEqual(item.chunk_foils.length, 0, `${item.term} must have 0 foils`);
+      } else {
+        for (const f of item.chunk_foils) {
+          assert(SAFE_AFFIX_FOILS.includes(f), `Unsafe foil "${f}" on ${item.term}`);
+        }
+      }
+      unitPool.push(item);
+      passed += 1;
+    }
+    assert(unitPool.length >= 6, `Expected >= 6 spellable terms in ${unitId}, found ${unitPool.length}`);
+  }
+
+  // 3. Spaced-Mastery Scheduler Tests
+  const gcseCfg = getCohortConfig('weimar_nazi_germany', false);
+  assert.strictEqual(gcseCfg.defaultStartStage, 4, 'GCSE starts at Diagnostic Pre-Check Stage 4');
+  assert.strictEqual(gcseCfg.strictCaps, true, 'GCSE enforces strict proper-noun capitalisation');
+
+  const extraCfg = getCohortConfig('monarchy_religion_power', true);
+  assert.strictEqual(extraCfg.defaultStartStage, 1, 'Extra Support forces Stage 1');
+  assert.strictEqual(extraCfg.allowFoils, false, 'Extra Support disables decoy foils');
+  assert.strictEqual(extraCfg.autoReadSentence, true, 'Extra Support auto-reads sentence');
+  assert.strictEqual(extraCfg.defaultTracking, '0.15em', 'Extra Support widens letter tracking');
+
+  const DAY = 24 * 60 * 60 * 1000;
+  let now = 1_700_000_000_000;
+  const ks3Cfg = getCohortConfig('monarchy_religion_power', false);
+
+  // Progress S1 -> S2 -> S3 -> S4 -> S5 (tempered) -> Day 2 pass -> Day 9 pass (mastered)
+  let rec = null;
+  rec = applyWordAttemptResult(rec, { cleanFirstTry: true, chunksLength: 3 }, ks3Cfg, now);
+  assert.strictEqual(rec.stage, 2);
+  rec = applyWordAttemptResult(rec, { cleanFirstTry: true, chunksLength: 3 }, ks3Cfg, now);
+  assert.strictEqual(rec.stage, 3);
+  rec = applyWordAttemptResult(rec, { cleanFirstTry: true, chunksLength: 3 }, ks3Cfg, now);
+  assert.strictEqual(rec.stage, 4);
+  rec = applyWordAttemptResult(rec, { cleanFirstTry: true, chunksLength: 3 }, ks3Cfg, now);
+  assert.strictEqual(rec.stage, 5);
+  assert.strictEqual(rec.status, 'tempered');
+  assert(rec.nextReviewAt >= now + DAY, 'Stage 4 pass schedules >= 24h review');
+
+  // Same-session Stage 5 attempt before due lag does not prematurely master
+  rec = applyWordAttemptResult(rec, { cleanFirstTry: true, chunksLength: 3 }, ks3Cfg, now + 1000);
+  assert.strictEqual(rec.status, 'tempered', 'Cannot bypass expanding lag within same session');
+
+  // Day 2 spaced verification pass
+  now += DAY + 60_000;
+  rec = applyWordAttemptResult(rec, { cleanFirstTry: true, chunksLength: 3 }, ks3Cfg, now);
+  assert.strictEqual(rec.delayedPasses, 1);
+  assert.strictEqual(rec.status, 'tempered');
+
+  // Day 9 spaced verification pass -> Mastered
+  now += 7 * DAY + 60_000;
+  rec = applyWordAttemptResult(rec, { cleanFirstTry: true, chunksLength: 3 }, ks3Cfg, now);
+  assert.strictEqual(rec.delayedPasses, 2);
+  assert.strictEqual(rec.status, 'mastered');
+
+  // Stage 5 slip drops cleanly back to Stage 3 for targeted repair
+  rec = applyWordAttemptResult(rec, { cleanFirstTry: false, chunksLength: 3 }, ks3Cfg, now + 5000);
+  assert.strictEqual(rec.stage, 3);
+  assert.strictEqual(rec.status, 'forging');
+  assert.strictEqual(rec.delayedPasses, 0);
+
+  // Burst scheduler + SPaG readiness
+  const mockPool = ['Weimar', 'Appeasement', 'Versailles', 'Propaganda', 'Armistice', 'Reparations'].map((t) =>
+    analyzeSpellingTerm({ term: t, coreTerm: t, definition: `Test definition for ${t}.` }),
+  );
+  const progress = {};
+  progress[getWordProgressKey('weimar_nazi_germany', mockPool[0])] = { status: 'mastered', stage: 5, attempts: 4, nextReviewAt: now + 9999999 };
+  const burst = assembleForgeBurst(mockPool, progress, 'weimar_nazi_germany', gcseCfg, now);
+  assert(burst.length > 0 && burst.length <= 6);
+  const readiness = computeUnitSpagReadiness(mockPool, progress, 'weimar_nazi_germany');
+  assert(readiness.mastered >= 1 && readiness.readinessPct > 0);
+
+  console.log(`✅ Lexicon Forge CI Audit PASSED (${passed} terms validated across curated + 6 unit glossaries + scheduler invariants).`);
+}
+
+main().catch((err) => {
+  console.error('❌ Lexicon Forge Audit FAILED:', err);
+  process.exit(1);
+});

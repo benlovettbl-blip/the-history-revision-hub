@@ -7,6 +7,7 @@
 import { generateQuestionId } from '../storage.js';
 import { getAssetUrl } from '../engine/assets.js';
 import { matchQuestionToNarrativeBlock } from './arcade_learning_hub.js';
+import { analyzeSpellingTerm, validateSpellingWord } from './games/lexicon_forge_engine.js';
 
 const MONTH_OFFSETS = {
   jan: 0.01,
@@ -873,6 +874,17 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     isExaminedPoolLesson,
   );
 
+  // =========================================================
+  // LEXICON FORGE POOL (SPEECH-TO-PRINT ORTHOGRAPHIC SPELLING)
+  // =========================================================
+  const lexiconForgePool = buildLexiconForgePool(
+    selectedLessons,
+    allLessons,
+    unitId,
+    isSingleLesson,
+    isExaminedPoolLesson,
+  );
+
   return {
     unitId,
     unitTitle: resolvedUnitTitle,
@@ -885,6 +897,7 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     detectivePool,
     redPenPool,
     dominoPool,
+    lexiconForgePool,
   };
 }
 
@@ -1978,4 +1991,78 @@ function buildDominoPool(
       brokenLinkFoils: distractors.slice(0, 6),
     };
   });
+}
+
+function findNarrativeContextSentence(lesson, targetTerm) {
+  if (!lesson || !targetTerm) return '';
+  const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
+  const escaped = String(targetTerm).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const termRe = new RegExp(`\\b${escaped}\\b`, 'i');
+
+  for (const blk of blocks) {
+    const plain = stripCleanText(blk?.text || '');
+    if (!plain || !termRe.test(plain)) continue;
+    const sentences = plain
+      .replace(/(\d)\.(\d)/g, '$1_DOT_$2')
+      .split(/(?<=[.!?])\s+/)
+      .map((s) => s.replace(/_DOT_/g, '.').trim());
+    const hit = sentences.find((s) => s.length >= 24 && s.length <= 220 && termRe.test(s));
+    if (hit) return hit;
+  }
+  return '';
+}
+
+function buildLexiconForgePool(
+  selectedLessons,
+  allLessons,
+  unitId,
+  isSingleLesson,
+  isExaminedPoolLesson,
+) {
+  const seenTerms = new Set();
+  const pool = [];
+
+  const addFromLessons = (lessonEntries) => {
+    lessonEntries.forEach(({ lesson, idx }) => {
+      const lTitle = cleanLessonTitle(lesson.title, idx);
+      (lesson.vocab || []).forEach((v) => {
+        const rawTerm = stripCleanText(v.term || v.word || '');
+        const coreTerm = extractCoreKeyword(rawTerm, true);
+        if (!coreTerm) return;
+        const lowKey = coreTerm.toLowerCase();
+        if (seenTerms.has(lowKey)) return;
+
+        const def = stripCleanText(v.definition || v.def || '');
+        const contextSentence = findNarrativeContextSentence(lesson, coreTerm);
+        const item = analyzeSpellingTerm({
+          id: generateQuestionId(unitId, lTitle, `lf_${coreTerm}`),
+          term: rawTerm,
+          coreTerm,
+          definition: def,
+          syllables: stripCleanText(v.syllables || ''),
+          contextSentence,
+          lessonTitle: lTitle,
+          lessonIdx: idx,
+          audio: v.audio || null,
+        });
+        if (!item) return;
+        const check = validateSpellingWord(item);
+        if (!check.ok) return;
+
+        seenTerms.add(lowKey);
+        pool.push(item);
+      });
+    });
+  };
+
+  addFromLessons(selectedLessons);
+
+  if (pool.length < 5 && !isSingleLesson) {
+    const fallbackEntries = allLessons
+      .map((lesson, idx) => ({ lesson, idx }))
+      .filter(({ idx }) => !isExaminedPoolLesson || isExaminedPoolLesson(idx));
+    addFromLessons(fallbackEntries);
+  }
+
+  return pool;
 }

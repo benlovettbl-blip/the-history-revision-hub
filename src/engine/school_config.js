@@ -21,6 +21,7 @@ export const ARCADE_GAME_CATALOG_META = [
   { id: 'detective', emoji: '🔍', title: 'Archive Detective' },
   { id: 'red_pen', emoji: '🖊️', title: "Examiner's Red Pen" },
   { id: 'domino_chain', emoji: '⛓️', title: 'Domino Chain' },
+  { id: 'lexicon_forge', emoji: '⚒️', title: 'Lexicon Forge' },
 ];
 
 const VALID_GAME_ID_SET = new Set(ARCADE_GAME_CATALOG_META.map((g) => g.id));

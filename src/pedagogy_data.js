@@ -985,4 +985,57 @@ export const PEDAGOGY_RESEARCH_BANK = [
       },
     ],
   },
+  {
+    id: 'lexicon_forge_orthographic_spelling',
+    author: 'Linnea Ehri, Steve Graham, Tanya Santangelo, Kristina Galuschka & Peter Bowers',
+    affiliation: 'Orthographic Mapping / Dyslexia & Morphology Meta-Analyses / BDA (2023)',
+    category: 'Orthographic Spelling & SPaG',
+    categoryBadge: 'badge-amber',
+    title: 'Lexicon Forge: Speech-to-Print Orthographic Mapping & Guidance-Fading Spelling',
+    subtitle:
+      'Replacing Letter-Guessing Games With Audio-First Chunking, Surgical Self-Correction & Spaced Dictation',
+    overview:
+      'English phoneme-to-grapheme consistency is only 36.8%, making productive spelling substantially harder than reading recognition. Traditional spelling games—Hangman, word searches, scrambled anagrams, and multiple-choice spelling quizzes—fail to build durable letter-sound-meaning bonds or actively introduce orthographic interference from plausible misspellings. Grounded in Ehri’s Orthographic Mapping theory and systematic spelling meta-analyses, Lexicon Forge pairs British Studio TTS pronunciation with a 4-stage Guidance-Fading Ladder to automate accurate KS2–GCSE Tier-3 spelling and unlock GCSE SPaG marks (ES = 0.94 writing transfer).',
+    analysisHeading: 'Why Hangman & Multiple-Choice Spelling Games Underperform',
+    analysisText:
+      'Hangman trains out-of-order letter-frequency guessing (E, A, R, S, T) without phonological or morphological anchors, while punitive fail states heighten anxiety for dyslexic learners. Unanchored anagrams disrupt left-to-right sound mapping and overload phonological working memory. Multiple-choice "pick the right spelling" quizzes risk orthographic interference and negative testing effects: exposing pupils to phonologically plausible misspellings degrades recall immediately and at one week (Dixon & Kaminska, 1997; Roediger & Marsh, 2005; Marsh et al., 2012).',
+    evidenceHeading: 'Meta-Analytic & SEND Research Grounding',
+    evidenceText:
+      'Graham and Santangelo’s (2014) meta-analysis of 53 studies established strong gains for formal systematic spelling instruction in independent writing (ES = 0.94) and maintenance (ES = 0.53). For learners with dyslexia, Galuschka et al. (2020) found significant spelling effects from morphology (g = 0.80), phonics (g = 0.68), and orthography (g = 0.67), whereas rote whole-word memorisation yielded no significant benefit. Ocal and Ehri (2017) showed spelling pronunciations ("spellspeak") boost difficult-word recall (+5.3/20 words, p < 0.001), Latimier et al. (2021) quantified spaced retrieval (g = 0.74), and Zorzi et al. (2012) / BDA (2023) established widened letter tracking and soft cream contrast as protective SEND defaults.',
+    applicationHeading: 'Platform Blueprint (Lexicon Forge — Arcade Engine)',
+    implementation: [
+      '4-Stage Guidance-Fading Ladder + Stage 5 Spaced Verification: Progresses each term from Map & Anchor (study-cover-rebuild) through Structural Build and Tricky-Spot Cloze to blank-field Unassisted Context Dictation, requiring expanding cross-session recall (Day 2 → Day 7 → Day 21) for Mastered status.',
+      'Tri-Class History Word Routing: Routes Latin/Greek/French polysyllables through morpheme-chunk assembly (prefix + root + suffix), opaque foreign proper nouns through syllable mapping and "spellspeak" tricky-span spotlights, and homophones/confusables through mandatory historical context cloze sentences.',
+      'Immediate Surgical Self-Correction: Prohibits plausible misspelling lures; on any slip, clears the error trace within 200ms, spotlights only the mismatched grapheme/morpheme against the model, replays Studio TTS, and requires clean Cover-Copy-Compare re-entry from memory.',
+      'Hard-Coded BDA (2023) Ergonomics & Mobile Parity: Uses 17–19px sans-serif typography, 0.12em–0.15em letter tracking, dark charcoal (#2D2924) on warm cream (#FBF9F4), zero countdown timers, and 44px touch/keyboard targets inside a 390px single-column viewport.',
+    ],
+    protocolHeading: 'Classroom Protocol for History Teachers',
+    teacherProtocols: [
+      'Run a 6-word Forge Burst (2.5–4.5 minutes) as a low-anxiety starter or plenary using unlimited British Studio TTS replay and context cloze prompts.',
+      'Encourage pupils to subvocalise "spellspeak" anchors on irregular foreign proper nouns (e.g., Versailles, Kristallnacht, Weimar) rather than copying whole words.',
+      'Review unit SPaG Readiness % and "Tricky Spots Conquered" milestones before extended GCSE essays so automated Tier-3 spelling frees working memory for historical analysis.',
+    ],
+    citations: [
+      'Ehri, L. C. (2014). "Orthographic mapping in the acquisition of sight word reading, spelling memory, and vocabulary learning", Scientific Studies of Reading, 18(1), pp. 5–21.',
+      'Graham, S., & Santangelo, T. (2014). "Does spelling instruction make students better spellers, readers, and writers? A meta-analytic review", Reading and Writing, 27(9), pp. 1703–1743.',
+      'Galuschka, K., Görgen, R., Kalmar, J., Haberstroh, S., Schmalz, X., & Schulte-Körne, G. (2020). "Effectiveness of spelling interventions for learners with dyslexia: A meta-analysis and systematic review", Educational Psychologist, 55(1), pp. 1–20.',
+      'Bowers, P. N., Kirby, J. R., & Deacon, S. H. (2010). "The effects of morphological instruction on literacy skills: A systematic review of the literature", Review of Educational Research, 80(2), pp. 144–179.',
+      'Ocal, T., & Ehri, L. C. (2017). "Spelling pronunciations help college students remember how to spell difficult words", Reading and Writing, 30(5), pp. 947–967.',
+      'Dixon, M., & Kaminska, Z. (1997). "Is it misspelled or mispelled? The influence of fresh orthographic information on spelling", Reading and Writing, 9, pp. 483–498.',
+      'Wegener, S., Wang, H.-C., Beyersmann, E., Reichle, E. D., Nation, K., & Castles, A. (2023). "The effect of spacing versus massing on orthographic learning", Reading Research Quarterly, 58(3), pp. 361–372.',
+      'British Dyslexia Association. (2023). Dyslexia Style Guide 2023.',
+    ],
+    links: [
+      {
+        title: 'British Dyslexia Association: Dyslexia Friendly Style Guide',
+        url: 'https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/dyslexia-friendly-style-guide',
+        displayText: 'www.bdadyslexia.org.uk (Dyslexia Style Guide)',
+      },
+      {
+        title: 'EEF Guidance Report: Improving Literacy in Secondary Schools',
+        url: 'https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4',
+        displayText: 'educationendowmentfoundation.org.uk/.../literacy-ks3-ks4',
+      },
+    ],
+  },
 ];
