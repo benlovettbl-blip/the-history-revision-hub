@@ -383,7 +383,10 @@ export async function fetchWholeSchoolRankings() {
   return local;
 }
 
-export async function claimPupilPassportOnCloud(passport, { mode = 'new' } = {}) {
+export async function claimPupilPassportOnCloud(
+  passport,
+  { mode = 'new', allowFreshDuplicate = false } = {},
+) {
   const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(passport?.callsign) ? passport.callsign : '';
   const cleanYear = ALL_VALID_YEAR_GROUPS.includes(passport?.yearGroup) ? passport.yearGroup : 'Y10';
   const cleanHouse = SIEGE_HOUSES[passport?.house] ? passport.house : 'victory';
@@ -445,6 +448,7 @@ export async function claimPupilPassportOnCloud(passport, { mode = 'new' } = {})
         yearGroup: cleanYear,
         house: cleanHouse,
         claimPin: cleanPin,
+        ...(allowFreshDuplicate ? { allowFreshDuplicate: true } : {}),
         ...(mode === 'new' && typeof passport?.stealth === 'boolean' ? { stealth: passport.stealth } : {}),
       }),
     });
@@ -452,6 +456,17 @@ export async function claimPupilPassportOnCloud(passport, { mode = 'new' } = {})
     if (!res.ok || !data?.ok) {
       // Refresh live board so any newly-taken Callsign disappears immediately from the New Player dropdown
       const refreshedBoard = await fetchWholeSchoolRankings().catch(() => null);
+      if (data?.legacyMatchFound && data?.matchedLegacyCallsign) {
+        return {
+          ok: false,
+          legacyMatchFound: true,
+          matchedLegacyCallsign: String(data.matchedLegacyCallsign),
+          matchedSeasonPts: Number(data.matchedSeasonPts) || 0,
+          matchedChessPts: Number(data.matchedChessPts) || 0,
+          board: refreshedBoard,
+          error: String(data.error || 'We found your previous handle with saved points!'),
+        };
+      }
       const rawErr = String(data?.error || '').trim();
       let friendlyErr = rawErr || 'Could not claim that Callsign & PIN.';
       if (res.status === 401 || /unauthori/i.test(rawErr)) {
@@ -797,6 +812,7 @@ let rankingsState = {
   passportOpen: false,
   passportMode: 'new', // 'new' | 'login'
   loginPrefill: null, // { callsign, yearGroup, house }
+  pendingLegacyMatch: null, // { oldCallsign, newCallsign, seasonPts, chessPts, yearGroup, house, claimPin, stealth }
   statusMsg: null, // { ok, text }
   isRefreshing: false,
   transcriptOpen: false,
@@ -1252,9 +1268,36 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
   const formHouse = rankingsState.loginPrefill?.house || passport.house || 'victory';
   const formPinValue = isLoginMode ? '' : passport.claimPin;
   const standingHtml = includeStanding ? buildPassportStandingSummaryHtml(board, passport, staffOn) : '';
+  const pm = rankingsState.pendingLegacyMatch;
+  const pendingLegacyHtml =
+    pm && pm.oldCallsign && pm.newCallsign
+      ? `<div class="wsr-migrate-banner" style="margin-bottom:14px;">
+          <div class="wsr-migrate-head">
+            <div class="wsr-migrate-badge">🛡️ Saved Points Found!</div>
+            <div class="wsr-migrate-pts-pill">
+              <strong>${escapeHtml(pm.oldCallsign)}</strong>
+              ${pm.seasonPts > 0 ? `<span>&bull; ${pm.seasonPts.toLocaleString()} pts</span>` : ''}
+              ${pm.chessPts > 0 ? `<span>&bull; ${pm.chessPts} Chess XP</span>` : ''}
+            </div>
+          </div>
+          <p class="wsr-migrate-copy" style="margin-bottom:10px;">
+            Your Year Group, House &amp; 4-digit PIN match your previous retired handle <strong>${escapeHtml(pm.oldCallsign)}</strong>.
+            Tap below to move all of your points straight onto <strong>${escapeHtml(pm.newCallsign)}</strong>!
+          </p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="wsr-save-btn" id="wsr-confirm-legacy-transfer-btn" onclick="window.wsrConfirmPendingLegacyTransfer();">
+              ✨ Transfer All Points to ${escapeHtml(pm.newCallsign)}
+            </button>
+            <button type="button" class="wsr-action-btn" onclick="window.wsrDismissPendingLegacyTransfer();">
+              No, that wasn’t me — start fresh (0 pts)
+            </button>
+          </div>
+        </div>`
+      : '';
 
   return `
     ${standingHtml}
+    ${pendingLegacyHtml}
     <div class="wsr-mode-tabs" role="tablist" aria-label="Pupil Passport Mode">
       <button type="button" role="tab" aria-selected="${!isLoginMode}" class="wsr-mode-tab ${!isLoginMode ? 'active' : ''}" onclick="window.wsrSetPassportMode('new');">
         ✨ New Player (Claim Handle)
@@ -2613,22 +2656,28 @@ function buildMilestoneStripHtml(eligibleEntries) {
   `;
 }
 
-function buildLegacyMigrationBannerHtml(board, passport) {
+function buildLegacyMigrationBannerHtml(board, passport, idPrefix = 'wsr-mig') {
   const legacyName = String(passport?.legacyCallsign || '').trim();
   if (!legacyName) return '';
   const matched = (Array.isArray(board?.entries) ? board.entries : []).find(
     (e) => e && e.callsign && e.callsign.toLowerCase() === legacyName.toLowerCase(),
   );
   const savedPts = matched ? getAcademicSeasonTotal(matched) : 0;
+  const savedChess = Number(matched?.chessPts) || 0;
   const myHouse = SIEGE_HOUSES[matched?.house || passport?.house] || SIEGE_HOUSES.victory;
+  const selectId = `${idPrefix}-callsign`;
+  const teaserId = `${idPrefix}-teaser`;
+  const pinId = `${idPrefix}-pin`;
+  const btnId = `${idPrefix}-submit-btn`;
 
   return `
-    <section class="wsr-migrate-banner" id="wsr-migrate-banner" aria-label="Choose your new Historical Title">
+    <section class="wsr-migrate-banner" id="${idPrefix}-banner" aria-label="Choose your new Historical Title">
       <div class="wsr-migrate-head">
         <div class="wsr-migrate-badge">✨ New Historical Titles</div>
         <div class="wsr-migrate-pts-pill">
           <strong>${escapeHtml(legacyName)}</strong>
           ${savedPts > 0 ? `<span>&bull; ${savedPts.toLocaleString()} pts safe</span>` : ''}
+          ${savedChess > 0 ? `<span>&bull; ${savedChess} Chess XP</span>` : ''}
           <span>&bull; ${myHouse.icon} ${myHouse.name}</span>
         </div>
       </div>
@@ -2637,26 +2686,26 @@ function buildLegacyMigrationBannerHtml(board, passport) {
         We’ve refreshed the Callsign list with new Historical Roles, Artefacts &amp; Places linked to your courses.
         Pick a new title below — all of your points, House total, and 4-digit PIN carry straight across.
       </p>
-      <form class="wsr-migrate-form" onsubmit="event.preventDefault(); window.wsrSubmitLegacyMigration();">
+      <form class="wsr-migrate-form" onsubmit="event.preventDefault(); window.wsrSubmitLegacyMigration(this);">
         <div class="wsr-field wsr-span-full">
-          <label for="wsr-mig-callsign">
+          <label for="${selectId}">
             Choose Your New Historical Title
-            <button type="button" class="wsr-random-btn" onclick="window.wsrRollRandomCallsign('wsr-mig-callsign');">🎲 Random</button>
+            <button type="button" class="wsr-random-btn" onclick="window.wsrRollRandomCallsign('${selectId}');">🎲 Random</button>
           </label>
           <div class="wsr-callsign-row">
-            <input type="search" placeholder="🔍 Filter Roles, Artefacts &amp; Places…" oninput="window.wsrFilterCallsignSelect(this.value, 'wsr-mig-callsign');" />
-            <select id="wsr-mig-callsign" onchange="window.wsrUpdateTeaserFor('wsr-mig-teaser', this.value);" required>
+            <input type="search" placeholder="🔍 Filter Roles, Artefacts &amp; Places…" oninput="window.wsrFilterCallsignSelect(this.value, '${selectId}');" />
+            <select id="${selectId}" data-mig-callsign="1" onchange="window.wsrUpdateTeaserFor('${teaserId}', this.value);" required>
               ${renderCallsignSelectOptionsHTML('', '', '', { mode: 'new' })}
             </select>
           </div>
-          <div id="wsr-mig-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml('')}</div>
+          <div id="${teaserId}" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml('')}</div>
         </div>
         <div class="wsr-field">
-          <label for="wsr-mig-pin">Confirm Your 4-Digit PIN</label>
-          <input id="wsr-mig-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" value="${escapeHtml(passport.claimPin || '')}" required />
+          <label for="${pinId}">Confirm Your 4-Digit PIN</label>
+          <input id="${pinId}" data-mig-pin="1" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" value="${escapeHtml(passport.claimPin || '')}" required />
         </div>
         <div class="wsr-migrate-submit-wrap">
-          <button type="submit" class="wsr-save-btn" id="wsr-mig-submit-btn">
+          <button type="submit" class="wsr-save-btn" id="${btnId}" data-mig-submit="1">
             ✨ Swap Title &amp; Keep All Points
           </button>
         </div>
@@ -3167,12 +3216,23 @@ function renderPassportDialogDOM() {
   const isKs2 = isKs2Context();
   const staffOn = isStaffActive();
   const passport = loadUnifiedPupilPassport(isKs2);
+  const hasLegacy = Boolean(passport.legacyCallsign);
 
   dlg.innerHTML = `
     <div class="wsr-passport-dlg-head">
       <div class="wsr-passport-dlg-title-wrap">
-        <h2 id="wsr-passport-dlg-title">${passport.callsign ? 'My Pupil Passport' : 'Claim Callsign or Log In'}</h2>
-        <span>100% Anonymous &bull; Synced with 4-Digit PIN</span>
+        <h2 id="wsr-passport-dlg-title">${
+          hasLegacy
+            ? 'Swap Your Historical Title'
+            : passport.callsign
+              ? 'My Pupil Passport'
+              : 'Claim Callsign or Log In'
+        }</h2>
+        <span>${
+          hasLegacy
+            ? 'All of your points, House total &amp; 4-Digit PIN carry straight across'
+            : '100% Anonymous &bull; Synced with 4-Digit PIN'
+        }</span>
       </div>
       <button type="button" class="wsr-close-btn" aria-label="Close Pupil Passport" onclick="window.wsrClosePassportDialog();">
         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
@@ -3180,7 +3240,23 @@ function renderPassportDialogDOM() {
       </button>
     </div>
     <div class="wsr-passport-dlg-body">
-      ${buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: true, staffOn })}
+      ${
+        hasLegacy
+          ? `${buildLegacyMigrationBannerHtml(board, passport, 'wsr-dlg-mig')}
+             <details class="wsr-guide-box" style="margin-top:14px;">
+               <summary class="wsr-guide-summary">
+                 <span>Not ${escapeHtml(passport.legacyCallsign)}? Switch account or sign in differently</span>
+                 <span class="wsr-guide-toggle" aria-hidden="true">
+                   <span class="wsr-guide-toggle-closed">Expand ▾</span>
+                   <span class="wsr-guide-toggle-open">Hide ▴</span>
+                 </span>
+               </summary>
+               <div style="margin-top:12px;">
+                 ${buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: false, staffOn })}
+               </div>
+             </details>`
+          : buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: true, staffOn })
+      }
     </div>
   `;
 }
@@ -3898,6 +3974,7 @@ if (typeof window !== 'undefined') {
     if (hint) hint.style.display = 'none';
     if (targetSelectId === 'wsr-inp-callsign') updateSignupTeaserDom(pick, 'wsr-signup-teaser');
     else if (targetSelectId === 'wsr-mig-callsign') updateSignupTeaserDom(pick, 'wsr-mig-teaser');
+    else if (targetSelectId === 'wsr-dlg-mig-callsign') updateSignupTeaserDom(pick, 'wsr-dlg-mig-teaser');
     else if (targetSelectId === 'wsr-login-new-callsign') updateSignupTeaserDom(pick, 'wsr-login-new-teaser');
   };
 
@@ -3953,6 +4030,8 @@ if (typeof window !== 'undefined') {
       updateSignupTeaserDom(sel.value || '', 'wsr-signup-teaser');
     } else if (targetSelectId === 'wsr-mig-callsign') {
       updateSignupTeaserDom(sel.value || '', 'wsr-mig-teaser');
+    } else if (targetSelectId === 'wsr-dlg-mig-callsign') {
+      updateSignupTeaserDom(sel.value || '', 'wsr-dlg-mig-teaser');
     } else if (targetSelectId === 'wsr-login-new-callsign') {
       updateSignupTeaserDom(sel.value || '', 'wsr-login-new-teaser');
     }
@@ -4087,19 +4166,33 @@ if (typeof window !== 'undefined') {
     rerenderResultsOnly();
   };
 
-  window.wsrSubmitLegacyMigration = async function () {
+  window.wsrSubmitLegacyMigration = async function (formEl) {
     const isKs2 = isKs2Context();
     const passport = loadUnifiedPupilPassport(isKs2);
     const oldCallsign = passport.legacyCallsign || '';
-    const newCallsign = document.getElementById('wsr-mig-callsign')?.value || '';
-    const claimPin = (document.getElementById('wsr-mig-pin')?.value || '').replace(/\D/g, '');
-    const btn = document.getElementById('wsr-mig-submit-btn');
+    const scope = formEl && typeof formEl.querySelector === 'function' ? formEl : document;
+    const newCallsign =
+      scope.querySelector('[data-mig-callsign]')?.value ||
+      document.getElementById('wsr-dlg-mig-callsign')?.value ||
+      document.getElementById('wsr-mig-callsign')?.value ||
+      '';
+    const claimPin = (
+      scope.querySelector('[data-mig-pin]')?.value ||
+      document.getElementById('wsr-dlg-mig-pin')?.value ||
+      document.getElementById('wsr-mig-pin')?.value ||
+      ''
+    ).replace(/\D/g, '');
+    const btn =
+      scope.querySelector('[data-mig-submit]') ||
+      document.getElementById('wsr-dlg-mig-submit-btn') ||
+      document.getElementById('wsr-mig-submit-btn');
     if (btn) {
       btn.disabled = true;
       btn.textContent = 'Swapping Title…';
     }
     const res = await migratePupilPassportOnCloud({ oldCallsign, newCallsign, claimPin, isKs2 });
     if (res.ok) {
+      rankingsState.pendingLegacyMatch = null;
       rankingsState.board = res.board || rankingsState.board;
       if (typeof window.hhFlushPendingStudyXp === 'function') {
         await window.hhFlushPendingStudyXp();
@@ -4116,6 +4209,75 @@ if (typeof window !== 'undefined') {
     rerenderActiveRankingsSurface();
   };
 
+  window.wsrConfirmPendingLegacyTransfer = async function () {
+    const pm = rankingsState.pendingLegacyMatch;
+    if (!pm || !pm.oldCallsign || !pm.newCallsign) return;
+    const btn = document.getElementById('wsr-confirm-legacy-transfer-btn');
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = 'Transferring Points…';
+    }
+    const res = await migratePupilPassportOnCloud({
+      oldCallsign: pm.oldCallsign,
+      newCallsign: pm.newCallsign,
+      claimPin: pm.claimPin,
+      isKs2: isKs2Context(),
+    });
+    if (res.ok) {
+      rankingsState.pendingLegacyMatch = null;
+      rankingsState.loginPrefill = null;
+      rankingsState.board = res.board || rankingsState.board;
+      if (typeof window.hhFlushPendingStudyXp === 'function') {
+        await window.hhFlushPendingStudyXp();
+        rankingsState.board = await fetchWholeSchoolRankings();
+      }
+      rankingsState.statusMsg = {
+        ok: true,
+        text: `✅ Welcome, ${res.migratedTo}! All of your points from ${pm.oldCallsign} carried straight across.`,
+      };
+    } else {
+      if (res.board) rankingsState.board = res.board;
+      rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+    }
+    rerenderActiveRankingsSurface();
+  };
+
+  window.wsrDismissPendingLegacyTransfer = async function () {
+    const pm = rankingsState.pendingLegacyMatch;
+    rankingsState.pendingLegacyMatch = null;
+    if (!pm || !pm.newCallsign) {
+      rerenderActiveRankingsSurface();
+      return;
+    }
+    const res = await claimPupilPassportOnCloud(
+      {
+        callsign: pm.newCallsign,
+        yearGroup: pm.yearGroup,
+        house: pm.house,
+        claimPin: pm.claimPin,
+        stealth: pm.stealth,
+      },
+      { mode: 'new', allowFreshDuplicate: true },
+    );
+    if (res.ok) {
+      rankingsState.loginPrefill = null;
+      rankingsState.board = res.board || rankingsState.board;
+      if (typeof window.hhFlushPendingStudyXp === 'function') {
+        await window.hhFlushPendingStudyXp();
+        rankingsState.board = await fetchWholeSchoolRankings();
+      }
+      const bonusNote = res.welcomePts > 0 ? ` (+${res.welcomePts} Welcome Pts added!)` : '';
+      rankingsState.statusMsg = {
+        ok: true,
+        text: `✅ Saved & PIN-Locked${bonusNote}! Remember your 4-digit PIN (${pm.claimPin}).`,
+      };
+    } else {
+      if (res.board) rankingsState.board = res.board;
+      rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+    }
+    rerenderActiveRankingsSurface();
+  };
+
   window.wsrSaveAndLockPassport = async function () {
     const callsign = document.getElementById('wsr-inp-callsign')?.value || '';
     const yearGroup = document.getElementById('wsr-inp-year')?.value || 'Y10';
@@ -4123,6 +4285,52 @@ if (typeof window !== 'undefined') {
     const claimPin = (document.getElementById('wsr-inp-pin')?.value || '').replace(/\D/g, '');
     const wasLoginMode = rankingsState.passportMode === 'login';
     const startStealth = Boolean(document.getElementById('wsr-inp-stealth')?.checked);
+    rankingsState.pendingLegacyMatch = null;
+
+    // Belt-and-suspenders: if this browser still holds a retired legacy handle with the same 4-digit PIN
+    // and the pupil submits the New Player form, auto-migrate their points instead of creating a 0-pt duplicate!
+    const localPassport = loadUnifiedPupilPassport(isKs2Context());
+    if (
+      !wasLoginMode &&
+      localPassport.legacyCallsign &&
+      claimPin &&
+      claimPin === localPassport.claimPin &&
+      callsign &&
+      MASTER_HISTORICAL_CALLSIGNS.includes(callsign)
+    ) {
+      const btn = document.getElementById('wsr-btn-lock');
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Swapping Title…';
+      }
+      const migRes = await migratePupilPassportOnCloud({
+        oldCallsign: localPassport.legacyCallsign,
+        newCallsign: callsign,
+        claimPin,
+        isKs2: isKs2Context(),
+      });
+      if (migRes.ok) {
+        rankingsState.loginPrefill = null;
+        rankingsState.board = migRes.board || rankingsState.board;
+        if (typeof window.hhFlushPendingStudyXp === 'function') {
+          await window.hhFlushPendingStudyXp();
+          rankingsState.board = await fetchWholeSchoolRankings();
+        }
+        rankingsState.statusMsg = {
+          ok: true,
+          text: `✅ Welcome, ${migRes.migratedTo}! All of your points from ${localPassport.legacyCallsign} carried straight across.`,
+        };
+        rerenderActiveRankingsSurface();
+        return;
+      }
+      // If the legacy account didn't exist on the server (e.g. already migrated/removed), fall through cleanly
+      if (migRes.alreadyTaken) {
+        if (migRes.board) rankingsState.board = migRes.board;
+        rankingsState.statusMsg = { ok: false, text: `⚠️ ${migRes.error}` };
+        rerenderActiveRankingsSurface();
+        return;
+      }
+    }
 
     // If logging in with a retired legacy handle, seamlessly migrate them to their chosen new Role/Artefact/Place
     if (wasLoginMode && callsign && !MASTER_HISTORICAL_CALLSIGNS.includes(callsign)) {
@@ -4202,6 +4410,18 @@ if (typeof window !== 'undefined') {
       };
     } else {
       if (res.board) rankingsState.board = res.board;
+      if (res.legacyMatchFound && res.matchedLegacyCallsign) {
+        rankingsState.pendingLegacyMatch = {
+          oldCallsign: res.matchedLegacyCallsign,
+          newCallsign: callsign,
+          seasonPts: Number(res.matchedSeasonPts) || 0,
+          chessPts: Number(res.matchedChessPts) || 0,
+          yearGroup,
+          house,
+          claimPin,
+          stealth: startStealth,
+        };
+      }
       rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
     }
     rerenderActiveRankingsSurface();

@@ -4226,6 +4226,50 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const existingPre = (Array.isArray(preBoard.entries) ? preBoard.entries : []).find(
         (e) => e && e.callsign && e.callsign.toLowerCase() === callsign.toLowerCase(),
       );
+
+      // Safeguard for pupils on a fresh/different device who had a retired historical-person handle:
+      // If a New Player claim matches an existing retired handle with the EXACT same Year + House + PIN
+      // and saved points/Chess XP, pause and let them 1-click transfer all points instead of creating a 0-pt duplicate!
+      if (claimMode === 'new' && !existingPre && !parsedPayload.allowFreshDuplicate) {
+        const candidatePinHash = await computeDigest(`school_pin_v1:${rawPin}`);
+        const legacyMatches = (Array.isArray(preBoard.entries) ? preBoard.entries : [])
+          .filter(
+            (e) =>
+              e &&
+              e.callsign &&
+              !ALLOWED_JOIN_CALLSIGNS.has(e.callsign) &&
+              e.pinHash === candidatePinHash &&
+              e.yearGroup === yearGroup &&
+              e.house === house &&
+              ((Number(e.seasonPts) || 0) > 0 || (Number(e.chessPts) || 0) > 0),
+          )
+          .sort(
+            (a, b) =>
+              (Number(b.seasonPts) || 0) +
+              (Number(b.chessPts) || 0) -
+              ((Number(a.seasonPts) || 0) + (Number(a.chessPts) || 0)),
+          );
+        if (legacyMatches.length > 0) {
+          const topMatch = legacyMatches[0];
+          const savedPts = Number(topMatch.seasonPts) || 0;
+          const savedChess = Number(topMatch.chessPts) || 0;
+          const ptsLabel =
+            savedPts > 0
+              ? `${savedPts.toLocaleString()} pts${savedChess > 0 ? ` + ${savedChess} Chess XP` : ''}`
+              : `${savedChess} Chess XP`;
+          return new Response(
+            JSON.stringify({
+              ok: false,
+              legacyMatchFound: true,
+              matchedLegacyCallsign: topMatch.callsign,
+              matchedSeasonPts: savedPts,
+              matchedChessPts: savedChess,
+              error: `Hold on! Your Year, House & PIN match your previous handle "${topMatch.callsign}" (${ptsLabel}). Tap "Transfer All Points" below so your points carry straight across to "${callsign}"!`,
+            }),
+            { status: 409, headers: secHeaders },
+          );
+        }
+      }
       const loginDayKey = `${todayKey}:${callsign.toLowerCase()}`;
       const prevStudyRec = rawStudyLedger[loginDayKey] || { lessons: [] };
       const prevSeenLessons = Array.isArray(prevStudyRec.lessons) ? [...prevStudyRec.lessons] : [];
@@ -4477,7 +4521,13 @@ Return ONLY the spoken script text with no quotes or markdown.`;
             const pName = String(p.name || p.callsign || '').trim().toLowerCase();
             if (pName === oldLower) {
               chessDirty = true;
-              return { ...p, name: newCallsign, ...(p.callsign ? { callsign: newCallsign } : {}) };
+              return {
+                ...p,
+                name: newCallsign,
+                ...(p.nickname ? { nickname: newCallsign } : {}),
+                ...(p.realName && String(p.realName).trim().toLowerCase() === oldLower ? { realName: newCallsign } : {}),
+                ...(p.callsign ? { callsign: newCallsign } : {}),
+              };
             }
             return p;
           });
@@ -4486,6 +4536,31 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           }
         }
       } catch (_) {}
+
+      // Sync Siege Defense & Rapid Blitz leaderboards so old handle scores move to the new title too
+      for (const boardKey of [siegeBoardKey, recallBoardKey]) {
+        try {
+          const subBoard = await readStoreOrMemory(kv, boardKey, null);
+          if (subBoard && Array.isArray(subBoard.entries)) {
+            let subDirty = false;
+            const nextSubEntries = subBoard.entries.map((entry) => {
+              if (!entry || !entry.callsign) return entry;
+              if (String(entry.callsign).trim().toLowerCase() === oldLower) {
+                subDirty = true;
+                return { ...entry, callsign: newCallsign, updatedAt: Date.now() };
+              }
+              return entry;
+            });
+            if (subDirty) {
+              await writeStoreAndMemory(kv, boardKey, {
+                ...subBoard,
+                entries: nextSubEntries,
+                updatedAt: Date.now(),
+              });
+            }
+          }
+        } catch (_) {}
+      }
 
       const reservedChessCallsigns = await getReservedChessCallsignsList();
       return new Response(
