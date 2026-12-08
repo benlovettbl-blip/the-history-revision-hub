@@ -882,7 +882,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (1952 Mississippi State Code §7785) and Source B (\"Colored Waiting Room\" sign) to test how state law policed everyday life.",
                 "instruction": "Interrogate Source A (1952 Mississippi State Code §7785) and Source B (\"Colored Waiting Room\" sign) to test how state law policed everyday life."
               }
@@ -2672,7 +2672,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (Warren’s Brown v. Board opinion) alongside Source B (the Southern Manifesto signed by 101 congressmen) to diagnose why federal rulings met state obstruction.",
                 "instruction": "Scrutinise Source A (Warren’s Brown v. Board opinion) alongside Source B (the Southern Manifesto signed by 101 congressmen) to diagnose why federal rulings met state obstruction."
               }
@@ -4397,7 +4397,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Parks’s police arrest docket) and Source B (Robinson’s 2 Dec 1955 WPC leaflet) to test whether Montgomery began from above or from grassroots women’s networks.",
                 "instruction": "Compare Source A (Parks’s police arrest docket) and Source B (Robinson’s 2 Dec 1955 WPC leaflet) to test whether Montgomery began from above or from grassroots women’s networks."
               }
@@ -6670,7 +6670,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (1959 Little Rock segregationist rally) and Source B (The Chicago Defender on Emmett Till) to assess how Northern media exposure clashed with Deep South impunity.",
                 "instruction": "Interrogate Source A (1959 Little Rock segregationist rally) and Source B (The Chicago Defender on Emmett Till) to assess how Northern media exposure clashed with Deep South impunity."
               }
@@ -9012,7 +9012,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Examine Source A (sit-in students enduring lunch-counter abuse) and Source B (SNCC non-violent discipline code) to test why strict restraint was essential for media leverage.",
                 "instruction": "Examine Source A (sit-in students enduring lunch-counter abuse) and Source B (SNCC non-violent discipline code) to test why strict restraint was essential for media leverage."
               }
@@ -10787,7 +10787,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (King’s Letter from Birmingham Jail to white clergymen) and Source B (Lincoln Memorial address) on why direct action could no longer \"wait\".",
                 "instruction": "Interrogate Source A (King’s Letter from Birmingham Jail to white clergymen) and Source B (Lincoln Memorial address) on why direct action could no longer \"wait\"."
               }
@@ -12511,7 +12511,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (Muhammad Speaks front page) and Source B (Malcolm X’s April 1964 \"The Ballot or the Bullet\" speech) to distinguish self-defence from unprovoked violence.",
                 "instruction": "Scrutinise Source A (Muhammad Speaks front page) and Source B (Malcolm X’s April 1964 \"The Ballot or the Bullet\" speech) to distinguish self-defence from unprovoked violence."
               }
@@ -14220,7 +14220,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Watts resident Tommy Jacquette) with Source B (Feb 1968 Kerner Commission warning of \"two societies, one black, one white—separate and unequal\").",
                 "instruction": "Compare Source A (Watts resident Tommy Jacquette) with Source B (Feb 1968 Kerner Commission warning of \"two societies, one black, one white—separate and unequal\")."
               }
@@ -16630,7 +16630,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (Eisenhower’s April 1954 Domino Theory press conference) alongside Source B (map of the 17th Parallel and infiltration trails).",
                 "instruction": "Interrogate Source A (Eisenhower’s April 1954 Domino Theory press conference) alongside Source B (map of the 17th Parallel and infiltration trails)."
               }
@@ -18352,7 +18352,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Cross-reference Source A (Capt. Herrick’s declassified 4 Aug 1964 cable doubting the second attack) with Source B (Radio Hanoi) and Source C (the Resolution text).",
                 "instruction": "Cross-reference Source A (Capt. Herrick’s declassified 4 Aug 1964 cable doubting the second attack) with Source B (Radio Hanoi) and Source C (the Resolution text)."
               }
@@ -20174,7 +20174,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (Cu Chi tunnel cutaway) and Source B (1967 MACV booby-trap manual) to explain why conventional firepower could not pin down insurgents.",
                 "instruction": "Scrutinise Source A (Cu Chi tunnel cutaway) and Source B (1967 MACV booby-trap manual) to explain why conventional firepower could not pin down insurgents."
               }
@@ -22502,7 +22502,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Cronkite’s 27 Feb 1968 CBS broadcast) with Source B (Nixon visiting the 1st Infantry at Di An, July 1969) on managing public perception.",
                 "instruction": "Compare Source A (Cronkite’s 27 Feb 1968 CBS broadcast) with Source B (Nixon visiting the 1st Infantry at Di An, July 1969) on managing public perception."
               }
@@ -24939,7 +24939,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (helicopter pilot Hugh Thompson Jr. halting killings at My Lai) and Source B (Haeberle/Ridenhour photographic evidence sent to Congress).",
                 "instruction": "Interrogate Source A (helicopter pilot Hugh Thompson Jr. halting killings at My Lai) and Source B (Haeberle/Ridenhour photographic evidence sent to Congress)."
               }
@@ -27239,7 +27239,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Nixon’s \"Silent Majority\" speech) and Source B (construction workers clashing with student protesters in Manhattan) to analyse class and generational divides.",
                 "instruction": "Compare Source A (Nixon’s \"Silent Majority\" speech) and Source B (construction workers clashing with student protesters in Manhattan) to analyse class and generational divides."
               }
@@ -28947,7 +28947,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (formal Paris signing photo) alongside Source B (the treaty text allowing 150,000+ North Vietnamese troops to remain inside South Vietnam).",
                 "instruction": "Interrogate Source A (formal Paris signing photo) alongside Source B (the treaty text allowing 150,000+ North Vietnamese troops to remain inside South Vietnam)."
               }
@@ -30643,7 +30643,7 @@ window.UNIT_DATA = {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (exhausted US infantryman in the Mekong Delta) and Source B (camouflaged Ho Chi Minh Trail supply column) on endurance vs technology.",
                 "instruction": "Compare Source A (exhausted US infantryman in the Mekong Delta) and Source B (camouflaged Ho Chi Minh Trail supply column) on endurance vs technology."
               }

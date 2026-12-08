@@ -290,7 +290,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (the 1559 Coronation Portrait’s orb, sceptre, and cloth of estate) with Source B (Sir William Cecil) and Source C (John Knox’s 1558 blast against female rule) to test how Elizabeth projected authority.",
                 "instruction": "Compare Source A (the 1559 Coronation Portrait’s orb, sceptre, and cloth of estate) with Source B (Sir William Cecil) and Source C (John Knox’s 1558 blast against female rule) to test how Elizabeth projected authority."
               }
@@ -2142,7 +2142,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (1559 Act of Supremacy roll) alongside Source B (1559 Book of Common Prayer title page) to test how deliberately ambiguous communion wording encouraged outward conformity.",
                 "instruction": "Scrutinise Source A (1559 Act of Supremacy roll) alongside Source B (1559 Book of Common Prayer title page) to test how deliberately ambiguous communion wording encouraged outward conformity."
               }
@@ -3946,7 +3946,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Bishop Jewel on the 1560 Crucifix Controversy) with Source B (Parker’s March 1566 Lambeth vestments confrontation) to check why Puritan defiance lacked popular noble backing.",
                 "instruction": "Compare Source A (Bishop Jewel on the 1560 Crucifix Controversy) with Source B (Parker’s March 1566 Lambeth vestments confrontation) to check why Puritan defiance lacked popular noble backing."
               }
@@ -5712,7 +5712,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (Mary Stuart’s portrait) alongside Source C (the 24 July 1567 Lochleven Deed of Abdication) to evaluate why provenance undermines claims that Mary freely renounced her crown.",
                 "instruction": "Interrogate Source A (Mary Stuart’s portrait) alongside Source C (the 24 July 1567 Lochleven Deed of Abdication) to evaluate why provenance undermines claims that Mary freely renounced her crown."
               }
@@ -5965,7 +5965,7 @@
             "qCode": "Q1 1(a)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of Elizabeth’s character and strengths. [2 marks]",
             "model": "<p>One feature of Elizabeth’s character and strengths was her exceptional education, speaking six languages fluently so she could negotiate directly with foreign ambassadors and read state papers.</p>",
@@ -5993,7 +5993,7 @@
             "qCode": "Q1 1(b)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of religious divisions in England in 1558. [2 marks]",
             "model": "<p>One feature of religious divisions in 1558 was a sharp geographical split, with London and East Anglia favouring Protestantism while northern and western shires stayed loyal to the Mass.</p>",
@@ -6021,7 +6021,7 @@
             "qCode": "Q1 1(c)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the role of the Papacy and foreign powers in the Catholic challenge, 1559–69. [2 marks]",
             "model": "<p>One feature of the Papacy’s role in 1559–69 was initial restraint before hardening in 1566, when Pope Pius V forbade English Catholics from attending Elizabethan church services.</p>",
@@ -6049,7 +6049,7 @@
             "qCode": "Q1 1(e)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of Elizabethan government in 1558. [2 marks]",
             "model": "<p>One feature of Elizabethan government in 1558 was the 19-man Privy Council led by Sir William Cecil, meeting almost daily at Whitehall to oversee finance, defence, and law.</p>",
@@ -6077,7 +6077,7 @@
             "qCode": "Q1 1(f)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of Elizabeth’s financial weaknesses in 1558. [2 marks]",
             "model": "<p>One feature of Elizabeth’s financial weaknesses in 1558 was inheriting a £300,000 Crown debt from Mary I’s French war against ordinary annual income of barely £286,000.</p>",
@@ -6105,7 +6105,7 @@
             "qCode": "Blueprint B",
             "type": "essay_16",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Essay Blueprint (p. 35)",
+            "workbook_badge": "In Printed Workbook • KT1 Essay Blueprint (p. 12)",
             "workbook_source": "capstone",
             "question": "‘Financial weaknesses were the main challenge facing Elizabeth at home and from abroad in 1558.’ How far do you agree? Explain your answer. [16 marks]",
             "stimulus": [
@@ -6144,7 +6144,7 @@
             "qCode": "Mini-Mock 1(a)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Describe one feature of Elizabeth’s religious settlement (1559). [2 marks]",
             "model": "<p>One feature of the 1559 religious settlement was the Act of Supremacy, which broke with Rome and named Elizabeth ‘Supreme Governor’ of the Church of England via an Oath of Supremacy.</p>",
@@ -6172,7 +6172,7 @@
             "qCode": "Mini-Mock 1(b)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the problem of marriage for Elizabeth. [2 marks]",
             "model": "<p>One feature of the problem of marriage was the political risk of choosing any husband: marrying an English courtier like Robert Dudley risked noble jealousy, while a foreign prince risked domination.</p>",
@@ -6200,7 +6200,7 @@
             "qCode": "Mini-Mock Q2",
             "type": "explain_why_12",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 14–15)",
             "workbook_source": "capstone",
             "question": "Explain why Elizabeth faced challenges to the religious settlement in the years 1559–69. [12 marks]",
             "stimulus": [
@@ -7902,7 +7902,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Earl of Northumberland) and Source B (Duke of Norfolk, executed 1572 after Ridolfi) with Source C (Francis Throckmorton’s 1583 Tower interrogation) to explain why Parliament passed the 1585 Act for the Queen’s Safety.",
                 "instruction": "Compare Source A (Earl of Northumberland) and Source B (Duke of Norfolk, executed 1572 after Ridolfi) with Source C (Francis Throckmorton’s 1583 Tower interrogation) to explain why Parliament passed the 1585 Act for the Queen’s Safety."
               }
@@ -13281,7 +13281,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (fireships and Gravelines engagement) alongside Source D (Medina Sidonia’s post-action report to Philip II) to test why cutting anchor cables at Calais ruined the Parma rendezvous.",
                 "instruction": "Scrutinise Source A (fireships and Gravelines engagement) alongside Source D (Medina Sidonia’s post-action report to Philip II) to test why cutting anchor cables at Calais ruined the Parma rendezvous."
               }
@@ -13512,7 +13512,7 @@
             "qCode": "Q1 1(a)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the Revolt of the Northern Earls, 1569–70. [2 marks]",
             "model": "<p>One feature of the Revolt of the Northern Earls was open religious defiance: in November 1569, 4,600 rebels entered Durham Cathedral, tore up English Bibles, and celebrated Latin Mass.</p>",
@@ -13540,7 +13540,7 @@
             "qCode": "Q1 1(b)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the Ridolfi Plot (1571). [2 marks]",
             "model": "<p>One feature of the 1571 Ridolfi Plot was planning a foreign Catholic invasion: Italian banker Roberto Ridolfi arranged for 10,000 Spanish troops to land while Norfolk married Mary Stuart.</p>",
@@ -13568,7 +13568,7 @@
             "qCode": "Q1 1(c)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the Throckmorton Plot (1583). [2 marks]",
             "model": "<p>One feature of the 1583 Throckmorton Plot was Franco-Spanish backing: Francis Throckmorton confessed under torture that the French Duke of Guise would invade Sussex using Spanish ambassador Mendoza’s gold.</p>",
@@ -13596,7 +13596,7 @@
             "qCode": "Q1 1(e)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the Babington Plot (1586). [2 marks]",
             "model": "<p>One feature of the 1586 Babington Plot was Walsingham intercepting Mary’s coded beer-barrel letters at Chartley Hall, where codebreaker Thomas Phelippes deciphered Mary’s explicit approval of Elizabeth’s murder.</p>",
@@ -13624,7 +13624,7 @@
             "qCode": "Q1 1(f)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of political and religious rivalry between England and Spain. [2 marks]",
             "model": "<p>One feature of Anglo-Spanish rivalry was indirect support for the Dutch Revolt, as Elizabeth sent quiet loans and let English volunteers fight Alba’s army to keep Spain from Channel ports.</p>",
@@ -13652,7 +13652,7 @@
             "qCode": "Blueprint A",
             "type": "explain_why_12",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Essay Blueprint (p. 35)",
+            "workbook_badge": "In Printed Workbook • KT2 Essay Blueprint (p. 12)",
             "workbook_source": "capstone",
             "question": "Explain why the Revolt of the Northern Earls took place in 1569–70. [12 marks]",
             "stimulus": [
@@ -13691,7 +13691,7 @@
             "qCode": "Blueprint B",
             "type": "essay_16",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Essay Blueprint (p. 35)",
+            "workbook_badge": "In Printed Workbook • KT2 Essay Blueprint (p. 12)",
             "workbook_source": "capstone",
             "question": "‘Drake’s raid on Cadiz (1587) was the main reason for the English victory over the Spanish Armada.’ How far do you agree? Explain your answer. [16 marks]",
             "stimulus": [
@@ -13730,7 +13730,7 @@
             "qCode": "Mini-Mock 1(a)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Describe one feature of English direct involvement in the Netherlands. [2 marks]",
             "model": "<p>One feature of English direct involvement in the Netherlands was the August 1585 Treaty of Nonsuch, promising 7,400 English troops under Robert Dudley in return for Brill and Flushing.</p>",
@@ -13758,7 +13758,7 @@
             "qCode": "Mini-Mock 1(b)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the significance of Mary, Queen of Scots’ execution in 1587. [2 marks]",
             "model": "<p>One feature of Mary’s execution in February 1587 was its mixed impact: domestic Catholic plots ended, while Mary left her English claim to Philip II, accelerating the 1588 Armada.</p>",
@@ -13786,7 +13786,7 @@
             "qCode": "Mini-Mock Q2",
             "type": "explain_why_12",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 42–44)",
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 14–15)",
             "workbook_source": "capstone",
             "question": "Explain why relations with Spain deteriorated in the years 1585–88. [12 marks]",
             "stimulus": [
@@ -15490,7 +15490,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Elizabethan wooden hornbook) with Source B (Roger Ascham’s 1570 The Scholemaster) and Source C (Oxford navigational studies, 1577) to evaluate continuity and change in Tudor education.",
                 "instruction": "Compare Source A (Elizabethan wooden hornbook) with Source B (Roger Ascham’s 1570 The Scholemaster) and Source C (Oxford navigational studies, 1577) to evaluate continuity and change in Tudor education."
               }
@@ -17314,7 +17314,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Cecil’s memoranda on bad harvests and grain prices) with Source B (1560s enclosure complaints) and Source C (William Harrison’s 1577 three categories of poor) to test Tudor perceptions of unemployment.",
                 "instruction": "Compare Source A (Cecil’s memoranda on bad harvests and grain prices) with Source B (1560s enclosure complaints) and Source C (William Harrison’s 1577 three categories of poor) to test Tudor perceptions of unemployment."
               }
@@ -19106,7 +19106,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (mariner’s astrolabe) alongside Source B (the race-built Ark Royal, 1587) and Source C (Ryther’s sea chart) to test how technology reduced oceanic hazard.",
                 "instruction": "Scrutinise Source A (mariner’s astrolabe) alongside Source B (the race-built Ark Royal, 1587) and Source C (Ryther’s sea chart) to test how technology reduced oceanic hazard."
               }
@@ -21006,7 +21006,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Sir Walter Raleigh) with Source B (John White’s 1585 Roanoke Island map showing treacherous outer sandbars) to explain why Roanoke failed both as a self-sufficient farm and a deep-water privateering base.",
                 "instruction": "Compare Source A (Sir Walter Raleigh) with Source B (John White’s 1585 Roanoke Island map showing treacherous outer sandbars) to explain why Roanoke failed both as a self-sufficient farm and a deep-water privateering base."
               }
@@ -21236,7 +21236,7 @@
             "qCode": "Q1 1(a)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT3 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of education in the home in early Elizabethan England. [2 marks]",
             "model": "<p>One feature of education in the home was noble private tuition: boys studied Latin, French, fencing, and riding, while girls learned languages, music, dancing, and estate management.</p>",
@@ -21264,7 +21264,7 @@
             "qCode": "Q1 1(b)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT3 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the theatre in early Elizabethan England. [2 marks]",
             "model": "<p>One feature of Elizabethan theatre was tiered audiences inside playhouses like The Theatre (1576): poor groundlings paid one penny to stand while gentry sat in covered galleries.</p>",
@@ -21292,7 +21292,7 @@
             "qCode": "Q1 1(c)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT3 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of changing attitudes towards the poor in early Elizabethan England. [2 marks]",
             "model": "<p>One feature of changing attitudes was the 1576 Poor Relief Act, where Parliament recognised genuine unemployment and ordered parishes to supply wool and flax for wages.</p>",
@@ -21320,7 +21320,7 @@
             "qCode": "Q1 1(d)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT3 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of Drake’s circumnavigation of the globe. [2 marks]",
             "model": "<p>One feature of Drake’s 1577–80 circumnavigation was plundering Spain’s unguarded Pacific coast aboard the Golden Hind, capturing £400,000 in treasure and yielding backers a 4,700% return.</p>",
@@ -21348,7 +21348,7 @@
             "qCode": "Q1 1(f)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Feature Drill (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT3 Feature Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the increase in vagabondage in early Elizabethan England. [2 marks]",
             "model": "<p>One feature of rising vagabondage was eviction through enclosure for sheep farming, which needed barely one-tenth the labour of grain, driving displaced workers toward towns.</p>",
@@ -21376,7 +21376,7 @@
             "qCode": "Blueprint A",
             "type": "explain_why_12",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Essay Blueprint (p. 35)",
+            "workbook_badge": "In Printed Workbook • KT3 Essay Blueprint (p. 12)",
             "workbook_source": "capstone",
             "question": "Explain why English sailors went on voyages of exploration in the years 1558–88. [12 marks]",
             "stimulus": [
@@ -21415,7 +21415,7 @@
             "qCode": "Blueprint B",
             "type": "essay_16",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Essay Blueprint (p. 35)",
+            "workbook_badge": "In Printed Workbook • KT3 Essay Blueprint (p. 12)",
             "workbook_source": "capstone",
             "question": "‘Education in the home and schools changed very little in early Elizabethan England.’ How far do you agree? Explain your answer. [16 marks]",
             "stimulus": [
@@ -21454,7 +21454,7 @@
             "qCode": "Mini-Mock 1(a)",
             "type": "feature_2m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Describe one feature of the drive to expand trade in the Elizabethan era. [2 marks]",
             "model": "<p>One feature of the drive to expand trade was forming joint-stock companies, pooling investors’ money to share the high cost and risk of reaching Asian and American markets.</p>",
@@ -21482,7 +21482,7 @@
             "qCode": "Mini-Mock Q2",
             "type": "explain_why_12",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 14–15)",
             "workbook_source": "capstone",
             "question": "Explain why the first settlement in Virginia failed. [12 marks]",
             "stimulus": [

@@ -695,9 +695,14 @@ function extractDeliveryPlan(lesson) {
             const time = cleanText(p.time || p.phase?.match(/\(([^)]+)\)/)?.[1] || '10m');
             const label = cleanText(
               p.label || (p.phase ? p.phase.replace(/\s*\([^)]*\)\s*$/, '') : 'Phase')
-            ).replace(/^Phase\s*\d+\s*:\s*/i, '');
+            )
+              .replace(/^Phase\s*\d+\s*:\s*/i, '')
+              .replace(/\bHinge Check\b/gi, 'Quick Check')
+              .replace(/\bHinge Question\b/gi, 'Class Discussion');
             const inst = condense(
-              p.instruction || p.activity || p.description || p.text || '',
+              (p.instruction || p.activity || p.description || p.text || '')
+                .replace(/\bHinge Check\b/gi, 'Quick Check')
+                .replace(/\bHinge Question\b/gi, 'Class Discussion'),
               122
             );
             return { time, label, inst };
@@ -711,7 +716,7 @@ function extractDeliveryPlan(lesson) {
       { time: '00–08m', label: 'Spaced Retrieval', inst: 'Complete 5-question Do Now retrieving prior lesson & unit knowledge.' },
       { time: '08–26m', label: 'Narrative & Spine 1–3', inst: `Read Blocks 1–3 aloud and complete Verso ${spineLabel} Stages 1–3.` },
       { time: '26–42m', label: 'Source Scrutiny', inst: 'Examine Sources A–C in pairs and model concise 1–2 sentence inferences.' },
-      { time: '42–50m', label: 'Hinge Check', inst: 'Run whole-class diagnostic Hinge Question check before Lesson 2.' },
+      { time: '42–50m', label: 'Quick Check', inst: 'Run whole-class diagnostic Class Discussion check before Lesson 2.' },
     ]),
     l2: formatLessonCard(dp.lesson_2, 'Lesson 2: Stages 4–5, Sources D–E & Extended Writing (50 mins)', [
       { time: '00–06m', label: 'Oral Recap', inst: 'Cold-call Stage 1–3 causal links and key vocabulary terms.' },
@@ -1303,7 +1308,7 @@ function renderEnquiryCribPage(enriched, lesson, idx, pageNum, totalPages) {
         </div>
         <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
           <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
-            <div class="card-heading" style="color:#92400e;">${unitId === 'crime_punishment' ? 'Targeted Diagnostic Class Discussion / Quick Check' : 'Targeted Diagnostic Hinge Question'}</div>
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
             <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;${escapeHtml(hm.hingeQuestion)}&rdquo;</div>
             <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> ${escapeHtml(hm.hingeGuidance)}</div>
           </div>

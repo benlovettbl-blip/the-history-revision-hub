@@ -1554,7 +1554,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Sources A and B to test why Yalta’s \"Declaration on Liberated Europe\" masked conflict over Poland.",
                 "instruction": "Interrogate Sources A and B to test why Yalta’s \"Declaration on Liberated Europe\" masked conflict over Poland."
               }
@@ -1825,7 +1825,7 @@ export default {
             }
           }
         ],
-        "takeaway": "Once Nazi Germany fell in May 1945, rival capitalist and communist beliefs, Truman’s tougher approach, and the American atomic bomb turned wartime allies into bitter rivals over Poland and Germany.",
+        "takeaway": "Once Nazi Germany fell in May 1945, rival capitalist and communist beliefs, Truman’s tougher approach, and the American atomic bomb turned wartime allies into bitter rivals over Poland and Germany. The US atomic bomb soured US-Soviet relations at Potsdam.",
         "spokenTakeaway": "Once Nazi Germany fell in May 1945, rival capitalist and communist beliefs, Truman’s tougher approach, and the American atomic bomb turned wartime allies into bitter rivals over Poland and Germany.",
         "vocab": [
           {
@@ -3049,7 +3049,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Check on Containment (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source D (Truman before Congress) to distinguish containment from rollback.",
                 "instruction": "Interrogate Source D (Truman before Congress) to distinguish containment from rollback."
               }
@@ -3316,7 +3316,7 @@ export default {
             }
           }
         ],
-        "takeaway": "Between 1946 and 1949, Europe hardened into two rival blocs: the Truman Doctrine and Marshall Plan pledged US protection and money to the West while Cominform and Comecon locked Eastern Europe to Moscow.",
+        "takeaway": "Between 1946 and 1949, Europe hardened into two rival blocs: the Truman Doctrine and Marshall Plan pledged US protection and money to the West while Cominform and Comecon locked Eastern Europe to Moscow. Truman’s Doctrine hardened US-Soviet relations and Germany’s division into zones.",
         "spokenTakeaway": "Between 1946 and 1949, Europe hardened into two rival blocs: the Truman Doctrine and Marshall Plan backed the West while Cominform and Comecon locked Eastern Europe to Moscow.",
         "vocab": [
           {
@@ -4528,7 +4528,7 @@ export default {
               {
                 "phase": "Phase 4: Source B Propaganda Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Evaluate Gail Halvorsen (\"Candy Bomber\") to explain why Stalin’s blockade backfired diplomatically.",
                 "instruction": "Evaluate Gail Halvorsen (\"Candy Bomber\") to explain why Stalin’s blockade backfired diplomatically."
               }
@@ -5869,7 +5869,7 @@ export default {
             "qCode": "Q1 Drill 1",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of the Long and Novikov telegrams (1946). [4 marks]",
             "model": "<p>One consequence of the Long and Novikov telegrams in 1946 was a sharp hardening of mutual superpower distrust that ended wartime cooperation. Kennan’s Long Telegram (February 1946) convinced President Truman that the USSR sought to destroy rival capitalist power and had to be met with firm containment, while Novikov’s September 1946 telegram convinced Stalin that America sought \"world supremacy\", accelerating Moscow’s creation of Eastern European satellite states.</p>",
@@ -5904,7 +5904,7 @@ export default {
             "qCode": "Q1 Drill 2",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of Cominform (1947) and Comecon (1949). [4 marks]",
             "model": "<p>One consequence of establishing Cominform (September 1947) and Comecon (January 1949) was the strict political and economic binding of Eastern Europe’s satellite states to Moscow. Stalin used Cominform to enforce ideological obedience—expelling Tito’s independent Yugoslavia in 1948—while Comecon barred satellite governments from accepting American Marshall Aid and redirected their trade exclusively around Soviet industrial priorities.</p>",
@@ -5939,7 +5939,7 @@ export default {
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Explain two consequences of the formation of the Warsaw Pact (1955). [8 marks]",
             "model": "<p>One consequence of the formation of the Warsaw Pact in May 1955 was the permanent division of Europe into two armed military blocs facing each other across the Iron Curtain. Formed in direct response to West Germany joining NATO, the treaty placed the armed forces of seven Eastern European satellite states under unified Soviet military command, increasing tension and accelerating the conventional and nuclear arms race.</p><p>A second consequence was that the Warsaw Pact gave Moscow a legal and military mechanism to enforce Communist control inside Eastern Europe itself. When Hungarian Prime Minister Imre Nagy announced on 1 November 1956 that Hungary would withdraw from the Warsaw Pact and become neutral, Khrushchev used the alliance’s strategic security to justify sending over 1,000 tanks into Budapest on 4 November to crush the uprising.</p>",
@@ -6019,7 +6019,7 @@ export default {
               {
                 "phase": "Phase 4: Source C Dawn Broadcast Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Analyse Nagy’s 05:20 am 4 November radio appeal (Source C) alongside Budapest street fighting (Source D).",
                 "instruction": "Analyse Nagy’s 05:20 am 4 November radio appeal (Source C) alongside Budapest street fighting (Source D)."
               }
@@ -7551,7 +7551,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Khrushchev’s 1958 Ultimatum (Source A) with JFK’s post-Vienna reflection (Source B).",
                 "instruction": "Compare Khrushchev’s 1958 Ultimatum (Source A) with JFK’s post-Vienna reflection (Source B)."
               }
@@ -7818,7 +7818,7 @@ export default {
             }
           }
         ],
-        "takeaway": "Unable to drive Western troops out of West Berlin without risking war, Khrushchev sealed the city with the Berlin Wall in August 1961—halting East Germany’s refugee crisis and easing the threat of war at huge propaganda cost.",
+        "takeaway": "Unable to drive Western troops out of West Berlin without risking war, Khrushchev sealed the city with the Berlin Wall in August 1961—halting East Germany’s refugee crisis and easing the threat of war at huge propaganda cost. The Berlin Wall hardened US-Soviet relations and drew international outrage.",
         "spokenTakeaway": "Unable to force Western troops out of West Berlin without risking war, Khrushchev built the Berlin Wall in August 1961—ending the refugee crisis and stabilising Europe at huge propaganda cost.",
         "vocab": [
           {
@@ -9089,7 +9089,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Analyse Castro in 1959 (Source A), San Cristóbal U-2 plate (Source B), and US Navy quarantine (Source C).",
                 "instruction": "Analyse Castro in 1959 (Source A), San Cristóbal U-2 plate (Source B), and US Navy quarantine (Source C)."
               }
@@ -10568,7 +10568,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Source Check — Action Programme vs Two Thousand Words (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Action Programme) with Source B (Vaculík) to see how free press pushed reform beyond Dubček’s control.",
                 "instruction": "Compare Source A (Action Programme) with Source B (Vaculík) to see how free press pushed reform beyond Dubček’s control."
               }
@@ -12065,7 +12065,7 @@ export default {
             "qCode": "Q1 Drill 1",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of Khrushchev’s Berlin ultimatum (1958). [4 marks]",
             "model": "<p>One consequence of Khrushchev’s November 1958 Berlin ultimatum was a three-year series of high-stakes superpower summit meetings between 1959 and 1961. Because neither Eisenhower nor Khrushchev wanted nuclear war over West Berlin, foreign ministers met at Geneva (May 1959) and the two leaders met personally at Camp David (September 1959), where Khrushchev temporarily withdrew his six-month deadline ahead of the 1960 Paris and 1961 Vienna summits.</p>",
@@ -12100,7 +12100,7 @@ export default {
             "qCode": "Q1 Drill 2",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of Kennedy’s visit to West Berlin in 1963. [4 marks]",
             "model": "<p>One consequence of Kennedy’s June 1963 visit to West Berlin was a major Cold War propaganda triumph for the West alongside reassurance for West Berliners. Addressing hundreds of thousands of cheering citizens with the words \"Ich bin ein Berliner\", Kennedy contrasted democratic freedom with a Communist system that had to build a concrete wall to keep its own people in, reaffirming that the USA would permanently defend West Berlin.</p>",
@@ -12135,7 +12135,7 @@ export default {
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Explain two consequences of the construction of the Berlin Wall in 1961. [8 marks]",
             "model": "<p>One consequence of the construction of the Berlin Wall from 13 August 1961 was an immediate end to East Germany’s crippling refugee \"brain drain\" at terrible human cost. By sealing the 43km border through Berlin with barbed wire, concrete slabs, watchtowers, and armed guards, the GDR stopped the exodus that had cost nearly three million citizens since 1949, stabilising East Germany’s economy while splitting families and killing over 130 escapees.</p><p>A second consequence was that the Wall paradoxically reduced the immediate danger of superpower war over Berlin while handing the West a lasting propaganda victory. As President Kennedy remarked that \"a wall is a hell of a lot better than a war\", Khrushchev abandoned his ultimatum to expel Western troops from West Berlin, while Kennedy’s June 1963 speech used the Wall worldwide as proof of Communist failure.</p>",
@@ -12170,7 +12170,7 @@ export default {
             "qCode": "Q2 (Mini-Mock)",
             "type": "narrative_8",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (pp. 42–44)",
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 15)",
             "workbook_source": "capstone",
             "question": "Write a narrative account analysing the key events in superpower relations over Cuba in the years 1959–62. [8 marks]",
             "stimulus": [
@@ -12254,7 +12254,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Visual & Biographical Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Examine Sources A and B to explain why Moscow used gradual \"normalisation\" rather than executing Dubček.",
                 "instruction": "Examine Sources A and B to explain why Moscow used gradual \"normalisation\" rather than executing Dubček."
               }
@@ -12521,7 +12521,7 @@ export default {
             }
           }
         ],
-        "takeaway": "The August 1968 invasion and Brezhnev Doctrine locked Eastern Europe under strict Soviet control until 1989: the USA condemned the attack without risking war, yet Soviet force fractured Communist unity worldwide.",
+        "takeaway": "The August 1968 invasion and Brezhnev Doctrine locked Eastern Europe under strict Soviet control until 1989: the USA condemned the attack without risking war, yet Soviet force fractured Communist unity worldwide. International anger met Moscow’s crackdown in Czechoslovakia.",
         "spokenTakeaway": "The 1968 invasion and Brezhnev Doctrine locked Eastern Europe under strict Soviet control until 1989: the USA offered only verbal protest, yet Soviet tanks split Communist parties worldwide.",
         "vocab": [
           {
@@ -13797,7 +13797,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Source Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Sources A–C to compare legal arms limits (ABM Treaty) against symbolic space cooperation (Apollo–Soyuz).",
                 "instruction": "Interrogate Sources A–C to compare legal arms limits (ABM Treaty) against symbolic space cooperation (Apollo–Soyuz)."
               }
@@ -15340,7 +15340,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Source Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Evaluate Carter’s State of the Union (Source B) alongside the 1980 Moscow boycott map (Source C).",
                 "instruction": "Evaluate Carter’s State of the Union (Source B) alongside the 1980 Moscow boycott map (Source C)."
               }
@@ -16816,7 +16816,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Sources A (Afghanistan withdrawal) and B (Geneva Joint Statement) to test how domestic reform drove foreign conciliation.",
                 "instruction": "Interrogate Sources A (Afghanistan withdrawal) and B (Geneva Joint Statement) to test how domestic reform drove foreign conciliation."
               }
@@ -18322,7 +18322,7 @@ export default {
             "qCode": "Q1 Drill 1",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of SALT 1 (1972). [4 marks]",
             "model": "<p>One consequence of SALT 1 in May 1972 was the first formal superpower cap on strategic nuclear launchers alongside major symbolic momentum for détente. By restricting both the USA and USSR to two Anti-Ballistic Missile (ABM) sites each and freezing ICBM and submarine launcher numbers for five years, Nixon and Brezhnev slowed the strategic arms race and paved the way for reciprocal Moscow–Washington summits (though MIRV warheads remained unrestricted).</p>",
@@ -18357,7 +18357,7 @@ export default {
             "qCode": "Q1 Drill 2",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of the Olympic boycotts (1980 and 1984). [4 marks]",
             "model": "<p>One consequence of the 1980 Moscow and 1984 Los Angeles Olympic boycotts was the public politicisation of global sport that symbolised the deep freeze of the \"Second Cold War\". After the USA led over 60 nations in boycotting the 1980 Moscow Games over the Soviet invasion of Afghanistan—denying Moscow a global propaganda showcase—the USSR led 14 Eastern Bloc states in a retaliatory boycott of the 1984 Los Angeles Olympics, underscoring collapsed superpower diplomacy.</p>",
@@ -18392,7 +18392,7 @@ export default {
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Explain two consequences of the Soviet invasion of Afghanistan (1979). [8 marks]",
             "model": "<p>One consequence of the Soviet invasion of Afghanistan in December 1979 was the immediate collapse of 1970s détente and severe American diplomatic and economic retaliation. Outraged by Soviet intervention to install Babrak Karmal, President Jimmy Carter withdrew SALT 2 from the US Senate, proclaimed the January 1980 Carter Doctrine pledging military force to defend the Persian Gulf, imposed a US grain embargo, and led over 60 countries in boycotting the 1980 Moscow Olympics.</p><p>A second consequence was a costly decade-long guerrilla war (\"the USSR’s Vietnam\") that drained the stagnant Soviet economy and weakened Red Army morale. Backed by CIA funds and Stinger anti-aircraft missiles under Operation Cyclone, Islamic Mujahideen fighters inflicted ~15,000 Soviet deaths and cost Moscow billions of roubles a year—convincing Mikhail Gorbachev that the USSR had to withdraw by 1989 and cut Cold War arms spending.</p>",
@@ -18472,7 +18472,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Sources A (\"Sinatra Doctrine\"), B (Brandenburg Gate Wall crowds), and C (Alliances map) to explain why 1989 differed from 1956 and 1968.",
                 "instruction": "Interrogate Sources A (\"Sinatra Doctrine\"), B (Brandenburg Gate Wall crowds), and C (Alliances map) to explain why 1989 differed from 1956 and 1968."
               }
@@ -18739,7 +18739,7 @@ export default {
             "spoken": "With Soviet republics declaring independence, Mikhail Gorbachev resigned on Christmas Day 1991, lowering the Soviet flag over the Kremlin for the last time."
           }
         ],
-        "takeaway": "Gorbachev’s refusal to send Soviet tanks under the Sinatra Doctrine unleashed peaceful 1989 revolutions that tore down the Berlin Wall, before the Soviet Union’s own collapse ended the Warsaw Pact and Cold War by December 1991.",
+        "takeaway": "Gorbachev’s refusal to send Soviet tanks under the Sinatra Doctrine unleashed peaceful 1989 revolutions that tore down the Berlin Wall, before the Soviet Union’s own collapse ended the Warsaw Pact and Cold War by December 1991. Loosening Moscow’s grip across Eastern Europe ended Soviet rule and accelerated bringing about the end of the Warsaw Pact.",
         "spokenTakeaway": "Gorbachev’s refusal to use tanks under the Sinatra Doctrine unleashed peaceful 1989 revolutions that tore down the Berlin Wall, before the Soviet Union’s collapse ended the Warsaw Pact by 1991.",
         "vocab": [
           {

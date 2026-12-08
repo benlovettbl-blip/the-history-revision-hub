@@ -2051,7 +2051,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Thematic baseline (c.1000–1066): Anglo-Saxon justice relied on collective village policing (tithings and the hue and cry), Christian trials by ordeal, and Wergild compensation—a local community model that shaped continuity even after 1066.",
+        "takeaway": "Thematic baseline (c.1000–1066): Anglo-Saxon justice relied on collective village policing (tithings and the hue and cry), Christian trials by ordeal, and Wergild compensation—a local community model that shaped continuity even after 1066. Anglo-Saxon law enforcement relied on local communities.",
         "spokenTakeaway": "Before 1066, Anglo-Saxon justice relied on village tithings, the hue and cry, church trials by ordeal, and Wergild compensation—creating the community policing baseline that lasted for centuries.",
         "vocab": [
           {
@@ -3375,7 +3375,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Thematic verdict (1066–c.1150): Royal authority drove huge changes—Forest Laws, Murdrum fines, trial by combat, and ending the Wergild—yet day-to-day village policing kept strong Anglo-Saxon continuity.",
+        "takeaway": "Thematic verdict (1066–c.1150): Royal authority drove huge changes—Forest Laws, Murdrum fines, trial by combat, and ending the Wergild—yet day-to-day village policing kept strong Anglo-Saxon continuity. Shifting crime definitions after the Norman Conquest placed fresh emphasis on deterrence in law enforcement.",
         "spokenTakeaway": "After 1066, Norman kings transformed royal authority with Forest Laws, Murdrum fines, trial by combat, and ending the Wergild—yet everyday village policing kept strong Anglo-Saxon continuity.",
         "vocab": [
           {
@@ -7360,7 +7360,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Thematic verdict (c.1500–1671): While everyday theft and assault showed continuity, Tudor religious swings fused heresy with treason, James I ended Sanctuary (1623), and new taxes plus enclosures sparked smuggling and poaching.",
+        "takeaway": "Thematic verdict (c.1500–1671): While everyday theft and assault showed continuity, Tudor religious swings fused heresy with treason, James I ended Sanctuary (1623), and new taxes plus enclosures sparked smuggling and poaching. Tudor law enforcement still depended heavily on local communities.",
         "spokenTakeaway": "Between 1500 and 1700, everyday crimes against people and property stayed familiar, yet Tudor religious swings fused heresy with treason, James the First abolished Sanctuary in 1623, and new taxes sparked smuggling.",
         "vocab": [
           {
@@ -11354,7 +11354,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Thematic verdict (1542–1700): Civil War court collapse, Puritan fears, poverty, and Matthew Hopkins drove the 1645–47 hanging surge—until returning judges and 1660 Royal Society science ended witch hangings by 1685.",
+        "takeaway": "Thematic verdict (1542–1700): Civil War court collapse, Puritan fears, poverty, and Matthew Hopkins drove the 1645–47 hanging surge—until returning judges and 1660 Royal Society science ended witch hangings by 1685. War and economic panic explain the intensity of witch-hunts and the punishment of those convicted.",
         "spokenTakeaway": "Between 1645 and 1647, Civil War court collapse, Puritan fears, poverty, and Matthew Hopkins sent scores of convicted witches to the gallows by hanging—before returning judges and Royal Society science ended the craze.",
         "vocab": [
           {
@@ -15349,7 +15349,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Thematic verdict (1749–1885): Starting with the Fielding brothers’ 1749 Bow Street Runners, Sir Robert Peel built the unarmed 1829 Metropolitan Police—made compulsory nationwide in 1856 and joined by plain-clothes CID in 1878.",
+        "takeaway": "Thematic verdict (1749–1885): Starting with the Fielding brothers’ 1749 Bow Street Runners, Sir Robert Peel built the unarmed 1829 Metropolitan Police—made compulsory nationwide in 1856 and joined by plain-clothes CID in 1878. Robert Peel’s contribution to penal reform transformed policing alongside Pentonville prison in the mid nineteenth century.",
         "spokenTakeaway": "Between 1749 and 1885, policing transformed from unpaid parish watchmen to the Fieldings’ Bow Street Runners, Robert Peel’s 1829 Metropolitan Police, compulsory national forces in 1856, and plain-clothes CID in 1878.",
         "vocab": [
           {
@@ -19376,7 +19376,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Thematic verdict (1901–present): Modern policing transformed crime detection through 1901 fingerprints, 1937 999 calls, the 1974 PNC, and 1984 DNA profiling—yet still relied on community partnerships like 1982 Neighbourhood Watch.",
+        "takeaway": "Thematic verdict (1901–present): Modern policing transformed crime detection through 1901 fingerprints, 1937 999 calls, the 1974 PNC, and 1984 DNA profiling—yet still relied on community partnerships like 1982 Neighbourhood Watch. Modern law enforcement mixed Neighbourhood Watch in local communities with specialised treatment of young offenders.",
         "spokenTakeaway": "Since 1900, British policing has been revolutionised by fingerprints, 999 emergency calls, the Police National Computer, and 1984 DNA profiling—yet still depends on specialist detectives and community partnerships like Neighbourhood Watch.",
         "vocab": [
           {
@@ -20716,7 +20716,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Thematic verdict (1902–present): Authorities moved from harsh 1916 military tribunals to fairer 1939 civilian tribunals for Conscientious Objectors, while penal policy shifted from silent hard labour to Borstals (1902), open prisons (1933), and non-custodial sentences.",
+        "takeaway": "Thematic verdict (1902–present): Authorities moved from harsh 1916 military tribunals to fairer 1939 civilian tribunals for Conscientious Objectors, while penal policy shifted from silent hard labour to Borstals (1902), open prisons (1933), and non-custodial sentences. Pacifists faced changing public attitudes across both the First and Second World Wars.",
         "spokenTakeaway": "Since 1900, government policy grew steadily more humane—shifting from harsh 1916 military tribunals to civilian tribunals in 1939, ending prison hard labour in 1948, and expanding Borstals, open prisons, and non-custodial sentences.",
         "vocab": [
           {
@@ -23596,7 +23596,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Whitechapel source focus (c.1870–c.1900): Overcrowded rookeries, unaffordable 3s–6s Peabody flats, harsh workhouse casual wards, and Charles Booth’s 1889 poverty survey show direct links between slum poverty and survival crime—cross-reference Booth with census returns and workhouse logs.",
+        "takeaway": "Whitechapel source focus (c.1870–c.1900): Overcrowded rookeries, unaffordable 3s–6s Peabody flats, harsh workhouse casual wards, and Charles Booth’s 1889 poverty survey show direct links between slum poverty and survival crime—cross-reference Booth with census returns and workhouse logs. Attempts to improve housing and workhouse provision for the poor shaped daily life in Whitechapel as an inner city area.",
         "spokenTakeaway": "In Whitechapel, crowded rookeries, unaffordable Peabody flats, harsh workhouses, and Charles Booth’s 1889 survey reveal stark links between slum poverty and crime—best tested by cross-referencing Booth with census returns and workhouse records.",
         "vocab": [
           {
@@ -25113,7 +25113,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Whitechapel source focus (c.1870–c.1900): Casual dock and sweatshop jobs, 8,500 doss-house beds, Irish migration amid Fenian fears, and over 30,000 Jewish refugees created a shifting, tense district—test eye-witness accounts against census, employment, and police logs.",
+        "takeaway": "Whitechapel source focus (c.1870–c.1900): Casual dock and sweatshop jobs, 8,500 doss-house beds, Irish migration amid Fenian fears, and over 30,000 Jewish refugees created a shifting, tense district—test eye-witness accounts against census, employment, and police logs. The level of poverty, prevalence of lodging houses, changing patterns of migration, and settlement from Ireland marked Whitechapel.",
         "spokenTakeaway": "In Whitechapel, irregular dock and sweatshop wages, 8,500 shifting lodging-house beds, Irish migration, and over 30,000 Jewish refugees created a crowded, tense neighbourhood—best checked via census returns, job records, and police logs.",
         "vocab": [
           {
@@ -26646,7 +26646,7 @@ const crimePunishmentData = {
             }
           }
         ],
-        "takeaway": "Whitechapel source focus (1877–1890): Thin manpower (~575 H Division officers), Sir Charles Warren’s 1887 Bloody Sunday clash, dark rookery alleys, and gangs, pubs, and antisemitic disorder crippled policing—contrast Punch satire with Leman Street police logs.",
+        "takeaway": "Whitechapel source focus (1877–1890): Thin manpower (~575 H Division officers), Sir Charles Warren’s 1887 Bloody Sunday clash, dark rookery alleys, and gangs, pubs, and antisemitic disorder crippled policing—contrast Punch satire with Leman Street police logs. The organisation of policing in this slum area suffered from rising antisocial behaviour, violent demonstrations, and problems caused by the need for Metropolitan Police cooperation.",
         "spokenTakeaway": "In Whitechapel, thin H Division numbers, Sir Charles Warren’s 1887 Bloody Sunday crackdown, dark rookery alleys, and entrenched gangs, pubs, and protests made beat policing intensely difficult—best judged by pairing Punch satire with Leman Street logs.",
         "vocab": [
           {
@@ -28238,7 +28238,7 @@ const crimePunishmentData = {
             "spoken": "The red-ink Dear Boss hoax is unreliable on the killer’s identity, yet highly useful evidence of press disruption; follow up handbills through MEPO 3 CID files."
           }
         ],
-        "takeaway": "Whitechapel source focus (1888–1900): Without fingerprints or DNA, Inspector Abberline’s 80,000 handbills, interviews, and photos hit Met–City rivalry, 300+ press hoaxes, and Vigilance Committee noise—match local and national archives to every enquiry gap.",
+        "takeaway": "Whitechapel source focus (1888–1900): Without fingerprints or DNA, Inspector Abberline’s 80,000 handbills, interviews, and photos hit Met–City rivalry, 300+ press hoaxes, and Vigilance Committee noise—match local and national archives to every enquiry gap. Dealing with the crimes of Jack the Ripper brought added media problems across the regional context, exposing the working of the Metropolitan Police and the quality of police recruits. Pupils practise local and national source types by formulating targeted follow-up questions and selecting relevant archival records.",
         "spokenTakeaway": "In 1888, without fingerprints or DNA, Inspector Abberline’s handbills, sketches, and interviews were hampered by Met-and-City rivalry, hundreds of press hoaxes, and Vigilance Committee interference—making careful choice of local and national sources essential.",
         "vocab": [
           {

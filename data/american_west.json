@@ -3947,7 +3947,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "inWorkbook": true,
+            "inWorkbook": false,
             "question": "1(b). Explain one consequence of setting up vigilance committees in the 1850s. [4 marks]",
             "prompt": "State one consequence (breaking the Sydney Ducks gang OR undermining legal due process/lynching minorities) -> add San Francisco 1851/1856 detail -> explain the wider impact.",
             "examiner_tip": "Make sure Q1(b) analyses the IMPACT of Vigilance Committees rather than repeating why San Francisco was lawless in the first place! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
@@ -3976,7 +3976,8 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Specific detail on 1851/1856 committees, Fort Gunnybags, and Sydney Ducks linked clearly to the spread of extra-legal justice."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
           },
           {
             "tariff": "8 marks",
@@ -5333,7 +5334,7 @@
             "qCode": "Q1 Drill 1",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of the belief in Manifest Destiny in the 1840s. [4 marks]",
             "model": "<p>One consequence of the belief in Manifest Destiny—coined by John O’Sullivan in 1845—was that tens of thousands of white pioneers felt morally and religiously justified in migrating across Indigenous lands to settle Oregon and California. Convinced God intended Americans to populate and Christianise the continent from coast to coast, settlers and politicians dismissed Plains hunting grounds as unused wilderness and dismantled the 1834 Permanent Indian Frontier.</p>",
@@ -5368,7 +5369,7 @@
             "qCode": "Q1 Drill 2",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of the Donner Party disaster (1846–47). [4 marks]",
             "model": "<p>One consequence of the Donner Party disaster in 1846–47—when eighty-one migrants took the unverified Hastings Cutoff and became trapped in Sierra Nevada blizzards at Donner Pass, where nearly half died—was a stark warning to future pioneers about preparation. Subsequent wagon trains avoided untested shortcuts, left Independence, Missouri promptly in April for spring grass, and made sure to cross western mountains before November snows hit.</p>",
@@ -5403,7 +5404,7 @@
             "qCode": "Q2 (Mini-Mock)",
             "type": "narrative_8",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
+            "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 15)",
             "workbook_source": "capstone",
             "question": "Write a narrative account analysing the key events of the Mormon migration in the years 1846–47. [8 marks]",
             "stimulus": [
@@ -9401,7 +9402,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "inWorkbook": true,
+            "inWorkbook": false,
             "question": "1(b). Explain one consequence of increases in federal government influence on law and order in the West by 1876. [4 marks]",
             "prompt": "State one consequence (closing outlaw sanctuaries in unorganised territories like Indian Territory) -> cite Judge Parker at Fort Smith & 200 US Deputy Marshals including Bass Reeves (1875) -> explain impact.",
             "examiner_tip": "Judge Isaac Parker + US Deputy Marshal Bass Reeves (3,000+ arrests across Indian Territory from 1875) is gold-standard evidence for \"increases in federal government influence\"! Focus strictly on aftermath/consequence rather than event description (0 SPaG on Paper 2).",
@@ -9430,7 +9431,8 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Directly addresses the specification phrase with rich historical precision."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
           },
           {
             "tariff": "8 marks",
@@ -10849,7 +10851,7 @@
                 "title": "1/4 Simple Statement",
                 "score": "1 / 4 Marks",
                 "level": "Level 1",
-                "text": "One consequence of gold prospecting in 1874 in Pahá Sápa (the Black Hills) was that thousands of white gold miners entered Sioux land and caused war.",
+                "text": "One consequence of 1874 gold prospecting in Pahá Sápa (the Black Hills) was that thousands of white miners entered Sioux land and sparked war.",
                 "verdict": "AO1 (1 mark) • AO2 (0 marks). Simple general statement lacking treaty and ultimatum details."
               },
               "tier_2m": {
@@ -10875,7 +10877,7 @@
             "qCode": "Q1 Drill 1",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of the Timber Culture Act (1873). [4 marks]",
             "model": "<p>One consequence of the Timber Culture Act (1873) was that Plains homesteaders could double their holdings from 160 to 320 acres free of charge if they planted 40 acres of trees (later reduced to ten) as windbreaks. Although drought killed millions of saplings and speculators abused claims, larger 320-acre plots made dry farming far more viable for struggling prairie families.</p>",
@@ -10910,7 +10912,7 @@
             "qCode": "Q1 Drill 2",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of Little Crow’s War (1862). [4 marks]",
             "model": "<p>One consequence of Little Crow’s War in Minnesota in 1862—after over 600 settlers and soldiers died in clashes sparked by starvation and withheld annuities—was harsh federal retribution and forced expulsion of the Santee Dakota. Although President Lincoln commuted 265 death sentences, he approved hanging 38 Dakota men at Mankato before surviving families were expelled from Minnesota onto the barren Crow Creek reservation.</p>",
@@ -10945,7 +10947,7 @@
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Explain two consequences of the Homestead Act (1862). [8 marks]",
             "model": "<p>One consequence of the 1862 Homestead Act was a major surge in diverse family settlement that populated the central Great Plains with independent farms. Offering 160 acres of public land for a $10 filing fee to any citizen or intended citizen—including single women, European immigrants, and formerly enslaved African Americans after 1865—the Act settled six million acres in Nebraska and Kansas by 1876, turning open prairie into fenced farm counties.</p><p>A second consequence was widespread land speculation alongside high early failure rates on arid western plots. Because 160 dry acres was too small to support a family and starting a farm still cost nearly $1,000, over half of early homesteaders abandoned their plots before proving up five years’ residence. Consequently, wealthy land speculators and cattlemen exploited dummy claimants to snap up prime riverfront land cheaply.</p>",
@@ -16266,7 +16268,7 @@
             "qCode": "Q1 Drill 2",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
+            "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
             "question": "Explain one consequence of the Oklahoma Land Rush of 1893. [4 marks]",
             "model": "<p>One consequence of the Oklahoma Land Rush on 16 September 1893 was the rapid loss of eight million acres of the Cherokee Outlet inside Indian Territory to white settlement. As 100,000 settlers stampeded across land stripped from Native nations and prepared for allotment, new farms and towns filled the last major unassigned tract—confirming the US Census Bureau’s 1890 verdict that the \"Indian Frontier\" had permanently closed.</p>",
@@ -16301,7 +16303,7 @@
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 41)",
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
             "question": "Explain two consequences of the winter of 1886–87 for the cattle industry. [8 marks]",
             "model": "<p>One consequence of the catastrophic winter of 1886–87 (\"the Great Die-Up\")—in which -55°C blizzards followed summer drought on overstocked pastures—was widespread bankruptcy that ended open-range ranching. With 15% to 50% of northern herds freezing to death piled against barbed-wire drift fences, eastern and British investors pulled their money out and giant speculative cattle companies collapsed.</p><p>A second consequence was a permanent shift to smaller, fenced ranches raising higher-quality pedigree cattle alongside transformed cowboy work. Surviving ranchers enclosed pastures with barbed wire, installed steel windmills, and harvested winter hay for Hereford and Aberdeen Angus stock, turning former trail cowboys into salaried ranch hands who mended fences, mowed hayfields, and patrolled boundaries.</p>",
@@ -16336,7 +16338,7 @@
             "qCode": "Q2 (Mini-Mock)",
             "type": "narrative_8",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (pp. 42–44)",
+            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 15)",
             "workbook_source": "capstone",
             "question": "Write a narrative account analysing the key events of the Johnson County War in 1892. [8 marks]",
             "stimulus": [

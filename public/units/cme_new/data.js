@@ -720,7 +720,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (McMahon’s exclusion of land “west of the districts of Damascus”) with Source B (the straight imperial borders of the Sykes-Picot map) to test why Palestine became contested before 1918.",
                 "instruction": "Compare Source A (McMahon’s exclusion of land “west of the districts of Damascus”) with Source B (the straight imperial borders of the Sykes-Picot map) to test why Palestine became contested before 1918."
               }
@@ -2188,7 +2188,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (Bergen-Belsen survivors, 1945) and Source B (Jewish leaders detained at Latrun after Operation Agatha, June 1946) to diagnose why compromise between British policing and Zionist immigration demands broke down.",
                 "instruction": "Scrutinise Source A (Bergen-Belsen survivors, 1945) and Source B (Jewish leaders detained at Latrun after Operation Agatha, June 1946) to diagnose why compromise between British policing and Zionist immigration demands broke down."
               }
@@ -2286,10 +2286,7 @@ export default {
               "question": "This woman and child survived Bergen-Belsen. Why did survivors like them put Britain under pressure over Palestine in 1945?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the Second World War ended in 1945, approximately 250,000 Jewish Holocaust survivors remained stranded in European **Displaced Persons camps**. Refusing to return to ruined towns, survivors demanded passage to Palestine. US President **Harry S. Truman** urged Britain to admit 100,000 Jewish refugees immediately. Backed by the **Jewish Agency**, Zionists campaigned for open immigration and an independent Jewish state.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian Arabs led by the **Arab Higher Committee** demanded an immediate halt to Jewish immigration and majority-rule Arab independence instead. Caught between these rival demands of Jews and Arabs across the **British Mandate**, Foreign Secretary **Ernest Bevin** kept the 1939 White Paper limit of 1,500 arrivals a month. Bevin feared an Arab revolt would threaten British oil supplies and Suez bases.</p>",
-          "image": "/images/cme_new/kt1/cme_l1_iconic_ernest_bevin.jpg",
-          "image_alt": "British Foreign Secretary Ernest Bevin seated at his desk in 1945–46",
-          "caption": "British Foreign Secretary Ernest Bevin at his desk (1945–46). Seeking to protect British oil supplies and strategic bases in the Arab world, Bevin rejected President Truman’s plea to admit 100,000 Holocaust survivors and upheld the 1,500 monthly immigration cap."
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the Second World War ended in 1945, approximately 250,000 Jewish Holocaust survivors remained stranded in European **Displaced Persons camps**. Refusing to return to ruined towns, survivors demanded passage to Palestine. US President **Harry S. Truman** urged Britain to admit 100,000 Jewish refugees immediately. Backed by the **Jewish Agency**, Zionists campaigned for open immigration and an independent Jewish state.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian Arabs led by the **Arab Higher Committee** demanded an immediate halt to Jewish immigration and majority-rule Arab independence instead. Caught between these rival demands of Jews and Arabs across the **British Mandate**, Foreign Secretary **Ernest Bevin** kept the 1939 White Paper limit of 1,500 arrivals a month. Bevin feared an Arab revolt would threaten British oil supplies and Suez bases.</p>"
         },
         {
           "title": "The Zionist Paramilitary Insurgency",
@@ -3875,7 +3872,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (rival Arab and Israeli explanations of the 15 May 1948 invasion) with Source B (the Czech-supplied Avia S-199 fighter, June 1948) to test why Arab disunity and Israeli rearmament turned the war.",
                 "instruction": "Compare Source A (rival Arab and Israeli explanations of the 15 May 1948 invasion) with Source B (the Czech-supplied Avia S-199 fighter, June 1948) to test why Arab disunity and Israeli rearmament turned the war."
               }
@@ -6166,7 +6163,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (rival readings of the February 1955 Gaza Raid) and Source B (Nasser with Nehru at Bandung and the September 1955 Czech Arms Deal) to check why Cold War conditions escalated a border clash.",
                 "instruction": "Interrogate Source A (rival readings of the February 1955 Gaza Raid) and Source B (Nasser with Nehru at Bandung and the September 1955 Czech Arms Deal) to check why Cold War conditions escalated a border clash."
               }
@@ -7858,7 +7855,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (the 1964 PLO Charter vs Prime Minister Levi Eshkol) with Source B (the Banias Spring headwater in Syrian-held territory) to test why water security sparked cross-border artillery strikes.",
                 "instruction": "Compare Source A (the 1964 PLO Charter vs Prime Minister Levi Eshkol) with Source B (the Banias Spring headwater in Syrian-held territory) to test why water security sparked cross-border artillery strikes."
               }
@@ -9694,7 +9691,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (Nasser and Eshkol on closing the Straits of Tiran) alongside Source B (the 30 May Egyptian-Jordanian Defence Pact) to test why diplomatic off-ramps closed before 5 June.",
                 "instruction": "Scrutinise Source A (Nasser and Eshkol on closing the Straits of Tiran) alongside Source B (the 30 May Egyptian-Jordanian Defence Pact) to test why diplomatic off-ramps closed before 5 June."
               }
@@ -11524,7 +11521,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (CIA post-June 1967 territorial map) with Source B (the Khartoum Resolution’s “no peace, no recognition, no negotiations” vs Israeli reactions) to diagnose diplomatic deadlock.",
                 "instruction": "Compare Source A (CIA post-June 1967 territorial map) with Source B (the Khartoum Resolution’s “no peace, no recognition, no negotiations” vs Israeli reactions) to diagnose diplomatic deadlock."
               }
@@ -11984,7 +11981,7 @@ export default {
           "image": "/images/cme_1967_occupied_territories_cia_map.png",
           "source": "/images/cme_1967_occupied_territories_cia_map.png",
           "image_alt": "Map showing Israel and the areas it captured in June 1967: the Sinai Peninsula, Gaza Strip, West Bank including East Jerusalem, and the Golan Heights.",
-          "caption": "US Central Intelligence Agency reference map of the West Bank, Gaza Strip, and Golan Heights (reflecting later post-1974/1978 UNDOF/UNIFIL disengagement lines, after Sinai’s return to Egypt was arranged—compare Source B for the June 1967 capture of all five territories including Sinai).",
+          "caption": "US Central Intelligence Agency reference map of the West Bank, Gaza Strip, and Golan Heights (reflecting later post-1974/1978 UNDOF/UNIFIL disengagement lines, after Sinai’s return to Egypt was arranged—compare the June 1967 ceasefire record for the June 1967 capture of all five territories including Sinai).",
           "desc": "US Central Intelligence Agency map of the territories captured by Israel in the Six-Day War.",
           "provenance": "US Central Intelligence Agency map, 1967 (public domain US government work).",
           "citation": "US Central Intelligence Agency / US National Archives.",
@@ -13204,7 +13201,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (Arafat photographed in battle fatigues, 1969) and Source B (three empty airliners blown up before television cameras at Dawson’s Field, 12 September 1970) on how publicity tactics backfired in Jordan.",
                 "instruction": "Interrogate Source A (Arafat photographed in battle fatigues, 1969) and Source B (three empty airliners blown up before television cameras at Dawson’s Field, 12 September 1970) on how publicity tactics backfired in Jordan."
               }
@@ -14921,7 +14918,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Nasser and Israeli commanders on the War of Attrition) with Source B (Sadat’s 1971 peace initiative vs Golda Meir’s refusal) to test why diplomatic stalemate drove Sadat to a limited war strategy.",
                 "instruction": "Compare Source A (Nasser and Israeli commanders on the War of Attrition) with Source B (Sadat’s 1971 peace initiative vs Golda Meir’s refusal) to test why diplomatic stalemate drove Sadat to a limited war strategy."
               }
@@ -17041,7 +17038,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Kissinger’s US mediation excluding Moscow) with Source B (Sadat’s 20 November 1977 Knesset appeal for “durable peace” vs Begin’s insistence on Jewish historic rights) to pinpoint the core sticking point.",
                 "instruction": "Compare Source A (Kissinger’s US mediation excluding Moscow) with Source B (Sadat’s 20 November 1977 Knesset appeal for “durable peace” vs Begin’s insistence on Jewish historic rights) to pinpoint the core sticking point."
               }
@@ -21776,7 +21773,7 @@ export default {
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (the multilateral table at Madrid, October 1991) with Source B (Shimon Peres signing the Oslo Declaration, September 1993) to explain why secret Norwegian back-channel talks succeeded where public diplomacy stalled.",
                 "instruction": "Compare Source A (the multilateral table at Madrid, October 1991) with Source B (Shimon Peres signing the Oslo Declaration, September 1993) to explain why secret Norwegian back-channel talks succeeded where public diplomacy stalled."
               }
@@ -23000,8 +22997,8 @@ export default {
             "marks": 4,
             "qCode": "Mini-Mock Q1(a)",
             "type": "4-mark",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "workbook_source": "capstone",
             "question": "Explain one consequence of US involvement in the Gulf War (1991). [4 marks]",
             "model": "<p>One consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states cut off millions of dollars in funding to the PLO, leaving a weakened Arafat needing a diplomatic breakthrough at Madrid and Oslo.</p>",
@@ -23035,8 +23032,8 @@ export default {
             "marks": 8,
             "qCode": "Mini-Mock Q3",
             "type": "8-mark-importance",
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Mini-Mock",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "workbook_source": "capstone",
             "question": "Explain the importance of changing superpower policies and the end of the Cold War for attempts to find a solution in the Middle East. [8 marks]",
             "model": "<p>First, the end of the Cold War and the collapse of the Soviet Union between 1989 and 1991 removed the military and diplomatic shield that had sustained Arab opposition to compromise. For decades, Moscow had armed and backed Arab confrontation states and the PLO; once the USSR collapsed, Arab hardliners and Yasser Arafat lost their superpower sponsor. At the same time, Arafat’s decision to back Saddam Hussein against the US-led coalition in the 1991 Gulf War cost the PLO vital financial backing from wealthy Gulf states. Consequently, changing superpower policies proved crucial for attempts to find a solution in the Middle East by stripping Arab leaders and the PLO of a viable military option and pushing them towards negotiation.</p><p>Second, the Cold War’s end left the United States with unrivalled post-war leverage to drive peace diplomacy forward without Soviet obstruction. Using that position after the 1991 Gulf War, President George H. W. Bush co-sponsored the October 1991 Madrid Peace Conference, bringing Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face for the first time. That diplomatic momentum helped pave the way for the secret Oslo backchannel, the 1993 Oslo I White House handshake under President Bill Clinton, the 1994 Israel–Jordan Peace Treaty, and 1995 Oslo II. Therefore, shifting superpower policies and the Cold War’s end transformed attempts to find a solution in the Middle East by enabling US-backed peace agreements.</p>",

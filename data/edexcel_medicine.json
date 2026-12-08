@@ -617,7 +617,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question 1 on Source A. Pupils log key takeaways on their Living Timeline."
+                "instruction": "Teacher poses Class Discussion 1 on Source A. Pupils log key takeaways on their Living Timeline."
               }
             ]
           },
@@ -1583,7 +1583,9 @@
                 "text": "<p>One way in which ideas about the cause of disease were similar was the continuing belief in <strong>miasma (poisonous air)</strong>. In the Medieval period, people believed corrupt air from decaying filth caused epidemics like the Black Death (1348). Similarly, during the Renaissance, physicians and the public continued to blame miasma for the Great Plague of 1665, carrying pomanders to ward off bad smells. Therefore, because neither period understood microscopic germs, foul air remained the dominant rational explanation for epidemic disease in both eras.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Valid similarity identified with precise historical detail from both periods and a clear explanatory link."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -1656,7 +1658,9 @@
             "bullet_points": [
               "the Church",
               "miasma"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -2391,7 +2395,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question 1 on Source A. Pupils log key takeaways on their Living Timeline."
+                "instruction": "Teacher poses Class Discussion 1 on Source A. Pupils log key takeaways on their Living Timeline."
               }
             ]
           },
@@ -3374,7 +3378,9 @@
                 "text": "<p>One way in which ideas were different was the shift from supernatural explanations to <strong>scientific bacteriology</strong>. In the Medieval period, illness was widely attributed to divine punishment from God, prompting prayers, fasting, and flagellation to appease divine wrath. In contrast, by the late nineteenth century, Louis Pasteur's 1861 Germ Theory proved that specific microscopic pathogens caused infectious disease. Therefore, understanding transitioned from an invisible religious judgment to observable biological bacteria.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Direct difference established with precise contextual evidence from both periods and clear comparative synthesis."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -3447,7 +3453,9 @@
             "bullet_points": [
               "Galen",
               "monastery hospitals"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -4165,7 +4173,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question 1 on Source A. Pupils log key takeaways on their Living Timeline."
+                "instruction": "Teacher poses Class Discussion 1 on Source A. Pupils log key takeaways on their Living Timeline."
               }
             ]
           },
@@ -5140,7 +5148,9 @@
                 "text": "<p>One way in which prevention was similar was the continued reliance on the <strong>Regimen Sanitatis</strong> to preserve individual health. In the Medieval period, physicians instructed patients to maintain humoral balance by regulating diet, exercise, and sleep according to Galenic rules. Similarly, in the Renaissance, individuals continued to follow personal regimens and use herbal purges to maintain internal equilibrium. Therefore, both eras prioritised preventative lifestyle habits to prevent the body's internal humours becoming corrupted.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Precise comparative analysis with specific historical practices from both periods."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -5213,7 +5223,9 @@
             "bullet_points": [
               "Theory of Opposites",
               "hospitals"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -5925,7 +5937,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question 1 on Source A. Pupils log key takeaways on their Living Timeline."
+                "instruction": "Teacher poses Class Discussion 1 on Source A. Pupils log key takeaways on their Living Timeline."
               }
             ]
           },
@@ -6938,7 +6950,9 @@
                 "text": "<p>One way in which hospital work was different was the shift from religious hospitality to <strong>active clinical treatment</strong>. In the Medieval period, monastic hospitals like St Bartholomew's focused on spiritual 'care rather than cure', offering rest, prayer, and warmth rather than medical cures, and routinely barring infectious patients. In contrast, by the nineteenth century, voluntary hospitals employed trained doctors, performed antiseptic surgeries, and admitted the sick to cure physical disease. Therefore, hospitals evolved from charitable shelters into scientific curative institutions.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Clear, accurate contrast supported by named institutions and specific functions."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -7010,7 +7024,9 @@
             "bullet_points": [
               "the role of the Church",
               "lack of medical knowledge"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -7739,7 +7755,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question 1 on Source A. Pupils log key takeaways on their Living Timeline."
+                "instruction": "Teacher poses Class Discussion 1 on Source A. Pupils log key takeaways on their Living Timeline."
               }
             ]
           },
@@ -8794,7 +8810,9 @@
                 "text": "<p>One way in which responses were similar was the widespread reliance on <strong>quarantine and social isolation</strong>. During the 1348 Black Death, local authorities shut incoming travellers outside town walls, and families isolated inside their homes. Similarly, during the 1665 Great Plague, the Lord Mayor of London enforced household quarantine, locking infected families inside their houses and painting red crosses on doors. Therefore, in both epidemics, isolating the sick from the healthy remained the primary public strategy to halt contagion.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Precise comparative details provided for both epidemics with a clear synthesis."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -8867,7 +8885,9 @@
             "bullet_points": [
               "the Great Plague in London, 1665",
               "Thomas Sydenham"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -9578,7 +9598,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question 1 on Source A. Pupils log key takeaways on their Living Timeline."
+                "instruction": "Teacher poses Class Discussion 1 on Source A. Pupils log key takeaways on their Living Timeline."
               }
             ]
           },
@@ -10877,7 +10897,9 @@
                 "text": "<p>One way in which ideas were similar was the enduring influence of the <strong>Theory of the Four Humours</strong>. In the Medieval period, physicians diagnosed illnesses by assessing imbalances between blood, phlegm, yellow bile, and black bile. Similarly, during the Renaissance, most practising physicians and domestic healers continued using humoral purging and bleeding to treat everyday sickness. Therefore, despite anatomical discoveries, ordinary medical practice remained grounded in ancient humoral theory across both centuries.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Specific evidence from both eras demonstrating persistent continuity."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -10949,7 +10971,9 @@
             "bullet_points": [
               "The invention of the printing press (c1440)",
               "The Royal Society (1660)"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -11393,7 +11417,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question on Mary Beale portrait. Log Sydenham on Living Timeline."
+                "instruction": "Teacher poses Class Discussion on Mary Beale portrait. Log Sydenham on Living Timeline."
               }
             ]
           },
@@ -12193,25 +12217,25 @@
         {
           "id": "med_l7_source_c",
           "letter": "E",
-          "type": "written",
-          "title": "Source E (Written Extract): Nicholas Culpeper, The English Physician (Herbal Remedy & Planetary Guide, London, 1652)",
-          "provenance": "Mid-seventeenth-century English vernacular herbal published in London for apothecaries, wise women, and ordinary households.",
-          "citation": "Nicholas Culpeper, The English Physician, London (1652).",
-          "caption": "Contemporary English herbal textbook showing how ordinary households still relied on herbal simples and planetary humours despite Royal Society debates.",
-          "desc": "Contemporary English herbal textbook showing how ordinary households still relied on herbal simples and planetary humours despite Royal Society debates.",
-          "question_badge": "Continuity in Everyday Care",
-          "question_type": "Change & Continuity",
-          "question": "What does Culpeper’s popular English handbook (Source E) reveal about why ordinary families’ daily treatments barely changed between 1500 and 1700?",
-          "model_answer": "Printed cheaply in plain English for ordinary readers, Culpeper’s handbook relied on familiar garden herbs, planetary sympathies, and clearing phlegmatic or bilious humours—showing that outside elite physicians and the Royal Society, everyday bedside care in England stayed deeply traditional.",
+          "type": "visual",
+          "title": "Source E: Jan Steen, The Quack (De Kwakzalver, c.1650–1660)",
+          "image": "/images/edexcel_medicine/kt12/med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg",
+          "src": "/images/edexcel_medicine/kt12/med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg",
+          "source": "/images/edexcel_medicine/kt12/med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg",
+          "image_alt": "Oil painting by Jan Steen showing a tall-hatted quack on a wooden market stage under a tree holding up a fake stone cut from a patient’s neck while an assistant, red-wax-sealed diploma, perched monkey, watching villagers, and another patient arriving in a wheelbarrow appear around him.",
+          "provenance": "Jan Steen, De Kwakzalver (The Quack), oil on panel, c.1650–1660, Rijksmuseum, Amsterdam (SK-A-387).",
+          "citation": "Jan Steen, The Quack (c.1650–1660), Rijksmuseum, Amsterdam (SK-A-387).",
+          "caption": "Jan Steen’s seventeenth-century satirical painting mocking theatrical market charlatans who sold bogus diplomas, remedies, and fake \"folly stone\" operations to gullible crowds.",
+          "desc": "Jan Steen’s seventeenth-century satirical painting mocking theatrical market charlatans selling bogus remedies to ordinary villagers.",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What does Jan Steen’s painting (Source E) suggest about why many seventeenth-century patients relied on unlicensed quacks—and why Thomas Sydenham demanded honest clinical observation?",
+          "model_answer": "The crowded market stage, bogus wax-sealed parchment, and wheelbarrow patient show that desperate rural families lacking educated doctors were easily fooled by theatrical promises. Thomas Sydenham rejected both charlatan cure-alls and blind Galenic guesswork, insisting instead on carefully recording each patient’s real bedside symptoms.",
           "teacher_notes": {
-            "source_context": "While Sydenham challenged Galenic textbooks in London, Nicholas Culpeper’s cheap English herbals sold in huge numbers, keeping household herbalism, apothecary mixtures, and humoral logic dominant in English homes. Class Discussion: Why did most English families keep using traditional herbals even after Vesalius and Harvey?"
+            "source_context": "In seventeenth-century towns and villages, licensed physicians were expensive and scarce, leaving ordinary people reliant on travelling charlatans, cunning folk, and apothecaries. Jan Steen satirised this gap in De Kwakzalver (c.1650–1660), highlighting why Thomas Sydenham urged English doctors to test remedies through honest bedside observation. Class Discussion: Which visual clues in Steen’s painting show both the quack’s deceit and the villagers’ desperation?"
           },
-          "source_context": "While Sydenham challenged Galenic textbooks in London, Nicholas Culpeper’s cheap English herbals sold in huge numbers, keeping household herbalism, apothecary mixtures, and humoral logic dominant in English homes. Class Discussion: Why did most English families keep using traditional herbals even after Vesalius and Harvey?",
-          "hinge_question": "Why did most English families keep using traditional herbals even after Vesalius and Harvey?",
-          "text": "Borage and Bugloss are herbs of Jupiter, hot and moist in degree, and therefore serve most excellently to comfort the heart, expel pensiveness and melancholy humours, and clarify the blood. Let every plain household gather the leaves in summer, boil them cleanly in small beer or posset ale, and drink them warm at the sickbed to drive corrupt vapours from the breast without paying a physician’s fee.",
-          "content": "Borage and Bugloss are herbs of Jupiter, hot and moist in degree, and therefore serve most excellently to comfort the heart, expel pensiveness and melancholy humours, and clarify the blood. Let every plain household gather the leaves in summer, boil them cleanly in small beer or posset ale, and drink them warm at the sickbed to drive corrupt vapours from the breast without paying a physician’s fee.",
-          "studio_audio": "/audio/sources/edexcel_medicine/lesson_2_2_sE.mp3",
-          "studio_voice_label": "Nicholas Culpeper"
+          "source_context": "In seventeenth-century towns and villages, licensed physicians were expensive and scarce, leaving ordinary people reliant on travelling charlatans, cunning folk, and apothecaries. Jan Steen satirised this gap in De Kwakzalver (c.1650–1660), highlighting why Thomas Sydenham urged English doctors to test remedies through honest bedside observation. Class Discussion: Which visual clues in Steen’s painting show both the quack’s deceit and the villagers’ desperation?",
+          "hinge_question": "Which visual clues in Steen’s painting show both the quack’s deceit and the villagers’ desperation?"
         }
       ],
       "quick_quiz": [
@@ -12657,7 +12681,9 @@
                 "text": "<p>One way in which ideas about treatment were different was the shift from universal humoral rebalancing to <strong>targeted remedies for specific diseases</strong>. In the Medieval period (c1250–c1500), doctors viewed every fever as an imbalance of the Four Humours and used bloodletting, purging, and Galenic opposites. In contrast, during the Renaissance (c1500–c1700), physicians like Thomas Sydenham grouped illnesses into distinct species and prescribed specific imported remedies like South American cinchona bark (containing quinine) to cure malaria fevers.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Excellent contrast supported by precise historical individuals and treatments."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -12729,7 +12755,9 @@
             "bullet_points": [
               "Observationes Medicae (1676)",
               "Treatments for smallpox and malaria (cinchona bark)"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -13147,7 +13175,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question on Source A frontispiece. Log Vesalius on Living Timeline."
+                "instruction": "Teacher poses Class Discussion on Source A frontispiece. Log Vesalius on Living Timeline."
               }
             ]
           },
@@ -14471,7 +14499,9 @@
                 "text": "<p>One way in which anatomical training was similar was the central importance of <strong>first-hand human dissection</strong>. In the Renaissance, Andreas Vesalius established that medical students must dissect human cadavers personally rather than relying on ancient texts. Similarly, in eighteenth- and nineteenth-century surgical schools like William Hunter's Great Windmill Street school, students were required to dissect human bodies individually. Therefore, direct observation of the human body remained the universal foundation of anatomical education in both eras.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Supported by named historical figures and institutions across both periods."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -14543,7 +14573,9 @@
             "bullet_points": [
               "De Humani Corporis Fabrica (1543)",
               "Dissection of human corpses rather than animals"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -14960,7 +14992,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question on Galen’s liver calculation. Log Harvey on Living Timeline."
+                "instruction": "Teacher poses Class Discussion on Galen’s liver calculation. Log Harvey on Living Timeline."
               }
             ]
           },
@@ -16249,7 +16281,9 @@
                 "text": "<p>One way in which ideas were different was the understanding of <strong>blood movement and circulation</strong>. In the Medieval period, physicians accepted Galen's belief that venous blood was continuously produced by the liver and consumed by tissues as fuel. In contrast, in the Renaissance, William Harvey proved in 1628 that blood circulated continuously in a closed, one-way system pumped by the heart. Therefore, understanding changed from viewing the body as a consumption furnace to a mechanical circulatory system.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Precise contrast between Galenic and Harveyian physiology with dates."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -16321,7 +16355,9 @@
             "bullet_points": [
               "De Motu Cordis (1628)",
               "Mechanical pump calculations and vein experiments"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -16756,7 +16792,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question on Source A. Log 1665 Plague on Living Timeline."
+                "instruction": "Teacher poses Class Discussion on Source A. Log 1665 Plague on Living Timeline."
               }
             ]
           },
@@ -18131,7 +18167,9 @@
                 "text": "<p>One way in which government responses were different was the level of <strong>organised municipal enforcement</strong>. During the 1348 Black Death, local government collapsed and offered almost no coordinated national policy. In contrast, in 1665, the Lord Mayor of London implemented comprehensive Plague Orders: appointing searchers and wardens, killing 40,000 dogs and 200,000 cats, banning public assemblies, and burning fires in streets. Therefore, response changed from helpless municipal inaction to systematic civic regulation.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Explicit contrast with precise statistics and policy details from 1665."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -18203,7 +18241,9 @@
             "bullet_points": [
               "Mayor’s plague orders and quarantine (red crosses)",
               "Beliefs in miasma, astrology, and supernatural causes"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -18639,7 +18679,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question 1 on Source A. Pupils log key takeaways on their Living Timeline."
+                "instruction": "Teacher poses Class Discussion 1 on Source A. Pupils log key takeaways on their Living Timeline."
               }
             ]
           },
@@ -19688,18 +19728,20 @@
                 "text": "<p>One way in which ideas were different was the transition from spontaneous generation and miasma to <strong>microbial specificity</strong>. In the eighteenth century, scientists believed rotting matter spontaneously generated disease through poisonous miasma. In contrast, by the late nineteenth century, Louis Pasteur's 1861 Germ Theory and Robert Koch's work proved that specific bacteria caused distinct diseases like anthrax and cholera. Therefore, belief shifted from atmospheric contamination to identifiable microscopic pathogens.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Outstanding comparative precision with named scientists and dates."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
             "type": "explain_why_12",
-            "question": "Explain why understanding of the causes of disease improved rapidly in the period c1800–c1900. [12 marks]",
+            "question": "Explain why there was rapid progress in understanding the causes of disease in the period c1860–c1890. [12 marks]",
             "stimulus": [
               "Louis Pasteur's Germ Theory (1861)",
               "Robert Koch's work on bacteria"
             ],
             "wordBank": "swan-neck flask &bull; Germ Theory (1861) &bull; spontaneous generation &bull; Robert Koch &bull; agar jelly &bull; methyl violet dye &bull; tuberculosis (1882) &bull; microphotography",
-            "model": "<p>One major reason understanding of the causes of disease improved rapidly between c1800 and c1900 was <strong>Louis Pasteur’s publication of Germ Theory in 1861</strong>. Before 1861, British doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by Lille distillers to find why beetroot alcohol soured, Pasteur used microscopes to find spoilage microbes and ran his swan-neck flask experiment: curved glass necks trapped dusty air so boiled broth stayed sterile until snapped open, proving external germs caused decay. Therefore, understanding of the causes of disease improved rapidly because Pasteur disproved spontaneous generation with clear laboratory evidence.</p><p>Furthermore, understanding of disease causes improved rapidly because <strong>German doctor Robert Koch (1876–83) linked specific bacteria to specific human illnesses</strong>. Starting with anthrax in sheep in 1876, Koch stopped liquid broths cross-contaminating by growing pure colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. His repeatable laboratory rules enabled his Berlin team to isolate the tuberculosis bacillus in 1882 and the comma-shaped cholera bacillus in 1883, vindicating John Snow’s waterborne findings. Consequently, understanding of the causes of disease improved rapidly because Koch turned Germ Theory into exact human bacteriology.</p><p>Finally, progress accelerated through <strong>high-powered microscopy, microphotography, and British clinical support</strong>. Koch photographed stained bacilli through compound lenses, giving undeniable visual proof, while physicist John Tyndall’s 1870s light-beam lectures at the Royal Society and Joseph Lister’s antiseptic surgical cuts overcame conservative British sceptics like Dr Charlton Bastian. As a result, understanding of the causes of disease improved rapidly in c1800–c1900 because visual proof and surgical results swept miasma orthodoxy aside.</p>",
+            "model": "<p>One major reason understanding of the causes of disease improved rapidly between c1860 and c1890 was <strong>Louis Pasteur’s publication of Germ Theory in 1861</strong>. Before 1861, British doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by Lille distillers to find why beetroot alcohol soured, Pasteur used microscopes to find spoilage microbes and ran his swan-neck flask experiment: curved glass necks trapped dusty air so boiled broth stayed sterile until snapped open, proving external germs caused decay. Therefore, understanding of the causes of disease improved rapidly because Pasteur disproved spontaneous generation with clear laboratory evidence.</p><p>Furthermore, understanding of disease causes improved rapidly because <strong>German doctor Robert Koch (1876–83) linked specific bacteria to specific human illnesses</strong>. Starting with anthrax in sheep in 1876, Koch stopped liquid broths cross-contaminating by growing pure colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. His repeatable laboratory rules enabled his Berlin team to isolate the tuberculosis bacillus in 1882 and the comma-shaped cholera bacillus in 1883, vindicating John Snow’s waterborne findings. Consequently, understanding of the causes of disease improved rapidly because Koch turned Germ Theory into exact human bacteriology.</p><p>Finally, progress accelerated through <strong>high-powered microscopy, microphotography, and British clinical support</strong>. Koch photographed stained bacilli through compound lenses, giving undeniable visual proof, while physicist John Tyndall’s 1870s light-beam lectures at the Royal Society and Joseph Lister’s antiseptic surgical cuts overcame conservative British sceptics like Dr Charlton Bastian. As a result, understanding of the causes of disease improved rapidly in c1860–c1890 because visual proof and surgical results swept miasma orthodoxy aside.</p>",
             "scaffolding": {
               "acronym": "3 PEEL Reasons • Own Knowledge Required (Cap 8/12) • 15m",
               "button_label": "Starters & Word Bank",
@@ -19746,7 +19788,7 @@
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
                 "level": "Level 2 Top (Descriptive / No L4 — Max 8/12 without 3 aspects)",
-                "text": "<p>One reason understanding of disease causes improved rapidly between c1800 and c1900 was <strong>Louis Pasteur’s Germ Theory (1861)</strong>. Before 1861, doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by alcohol distillers in Lille to find why beetroot alcohol turned sour, Pasteur spotted living spoilage microbes under the microscope and proved gentle heating (pasteurisation) killed them. His swan-neck flask experiment trapped dusty air in curved glass necks so boiled broth stayed sterile, proving external airborne germs caused decay.</p><p>Another reason was <strong>Robert Koch’s human bacteriology methods (1876–83)</strong>. Starting with anthrax in sheep in 1876, Koch stopped liquid broths mixing by growing pure single-strain colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. Using these repeatable rules, Koch isolated the exact bacteria causing tuberculosis (1882) and cholera (1883).</p><p>Finally, <strong>high-powered microscopes, microphotography, and John Tyndall’s dusty light-beam lectures</strong> in the 1870s alongside Joseph Lister’s antiseptic surgery overcame stubborn British scepticism led by Dr Charlton Bastian.</p>",
+                "text": "<p>One reason understanding of disease causes improved rapidly between c1860 and c1890 was <strong>Louis Pasteur’s Germ Theory (1861)</strong>. Before 1861, doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by alcohol distillers in Lille to find why beetroot alcohol turned sour, Pasteur spotted living spoilage microbes under the microscope and proved gentle heating (pasteurisation) killed them. His swan-neck flask experiment trapped dusty air in curved glass necks so boiled broth stayed sterile, proving external airborne germs caused decay.</p><p>Another reason was <strong>Robert Koch’s human bacteriology methods (1876–83)</strong>. Starting with anthrax in sheep in 1876, Koch stopped liquid broths mixing by growing pure single-strain colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. Using these repeatable rules, Koch isolated the exact bacteria causing tuberculosis (1882) and cholera (1883).</p><p>Finally, <strong>high-powered microscopes, microphotography, and John Tyndall’s dusty light-beam lectures</strong> in the 1870s alongside Joseph Lister’s antiseptic surgery overcame stubborn British scepticism led by Dr Charlton Bastian.</p>",
                 "verdict": "Stops at 6/12 (Level 2) because it describes features without sustained causal analysis linking back to the question, and covers fewer than three aspects (which caps any response at Max 8/12 — no Level 4; note there is no Level 2 stimulus cap)."
               },
               "tier_12m": {
@@ -19754,14 +19796,16 @@
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One major reason understanding of the causes of disease improved rapidly between c1800 and c1900 was <strong>Louis Pasteur’s publication of Germ Theory in 1861</strong>. Before 1861, British doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by Lille distillers to find why beetroot alcohol soured, Pasteur used microscopes to find spoilage microbes and ran his swan-neck flask experiment: curved glass necks trapped dusty air so boiled broth stayed sterile until snapped open, proving external germs caused decay. Therefore, understanding of the causes of disease improved rapidly because Pasteur disproved spontaneous generation with clear laboratory evidence.</p><p>Furthermore, understanding of disease causes improved rapidly because <strong>German doctor Robert Koch (1876–83) linked specific bacteria to specific human illnesses</strong>. Starting with anthrax in sheep in 1876, Koch stopped liquid broths cross-contaminating by growing pure colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. His repeatable laboratory rules enabled his Berlin team to isolate the tuberculosis bacillus in 1882 and the comma-shaped cholera bacillus in 1883, vindicating John Snow’s waterborne findings. Consequently, understanding of the causes of disease improved rapidly because Koch turned Germ Theory into exact human bacteriology.</p><p>Finally, progress accelerated through <strong>high-powered microscopy, microphotography, and British clinical support</strong>. Koch photographed stained bacilli through compound lenses, giving undeniable visual proof, while physicist John Tyndall’s 1870s light-beam lectures at the Royal Society and Joseph Lister’s antiseptic surgical cuts overcame conservative British sceptics like Dr Charlton Bastian. As a result, understanding of the causes of disease improved rapidly in c1800–c1900 because visual proof and surgical results swept miasma orthodoxy aside.</p>",
+                "text": "<p>One major reason understanding of the causes of disease improved rapidly between c1860 and c1890 was <strong>Louis Pasteur’s publication of Germ Theory in 1861</strong>. Before 1861, British doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by Lille distillers to find why beetroot alcohol soured, Pasteur used microscopes to find spoilage microbes and ran his swan-neck flask experiment: curved glass necks trapped dusty air so boiled broth stayed sterile until snapped open, proving external germs caused decay. Therefore, understanding of the causes of disease improved rapidly because Pasteur disproved spontaneous generation with clear laboratory evidence.</p><p>Furthermore, understanding of disease causes improved rapidly because <strong>German doctor Robert Koch (1876–83) linked specific bacteria to specific human illnesses</strong>. Starting with anthrax in sheep in 1876, Koch stopped liquid broths cross-contaminating by growing pure colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. His repeatable laboratory rules enabled his Berlin team to isolate the tuberculosis bacillus in 1882 and the comma-shaped cholera bacillus in 1883, vindicating John Snow’s waterborne findings. Consequently, understanding of the causes of disease improved rapidly because Koch turned Germ Theory into exact human bacteriology.</p><p>Finally, progress accelerated through <strong>high-powered microscopy, microphotography, and British clinical support</strong>. Koch photographed stained bacilli through compound lenses, giving undeniable visual proof, while physicist John Tyndall’s 1870s light-beam lectures at the Royal Society and Joseph Lister’s antiseptic surgical cuts overcame conservative British sceptics like Dr Charlton Bastian. As a result, understanding of the causes of disease improved rapidly in c1860–c1890 because visual proof and surgical results swept miasma orthodoxy aside.</p>",
                 "verdict": "AO1/AO2 (12 marks). Full marks awarded. Deploys THREE causally linked paragraphs (237 words) bridging Pasteur's 1861 Germ Theory directly into Koch's 1876–83 human bacteriology alongside high-powered microscopy and state research funding."
               }
             },
             "bullet_points": [
               "Louis Pasteur's Germ Theory (1861)",
               "Robert Koch's work on bacteria"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -20462,7 +20506,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question on Source A. Pupils record key findings on Living Timeline."
+                "instruction": "Teacher poses Class Discussion on Source A. Pupils record key findings on Living Timeline."
               }
             ]
           },
@@ -21491,7 +21535,9 @@
                 "text": "<p>One way in which methods were different was the development of <strong>safe vaccination</strong>. In the seventeenth century, people had no effective preventative methods against smallpox, relying on prayers, herbal charms, or isolation. In contrast, in 1796, Edward Jenner developed vaccination using cowpox matter, providing safe, reliable immunity without risking a fatal smallpox outbreak. Therefore, prevention advanced from helpless passivity to deliberate, scientifically proven biological immunisation.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Clear comparison demonstrating understanding of preventative change."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -21563,7 +21609,9 @@
             "bullet_points": [
               "Inoculation",
               "The Public Health Act (1875)"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -22264,7 +22312,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question on Sources A and B. Pupils log Scutari details on Living Timeline."
+                "instruction": "Teacher poses Class Discussion on Sources A and B. Pupils log Scutari details on Living Timeline."
               }
             ]
           },
@@ -23266,7 +23314,9 @@
                 "text": "<p>One way in which hospital care was different was the shift from <strong>religious hospitality to sanitary, professionally staffed treatment</strong>. In the Medieval period, monastic hospitals such as St Bartholomew’s were staffed by monks and nuns practising ‘care not cure’ through prayer, warmth, and broth while barring infectious patients. In contrast, by the late nineteenth century, Florence Nightingale’s Training School (1860) and pavilion-plan wards provided trained secular nurses, cross-ventilated washable wards, and antiseptic surgery that actively cured sick patients.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Precise historical details for both centuries with clear contrast."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -23338,7 +23388,9 @@
             "bullet_points": [
               "Florence Nightingale’s British reforms (Notes on Nursing & St Thomas’ School 1860)",
               "The pavilion hospital design"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -24040,7 +24092,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question on Source A. Pupils log Simpson milestones on Living Timeline."
+                "instruction": "Teacher poses Class Discussion on Source A. Pupils log Simpson milestones on Living Timeline."
               }
             ]
           },
@@ -25080,7 +25132,9 @@
                 "text": "<p>One way in which surgical operations were similar was the critical constraint of <strong>pain and surgical shock</strong>. In both the Medieval period and the early nineteenth century (prior to Simpson's 1847 use of chloroform), surgeons had no effective anaesthetics. Patients had to be physically held down while surgeons amputated limbs within seconds to prevent fatal cardiac shock. Therefore, speed and endurance remained the defining requirements of surgery in both periods because pain could not be controlled.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Clear thematic similarity supported by specific medical constraints."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -25152,7 +25206,9 @@
             "bullet_points": [
               "James Simpson's discovery of chloroform (1847)",
               "Joseph Lister's use of carbolic acid (1865)"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -25853,7 +25909,7 @@
               {
                 "time": "45–50m",
                 "label": "Formative Check & Plenary",
-                "instruction": "Teacher poses Hinge Question on Source A. Pupils log John Snow on Living Timeline."
+                "instruction": "Teacher poses Class Discussion on Source A. Pupils log John Snow on Living Timeline."
               }
             ]
           },
@@ -26994,7 +27050,9 @@
                 "text": "<p>One way in which government action was different was the move from <strong>temporary crisis orders to permanent national laws</strong>. During the Renaissance, such as the 1665 Great Plague, town councils acted only during outbreaks by locking infected houses for forty days and burning street fires, without building lasting drainage. In contrast, under the compulsory <strong>1875 Public Health Act</strong>, Parliament ended laissez-faire by legally forcing every council to maintain sewers, supply clean piped water, and appoint Medical Officers of Health.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Outstanding comparative precision citing specific policies and legislation."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -27066,7 +27124,9 @@
             "bullet_points": [
               "Edwin Chadwick’s 1842 Report",
               "The Public Health Act (1875)"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -27717,7 +27777,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Gregor Mendel’s inheritance laws) with Source B (Rosalind Franklin’s 1952 MRC crystallography report) to test how high-resolution physics unlocked biological causation.",
                 "instruction": "Compare Source A (Gregor Mendel’s inheritance laws) with Source B (Rosalind Franklin’s 1952 MRC crystallography report) to test how high-resolution physics unlocked biological causation."
               }
@@ -28760,7 +28820,9 @@
                 "text": "<p>One way in which scientific methods were different was the ability to observe sub-microscopic structures using <strong>advanced technology</strong>. In the nineteenth century, scientists relied on optical light microscopes, which could only view bacteria and could not resolve viruses. In contrast, the invention of the electron microscope in 1931 and DNA sequencing in 1953 allowed twentieth-century researchers to view viruses and map genetic causes of disease. Therefore, investigation advanced from cellular microbiology to molecular and genetic pathology.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Precise comparative details with dates and technological breakthroughs."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -28832,7 +28894,9 @@
             "bullet_points": [
               "Rosalind Franklin's Photograph 51 (1952)",
               "The Human Genome Project (1990–2003)"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -29484,7 +29548,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (Röntgen’s December 1895 paper on X-rays) alongside Source B (1960s clinical introduction of fibre-optic endoscopy) to evaluate how physics and engineering transformed bedside diagnosis.",
                 "instruction": "Scrutinise Source A (Röntgen’s December 1895 paper on X-rays) alongside Source B (1960s clinical introduction of fibre-optic endoscopy) to evaluate how physics and engineering transformed bedside diagnosis."
               }
@@ -30532,7 +30596,9 @@
                 "text": "<p>One way in which diagnosing illness was different was the use of <strong>non-invasive internal imaging</strong> rather than external observation. For almost the entire nineteenth century—before Wilhelm Röntgen discovered X-rays in 1895—doctors could not see inside living bodies and relied on stethoscopes, pulse checks, and urine tests. In contrast, from the 1970s onward, Godfrey Hounsfield’s <strong>CT scanner (1971)</strong> and <strong>MRI scanners</strong> used computers, rotating X-ray beams, or magnetic fields to produce detailed 3D internal scans painlessly.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Precise contrast between early and late twentieth-century diagnostic technologies."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -30604,7 +30670,9 @@
             "bullet_points": [
               "Wilhelm Röntgen’s X-rays (1895)",
               "The 2007 smoking ban in public places"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -31269,7 +31337,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Ehrlich’s 1913 address on Salvarsan 606’s arsenic risks) with Source B (Domagk’s February 1935 Prontosil paper curing his daughter Hildegard) to trace how sulphonamides broke the 23-year deadlock.",
                 "instruction": "Compare Source A (Ehrlich’s 1913 address on Salvarsan 606’s arsenic risks) with Source B (Domagk’s February 1935 Prontosil paper curing his daughter Hildegard) to trace how sulphonamides broke the 23-year deadlock."
               }
@@ -32338,7 +32406,9 @@
                 "text": "<p>One way in which healthcare access was different was the principle of <strong>universal free care</strong>. In the early twentieth century, poorer workers relied on limited 1911 National Insurance (which excluded wives and children), while others paid private doctor fees or depended on charitable dispensaries. In contrast, the creation of the NHS in 1948 made medical care, hospitalisation, and prescriptions free at the point of delivery for all citizens. Therefore, healthcare changed from a privileged commodity into an equal universal right.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Full comparative depth identifying specific legislation and beneficiaries."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -32410,7 +32480,9 @@
             "bullet_points": [
               "The National Health Service (1948)",
               "The discovery of Salvarsan 606 (1909)"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -33055,7 +33127,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Fleming’s 1928–29 culture plate and paper) with Source B (Norman Heatley’s 1940 improvised Oxford extraction setup) to highlight the shift from individual observation to funded biochemical teamwork.",
                 "instruction": "Compare Source A (Fleming’s 1928–29 culture plate and paper) with Source B (Norman Heatley’s 1940 improvised Oxford extraction setup) to highlight the shift from individual observation to funded biochemical teamwork."
               }
@@ -34129,7 +34201,9 @@
                 "text": "<p>One way in which the discoveries were similar was the crucial role of <strong>chance observation followed by scientific curiosity</strong>. In 1796, Jenner observed that milkmaids who contracted cowpox never caught smallpox, investigating this popular folklore. Similarly, in 1928, Fleming noticed that a stray Penicillium notatum mould spore had accidentally contaminated his staphylococci petri dish and killed the surrounding bacteria. Therefore, both breakthroughs began with an accidental observation that alert scientists recognised and investigated.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Precise comparative details across both discoveries with clear synthesis."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "12 marks",
@@ -34201,7 +34275,9 @@
             "bullet_points": [
               "Alexander Fleming’s discovery (1928)",
               "The impact of the Second World War"
-            ]
+            ],
+            "marks": 12,
+            "spag_marks": 0
           }
         ]
       },
@@ -34864,7 +34940,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (Richard Doll and Austin Bradford Hill’s September 1950 BMJ epidemiological study proving the smoking link) alongside Source B (modern NHS low-dose CT, PET-CT, and bronchoscopy pathway).",
                 "instruction": "Scrutinise Source A (Richard Doll and Austin Bradford Hill’s September 1950 BMJ epidemiological study proving the smoking link) alongside Source B (modern NHS low-dose CT, PET-CT, and bronchoscopy pathway)."
               }
@@ -35904,7 +35980,9 @@
                 "text": "<p>One way in which diagnosing lung cancer was different was the shift from <strong>external listening and post-mortem checks to high-tech internal scans</strong>. In the nineteenth century (before Röntgen’s 1895 X-ray), doctors could only tap the chest, listen with a wooden stethoscope, and confirm tumours after death during an autopsy. In contrast, twenty-first-century NHS specialists combine <strong>CT and PET-CT scans</strong> with flexible <strong>bronchoscopy</strong> biopsies to spot small early tumours and test tumour DNA while patients are alive.</p>",
                 "verdict": "AO1 (4 marks). Full marks awarded. Outstanding comparative precision with specific clinical diagnostic procedures."
               }
-            }
+            },
+            "marks": 4,
+            "spag_marks": 0
           },
           {
             "tariff": "16+4 marks",
@@ -35976,7 +36054,9 @@
             "bullet_points": [
               "The Health Act 2006 (2007 public smoking ban)",
               "High-tech diagnostic scans and treatments"
-            ]
+            ],
+            "marks": 16,
+            "spag_marks": 4
           }
         ]
       },
@@ -36598,7 +36678,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Interrogate Source A (3 January 1918 Belgian aerial reconnaissance photo of zig-zag Flanders trenches) and Source B (October 1917 RAMC Field Ambulance War Diary at Ypres) on why stretcher squads could not carry casualties swiftly.",
                 "instruction": "Interrogate Source A (3 January 1918 Belgian aerial reconnaissance photo of zig-zag Flanders trenches) and Source B (October 1917 RAMC Field Ambulance War Diary at Ypres) on why stretcher squads could not carry casualties swiftly."
               }
@@ -38597,7 +38677,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (c.1915 clinical photograph of bilateral gangrenous trench foot) with Source B (December 1915 2nd Battalion Routine Standing Orders) to test why strict officer accountability outperformed voluntary advice.",
                 "instruction": "Compare Source A (c.1915 clinical photograph of bilateral gangrenous trench foot) with Source B (December 1915 2nd Battalion Routine Standing Orders) to test why strict officer accountability outperformed voluntary advice."
               }
@@ -40443,7 +40523,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (1916 Consulting Surgeon report on high-explosive shrapnel vs rifle bullets) with Source B (1916 RAMC Surgical Report on Flanders soil bacteria and gas gangrene).",
                 "instruction": "Compare Source A (1916 Consulting Surgeon report on high-explosive shrapnel vs rifle bullets) with Source B (1916 RAMC Surgical Report on Flanders soil bacteria and gas gangrene)."
               }
@@ -42359,7 +42439,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Scrutinise Source A (1917 Passchendaele photograph of six-man/four-man stretcher squads knee-deep in liquid mud) alongside Source B (Captain J. C. Dunn’s 1916 RAP war diary) to diagnose frontline evacuation delays.",
                 "instruction": "Scrutinise Source A (1917 Passchendaele photograph of six-man/four-man stretcher squads knee-deep in liquid mud) alongside Source B (Captain J. C. Dunn’s 1916 RAP war diary) to diagnose frontline evacuation delays."
               }
@@ -44389,7 +44469,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (No. 23 CCS prefabricated operating hut at Lozinghem, July 1916) with Source B (Carrel and Dakin’s 1916 wound-treatment paper) on why chemical sterility failed unless dead tissue was excised first.",
                 "instruction": "Compare Source A (No. 23 CCS prefabricated operating hut at Lozinghem, July 1916) with Source B (Carrel and Dakin’s 1916 wound-treatment paper) on why chemical sterility failed unless dead tissue was excised first."
               }
@@ -46285,7 +46365,7 @@
               {
                 "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
+                "label": "Quick Check",
                 "activity": "Compare Source A (Dr Richard Lewisohn’s 1915 sodium citrate report) with Source B (Peyton Rous and Joseph Turner’s 1916 citrate-dextrose study) to explain why stopping clotting alone only preserved blood for 48 hours.",
                 "instruction": "Compare Source A (Dr Richard Lewisohn’s 1915 sodium citrate report) with Source B (Peyton Rous and Joseph Turner’s 1916 citrate-dextrose study) to explain why stopping clotting alone only preserved blood for 48 hours."
               }

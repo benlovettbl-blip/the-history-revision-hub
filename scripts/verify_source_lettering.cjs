@@ -51,8 +51,10 @@ async function runLinter() {
     }
 
     try {
+      globalThis.window = globalThis.window || {};
+      globalThis.window.UNIT_DATA = undefined;
       const mod = await import(pathToFileURL(dataPath).href);
-      const unitData = mod.default || mod.unitData;
+      const unitData = mod.default || mod.unitData || globalThis.window.UNIT_DATA;
       if (!unitData || !Array.isArray(unitData.lessons)) {
         console.warn(`⚠️ Unit "${unitId}" exports no valid lessons array, skipping.`);
         continue;

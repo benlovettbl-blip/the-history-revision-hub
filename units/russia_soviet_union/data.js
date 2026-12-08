@@ -5609,7 +5609,7 @@ window.UNIT_DATA = {
             "qCode": "3(a)",
             "type": "utility_8m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (pp. 46–47)",
+            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (pp. 16–17)",
             "workbook_source": "capstone",
             "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the success of the Bolshevik seizure of power in October 1917? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
@@ -5713,7 +5713,7 @@ window.UNIT_DATA = {
             "qCode": "3(b)",
             "type": "interp_diff_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (p. 48)",
+            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (p. 17)",
             "workbook_source": "capstone",
             "question": "Study Interpretations 1 and 2. They give different views about the reasons for the success of the Bolshevik seizure of power in October 1917. What is the main difference between these views? [4 marks]",
             "interpretations": [
@@ -5769,7 +5769,7 @@ window.UNIT_DATA = {
             "qCode": "3(c)",
             "type": "interp_why_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (p. 48)",
+            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (p. 18)",
             "workbook_source": "capstone",
             "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the success of the Bolshevik seizure of power in October 1917. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
@@ -5885,7 +5885,7 @@ window.UNIT_DATA = {
             "qCode": "3(d)",
             "type": "verdict_16m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (pp. 49–50)",
+            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (pp. 18–19)",
             "workbook_source": "capstone",
             "question": "How far do you agree with Interpretation 2 about the reasons for the success of the Bolshevik seizure of power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
@@ -11794,7 +11794,7 @@ window.UNIT_DATA = {
             "qCode": "3(a)",
             "type": "utility_8m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (pp. 46–47)",
+            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (pp. 16–17)",
             "workbook_source": "capstone",
             "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
@@ -11898,7 +11898,7 @@ window.UNIT_DATA = {
             "qCode": "3(b)",
             "type": "interp_diff_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (p. 48)",
+            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (p. 17)",
             "workbook_source": "capstone",
             "question": "Study Interpretations 1 and 2. They give different views about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21. What is the main difference between these views? [4 marks]",
             "interpretations": [
@@ -11954,7 +11954,7 @@ window.UNIT_DATA = {
             "qCode": "3(c)",
             "type": "interp_why_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (p. 48)",
+            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (p. 18)",
             "workbook_source": "capstone",
             "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
@@ -12070,7 +12070,7 @@ window.UNIT_DATA = {
             "qCode": "3(d)",
             "type": "verdict_16m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (pp. 49–50)",
+            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (pp. 18–19)",
             "workbook_source": "capstone",
             "question": "How far do you agree with Interpretation 2 about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
@@ -17964,7 +17964,7 @@ window.UNIT_DATA = {
             "qCode": "3(a)",
             "type": "utility_8m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 46–47)",
+            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 16–17)",
             "workbook_source": "capstone",
             "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the nature and methods of Stalin’s purges in the 1930s? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
@@ -18068,7 +18068,7 @@ window.UNIT_DATA = {
             "qCode": "3(b)",
             "type": "interp_diff_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 48)",
+            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 17)",
             "workbook_source": "capstone",
             "question": "Study Interpretations 1 and 2. They give different views about the reasons for the purges and use of terror in the 1930s. What is the main difference between these views? [4 marks]",
             "interpretations": [
@@ -18124,7 +18124,7 @@ window.UNIT_DATA = {
             "qCode": "3(c)",
             "type": "interp_why_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 48)",
+            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 18)",
             "workbook_source": "capstone",
             "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the purges and use of terror in the 1930s. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
@@ -18240,7 +18240,7 @@ window.UNIT_DATA = {
             "qCode": "3(d)",
             "type": "verdict_16m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 49–50)",
+            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 18–19)",
             "workbook_source": "capstone",
             "question": "How far do you agree with Interpretation 1 about the reasons for the purges and use of terror in the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
@@ -24159,7 +24159,7 @@ window.UNIT_DATA = {
             "qCode": "3(a)",
             "type": "utility_8m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (pp. 46–47)",
+            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (pp. 16–17)",
             "workbook_source": "capstone",
             "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
@@ -24263,7 +24263,7 @@ window.UNIT_DATA = {
             "qCode": "3(b)",
             "type": "interp_diff_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (p. 48)",
+            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (p. 17)",
             "workbook_source": "capstone",
             "question": "Study Interpretations 1 and 2. They give different views about the achievements of Stalin’s Five-Year Plans, 1928–41. What is the main difference between these views? [4 marks]",
             "interpretations": [
@@ -24319,7 +24319,7 @@ window.UNIT_DATA = {
             "qCode": "3(c)",
             "type": "interp_why_4m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (p. 48)",
+            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (p. 18)",
             "workbook_source": "capstone",
             "question": "Suggest one reason why Interpretations 1 and 2 give different views about the achievements of Stalin’s Five-Year Plans, 1928–41. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
@@ -24435,7 +24435,7 @@ window.UNIT_DATA = {
             "qCode": "3(d)",
             "type": "verdict_16m",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (pp. 49–50)",
+            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (pp. 18–19)",
             "workbook_source": "capstone",
             "question": "How far do you agree with Interpretation 1 about the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
