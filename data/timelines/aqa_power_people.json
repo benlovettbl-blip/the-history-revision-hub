@@ -1,0 +1,1461 @@
+{
+  "unitId": "aqa_power_people",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Britain: Power and the people: c1170 to the present day",
+  "eyebrow": "AQA GCSE 8145/2A/B (PAPER 2A) • 850-YEAR THEMATIC & 7-FACTOR TIMELINE • 26 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Context / Factor Catalyst",
+    "turningPoint": "2. Breakthrough / Turning Point",
+    "impact": "3. Short & Long-Term Impact (Q2/Q3/Q4)",
+    "bridgeBadge": "🔗 850-Year Change Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "monarchy_law",
+      "label": "Crown, Law & Constitution"
+    },
+    {
+      "id": "rebellion_protest",
+      "label": "Rebellions & Grassroots Protest"
+    },
+    {
+      "id": "parliament_reform",
+      "label": "Parliament & Franchise Reform"
+    },
+    {
+      "id": "rights_unions",
+      "label": "Workers’, Women’s & Minority Rights"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: Feudalism (c1170–1381)",
+      "title": "Part 1: Challenging authority and feudalism, c1170–1381",
+      "color": "#92400e",
+      "accent": "#b45309",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: Royal Rule (c1500–c1800)",
+      "title": "Part 2: Challenging royal authority, c1500–c1800",
+      "color": "#1d4ed8",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Reformers (1789–1900)",
+      "title": "Part 3: Reform and reformers, 1789–1900",
+      "color": "#047857",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    },
+    {
+      "id": "kt4",
+      "code": "Part 4",
+      "badge": "PART 4 (KT4)",
+      "pillLabel": "Part 4: Equality (c1900–Present)",
+      "title": "Part 4: Equality and rights, c1900–Present",
+      "color": "#b91c1c",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_power_people_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "monarchy_law",
+      "date": "c1170–1204",
+      "shortDate": "1170–1204",
+      "shortTitle": "Becket & Loss of Normandy",
+      "title": "Murder of Thomas Becket (1170) & King John’s Loss of Normandy (1204)",
+      "specTag": "Part 1.1 • Constraints on Kingship",
+      "factorTags": [
+        "Religion",
+        "War",
+        "The Economy"
+      ],
+      "q3Compare": "Compare Henry II’s Church backlash (1170) with Henry VIII’s suppression of northern protest in 1536–37.",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_power_people/l01_b1_henry_becket_dispute.jpg",
+      "image": "/images/aqa_power_people/l01_b1_henry_becket_dispute.jpg",
+      "caption": "Henry II and Thomas Becket clashing over royal versus Church courts around c1170, showing early medieval limits on kingship (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_1_feudalism.svg",
+      "mapCaption": "Part 1 Atlas (c1170–c1500): Runnymede, Lincoln, Lewes, Evesham, and the 1381 London march.",
+      "catalyst": "Henry II tried to extend royal courts over Church clergy until four knights murdered Archbishop Thomas Becket in Canterbury Cathedral.",
+      "turningPoint": "Shocked Christendom forced Henry’s penance in 1174; thirty years later King John lost Normandy in 1204 and levied eleven heavy scutages.",
+      "impact": "Proved even English monarchs faced religious and feudal limits when costly foreign failures collided with noble taxation.",
+      "bridgeToNext": "After defeat at Bouvines in 1214, angry northern barons armed under Archbishop Stephen Langton’s counsel.",
+      "keyAgents": [
+        "Thomas Becket",
+        "King John",
+        "Barons & Clergy"
+      ],
+      "keyTerms": [
+        {
+          "term": "Feudalism",
+          "definition": "Medieval social system where the king granted land to barons in exchange for knights, counsel, and feudal payments."
+        },
+        {
+          "term": "Serfdom",
+          "definition": "Unfree condition binding medieval villeins to farm a lord’s estate with little legal protection."
+        },
+        {
+          "term": "Scutage",
+          "definition": "Money tax demanded by kings instead of personal knight service in royal wars."
+        }
+      ],
+      "vocabTerms": [
+        "Feudalism",
+        "Serfdom",
+        "Scutage"
+      ],
+      "stageQuestion": "How did feudalism and early royal clashes test power from c1170?"
+    },
+    {
+      "id": "aqa_power_people_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "monarchy_law",
+      "date": "15 June 1215",
+      "shortDate": "1215",
+      "shortTitle": "Magna Carta at Runnymede",
+      "title": "King John Seals Magna Carta at Runnymede (Clauses 12, 39 & 40)",
+      "specTag": "Part 1.1 • Law Above the King",
+      "factorTags": [
+        "Ideas",
+        "The Economy",
+        "Religion"
+      ],
+      "q3Compare": "Compare Magna Carta (1215) with the 1689 Bill of Rights and the 1838 People’s Charter.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_power_people/l02_b1_magna_carta_manuscript.jpg",
+      "image": "/images/aqa_power_people/l02_b1_magna_carta_manuscript.jpg",
+      "caption": "Cotton MS Augustus II.106—one of four surviving 1215 Latin exemplifications of Magna Carta sealed after Runnymede (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_1_feudalism.svg",
+      "mapCaption": "Part 1 Atlas (c1170–c1500): Runnymede, Lincoln, Lewes, Evesham, and the 1381 London march.",
+      "catalyst": "Fitzwalter’s Army of God seized London in May 1215 after Bouvines defeat and John’s eleven extortionate scutage levies.",
+      "turningPoint": "At Runnymede on 15 June 1215, John sealed sixty-three clauses binding kings to baronial tax consent and Clause 39 lawful trial.",
+      "impact": "Though Pope Innocent III annulled it and sparked civil war, Henry III reissued Magna Carta in 1225 as permanent statute law.",
+      "bridgeToNext": "Forty-three years later, royal favouritism and foreign debts sparked an even broader baronial parliament.",
+      "keyAgents": [
+        "King John",
+        "Archbishop Stephen Langton",
+        "Nicola de la Haye"
+      ],
+      "keyTerms": [
+        {
+          "term": "Clause 39",
+          "definition": "Core Magna Carta rule guaranteeing no free man imprisonment or outlawry without lawful trial or the law of the land."
+        },
+        {
+          "term": "Clause 61",
+          "definition": "Radical 1215 security clause empowering 25 barons to seize royal castles if King John broke the charter."
+        },
+        {
+          "term": "Papal Bull",
+          "definition": "Official papal decree by which Innocent III declared the 1215 Magna Carta null and void."
+        }
+      ],
+      "vocabTerms": [
+        "Clause 39",
+        "Clause 61",
+        "Papal Bull"
+      ],
+      "stageQuestion": "What core protections did Magna Carta’s terms grant in 1215?"
+    },
+    {
+      "id": "aqa_power_people_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "parliament_reform",
+      "date": "1258–1265",
+      "shortDate": "1258–65",
+      "shortTitle": "Provisions & 1265 Parliament",
+      "title": "Provisions of Oxford (1258) & Simon de Montfort’s 1265 Commons Parliament",
+      "specTag": "Part 1.2 • Origins of Parliament",
+      "factorTags": [
+        "Role of the Individual",
+        "Ideas",
+        "Government"
+      ],
+      "q3Compare": "Compare Simon de Montfort’s 1265 burgesses with Edward I’s Model Parliament and 1832 town seats.",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_power_people/l03_banner_westminster_hall.jpg",
+      "image": "/images/aqa_power_people/l03_banner_westminster_hall.jpg",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_1_feudalism.svg",
+      "mapCaption": "Part 1 Atlas (c1170–c1500): Runnymede, Lincoln, Lewes, Evesham, and the 1381 London march.",
+      "catalyst": "Henry III enriched French Poitevin in-laws and demanded a third of noble wealth in 1258 to fund his son’s Sicilian crown.",
+      "turningPoint": "Armed barons enforced regular parliaments via the 1258 Provisions of Oxford; after winning Lewes (1264), Montfort summoned town burgesses in 1265.",
+      "impact": "Although Montfort was slain at Evesham (1265), Edward I copied his Commons model in 1295, rooting taxation in consultation.",
+      "bridgeToNext": "Just over a century later, plague and war taxes pushed ordinary English villagers—not nobles—to march on London.",
+      "keyAgents": [
+        "Simon de Montfort",
+        "King Henry III",
+        "County Knights & Burgesses"
+      ],
+      "keyTerms": [
+        {
+          "term": "Henry III",
+          "definition": "King (1216–72) whose foreign favourites and Sicilian debt triggered the 1258 baronial revolt."
+        },
+        {
+          "term": "Provisions of Oxford",
+          "definition": "1258 reform programme replacing unchecked royal ministers with a baronial Council of Fifteen."
+        },
+        {
+          "term": "Knights of the Shire",
+          "definition": "Two local landowners summoned from each English county to represent rural communities in Parliament."
+        }
+      ],
+      "vocabTerms": [
+        "Henry III",
+        "Provisions of Oxford",
+        "Knights of the Shire"
+      ],
+      "stageQuestion": "How did the Battle of Lewes elevate Simon de Montfort in 1264?"
+    },
+    {
+      "id": "aqa_power_people_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "rebellion_protest",
+      "date": "1348–1381",
+      "shortDate": "1351–81",
+      "shortTitle": "Black Death & Poll Tax Triggers",
+      "title": "Black Death (1348), Statute of Labourers (1351) & Third Poll Tax (1381)",
+      "specTag": "Part 1.3 • Economic & Ideological Causes",
+      "factorTags": [
+        "The Economy",
+        "Ideas",
+        "War"
+      ],
+      "q3Compare": "Compare 1381 Poll Tax causes with 1815–32 hunger protests or 1926 General Strike wage cuts.",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_power_people/l04_b1_medieval_peasants_ploughing.jpg",
+      "image": "/images/aqa_power_people/l04_b1_medieval_peasants_ploughing.jpg",
+      "caption": "Peasants driving an ox-plough in the Luttrell Psalter—surviving post-plague shortages made workers resent the 1351 wage cap (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_1_feudalism.svg",
+      "mapCaption": "Part 1 Atlas (c1170–c1500): Runnymede, Lincoln, Lewes, Evesham, and the 1381 London march.",
+      "catalyst": "Plague killed around forty percent of England’s people, letting workers demand higher pay until Parliament froze 1346 rates in 1351.",
+      "turningPoint": "Three Poll Taxes culminating in 1381’s flat shilling collided with radical priest John Ball asking \"When Adam delved and Eve span, who was then the gentleman?\"",
+      "impact": "Unified Essex and Kent labourers, artisans, and village women into England’s first mass working-class political uprising.",
+      "bridgeToNext": "Within days, villagers burned manor tax rolls across Kent and marched straight onto London Bridge.",
+      "keyAgents": [
+        "John Ball",
+        "John of Gaunt",
+        "Essex & Kent Villagers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Statute of Labourers",
+          "definition": "1351 parliamentary law freezing wages at pre-Black Death 1346 levels to protect landlords."
+        },
+        {
+          "term": "Poll Tax",
+          "definition": "Flat head tax levied per person in 1377, 1379, and 1381 regardless of personal wealth."
+        },
+        {
+          "term": "John Ball",
+          "definition": "Radical Kentish priest whose famous rhyme questioned noble birth privilege during 1381."
+        }
+      ],
+      "vocabTerms": [
+        "Statute of Labourers",
+        "Poll Tax",
+        "John Ball"
+      ],
+      "stageQuestion": "How did the Black Death and Statute of Labourers create rural tension?"
+    },
+    {
+      "id": "aqa_power_people_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "rebellion_protest",
+      "date": "14–15 June 1381",
+      "shortDate": "1381",
+      "shortTitle": "Peasants’ Revolt & Smithfield",
+      "title": "Wat Tyler’s Peasants’ Revolt: Mile End Charters, Smithfield & Long-Term End of Serfdom",
+      "specTag": "Part 1.3 • The Peasants’ Revolt",
+      "factorTags": [
+        "The Economy",
+        "Role of the Individual",
+        "Government"
+      ],
+      "q3Compare": "Compare Richard II’s broken charters (1381) with Henry VIII’s broken Doncaster pardon (1536).",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_power_people/l04_b4_wat_tyler_smithfield.jpg",
+      "image": "/images/aqa_power_people/l04_b4_wat_tyler_smithfield.jpg",
+      "caption": "Froissart’s chronicle illustration of Mayor Walworth striking Wat Tyler at Smithfield while young Richard II calms the crowd (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_1_feudalism.svg",
+      "mapCaption": "Part 1 Atlas (c1170–c1500): Runnymede, Lincoln, Lewes, Evesham, and the 1381 London march.",
+      "catalyst": "Disciplined rebels torched John of Gaunt’s Savoy Palace and executed tax ministers on Tower Hill.",
+      "turningPoint": "Teenage Richard II granted freedom charters at Mile End on 14 June; next day Mayor Walworth killed Wat Tyler at Smithfield.",
+      "impact": "Richard tore up the charters and executed 1,500 rebels—yet fearing fresh revolts, lords dropped forced labour and serfdom died within seventy years.",
+      "bridgeToNext": "By 1536, Tudor religious upheaval united northern nobles and villagers under Catholic banners against Henry VIII.",
+      "keyAgents": [
+        "Wat Tyler",
+        "King Richard II",
+        "Mayor William Walworth"
+      ],
+      "keyTerms": [
+        {
+          "term": "Wat Tyler",
+          "definition": "Capable Kentish rebel commander who led negotiations at London and was slain at Smithfield."
+        },
+        {
+          "term": "Mile End",
+          "definition": "East London field where Richard II met rebels on 14 June 1381 and briefly granted freedom charters."
+        },
+        {
+          "term": "Smithfield",
+          "definition": "Open London livestock market where Wat Tyler was killed and the Peasants’ Revolt collapsed on 15 June 1381."
+        }
+      ],
+      "vocabTerms": [
+        "Wat Tyler",
+        "Mile End",
+        "Smithfield"
+      ],
+      "stageQuestion": "How did Richard II and Walworth break the revolt at Smithfield?"
+    },
+    {
+      "id": "aqa_power_people_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt2",
+      "stream": "rebellion_protest",
+      "date": "Oct–Dec 1536",
+      "shortDate": "1536–37",
+      "shortTitle": "The Pilgrimage of Grace",
+      "title": "Robert Aske’s Pilgrimage of Grace (1536) & Tudor Royal Reaction",
+      "specTag": "Part 2.1 • Challenging Royal Authority",
+      "factorTags": [
+        "Religion",
+        "Government",
+        "The Economy"
+      ],
+      "q3Compare": "Compare Aske’s peaceful 30,000 pilgrims (1536) with Parliament’s New Model Army (1645).",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_power_people/l05_b3_five_wounds_banner.jpg",
+      "image": "/images/aqa_power_people/l05_b3_five_wounds_banner.jpg",
+      "caption": "Sixteenth-century Tudor Five Wounds of Christ devotional badge—symbol of the 1536 northern rebels’ religious banner (Portable Antiquities Scheme / CC BY).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_2_royal_authority.svg",
+      "mapCaption": "Part 2 Atlas (c1500–c1800): Doncaster, Naseby, Westminster Hall, and 1770s North American resistance.",
+      "catalyst": "Henry VIII dissolved smaller northern monasteries, disrupting charity, sheep-grazing tenants, and traditional parish worship.",
+      "turningPoint": "Yorkshire lawyer Robert Aske led 30,000 disciplined pilgrims under Five Wounds banners, forcing Doncaster talks over the Pontefract Articles.",
+      "impact": "When Sir Francis Bigod staged a tiny 1537 rising, Henry tore up his pardon, hanged 216 people including Aske, and strengthened northern policing.",
+      "bridgeToNext": "A century later, another northern religious clash—triggered in Scotland—helped spark Parliament’s own war against King Charles I.",
+      "keyAgents": [
+        "Robert Aske",
+        "King Henry VIII",
+        "Duke of Norfolk"
+      ],
+      "keyTerms": [
+        {
+          "term": "Dissolution of the Monasteries",
+          "definition": "Henry VIII and Cromwell’s state closure of English abbeys and seizure of monastic land (1536–40)."
+        },
+        {
+          "term": "Pilgrimage of Grace",
+          "definition": "Massive 30,000-strong northern rising of 1536 challenging Cromwell’s religious and economic policies."
+        },
+        {
+          "term": "Thomas Cromwell",
+          "definition": "Henry VIII’s common-born chief minister blamed by northern lords and commons for dissolving abbeys and raising taxes."
+        }
+      ],
+      "vocabTerms": [
+        "Dissolution of the Monasteries",
+        "Pilgrimage of Grace",
+        "Thomas Cromwell"
+      ],
+      "stageQuestion": "Why did the 30,000-strong Pilgrimage frighten royal authority in October 1536?"
+    },
+    {
+      "id": "aqa_power_people_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt2",
+      "stream": "monarchy_law",
+      "date": "1637–1642",
+      "shortDate": "1637–42",
+      "shortTitle": "Ship Money & Five Members",
+      "title": "Charles I’s Eleven Years’ Tyranny, Ship Money Trial (1637) & Five Members Raid (1642)",
+      "specTag": "Part 2.2 • Causes of English Civil War",
+      "factorTags": [
+        "The Economy",
+        "Religion",
+        "Government"
+      ],
+      "q3Compare": "Compare John Hampden’s 1637 tax refusal with Sophia Duleep Singh’s 1911 suffrage tax protest.",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_power_people/l06_b3_john_hampden.jpg",
+      "image": "/images/aqa_power_people/l06_b3_john_hampden.jpg",
+      "caption": "John Hampden MP—whose 1637 refusal to pay 20 shillings of inland Ship Money turned a tax lawsuit into a national constitutional cause (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_2_royal_authority.svg",
+      "mapCaption": "Part 2 Atlas (c1500–c1800): Doncaster, Naseby, Westminster Hall, and 1770s North American resistance.",
+      "catalyst": "Ruling eleven years without Parliament, Charles I backed Archbishop Laud’s Catholic-style altars and extended wartime Ship Money inland.",
+      "turningPoint": "John Hampden narrowly lost his 1637 test case; Scottish war bankrupted Charles, before his armed 4 January 1642 Commons raid failed.",
+      "impact": "Drove Londoners and MPs behind Parliament’s army, shattering absolute Personal Rule before royal standards flew at Nottingham.",
+      "bridgeToNext": "At Naseby in 1645, a new merit-promoted citizen army shattered Cavalier power forever.",
+      "keyAgents": [
+        "King Charles I",
+        "John Hampden",
+        "John Pym"
+      ],
+      "keyTerms": [
+        {
+          "term": "Divine Right of Kings",
+          "definition": "Belief championed by James I and Charles I that monarchs answered solely to God, never Parliament."
+        },
+        {
+          "term": "Ship Money",
+          "definition": "Medieval coastal naval levy extended nationwide inland by Charles I from 1635 without parliamentary vote."
+        },
+        {
+          "term": "William Laud",
+          "definition": "Archbishop of Canterbury whose ceremonial Church reforms enraged Puritans and sparked Scottish war."
+        }
+      ],
+      "vocabTerms": [
+        "Divine Right of Kings",
+        "Ship Money",
+        "William Laud"
+      ],
+      "stageQuestion": "How did Ship Money and Laud’s Scottish war wreck Charles’s personal rule?"
+    },
+    {
+      "id": "aqa_power_people_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt2",
+      "stream": "monarchy_law",
+      "date": "1645–1649",
+      "shortDate": "1645–49",
+      "shortTitle": "Putney Debates & Execution",
+      "title": "New Model Army (1645), Putney Debates (1647), Diggers & Execution of Charles I (1649)",
+      "specTag": "Part 2.2 • Republic & Radicalism",
+      "factorTags": [
+        "War",
+        "Ideas",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare 1647 Leveller demands with the 1838 People’s Charter Six Points.",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_power_people/l07_b3_trial_charles_i.jpg",
+      "image": "/images/aqa_power_people/l07_b3_trial_charles_i.jpg",
+      "caption": "Engraving of Charles I’s unprecedented treason trial inside Westminster Hall in January 1649 before the Rump’s High Court (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_2_royal_authority.svg",
+      "mapCaption": "Part 2 Atlas (c1500–c1800): Doncaster, Naseby, Westminster Hall, and 1770s North American resistance.",
+      "catalyst": "After routing Cavaliers at Naseby (1645), Parliament’s red-coated troopers debated politics through Levellers and Winstanley’s Diggers.",
+      "turningPoint": "Following the 1647 Putney Debates and Pride’s Purge, fifty-nine commissioners tried and beheaded King Charles I at Whitehall on 30 January 1649.",
+      "impact": "Created England’s only republic and killed absolute Divine Right forever—though Cromwell’s officers crushed Levellers at Burford.",
+      "bridgeToNext": "By 1689, Parliament replaced monarchy on written constitutional terms through the Glorious Revolution and Bill of Rights.",
+      "keyAgents": [
+        "Oliver Cromwell",
+        "Thomas Rainborough",
+        "Gerrard Winstanley"
+      ],
+      "keyTerms": [
+        {
+          "term": "Levellers",
+          "definition": "Civil War democratic movement led by John Lilburne demanding manhood votes, written rights, and equality under law."
+        },
+        {
+          "term": "Putney Debates",
+          "definition": "October 1647 discussions in Putney Church where New Model officers and soldiers argued over democracy vs property."
+        },
+        {
+          "term": "Commonwealth",
+          "definition": "English republic declared in May 1649 after executing Charles I and abolishing the monarchy and Lords."
+        }
+      ],
+      "vocabTerms": [
+        "Levellers",
+        "Putney Debates",
+        "Commonwealth"
+      ],
+      "stageQuestion": "Why was Charles I put on trial and executed in January 1649?"
+    },
+    {
+      "id": "aqa_power_people_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "parliament_reform",
+      "date": "1688–1689",
+      "shortDate": "1689",
+      "shortTitle": "1689 English Bill of Rights",
+      "title": "Glorious Revolution (1688) & Constitutional Sovereignty of the 1689 Bill of Rights",
+      "specTag": "Part 2.2 • Constitutional Monarchy",
+      "factorTags": [
+        "Government",
+        "Ideas",
+        "Religion"
+      ],
+      "q3Compare": "Compare how 1689 settled limits on British kings with how 1776 colonists broke from Parliament.",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_power_people/l07_banner_westminster_1647.jpg",
+      "image": "/images/aqa_power_people/l07_banner_westminster_1647.jpg",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_2_royal_authority.svg",
+      "mapCaption": "Part 2 Atlas (c1500–c1800): Doncaster, Naseby, Westminster Hall, and 1770s North American resistance.",
+      "catalyst": "When Catholic James II bypassed laws and produced a Catholic heir in 1688, MPs invited William of Orange and Mary to take the throne.",
+      "turningPoint": "William and Mary signed the 1689 Bill of Rights banning royal taxation without MPs, suspending laws, or keeping peacetime armies.",
+      "impact": "Locked parliamentary supremacy into British law permanently—though tiny aristocratic electorates left ordinary Britons unrepresented.",
+      "bridgeToNext": "Within eighty years, British taxes without elected MPs provoked thirteen American colonies into full independence.",
+      "keyAgents": [
+        "William III & Mary II",
+        "Whig & Tory MPs",
+        "British Electors"
+      ],
+      "keyTerms": [
+        {
+          "term": "Commonwealth",
+          "definition": "English republic declared in May 1649 after executing Charles I and abolishing the monarchy and Lords."
+        },
+        {
+          "term": "Lord Protector",
+          "definition": "Head-of-state title held by Oliver Cromwell from December 1653 under Britain’s first written constitution."
+        }
+      ],
+      "vocabTerms": [
+        "Commonwealth",
+        "Lord Protector"
+      ],
+      "stageQuestion": "What was the short and long-term impact of the English Revolution?"
+    },
+    {
+      "id": "aqa_power_people_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "rebellion_protest",
+      "date": "1765–1783",
+      "shortDate": "1776–83",
+      "shortTitle": "American Revolution & Paine",
+      "title": "Stamp Act (1765), Boston Tea Party (1773), Paine’s Common Sense (1776) & Independence",
+      "specTag": "Part 2.3 • No Taxation Without MPs",
+      "factorTags": [
+        "Ideas",
+        "The Economy",
+        "Communication"
+      ],
+      "q3Compare": "Compare how Thomas Paine’s Common Sense mobilised colonists with how Northern Star mobilised Chartists.",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_power_people/l08_b3_boston_tea_party_1773.jpg",
+      "image": "/images/aqa_power_people/l08_b3_boston_tea_party_1773.jpg",
+      "caption": "The December 1773 Boston Tea Party—turning tea monopoly protests into direct confrontation with George III’s government (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_2_royal_authority.svg",
+      "mapCaption": "Part 2 Atlas (c1500–c1800): Doncaster, Naseby, Westminster Hall, and 1770s North American resistance.",
+      "catalyst": "Trying to clear £140m Seven Years’ War debts, Westminster levied the 1765 Stamp Act on colonies without a single British MP.",
+      "turningPoint": "Boston patriots dumped tea (1773), Thomas Paine’s 1776 Common Sense sold 150,000 copies, and Washington won Yorktown in 1781.",
+      "impact": "Cost Britain its thirteen American colonies while firing British radicals like Paine’s Rights of Man (1791) and enslaved petitioners like Phillis Wheatley.",
+      "bridgeToNext": "Soon after 1789’s French Revolution, Manchester crowds confronted Tory cavalry on St Peter’s Field.",
+      "keyAgents": [
+        "Thomas Paine",
+        "George Washington",
+        "Phillis Wheatley"
+      ],
+      "keyTerms": [
+        {
+          "term": "Stamp Act",
+          "definition": "1765 Westminster tax on colonial printed papers that sparked the slogan \"No taxation without representation!\""
+        },
+        {
+          "term": "Boston Massacre",
+          "definition": "March 1770 clash in which British troops shot five Boston protesters including Black sailor Crispus Attucks."
+        },
+        {
+          "term": "Thomas Paine",
+          "definition": "English radical writer whose 1776 pamphlet Common Sense convinced colonists to split from George III."
+        }
+      ],
+      "vocabTerms": [
+        "Stamp Act",
+        "Boston Massacre",
+        "Thomas Paine"
+      ],
+      "stageQuestion": "How did Lexington and Thomas Paine’s Common Sense spark independence?"
+    },
+    {
+      "id": "aqa_power_people_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt3",
+      "stream": "rebellion_protest",
+      "date": "16 August 1819",
+      "shortDate": "1819",
+      "shortTitle": "Peterloo Massacre (1819)",
+      "title": "Post-1815 Corn Laws, Cobbett’s 2d Register & the Manchester Peterloo Massacre",
+      "specTag": "Part 3.1 • Protest & Suppression",
+      "factorTags": [
+        "Communication",
+        "The Economy",
+        "Government"
+      ],
+      "q3Compare": "Compare Lord Liverpool’s 1819 Six Acts with Baldwin’s 1927 Trade Disputes Act.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_power_people/l09_b2_peterloo_cruikshank.jpg",
+      "image": "/images/aqa_power_people/l09_b2_peterloo_cruikshank.jpg",
+      "caption": "George Cruikshank’s 1819 etching mocking yeomanry cavalry slashing unarmed Manchester families at St Peter’s Field (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_3_reform.svg",
+      "mapCaption": "Part 3 Atlas (1789–1900): Manchester Peterloo, Tolpuddle, Newport Rising, Kennington Common, and East London.",
+      "catalyst": "Manchester had zero MPs while Old Sarum had two; expensive 1815 Corn Law bread pushed families to rally behind Cobbett and Henry Hunt.",
+      "turningPoint": "When 60,000 peaceful men, women, and children gathered at St Peter’s Field on 16 August 1819, cavalry sabres killed eighteen and injured six hundred.",
+      "impact": "Ministers passed the repressive Six Acts (1819)—yet Peterloo horrified industrial towns and turned parliamentary reform unstoppable by 1830.",
+      "bridgeToNext": "Thirteen years later, Political Unions, bank runs, and Bristol riots forced Westminster Lords to yield.",
+      "keyAgents": [
+        "Henry Hunt",
+        "William Cobbett",
+        "Mary Fildes"
+      ],
+      "keyTerms": [
+        {
+          "term": "Rotten Boroughs",
+          "definition": "Depopulated constituencies like Old Sarum sending two MPs despite having almost no voters."
+        },
+        {
+          "term": "Corn Laws",
+          "definition": "1815 import tariffs keeping British grain prices artificially high to protect wealthy landlords’ profits."
+        },
+        {
+          "term": "Peterloo Massacre",
+          "definition": "16 August 1819 cavalry attack on 60,000 peaceful parliamentary reformers in Manchester, killing 18."
+        }
+      ],
+      "vocabTerms": [
+        "Rotten Boroughs",
+        "Corn Laws",
+        "Peterloo Massacre"
+      ],
+      "stageQuestion": "What happened at Peterloo in 1819, and how did government react?"
+    },
+    {
+      "id": "aqa_power_people_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt3",
+      "stream": "parliament_reform",
+      "date": "June 1832",
+      "shortDate": "1832",
+      "shortTitle": "The Great Reform Act (1832)",
+      "title": "Birmingham Political Union, Bristol Riots & the Great Reform Act of 1832",
+      "specTag": "Part 3.1 • Reform at Westminster",
+      "factorTags": [
+        "Government",
+        "Role of the Individual",
+        "Communication"
+      ],
+      "q3Compare": "Compare the middle-class 1832 Act with Disraeli’s 1867 Act and the 1918 Representation Act.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_power_people/l09_b1_glorious_reform_cartoon.jpg",
+      "image": "/images/aqa_power_people/l09_b1_glorious_reform_cartoon.jpg",
+      "caption": "1832 celebratory cartoon showing Lord Russell atop a Reform column abolishing Old Sarum while enfranchising industrial cities (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_3_reform.svg",
+      "mapCaption": "Part 3 Atlas (1789–1900): Manchester Peterloo, Tolpuddle, Newport Rising, Kennington Common, and East London.",
+      "catalyst": "Cross-class Political Unions, Francis Place’s \"Go for gold!\" bank panic, and 1831 Bristol Reform Riots warned MPs of French-style revolution.",
+      "turningPoint": "Earl Grey broke Tory Peers to pass the 1832 Reform Act: wiping fifty-six rotten boroughs and creating forty-two northern town seats.",
+      "impact": "Empowered middle-class £10 male owners—yet explicitly wrote \"male\" into law and betrayed working-class allies until 1867.",
+      "bridgeToNext": "Outraged at the 1832 \"Great Betrayal\" and 1834 Poor Law workhouses, artisans drafted the People’s Charter.",
+      "keyAgents": [
+        "Earl Grey",
+        "Thomas Attwood",
+        "Working Artisans"
+      ],
+      "keyTerms": [
+        {
+          "term": "William Cobbett",
+          "definition": "Popular radical journalist whose cheap Political Register newspaper campaigned fiercely for franchise reform."
+        },
+        {
+          "term": "Six Acts",
+          "definition": "Repressive 1819 laws raising newspaper stamp taxes and banning mass reform meetings after Peterloo."
+        }
+      ],
+      "vocabTerms": [
+        "William Cobbett",
+        "Six Acts"
+      ],
+      "stageQuestion": "Who gained and who missed out under the 1832 Great Reform Act?"
+    },
+    {
+      "id": "aqa_power_people_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt3",
+      "stream": "rights_unions",
+      "date": "1807 & 1833",
+      "shortDate": "1807–33",
+      "shortTitle": "Abolition of Slavery Acts",
+      "title": "Equiano, Mary Prince, Boycotts, Wilberforce & 1807/1833 Abolition Acts",
+      "specTag": "Part 3.3 • Campaigning Groups",
+      "factorTags": [
+        "Communication",
+        "Ideas",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare Anti-Slavery consumer sugar boycotts with the Anti-Corn Law League and Chartism.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_power_people/l11_b1_wedgwood_medallion.jpg",
+      "image": "/images/aqa_power_people/l11_b1_wedgwood_medallion.jpg",
+      "caption": "Josiah Wedgwood’s iconic 1787 cameo medallion—turning anti-slavery symbolism into wearable consumer protest across Britain (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_3_reform.svg",
+      "mapCaption": "Part 3 Atlas (1789–1900): Manchester Peterloo, Tolpuddle, Newport Rising, Kennington Common, and East London.",
+      "catalyst": "African-British writers Olaudah Equiano (1789) and Mary Prince (1831) exposed plantation cruelty directly to British readers.",
+      "turningPoint": "Women’s 300,000-home sugar boycotts under Elizabeth Heyrick, Wedgwood cameos, and Wilberforce’s bills won abolition of the slave trade (1807) and slavery (1833).",
+      "impact": "Forged modern non-violent pressure-group campaigning—even though Westminster compensated slave owners £20 million.",
+      "bridgeToNext": "Meanwhile at rural Tolpuddle in 1834, six farm labourers fought wage cuts with secret union oaths.",
+      "keyAgents": [
+        "Olaudah Equiano",
+        "Mary Prince",
+        "William Wilberforce & Elizabeth Heyrick"
+      ],
+      "keyTerms": [
+        {
+          "term": "Olaudah Equiano",
+          "definition": "Formerly enslaved African author whose bestselling 1789 memoir and British speaking tours exposed Middle Passage horrors."
+        },
+        {
+          "term": "Mary Prince",
+          "definition": "Enslaved Bermudian woman whose 1831 London narrative convinced British readers to demand immediate emancipation."
+        },
+        {
+          "term": "Elizabeth Heyrick",
+          "definition": "Leicester Quaker who wrote Immediate, Not Gradual Abolition (1824) and led 300,000-home sugar boycotts."
+        }
+      ],
+      "vocabTerms": [
+        "Olaudah Equiano",
+        "Mary Prince",
+        "Elizabeth Heyrick"
+      ],
+      "stageQuestion": "Which methods helped the Anti-Slavery movement win 1807 and 1833 Acts?"
+    },
+    {
+      "id": "aqa_power_people_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt3",
+      "stream": "rights_unions",
+      "date": "1834",
+      "shortDate": "1834",
+      "shortTitle": "Tolpuddle Martyrs Trial",
+      "title": "George Loveless & the Tolpuddle Martyrs: Wage Cuts & 1834 Transportation",
+      "specTag": "Part 3.4 • Workers’ Rights",
+      "factorTags": [
+        "The Economy",
+        "Government",
+        "Communication"
+      ],
+      "q3Compare": "Compare the 1834 Tolpuddle Martyrs crackdown with the 1926 General Strike defeat.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_power_people/l12_b2_robert_owen_new_lanark.jpg",
+      "image": "/images/aqa_power_people/l12_b2_robert_owen_new_lanark.jpg",
+      "caption": "Robert Owen of New Lanark—visionary founder of the 1834 Grand National Consolidation Trades Union (GNCTU) uniting British trades (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_3_reform.svg",
+      "mapCaption": "Part 3 Atlas (1789–1900): Manchester Peterloo, Tolpuddle, Newport Rising, Kennington Common, and East London.",
+      "catalyst": "Dorset farmers cut weekly pay from ten to seven shillings in 1833; George Loveless formed a Friendly Society union lodge.",
+      "turningPoint": "Magistrates used the obsolete 1797 Mutiny Act against illegal oaths to sentence six Tolpuddle labourers to seven years in Australia.",
+      "impact": "Overwhelming marches and an 800,000-signature petition forced full pardons in 1836, making Tolpuddle a founding labour symbol.",
+      "bridgeToNext": "Two years later, London tailors and cabinetmakers launched the Six Points People’s Charter.",
+      "keyAgents": [
+        "George Loveless",
+        "Lord Melbourne",
+        "British Trade Unionists"
+      ],
+      "keyTerms": [
+        {
+          "term": "Combination Acts",
+          "definition": "1799–1800 anti-union bans repealed in 1824 following Francis Place’s parliamentary lobbying."
+        },
+        {
+          "term": "Grand National Consolidation Trades Union (GNCTU)",
+          "definition": "Robert Owen’s giant 1834 multi-trade union aiming to unite 500,000+ workers before collapsing under lockouts."
+        }
+      ],
+      "vocabTerms": [
+        "Combination Acts",
+        "Grand National Consolidation Trades Union (GNCTU)"
+      ],
+      "stageQuestion": "Why did Robert Owen launch the GNCTU in 1834, and why did it fail?"
+    },
+    {
+      "id": "aqa_power_people_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt3",
+      "stream": "parliament_reform",
+      "date": "1838–1848",
+      "shortDate": "1838–48",
+      "shortTitle": "Chartism & Kennington Common",
+      "title": "William Lovett, Feargus O’Connor, William Cuffay & Chartist Petitions (1839–48)",
+      "specTag": "Part 3.2 • Chartism",
+      "factorTags": [
+        "Communication",
+        "The Economy",
+        "Ideas"
+      ],
+      "q3Compare": "Compare peaceful Moral Force petitions (1839–48) with WSPU militancy (1903–13).",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_power_people/l10_b4_newport_rising_1839.jpg",
+      "image": "/images/aqa_power_people/l10_b4_newport_rising_1839.jpg",
+      "caption": "Lithograph of the 4 November 1839 Newport Rising outside Westgate Inn, where troops killed 22 Welsh Chartists (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_3_reform.svg",
+      "mapCaption": "Part 3 Atlas (1789–1900): Manchester Peterloo, Tolpuddle, Newport Rising, Kennington Common, and East London.",
+      "catalyst": "Excluded in 1832 and forced into 1834 Poor Law workhouses, artisans drafted the Six Points (votes, ballot, equal seats, paid MPs, annual polls, no property bar).",
+      "turningPoint": "Divided between William Lovett’s Moral Force and O’Connor’s Northern Star Physical Force, twenty-two died at Newport (1839) and troops blocked Kennington (1848).",
+      "impact": "Rejected three times short term—yet long term Parliament enacted five of the six Chartist demands by 1918, including the 1872 secret ballot.",
+      "bridgeToNext": "While Chartism struggled for democracy, single-issue leagues won cheap bread and factory hours inside Westminster.",
+      "keyAgents": [
+        "William Lovett & Feargus O’Connor",
+        "William Cuffay",
+        "Sheffield Female Chartists"
+      ],
+      "keyTerms": [
+        {
+          "term": "Poor Law Amendment Act",
+          "definition": "Hated 1834 Whig law ending outdoor cash aid and forcing unemployed workers into harsh workhouses."
+        },
+        {
+          "term": "People’s Charter",
+          "definition": "1838 democratic blueprint drafted by William Lovett setting out Chartism’s Six Points for Commons reform."
+        },
+        {
+          "term": "Newport Rising",
+          "definition": "November 1839 armed Welsh Chartist march on the Westgate Hotel resulting in 22 protesters shot dead."
+        }
+      ],
+      "vocabTerms": [
+        "Poor Law Amendment Act",
+        "People’s Charter",
+        "Newport Rising"
+      ],
+      "stageQuestion": "Why did the 1839 Newport Rising and 1842 Petition fail to move MPs?"
+    },
+    {
+      "id": "aqa_power_people_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt3",
+      "stream": "rights_unions",
+      "date": "1833–1847",
+      "shortDate": "1833–47",
+      "shortTitle": "Factory & Ten Hours Reforms",
+      "title": "Anti-Corn Law League (1846) & Social Reform: Shaftesbury, Sadler & Elizabeth Fry",
+      "specTag": "Part 3.3 • Social & Economic Reform",
+      "factorTags": [
+        "Communication",
+        "Role of the Individual",
+        "Government"
+      ],
+      "q3Compare": "Compare 1840s Anti-Corn Law repeal success with Chartist petition rejections.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_power_people/l11_banner_antislavery_1840.jpg",
+      "image": "/images/aqa_power_people/l11_banner_antislavery_1840.jpg",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_3_reform.svg",
+      "mapCaption": "Part 3 Atlas (1789–1900): Manchester Peterloo, Tolpuddle, Newport Rising, Kennington Common, and East London.",
+      "catalyst": "Child spinners like Elizabeth Cooper testified to 14-hour shifts, while 1815 Corn Laws kept working-class bread artificially dear.",
+      "turningPoint": "Lord Shaftesbury’s 1842 Mines Act and 1847 Ten Hours Act capped child/female hours; Cobden and Bright’s Penny Post campaign won 1846 Corn Law repeal.",
+      "impact": "Alongside Elizabeth Fry’s Newgate prison schools, proved evidence-led inquiries and cheap print communication could civilise industrial Britain.",
+      "bridgeToNext": "Later nineteenth-century workers shifted focus from Westminster speeches to organising factory floor and dockside strikes.",
+      "keyAgents": [
+        "Richard Cobden & John Bright",
+        "Lord Shaftesbury",
+        "Elizabeth Fry"
+      ],
+      "keyTerms": [
+        {
+          "term": "Anti-Corn Law League",
+          "definition": "Well-funded Manchester campaign under Richard Cobden and John Bright winning free trade repeal in 1846."
+        },
+        {
+          "term": "Lord Shaftesbury",
+          "definition": "Evangelical Tory peer who championed the 1833 Factory Act, 1842 Mines Act, and 1847 Ten Hours Act."
+        },
+        {
+          "term": "1833 Factory Act",
+          "definition": "Landmark statute banning factory work under age 9 and appointing four salaried government inspectors."
+        }
+      ],
+      "vocabTerms": [
+        "Anti-Corn Law League",
+        "Lord Shaftesbury",
+        "1833 Factory Act"
+      ],
+      "stageQuestion": "How did Lord Shaftesbury and factory reformers protect women and children?"
+    },
+    {
+      "id": "aqa_power_people_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "rights_unions",
+      "date": "1851–1889",
+      "shortDate": "1888–89",
+      "shortTitle": "Matchgirls & 1889 Dock Strike",
+      "title": "New Model Unions, Bryant & May Matchgirls (1888) & London Dockers’ Tanner (1889)",
+      "specTag": "Part 3.4 • New Unionism",
+      "factorTags": [
+        "Communication",
+        "The Economy",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare 1888 Matchgirls’ public sympathy victory with 1968 Ford Dagenham Equal Pay.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_power_people/l12_b3_matchgirls_committee_1888.jpg",
+      "image": "/images/aqa_power_people/l12_b3_matchgirls_committee_1888.jpg",
+      "caption": "July 1888 Bryant & May Matchgirls Strike Committee with Annie Besant and Sarah Chapman—kickstarting New Unionism (Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_3_reform.svg",
+      "mapCaption": "Part 3 Atlas (1789–1900): Manchester Peterloo, Tolpuddle, Newport Rising, Kennington Common, and East London.",
+      "catalyst": "After skilled engineers bought union protection via the 1871–75 Acts, poorly paid female matchmakers suffered phossy jaw and dockers fought daily.",
+      "turningPoint": "In 1888 Annie Besant’s journalism rallied 1,400 girls behind Sarah Chapman to victory; in 1889 Ben Tillett’s dockers won sixpence an hour.",
+      "impact": "Brought half a million unskilled, female, and casual workers into democratic New Unionism and seeded Britain’s Labour Party.",
+      "bridgeToNext": "Even with union votes growing, every British woman of every class remained completely barred from voting for MPs.",
+      "keyAgents": [
+        "Sarah Chapman & Annie Besant",
+        "Ben Tillett",
+        "Casual Dockers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tolpuddle Martyrs",
+          "definition": "Six Dorset farm labourers led by George Loveless transported to Australia in 1834 for swearing a union oath."
+        },
+        {
+          "term": "New Model Unions",
+          "definition": "Respectable 1850s skilled craft unions (like the ASE) charging high weekly dues for welfare benefits and calm talks."
+        },
+        {
+          "term": "1871 Trade Union Act",
+          "definition": "Key law giving registered British unions legal status and safeguarding union funds in court."
+        }
+      ],
+      "vocabTerms": [
+        "Tolpuddle Martyrs",
+        "New Model Unions",
+        "1871 Trade Union Act"
+      ],
+      "stageQuestion": "How did the 1888 match girls’ and 1889 dockers’ strikes launch New Unionism?"
+    },
+    {
+      "id": "aqa_power_people_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt4",
+      "stream": "parliament_reform",
+      "date": "1897–1913",
+      "shortDate": "1897–1913",
+      "shortTitle": "NUWSS & WSPU Suffrage Clash",
+      "title": "Fawcett’s NUWSS Suffragists vs Pankhursts’ WSPU Suffragettes & Emily Davison (1913)",
+      "specTag": "Part 4.1 • Women’s Suffrage",
+      "factorTags": [
+        "Role of the Individual",
+        "Communication",
+        "Ideas"
+      ],
+      "q3Compare": "Compare WSPU militancy (1903–13) with NUWSS peaceful marches and 1914–18 war work.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_power_people/l13_b1_millicent_fawcett.jpg",
+      "image": "/images/aqa_power_people/l13_b1_millicent_fawcett.jpg",
+      "caption": "Dame Millicent Garrett Fawcett (c. 1913), NUWSS President who led peaceful constitutional Suffragist campaigning (National Portrait Gallery).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "Though the 1882 Property Act protected wives’ pay, Westminster MPs blocked every female suffrage bill into the 1900s.",
+      "turningPoint": "Millicent Fawcett’s 50,000-strong NUWSS marched peacefully alongside Sophia Duleep Singh, while Emmeline Pankhurst’s WSPU launched arson and Black Friday battles.",
+      "impact": "Asquith’s 1913 Cat and Mouse Act and Emily Wilding Davison’s 1913 Derby death dramatised exclusion across the British Empire.",
+      "bridgeToNext": "When global war broke out in August 1914, one million women inside munitions factories ended every separate-sphere excuse.",
+      "keyAgents": [
+        "Millicent Fawcett & Sophia Duleep Singh",
+        "Emmeline & Sylvia Pankhurst",
+        "Hannah Mitchell"
+      ],
+      "keyTerms": [
+        {
+          "term": "NUWSS (Suffragists)",
+          "definition": "National Union of Women’s Suffrage Societies, founded in 1897 by Millicent Fawcett to campaign peacefully."
+        },
+        {
+          "term": "WSPU (Suffragettes)",
+          "definition": "Women’s Social and Political Union, founded by the Pankhursts in 1903 using militant \"Deeds, not words\" tactics."
+        },
+        {
+          "term": "Millicent Garrett Fawcett",
+          "definition": "Leader of the peaceful constitutional NUWSS who expanded suffrage membership past fifty thousand."
+        }
+      ],
+      "vocabTerms": [
+        "NUWSS (Suffragists)",
+        "WSPU (Suffragettes)",
+        "Millicent Garrett Fawcett"
+      ],
+      "stageQuestion": "How did Millicent Fawcett’s NUWSS campaign for women’s suffrage?"
+    },
+    {
+      "id": "aqa_power_people_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt4",
+      "stream": "parliament_reform",
+      "date": "1918 & 1928",
+      "shortDate": "1918–28",
+      "shortTitle": "Votes for Women (1918 & 1928)",
+      "title": "WWI War Work, 1918 Representation of the People Act & 1928 Equal Franchise",
+      "specTag": "Part 4.1 • Franchise Extension",
+      "factorTags": [
+        "War",
+        "Government",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare WWI’s 1918 franchise break with WWII’s postwar boost to minority civil rights.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+      "image": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "Nearly one million \"Canary Girls\" staffed lethal shell plants like Chilwell while conscripted soldiers lost old voting residency rules.",
+      "turningPoint": "Lloyd George passed the 1918 Act enfranchising all men at 21 and propertied women over 30, before 1928 sealed full equality at 21.",
+      "impact": "Transformed Britain’s electorate into genuine adult democracy—though legal voting did not stop low female factory pay.",
+      "bridgeToNext": "Eight years after winning equal votes, Britain’s largest general strike tested organised labour’s industrial leverage.",
+      "keyAgents": [
+        "Chilwell Canary Girls",
+        "David Lloyd George",
+        "NUWSS & Labour MPs"
+      ],
+      "keyTerms": [
+        {
+          "term": "Emmeline Pankhurst",
+          "definition": "Charismatic founder of the WSPU whose hunger strikes and militant campaigns forced votes onto headlines."
+        },
+        {
+          "term": "Cat and Mouse Act",
+          "definition": "1913 law letting prison guards temporarily release starving hunger-strikers and rearrest them once healthy."
+        }
+      ],
+      "vocabTerms": [
+        "Emmeline Pankhurst",
+        "Cat and Mouse Act"
+      ],
+      "stageQuestion": "Why did women finally win the vote in 1918 and full equality in 1928?"
+    },
+    {
+      "id": "aqa_power_people_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt4",
+      "stream": "rights_unions",
+      "date": "4–12 May 1926",
+      "shortDate": "1926",
+      "shortTitle": "The 1926 General Strike",
+      "title": "Red Friday (1925), Nine-Day General Strike (May 1926) & 1927 Trade Disputes Act",
+      "specTag": "Part 4.3 • General Strike",
+      "factorTags": [
+        "Government",
+        "Communication",
+        "The Economy"
+      ],
+      "q3Compare": "Compare Baldwin’s 1926 OMS victory with Thatcher’s 1984–85 defeat of Scargill’s NUM.",
+      "lessonId": "lesson_15",
+      "lessonIndex": 14,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_power_people/l15_b1_london_docks_1926.jpg",
+      "image": "/images/aqa_power_people/l15_b1_london_docks_1926.jpg",
+      "caption": "Middle-class volunteers unloading food cargoes at London Docks under guard during the May 1926 General Strike (National Maritime Museum, Public Domain).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "After mine owners demanded sharp wage cuts and longer hours, Conservative PM Stanley Baldwin bought nine months via Red Friday to build OMS reserves.",
+      "turningPoint": "1.7 million workers struck for nine days in May 1926; yet OMS kept supplies rolling while Churchill’s British Gazette framed TUC leaders as rebels.",
+      "impact": "TUC leaders surrendered on 12 May; miners starved back before Parliament passed the punitive 1927 Trade Disputes Act until 1946.",
+      "bridgeToNext": "Decades later, working women inside postwar factories led fresh strikes for equal economic status.",
+      "keyAgents": [
+        "Stanley Baldwin",
+        "Ellen Wilkinson & Ben Tillett",
+        "Arthur Cook & Coal Miners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Red Friday (1925)",
+          "definition": "July 1925 government coal subsidy that delayed conflict for nine months while ministers prepared OMS plans."
+        },
+        {
+          "term": "General Strike (1926)",
+          "definition": "Nine-day May 1926 walkout by 1.7 million TUC workers supporting coal miners facing pay cuts."
+        },
+        {
+          "term": "Organisation for the Maintenance of Supplies",
+          "definition": "Government body created in 1925 to stockpile fuel and recruit middle-class strikebreaking volunteers."
+        }
+      ],
+      "vocabTerms": [
+        "Red Friday (1925)",
+        "General Strike (1926)",
+        "Organisation for the Maintenance of Supplies"
+      ],
+      "stageQuestion": "What actions took place during the nine days of the 1926 General Strike?"
+    },
+    {
+      "id": "aqa_power_people_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt4",
+      "stream": "rights_unions",
+      "date": "1948–1963",
+      "shortDate": "1948–63",
+      "shortTitle": "Windrush & Bristol Bus Boycott",
+      "title": "HMT Empire Windrush (1948), Claudia Jones (1958) & 1963 Bristol Bus Boycott",
+      "specTag": "Part 4.4 • Minority Rights Origins",
+      "factorTags": [
+        "Government",
+        "Communication",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare the 1963 Bristol Bus Boycott with the 1791–92 sugar boycott.",
+      "lessonId": "lesson_16",
+      "lessonIndex": 15,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_power_people/l16_b1_empire_windrush_1948.jpg",
+      "image": "/images/aqa_power_people/l16_b1_empire_windrush_1948.jpg",
+      "caption": "HMT Empire Windrush arriving at Tilbury Docks on 22 June 1948, marking the landmark expansion of post-war multi-racial Britain (Science Museum Group, PD).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "Confirmed equal citizens under 1948 law, Commonwealth workers rebuilt NHS hospitals and transport yet met \"No Blacks\" signs and the 1958 riots.",
+      "turningPoint": "Claudia Jones built community solidarity via Notting Hill Carnival before Dr Paul Stephenson and Guy Bailey led 1963’s sixty-day Bristol Bus Boycott.",
+      "impact": "Smashed Bristol’s bus colour bar and pressured Harold Wilson into passing Britain’s landmark 1965 Race Relations Act.",
+      "bridgeToNext": "Later 1960s and 1970s women’s equality strikes brought workplace discrimination and equal pay into Westminster law.",
+      "keyAgents": [
+        "Windrush Generation",
+        "Claudia Jones",
+        "Dr Paul Stephenson & Roy Hackett"
+      ],
+      "keyTerms": [
+        {
+          "term": "Empire Windrush",
+          "definition": "Troopship arriving at Tilbury on 22 June 1948 symbolising postwar Caribbean migration to Britain."
+        },
+        {
+          "term": "Claudia Jones",
+          "definition": "Journalist who founded Britain’s West Indian Gazette (1958) and launched Notting Hill Carnival in 1959."
+        },
+        {
+          "term": "Bristol Bus Boycott",
+          "definition": "Successful 1963 sixty-day protest led by Dr Paul Stephenson ending racist hiring colour bars."
+        }
+      ],
+      "vocabTerms": [
+        "Empire Windrush",
+        "Claudia Jones",
+        "Bristol Bus Boycott"
+      ],
+      "stageQuestion": "Why did Commonwealth migration grow after 1948 despite early racism?"
+    },
+    {
+      "id": "aqa_power_people_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt4",
+      "stream": "rights_unions",
+      "date": "June 1968–1975",
+      "shortDate": "1968–75",
+      "shortTitle": "Ford Dagenham & Equal Pay",
+      "title": "Rose Boland, Ford Dagenham Machinists (1968), Barbara Castle & 1970/1975 Equality Acts",
+      "specTag": "Part 4.2 • Post-War Women’s Rights",
+      "factorTags": [
+        "Role of the Individual",
+        "Government",
+        "The Economy"
+      ],
+      "q3Compare": "Compare 1968 Ford Dagenham equal-pay progress with 1888 Matchgirls’ pay strike.",
+      "lessonId": "lesson_14",
+      "lessonIndex": 13,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+      "image": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "Despite women holding equal voting rights since 1928, bosses arbitrarily classified female sewing machinists as semi-skilled B-grade workers at 85% pay.",
+      "turningPoint": "In June 1968 Rose Boland led 187 women out, halting Ford car exports until Barbara Castle brokered 92% pay and passed the 1970 Equal Pay Act.",
+      "impact": "Unlocked the 1975 Sex Discrimination Act and Abortion/Contraception freedoms—followed by a 1984 strike finally winning Grade C skill recognition.",
+      "bridgeToNext": "Throughout the 1970s and 1980s, industrial unrest escalated across Grunwick and British coalfields.",
+      "keyAgents": [
+        "Rose Boland",
+        "Barbara Castle",
+        "Erin Pizzey & Women’s Liberation"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ford Dagenham Strike",
+          "definition": "1968 walkout by 187 female sewing machinists over skilled pay grading that ignited Equal Pay law."
+        },
+        {
+          "term": "Barbara Castle",
+          "definition": "Labour Employment Secretary who backed the Dagenham machinists and passed the 1970 Equal Pay Act."
+        },
+        {
+          "term": "Equal Pay Act (1970)",
+          "definition": "Act outlawing lower female pay rates for equal or broadly similar work, enforced fully from 1975."
+        }
+      ],
+      "vocabTerms": [
+        "Ford Dagenham Strike",
+        "Barbara Castle",
+        "Equal Pay Act (1970)"
+      ],
+      "stageQuestion": "How did 187 Ford Dagenham sewing machinists trigger national equal-pay reform?"
+    },
+    {
+      "id": "aqa_power_people_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt4",
+      "stream": "rebellion_protest",
+      "date": "1970–1982",
+      "shortDate": "1970–82",
+      "shortTitle": "Mangrove Nine & Greenham Common",
+      "title": "Mangrove Nine Jury Trial (1971), Grunwick (1976) & Greenham Common Peace Camp (1982)",
+      "specTag": "Part 4.2 & 4.4 • Grassroots Civil Protest",
+      "factorTags": [
+        "Ideas",
+        "Role of the Individual",
+        "Communication"
+      ],
+      "q3Compare": "Compare 1971 Mangrove Nine court defiance with 1670 Penn & Mead or 1848 Old Bailey trials.",
+      "lessonId": "lesson_16",
+      "lessonIndex": 15,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+      "image": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "While Race Relations Acts (1968, 1976) outlawed housing/job discrimination, Black Londoners endured arbitrary \"sus law\" stops and Notting Hill raids.",
+      "turningPoint": "Frank Crichlow, Darcus Howe, and Barbara Beese won historic acquittal in 1971 as a judge admitted police \"evidence of racial hatred\"; Jayaben Desai rallied Grunwick.",
+      "impact": "Combined with 30,000 women linking hands at 1982’s Greenham Common Peace Camp, expanded grassroots activism beyond Westminster MPs.",
+      "bridgeToNext": "Heavy-handed policing soon ignited Brixton’s streets in April 1981.",
+      "keyAgents": [
+        "Barbara Beese & Darcus Howe",
+        "Jayaben Desai",
+        "Greenham Peace Women"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bristol Bus Boycott",
+          "definition": "Successful 1963 sixty-day protest led by Dr Paul Stephenson ending racist hiring colour bars."
+        },
+        {
+          "term": "Race Relations Acts",
+          "definition": "Landmark 1965, 1968, and 1976 statutes outlawing public, housing, and workplace racial discrimination."
+        }
+      ],
+      "vocabTerms": [
+        "Bristol Bus Boycott",
+        "Race Relations Acts"
+      ],
+      "stageQuestion": "How did Olive Morris and the Mangrove Nine resist unfair policing?"
+    },
+    {
+      "id": "aqa_power_people_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt4",
+      "stream": "rights_unions",
+      "date": "1979–1995",
+      "shortDate": "1979–95",
+      "shortTitle": "Thatcher Acts & 1984–85 Miners",
+      "title": "Margaret Thatcher’s Employment Acts & 1984–85 Miners’ Strike Defeat",
+      "specTag": "Part 4.3 • Late 20th-Century Union Reform",
+      "factorTags": [
+        "Government",
+        "The Economy",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare 1980–84 anti-union laws with 1871–75 pro-union laws.",
+      "lessonId": "lesson_15",
+      "lessonIndex": 14,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+      "image": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+      "caption": "Commemorative Willesden mural honouring Jayaben Desai and the \"Strikers in Saris\" during the 1976–78 Grunwick trade union dispute (Geograph, CC BY-SA 2.0).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "After 1979’s Winter of Discontent crippled public services, Prime Minister Margaret Thatcher pledged to break trade-union \"closed shop\" power.",
+      "turningPoint": "Thatcher stockpiled power-station coal and outlawed secondary picketing before Arthur Scargill launched a 1984 strike without a national ballot.",
+      "impact": "Defeating the NUM in March 1985 cut union membership steeply and permanently embedded secret strike ballots into British workplace law.",
+      "bridgeToNext": "Simultaneously, policing crises in urban cities forced legal reform over stop-and-search powers.",
+      "keyAgents": [
+        "Margaret Thatcher",
+        "Arthur Scargill",
+        "Miners & Police"
+      ],
+      "keyTerms": [
+        {
+          "term": "1927 Trade Disputes Act",
+          "definition": "Conservative statute banning sympathy strikes and cutting automatic trade-union political funding to Labour."
+        },
+        {
+          "term": "Jayaben Desai (Grunwick)",
+          "definition": "Inspirational South Asian strike leader at Willesden’s Grunwick plant (1976–78) fighting for union recognition."
+        }
+      ],
+      "vocabTerms": [
+        "1927 Trade Disputes Act",
+        "Jayaben Desai (Grunwick)"
+      ],
+      "stageQuestion": "How did 1970s strikes—from miners to Grunwick—shape public views of unions?"
+    },
+    {
+      "id": "aqa_power_people_ms_25",
+      "num": 25,
+      "order": 25,
+      "era": "kt4",
+      "stream": "monarchy_law",
+      "date": "Apr–Nov 1981",
+      "shortDate": "1981",
+      "shortTitle": "Brixton Riots & Scarman Report",
+      "title": "Operation Swamp ’81, Brixton Riots (April 1981) & Lord Scarman’s Judicial Report",
+      "specTag": "Part 4.4 • Brixton & Scarman",
+      "factorTags": [
+        "Government",
+        "Ideas",
+        "The Economy"
+      ],
+      "q3Compare": "Compare Scarman’s 1981 police inquiry with the 1999 Macpherson Report.",
+      "lessonId": "lesson_16",
+      "lessonIndex": 15,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_power_people/l16_b3_brixton_1981_unrest.jpg",
+      "image": "/images/aqa_power_people/l16_b3_brixton_1981_unrest.jpg",
+      "caption": "Street confrontation during the April 1981 Brixton Riots along Railton Road after heavy-handed police stop-and-search sweeps (Kim Aldis, CC BY-SA 2.0).",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "Amid 50% Black youth unemployment in Lambeth, Operation Swamp ’81 stopped 943 mostly young Black Brixton residents inside six days.",
+      "turningPoint": "Three days of Brixton riots in April 1981 injured nearly 300 police; Lord Scarman’s November Report blamed deprivation and harsh policing.",
+      "impact": "Replaced old sus laws and inspired the 1984 PACE police safeguards—yet Scarman denied institutional racism, leaving deeper reform waiting until 1999.",
+      "bridgeToNext": "Almost two decades later, the 1999 Macpherson Report transformed British equality legislation.",
+      "keyAgents": [
+        "Brixton Community Youth",
+        "Lord Scarman",
+        "Metropolitan Police"
+      ],
+      "keyTerms": [
+        {
+          "term": "Race Relations Acts",
+          "definition": "Landmark 1965, 1968, and 1976 statutes outlawing public, housing, and workplace racial discrimination."
+        },
+        {
+          "term": "Mangrove Nine",
+          "definition": "Black Notting Hill activists acquitted in 1971 after proving \"racial hatred\" inside Metropolitan Police."
+        }
+      ],
+      "vocabTerms": [
+        "Race Relations Acts",
+        "Mangrove Nine"
+      ],
+      "stageQuestion": "What caused the April 1981 Brixton Riots and why did unrest spread nationwide?"
+    },
+    {
+      "id": "aqa_power_people_ms_26",
+      "num": 26,
+      "order": 26,
+      "era": "kt4",
+      "stream": "parliament_reform",
+      "date": "1999–2010",
+      "shortDate": "1999–2010",
+      "shortTitle": "Macpherson & Equality Act 2010",
+      "title": "Stephen Lawrence Inquiry (1999 Macpherson Report), 2000 Race Act & 2010 Equality Act",
+      "specTag": "Part 4.2 & 4.4 • Modern Rights Legacy",
+      "factorTags": [
+        "Ideas",
+        "Government",
+        "Role of the Individual"
+      ],
+      "q3Compare": "Compare the unified 2010 Equality Act with partial Victorian and 1965–75 reforms.",
+      "lessonId": "lesson_16",
+      "lessonIndex": 15,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+      "image": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+      "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
+      "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
+      "catalyst": "After teenager Stephen Lawrence’s racist murder in 1993, Doreen and Neville Lawrence’s tireless campaign exposed systemic police failures.",
+      "turningPoint": "Sir William Macpherson’s 1999 Report famously diagnosed institutional racism, driving the 2000 Race Relations Amendment Act.",
+      "impact": "Culminated in the 2010 Equality Act uniting gender, race, disability, and pay protections—proving 850 years from Runnymede remain an ongoing struggle.",
+      "bridgeToNext": "Compare medieval nobles, 1647 soldiers, Chartists, Suffragettes, and Black Britons across Q4 factor essays.",
+      "keyAgents": [
+        "Doreen & Neville Lawrence",
+        "Sir William Macpherson",
+        "Equality Campaigners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mangrove Nine",
+          "definition": "Black Notting Hill activists acquitted in 1971 after proving \"racial hatred\" inside Metropolitan Police."
+        },
+        {
+          "term": "Claudia Jones",
+          "definition": "Journalist who founded Britain’s West Indian Gazette (1958) and launched Notting Hill Carnival in 1959."
+        }
+      ],
+      "vocabTerms": [
+        "Mangrove Nine",
+        "Claudia Jones"
+      ],
+      "stageQuestion": "What did the Scarman Report recommend, and what racial gaps persisted after 1981?"
+    }
+  ]
+}

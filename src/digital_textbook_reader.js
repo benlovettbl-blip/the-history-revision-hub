@@ -697,6 +697,48 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_power_people: {
+    unitTitle: 'Britain: Power and the people: c1170 to the present day',
+    shortTitle: 'AQA Power & the People (c1170–Present)',
+    unitCode: 'AQA Paper 2 Sec A (8145/2A/B)',
+    badgeColor: '#0f284e',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: Challenging authority and feudalism (c1170–1381)',
+        shortTitle: 'Part 1: Feudalism (12p)',
+        period: 'c1170–1381',
+        htmlUrl: '/units/aqa_power_people/textbook_part1.html',
+        pdfUrl: '/pdfs/aqa_power_people_textbook_part1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: Challenging royal authority (c1500–c1800)',
+        shortTitle: 'Part 2: Royal Rule (12p)',
+        period: 'c1500–c1800',
+        htmlUrl: '/units/aqa_power_people/textbook_part2.html',
+        pdfUrl: '/pdfs/aqa_power_people_textbook_part2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: Reform and reformers (1789–1900)',
+        shortTitle: 'Part 3: Reformers (12p)',
+        period: '1789–1900',
+        htmlUrl: '/units/aqa_power_people/textbook_part3.html',
+        pdfUrl: '/pdfs/aqa_power_people_textbook_part3.pdf',
+      },
+      KT4: {
+        id: 'KT4',
+        title: 'Part 4: Equality and rights (c1900–Present)',
+        shortTitle: 'Part 4: Equality (12p)',
+        period: 'c1900–Present',
+        htmlUrl: '/units/aqa_power_people/textbook_part4.html',
+        pdfUrl: '/pdfs/aqa_power_people_textbook_part4.pdf',
+      },
+    },
+  },
+
   aqa_elizabethan_england: {
     unitTitle: 'Elizabethan England, c1568–1603',
     shortTitle: 'AQA Elizabethan England (c1568–1603)',

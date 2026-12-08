@@ -10,6 +10,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "aqa_germany",
   "aqa_health_people",
   "aqa_norman_england",
+  "aqa_power_people",
   "australia",
   "cme_new",
   "cold_war",
@@ -1148,5 +1149,17 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "warfare_british_society::21": {
     "id": "wbs_london_blitz_1939_45",
     "label": "Evidence Audit: Did the Blitz Unite Every Londoner Equally Behind Effective Shelters and Uncensored News?"
+  },
+  "aqa_power_people::1": {
+    "id": "aqa_pp_magna_carta_1215",
+    "label": "Evidence Audit: Did Sealing Magna Carta Instantly Bring Peace and Freedom for Everyone?"
+  },
+  "aqa_power_people::8": {
+    "id": "aqa_pp_peterloo_reform_1819_32",
+    "label": "Evidence Audit: Did the 1832 Great Reform Act Win True Democracy for Ordinary Working Men and Women?"
+  },
+  "aqa_power_people::15": {
+    "id": "aqa_pp_postwar_equality_1948_81",
+    "label": "Evidence Audit: Did Post-1948 Laws Instantly End Racism and Tension in Multi-Racial Britain?"
   }
 };

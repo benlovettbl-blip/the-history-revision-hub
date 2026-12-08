@@ -42,6 +42,7 @@ export const CANONICAL_COURSES = [
   { id: 'aqa_conflict_interwar', title: 'Conflict & Tension: Inter-War Years (1918–1939)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_cold_war', title: 'Conflict & Tension: East & West (1945–1972)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_health_people', title: 'Britain: Health & the People (c1000–Present)', group: 'gcse', badge: 'AQA Paper 2A' },
+  { id: 'aqa_power_people', title: 'Britain: Power & the People (c1170–Present)', group: 'gcse', badge: 'AQA Paper 2A' },
   { id: 'aqa_elizabethan_england', title: 'Elizabethan England (c1568–1603)', group: 'gcse', badge: 'AQA Paper 2B' },
   { id: 'aqa_norman_england', title: 'Norman England (c1066–c1100)', group: 'gcse', badge: 'AQA Paper 2B' },
   { id: 'ocr_persian_empire', title: 'The Persian Empire (559–465 BC)', group: 'gcse', badge: 'OCR J198 P1' },

@@ -147,6 +147,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_power_people',
+    slug: 'aqa-gcse-power-and-the-people-c1170-present',
+    aliases: ['aqa-power-and-the-people', 'aqa-8145-power-people', 'britain-power-and-the-people'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 2 Sec A • 8145/2A/B)',
+    heading: 'Britain: Power and the people: c1170 to the present day',
+    seoTitle:
+      'AQA GCSE Britain: Power & the People (c1170–Present) | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 2 Section A Option AB (8145/2A/B) revision and classroom lessons for Britain: Power and the people, c1170–Present: Becket, Magna Carta, Simon de Montfort, Peasants’ Revolt, Pilgrimage of Grace, English Civil War, Putney Debates, American Revolution, Peterloo, 1832 Reform Act, Chartism, Anti-Slavery, Tolpuddle Martyrs, Suffragettes, Dagenham, 1926 General Strike, and Brixton/Scarman.',
+    priority: '0.9',
+  },
+  {
     unitId: 'aqa_elizabethan_england',
     slug: 'aqa-gcse-elizabethan-england-c1568-1603',
     aliases: ['aqa-elizabethan-england', 'aqa-8145-elizabethan-england', 'elizabethan-england-c1568-1603'],

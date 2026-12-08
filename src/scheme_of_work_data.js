@@ -5645,6 +5645,242 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "aqa_power_people": {
+    "unitId": "aqa_power_people",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Britain: Power and the people: c1170 to the present day",
+    "specCode": "AQA Paper 2 Sec A (8145/2A/B)",
+    "overarchingEnquiry": "How and why did the relationship between the citizen and the state in Britain change across 850 years from c1170 to the present day?",
+    "textbookPdf": "/pdfs/aqa_power_people_textbook_part1.pdf",
+    "workbookPdf": "/pdfs/aqa_power_people_pupil_workbook_part1.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Feudal Kingship, King John & the Road to Runnymede (c1170–1215)",
+        "enquiryQuestion": "Why did baronial dissatisfaction with King John’s rule bring England to civil rebellion by June 1215?",
+        "keyTopic": "Part 1: Challenging authority and feudalism",
+        "stages": [
+          "Feudalism & Kingship",
+          "Normandy & John’s Rule",
+          "Interdict & Bouvines",
+          "Army of God Rebels",
+          "Runnymede Resolution"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m) • AQA Paper 2A AQA Paper 2A Q2 Significance (8m)"
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Magna Carta: Terms, War & Short- and Long-Term Impact (1215–1225)",
+        "enquiryQuestion": "Why did Magna Carta fail in 1215 yet grow into a lasting constitutional symbol?",
+        "keyTopic": "Part 1: Challenging authority and feudalism",
+        "stages": [
+          "Terms of Magna Carta",
+          "Clause 61 & Exclusion",
+          "First Barons’ War",
+          "Reissued Under Henry III",
+          "Short & Long-Term Impact"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Henry III, Simon de Montfort & the Origins of Parliament (1258–1265)",
+        "enquiryQuestion": "Why was Simon de Montfort’s 1265 Parliament a turning point even after he died at Evesham?",
+        "keyTopic": "Part 1: Challenging authority and feudalism",
+        "stages": [
+          "Henry III & Baronial Anger",
+          "Provisions of Oxford",
+          "Montfort Rules at Lewes",
+          "Parliament of 1265",
+          "Evesham & Long-Term Impact"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: The Peasants’ Revolt: Causes, Rebellion & Impact (1348–1381)",
+        "enquiryQuestion": "How close did ordinary rebels come to shattering feudal serfdom during the 1381 Peasants’ Revolt?",
+        "keyTopic": "Part 1: Challenging authority and feudalism",
+        "stages": [
+          "Plague & Wage Freeze",
+          "Poll Tax & John Ball",
+          "London & Mile End",
+          "Smithfield & Tyler’s Death",
+          "Impact of the Revolt"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q3 Compare Events (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: The Pilgrimage of Grace: Causes, Rising & Royal Reaction (1536–1537)",
+        "enquiryQuestion": "Why did the 1536 Pilgrimage of Grace frighten Henry VIII so deeply before ending in execution?",
+        "keyTopic": "Part 2: Challenging royal authority",
+        "stages": [
+          "Religious Anger in the North",
+          "Mixed Causes & Aske’s Oath",
+          "Implications for Royal Authority",
+          "Henry VIII’s Deceit",
+          "Retaliation & Impact"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m) • AQA Paper 2A AQA Paper 2A Q2 Significance (8m)"
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Causes of the English Revolution & Civil War (1603–1646)",
+        "enquiryQuestion": "How did Charles I’s Divine Right spark Civil War and forge the New Model Army?",
+        "keyTopic": "Part 2: Challenging royal authority",
+        "stages": [
+          "Divine Right vs Parliament",
+          "Ship Money & Religion",
+          "Grand Remonstrance & Raid",
+          "The New Model Army",
+          "Naseby Breaks Charles I"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Political Radicalism, Charles I’s Trial & Cromwell’s Commonwealth (1646–1660)",
+        "enquiryQuestion": "Why did the English Revolution execute a monarch and spark Leveller democracy—yet end with Restoration in 1660?",
+        "keyTopic": "Part 2: Challenging royal authority",
+        "stages": [
+          "Putney Debates & Levellers",
+          "Diggers & Radical Backlash",
+          "Trial of Charles I",
+          "Oliver Cromwell’s Republic",
+          "Short & Long-Term Impact"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The American Revolution & Right to Representation (1763–1783)",
+        "enquiryQuestion": "Why did British colonists rebel over representation in 1776, and how did losing America reshape reform in Britain?",
+        "keyTopic": "Part 2: Challenging royal authority",
+        "stages": [
+          "Taxation Without MPs",
+          "Boston Clashes Escalate",
+          "From Protest to War",
+          "Independence & Paris Treaty",
+          "Impact on Britain"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q3 Compare Events (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Radical Protest & the Great Reform Act of 1832 (1789–1867)",
+        "enquiryQuestion": "Did the 1832 Great Reform Act bring genuine democracy to Britain, or merely protect wealthy elites from revolution?",
+        "keyTopic": "Part 3: Reform and reformers",
+        "stages": [
+          "Old Corruption & War Fear",
+          "Peterloo Massacre",
+          "Reform Crisis & Bristol",
+          "Great Reform Act Terms",
+          "Further Reform & 1867 Act"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Chartism: Causes, Actions & Democratic Legacy (1836–1850s)",
+        "enquiryQuestion": "Why did Chartism fail by 1848 yet see five of its Six Points become British law?",
+        "keyTopic": "Part 3: Reform and reformers",
+        "stages": [
+          "Why Workers Turned Chartist",
+          "Moral vs Physical Force",
+          "Petitions & Newport Rising",
+          "Kennington Common 1848",
+          "Short & Long-Term Impact"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m) • AQA Paper 2A AQA Paper 2A Q2 Significance (8m)"
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Campaigning Groups: Anti-Slavery, Anti-Corn Law & Social Reform (1787–1875)",
+        "enquiryQuestion": "Why did single-issue campaigning groups succeed where violent protests often failed in nineteenth-century Britain?",
+        "keyTopic": "Part 3: Reform and reformers",
+        "stages": [
+          "Anti-Slavery Movement",
+          "Anti-Corn Law League",
+          "Factory Reformers",
+          "Social Reformers",
+          "Why Campaigns Won"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q3 Compare Events (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Workers’ Movements & Trade Unionism (1824–1900)",
+        "enquiryQuestion": "How did trade unionism survive Tolpuddle’s defeat to win national recognition through Matchgirls and Dockers by 1889?",
+        "keyTopic": "Part 3: Reform and reformers",
+        "stages": [
+          "Early Unions & GNCTU",
+          "Tolpuddle Martyrs",
+          "New Model Unions",
+          "Match Girls & Dockers’ Strikes",
+          "Impact of Trade Unionism"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m)"
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)",
+        "enquiryQuestion": "Why did women finally win equal voting rights by 1928 after decades of peaceful and militant protest?",
+        "keyTopic": "Part 4: Equality and rights",
+        "stages": [
+          "Why Women Wanted the Vote",
+          "Peaceful NUWSS Suffragist Methods",
+          "Pankhursts & Militant Suffragettes",
+          "Police Repression & Hunger Strikes",
+          "War Effort, 1918 & 1928 Acts"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m) • AQA Paper 2A AQA Paper 2A Q2 Significance (8m)"
+      },
+      {
+        "num": 14,
+        "title": "KT 4.2: Women’s Rights: Progress Towards Equality (1945–Present)",
+        "enquiryQuestion": "How far did women achieve equality during the second half of the 20th century?",
+        "keyTopic": "Part 4: Equality and rights",
+        "stages": [
+          "Post-War Legal & Workplace Gaps",
+          "Ford Dagenham Sewing Machinists Strike",
+          "Landmark 1970s Equality Laws",
+          "Grassroots Feminist Protest Movements",
+          "Top Offices & Remaining Gaps"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q3 Similarity/Difference (8m)"
+      },
+      {
+        "num": 15,
+        "title": "KT 4.3: Workers’ Rights: The 1926 General Strike & Trade Union Reform",
+        "enquiryQuestion": "Why did the 1926 General Strike fail before Margaret Thatcher’s late 20th-century union reforms?",
+        "keyTopic": "Part 4: Equality and rights",
+        "stages": [
+          "Coal Crisis & Red Friday",
+          "Nine Days of National Stoppage",
+          "Propaganda & 1927 Union Limits",
+          "1970s Militancy & Grunwick Strike",
+          "Thatcher Reforms & 1984–85 Miners"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q1 Source Utility (8m) • AQA Paper 2A AQA Paper 2A Q3 Similarity/Difference (8m)"
+      },
+      {
+        "num": 16,
+        "title": "KT 4.4: Minority Rights: Multi-Racial Society, Brixton & Scarman (1948–Present)",
+        "enquiryQuestion": "How did discrimination, grassroots protest, and the 1981 Brixton Riots drive minority rights reform across post-war Britain?",
+        "keyTopic": "Part 4: Equality and rights",
+        "stages": [
+          "Windrush & Multi-Racial Society",
+          "Boycotts & Race Relations Acts",
+          "Sus Law & Mangrove Nine",
+          "Operation Swamp & Brixton Riots",
+          "Scarman Report & Later Reform"
+        ],
+        "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q4 Factor Essay (16m + 4 SPaG)"
+      }
+    ]
+  },
   "aqa_elizabethan_england": {
     "unitId": "aqa_elizabethan_england",
     "yearGroup": "GCSE (9–1)",

@@ -1,0 +1,231 @@
+{
+  "id": "aqa_power_people",
+  "code": "8145/2A/B",
+  "examBoard": "AQA GCSE (9-1) History (8145)",
+  "paper": "Paper 2: Shaping the nation — Section A: Thematic studies (Option AB)",
+  "paperType": "aqa_p2a",
+  "title": "Britain: Power and the people: c1170 to the present day",
+  "subtitle": "From feudalism and serfdom to democracy and equality",
+  "shortTitle": "Power & the People",
+  "overview": "This thematic study will enable students to gain an understanding of the development of the relationship between the citizen and the state in Britain over a long period of time. It considers the causes, scale, nature and consequences of protest to that relationship. By charting the journey from feudalism and serfdom to democracy and equality, it reveals how, in different periods, the state responds to challenges to its authority and their impact. It allows students to construct an understanding of the rights and responsibilities of the citizen. Students will have the opportunity to see how ideas, events or developments in the wider world affected the course of Britain's political development.",
+  "factors": [
+    "war",
+    "religion",
+    "chance",
+    "government",
+    "communication",
+    "the economy",
+    "ideas such as equality, democracy, representation",
+    "the role of the individual in encouraging or inhibiting change"
+  ],
+  "focus_questions": [
+    "Why have people’s rights and their relationship with the state changed?",
+    "How have people challenged authority and how have governments responded to those challenges?",
+    "How has Parliament and parliamentary democracy evolved?",
+    "What impact have changes in political status had on people's lives?",
+    "What is the significance of key individuals and events in the changing relationship between the individual and the state?"
+  ],
+  "exam_structure": {
+    "paper": "Paper 2: Shaping the nation (Section A: Thematic studies)",
+    "total_marks": 44,
+    "content_marks": 40,
+    "spag_marks": 4,
+    "time_minutes": 50,
+    "questions": [
+      {
+        "q": "Q1",
+        "marks": 8,
+        "type": "aqa_utility_8",
+        "stem": "How useful is Source A to an historian studying...?",
+        "ao": "AO3 (8 marks) — Content + Provenance + Contextual Knowledge"
+      },
+      {
+        "q": "Q2",
+        "marks": 8,
+        "type": "aqa_significance_8",
+        "stem": "Explain the significance of [event/individual] in the development of...",
+        "ao": "AO1 (2 marks) + AO2 (6 marks) — Short-term and Long-term Significance"
+      },
+      {
+        "q": "Q3",
+        "marks": 8,
+        "type": "aqa_compare_8",
+        "stem": "Explain two ways in which [X] and [Y] were similar/different.",
+        "ao": "AO1 (4 marks) + AO2 (4 marks) — Two Explicit Second-Order Comparisons"
+      },
+      {
+        "q": "Q4",
+        "marks": 20,
+        "content_marks": 16,
+        "spag_marks": 4,
+        "type": "aqa_factors_16_spag",
+        "stem": "Has [stated factor] been the main factor in...? Explain your answer with reference to [stated factor] and other factors. Use a range of examples from across your study of Britain: Power and the people: c1170 to the present day.",
+        "ao": "AO1 (8 marks) + AO2 (8 marks) + SPaG (4 marks) — Multi-Factor Thematic Essay across at least two historical parts"
+      }
+    ]
+  },
+  "stats": {
+    "partCount": 4,
+    "lessonCount": 16,
+    "examDuration": "50 mins (Section A of 2h Paper 2)",
+    "totalMarks": "40 + 4 SPaG"
+  },
+  "sections": [
+    {
+      "id": "kt1",
+      "keyTopicNumber": 1,
+      "title": "Part one: Challenging authority and feudalism",
+      "topics": [
+        {
+          "number": "1.1",
+          "title": "Constraints on kingship: barons' dissatisfaction with King John",
+          "lessonId": "lesson_1",
+          "points": [
+            "Constraints on kingship: the barons’ dissatisfaction with King John’s rule and its resolution."
+          ]
+        },
+        {
+          "number": "1.2",
+          "title": "Magna Carta: terms and short and long-term impact",
+          "lessonId": "lesson_2",
+          "points": [
+            "Magna Carta, its terms and its short and long-term impact."
+          ]
+        },
+        {
+          "number": "1.3",
+          "title": "The origins of parliament: Henry III, Simon de Montfort and 1265",
+          "lessonId": "lesson_3",
+          "points": [
+            "The origins of parliament: issues between King Henry III and his barons; the role of Simon de Montfort; the Provisions of Oxford and the Parliament of 1265 and their short and long-term impact."
+          ]
+        },
+        {
+          "number": "1.4",
+          "title": "Medieval revolt and royal authority: the Peasants' Revolt",
+          "lessonId": "lesson_4",
+          "points": [
+            "Medieval revolt and royal authority: the social, economic and political causes of the Peasants Revolt; actions by rebels and government; impact of the Peasants' Revolt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "keyTopicNumber": 2,
+      "title": "Part two: Challenging royal authority",
+      "topics": [
+        {
+          "number": "2.1",
+          "title": "Popular uprisings against the Crown: the Pilgrimage of Grace",
+          "lessonId": "lesson_5",
+          "points": [
+            "Popular uprisings against the Crown: the social, economic, religious and political causes of the Pilgrimage of Grace; the implications for royal authority; Henry VIII and his government’s reaction and the impact of the uprising."
+          ]
+        },
+        {
+          "number": "2.2",
+          "title": "Divine Right and parliamentary authority: causes of the English Revolution",
+          "lessonId": "lesson_6",
+          "points": [
+            "Divine Right and parliamentary authority: the causes of the English Revolution; the New Model Army."
+          ]
+        },
+        {
+          "number": "2.3",
+          "title": "Political radicalism, trial of Charles I and the Commonwealth",
+          "lessonId": "lesson_7",
+          "points": [
+            "The New Model Army and the development of political radicalism during the Civil War era; the short and long-term impact of the English Revolution, including the significance of trial and execution of Charles I and Oliver Cromwell and the Commonwealth."
+          ]
+        },
+        {
+          "number": "2.4",
+          "title": "Royal authority and the right to representation: American Revolution",
+          "lessonId": "lesson_8",
+          "points": [
+            "Royal authority and the right to representation: the causes of the American Revolution including the relationship between the government and people; impact and significance of the American Revolution."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "keyTopicNumber": 3,
+      "title": "Part three: Reform and reformers",
+      "topics": [
+        {
+          "number": "3.1",
+          "title": "The extension of the franchise: radical protest and the Great Reform Act",
+          "lessonId": "lesson_9",
+          "points": [
+            "The extension of the franchise: radical protest; the Great Reform Act, causes and impact, including further reform."
+          ]
+        },
+        {
+          "number": "3.2",
+          "title": "The extension of the franchise: Chartism, causes, actions and impact",
+          "lessonId": "lesson_10",
+          "points": [
+            "Chartism, causes, actions and impact."
+          ]
+        },
+        {
+          "number": "3.3",
+          "title": "Protest and change: campaigning groups, methods and impact",
+          "lessonId": "lesson_11",
+          "points": [
+            "Protest and change: campaigning groups and their methods and impact, including the Anti-Slavery movement; the Anti-Corn Law League; factory reformers; social reformers."
+          ]
+        },
+        {
+          "number": "3.4",
+          "title": "Workers movements: development of trade unionism and its impact",
+          "lessonId": "lesson_12",
+          "points": [
+            "Workers movements: the development of trade unionism and its impact, including Grand National Consolidation Trades Union (GNCTU), Tolpuddle Martyrs, New Model Unions and new unionism, including the match girls' and dockers' strikes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "keyTopicNumber": 4,
+      "title": "Part four: Equality and rights",
+      "topics": [
+        {
+          "number": "4.1",
+          "title": "Women's rights: the campaign for women's suffrage",
+          "lessonId": "lesson_13",
+          "points": [
+            "Women’s rights: the campaign for women’s suffrage, reasons, methods and responses; role of individuals, including the Pankhursts; the reasons for the extension of the franchise and its impact."
+          ]
+        },
+        {
+          "number": "4.2",
+          "title": "Women's rights: progress towards equality in the 20th century",
+          "lessonId": "lesson_14",
+          "points": [
+            "Progress towards equality in the second half of the 20th century."
+          ]
+        },
+        {
+          "number": "4.3",
+          "title": "Workers' rights: General Strike (1926) and late 20th-century reform",
+          "lessonId": "lesson_15",
+          "points": [
+            "Workers’ rights: the General Strike (1926), actions, reactions and impact; trade union reform in the late 20th century."
+          ]
+        },
+        {
+          "number": "4.4",
+          "title": "Minority rights: multi-racial society, Brixton Riots and Scarman Report",
+          "lessonId": "lesson_16",
+          "points": [
+            "Minority rights: the development of multi-racial society since the Second World War; discrimination, protest and reform; the Brixton Riots, their impact, including the Scarman Report."
+          ]
+        }
+      ]
+    }
+  ]
+}

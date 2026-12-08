@@ -25,6 +25,8 @@ const ALL_CURATED_TIMELINE_UNITS = [
   'weimar_nazi_germany',
   'usa',
   'ocr_persian_empire',
+  'aqa_health_people',
+  'aqa_power_people',
   // 12 KS3 units
   'medieval_england',
   'monarchy_religion_power',

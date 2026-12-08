@@ -8203,6 +8203,238 @@
           "historianNote": "Supported! Thirteen-year-old resident June Gaida (Lesson 18 · Source C) recalls no siren sounding before the awful crack near Woolworths on 25 November 1944, where 168 died in the deadliest single V2 incident."
         }
       ]
+    },
+    {
+      "id": "aqa_pp_magna_carta_1215",
+      "unitId": "aqa_power_people",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Power & the People, c1170–Present",
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "lessonLabel": "KT 1.2: Magna Carta: Terms, War & Short- and Long-Term Impact",
+      "title": "Did Sealing Magna Carta Instantly Bring Peace and Freedom for Everyone?",
+      "examLink": "AQA Paper 2A Q1/Q2/Q3: Magna Carta Short-Term Crisis vs Long-Term Legacy",
+      "missingVoicesPrompt": "Royal charters, baronial battles, and stone monuments preserve elite agreements and warfare while leaving medieval peasant families and unfree serfs outside Clause 39’s protections.",
+      "sourceUids": [
+        "aqa_power_people::1::A",
+        "aqa_power_people::1::B",
+        "aqa_power_people::1::C",
+        "aqa_power_people::1::D",
+        "aqa_power_people::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Clauses 39 and 40 of the June 1215 Magna Carta stated that no free man could be imprisoned or stripped of his possessions except by lawful judgement of his equals or the law of the land.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_power_people::1::B"
+          ],
+          "historianNote": "Supported! Clauses 39 and 40 of Magna Carta (15 June 1215, Source B) explicitly protect free men from unlawful seizure, exile, or delayed justice."
+        },
+        {
+          "id": "s2",
+          "text": "Sealing Magna Carta in June 1215 immediately stopped warfare in England and brought peace between King John, rebel barons, and French allies.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::1::C",
+            "aqa_power_people::1::D"
+          ],
+          "historianNote": "Contradicted! Sources C and D show fierce siege fighting at Dover Castle (1216) and Battle of Lincoln (1217) during the First Barons’ War.",
+          "correctedSentence": "Instead of immediate peace after June 1215, civil war erupted across England, including Prince Louis’s 1216 siege at Dover Castle and the 1217 Battle of Lincoln."
+        },
+        {
+          "id": "s3",
+          "text": "Because the 1215 Magna Carta promised no justice would be sold or denied to anyone, unfree medieval peasants and villagers gained total protection overnight without any later charters.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::1::B",
+            "aqa_power_people::1::E"
+          ],
+          "historianNote": "Overstated! Source B specifically protected every 'free man' rather than unfree serfs, and separate forest customs still required the November 1217 Charter of the Forest (Source E) to shield villagers’ wood, honey, and pasture.",
+          "correctedSentence": "Magna Carta Clauses 39–40 originally applied only to free men, and protecting villagers’ everyday wood and grazing customs still required Henry III’s November 1217 Charter of the Forest."
+        },
+        {
+          "id": "s4",
+          "text": "Runnymede monuments, Magna Carta clauses, and Lincoln war scenes record the full personal stories of ordinary thirteenth-century village women and unfree farm labourers.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::1::A",
+            "aqa_power_people::1::B",
+            "aqa_power_people::1::E"
+          ],
+          "historianNote": "Beyond the Archive! Runnymede memorial monuments (Source A), royal Latin charters (Sources B and E), and battle chronicles speak through rulers and lawyers—not ordinary medieval peasant families.",
+          "correctedSentence": "Surviving 1215–1217 charters and later Runnymede memorials preserve baronial, legal, and royal perspectives while leaving unfree rural families’ personal experiences unrecorded."
+        }
+      ]
+    },
+    {
+      "id": "aqa_pp_peterloo_reform_1819_32",
+      "unitId": "aqa_power_people",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Power & the People, c1170–Present",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 3.1: Radical Protest & the Great Reform Act of 1832",
+      "title": "Did the 1832 Great Reform Act Win True Democracy for Ordinary Working Men and Women?",
+      "examLink": "AQA Paper 2A Q1/Q2: Peterloo Protest vs Middle-Class 1832 Settlement",
+      "missingVoicesPrompt": "Notice Mary Fildes’s eyewitness testimony stands apart from official constituency maps and middle-class celebratory broadsides by exposing working women’s courage and betrayal.",
+      "sourceUids": [
+        "aqa_power_people::8::A",
+        "aqa_power_people::8::B",
+        "aqa_power_people::8::C",
+        "aqa_power_people::8::D",
+        "aqa_power_people::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "On 16 August 1819, peaceful working families—including women in white dresses from the Manchester Female Reform Society carrying banners for annual Parliaments and universal suffrage—were slashed by yeomanry cavalry at Peterloo.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_power_people::8::E",
+            "aqa_power_people::8::A"
+          ],
+          "historianNote": "Supported! Eyewitness Mary Fildes (Source E) and contemporary London broadside engravings of 16 August 1819 (Source A) confirm both the white-clad women’s reform banners and the sudden cavalry attack."
+        },
+        {
+          "id": "s2",
+          "text": "The 1832 Reform Act gave no extra parliamentary representation to growing northern and midland industrial cities like Sheffield and Birmingham.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::8::C",
+            "aqa_power_people::8::D"
+          ],
+          "historianNote": "Contradicted! Sources C and D confirm Birmingham gained a new two-MP borough seat (1831 map) and Sheffield marched on 18 June 1832 celebrating its very first MPs.",
+          "correctedSentence": "In June 1832, newly carved industrial constituencies gave rapidly growing manufacturing cities like Birmingham and Sheffield parliamentary MPs for the first time."
+        },
+        {
+          "id": "s3",
+          "text": "Because towns like Sheffield celebrated the June 1832 Reform Act, the new law clearly satisfied every poor worker and woman who had campaigned since 1819 for universal suffrage.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::8::C",
+            "aqa_power_people::8::E"
+          ],
+          "historianNote": "Overstated! While Source C shows jubilant Sheffield print tradesmen celebrating June 1832 town MPs, Mary Fildes’s 1819 testimony (Source E) sought 'Annual Parliaments, Universal Suffrage'—demands excluded by 1832’s male property limit.",
+          "correctedSentence": "Although Sheffield’s June 1832 parade celebrated winning town MPs, working women and unpropertied labourers who backed Mary Fildes’s call for universal suffrage remained excluded from voting."
+        },
+        {
+          "id": "s4",
+          "text": "Official 1831 boundary maps and celebratory Typographical Society broadsides capture the full perspective of unrepresented factory women and radical mothers.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::8::D",
+            "aqa_power_people::8::C",
+            "aqa_power_people::8::E"
+          ],
+          "historianNote": "Beyond the Archive! Lt. Dawson’s 1831 Birmingham map (Source D) and Sheffield’s broadside (Source C) omit female reformers—requiring Mary Fildes’s account (Source E) to restore working women’s voices.",
+          "correctedSentence": "Boundary maps and official broadsides reflect urban male taxpayers’ gains in 1831–1832, making working women’s testimonies like Mary Fildes’s vital to hear female reform voices."
+        }
+      ]
+    },
+    {
+      "id": "aqa_pp_postwar_equality_1948_81",
+      "unitId": "aqa_power_people",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Power & the People, c1170–Present",
+      "lessonIndex": 15,
+      "lessonId": "lesson_16",
+      "lessonLabel": "KT 4.4: Minority Rights: Multi-Racial Society, Brixton & Scarman",
+      "title": "Did Post-1948 Laws Instantly End Racism and Tension in Multi-Racial Britain?",
+      "examLink": "AQA Paper 2A Q1/Q2/Q4: Migration, Grassroots Defence & 1981 Scarman Report",
+      "missingVoicesPrompt": "Official ship lists and court photos show bureaucracy and policing, whereas Claudia Jones and community defence flyers preserve the lived determination of Black Britons demanding equality.",
+      "sourceUids": [
+        "aqa_power_people::15::A",
+        "aqa_power_people::15::B",
+        "aqa_power_people::15::C",
+        "aqa_power_people::15::D",
+        "aqa_power_people::15::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "HMT Empire Windrush docked at Tilbury Docks on 22 June 1948 carrying legal Commonwealth citizens invited to help rebuild post-war British hospitals, buses, and factories.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_power_people::15::A",
+            "aqa_power_people::15::B"
+          ],
+          "historianNote": "Supported! The official Board of Trade manifest (22 June 1948, Source A) and Claudia Jones’s 1958 editorial (Source B) confirm Caribbean citizens arrived legally to rebuild post-war British public services."
+        },
+        {
+          "id": "s2",
+          "text": "Because Windrush arrivals held legal British citizenship in 1948, Caribbean migrants faced zero racist attacks, housing discrimination, or hostile policing between 1958 and 1981.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::15::B",
+            "aqa_power_people::15::D",
+            "aqa_power_people::15::E"
+          ],
+          "historianNote": "Contradicted! Claudia Jones (1958, Source B) records Notting Hill violence and racist housing doors, while Mangrove flyers (1971, Source D) and Lord Scarman (1981, Source E) document heavy policing hostility.",
+          "correctedSentence": "Despite holding legal British status from 1948, Caribbean and Black Britons faced racist violence and housing bars in 1958 Notting Hill, clashes around the Mangrove documented in 1971 flyers, and Operation Swamp ’81."
+        },
+        {
+          "id": "s3",
+          "text": "Lord Scarman’s November 1981 inquiry concluded the April 1981 Brixton riots had nothing to do with unemployment or Operation Swamp ’81 policing tactics.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::15::E"
+          ],
+          "historianNote": "Contradicted! Lord Scarman’s November 1981 Report (Source E) explicitly blamed Operation Swamp ’81 being launched without consultation amidst shocking youth unemployment and poor housing.",
+          "correctedSentence": "Lord Scarman’s November 1981 Report stated that Operation Swamp ’81 caused deep offence amidst shocking youth unemployment and poor housing, sparking young Black resentment."
+        },
+        {
+          "id": "s4",
+          "text": "Official Tilbury ship manifests and Metropolitan Police surveillance photographs tell historians everything about how Caribbean migrants felt resisting discrimination.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_power_people::15::A",
+            "aqa_power_people::15::C",
+            "aqa_power_people::15::B"
+          ],
+          "historianNote": "Beyond the Archive! Ship lists (1948, Source A) and police court photos (1970, Source C) record state surveillance—only community voices like Claudia Jones’s 1958 editorial (Source B) share lived resilience.",
+          "correctedSentence": "Board of Trade passenger lists and police trial photos capture state administration, making activist newspapers like Claudia Jones’s 1958 West Indian Gazette essential to hear migrant voices."
+        }
+      ]
     }
   ]
 }

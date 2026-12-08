@@ -1,0 +1,1683 @@
+{
+  "unitId": "aqa_power_people",
+  "optionCode": "8145/2A/B",
+  "paperLabel": "AQA Paper 2 · Section A (Thematic Study)",
+  "courseTitle": "Britain: Power and the people: c1170 to the present day",
+  "examDateBoundary": "c1170–Present",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/2A/B). Independent educational resource — not endorsed by AQA.",
+  "nonExaminedContextNote": "Continental Europe (norman-French campaigns, Pope Innocent III, French Revolution) and the Thirteen Colonies provide essential causal context for British protest and reform c1170–Present.",
+  "rescueTop10": [
+    {
+      "year": "c1170–1215",
+      "event": "Thomas Becket (1170), King John & Magna Carta (1215)",
+      "significance": "Baronial military pressure and Stephen Langton forced King John to accept Clauses 12, 39, and 40—binding the monarch beneath lawful consent in 1225."
+    },
+    {
+      "year": "1258–1295",
+      "event": "Provisions of Oxford (1258) & Simon de Montfort (1265)",
+      "significance": "Montfort added elected urban burgesses alongside county knights inside Westminster, creating the parliamentary precedent copied by Edward I in 1295."
+    },
+    {
+      "year": "1348–1381",
+      "event": "Statute of Labourers (1351) & Peasants’ Revolt (1381)",
+      "significance": "Wat Tyler and John Ball led ordinary villagers onto London; although Richard II broke Mile End charters, serfdom vanished inside seventy years."
+    },
+    {
+      "year": "1536–1537",
+      "event": "Robert Aske’s Pilgrimage of Grace",
+      "significance": "30,000 northern pilgrims defended monasteries peacefully until Bigod’s rising let Henry VIII execute 216 and expand the Council of the North."
+    },
+    {
+      "year": "1637–1689",
+      "event": "English Civil War, Putney Debates, 1649 Execution & 1689 Bill of Rights",
+      "significance": "Hampden’s tax trial, Cromwell’s New Model Army, Levellers, and Charles I’s execution destroyed absolute Divine Right permanently by 1689."
+    },
+    {
+      "year": "1765–1783",
+      "event": "American Revolution & Thomas Paine’s Common Sense",
+      "significance": "\"No taxation without representation\" won US independence and fired British radicals and enslaved voices like Phillis Wheatley."
+    },
+    {
+      "year": "1807–1846",
+      "event": "Anti-Slavery, Peterloo (1819), 1832 Reform Act & Corn Laws",
+      "significance": "Equiano, Mary Prince, consumer sugar boycotts, Cobbett, Cobden, and Grey showed organised print campaigns could win parliamentary statutes."
+    },
+    {
+      "year": "1834–1889",
+      "event": "Tolpuddle (1834), Chartism (1838–48), Matchgirls (1888) & Dockers (1889)",
+      "significance": "Workers forged New Unionism and won five of Chartism’s Six Points—plus the 1872 secret ballot—by 1918 despite early defeats."
+    },
+    {
+      "year": "1897–1928",
+      "event": "NUWSS, WSPU Suffragettes & 1918/1928 Votes for Women",
+      "significance": "Fawcett’s persuasion, Pankhurst militancy, Sophia Duleep Singh, and WWI \"Canary Girls\" combined to win equal adult votes in 1928."
+    },
+    {
+      "year": "1926–2010",
+      "event": "General Strike, Dagenham (1968), Bristol (1963), Brixton (1981) & Equality Acts",
+      "significance": "Grassroots strikes, boycotts, and inquiries transformed workplace pay, trade union law, and multi-racial civil rights across the 1970–2010 Equality Acts."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Part one: Challenging authority and feudalism",
+      "dateFence": "c1170–1381",
+      "outsideFenceWarning": "Part 1 focuses strictly on Medieval England (c1170–1381): Becket, King John, Magna Carta, Henry III, Simon de Montfort, and the 1381 Peasants’ Revolt.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "Constraints on kingship: barons' dissatisfaction with King John",
+          "dateFence": "c1170–1381",
+          "outsideFenceTrap": "Part 1 focuses strictly on Medieval England (c1170–1381): Becket, King John, Magna Carta, Henry III, Simon de Montfort, and the 1381 Peasants’ Revolt.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Feudalism & Kingship: Feudal land oaths, serfdom, and the 1170 murder of Thomas Becket",
+              "dateTag": "c1170–1199",
+              "lessonIndex": 0,
+              "recallPrompt": "How did feudalism and early royal clashes test power from c1170?",
+              "facts": [
+                "Medieval England ran on feudalism. From around c1170, the monarch claimed every acre of land by right and lent estates to roughly two hundred leading barons. In return, barons swore solemn oaths to supply armed knights and feudal taxes whenever war threatened. At the bottom of society, unpaid serfdom tied millions of unfree villeins to their lord’s manor, farming the lord’s demesne without leaving the village. Customary rules still set early constraints on kingship. Henry II learned that even an energetic ruler faced limits when he tried to control Church courts. After knights murdered Archbishop Thomas Becket inside Canterbury Cathedral in 1170, public shock forced Henry to walk barefoot for public penance. Barons expected kings to rule with noble counsel, not arbitrary personal whim.",
+                "Specification focus: Constraints on kingship: the barons’ dissatisfaction with King John’s rule and its resolution.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Feudalism & Kingship."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at c1170–1199 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "feudalism & kingship"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Normandy & John’s Rule: 1204 loss of Normandy and eleven heavy scutage demands",
+              "dateTag": "1199–1209",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did Normandy’s loss and scutage provoke barons against John?",
+              "facts": [
+                "When John became king in 1199, barons already distrusted his loyalty to his brother King Richard the First. Within five years, Philip II of France overran Normandy, Anjou, and Maine in 1204, earning John the bitter nickname Softsword. Because Anglo-Norman barons lost profitable family estates across the English Channel, they blamed John personally for military failure and shrinking wealth. To win back Normandy, John raised money relentlessly through scutage, a cash tax paid instead of knight service. Previous kings levied scutage sparingly, whereas John demanded eleven payments in sixteen years at steeply inflated rates. Worse still, John harassed individual rivals like William de Braose, whose wife and son starved inside royal dungeons, deepening the barons’ dissatisfaction with King John’s rule.",
+                "Specification focus: Constraints on kingship: the barons’ dissatisfaction with King John’s rule and its resolution.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Normandy & John’s Rule."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1199–1209 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "normandy & john’s rule"
+            },
+            {
+              "id": "kt1_1_a3",
+              "title": "Interdict & Bouvines: 1208 Interdict, 1213 papal submission, and 1214 Bouvines defeat",
+              "dateTag": "1208–1214",
+              "lessonIndex": 0,
+              "recallPrompt": "How did papal Interdict and Bouvines leave John cornered?",
+              "facts": [
+                "Quarrels with the Church widened John’s isolation. When John rejected Stephen Langton as Archbishop of Canterbury, Pope Innocent III placed England under a punishing Interdict in 1208, halting regular church burials, marriages, and Mass. John seized Church revenues in reply until fear of a French invasion forced him in 1213 to kneel before papal envoy Pandulf and pay annual tribute to Rome. Many nobles felt humiliated watching England become a papal fief, yet worse followed abroad. In July 1214, Philip II’s French army crushed John’s allies at the Battle of Bouvines, shattering every hope of reconquering Normandy. When John returned empty-handed and demanded yet another three-mark scutage, northern barons openly refused to pay.",
+                "Specification focus: Constraints on kingship: the barons’ dissatisfaction with King John’s rule and its resolution.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Interdict & Bouvines."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1208–1214 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "interdict & bouvines"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Magna Carta: terms and short and long-term impact",
+          "dateFence": "c1170–1381",
+          "outsideFenceTrap": "Part 1 focuses strictly on Medieval England (c1170–1381): Becket, King John, Magna Carta, Henry III, Simon de Montfort, and the 1381 Peasants’ Revolt.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Terms of Magna Carta: 63 clauses: Church liberty, £100 relief cap, Clause 12 taxes & Clause 39 trial",
+              "dateTag": "15 Jun 1215",
+              "lessonIndex": 1,
+              "recallPrompt": "What core protections did Magna Carta’s terms grant in 1215?",
+              "facts": [
+                "Sealed in June 1215, Magna Carta contained sixty-three clauses written in clipped medieval Latin. The charter first guaranteed freedom for the English Church before turning to concrete feudal grievances. Relief fees for inheriting estates were capped at £100 for a barony, widows could no longer be forced into unwanted remarriage, and merchants gained safe travel across English markets. Crucially, its terms curbed arbitrary royal taxation and justice. Clauses 12 and 14 banned extra scutage or feudal aid without summoning the common counsel of archbishops, earls, and major barons. Most famously, Clause 39 declared that no free man could be imprisoned, stripped of property, or outlawed except by lawful judgement of his equals or the law of the land.",
+                "Specification focus: Magna Carta, its terms and its short and long-term impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Terms of Magna Carta."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 15 Jun 1215 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "terms of magna carta"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Clause 61 & Exclusion: Serfs excluded from Clause 39; Clause 61 council of 25 barons",
+              "dateTag": "Summer 1215",
+              "lessonIndex": 1,
+              "recallPrompt": "Who did Magna Carta exclude, and why did Clause 61 anger John?",
+              "facts": [
+                "In truth, Magna Carta served a narrow social circle in 1215. Because Clause 39 explicitly protected only free men, roughly three-quarters of England’s rural population living under unfree serfdom remained outside royal court protection. Jewish moneylenders, meanwhile, saw debts reduced when debtors died, exposing how unevenly thirteenth-century liberties were shared. Barons also inserted Clause 61, the most radical enforcement rule in English history. It empowered an elected council of twenty-five barons to seize royal castles and lands if John broke any promise within forty days. Privately furious, John saw Clause 61 as turning him into the barons’ servant rather than anointed sovereign, poisoning any chance of genuine cooperation.",
+                "Specification focus: Magna Carta, its terms and its short and long-term impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Clause 61 & Exclusion."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at Summer 1215 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "clause 61 & exclusion"
+            },
+            {
+              "id": "kt1_2_a3",
+              "title": "First Barons’ War: 24 Aug 1215 papal annulment, Rochester siege & French invasion",
+              "dateTag": "1215–1216",
+              "lessonIndex": 1,
+              "recallPrompt": "Why did Magna Carta collapse into the First Barons’ War in 1215?",
+              "facts": [
+                "Within weeks of Runnymede, King John sent secret envoys urging Pope Innocent III to cancel the settlement. On 24 August 1215, Innocent issued a papal bull declaring Magna Carta null and void because it was extracted under armed force from a crusader vassal. War erupted instantly across southern England as royal forces besieged Rochester Castle. Rebel barons retaliated by inviting French heir Prince Louis to claim England’s throne in May 1216. While Rochester’s great keep fell to John after miners burned pig-fat under its corner tower, French forces captured Winchester and besieged Dover. England stood partitioned and exhausted when King John suddenly died of dysentery at Newark Castle in October 1216.",
+                "Specification focus: Magna Carta, its terms and its short and long-term impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on First Barons’ War."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1215–1216 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "first barons’ war"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "The origins of parliament: Henry III, Simon de Montfort and 1265",
+          "dateFence": "c1170–1381",
+          "outsideFenceTrap": "Part 1 focuses strictly on Medieval England (c1170–1381): Becket, King John, Magna Carta, Henry III, Simon de Montfort, and the 1381 Peasants’ Revolt.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Henry III & Baronial Anger: French favourites, Sicily papal debt & 1258 demand for 1/3 estate tax",
+              "dateTag": "1236–1258",
+              "lessonIndex": 2,
+              "recallPrompt": "Why did serious issues break out between Henry III and his barons?",
+              "facts": [
+                "Although Henry III reissued Magna Carta in 1225, deep issues between King Henry III and his barons erupted once he ruled personally. English lords resented Henry filling lucrative castles and bishoprics with his French Poitevin in-laws and Savoyard courtiers instead of native councillors. Famine in 1257 compounded anger while Henry poured fortunes into rebuilding Westminster Abbey. Worse still, in 1254 Henry rashly promised the Pope huge sums to buy Sicily’s distant throne for his son Edmund. In April 1258, Henry summoned barons demanding a third of every estate’s revenue for papal debts. Armed nobles marched into Westminster Hall in mail and refused consent without sweeping reform.",
+                "Specification focus: The origins of parliament: issues between King Henry III and his barons; the role of Simon de Montfort; the Provisions of Oxford and the Parliament of 1265 and their short and long-term impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Henry III & Baronial Anger."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1236–1258 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "henry iii & baronial anger"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "Provisions of Oxford: Council of Fifteen + three yearly parliaments to audit ministers",
+              "dateTag": "Jun 1258",
+              "lessonIndex": 2,
+              "recallPrompt": "How did the 1258 Provisions of Oxford curb Henry III’s rule?",
+              "facts": [
+                "Cornered, Henry III swore to obey the Provisions of Oxford in June 1258, drafted by twenty-four reformers including his French-born brother-in-law Simon de Montfort, Earl of Leicester. Going far beyond Magna Carta, these provisions forced the king to govern through an elected baronial Council of Fifteen who controlled sheriffs, castle keepers, and royal spending. Equally important, the Provisions ordered three regular meetings each year called parliaments. County knights sat alongside great barons to check abuses by royal and noble bailiffs alike. However, Henry soon secured papal release from his oath in 1261, splitting reformers between cautious moderates and uncompromising Montfortians.",
+                "Specification focus: The origins of parliament: issues between King Henry III and his barons; the role of Simon de Montfort; the Provisions of Oxford and the Parliament of 1265 and their short and long-term impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Provisions of Oxford."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at Jun 1258 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "provisions of oxford"
+            },
+            {
+              "id": "kt1_3_a3",
+              "title": "Montfort Rules at Lewes: Mise of Amiens sparks war; Montfort captures Henry III at Lewes",
+              "dateTag": "14 May 1264",
+              "lessonIndex": 2,
+              "recallPrompt": "How did the Battle of Lewes elevate Simon de Montfort in 1264?",
+              "facts": [
+                "Civil war broke out in 1263 after French King Louis IX declared the Provisions of Oxford invalid in the Mise of Amiens. Armed barons, London citizens, and Oxford students rallied behind Simon de Montfort ’s leadership. They marched south to face Henry III’s larger royal army on the Sussex Downs above Lewes. On 14 May 1264, Prince Edward scattered Montfort’s London militia but chased them too far, leaving his father exposed. Montfort captured both Henry III and Edward at the Battle of Lewes. Ruling England for fifteen months alongside a tiny council of allies, Montfort desperately needed broader public legitimacy beyond suspicious earls.",
+                "Specification focus: The origins of parliament: issues between King Henry III and his barons; the role of Simon de Montfort; the Provisions of Oxford and the Parliament of 1265 and their short and long-term impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Montfort Rules at Lewes."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 14 May 1264 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "montfort rules at lewes"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "Medieval revolt and royal authority: the Peasants' Revolt",
+          "dateFence": "c1170–1381",
+          "outsideFenceTrap": "Part 1 focuses strictly on Medieval England (c1170–1381): Becket, King John, Magna Carta, Henry III, Simon de Montfort, and the 1381 Peasants’ Revolt.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "Plague & Wage Freeze: Black Death kills ~40%; 1351 Statute locks wages at 1346 rates",
+              "dateTag": "1348–1377",
+              "lessonIndex": 3,
+              "recallPrompt": "How did the Black Death and Statute of Labourers create rural tension?",
+              "facts": [
+                "Until 1348, unfree villeins endured rigid manor dues quietly because land was scarce and labour plentiful. Then the Black Death killed roughly forty percent of England’s people within two years, suddenly leaving surviving ploughmen scarce and valuable. Ordinary villagers tasted real economic bargaining power for the first time, demanding higher cash wages and better cottages. Landlords struck back through Parliament’s 1351 Statute of Labourers, freezing wages strictly at pre-plague 1346 levels and punishing lords or workers who broke the cap. Meanwhile, harsh manorial court rolls still bound unfree serfs to unpaid labour, creating explosive resentment across prosperous southern villages well before tax collectors rode in.",
+                "Specification focus: Medieval revolt and royal authority: the social, economic and political causes of the Peasants Revolt; actions by rebels and government; impact of the Peasants' Revolt.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Plague & Wage Freeze."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1348–1377 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "plague & wage freeze"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "Poll Tax & John Ball: 1381 flat 1s Poll Tax + Ball’s preaching spark Essex resistance",
+              "dateTag": "1377–1381",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did the 1381 Poll Tax and John Ball ignite open rebellion?",
+              "facts": [
+                "Explaining the social, economic and political causes of the Peasants Revolt means linking wage caps to war taxes and preaching. Losing war against France pushed young Richard II ’s council, led by unpopular uncle John of Gaunt, to levy three flat Poll Taxes in 1377, 1379, and 1381. Charging every adult one shilling squeezed poor labourers brutally. Meanwhile, radical Kent priest John Ball electrified crowds with biblical equality: \"When Adam delved and Eve span, who was then the gentleman?\" When commissioners entered Essex to catch tax evaders in May 1381, villagers drove them out and sparked coordinated county risings.",
+                "Specification focus: Medieval revolt and royal authority: the social, economic and political causes of the Peasants Revolt; actions by rebels and government; impact of the Peasants' Revolt.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Poll Tax & John Ball."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1377–1381 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "poll tax & john ball"
+            },
+            {
+              "id": "kt1_4_a3",
+              "title": "London & Mile End: Savoy Palace burned; 14 June Mile End charters promising serf freedom",
+              "dateTag": "10–14 Jun 1381",
+              "lessonIndex": 3,
+              "recallPrompt": "How did rebels and Richard II act in London and at Mile End?",
+              "facts": [
+                "Coordinated actions by rebels and government unfolded with breathtaking discipline. Choosing veteran soldier Wat Tyler as captain and freeing John Ball from Maidstone jail, tens of thousands from Kent and Essex converged on London by 13 June 1381. Sympathetic Londoners lowered drawbridges, allowing rebels to burn John of Gaunt’s Savoy Palace and destroy manor tax rolls while refusing looting. Trapped inside the Tower, fourteen-year-old Richard II rode out to Mile End on 14 June to talk. He granted royal charters abolishing serfdom and promising forgiveness, persuading many Essex crowds homeward. Yet while talks happened, Kentish rebels broke into the Tower and executed royal Chancellor Archbishop Sudbury.",
+                "Specification focus: Medieval revolt and royal authority: the social, economic and political causes of the Peasants Revolt; actions by rebels and government; impact of the Peasants' Revolt.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on London & Mile End."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 10–14 Jun 1381 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "london & mile end"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Part two: Challenging royal authority",
+      "dateFence": "c1500–c1800",
+      "outsideFenceWarning": "Part 2 covers Early Modern challenges (c1500–c1800): 1536 Pilgrimage of Grace, Civil War, Charles I’s execution, Commonwealth, 1689 Bill of Rights, and American Revolution.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "Popular uprisings against the Crown: the Pilgrimage of Grace",
+          "dateFence": "c1500–c1800",
+          "outsideFenceTrap": "Part 2 covers Early Modern challenges (c1500–c1800): 1536 Pilgrimage of Grace, Civil War, Charles I’s execution, Commonwealth, 1689 Bill of Rights, and American Revolution.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Religious Anger in the North: Break with Rome and Cromwell closing 376 smaller northern abbeys",
+              "dateTag": "1534–1536",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did closing smaller monasteries anger northern communities in 1536?",
+              "facts": [
+                "In 1536, northern England erupted into the largest Tudor rebellion, exposing fierce popular uprisings against the Crown. Two years earlier, King Henry VIII had broken with Rome and declared himself Supreme Head of the English Church. His chief minister Thomas Cromwell soon launched the Dissolution of the Monasteries, closing 376 smaller religious houses worth under £200 yearly. Northern communities reacted furiously because abbeys like Fountains and Rievaulx formed the beating heart of rural life. Monasteries offered food to poor travellers, ran local schools, provided shelter for widows, and paid priests to pray for departed souls. Rumours quickly spread that Cromwell’s commissioners would melt down parish chalices next, uniting northern peasants and conservative gentry in sacred outrage.",
+                "Specification focus: Popular uprisings against the Crown: the social, economic, religious and political causes of the Pilgrimage of Grace; the implications for royal authority; Henry VIII and his government’s reaction and the impact of the uprising.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Religious Anger in the North."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1534–1536 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "religious anger in the north"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "Mixed Causes & Aske’s Oath: Harvests, enclosure, Statute of Uses & hatred of Cromwell",
+              "dateTag": "Oct 1536",
+              "lessonIndex": 4,
+              "recallPrompt": "Which economic, social and political grievances united rebels under Aske?",
+              "facts": [
+                "Alongside faith, deep economic, social, and political frustrations drove the rising. Poor harvests in 1535–1536 pushed bread prices up just as Cromwell raised peacetime subsidies and banned several holy days. Tenants feared greedy new landlords would raise entry fines and enclose common pastures once gentle monastic landlords vanished. Noble landowners held sharper political complaints too. Henry’s Statute of Uses closed inheritance tax loopholes while low-born adviser Cromwell sidelined ancient northern families like the Percys and Nevilles from court power. Following an October spark at Louth in Lincolnshire, Yorkshire lawyer Robert Aske united roughly 30,000 pilgrims under an oath to remove \"evil councillors\" without harming the King himself.",
+                "Specification focus: Popular uprisings against the Crown: the social, economic, religious and political causes of the Pilgrimage of Grace; the implications for royal authority; Henry VIII and his government’s reaction and the impact of the uprising.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Mixed Causes & Aske’s Oath."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at Oct 1536 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "mixed causes & aske’s oath"
+            },
+            {
+              "id": "kt2_1_a3",
+              "title": "Implications for Royal Authority: 30,000 disciplined rebels outnumber Norfolk’s 8,000 cold royal troops",
+              "dateTag": "Oct–Nov 1536",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did the 30,000-strong Pilgrimage frighten royal authority in October 1536?",
+              "facts": [
+                "Calling their march the Pilgrimage of Grace, rebels wore badges and carried the banner of the Five Wounds of Christ —explicitly echoing medieval crusading piety. Aske enforced strict military discipline: every man paid fairly for food, no looting occurred, and rebel captains restored expelled monks peacefully into northern houses across York, Hull, and Doncaster. This scale created grave implications for royal authority. England held no standing regular army; Henry VIII’s commander, the Duke of Norfolk, could barely muster 8,000 cold, unpaid men against 30,000 veteran border fighters. Had Aske ordered an immediate bridge crossing over the swollen River Don in late October 1536, Yorkist rebel armies might easily have marched south on London.",
+                "Specification focus: Popular uprisings against the Crown: the social, economic, religious and political causes of the Pilgrimage of Grace; the implications for royal authority; Henry VIII and his government’s reaction and the impact of the uprising.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Implications for Royal Authority."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at Oct–Nov 1536 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "implications for royal authority"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "Divine Right and parliamentary authority: causes of the English Revolution",
+          "dateFence": "c1500–c1800",
+          "outsideFenceTrap": "Part 2 covers Early Modern challenges (c1500–c1800): 1536 Pilgrimage of Grace, Civil War, Charles I’s execution, Commonwealth, 1689 Bill of Rights, and American Revolution.",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Divine Right vs Parliament: Divine Right doctrine clashes with 1628 Petition of Right & Commons tax consent",
+              "dateTag": "1603–1629",
+              "lessonIndex": 5,
+              "recallPrompt": "Why did Charles I lock Parliament out in 1629 over Divine Right?",
+              "facts": [
+                "King James I and his son Charles I passionately preached the Divine Right of Kings, believing God alone appointed monarchs and Parliament owed silent obedience. MPs disagreed sharply. Growing wealthier as merchants and gentry, Commons members insisted no ruler could tax or alter England’s Protestant Church without parliamentary authority. Tension flared when MPs forced Charles to sign the 1628 Petition of Right barring arbitrary loans and non-parliamentary taxes. In March 1629, furious MPs held down the Commons Speaker to pass anti-Catholic resolutions. Charles locked Parliament’s doors and ruled for eleven years without calling another House of Commons.",
+                "Specification focus: Divine Right and parliamentary authority: the causes of the English Revolution; the New Model Army.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Divine Right vs Parliament."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1603–1629 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "divine right vs parliament"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "Ship Money & Religion: Inland Ship Money trial (1637) + Laud’s Scottish Prayer Book defeat (1640)",
+              "dateTag": "1629–1640",
+              "lessonIndex": 5,
+              "recallPrompt": "How did Ship Money and Laud’s Scottish war wreck Charles’s personal rule?",
+              "facts": [
+                "Understanding the causes of the English Revolution means examining both money and faith during Charles’s personal rule. Blocked from parliamentary grants, Charles revived archaic medieval levies like Ship Money, extending coastal naval taxes inland in 1635. Buckinghamshire MP John Hampden refused twenty shillings in 1637, becoming a national symbol despite losing 7–5. Simultaneously, Archbishop William Laud horrified Puritans by restoring stone altars and bishops’ power, looking suspiciously Catholic beside Queen Henrietta Maria. When Laud imposed an English prayer book on Scotland in 1637, Scottish armies crushed royal troops and forced bankrupt Charles to recall Parliament in 1640.",
+                "Specification focus: Divine Right and parliamentary authority: the causes of the English Revolution; the New Model Army.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Ship Money & Religion."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1629–1640 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "ship money & religion"
+            },
+            {
+              "id": "kt2_2_a3",
+              "title": "Grand Remonstrance & Raid: Irish Rebellion, Grand Remonstrance & 4 Jan 1642 armed Commons raid",
+              "dateTag": "1640–1642",
+              "lessonIndex": 5,
+              "recallPrompt": "How did the 1641 Grand Remonstrance and Five Members raid start war?",
+              "facts": [
+                "Parliament’s leader John Pym seized control in 1641, executing minister Strafford and banning Ship Money and Star Chamber. Yet MPs split bitterly that autumn after an Irish Catholic rebellion broke out. Pym’s narrow majority passed the Grand Remonstrance listing two hundred faults and demanded command over England’s army. Convinced radicals planned to strip his crown, Charles took 300 armed guards into Westminster on 4 January 1642 to arrest the Five Members. Finding \"the birds had flown,\" Charles fled hostile London forever. Both Crown and Parliament raised rival armies, raising the royal standard at Nottingham in August 1642.",
+                "Specification focus: Divine Right and parliamentary authority: the causes of the English Revolution; the New Model Army.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Grand Remonstrance & Raid."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1640–1642 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "grand remonstrance & raid"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "Political radicalism, trial of Charles I and the Commonwealth",
+          "dateFence": "c1500–c1800",
+          "outsideFenceTrap": "Part 2 covers Early Modern challenges (c1500–c1800): 1536 Pilgrimage of Grace, Civil War, Charles I’s execution, Commonwealth, 1689 Bill of Rights, and American Revolution.",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Putney Debates & Levellers: Agreement of the People demands manhood votes vs Ireton’s property line",
+              "dateTag": "1647",
+              "lessonIndex": 6,
+              "recallPrompt": "What democratic ideas did Levellers argue at the 1647 Putney Debates?",
+              "facts": [
+                "Victory in 1646 unleashed the New Model Army and the growth of political radicalism during the Civil War era. Unpaid soldiers elected trooper Agitators and backed London writer John Lilburne and his radical Levellers. Their bold manifesto, An Agreement of the People, demanded near-universal male votes, equal constituencies, and religious freedom. At October 1647’s Putney Debates, Colonel Thomas Rainborough famously declared: \"the poorest he that is in England hath a life to live as the greatest he.\" Generals Oliver Cromwell and Henry Ireton countered fiercely that only property owners should vote.",
+                "Specification focus: The New Model Army and the development of political radicalism during the Civil War era; the short and long-term impact of the English Revolution, including the significance of trial and execution of Charles I and Oliver Cromwell and the Commonwealth.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Putney Debates & Levellers."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1647 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "putney debates & levellers"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Diggers & Radical Backlash: St George’s Hill collective farming + Burford Leveller suppression (1649)",
+              "dateTag": "1648–1649",
+              "lessonIndex": 6,
+              "recallPrompt": "How far did Diggers go in 1649, and why did Cromwell crush them?",
+              "facts": [
+                "Even bolder groups blossomed while war raged. In April 1649, former cloth merchant Gerrard Winstanley led peaceful Diggers onto common land at St George’s Hill, Surrey, farming crops without landlords or rent. Meanwhile, Quakers led by George Fox rejected priests, tithes, and removing hats before judges—inviting women and labourers to preach. Fearing anarchy across English property, Cromwell and Fairfax crushed radical challenges quickly. When Leveller regiments mutinied in May 1649, Cromwell shot three ringleaders at Burford churchyard, while local landowners burned Digger huts. Working-class democracy stalled yet left enduring egalitarian ideas.",
+                "Specification focus: The New Model Army and the development of political radicalism during the Civil War era; the short and long-term impact of the English Revolution, including the significance of trial and execution of Charles I and Oliver Cromwell and the Commonwealth.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Diggers & Radical Backlash."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1648–1649 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "diggers & radical backlash"
+            },
+            {
+              "id": "kt2_3_a3",
+              "title": "Trial of Charles I: 1648 Second Civil War, Pride’s Purge -> Rump Parliament tries King",
+              "dateTag": "Dec 1648–Jan 1649",
+              "lessonIndex": 6,
+              "recallPrompt": "Why was Charles I put on trial and executed in January 1649?",
+              "facts": [
+                "Meanwhile, imprisoned Charles I sparked a brief Second Civil War in 1648 by secretly enlisting Scottish troops. Calling him \"that man of blood\", Colonel Thomas Pride barred conservative MPs in Pride’s Purge. This left a loyal Rump Parliament ready to try the king for treason. Placed on public trial inside Westminster Hall on 20 January 1649, Charles refused to plead, challenging the court’s legality with dignity. Only 59 judges signed his death warrant after intense pressure from Cromwell. On 30 January 1649, Charles I walked bravely onto Whitehall scaffold; watching crowds groaned aloud as the axe severed England’s thousand-year monarchy.",
+                "Specification focus: The New Model Army and the development of political radicalism during the Civil War era; the short and long-term impact of the English Revolution, including the significance of trial and execution of Charles I and Oliver Cromwell and the Commonwealth.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Trial of Charles I."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at Dec 1648–Jan 1649 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "trial of charles i"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "Royal authority and the right to representation: American Revolution",
+          "dateFence": "c1500–c1800",
+          "outsideFenceTrap": "Part 2 covers Early Modern challenges (c1500–c1800): 1536 Pilgrimage of Grace, Civil War, Charles I’s execution, Commonwealth, 1689 Bill of Rights, and American Revolution.",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "Taxation Without MPs: £140m war debt -> 1765 Stamp Act -> \"No taxation without representation!\"",
+              "dateTag": "1763–1766",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did the 1765 Stamp Act trigger anger over representation?",
+              "facts": [
+                "Victory over France in the 1763 Seven Years’ War left King George III ’s government with staggering £140 million debts. Believing American colonists owed fair payment for British redcoat protection, Parliament passed the 1765 Stamp Act forcing colonists to buy official tax stamps on newspapers, playing cards, and legal contracts. This sparked an explosive crisis over royal authority and the right to representation. Colonists across thirteen assemblies cried, \"No taxation without representation!\" Because Americans elected zero MPs to Westminster, British taxes violated ancient English liberty. Sons of Liberty and British merchant boycotts forced repeal in 1766.",
+                "Specification focus: Royal authority and the right to representation: the causes of the American Revolution including the relationship between the government and people; impact and significance of the American Revolution.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Taxation Without MPs."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1763–1766 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "taxation without mps"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "Boston Clashes Escalate: Declaratory Act, 1770 Boston Massacre & 1773 Boston Tea Party",
+              "dateTag": "1767–1774",
+              "lessonIndex": 7,
+              "recallPrompt": "How did the Boston Massacre and Tea Party wreck relations with Britain?",
+              "facts": [
+                "Parliament repealed stamp duties only while passing the Declaratory Act insisting London still held absolute authority to tax America. New import tariffs poisoned the relationship between the government and people even further. When Boston protesters pelted sentries in March 1770, panicked redcoats killed five locals, including Crispus Attucks, in the Boston Massacre. Tensions exploded again in December 1773 after London handed the East India Company a tea monopoly. Disguised Patriots dumped 342 chests of tea worth £10,000 into harbour water during the Boston Tea Party. Fury over George III’s harsh Intolerable Acts closing Boston harbour quickly united all thirteen colonies in sympathy.",
+                "Specification focus: Royal authority and the right to representation: the causes of the American Revolution including the relationship between the government and people; impact and significance of the American Revolution.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Boston Clashes Escalate."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1767–1774 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "boston clashes escalate"
+            },
+            {
+              "id": "kt2_4_a3",
+              "title": "From Protest to War: 1775 Lexington fighting + 120k copies of Paine’s 1776 Common Sense",
+              "dateTag": "1775–1776",
+              "lessonIndex": 7,
+              "recallPrompt": "How did Lexington and Thomas Paine’s Common Sense spark independence?",
+              "facts": [
+                "Fighting broke out in April 1775 at Lexington and Concord when redcoats marched to seize colonial gunpowder stores. Yet even then, most American leaders hoped to reconcile with George III while ditching Parliament’s taxes. Everything shifted thanks to immigrant English corset-maker and writer Thomas Paine. Published in January 1776, Paine’s pamphlet Common Sense sold 120,000 copies in three months in simple English. Mocking \"crowned ruffians\", Paine broke loyalty to George III and urged total independence. Meanwhile, enslaved Black poet Phillis Wheatley questioned Patriots preaching freedom while owning enslaved families.",
+                "Specification focus: Royal authority and the right to representation: the causes of the American Revolution including the relationship between the government and people; impact and significance of the American Revolution.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on From Protest to War."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1775–1776 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "from protest to war"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Part three: Reform and reformers",
+      "dateFence": "1789–1900",
+      "outsideFenceWarning": "Part 3 covers 19th-century Reform (1789–1900): Peterloo & 1832 Act, Chartism, Anti-Slavery, Corn Laws, Factory Reform, Tolpuddle, Matchgirls, and 1889 Dock Strike.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "The extension of the franchise: radical protest and the Great Reform Act",
+          "dateFence": "1789–1900",
+          "outsideFenceTrap": "Part 3 covers 19th-century Reform (1789–1900): Peterloo & 1832 Act, Chartism, Anti-Slavery, Corn Laws, Factory Reform, Tolpuddle, Matchgirls, and 1889 Dock Strike.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Old Corruption & War Fear: Rotten boroughs (Old Sarum), zero MPs for Manchester, 1815 Corn Laws",
+              "dateTag": "1789–1815",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did Britain’s pre-1832 Parliament spark anger after 1789?",
+              "facts": [
+                "Before 1832, Britain’s Parliament looked frozen inside the Middle Ages. Fewer than four hundred thousand wealthy landowners could vote, casting ballots openly in public without a secret ballot. Notorious rotten boroughs like uninhabited Old Sarum elected two MPs from seven sheep-grazing voters. Meanwhile, booming industrial cities such as Manchester, Birmingham, and Leeds sent zero MPs to Westminster. Inspired by the 1789 French Revolution, working artisans like Thomas Hardy demanded the extension of the franchise through reform clubs. Terrified of French guillotine chaos, Tory ministers banned radical meetings and suspended fair trials. They also hiked bread prices via the 1815 Corn Laws, deepening hunger once soldiers came home unemployed.",
+                "Specification focus: The extension of the franchise: radical protest; the Great Reform Act, causes and impact, including further reform.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Old Corruption & War Fear."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1789–1815 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "old corruption & war fear"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Peterloo Massacre: 60,000 peaceful protesters charged (18 dead) + harsh Six Acts (1819)",
+              "dateTag": "16 Aug 1819",
+              "lessonIndex": 8,
+              "recallPrompt": "What happened at Peterloo in 1819, and how did government react?",
+              "facts": [
+                "Hunger and banned assemblies fuelled waves of peaceful radical protest after 1815. Journalist William Cobbett slashed his Political Register price to two pence, reaching thousands of cottages, while popular speakers demanded votes for all adult men and Corn Law repeal. On 16 August 1819, sixty thousand neatly dressed families gathered peacefully at St Peter’s Field, Manchester, to hear reformer Henry Hunt. Panicking magistrates ordered mounted yeomanry and regular cavalry with drawn sabres straight into the unarmed crowd, killing eighteen and injuring six hundred in the infamous Peterloo Massacre. Lord Liverpool’s Tory cabinet still responded harshly via the 1819 Six Acts, taxing radical newspapers and banning large reform meetings—temporarily driving working-class reformers underground.",
+                "Specification focus: The extension of the franchise: radical protest; the Great Reform Act, causes and impact, including further reform.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Peterloo Massacre."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 16 Aug 1819 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "peterloo massacre"
+            },
+            {
+              "id": "kt3_1_a3",
+              "title": "Reform Crisis & Bristol: Birmingham Political Union, Bristol Queen Square fires & \"Go for gold!\"",
+              "dateTag": "1830–1832",
+              "lessonIndex": 8,
+              "recallPrompt": "How did Political Unions and 1831 riots push Earl Grey to reform?",
+              "facts": [
+                "Pressure returned irresistibly in 1830 after France toppled its king cleanly and Earl Grey formed Britain’s first Whig government committed to reform. Thomas Attwood’s Birmingham Political Union deliberately united rich factory owners with skilled workers. Radical Francis Place also threatened a nationwide bank run if Tory lords resisted. When the House of Lords threw out Grey’s second Reform Bill in October 1831, fury exploded across British towns. Rioters burned Nottingham Castle and torched mansions across Queen Square during the three-day Bristol Reform Riots, leaving twelve dead. Fearing French-style working-class revolution unless middle-class allies were satisfied, Grey pushed William IV to break Tory opposition in June 1832.",
+                "Specification focus: The extension of the franchise: radical protest; the Great Reform Act, causes and impact, including further reform.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Reform Crisis & Bristol."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1830–1832 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "reform crisis & bristol"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "The extension of the franchise: Chartism, causes, actions and impact",
+          "dateFence": "1789–1900",
+          "outsideFenceTrap": "Part 3 covers 19th-century Reform (1789–1900): Peterloo & 1832 Act, Chartism, Anti-Slavery, Corn Laws, Factory Reform, Tolpuddle, Matchgirls, and 1889 Dock Strike.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Why Workers Turned Chartist: 1832 exclusion, 1834 Poor Law workhouses & Tolpuddle crackdown",
+              "dateTag": "1832–1838",
+              "lessonIndex": 9,
+              "recallPrompt": "Which economic and political frustrations drove Chartism’s rise by 1838?",
+              "facts": [
+                "Tracing Chartism, causes, actions and impact begins with sharp working-class betrayal after 1832. Once £10 middle-class voters entered Parliament, Whig MPs passed the hated 1834 Poor Law Amendment Act, shutting outdoor poverty relief and forcing unemployed families into prison-like workhouses split by gender. Soon after, Parliament broke Tolpuddle farm unionists and ignored industrial slumps across weaving towns. Convinced only direct political power could secure bread and dignity, Cornish cabinet-maker William Lovett founded the London Working Men’s Association in 1836. Alongside Francis Place, William Lovett drafted the 1838 People’s Charter —setting out six clear democratic demands aimed squarely at transforming Parliament into a true working-class voice.",
+                "Specification focus: Chartism, causes, actions and impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Why Workers Turned Chartist."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1832–1838 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "why workers turned chartist"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Moral vs Physical Force: Six democratic demands vs bitter split over petitions or armed threat",
+              "dateTag": "1838–1842",
+              "lessonIndex": 9,
+              "recallPrompt": "What were the Six Points, and how did Chartists split on tactics?",
+              "facts": [
+                "Mass support surged behind the Charter’s Six Points: universal male votes, secret ballots, ending MP property rules, paying MPs, equal seats, and annual Parliaments. Crucially, Chartist leaders split furiously over actions, fighting over strategy while governments braced quietly. William Lovett’s Moral Force wing relied strictly on orderly petitions and temperance halls to persuade MPs peacefully. By contrast, Irish orator Feargus O’Connor ran the 50,000-copy weekly Northern Star newspaper read aloud in pubs. He preached Physical Force, warning MPs \"peaceably if we may, forcibly if we must\" if petitions failed.",
+                "Specification focus: Chartism, causes, actions and impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Moral vs Physical Force."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1838–1842 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "moral vs physical force"
+            },
+            {
+              "id": "kt3_2_a3",
+              "title": "Petitions & Newport Rising: 1.28m rejected -> 22 killed at Westgate Hotel; 3.3m Plug Strikes crushed",
+              "dateTag": "1839–1842",
+              "lessonIndex": 9,
+              "recallPrompt": "Why did the 1839 Newport Rising and 1842 Petition fail to move MPs?",
+              "facts": [
+                "In July 1839, Chartists wheeled a massive scroll bearing 1.28 million signatures into Parliament—only for MPs to laugh and vote it down 235–46. Days later, frustration exploded into armed insurrection when John Frost led three thousand South Wales miners and ironworkers marching into Newport on 4 November 1839. Soldiers guarding the Westgate Hotel opened fire during the bloody Newport Rising, killing twenty-two Chartists before Frost and friends were transported to Australia. Even when a colossal 1842 second petition gathered 3.3 million names amid factory strikes, Sir Robert Peel’s government deployed police by new railways and jailed over 1,500 strikers.",
+                "Specification focus: Chartism, causes, actions and impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Petitions & Newport Rising."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1839–1842 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "petitions & newport rising"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Protest and change: campaigning groups, methods and impact",
+          "dateFence": "1789–1900",
+          "outsideFenceTrap": "Part 3 covers 19th-century Reform (1789–1900): Peterloo & 1832 Act, Chartism, Anti-Slavery, Corn Laws, Factory Reform, Tolpuddle, Matchgirls, and 1889 Dock Strike.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Anti-Slavery Movement: Personal memoirs, Wedgwood cameos, 300k sugar boycott & Wilberforce bills",
+              "dateTag": "1787–1833",
+              "lessonIndex": 10,
+              "recallPrompt": "Which methods helped the Anti-Slavery movement win 1807 and 1833 Acts?",
+              "facts": [
+                "Between 1787 and 1875, focused protest and change: campaigning groups and their methods and impact transformed British society peacefully. First came the Anti-Slavery movement, led jointly by Black survivors and British Quakers. Formerly enslaved writer Olaudah Equiano toured British towns lecturing with his 1789 autobiography, while pottery baron Josiah Wedgwood stamped cameos reading \"Am I Not a Man and a Brother?\" Thomas Clarkson gathered brutal leg-irons from Bristol ships while William Wilberforce pressed bills inside Parliament. Enslaved Bermudian woman Mary Prince published her searing 1831 book, and Quaker Elizabeth Heyrick led 300,000 families in sugar boycotts. Alongside enslaved Caribbean revolts, they drove Westminster to pass the 1807 and 1833 Abolition Acts.",
+                "Specification focus: Protest and change: campaigning groups and their methods and impact, including the Anti-Slavery movement; the Anti-Corn Law League; factory reformers; social reformers.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Anti-Slavery Movement."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1787–1833 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "anti-slavery movement"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Anti-Corn Law League: Wealthy mill funding, Penny Post, Exeter Hall rallies & 1845 Irish famine",
+              "dateTag": "1838–1846",
+              "lessonIndex": 10,
+              "recallPrompt": "Why did Cobden and Bright’s Anti-Corn Law League succeed in 1846?",
+              "facts": [
+                "While Chartists battled rejection in London, Manchester mill owners Richard Cobden and John Bright launched the Anti-Corn Law League in 1838. Their clear single goal was repealing 1815 grain tariffs that kept bread expensive. Wealthy manufacturers funded railway tours, penny-post pamphlets, and voter registration drives across county seats. Uniting middle-class factory capital with workers desiring cheaper loaves, the League turned free trade into moral crusade inside Exeter Hall and Manchester’s Free Trade Hall. When devastating 1845 Irish Potato Famine made expensive corn laws indefensible, Conservative Prime Minister Sir Robert Peel broke his own party in 1846 to repeal the Corn Laws completely.",
+                "Specification focus: Protest and change: campaigning groups and their methods and impact, including the Anti-Slavery movement; the Anti-Corn Law League; factory reformers; social reformers.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Anti-Corn Law League."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1838–1846 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "anti-corn law league"
+            },
+            {
+              "id": "kt3_3_a3",
+              "title": "Factory Reformers: Yorkshire Slavery campaign & 1832 Sadler report win 1833, 1842 & 1847 Acts",
+              "dateTag": "1830–1850",
+              "lessonIndex": 10,
+              "recallPrompt": "How did Lord Shaftesbury and factory reformers protect women and children?",
+              "facts": [
+                "Ironically, some anti-Corn Law mill bosses fought stubbornly against factory reformers trying to shorten sixteen-hour textile shifts for young children. Yorkshire Tory activist Richard Oastler shocked newspapers by calling child cotton-mill toil \"Yorkshire Slavery,\" uniting northern Ten Hours Movement workers with Christian Tory peer Lord Shaftesbury inside Parliament. Sadler’s 1832 parliamentary committee published harrowing sworn testimony from exhausted child piecers scarred by spinning machines. Shame forced MPs to pass the 1833 Factory Act banning child workers under nine with four paid inspectors. Shaftesbury then secured the 1842 Mines Act removing women and young boys underground plus the 1847 Ten Hours Act.",
+                "Specification focus: Protest and change: campaigning groups and their methods and impact, including the Anti-Slavery movement; the Anti-Corn Law League; factory reformers; social reformers.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Factory Reformers."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1830–1850 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "factory reformers"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "Workers movements: development of trade unionism and its impact",
+          "dateFence": "1789–1900",
+          "outsideFenceTrap": "Part 3 covers 19th-century Reform (1789–1900): Peterloo & 1832 Act, Chartism, Anti-Slavery, Corn Laws, Factory Reform, Tolpuddle, Matchgirls, and 1889 Dock Strike.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "Early Unions & GNCTU: 1824 Combination Repeal -> Owen’s 500k GNCTU crushed by employer lockouts",
+              "dateTag": "1824–1834",
+              "lessonIndex": 11,
+              "recallPrompt": "Why did Robert Owen launch the GNCTU in 1834, and why did it fail?",
+              "facts": [
+                "Tracing Workers movements reveals how hard ordinary labourers fought merely to bargain collectively. Fearing French revolution, Tory MPs banned all unions via the 1799–1800 Combination Acts. Following Francis Place’s lobbying, Parliament repealed that ban in 1824, though an 1825 law still threatened strikers with harsh \"intimidation\" charges. Driven by fierce wage cuts across factories and farms, visionary New Lanark mill owner Robert Owen launched the ambitious Grand National Consolidation Trades Union in early 1834. Hoping to unite every trade behind an eight-hour day strike, Owen signed up over 500,000 workers. Coordinated employer lockouts still crushed the giant federation within months.",
+                "Specification focus: Workers movements: the development of trade unionism and its impact, including Grand National Consolidation Trades Union (GNCTU), Tolpuddle Martyrs, New Model Unions and new unionism, including the match girls' and dockers' strikes.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Early Unions & GNCTU."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1824–1834 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "early unions & gnctu"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "Tolpuddle Martyrs: Wage cut 9s->7s; 1797 secret-oath charge -> 7-yr exile -> 1836–38 pardon",
+              "dateTag": "1834–1838",
+              "lessonIndex": 11,
+              "recallPrompt": "Why were the Tolpuddle Martyrs transported, and how did unions win pardons?",
+              "facts": [
+                "Days after Owen formed the GNCTU, rural despair struck in Dorset. Having had weekly pay cut from nine shillings down to seven, Methodist preacher George Loveless and five Tolpuddle farm labourers formed the Friendly Society of Agricultural Labourers in early 1834. Because joining an Owenite lodge involved swearing a solemn secret oath, magistrates arrested the six men under an obsolete 1797 naval mutiny law. Branded the Tolpuddle Martyrs, all six were sentenced brutally to seven years’ transportation to Australia as convicts in March 1834. Shocked workers organised huge London marches with Robert Owen and an 800,000-signature petition. Home Secretary Lord John Russell pardoned all six by 1838, proving solidarity could shame government.",
+                "Specification focus: Workers movements: the development of trade unionism and its impact, including Grand National Consolidation Trades Union (GNCTU), Tolpuddle Martyrs, New Model Unions and new unionism, including the match girls' and dockers' strikes.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Tolpuddle Martyrs."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1834–1838 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "tolpuddle martyrs"
+            },
+            {
+              "id": "kt3_4_a3",
+              "title": "New Model Unions: 1s weekly fees, welfare benefits, 1871 Act -> left unskilled labourers out",
+              "dateTag": "1851–1875",
+              "lessonIndex": 11,
+              "recallPrompt": "How did New Model Unions win legal rights by 1875, yet who missed out?",
+              "facts": [
+                "Learning from 1834 defeats, skilled engineers, carpenters, and printers pivoted toward cautious New Model Unions after 1850, led by the Amalgamated Society of Engineers in 1851. Instead of planning general strikes, members paid steep one-shilling weekly dues funding sickness, unemployment, and funeral insurance—negotiating calmly through paid full-time officials. That sober reputation paid off handsomely inside Westminster. When Royal Commissions examined unions in 1867, moderate ASE leaders proved their respectability, helping win the 1871 Trade Union Act and 1875 peaceful picketing rights. Yet steep fees completely excluded millions of desperate low-paid casual labourers, dockers, and female factory hands.",
+                "Specification focus: Workers movements: the development of trade unionism and its impact, including Grand National Consolidation Trades Union (GNCTU), Tolpuddle Martyrs, New Model Unions and new unionism, including the match girls' and dockers' strikes.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on New Model Unions."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1851–1875 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "new model unions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "number": 4,
+      "title": "Part four: Equality and rights",
+      "dateFence": "c1900–Present",
+      "outsideFenceWarning": "Part 4 covers Modern Rights (c1900–Present): NUWSS/WSPU, 1918–28 franchise, Dagenham Equal Pay, 1926 General Strike, 1984 Miners, Windrush, Bristol Boycott, Brixton & Scarman.",
+      "subTopics": [
+        {
+          "id": "kt4_1",
+          "code": "4.1",
+          "title": "Women's rights: the campaign for women's suffrage",
+          "dateFence": "c1900–Present",
+          "outsideFenceTrap": "Part 4 covers Modern Rights (c1900–Present): NUWSS/WSPU, 1918–28 franchise, Dagenham Equal Pay, 1926 General Strike, 1984 Miners, Windrush, Bristol Boycott, Brixton & Scarman.",
+          "linkedLessonIndices": [
+            12
+          ],
+          "anchors": [
+            {
+              "id": "kt4_1_a1",
+              "title": "Why Women Wanted the Vote: Barred from MPs/juries & general votes despite earning half male pay",
+              "dateTag": "1867–1897",
+              "lessonIndex": 12,
+              "recallPrompt": "What legal and workplace inequalities pushed women to demand the vote by 1900?",
+              "facts": [
+                "By 1900, British law treated women as second-class citizens inside the home and workplace. Even after the 1882 Married Women’s Property Act allowed wives to keep their own earnings, women still could not vote in general elections, serve on juries, or become MPs. Meanwhile, working women in Lancashire cotton mills and London sweatshops earned roughly half of male wages for identical hours. Defenders of this male monopoly claimed women belonged inside the private \"separate sphere\" of motherhood. They argued Parliament debated war and empire beyond women’s judgement. Yet doctors like Elizabeth Garrett Anderson, Suffragette taxpayer Sophia Duleep Singh, and Northern textile workers disagreed. They demanded the vote so female voters could mend maternal health, low pay, and unequal laws.",
+                "Specification focus: Women’s rights: the campaign for women’s suffrage, reasons, methods and responses; role of individuals, including the Pankhursts; the reasons for the extension of the franchise and its impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Why Women Wanted the Vote."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1867–1897 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "why women wanted the vote"
+            },
+            {
+              "id": "kt4_1_a2",
+              "title": "Peaceful NUWSS Suffragist Methods: Peaceful petitions, 1913 Great Pilgrimage & Labour alliances",
+              "dateTag": "1897–1914",
+              "lessonIndex": 12,
+              "recallPrompt": "How did Millicent Fawcett’s NUWSS campaign for women’s suffrage?",
+              "facts": [
+                "In 1897, Millicent Garrett Fawcett united local societies into the National Union of Women’s Suffrage Societies, known as the Suffragists. Rejecting violence, Fawcett relied on patient constitutional lobbying to prove women were fit for citizenship. NUWSS activists organised polite public meetings, submitted massive petitions, and lobbied sympathetic MPs while building links with Keir Hardie’s young Labour Party. Membership soared past fifty thousand across five hundred branches by 1914. The 1913 Great Pilgrimage saw thousands of women march peacefully from northern cities to Hyde Park in London. Critics complained polite petitions were easily shelved by Liberal Prime Minister Herbert Asquith. Yet NUWSS persuasion kept MPs supportive and laid respected foundations that helped win votes later.",
+                "Specification focus: Women’s rights: the campaign for women’s suffrage, reasons, methods and responses; role of individuals, including the Pankhursts; the reasons for the extension of the franchise and its impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Peaceful NUWSS Suffragist Methods."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1897–1914 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "peaceful nuwss suffragist methods"
+            },
+            {
+              "id": "kt4_1_a3",
+              "title": "Pankhursts & Militant Suffragettes: Conciliation Bills blocked -> WSPU arson, window-smashing & 1913 Derby death",
+              "dateTag": "1903–1913",
+              "lessonIndex": 12,
+              "recallPrompt": "Why did the Pankhursts launch militant \"Deeds, not words\" tactics?",
+              "facts": [
+                "Frustrated by forty years of polite failure, Emmeline Pankhurst and daughters Christabel and Sylvia founded the Women’s Social and Political Union in Manchester in 1903. Adopting the sharp motto \"Deeds, not words\", these Suffragettes dressed in purple, white, and green sashes to seize front-page headlines. Working-class activists like Annie Kenney and Hannah Mitchell heckled Liberal cabinet ministers loudly until police dragged them out. After MPs repeatedly talked out Conciliation Bills between 1910 and 1912, WSPU militancy escalated sharply. Suffragettes smashed Oxford Street shopfronts, slashed museum paintings, cut telegraph wires, and bombed empty country houses. Tragedy struck in June 1913 when Emily Wilding Davison stepped before the King’s horse at the Epsom Derby and died, inspiring a vast London funeral procession.",
+                "Specification focus: Women’s rights: the campaign for women’s suffrage, reasons, methods and responses; role of individuals, including the Pankhursts; the reasons for the extension of the franchise and its impact.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Pankhursts & Militant Suffragettes."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1903–1913 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "pankhursts & militant suffragettes"
+            }
+          ]
+        },
+        {
+          "id": "kt4_2",
+          "code": "4.2",
+          "title": "Women's rights: progress towards equality in the 20th century",
+          "dateFence": "c1900–Present",
+          "outsideFenceTrap": "Part 4 covers Modern Rights (c1900–Present): NUWSS/WSPU, 1918–28 franchise, Dagenham Equal Pay, 1926 General Strike, 1984 Miners, Windrush, Bristol Boycott, Brixton & Scarman.",
+          "linkedLessonIndices": [
+            13
+          ],
+          "anchors": [
+            {
+              "id": "kt4_2_a1",
+              "title": "Post-War Legal & Workplace Gaps: Wartime nurseries closed; female wages ~53% of men; husband signature needed for loans",
+              "dateTag": "1945–1967",
+              "lessonIndex": 13,
+              "recallPrompt": "Why did winning votes fail to give British women economic equality by the 1960s?",
+              "facts": [
+                "Winning equal voting rights in 1928 did not give British women equal treatment at work, bank counters, or home after 1945. During the Second World War, women again ran farms, anti-aircraft batteries, and aircraft plants, yet peace saw wartime nurseries shut rapidly. Employers expected married mothers to step aside for returning soldiers. Throughout the 1950s and early 1960s, women still needed a husband’s or father’s signature to obtain a mortgage or credit loan. Average female factory wages lagged at roughly fifty-three percent of male rates. Even as Labour Education Secretary Ellen Wilkinson helped launch universal schooling, job adverts legally kept separate lower pay columns for women.",
+                "Specification focus: Progress towards equality in the second half of the 20th century.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Post-War Legal & Workplace Gaps."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1945–1967 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "post-war legal & workplace gaps"
+            },
+            {
+              "id": "kt4_2_a2",
+              "title": "Ford Dagenham Sewing Machinists Strike: Car-seat walkout halted Ford lines -> Castle brokered 92% pay + equal pay law pledge",
+              "dateTag": "Jun 1968",
+              "lessonIndex": 13,
+              "recallPrompt": "How did 187 Ford Dagenham sewing machinists trigger national equal-pay reform?",
+              "facts": [
+                "Everything sharpened in June 1968 when 187 female sewing machinists at Ford’s giant car plant in Dagenham walked out on strike. Ford had regraded their demanding car-seat upholstery stitching as \"unskilled\" Grade B work, paying them fifteen percent less than male workers doing lighter assembly jobs. Without seat covers, every car line across Dagenham and Halewood halted within days. Led by shop stewards including Rose Boland and Lilian O’Callaghan, the machinists marched outside Westminster carrying banners demanding equal pay. Employment Secretary Barbara Castle stepped in directly over tea at her ministry, winning them ninety-two percent of the male rate and promising nationwide legislation. Two decades later, a second Dagenham walkout in 1984 finally forced Ford to classify them as skilled Grade C workers.",
+                "Specification focus: Progress towards equality in the second half of the 20th century.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Ford Dagenham Sewing Machinists Strike."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at Jun 1968 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "ford dagenham sewing machinists strike"
+            },
+            {
+              "id": "kt4_2_a3",
+              "title": "Landmark 1970s Equality Laws: Outlawed unequal female pay bands (1970/75) + banned job, credit & education gender bias",
+              "dateTag": "1970–1975",
+              "lessonIndex": 13,
+              "recallPrompt": "What rights did the 1970 Equal Pay and 1975 Sex Discrimination Acts guarantee?",
+              "facts": [
+                "Shocked into urgency by Dagenham, Barbara Castle steered Parliament’s landmark Equal Pay Act onto the statute book, coming fully into force in 1975. For the first time in British history, employers were legally barred from paying women less than men performing equal or broadly similar work, outlawing separate \"female rates\" in pay contracts. Five years later, Parliament reinforced workplace rights through the Sex Discrimination Act and created the Equal Opportunities Commission. This law made it illegal to refuse jobs, promotions, apprenticeships, mortgages, or university places on grounds of gender or marriage. Combined with the 1967 Abortion Act and 1969 Divorce Reform Act, legal equality reshaped life during the second half of the 20th century.",
+                "Specification focus: Progress towards equality in the second half of the 20th century.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Landmark 1970s Equality Laws."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1970–1975 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "landmark 1970s equality laws"
+            }
+          ]
+        },
+        {
+          "id": "kt4_3",
+          "code": "4.3",
+          "title": "Workers' rights: General Strike (1926) and late 20th-century reform",
+          "dateFence": "c1900–Present",
+          "outsideFenceTrap": "Part 4 covers Modern Rights (c1900–Present): NUWSS/WSPU, 1918–28 franchise, Dagenham Equal Pay, 1926 General Strike, 1984 Miners, Windrush, Bristol Boycott, Brixton & Scarman.",
+          "linkedLessonIndices": [
+            14
+          ],
+          "anchors": [
+            {
+              "id": "kt4_3_a1",
+              "title": "Coal Crisis & Red Friday: 13% pay cuts -> Red Friday 1925 truce -> Baldwin’s 9-month OMS stockpile & Samuel Report",
+              "dateTag": "1925–Apr 1926",
+              "lessonIndex": 14,
+              "recallPrompt": "Why did coal disputes trigger the 1926 General Strike despite Red Friday?",
+              "facts": [
+                "By 1925, Britain’s traditional coal industry faced falling exports and bitter industrial conflict. Mine owners insisted that staying competitive meant slashing miners’ pay by thirteen percent and lengthening shifts. Coal miners under union leader Arthur Cook rallied behind a stark slogan: \"Not a penny off the pay, not a minute on the day.\" When TUC rail and dock unions backed miners in July 1925, Prime Minister Stanley Baldwin bought time with a nine-month subsidy. Ministers quietly built the Organisation for the Maintenance of Supplies, stockpiling fuel and recruiting volunteer drivers. Once 1926 Samuel pay cuts and Daily Mail printer disputes hit, Baldwin broke talks before a national strike.",
+                "Specification focus: Workers’ rights: the General Strike (1926), actions, reactions and impact; trade union reform in the late 20th century.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Coal Crisis & Red Friday."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1925–Apr 1926 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "coal crisis & red friday"
+            },
+            {
+              "id": "kt4_3_a2",
+              "title": "Nine Days of National Stoppage: Trains, ports & press halted; OMS students ran food trucks -> TUC called off strike 12 May",
+              "dateTag": "4–12 May 1926",
+              "lessonIndex": 14,
+              "recallPrompt": "What actions took place during the nine days of the 1926 General Strike?",
+              "facts": [
+                "On 4 May 1926, over 1.7 million railwaymen, dockers, bus crews, steelworkers, and printers struck in solidarity with locked-out coal miners. Britain’s trains, ports, and newspapers halted overnight. Anxious to avoid accusations of revolution, moderate TUC leaders asked volunteers to stay peaceful, leading to friendly football matches between strikers and police in towns like Plymouth. Even so, strikers could not match Baldwin’s long preparation. Backed by police and army lorries, university students and middle-class OMS volunteers drove buses, unloaded food ships at London docks, and kept power stations running. Exhausted of strike funds and fearful of violent clashes, frightened TUC chiefs called off the General Strike after nine days on 12 May without winning promises for miners.",
+                "Specification focus: Workers’ rights: the General Strike (1926), actions, reactions and impact; trade union reform in the late 20th century.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Nine Days of National Stoppage."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 4–12 May 1926 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "nine days of national stoppage"
+            },
+            {
+              "id": "kt4_3_a3",
+              "title": "Propaganda & 1927 Union Limits: British Gazette propaganda; miners starved back Nov 1926 -> 1927 Trade Disputes Act",
+              "dateTag": "1926–1946",
+              "lessonIndex": 14,
+              "recallPrompt": "How did the government react to defeat unions in 1926–1927?",
+              "facts": [
+                "Control over news and communications proved decisive during the nine-day showdown. Chancellor Winston Churchill edited the government’s strident daily newspaper, The British Gazette, branding strikers constitutional enemies while controlling BBC radio broadcasts. Although Ellen Wilkinson and trade unionists rushed out their smaller counter-paper, The British Worker, the state’s information dominance unnerved cautious TUC officials. Left abandoned to starve alone for six more months, British miners returned on lower pay and longer hours in November 1926. Baldwin then passed the punitive 1927 Trade Disputes Act outlawing sympathy strikes and curbs on picketing. Forcing members to actively \"opt in\" before funding Labour reversed New Unionist gains until Attlee’s 1946 repeal.",
+                "Specification focus: Workers’ rights: the General Strike (1926), actions, reactions and impact; trade union reform in the late 20th century.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Propaganda & 1927 Union Limits."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1926–1946 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "propaganda & 1927 union limits"
+            }
+          ]
+        },
+        {
+          "id": "kt4_4",
+          "code": "4.4",
+          "title": "Minority rights: multi-racial society, Brixton Riots and Scarman Report",
+          "dateFence": "c1900–Present",
+          "outsideFenceTrap": "Part 4 covers Modern Rights (c1900–Present): NUWSS/WSPU, 1918–28 franchise, Dagenham Equal Pay, 1926 General Strike, 1984 Miners, Windrush, Bristol Boycott, Brixton & Scarman.",
+          "linkedLessonIndices": [
+            15
+          ],
+          "anchors": [
+            {
+              "id": "kt4_4_a1",
+              "title": "Windrush & Multi-Racial Society: 1948 British Nationality Act + labour shortages -> NHS/buses; racist lodging signs & 1958 Notting Hill",
+              "dateTag": "1948–1958",
+              "lessonIndex": 15,
+              "recallPrompt": "Why did Commonwealth migration grow after 1948 despite early racism?",
+              "facts": [
+                "Faced with severe postwar labour shortages across hospitals, London buses, and factories, Parliament passed the 1948 British Nationality Act confirming Commonwealth citizens’ equal right to live and work in Britain. On 22 June 1948, HMT Empire Windrush docked at Tilbury carrying Caribbean nurses, veterans, and builders. Alongside South Asian and African arrivals, this expanded Britain’s multi-racial society since the Second World War. Despite rebuilding the NHS and transport, Black and Asian Britons faced brutal racism daily. Landlords pinned racist signs reading \"No Blacks, No Dogs, No Irish\" in lodging windows. After white teddy-boy gangs attacked homes during the 1958 Notting Hill riots, activist Claudia Jones launched the West Indian Gazette newspaper and the indoor 1959 Notting Hill Carnival.",
+                "Specification focus: Minority rights: the development of multi-racial society since the Second World War; discrimination, protest and reform; the Brixton Riots, their impact, including the Scarman Report.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Windrush & Multi-Racial Society."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1948–1958 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "windrush & multi-racial society"
+            },
+            {
+              "id": "kt4_4_a2",
+              "title": "Boycotts & Race Relations Acts: 60-day Bristol bus boycott ended colour bar -> 1965, 1968 (housing/jobs) & 1976 CRE Acts",
+              "dateTag": "1963–1976",
+              "lessonIndex": 15,
+              "recallPrompt": "How did the 1963 Bristol Bus Boycott spark Race Relations Acts?",
+              "facts": [
+                "Grassroots protests forced Westminster politicians to act against open discrimination. In 1963, the Bristol Omnibus Company banned Black and Asian crews despite staffing shortages. Inspired by US boycotts, youth worker Dr Paul Stephenson, Roy Hackett, and student Guy Bailey led the sixty-day Bristol Bus Boycott. Backed by students, unions, and cricketer Learie Constantine, they forced Bristol to end its \"colour bar\". Embarrassed by Bristol, Harold Wilson’s government passed the 1965 Race Relations Act, outlawing racial discrimination in public hotels and buses—though leaving housing and jobs untouched. Wider protests and the 1968 Commonwealth backlash brought the 1968 and 1976 Race Relations Acts, banning housing and job discrimination while creating the Commission for Racial Equality.",
+                "Specification focus: Minority rights: the development of multi-racial society since the Second World War; discrimination, protest and reform; the Brixton Riots, their impact, including the Scarman Report.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Boycotts & Race Relations Acts."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1963–1976 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "boycotts & race relations acts"
+            },
+            {
+              "id": "kt4_4_a3",
+              "title": "Sus Law & Mangrove Nine: 1824 Sus Law targeting Black youths; 1971 Mangrove Nine trial wins historic police-racism ruling",
+              "dateTag": "1970–1980",
+              "lessonIndex": 15,
+              "recallPrompt": "How did Olive Morris and the Mangrove Nine resist unfair policing?",
+              "facts": [
+                "Even after the 1968 Act, Black communities across Notting Hill, Brixton, and Chapeltown faced heavy police harassment. Using an outdated 1824 \"Sus Law\", officers stopped and searched young Black men disproportionately on city streets. Community activist Olive Morris co-founded the Brixton Black Women’s Group in 1973 and challenged racist policing and housing evictions across South London. Resistance reached the Old Bailey in 1971 after police raided Frank Crichlow’s Notting Hill restaurant, The Mangrove, twelve times in fourteen months without finding crime. When 150 protesters marched, nine activists, led by Darcus Howe and Altheia Jones-LeCointe, faced riot charges as the Mangrove Nine. Defending themselves in court, all nine won acquittal and forced a judge to recognise police \"racial hatred\".",
+                "Specification focus: Minority rights: the development of multi-racial society since the Second World War; discrimination, protest and reform; the Brixton Riots, their impact, including the Scarman Report.."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 Sec A (8145/2A/B)",
+                "points": [
+                  {
+                    "label": "Q1 Source Utility (8m)",
+                    "text": "Judge both visual/written source details and exact historical provenance on Sus Law & Mangrove Nine."
+                  },
+                  {
+                    "label": "Q2 Significance (8m)",
+                    "text": "Weigh BOTH immediate impact at 1970–1980 AND long-term shift across later centuries."
+                  },
+                  {
+                    "label": "Q4 Factor Essay (16m + 4 SPaG)",
+                    "text": "Link Economy, Ideas, War, Religion, Government, Communication, Chance, and Individuals across 2+ Parts."
+                  }
+                ]
+              },
+              "questionSearchTerm": "sus law & mangrove nine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

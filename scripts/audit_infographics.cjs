@@ -77,9 +77,11 @@ const units = [
   'aqa_america_opportunity',
   'aqa_elizabethan_england',
   'aqa_norman_england',
+  'aqa_health_people',
+  'aqa_power_people',
 ];
 
-const AUDIO_PENDING_UNITS = new Set(['aqa_conflict_ww1']); // Deferred in .agents/tts_backlog.md (TTS-002)
+const AUDIO_PENDING_UNITS = new Set(['aqa_conflict_ww1', 'aqa_power_people']); // Deferred in .agents/tts_backlog.md (TTS-002, TTS-008)
 
 // Runtime matcher parity helper
 function getLessonInfographicsSyncLocal(unitId, lessonIdOrIndex) {

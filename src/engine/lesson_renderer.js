@@ -9786,7 +9786,7 @@ export function renderLesson(lesson) {
         }
         const cleanMarks = marks === 20 ? 16 : marks;
         const hasSpag =
-          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId) &&
+          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people', 'aqa_power_people'].includes(unitId) &&
           (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(combined) || marks === 16 || marks === 20);
         const isSplitThreePartFeatures =
           /\(a\)\s*describe\s+one\s+feature/i.test(qRaw) &&

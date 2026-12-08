@@ -292,6 +292,18 @@ export const unitSynopses = {
       'AQA 7-Factor Thematic Evaluation (Q1–Q4)',
     ],
   },
+  aqa_power_people: {
+    period: 'c1170 – Present (AQA 8145/2A/B)',
+    synopsis:
+      'Trace 850 years of protest, democracy, and human rights across AQA’s seven factors—from Thomas Becket, Magna Carta, Simon de Montfort’s Parliament, and the 1381 Peasants’ Revolt through the Pilgrimage of Grace, English Civil War, Levellers, and American Revolution to Peterloo, the 1832 Reform Act, Chartism, Anti-Slavery, Tolpuddle Martyrs, Suffragettes, Ford Dagenham, the 1926 General Strike, Bristol Bus Boycott, and the 1981 Brixton Scarman Report.',
+    tags: [
+      'Part 1: Feudalism & Revolt (c1170–1381)',
+      'Part 2: Royal Authority (c1500–c1800)',
+      'Part 3: Reform & Reformers (1789–1900)',
+      'Part 4: Equality, Unions & Rights (c1900–Present)',
+      'AQA 7-Factor Thematic Evaluation (Q1–Q4)',
+    ],
+  },
   aqa_elizabethan_england: {
     period: 'c1568 – 1603 (AQA 8145/2B/C)',
     synopsis:
@@ -679,6 +691,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace twenty-seven years from Yalta, Potsdam, Hiroshima, and the Berlin Airlift through China 1949, Korea, Vietnam, the Space Race, Hungary, the U-2 Crisis, the Berlin Wall, Cuba, Prague 1968, Soviet dissidents, and May 1972 SALT I Détente.',
   aqa_health_people:
     'Trace a thousand years of British medicine, surgery, and public health—from medieval humours, Islamic scholarship, and the Black Death through Jenner’s vaccine, Germ Theory, and John Snow to penicillin and the 1948 NHS.',
+  aqa_power_people:
+    'Trace 850 years of British democracy, protest, and rights—from Magna Carta, Simon de Montfort, and the 1381 Peasants’ Revolt through the English Civil War, Chartism, Tolpuddle, and the Suffragettes to Dagenham Equal Pay and Brixton 1981.',
   aqa_elizabethan_england:
     'Examine Elizabeth I’s court, Parliament, gentry ‘Golden Age’, Shakespeare’s theatre, 1601 Poor Law, voyages, Catholic plots, Mary Stuart, and the 1588 Armada—plus full interactive 2027, 2028 & 2029 Historic Environment site packs.',
   aqa_norman_england:

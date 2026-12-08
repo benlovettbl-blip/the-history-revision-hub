@@ -1,0 +1,474 @@
+{
+  "unit_id": "aqa_power_people",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 2 Section A Option AB: Britain: Power and the people: c1170 to the present day (8145/2A/B).",
+    "disciplinary_threads": "Strict AQA Paper 2A Tariffs (40 marks + 4 SPaG = 44 marks, 60 mins): Q1 How useful is Source A? (8m), Q2 Explain the significance of X (8m), Q3 Compare X and Y in two ways (8m), Q4 Factor evaluation essay across eras (16m + 4 SPaG) weighing War, Religion, Chance, Government, Communication, Economy, Ideas, and Role of the Individual.",
+    "non_specialist_summary": "AQA Option 2A/B traces 850 years across four balanced Parts: Part 1 Challenging authority and feudalism (c1170–1381), Part 2 Challenging royal authority (c1500–c1800), Part 3 Reform and reformers (1789–1900), and Part 4 Equality and rights (c1900–Present)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "Part 1: Challenging authority and feudalism — Constraints on kingship: the barons’ dissatisfaction with King John’s rule and its resolution (c1170–1215). (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did baronial dissatisfaction with King John’s rule bring England to civil rebellion by June 1215?",
+      "discussion_guidance": "Feudal oaths bound barons to provide knights and taxes while serfdom tied villeins to manors, yet Becket’s 1170 murder proved even monarchs faced limits.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often think King John signed Magna Carta with a pen or that it gave ordinary villeins democracy. Emphasise royal beeswax sealing, feudal baronial interests, and serfdom’s continuation.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the 4-tier Pyramid Visual Organiser and worked Stage 1 Cornell shorthand on Page 4 of the Part 1 Workbook to scaffold note-taking.",
+      "stretch_challenge": "Debate whether Archbishop Langton’s constitutional framing or Philip II’s French army at Bouvines did more to force John to Runnymede.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Medieval English laws carried legal force only when the Chancellor poured molten wax around the sovereign’s matrix at Runnymede and Westminster. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Feudal Kingship, King John & the Road to Runnymede (c1170–1215)?",
+        "Source B": "Monastic chroniclers preserved rich political detail from baronial guests passing through abbey guesthouses, though they often wrote with anti-royal bias. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Feudal Kingship, King John & the Road to Runnymede (c1170–1215)?",
+        "Source C": "John died in October 1216 at Newark Castle during civil war and was buried near St Wulfstan’s shrine in Worcester Cathedral. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Feudal Kingship, King John & the Road to Runnymede (c1170–1215)?",
+        "Source D": "In August 1213 Stephen Langton met northern barons at St Paul’s urging them to base demands on older coronation charters—while Lincoln’s dean later brought home an authentic 1215 parchment for safekeeping. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Feudal Kingship, King John & the Road to Runnymede (c1170–1215)?",
+        "Source E": "Baronial reformers rarely questioned lords’ private authority over serfs, focusing Magna Carta’s main protections on barons, knights, and free citizens. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Feudal Kingship, King John & the Road to Runnymede (c1170–1215)?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "Part 1: Challenging authority and feudalism — Magna Carta, its terms and its short and long-term impact. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Magna Carta fail in 1215 yet grow into a lasting constitutional symbol?",
+      "discussion_guidance": "Magna Carta capped feudal inheritance reliefs, banned extra taxes without baronial counsel, and promised free men lawful trial under Clause 39.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Students often assume Clause 61 remained forever or that Magna Carta survived smoothly from 1215 without war. Clarify papal annulment, 1216–25 reissues, and the 1217 Forest Charter.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Anchor the Domino Visual Organiser to visually sequence 1215 collapse → 1217 Lincoln → 1225 statute → 1948 UN.",
+      "stretch_challenge": "Ask higher attainers to judge whether Magna Carta’s legend (Sir Edward Coke’s 17th-c myth-making) mattered more than its medieval text.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice how peaceful green meadowland at Runnymede masks the tense June 1215 standoff when armed baronial armies camped beside the Thames awaiting King John’s seal. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Magna Carta: Terms, War & Short- and Long-Term Impact (1215–1225)?",
+        "Source B": "In 1216 and 1225, William Marshal kept Clauses 39 and 40 almost word-for-word while permanently removing Clause 61. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Magna Carta: Terms, War & Short- and Long-Term Impact (1215–1225)?",
+        "Source C": "Because Paris worked closely with royal and noble informants at St Albans twenty years later, his chronicle captures the decisive 1217 turning point. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Magna Carta: Terms, War & Short- and Long-Term Impact (1215–1225)?",
+        "Source D": "After sappers undermined Dover’s northern tower in July 1216, garrison knights repelled French troops through brutal hand-to-hand gatehouse combat. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Magna Carta: Terms, War & Short- and Long-Term Impact (1215–1225)?",
+        "Source E": "The 1217 Forest Charter accompanied Magna Carta until the nineteenth century and first gave the great charter its name, \"Magna\" (Great), to distinguish the larger document from the smaller forest text. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Magna Carta: Terms, War & Short- and Long-Term Impact (1215–1225)?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "Part 1: Challenging authority and feudalism — The origins of parliament: issues between King Henry III and his barons; the role of Simon de Montfort; the Provisions of Oxford and the Parliament of 1265 and their short and long-term impact. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why was Simon de Montfort’s 1265 Parliament a turning point even after he died at Evesham?",
+      "discussion_guidance": "Barons resented French royal favourites, costly buildings, and Henry’s 1258 tax demand to fund a Sicilian campaign, marching armed into Westminster.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often mistake Montfort’s 1265 Parliament for modern universal elections. Emphasise that sheriffs summoned allied knights and townsmen selectively, yet creating a permanent precedent for Commons participation.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the side-by-side Clash Visual Organiser (Henry III vs Montfort) to structure contrasts clearly before writing Q2.",
+      "stretch_challenge": "Evaluate whether Simon de Montfort is better understood as a principled constitutional pioneer or an opportunistic military dictator ruling with five earls.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Despite holding lower ground and outnumbered two-to-one in knights, Montfort exploited morning surprise and Edward’s indiscipline. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Henry III, Simon de Montfort & the Origins of Parliament (1258–1265)?",
+        "Source B": "In October 1258, Henry’s government also sent proclamations in English—for the first time since the Norman Conquest—so ordinary county knights understood the reforms. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Henry III, Simon de Montfort & the Origins of Parliament (1258–1265)?",
+        "Source C": "Rain fell so darkly at noon during the Battle of Evesham that chroniclers called the carnage \"the murder of Evesham, for battle was it none.\" Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Henry III, Simon de Montfort & the Origins of Parliament (1258–1265)?",
+        "Source D": "Friars travelled on foot through marketplaces, spreading popular stories of \"Saint Simon the Righteous\" even after Henry III banned Montfort’s veneration. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Henry III, Simon de Montfort & the Origins of Parliament (1258–1265)?",
+        "Source E": "Notice that Montfort bypassed hostile earls by writing directly to loyal trading cities like York, Lincoln, London, and Dover. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Henry III, Simon de Montfort & the Origins of Parliament (1258–1265)?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "Part 1: Challenging authority and feudalism — Medieval revolt and royal authority: the social, economic and political causes of the Peasants Revolt; actions by rebels and government; impact of the Peasants’ Revolt. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How close did ordinary rebels come to shattering feudal serfdom during the 1381 Peasants’ Revolt?",
+      "discussion_guidance": "Labour shortages after the 1348 Black Death gave peasants bargaining hope, which Parliament crushed via the 1351 Statute freezing wages.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often view peasants as mindless looters; stress burning of Savoy silver and targeted destruction of manorial court rolls (Source E). Also highlight long-term fade of serfdom alongside 1,500 executions.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Colour-code Scale Visual Organiser bars by Cause type (Economic vs Social vs Political) before attempting the Part 1 Q4 essay spread.",
+      "stretch_challenge": "Link Wat Tyler’s \"one bishop and Church property\" demands directly forward to Henry VIII and 1536 Pilgrimage of Grace religious grievances.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "On 12 June 1381 at Rotherhithe, terrified courtiers refused to let the fourteen-year-old king step ashore before Londoners opened the bridge gates next day. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on The Peasants’ Revolt: Causes, Rebellion & Impact (1348–1381)?",
+        "Source B": "After his trial and execution at St Albans in July 1381, John Ball’s egalitarian couplet echoed down to the Levellers (1647) and Chartists (1838). Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on The Peasants’ Revolt: Causes, Rebellion & Impact (1348–1381)?",
+        "Source C": "Wealthy London guilds feared social revolution just as keenly as rural lords, quickly providing militia cavalry once Walworth struck Tyler. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on The Peasants’ Revolt: Causes, Rebellion & Impact (1348–1381)?",
+        "Source D": "Richard II later pushed personal kingship so far that barons deposed him in 1399, echoing Lesson 1–3 constraints. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on The Peasants’ Revolt: Causes, Rebellion & Impact (1348–1381)?",
+        "Source E": "Many village rebellions in Norfolk, Suffolk, Essex, and Hertfordshire were led not by starving beggars, but by literate reeves, carpenters, and smallholders. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on The Peasants’ Revolt: Causes, Rebellion & Impact (1348–1381)?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "Part 2: Challenging royal authority — Popular uprisings against the Crown: the social, economic, religious and political causes of the Pilgrimage of Grace; the implications for royal authority; Henry VIII and his government’s reaction and the impact of the uprising. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the 1536 Pilgrimage of Grace frighten Henry VIII so deeply before ending in execution?",
+      "discussion_guidance": "Following the Break with Rome, closing 376 smaller monasteries removed rural poor relief, hospitality, schools, and parish prayers, sparking deep religious fury.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often think Robert Aske wanted to depose Henry VIII. Highlight the Oath’s strict pledge to protect \"the King’s royal person\" while targeting \"evil counsellors\" like Cromwell—which made Aske fatally vulnerable to Henry’s false pardon.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the 4-card Matrix Visual Organiser (Religious / Economic / Social / Political) so students never confuse the four cause categories.",
+      "stretch_challenge": "Compare why Richard II’s broken Mile End promises still led to serfdom fading after 1381, whereas Henry VIII’s broken Doncaster promises accelerated total dissolution by 1540.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Shoemakers, artisans, and farmers locked Cromwell’s registrar inside Louth parish guildhall on 1 October 1536, lighting the fuse for Yorkshire weeks later. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on The Pilgrimage of Grace: Causes, Rising & Royal Reaction (1536–1537)?",
+        "Source B": "Sixteenth-century rebels almost always framed protests as rescuing a misled king from wicked advisers—making treason harder to prove at first yet trusting royal pardons too easily. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on The Pilgrimage of Grace: Causes, Rising & Royal Reaction (1536–1537)?",
+        "Source C": "Unlike the 1381 Peasants’ Revolt, the Pilgrimage of Grace united northern nobles like Lord Darcy, parish priests, and small farmers across six counties. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on The Pilgrimage of Grace: Causes, Rising & Royal Reaction (1536–1537)?",
+        "Source D": "Before 1536, Crown acts only closed smaller monasteries under £200 income; after 1537 trials, Henry’s officials used treason attainders to seize major northern houses. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on The Pilgrimage of Grace: Causes, Rising & Royal Reaction (1536–1537)?",
+        "Source E": "Notice Henry privately ordered Norfolk in 1536 to stall \"till our forces be increased,\" proving the Doncaster pardon was tactical from day one. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on The Pilgrimage of Grace: Causes, Rising & Royal Reaction (1536–1537)?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "Part 2: Challenging royal authority — Divine Right and parliamentary authority: the causes of the English Revolution; the New Model Army. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Charles I’s Divine Right spark Civil War and forge the New Model Army?",
+      "discussion_guidance": "Charles claimed Divine Right rule from God while MPs demanded tax consent under the 1628 Petition of Right, leading Charles to lock out Parliament in 1629.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often think Charles I started war immediately over Parliament asking for democracy, or that MPs wanted to kill the king in 1642. Clarify that both sides still claimed loyalty to king-in-Parliament until post-1646 radicalism.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the 4-step Domino Organiser visually linking 1629 Personal Rule -> 1637 Hampden/Laud -> 1642 Five Members -> 1645 New Model Army.",
+      "stretch_challenge": "Explore the irony highlighted in Source D: Parliamentarians taxed English parishes far more heavily via 1644 Monthly Assessments than Charles had via Ship Money!",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Van Dyck painted all three angles so Italian sculptor Gian Lorenzo Bernini could carve a marble bust for Whitehall Palace without meeting the King. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Causes of the English Revolution & Civil War (1603–1646)?",
+        "Source B": "Known to soldiers as \"Black Tom,\" thirty-three-year-old Fairfax had fought from the front in Yorkshire and later horrified regicide judges by opposing Charles I’s execution. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Causes of the English Revolution & Civil War (1603–1646)?",
+        "Source C": "Notice that MPs impeached Laud in 1640 and executed him in January 1645 long before daring to try the King himself. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Causes of the English Revolution & Civil War (1603–1646)?",
+        "Source D": "By 1645, higher Parliamentarian Excise and Monthly Assessment taxes far exceeded Charles I’s pre-war Ship Money—paying reliably for New Model redcoats and ending unpaid looting. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Causes of the English Revolution & Civil War (1603–1646)?",
+        "Source E": "Once ordinary artisans gained officer ranks in the New Model Army, they inevitably expected a voice in post-war English government—leading directly to the 1647 Putney Debates. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Causes of the English Revolution & Civil War (1603–1646)?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "Part 2: Challenging royal authority — The New Model Army and the development of political radicalism during the Civil War era; the short and long-term impact of the English Revolution, including the significance of trial and execution of Charles I and Oliver Cromwell and the Commonwealth. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the English Revolution execute a monarch and spark Leveller democracy—yet end with Restoration in 1660?",
+      "discussion_guidance": "At the 1647 Putney Debates, Levellers under Lilburne and Rainborough demanded manhood suffrage and written rights while Cromwell defended property.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often think Oliver Cromwell immediately wanted dictatorship or loved Leveller democracy. Clarify how hesitantly regicide happened (59/135 signatures) and why propertied Grandees crushed Levellers and Diggers.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the Clash Visual Organiser (Grandees vs Levellers) to simplify the core 1647 Putney argument before reading Rainborough’s Source C speech.",
+      "stretch_challenge": "Discuss why female Levellers like Elizabeth Lilburne petitioned MPs in 1649 (Source E) while male Agreement drafters still omitted female voting.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Between April 1649 and early 1650, angry local landowners hired thugs to trample Digger crops until Winstanley’s small commune disbanded. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Political Radicalism, Charles I’s Trial & Cromwell’s Commonwealth (1646–1660)?",
+        "Source B": "Notice some signatures were smudged or rewritten over erasures, proving intense anxiety among MPs who feared royalist revenge if power later flipped back. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Political Radicalism, Charles I’s Trial & Cromwell’s Commonwealth (1646–1660)?",
+        "Source C": "Hidden inside a dusty cupboard at Worcester College for over two centuries until 1891, Clarke’s shorthand notebooks proved ordinary English soldiers discussed democratic theory nearly 200 years before Universal Suffrage. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Political Radicalism, Charles I’s Trial & Cromwell’s Commonwealth (1646–1660)?",
+        "Source D": "Military triumphs in Scotland and Ireland gave Cromwell unmatched army prestige—making it impossible for Parliament to dismiss his army without him dissolving them in 1653. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Political Radicalism, Charles I’s Trial & Cromwell’s Commonwealth (1646–1660)?",
+        "Source E": "When MPs told the women petitioners to \"go home and wash your dishes,\" female Levellers shot back that Parliament’s broken oaths left wives no safety at home either. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Political Radicalism, Charles I’s Trial & Cromwell’s Commonwealth (1646–1660)?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "Part 2: Challenging royal authority — Royal authority and the right to representation: the causes of the American Revolution including the relationship between the government and people; impact and significance of the American Revolution. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did British colonists rebel over representation in 1776, and how did losing America reshape reform in Britain?",
+      "discussion_guidance": "To clear Seven Years’ War debt, London imposed the 1765 Stamp Act, sparking colonial boycotts around \"no taxation without representation!\" until 1766 repeal.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Students sometimes confuse the 1776 American Revolution with universal voting equality for all residents—remind them via Source D (Phillis Wheatley) that Southern slaveholders kept chattel slavery until the 1860s while preaching liberty.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the 3-band Ripple Organiser to split 1776’s immediate shock (1783 Treaty), medium ripple (Pitt & Paine’s Rights of Man), and long-term representation legacy.",
+      "stretch_challenge": "Trace how \"No taxation without representation\" bridged the 1628 Petition of Right, 1689 Bill of Rights, 1776 Declaration, and 1832 Great Reform Act.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Printers were hit hardest by the Stamp Act because every sheet of paper and advertisement had to bear an expensive British revenue stamp. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on The American Revolution & Right to Representation (1763–1783)?",
+        "Source B": "Notice the \"Boston Petition\" torn on the floor and \"Military Law\" protruding from Lord Mansfield’s pocket—criticising government arrogance inside Britain itself. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on The American Revolution & Right to Representation (1763–1783)?",
+        "Source C": "Look closely at the bottom margin showing four red wax seals joined along blue silk ribbon above David Hartley, John Adams, B. Franklin, and John Jay’s signatures. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on The American Revolution & Right to Representation (1763–1783)?",
+        "Source D": "Interestingly, British abolitionist Granville Sharp and anti-slavery printers in London championed Wheatley’s book in 1773 specifically to question colonial hypocrisy. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on The American Revolution & Right to Representation (1763–1783)?",
+        "Source E": "Liverpool, Bristol, and Birmingham merchants flooded Westminster with petitions in 1766 warning that Stamp Act enforcement would ruin British factories. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on The American Revolution & Right to Representation (1763–1783)?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "Part 3: Reform and reformers — The extension of the franchise: radical protest; the Great Reform Act, causes and impact, including further reform. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Did the 1832 Great Reform Act bring genuine democracy to Britain, or merely protect wealthy elites from revolution?",
+      "discussion_guidance": "Uninhabited rotten boroughs like Old Sarum elected two MPs while Manchester had zero, and 1815 Corn Laws raised bread prices for hungry postwar families.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Students frequently assume the 1832 \"Great\" Reform Act gave working-class men the vote or introduced the secret ballot. Stress £10 property exclusivity, the new \"male\" word barring women, and open voting until 1872.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Anchor the 4-bar Scale Visual Organiser visually comparing Old Sarum (7 voters) to 1832 (18% men) and 1867 (2.5m voters).",
+      "stretch_challenge": "Discuss why adding the word \"male\" in 1832 accidentally kick-started organised Victorian campaigns for women’s voting rights.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice the white dress of the female standard-bearer standing proudly on the hustings—honouring the Manchester Female Reform Society. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Radical Protest & the Great Reform Act of 1832 (1789–1867)?",
+        "Source B": "Cobbett was imprisoned in Newgate for exposing military flogging in 1810, yet won election as MP for Oldham immediately after the 1832 Great Reform Act. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Radical Protest & the Great Reform Act of 1832 (1789–1867)?",
+        "Source C": "Notice the printing press crowned at the top—crediting \"The Press, the Palladium of the Liberties of the People\" alongside the Reform Bill. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Radical Protest & the Great Reform Act of 1832 (1789–1867)?",
+        "Source D": "Until 1832, 146,000 people living across Birmingham inside the red line had no direct MP; Thomas Attwood immediately entered Parliament here in December 1832. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Radical Protest & the Great Reform Act of 1832 (1789–1867)?",
+        "Source E": "Female Reform Societies across Lancashire sent thousands of women into St Peter’s Field; roughly 100 of the 600 injured at Peterloo were women, targeted especially by cavalry. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Radical Protest & the Great Reform Act of 1832 (1789–1867)?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "Part 3: Reform and reformers — Chartism, causes, actions and impact. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Chartism fail by 1848 yet see five of its Six Points become British law?",
+      "discussion_guidance": "Betrayed by 1832’s £10 bar, shocked by prison-like 1834 Poor Law workhouses, and inspired by Tolpuddle, William Lovett drafted the 1838 People’s Charter.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often think Chartism died uselessly in April 1848 with zero achievements, OR think the Six Points already included women. Emphasise both the absence of women’s vote in 1838 (vs Sheffield women’s 1851 petition!) and Parliament enacting 5/6 points by 1918.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the 4-card Six Points Scorecard Matrix to track exactly which years (1858, 1872, 1911, 1918) turned the 1838 Charter into law.",
+      "stretch_challenge": "Debate why Black London tailor William Cuffay rejected O’Connor’s quiet Kennington climbdown in summer 1848 while mainstream Chartists dispersed.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice Point 1 called specifically for male suffrage at 21—though many women Chartists formed Female Political Associations pushing for wider rights. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Chartism: Causes, Actions & Democratic Legacy (1836–1850s)?",
+        "Source B": "Queen Victoria and Prince Albert actually commissioned Kilburn’s daguerreotype and kept it privately at Windsor Castle to inspect how close London came to Europe’s 1848 revolutions. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Chartism: Causes, Actions & Democratic Legacy (1836–1850s)?",
+        "Source C": "Before dying in an asylum in 1855, O’Connor also spent members’ savings on his failing Chartist Land Plan aiming to resettle industrial workers on small farms. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Chartism: Causes, Actions & Democratic Legacy (1836–1850s)?",
+        "Source D": "Racist Tory papers mocked Cuffay viciously in 1848 as a \"black Chartist\"—yet thousands of London artisans packed streets supporting him and his loyal wife Mary Ann. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Chartism: Causes, Actions & Democratic Legacy (1836–1850s)?",
+        "Source E": "In 1851, Anne Knight’s Sheffield Female Political Association sent the very first parliamentary petition for women’s votes to the House of Lords. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Chartism: Causes, Actions & Democratic Legacy (1836–1850s)?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "Part 3: Reform and reformers — Protest and change: campaigning groups and their methods and impact, including the Anti-Slavery movement; the Anti-Corn Law League; factory reformers; social reformers. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did single-issue campaigning groups succeed where violent protests often failed in nineteenth-century Britain?",
+      "discussion_guidance": "Black survivors like Equiano and Mary Prince, Wedgwood medallions, Heyrick’s 300,000-family sugar boycott, and Wilberforce’s bills ended slavery in 1807 and 1833.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often treat William Wilberforce as the sole hero of abolition, ignoring Equiano, Mary Prince, Elizabeth Heyrick, and enslaved Caribbean revolts—AND often assume all reformers agreed (miss-spotting how free-traders like Cobden opposed Shaftesbury’s Ten Hours factory bills!).",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the 4-card Continuity Visual Organiser cleanly tracking Who + Method + Law Passed for all four specified campaigning groups.",
+      "stretch_challenge": "Analyse the ironic clash between Cobden’s Anti-Corn Law manufacturers and Lord Shaftesbury’s Factory Reformers over state intervention.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice Queen Charlotte encouraging reluctant princesses to drink bitter tea: girls and women made up the backbone of the 1791–92 sugar boycott. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Campaigning Groups: Anti-Slavery, Anti-Corn Law & Social Reform (1787–1875)?",
+        "Source B": "Her owner John Wood unsuccessfully sued London editor Thomas Pringle for libel after British women’s associations circulated Source B nationwide. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Campaigning Groups: Anti-Slavery, Anti-Corn Law & Social Reform (1787–1875)?",
+        "Source C": "Over 70 female anti-slavery groups read Heyrick’s pamphlet and collected more than a third of the giant 1833 emancipation petitions. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Campaigning Groups: Anti-Slavery, Anti-Corn Law & Social Reform (1787–1875)?",
+        "Source D": "Notice that free-trade bosses like Richard Cobden opposed Ten Hours limits fiercely on economic grounds—showing how campaigning groups sometimes clashed with one another. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Campaigning Groups: Anti-Slavery, Anti-Corn Law & Social Reform (1787–1875)?",
+        "Source E": "Notice Fry focused on moral rehabilitation and education inside existing institutions rather than tearing down Parliament like Chartists. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Campaigning Groups: Anti-Slavery, Anti-Corn Law & Social Reform (1787–1875)?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "Part 3: Reform and reformers — Workers movements: the development of trade unionism and its impact, including Grand National Consolidation Trades Union (GNCTU), Tolpuddle Martyrs, New Model Unions and new unionism, including the match girls’ and dockers’ strikes. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did trade unionism survive Tolpuddle’s defeat to win national recognition through Matchgirls and Dockers by 1889?",
+      "discussion_guidance": "After 1824 legalised unions, Robert Owen united 500,000 workers in the 1834 Grand National Consolidation Trades Union (GNCTU), before lockouts collapsed it quickly.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Students often omit skilled New Model Unions (1851 ASE -> 1871 Act) or credit Annie Besant alone for 1888 instead of Matchgirl leader Sarah Chapman and the Bow Strike Committee. Notice exact AQA v1.3 phrasing \"Grand National Consolidation Trades Union (GNCTU)\" alongside consolidated.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Anchor the 4-step Domino Organiser cleanly across 1834 (GNCTU/Tolpuddle) -> 1851 (ASE/1871 Act) -> 1888 (Matchgirls) -> 1889–1900 (Dockers/LRC).",
+      "stretch_challenge": "Discuss why Bryant & May kept white phosphorus matches for low-paid women in 1888 despite safe red-phosphorus matches (Source D) already existing.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice both names carved beneath \"OUR PARENTS GRAVES\" alongside a Christian verse—reflecting the deep Methodist faith that sustained George Loveless from Dorset through exile to Canada. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Movements & Trade Unionism (1824–1900)?",
+        "Source B": "Notice Loveless carefully dropped the note onto the Dorchester courtroom floor so his words bypassed hostile Tory newspapers and reached British unions. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Movements & Trade Unionism (1824–1900)?",
+        "Source C": "Inspecting line 11 shows \"P. Braggs\" earning just 4 shillings 8 pence per week while line 17 shows widowed \"Mrs Watts\" supporting children on 6s 4d. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Movements & Trade Unionism (1824–1900)?",
+        "Source D": "Notice also how public disgust from the 1888 Matchgirls’ Strike eventually pressured Parliament to ban toxic white phosphorus completely in 1908. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Movements & Trade Unionism (1824–1900)?",
+        "Source E": "Look closely above the signatures: notice how skilled stevedores already crossed out their line marking \"conceded\"—proving port unity forced employers to settle! Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Movements & Trade Unionism (1824–1900)?"
+      }
+    },
+    "lesson_13": {
+      "curriculum_link": "Part 4: Equality and rights — Women’s rights: the campaign for women’s suffrage, reasons, methods and responses; role of individuals, including the Pankhursts; the reasons for the extension of the franchise and its impact. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did women finally win equal voting rights by 1928 after decades of peaceful and militant protest?",
+      "discussion_guidance": "Despite the 1882 Property Act, women remained excluded from voting, juries, and Westminster MPs while facing unequal wages and the \"separate sphere\" myth.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils frequently confuse Suffragists (NUWSS, Fawcett, peaceful) with Suffragettes (WSPU, Pankhursts, militant) or assume 1918 gave ALL women equal votes—in fact working-class women under 30 waited another decade until the 1928 Equal Franchise Act.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Use the side-by-side Clash Organiser (NUWSS vs WSPU) to anchor terminology before evaluating 1918 vs 1928 age thresholds.",
+      "stretch_challenge": "Debate Sylvia Pankhurst vs Christabel Pankhurst: why did class divide East End working suffragettes from Kensington tactics?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice the fallen police helmets and the \"Votes for Women\" placard leaning calmly beside her. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)?",
+        "Source B": "Look at the satin box dedication naming \"Helen MacRae\" and praising endurance \"to the last extremity of hunger and hardship\". Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)?",
+        "Source C": "Hannah Mitchell later broke with autocratic WSPU rule and went on to serve as a respected Manchester city councillor and magistrate. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)?",
+        "Source D": "Notice thousands of silent spectators standing respectfully along shop balconies—an immense visual contrast to hostile Punch cartoons like Source A. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)?",
+        "Source E": "Over 130 Chilwell workers died in an explosion in July 1918—making female war sacrifice impossible for Westminster MPs to ignore. Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)?"
+      }
+    },
+    "lesson_14": {
+      "curriculum_link": "Part 4: Equality and rights — Women’s rights: progress towards equality in the second half of the 20th century. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How far did women achieve equality during the second half of the 20th century?",
+      "discussion_guidance": "After 1945, nurseries closed and women earned barely half male pay while needing husbands’ signatures for mortgages despite the 1928 vote.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Pupils often think the 1970 Equal Pay Act solved unequal pay in 1970—stress enforcement waited until 1975 and Ford machinists had to strike AGAIN in 1984 to achieve skilled Grade C recognition.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Anchor the 3-step Continuity Organiser (1967–68 -> 1970–75 -> 1979–97) beside its bottom anchor card on lingering care/childcare gaps.",
+      "stretch_challenge": "Debate: Did Margaret Thatcher’s election as Prime Minister advance or sideline broader feminist equality policies during the 1980s?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice how the machinists actually had to strike a second time in 1984 before Ford finally upgraded their skill pay to Grade C! Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Progress Towards Equality (1945–Present)?",
+        "Source B": "Dagenham employed tens of thousands of workers, yet women were shut out of better-paid male assembly grades across the site. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Progress Towards Equality (1945–Present)?",
+        "Source C": "Check the mention of \"married person\": before 1975, banks routinely demanded husbands’ permission before granting women mortgages. Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Progress Towards Equality (1945–Present)?",
+        "Source D": "Greenham’s permanent women’s peace camp stayed outside the Berkshire airbase gates for nearly nineteen years from 1981 to 2000. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Progress Towards Equality (1945–Present)?",
+        "Source E": "Ruskin College was an adult trade-union college—yet even male conference stewards had to be pushed to make room for childcare discussions! Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Women’s Rights: Progress Towards Equality (1945–Present)?"
+      }
+    },
+    "lesson_15": {
+      "curriculum_link": "Part 4: Equality and rights — Workers’ rights: the General Strike (1926), actions, reactions and impact; trade union reform in the late 20th century. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the 1926 General Strike fail before Margaret Thatcher’s late 20th-century union reforms?",
+      "discussion_guidance": "Mine owners pushed 13% wage cuts while Red Friday’s nine-month truce let Baldwin organise OMS volunteers before the 1926 Samuel Report revived conflict.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Students often think workers lost all sympathy in 1979 purely from greedy leaders—balance Winter of Discontent frustration with Jayaben Desai’s Grunwick fight where low-paid immigrant women fought for dignity.",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Map 1926 and 1984 side by side on the 3-band Ripple Organiser (Preparation -> Media/Divisions -> Permanent Laws).",
+      "stretch_challenge": "Why did Tony Blair’s New Labour government keep Thatcher’s secret strike ballots after 1997 despite repealing Baldwin’s 1927 Act back in 1946?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice how middle-class university students and office clerks viewed breaking the General Strike as patriotic \"national service\". Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Rights: The 1926 General Strike & Trade Union Reform?",
+        "Source B": "Notice how peaceful TUC leaders worked hard to reassure middle-class readers—yet still lost the propaganda war. Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Rights: The 1926 General Strike & Trade Union Reform?",
+        "Source C": "Notice Tillett first led London’s 1889 Dockers’ Tanner victory thirty-seven years earlier in Lesson 12! Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Rights: The 1926 General Strike & Trade Union Reform?",
+        "Source D": "Check why Thatcher banned \"secondary picketing\": miners from Yorkshire drove across counties to picket working Nottinghamshire pits. Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Rights: The 1926 General Strike & Trade Union Reform?",
+        "Source E": "Think back to Lesson 10’s Chartists and Thatcher’s 1984 Act: why did demanding a secret postal ballot prove such a clever Conservative tactic? Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Workers’ Rights: The 1926 General Strike & Trade Union Reform?"
+      }
+    },
+    "lesson_16": {
+      "curriculum_link": "Part 4: Equality and rights — Minority rights: the development of multi-racial society since the Second World War; discrimination, protest and reform; the Brixton Riots, their impact, including the Scarman Report. (AQA Paper 2 Sec A 8145/2A/B: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did discrimination, grassroots protest, and the 1981 Brixton Riots drive minority rights reform across post-war Britain?",
+      "discussion_guidance": "Invited under the 1948 Nationality Act to rebuild Britain, Windrush-era arrivals faced racist housing bans and 1958 Notting Hill riots, prompting Claudia Jones’s Carnival.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary cartoon or broadside on AQA Q1 (8m) for omitting events after its date, or dismissing satire like Gillray or Punch as unreliable entertainment.",
+          "correction": "Evaluate utility strictly at the source’s exact date and explain how political satire reflects widespread public assumptions."
+        },
+        {
+          "misconception": "Writing pure descriptive biography on AQA Q2 (8m) or listing isolated factors without comparing 2+ Parts on Q4 (16+4m).",
+          "correction": "Anchor short-term vs long-term significance explicitly and link how factors enabled one another across eras."
+        },
+        {
+          "misconception": "Students sometimes believe racism arrived only in the 1970s or ended cleanly with the 1965 Race Relations Act—contrast legal Windrush entry (1948) with 1958 housing bars, 1970s Sus Law raids, and Scarman denying institutional racism in 1981 until Macpherson (1999).",
+          "correction": "Highlight multi-perspective agency alongside Westminster legislation."
+        }
+      ],
+      "send_adaptation": "Anchor the Synthesis Matrix cleanly across 3 cards (1963/1971 -> 1981 Scarman -> 800-Year Q4 8-Factor Pattern) before drafting Q4.",
+      "stretch_challenge": "Across c1170 to 2010, how far do you agree that British ruling elites only conceded rights when riots or economic chaos threatened stability?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice the printed heading \"The New Zealand Shipping Co., Ltd.\" and the handwritten port entry \"Tilbury\" beside stamped London immigration clearance. Class Discussion: What makes Source A particularly valuable or limited when answering a Paper 2A enquiry on Minority Rights: Multi-Racial Society, Brixton & Scarman (1948–Present)?",
+        "Source B": "Notice how every era of Power and the People—from Cobbett in 1816 to Claudia Jones in 1958—used independent print to fight exclusion! Class Discussion: What makes Source B particularly valuable or limited when answering a Paper 2A enquiry on Minority Rights: Multi-Racial Society, Brixton & Scarman (1948–Present)?",
+        "Source C": "Notice the handwritten evidence markings kept inside Kew’s National Archives criminal files (CRIM 1/5532). Class Discussion: What makes Source C particularly valuable or limited when answering a Paper 2A enquiry on Minority Rights: Multi-Racial Society, Brixton & Scarman (1948–Present)?",
+        "Source D": "Two of the Mangrove Nine (Darcus Howe and Altheia Jones-LeCointe) successfully defended themselves in person after demanding an all-Black jury right! Class Discussion: What makes Source D particularly valuable or limited when answering a Paper 2A enquiry on Minority Rights: Multi-Racial Society, Brixton & Scarman (1948–Present)?",
+        "Source E": "Ask pupils: compare how Scarman (1981) framed racism as \"a few bad apples + unemployment\" versus Macpherson (1999) diagnosing \"institutional racism\". Class Discussion: What makes Source E particularly valuable or limited when answering a Paper 2A enquiry on Minority Rights: Multi-Racial Society, Brixton & Scarman (1948–Present)?"
+      }
+    }
+  }
+}

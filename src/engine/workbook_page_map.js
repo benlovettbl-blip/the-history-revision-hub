@@ -1154,6 +1154,152 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonPdf": "/pdfs/aqa_norman_england/aqa_norman_england_lesson_13_workbook.pdf"
     }
   },
+  "aqa_power_people": {
+    "lesson_1": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 1 Booklet — Challenging Authority & Feudalism (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 1 Booklet — Challenging Authority & Feudalism (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 1 Booklet — Challenging Authority & Feudalism (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 1 Booklet — Challenging Authority & Feudalism (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 2 Booklet — Challenging Royal Authority (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 2 Booklet — Challenging Royal Authority (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 2 Booklet — Challenging Royal Authority (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 2 Booklet — Challenging Royal Authority (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 3 Booklet — Reform and Reformers (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 3 Booklet — Reform and Reformers (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 3 Booklet — Reform and Reformers (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 3 Booklet — Reform and Reformers (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_12_workbook.pdf"
+    },
+    "lesson_13": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 4 Booklet — Equality and Rights (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 12,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_13_workbook.pdf"
+    },
+    "lesson_14": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 4 Booklet — Equality and Rights (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 13,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_14_workbook.pdf"
+    },
+    "lesson_15": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 4 Booklet — Equality and Rights (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 14,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_15_workbook.pdf"
+    },
+    "lesson_16": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 4 Booklet — Equality and Rights (16p)",
+      "unitId": "aqa_power_people",
+      "lessonIndex": 15,
+      "lessonPdf": "/pdfs/aqa_power_people/aqa_power_people_lesson_16_workbook.pdf"
+    }
+  },
   "australia": {
     "lesson_1": {
       "page": 2,
@@ -4965,6 +5111,7 @@ export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
     'american_west',
     'anglo_saxon_norman',
     'aqa_health_people',
+    'aqa_power_people',
     'richard_and_john',
     'henry_viii_ministers',
     'cme_new',

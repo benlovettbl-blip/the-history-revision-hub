@@ -73,6 +73,7 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'aqa_conflict_interwar', label: 'AQA Inter-War', title: 'AQA Paper 1B: Conflict & Tension — The Inter-War Years, 1918–1939', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
   { id: 'aqa_cold_war', label: 'AQA Cold War', title: 'AQA Paper 1B: Conflict & Tension — East and West, 1945–1972', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
   { id: 'aqa_health_people', label: 'AQA Health & People', title: 'AQA Paper 2A: Britain — Health and the People, c1000–Present', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
+  { id: 'aqa_power_people', label: 'AQA Power & People', title: 'AQA Paper 2A: Britain — Power and the People, c1170–Present', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
   { id: 'aqa_elizabethan_england', label: 'AQA Elizabeth', title: 'AQA Paper 2B: Elizabethan England, c1568–1603', bg: '#fdf2f4', border: '#fbcfe8', text: '#6b1d2f' },
   { id: 'aqa_norman_england', label: 'AQA Norman', title: 'AQA Paper 2B: Norman England, c1066–c1100', bg: '#eff6ff', border: '#bfdbfe', text: '#1e3a8a' },
 ];

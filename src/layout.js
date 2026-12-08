@@ -153,6 +153,7 @@ export function refreshSidebarUnits() {
       'aqa_conflict_interwar',
       'aqa_cold_war',
       'aqa_health_people',
+      'aqa_power_people',
       'aqa_elizabethan_england',
       'aqa_norman_england',
     ]);

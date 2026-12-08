@@ -301,6 +301,26 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The NHS District Midwife",
     "The Clean Air Campaigner"
   ],
+  "aqa_power_people": [
+    "The Feudal Baron",
+    "The Tolpuddle Martyr",
+    "The Suffragette Printer",
+    "The Petition Organiser",
+    "The Bryant and May Striker",
+    "The Abolitionist Envoy",
+    "The New Model Ironside",
+    "The Parliamentary Clerk",
+    "The Pamphlet Publisher",
+    "The Hansard Reporter",
+    "The Empire Windrush Pioneer",
+    "The Shire Reeve",
+    "The Courtroom Chronicler",
+    "The Boston Printer",
+    "The Treaty Negotiator",
+    "The Clydeside Rent Striker",
+    "The Jarrow Marcher",
+    "The Papal Envoy"
+  ],
   "eee": [
     "The Tudor Spymaster",
     "The Armada Fireship",

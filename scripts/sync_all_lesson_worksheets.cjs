@@ -106,6 +106,30 @@ function buildCanonicalUnitMap(unitId, lessons) {
     return map;
   }
 
+  if (unitId === 'aqa_power_people') {
+    // 4 Era 16p workbooks (Part 1..Part 4): pp. 2-3 Spec & Atlas, lessons on pp. 4-5, 6-7, 8-9, 10-11
+    const eraLabels = [
+      'Part 1 Booklet — Challenging Authority & Feudalism (16p)',
+      'Part 2 Booklet — Challenging Royal Authority (16p)',
+      'Part 3 Booklet — Reform and Reformers (16p)',
+      'Part 4 Booklet — Equality and Rights (16p)',
+    ];
+    lessons.forEach((l, idx) => {
+      const eraIdx = Math.floor(idx / 4);
+      const localIdx = idx % 4;
+      const start = 4 + localIdx * 2;
+      map[l.id || `lesson_${idx + 1}`] = {
+        page: start,
+        endPage: start + 1,
+        spread: `pp. ${start}–${start + 1}`,
+        booklet: eraLabels[eraIdx] || `Part ${eraIdx + 1} Booklet (16p)`,
+        unitId,
+        lessonIndex: idx,
+      };
+    });
+    return map;
+  }
+
   if (unitId === 'aqa_health_people') {
     // 4 Era 16p workbooks (KT1..KT4): pp. 2-3 Master Revision Map, lessons on pp. 4-5, 6-7, 8-9, 10-11
     const eraLabels = [
@@ -292,8 +316,8 @@ async function main() {
     const lessons = Array.isArray(unitData.lessons) ? unitData.lessons : [];
     if (lessons.length === 0) continue;
 
-    // Seed missing units into updatedMap
-    if (!updatedMap[unitId]) {
+    // Seed missing (or empty) units into updatedMap
+    if (!updatedMap[unitId] || Object.keys(updatedMap[unitId]).length === 0 || (force && unitId === 'aqa_power_people')) {
       const seeded = buildCanonicalUnitMap(unitId, lessons);
       if (seeded) {
         updatedMap[unitId] = seeded;

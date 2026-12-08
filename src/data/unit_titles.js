@@ -289,6 +289,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'aqa-gcse',
     board: 'AQA',
   },
+  aqa_power_people: {
+    paperPrefix: 'Paper 2A',
+    title: 'Britain: Power & the People (c1170–Present)',
+    shortTitle: 'Britain: Power & the People',
+    stage: 'aqa-gcse',
+    board: 'AQA',
+  },
   aqa_elizabethan_england: {
     paperPrefix: 'Paper 2B',
     title: 'Elizabethan England (c. 1568–1603)',

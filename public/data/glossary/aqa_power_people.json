@@ -1,0 +1,642 @@
+[
+  {
+    "term": "Feudalism",
+    "pronunciation": "Feudalism",
+    "definition": "Medieval social system where the king granted land to barons in exchange for knights, counsel, and feudal payments."
+  },
+  {
+    "term": "Serfdom",
+    "pronunciation": "Serfdom",
+    "definition": "Unfree condition binding medieval villeins to farm a lord’s estate with little legal protection."
+  },
+  {
+    "term": "Scutage",
+    "pronunciation": "Scutage",
+    "definition": "Money tax demanded by kings instead of personal knight service in royal wars."
+  },
+  {
+    "term": "Interdict",
+    "pronunciation": "Interdict",
+    "definition": "Punishment by Pope Innocent III banning most Church services, marriages, and burials across England (1208–13)."
+  },
+  {
+    "term": "Stephen Langton",
+    "pronunciation": "Stephen Langton",
+    "definition": "Reform-minded Archbishop of Canterbury who steered rebellious barons toward written constitutional demands."
+  },
+  {
+    "term": "Battle of Bouvines",
+    "pronunciation": "Battle of Bouvines",
+    "definition": "Decisive French victory in July 1214 that ended John’s hopes of reconquering Normandy."
+  },
+  {
+    "term": "Army of God",
+    "pronunciation": "Army of God",
+    "definition": "Rebel baronial force led by Robert Fitzwalter that seized London in May 1215."
+  },
+  {
+    "term": "Runnymede",
+    "pronunciation": "Runnymede",
+    "definition": "Water-meadow beside the River Thames where King John sealed Magna Carta on 15 June 1215."
+  },
+  {
+    "term": "Clause 39",
+    "pronunciation": "Clause 39",
+    "definition": "Core Magna Carta rule guaranteeing no free man imprisonment or outlawry without lawful trial or the law of the land."
+  },
+  {
+    "term": "Clause 61",
+    "pronunciation": "Clause 61",
+    "definition": "Radical 1215 security clause empowering 25 barons to seize royal castles if King John broke the charter."
+  },
+  {
+    "term": "Common Counsel",
+    "pronunciation": "Common Counsel",
+    "definition": "Assembly of leading archbishops, bishops, earls, and barons required to approve unusual taxes under Clauses 12 and 14."
+  },
+  {
+    "term": "Papal Bull",
+    "pronunciation": "Papal Bull",
+    "definition": "Official papal decree by which Innocent III declared the 1215 Magna Carta null and void."
+  },
+  {
+    "term": "First Barons’ War",
+    "pronunciation": "First Barons’ War",
+    "definition": "Civil war (1215–1217) triggered by Magna Carta’s collapse and Prince Louis of France’s invasion."
+  },
+  {
+    "term": "William Marshal",
+    "pronunciation": "William Marshal",
+    "definition": "Loyalist regent who reissued Magna Carta in 1216–1217 to win back moderate rebels for young Henry III."
+  },
+  {
+    "term": "Charter of the Forest",
+    "pronunciation": "Charter of the Forest",
+    "definition": "Companion 1217 charter restoring common pasture, firewood, and pannage rights in royal forests."
+  },
+  {
+    "term": "Rule of Law",
+    "pronunciation": "Rule of Law",
+    "definition": "Constitutional principle that every citizen, including the monarch or government, must obey the law."
+  },
+  {
+    "term": "Henry III",
+    "pronunciation": "Henry III",
+    "definition": "King (1216–72) whose foreign favourites and Sicilian debt triggered the 1258 baronial revolt."
+  },
+  {
+    "term": "Simon de Montfort",
+    "pronunciation": "Simon de Montfort",
+    "definition": "Earl of Leicester who championed the Provisions of Oxford, won at Lewes, and summoned the 1265 Parliament."
+  },
+  {
+    "term": "Provisions of Oxford",
+    "pronunciation": "Provisions of Oxford",
+    "definition": "1258 reform programme replacing unchecked royal ministers with a baronial Council of Fifteen."
+  },
+  {
+    "term": "Battle of Lewes",
+    "pronunciation": "Battle of Lewes",
+    "definition": "May 1264 victory where Simon de Montfort captured King Henry III and Prince Edward."
+  },
+  {
+    "term": "Knights of the Shire",
+    "pronunciation": "Knights of the Shire",
+    "definition": "Two local landowners summoned from each English county to represent rural communities in Parliament."
+  },
+  {
+    "term": "Burgesses",
+    "pronunciation": "Burgesses",
+    "definition": "Town merchant representatives first invited alongside knights to the Parliament of 1265."
+  },
+  {
+    "term": "Battle of Evesham",
+    "pronunciation": "Battle of Evesham",
+    "definition": "August 1265 battle where Prince Edward defeated and killed Simon de Montfort."
+  },
+  {
+    "term": "Model Parliament",
+    "pronunciation": "Model Parliament",
+    "definition": "Edward I’s 1295 tax-raising assembly that standardised Montfort’s mix of nobles, knights, and burgesses."
+  },
+  {
+    "term": "Statute of Labourers",
+    "pronunciation": "Statute of Labourers",
+    "definition": "1351 parliamentary law freezing wages at pre-Black Death 1346 levels to protect landlords."
+  },
+  {
+    "term": "Poll Tax",
+    "pronunciation": "Poll Tax",
+    "definition": "Flat head tax levied per person in 1377, 1379, and 1381 regardless of personal wealth."
+  },
+  {
+    "term": "John Ball",
+    "pronunciation": "John Ball",
+    "definition": "Radical Kentish priest whose famous rhyme questioned noble birth privilege during 1381."
+  },
+  {
+    "term": "Wat Tyler",
+    "pronunciation": "Wat Tyler",
+    "definition": "Capable Kentish rebel commander who led negotiations at London and was slain at Smithfield."
+  },
+  {
+    "term": "Mile End",
+    "pronunciation": "Mile End",
+    "definition": "East London field where Richard II met rebels on 14 June 1381 and briefly granted freedom charters."
+  },
+  {
+    "term": "Smithfield",
+    "pronunciation": "Smithfield",
+    "definition": "Open London livestock market where Wat Tyler was killed and the Peasants’ Revolt collapsed on 15 June 1381."
+  },
+  {
+    "term": "William Walworth",
+    "pronunciation": "William Walworth",
+    "definition": "Lord Mayor of London who struck Wat Tyler at Smithfield and rallied city militia for Richard II."
+  },
+  {
+    "term": "Manorial Court Rolls",
+    "pronunciation": "Manorial Court Rolls",
+    "definition": "Estate parchment records documenting unfree villein labour duties—widely burned by 1381 rebels."
+  },
+  {
+    "term": "Dissolution of the Monasteries",
+    "pronunciation": "Dissolution of the Monasteries",
+    "definition": "Henry VIII and Cromwell’s state closure of English abbeys and seizure of monastic land (1536–40)."
+  },
+  {
+    "term": "Pilgrimage of Grace",
+    "pronunciation": "Pilgrimage of Grace",
+    "definition": "Massive 30,000-strong northern rising of 1536 challenging Cromwell’s religious and economic policies."
+  },
+  {
+    "term": "Robert Aske",
+    "pronunciation": "Robert Aske",
+    "definition": "Yorkshire lawyer whose disciplined leadership guided pilgrims under the Five Wounds banner until his 1537 execution."
+  },
+  {
+    "term": "Thomas Cromwell",
+    "pronunciation": "Thomas Cromwell",
+    "definition": "Henry VIII’s common-born chief minister blamed by northern lords and commons for dissolving abbeys and raising taxes."
+  },
+  {
+    "term": "Five Wounds of Christ",
+    "pronunciation": "Five Wounds of Christ",
+    "definition": "Sacred Catholic emblem carried on pilgrims’ banners to cast rebellion as pious defence of Christian faith."
+  },
+  {
+    "term": "Statute of Uses",
+    "pronunciation": "Statute of Uses",
+    "definition": "1535 royal land law closing noble inheritance-tax avoidance, infuriating northern gentlemen."
+  },
+  {
+    "term": "Pontefract Articles",
+    "pronunciation": "Pontefract Articles",
+    "definition": "24 religious, economic, and political rebel demands presented at Doncaster in December 1536."
+  },
+  {
+    "term": "Council of the North",
+    "pronunciation": "Council of the North",
+    "definition": "Permanent regional governing body reinforced in 1537 to police northern England more closely for the Crown."
+  },
+  {
+    "term": "Divine Right of Kings",
+    "pronunciation": "Divine Right of Kings",
+    "definition": "Belief championed by James I and Charles I that monarchs answered solely to God, never Parliament."
+  },
+  {
+    "term": "Ship Money",
+    "pronunciation": "Ship Money",
+    "definition": "Medieval coastal naval levy extended nationwide inland by Charles I from 1635 without parliamentary vote."
+  },
+  {
+    "term": "John Hampden",
+    "pronunciation": "John Hampden",
+    "definition": "Buckinghamshire MP who challenged Charles I in court in 1637 over refusing twenty shillings of Ship Money."
+  },
+  {
+    "term": "William Laud",
+    "pronunciation": "William Laud",
+    "definition": "Archbishop of Canterbury whose ceremonial Church reforms enraged Puritans and sparked Scottish war."
+  },
+  {
+    "term": "Grand Remonstrance",
+    "pronunciation": "Grand Remonstrance",
+    "definition": "November 1641 list of 204 Commons complaints demanding parliamentary control over ministers and army."
+  },
+  {
+    "term": "Five Members",
+    "pronunciation": "Five Members",
+    "definition": "MPs including Pym and Hampden whom Charles I illegally tried to arrest inside the Commons on 4 Jan 1642."
+  },
+  {
+    "term": "New Model Army",
+    "pronunciation": "New Model Army",
+    "definition": "Professional, merit-promoted Parliamentarian army created in 1645 under Thomas Fairfax and Oliver Cromwell."
+  },
+  {
+    "term": "Battle of Naseby",
+    "pronunciation": "Battle of Naseby",
+    "definition": "June 1645 decisive victory where Cromwell’s Ironsides shattered Charles I’s royalist field army."
+  },
+  {
+    "term": "Levellers",
+    "pronunciation": "Levellers",
+    "definition": "Civil War democratic movement led by John Lilburne demanding manhood votes, written rights, and equality under law."
+  },
+  {
+    "term": "Putney Debates",
+    "pronunciation": "Putney Debates",
+    "definition": "October 1647 discussions in Putney Church where New Model officers and soldiers argued over democracy vs property."
+  },
+  {
+    "term": "Diggers",
+    "pronunciation": "Diggers",
+    "definition": "Peaceful 1649 Surrey commune led by Gerrard Winstanley who dug common land to share wealth without rent."
+  },
+  {
+    "term": "Pride’s Purge",
+    "pronunciation": "Pride’s Purge",
+    "definition": "December 1648 army exclusion of moderate MPs, leaving the Rump Parliament to try Charles I."
+  },
+  {
+    "term": "Commonwealth",
+    "pronunciation": "Commonwealth",
+    "definition": "English republic declared in May 1649 after executing Charles I and abolishing the monarchy and Lords."
+  },
+  {
+    "term": "Lord Protector",
+    "pronunciation": "Lord Protector",
+    "definition": "Head-of-state title held by Oliver Cromwell from December 1653 under Britain’s first written constitution."
+  },
+  {
+    "term": "Restoration",
+    "pronunciation": "Restoration",
+    "definition": "May 1660 return of monarchy under Charles II, restoring bishops and House of Lords after Richard Cromwell fell."
+  },
+  {
+    "term": "Bill of Rights",
+    "pronunciation": "Bill of Rights",
+    "definition": "Landmark 1689 statute establishing free parliamentary elections, regular sittings, and no royal taxes without MPs."
+  },
+  {
+    "term": "Stamp Act",
+    "pronunciation": "Stamp Act",
+    "definition": "1765 Westminster tax on colonial printed papers that sparked the slogan \"No taxation without representation!\""
+  },
+  {
+    "term": "Representation",
+    "pronunciation": "Representation",
+    "definition": "Constitutional principle that citizens should elect MPs before laws or taxes bind them."
+  },
+  {
+    "term": "Boston Massacre",
+    "pronunciation": "Boston Massacre",
+    "definition": "March 1770 clash in which British troops shot five Boston protesters including Black sailor Crispus Attucks."
+  },
+  {
+    "term": "Boston Tea Party",
+    "pronunciation": "Boston Tea Party",
+    "definition": "December 1773 Patriot protest destroying 342 chests of East India tea in Boston Harbour."
+  },
+  {
+    "term": "Thomas Paine",
+    "pronunciation": "Thomas Paine",
+    "definition": "English radical writer whose 1776 pamphlet Common Sense convinced colonists to split from George III."
+  },
+  {
+    "term": "Declaration of Independence",
+    "pronunciation": "Declaration of Independence",
+    "definition": "4 July 1776 statement proclaiming American natural rights and breaking permanently from Britain."
+  },
+  {
+    "term": "Yorktown",
+    "pronunciation": "Yorktown",
+    "definition": "October 1781 siege where Washington and French forces forced General Cornwallis’s surrender."
+  },
+  {
+    "term": "Treaty of Paris",
+    "pronunciation": "Treaty of Paris",
+    "definition": "1783 peace treaty formally recognising the thirteen independent United States of America."
+  },
+  {
+    "term": "Rotten Boroughs",
+    "pronunciation": "Rotten Boroughs",
+    "definition": "Depopulated constituencies like Old Sarum sending two MPs despite having almost no voters."
+  },
+  {
+    "term": "Corn Laws",
+    "pronunciation": "Corn Laws",
+    "definition": "1815 import tariffs keeping British grain prices artificially high to protect wealthy landlords’ profits."
+  },
+  {
+    "term": "Peterloo Massacre",
+    "pronunciation": "Peterloo Massacre",
+    "definition": "16 August 1819 cavalry attack on 60,000 peaceful parliamentary reformers in Manchester, killing 18."
+  },
+  {
+    "term": "William Cobbett",
+    "pronunciation": "William Cobbett",
+    "definition": "Popular radical journalist whose cheap Political Register newspaper campaigned fiercely for franchise reform."
+  },
+  {
+    "term": "Six Acts",
+    "pronunciation": "Six Acts",
+    "definition": "Repressive 1819 laws raising newspaper stamp taxes and banning mass reform meetings after Peterloo."
+  },
+  {
+    "term": "Birmingham Political Union",
+    "pronunciation": "Birmingham Political Union",
+    "definition": "Cross-class reform association founded by Thomas Attwood uniting middle-class bosses and workers."
+  },
+  {
+    "term": "Great Reform Act",
+    "pronunciation": "Great Reform Act",
+    "definition": "1832 statute abolishing 56 rotten boroughs and giving votes to £10 middle-class property men."
+  },
+  {
+    "term": "Second Reform Act",
+    "pronunciation": "Second Reform Act",
+    "definition": "1867 statute passed by Benjamin Disraeli extending votes to skilled male town workers (~2.5m total)."
+  },
+  {
+    "term": "Poor Law Amendment Act",
+    "pronunciation": "Poor Law Amendment Act",
+    "definition": "Hated 1834 Whig law ending outdoor cash aid and forcing unemployed workers into harsh workhouses."
+  },
+  {
+    "term": "People’s Charter",
+    "pronunciation": "People’s Charter",
+    "definition": "1838 democratic blueprint drafted by William Lovett setting out Chartism’s Six Points for Commons reform."
+  },
+  {
+    "term": "Moral Force",
+    "pronunciation": "Moral Force",
+    "definition": "William Lovett’s peaceful Chartist strategy relying on petitions, temperance, schooling, and persuasion."
+  },
+  {
+    "term": "Physical Force",
+    "pronunciation": "Physical Force",
+    "definition": "Militant Chartist strategy associated with Feargus O’Connor threatening armed action if petitions failed."
+  },
+  {
+    "term": "Newport Rising",
+    "pronunciation": "Newport Rising",
+    "definition": "November 1839 armed Welsh Chartist march on the Westgate Hotel resulting in 22 protesters shot dead."
+  },
+  {
+    "term": "Kennington Common",
+    "pronunciation": "Kennington Common",
+    "definition": "South London gathering site of Chartism’s final April 1848 mass rally confronting Wellington’s constables."
+  },
+  {
+    "term": "William Cuffay",
+    "pronunciation": "William Cuffay",
+    "definition": "Black London master tailor and prominent Chartist leader transported to Tasmania after the 1848 crisis."
+  },
+  {
+    "term": "Secret Ballot",
+    "pronunciation": "Secret Ballot",
+    "definition": "Private voting system demanded in the Charter’s second point and finally passed into British law in 1872."
+  },
+  {
+    "term": "Olaudah Equiano",
+    "pronunciation": "Olaudah Equiano",
+    "definition": "Formerly enslaved African author whose bestselling 1789 memoir and British speaking tours exposed Middle Passage horrors."
+  },
+  {
+    "term": "Mary Prince",
+    "pronunciation": "Mary Prince",
+    "definition": "Enslaved Bermudian woman whose 1831 London narrative convinced British readers to demand immediate emancipation."
+  },
+  {
+    "term": "Elizabeth Heyrick",
+    "pronunciation": "Elizabeth Heyrick",
+    "definition": "Leicester Quaker who wrote Immediate, Not Gradual Abolition (1824) and led 300,000-home sugar boycotts."
+  },
+  {
+    "term": "Anti-Corn Law League",
+    "pronunciation": "Anti-Corn Law League",
+    "definition": "Well-funded Manchester campaign under Richard Cobden and John Bright winning free trade repeal in 1846."
+  },
+  {
+    "term": "Lord Shaftesbury",
+    "pronunciation": "Lord Shaftesbury",
+    "definition": "Evangelical Tory peer who championed the 1833 Factory Act, 1842 Mines Act, and 1847 Ten Hours Act."
+  },
+  {
+    "term": "1833 Factory Act",
+    "pronunciation": "1833 Factory Act",
+    "definition": "Landmark statute banning factory work under age 9 and appointing four salaried government inspectors."
+  },
+  {
+    "term": "Elizabeth Fry",
+    "pronunciation": "Elizabeth Fry",
+    "definition": "Quaker philanthropist whose Newgate Gaol schools inspired the 1823 Gaols Act protecting women inmates."
+  },
+  {
+    "term": "Edwin Chadwick",
+    "pronunciation": "Edwin Chadwick",
+    "definition": "Poor Law reformer whose 1842 Sanitary Report proved dirty slums bred cholera, paving toward the 1875 Health Act."
+  },
+  {
+    "term": "Combination Acts",
+    "pronunciation": "Combination Acts",
+    "definition": "1799–1800 anti-union bans repealed in 1824 following Francis Place’s parliamentary lobbying."
+  },
+  {
+    "term": "Grand National Consolidation Trades Union (GNCTU)",
+    "pronunciation": "Grand National Consolidation Trades Union (GNCTU)",
+    "definition": "Robert Owen’s giant 1834 multi-trade union aiming to unite 500,000+ workers before collapsing under lockouts."
+  },
+  {
+    "term": "Tolpuddle Martyrs",
+    "pronunciation": "Tolpuddle Martyrs",
+    "definition": "Six Dorset farm labourers led by George Loveless transported to Australia in 1834 for swearing a union oath."
+  },
+  {
+    "term": "New Model Unions",
+    "pronunciation": "New Model Unions",
+    "definition": "Respectable 1850s skilled craft unions (like the ASE) charging high weekly dues for welfare benefits and calm talks."
+  },
+  {
+    "term": "1871 Trade Union Act",
+    "pronunciation": "1871 Trade Union Act",
+    "definition": "Key law giving registered British unions legal status and safeguarding union funds in court."
+  },
+  {
+    "term": "New Unionism",
+    "pronunciation": "New Unionism",
+    "definition": "Late 1880s fighting unions with tiny weekly dues empowering unskilled women factory workers and casual dockers."
+  },
+  {
+    "term": "Dockers’ Tanner",
+    "pronunciation": "Dockers’ Tanner",
+    "definition": "Sixpence-an-hour pay demand won in the landmark 1889 London Dock Strike led by Ben Tillett."
+  },
+  {
+    "term": "Labour Representation Committee",
+    "pronunciation": "Labour Representation Committee",
+    "definition": "1900 union-backed political alliance formed with Keir Hardie that became the British Labour Party."
+  },
+  {
+    "term": "NUWSS (Suffragists)",
+    "pronunciation": "NUWSS (Suffragists)",
+    "definition": "National Union of Women’s Suffrage Societies, founded in 1897 by Millicent Fawcett to campaign peacefully."
+  },
+  {
+    "term": "WSPU (Suffragettes)",
+    "pronunciation": "WSPU (Suffragettes)",
+    "definition": "Women’s Social and Political Union, founded by the Pankhursts in 1903 using militant \"Deeds, not words\" tactics."
+  },
+  {
+    "term": "Millicent Garrett Fawcett",
+    "pronunciation": "Millicent Garrett Fawcett",
+    "definition": "Leader of the peaceful constitutional NUWSS who expanded suffrage membership past fifty thousand."
+  },
+  {
+    "term": "Emmeline Pankhurst",
+    "pronunciation": "Emmeline Pankhurst",
+    "definition": "Charismatic founder of the WSPU whose hunger strikes and militant campaigns forced votes onto headlines."
+  },
+  {
+    "term": "Cat and Mouse Act",
+    "pronunciation": "Cat and Mouse Act",
+    "definition": "1913 law letting prison guards temporarily release starving hunger-strikers and rearrest them once healthy."
+  },
+  {
+    "term": "Emily Wilding Davison",
+    "pronunciation": "Emily Wilding Davison",
+    "definition": "Suffragette killed after stepping onto the Epsom Derby racecourse before the King’s horse in June 1913."
+  },
+  {
+    "term": "1918 Representation of the People Act",
+    "pronunciation": "1918 Representation of the People Act",
+    "definition": "Statute giving votes to all men over 21 and women over 30 who met property qualifications."
+  },
+  {
+    "term": "1928 Equal Franchise Act",
+    "pronunciation": "1928 Equal Franchise Act",
+    "definition": "Final equality statute lowering the female voting age to 21 on identical terms to men."
+  },
+  {
+    "term": "Ford Dagenham Strike",
+    "pronunciation": "Ford Dagenham Strike",
+    "definition": "1968 walkout by 187 female sewing machinists over skilled pay grading that ignited Equal Pay law."
+  },
+  {
+    "term": "Barbara Castle",
+    "pronunciation": "Barbara Castle",
+    "definition": "Labour Employment Secretary who backed the Dagenham machinists and passed the 1970 Equal Pay Act."
+  },
+  {
+    "term": "Equal Pay Act (1970)",
+    "pronunciation": "Equal Pay Act (1970)",
+    "definition": "Act outlawing lower female pay rates for equal or broadly similar work, enforced fully from 1975."
+  },
+  {
+    "term": "Sex Discrimination Act (1975)",
+    "pronunciation": "Sex Discrimination Act (1975)",
+    "definition": "Act making gender or marriage discrimination illegal in hiring, promotion, education, and credit."
+  },
+  {
+    "term": "Women’s Liberation Movement",
+    "pronunciation": "Women’s Liberation Movement",
+    "definition": "Grassroots feminist campaign formed around the 1970 Oxford conference demanding nurseries, pay, and bodily rights."
+  },
+  {
+    "term": "Erin Pizzey",
+    "pronunciation": "Erin Pizzey",
+    "definition": "Founder of Britain’s first domestic violence refuge in Chiswick (1971), spurring the 1976 Act."
+  },
+  {
+    "term": "Greenham Common",
+    "pronunciation": "Greenham Common",
+    "definition": "RAF nuclear base ringed by 30,000 women protesters (\"Embrace the Base\") in December 1982."
+  },
+  {
+    "term": "Betty Boothroyd",
+    "pronunciation": "Betty Boothroyd",
+    "definition": "Labour MP elected in 1992 as the first woman Speaker of the House of Commons."
+  },
+  {
+    "term": "Red Friday (1925)",
+    "pronunciation": "Red Friday (1925)",
+    "definition": "July 1925 government coal subsidy that delayed conflict for nine months while ministers prepared OMS plans."
+  },
+  {
+    "term": "General Strike (1926)",
+    "pronunciation": "General Strike (1926)",
+    "definition": "Nine-day May 1926 walkout by 1.7 million TUC workers supporting coal miners facing pay cuts."
+  },
+  {
+    "term": "Organisation for the Maintenance of Supplies",
+    "pronunciation": "Organisation for the Maintenance of Supplies",
+    "definition": "Government body created in 1925 to stockpile fuel and recruit middle-class strikebreaking volunteers."
+  },
+  {
+    "term": "1927 Trade Disputes Act",
+    "pronunciation": "1927 Trade Disputes Act",
+    "definition": "Conservative statute banning sympathy strikes and cutting automatic trade-union political funding to Labour."
+  },
+  {
+    "term": "Jayaben Desai (Grunwick)",
+    "pronunciation": "Jayaben Desai (Grunwick)",
+    "definition": "Inspirational South Asian strike leader at Willesden’s Grunwick plant (1976–78) fighting for union recognition."
+  },
+  {
+    "term": "Winter of Discontent",
+    "pronunciation": "Winter of Discontent",
+    "definition": "Bitter 1978–79 wave of public-sector strikes whose uncollected rubbish boosted Margaret Thatcher’s 1979 win."
+  },
+  {
+    "term": "Employment Acts (1980–1984)",
+    "pronunciation": "Employment Acts (1980–1984)",
+    "definition": "Thatcher’s laws banning secondary picketing and closed shops while requiring secret strike ballots."
+  },
+  {
+    "term": "Arthur Scargill",
+    "pronunciation": "Arthur Scargill",
+    "definition": "NUM President who led the bitter twelve-month 1984–85 Miners’ Strike against pit closures without a national ballot."
+  },
+  {
+    "term": "Empire Windrush",
+    "pronunciation": "Empire Windrush",
+    "definition": "Troopship arriving at Tilbury on 22 June 1948 symbolising postwar Caribbean migration to Britain."
+  },
+  {
+    "term": "Claudia Jones",
+    "pronunciation": "Claudia Jones",
+    "definition": "Journalist who founded Britain’s West Indian Gazette (1958) and launched Notting Hill Carnival in 1959."
+  },
+  {
+    "term": "Bristol Bus Boycott",
+    "pronunciation": "Bristol Bus Boycott",
+    "definition": "Successful 1963 sixty-day protest led by Dr Paul Stephenson ending racist hiring colour bars."
+  },
+  {
+    "term": "Race Relations Acts",
+    "pronunciation": "Race Relations Acts",
+    "definition": "Landmark 1965, 1968, and 1976 statutes outlawing public, housing, and workplace racial discrimination."
+  },
+  {
+    "term": "Mangrove Nine",
+    "pronunciation": "Mangrove Nine",
+    "definition": "Black Notting Hill activists acquitted in 1971 after proving \"racial hatred\" inside Metropolitan Police."
+  },
+  {
+    "term": "Operation Swamp ’81",
+    "pronunciation": "Operation Swamp ’81",
+    "definition": "Aggressive April 1981 plain-clothes Brixton stop-and-search sweep stopping over nine hundred youths."
+  },
+  {
+    "term": "Brixton Riots",
+    "pronunciation": "Brixton Riots",
+    "definition": "Three days of fierce April 1981 South London unrest triggered by Operation Swamp ’81 and poverty."
+  },
+  {
+    "term": "Scarman Report",
+    "pronunciation": "Scarman Report",
+    "definition": "November 1981 judicial inquiry blaming deprivation and insensitive policing while inspiring 1984 PACE rules."
+  }
+]

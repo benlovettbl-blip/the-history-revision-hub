@@ -1,0 +1,3957 @@
+{
+  "unit_id": "aqa_power_people",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "feudalism",
+            "bullet": "feudalism → Feudal land oaths, serfdom, and the 1170 murder of Thomas Becket"
+          },
+          {
+            "hint": "c1170",
+            "bullet": "c1170 → Medieval England ran on feudalism"
+          },
+          {
+            "hint": "serfdom",
+            "bullet": "serfdom → From around c1170, the monarch claimed every acre of land by right and lent estates to roughly two"
+          },
+          {
+            "hint": "constraints on kingship",
+            "bullet": "constraints on kingship → Building on this tension"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Normandy & John’s Rule → Why did Normandy’s loss and scutage provoke barons against John?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 1.1",
+            "bullet": "Anchor exact names, dates, and AQA factors from c1170–1199 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor c1170–1199 clearly and weigh both short-term limits and long-term impact for feudalism",
+        "prose_hash": "f111603630",
+        "prose_fp": "f5875337",
+        "question_hash": "edc38e449e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Softsword",
+            "bullet": "Softsword → 1204 loss of Normandy and eleven heavy scutage demands"
+          },
+          {
+            "hint": "scutage",
+            "bullet": "scutage → When John became king in 1199, barons already distrusted his loyalty to his brother King Richard the First"
+          },
+          {
+            "hint": "Losing Normandy in 1204",
+            "bullet": "Losing Normandy in 1204 → Within five years, Philip II of France overran Normandy, Anjou, and Maine in 1204, earning John the bitter"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Worse still"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Interdict & Bouvines → How did papal Interdict and Bouvines leave John cornered?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Feudalism & Kingship → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1199–1209 clearly and weigh both short-term limits and long-term impact for Softsword",
+        "prose_hash": "6305fc453f",
+        "prose_fp": "dade969a",
+        "question_hash": "7abafc45ca"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Stephen Langton",
+            "bullet": "Stephen Langton → 1208 Interdict, 1213 papal submission, and 1214 Bouvines defeat"
+          },
+          {
+            "hint": "Interdict",
+            "bullet": "Interdict → Quarrels with the Church widened John’s isolation"
+          },
+          {
+            "hint": "Battle of Bouvines",
+            "bullet": "Battle of Bouvines → When John rejected Stephen Langton as Archbishop of Canterbury, Pope Innocent III placed England under a punishing Interdict"
+          },
+          {
+            "hint": "Rejecting Stephen Langton triggered",
+            "bullet": "Rejecting Stephen Langton triggered → Following defeat"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Army of God Rebels → How did armed rebels force John toward written reform in 1215?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Normandy & John’s Rule → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1208–1214 clearly and weigh both short-term limits and long-term impact for Stephen Langton",
+        "prose_hash": "a008f379e0",
+        "prose_fp": "e43107f1",
+        "question_hash": "0456dc6e3d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Army of God",
+            "bullet": "Army of God → Written Articles demanded and London seized on 17 May 1215"
+          },
+          {
+            "hint": "17 May 1215",
+            "bullet": "17 May 1215 → By January 1215, armed barons gathered in London"
+          },
+          {
+            "hint": "Guided by Langton toward",
+            "bullet": "Guided by Langton toward → They demanded John restore the 1100 coronation charter of King Henry I"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Cornered in Surrey"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Runnymede Resolution → How was the crisis resolved at Runnymede in June 1215?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Interdict & Bouvines → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor Jan–May 1215 clearly and weigh both short-term limits and long-term impact for Army of God",
+        "prose_hash": "5cacff5eea",
+        "prose_fp": "8e7a6970",
+        "question_hash": "b09db77732"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Runnymede",
+            "bullet": "Runnymede → Articles of the Barons sealed at Runnymede on 15 June 1215"
+          },
+          {
+            "hint": "Articles of the Barons",
+            "bullet": "Articles of the Barons → Trapped militarily between rebel London and loyal Windsor Castle, John rode out to the water-meadows of Runnymede in"
+          },
+          {
+            "hint": "15 June 1215",
+            "bullet": "15 June 1215 → For five tense days, Langton shuttled between royal tents and the armed barons while clerks drafted the Articles"
+          },
+          {
+            "hint": "Magna Carta",
+            "bullet": "Magna Carta → Yet parchment alone"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.2",
+            "bullet": "KT 1.2 → Why did Magna Carta fail in 1215 yet grow into a lasting constitutional symbol?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Army of God Rebels → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 15 Jun 1215 clearly and weigh both short-term limits and long-term impact for Runnymede",
+        "prose_hash": "5e69c59523",
+        "prose_fp": "ae656b89",
+        "question_hash": "a60806d045"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Magna Carta",
+            "bullet": "Magna Carta → 63 clauses: Church liberty, £100 relief cap, Clause 12 taxes & Clause 39 trial"
+          },
+          {
+            "hint": "common counsel",
+            "bullet": "common counsel → Sealed in June 1215, Magna Carta contained sixty-three clauses written in clipped medieval Latin"
+          },
+          {
+            "hint": "Clause 39",
+            "bullet": "Clause 39 → The charter first guaranteed freedom for the English Church before turning to concrete feudal grievances"
+          },
+          {
+            "hint": "Magna Carta capped feudal",
+            "bullet": "Magna Carta capped feudal → However"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Clause 61 & Exclusion → Who did Magna Carta exclude, and why did Clause 61 anger John?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 1.2",
+            "bullet": "Anchor exact names, dates, and AQA factors from 15 Jun 1215 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 15 Jun 1215 clearly and weigh both short-term limits and long-term impact for Magna Carta",
+        "prose_hash": "34bac4bf7a",
+        "prose_fp": "f43debab",
+        "question_hash": "6ca86831cb"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "free men",
+            "bullet": "free men → Serfs excluded from Clause 39; Clause 61 council of 25 barons"
+          },
+          {
+            "hint": "Clause 61",
+            "bullet": "Clause 61 → In truth, Magna Carta served a narrow social circle in 1215"
+          },
+          {
+            "hint": "Unfree villeins gained little",
+            "bullet": "Unfree villeins gained little → Because Clause 39 explicitly protected only free men, roughly three-quarters of England’s rural population living under unfree serfdom"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Furious at this check"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "First Barons’ War → Why did Magna Carta collapse into the First Barons’ War in 1215?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Terms of Magna Carta → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor Summer 1215 clearly and weigh both short-term limits and long-term impact for free men",
+        "prose_hash": "f099b35a58",
+        "prose_fp": "9d21f19e",
+        "question_hash": "70ea5dedc6"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "null and void",
+            "bullet": "null and void → 24 Aug 1215 papal annulment, Rochester siege & French invasion"
+          },
+          {
+            "hint": "Prince Louis",
+            "bullet": "Prince Louis → Within weeks of Runnymede, King John sent secret envoys urging Pope Innocent III to cancel the settlement"
+          },
+          {
+            "hint": "Pope Innocent III annulled",
+            "bullet": "Pope Innocent III annulled → On 24 August 1215, Innocent issued a papal bull declaring Magna Carta null and void because it was"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → After John’s sudden death"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Reissued Under Henry III → How did William Marshal and Henry III save Magna Carta after 1216?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Clause 61 & Exclusion → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1215–1216 clearly and weigh both short-term limits and long-term impact for null and void",
+        "prose_hash": "4ddcbd2772",
+        "prose_fp": "5db5b7ea",
+        "question_hash": "05e991c342"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Henry III",
+            "bullet": "Henry III → 1216/17 reissues dropping Clause 61, Lincoln victory & 1225 statute"
+          },
+          {
+            "hint": "William Marshal",
+            "bullet": "William Marshal → John’s death left his nine-year-old son, Henry III, on a shaky throne managed by loyal knight William Marshal"
+          },
+          {
+            "hint": "1225",
+            "bullet": "1225 → Marshal’s regency immediately reissued Magna Carta in November 1216 to win moderate rebels away from Prince Louis"
+          },
+          {
+            "hint": "Marshals regency reissued Magna",
+            "bullet": "Marshals regency reissued Magna → Over the centuries ahead"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Short & Long-Term Impact → How do Magna Carta’s short and long-term impacts contrast?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to First Barons’ War → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1216–1225 clearly and weigh both short-term limits and long-term impact for Henry III",
+        "prose_hash": "f30fc43b30",
+        "prose_fp": "0a03c42f",
+        "question_hash": "4463d3c478"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "short and long-term impact",
+            "bullet": "short and long-term impact → 9-week collapse vs 1628 Stuart challenges, 1776 rights & 1948 UN"
+          },
+          {
+            "hint": "Short-term war quickly followed",
+            "bullet": "Short-term war quickly followed → Weighing Magna Carta’s short and long-term impact reveals a striking paradox"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → In the short term, the 1215 charter lasted barely nine weeks before igniting bloody civil war and French"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → For seven centuries"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.3",
+            "bullet": "KT 1.3 → Why was Simon de Montfort’s 1265 Parliament a turning point even after he died at Evesham?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Reissued Under Henry III → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1225–Present clearly and weigh both short-term limits and long-term impact for short and long-term impact",
+        "prose_hash": "12d87f3599",
+        "prose_fp": "779d3f3d",
+        "question_hash": "3808db3f8c"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Henry III",
+            "bullet": "Henry III → French favourites, Sicily papal debt & 1258 demand for 1/3 estate tax"
+          },
+          {
+            "hint": "Barons resented French royal",
+            "bullet": "Barons resented French royal → Although Henry III reissued Magna Carta in 1225, deep issues between King Henry III and his barons erupted"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → English lords resented Henry filling lucrative castles and bishoprics with his French Poitevin in-laws and Savoyard courtiers instead"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → In response"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Provisions of Oxford → How did the 1258 Provisions of Oxford curb Henry III’s rule?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 1.3",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1236–1258 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1236–1258 clearly and weigh both short-term limits and long-term impact for Henry III",
+        "prose_hash": "d46d0327eb",
+        "prose_fp": "83a810e1",
+        "question_hash": "32f4c1a71e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Provisions of Oxford",
+            "bullet": "Provisions of Oxford → Council of Fifteen + three yearly parliaments to audit ministers"
+          },
+          {
+            "hint": "Simon de Montfort",
+            "bullet": "Simon de Montfort → Cornered, Henry III swore to obey the Provisions of Oxford in June 1258, drafted by twenty-four reformers including"
+          },
+          {
+            "hint": "Council of Fifteen",
+            "bullet": "Council of Fifteen → Going far beyond Magna Carta, these provisions forced the king to govern through an elected baronial Council of"
+          },
+          {
+            "hint": "parliaments",
+            "bullet": "parliaments → As unity split"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Montfort Rules at Lewes → How did the Battle of Lewes elevate Simon de Montfort in 1264?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Henry III & Baronial Anger → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor Jun 1258 clearly and weigh both short-term limits and long-term impact for Provisions of Oxford",
+        "prose_hash": "fa324a13f1",
+        "prose_fp": "464aca5a",
+        "question_hash": "ddd4bde49d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Simon de Montfort",
+            "bullet": "Simon de Montfort → Mise of Amiens sparks war; Montfort captures Henry III at Lewes"
+          },
+          {
+            "hint": "14 May 1264",
+            "bullet": "14 May 1264 → Civil war broke out in 1263 after French King Louis IX declared the Provisions of Oxford invalid in"
+          },
+          {
+            "hint": "Battle of Lewes",
+            "bullet": "Battle of Lewes → Armed barons, London citizens, and Oxford students rallied behind Simon de Montfort ’s leadership"
+          },
+          {
+            "hint": "After Louis IX cancelled",
+            "bullet": "After Louis IX cancelled → Short of baronial allies"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Parliament of 1265 → Why was Montfort’s Parliament of 1265 unique in English history?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Provisions of Oxford → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 14 May 1264 clearly and weigh both short-term limits and long-term impact for Simon de Montfort",
+        "prose_hash": "b60c2693f9",
+        "prose_fp": "abe015dc",
+        "question_hash": "ea6c38d4c1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Parliament of 1265",
+            "bullet": "Parliament of 1265 → First summons of two knights AND two town burgesses to Westminster"
+          },
+          {
+            "hint": "knights of the shire",
+            "bullet": "knights of the shire → Facing baronial desertions, Montfort summoned the landmark Parliament of 1265 to Westminster Hall in January"
+          },
+          {
+            "hint": "burgesses",
+            "bullet": "burgesses → Only five earls and eighteen barons supported him, so he cast his net wider across England"
+          },
+          {
+            "hint": "the origins of parliament",
+            "bullet": "the origins of parliament → Though Evesham followed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Evesham & Long-Term Impact → What was the short and long-term impact of Montfort’s 1265 Parliament?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Montfort Rules at Lewes → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor Jan 1265 clearly and weigh both short-term limits and long-term impact for Parliament of 1265",
+        "prose_hash": "b52cf308c8",
+        "prose_fp": "3601fdf3",
+        "question_hash": "2835b21321"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Battle of Evesham",
+            "bullet": "Battle of Evesham → Montfort killed at Evesham vs 1295 Model Parliament"
+          },
+          {
+            "hint": "1295 Model Parliament",
+            "bullet": "1295 Model Parliament → Months later, Prince Edward escaped captivity and cornered Montfort’s outnumbered force at the Battle of Evesham on 4"
+          },
+          {
+            "hint": "House of Commons",
+            "bullet": "House of Commons → A brutal twelve-man royalist hit squad killed and mutilated Montfort during a summer thunderstorm, restoring Henry III"
+          },
+          {
+            "hint": "Montfort died in the",
+            "bullet": "Montfort died in the → Across later centuries"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.4",
+            "bullet": "KT 1.4 → How close did ordinary rebels come to shattering feudal serfdom during the 1381 Peasants’ Revolt?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Parliament of 1265 → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1265–1295 clearly and weigh both short-term limits and long-term impact for Battle of Evesham",
+        "prose_hash": "7f8350d196",
+        "prose_fp": "45bdfc79",
+        "question_hash": "e86f8fb7c7"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Black Death",
+            "bullet": "Black Death → Black Death kills ~40%; 1351 Statute locks wages at 1346 rates"
+          },
+          {
+            "hint": "1351 Statute of Labourers",
+            "bullet": "1351 Statute of Labourers → Until 1348, unfree villeins endured rigid manor dues quietly because land was scarce and labour plentiful"
+          },
+          {
+            "hint": "manorial court rolls",
+            "bullet": "manorial court rolls → Then the Black Death killed roughly forty percent of England’s people within two years, suddenly leaving surviving ploughmen"
+          },
+          {
+            "hint": "Labour shortages after the",
+            "bullet": "Labour shortages after the → On top of frozen wages"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Poll Tax & John Ball → Why did the 1381 Poll Tax and John Ball ignite open rebellion?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 1.4",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1348–1377 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1348–1377 clearly and weigh both short-term limits and long-term impact for Black Death",
+        "prose_hash": "eb72f50c91",
+        "prose_fp": "1f4d5551",
+        "question_hash": "9a36c30fe3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Richard II",
+            "bullet": "Richard II → 1381 flat 1s Poll Tax + Ball’s preaching spark Essex resistance"
+          },
+          {
+            "hint": "John of Gaunt",
+            "bullet": "John of Gaunt → Explaining the social, economic and political causes of the Peasants Revolt means linking wage caps to war taxes"
+          },
+          {
+            "hint": "Poll Taxes",
+            "bullet": "Poll Taxes → Losing war against France pushed young Richard II ’s council, led by unpopular uncle John of Gaunt, to"
+          },
+          {
+            "hint": "John Ball",
+            "bullet": "John Ball → Across Kent and Essex"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "London & Mile End → How did rebels and Richard II act in London and at Mile End?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Plague & Wage Freeze → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1377–1381 clearly and weigh both short-term limits and long-term impact for Richard II",
+        "prose_hash": "d4ddcf598f",
+        "prose_fp": "82a9a06b",
+        "question_hash": "62aa87c5c7"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "actions by rebels and",
+            "bullet": "actions by rebels and → Savoy Palace burned; 14 June Mile End charters promising serf freedom"
+          },
+          {
+            "hint": "Wat Tyler",
+            "bullet": "Wat Tyler → Coordinated actions by rebels and government unfolded with breathtaking discipline"
+          },
+          {
+            "hint": "Mile End",
+            "bullet": "Mile End → Choosing veteran soldier Wat Tyler as captain and freeing John Ball from Maidstone jail, tens of thousands from"
+          },
+          {
+            "hint": "Disciplined rebels under Wat",
+            "bullet": "Disciplined rebels under Wat → The very next afternoon"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Smithfield & Tyler’s Death → How did Richard II and Walworth break the revolt at Smithfield?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Poll Tax & John Ball → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 10–14 Jun 1381 clearly and weigh both short-term limits and long-term impact for actions by rebels and",
+        "prose_hash": "91fde417ce",
+        "prose_fp": "62b8d4e8",
+        "question_hash": "15c2fdce3a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Smithfield",
+            "bullet": "Smithfield → Walworth strikes Tyler; Richard II deflects archers until militia arrives"
+          },
+          {
+            "hint": "William Walworth",
+            "bullet": "William Walworth → Wait at Smithfield the next day brought the crisis to a knife-edge"
+          },
+          {
+            "hint": "At Smithfield on 15",
+            "bullet": "At Smithfield on 15 → Riding out to confront Richard II before thousands of armed villagers, Wat Tyler escalated demands boldly—calling for church"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Once rebels dispersed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Impact of the Revolt → What were the short and long-term impacts of the Peasants’ Revolt?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to London & Mile End → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 15 Jun 1381 clearly and weigh both short-term limits and long-term impact for Smithfield",
+        "prose_hash": "bc07e15056",
+        "prose_fp": "38dfcd3e",
+        "question_hash": "5e8b6dffb3"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "impact of the Peasants",
+            "bullet": "impact of the Peasants → 1,500 executed & charters torn up vs Poll Tax dropped & serfdom fades"
+          },
+          {
+            "hint": "serfdom had virtually vanished",
+            "bullet": "serfdom had virtually vanished → Assessing the impact of the Peasants’ Revolt reveals sharp short-term betrayal alongside quiet longer victory"
+          },
+          {
+            "hint": "Short-term hangings and torn-up",
+            "bullet": "Short-term hangings and torn-up → Within weeks, Richard II tore up every Mile End charter, telling Essex petitioners: \"Villeins you are, and villeins"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → In the decades ahead"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.1",
+            "bullet": "KT 2.1 → Why did the 1536 Pilgrimage of Grace frighten Henry VIII so deeply before ending in execution?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Smithfield & Tyler’s Death → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1381–1450 clearly and weigh both short-term limits and long-term impact for impact of the Peasants",
+        "prose_hash": "e65abb0f9f",
+        "prose_fp": "8b26f4aa",
+        "question_hash": "da6f269116"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "popular uprisings against the",
+            "bullet": "popular uprisings against the → Break with Rome and Cromwell closing 376 smaller northern abbeys"
+          },
+          {
+            "hint": "Henry VIII",
+            "bullet": "Henry VIII → In 1536, northern England erupted into the largest Tudor rebellion, exposing fierce popular uprisings against the Crown"
+          },
+          {
+            "hint": "Thomas Cromwell",
+            "bullet": "Thomas Cromwell → Two years earlier, King Henry VIII had broken with Rome and declared himself Supreme Head of the English"
+          },
+          {
+            "hint": "Dissolution of the Monasteries",
+            "bullet": "Dissolution of the Monasteries → Beyond faith"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Mixed Causes & Aske’s Oath → Which economic, social and political grievances united rebels under Aske?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 2.1",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1534–1536 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1534–1536 clearly and weigh both short-term limits and long-term impact for popular uprisings against the",
+        "prose_hash": "d334be5fcb",
+        "prose_fp": "2858e0c2",
+        "question_hash": "e72f6c342c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Statute of Uses",
+            "bullet": "Statute of Uses → Harvests, enclosure, Statute of Uses & hatred of Cromwell"
+          },
+          {
+            "hint": "Robert Aske",
+            "bullet": "Robert Aske → Alongside faith, deep economic, social, and political frustrations drove the rising"
+          },
+          {
+            "hint": "Bad harvests, rising enclosure",
+            "bullet": "Bad harvests, rising enclosure → Poor harvests in 1535–1536 pushed bread prices up just as Cromwell raised peacetime subsidies and banned several holy"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Marching under sacred banners"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Implications for Royal Authority → Why did the 30,000-strong Pilgrimage frighten royal authority in October 1536?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Religious Anger in the North → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor Oct 1536 clearly and weigh both short-term limits and long-term impact for Statute of Uses",
+        "prose_hash": "17ca52c9fb",
+        "prose_fp": "45ff7e47",
+        "question_hash": "c8b6189cd8"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Pilgrimage of Grace",
+            "bullet": "Pilgrimage of Grace → 30,000 disciplined rebels outnumber Norfolk’s 8,000 cold royal troops"
+          },
+          {
+            "hint": "Five Wounds of Christ",
+            "bullet": "Five Wounds of Christ → Calling their march the Pilgrimage of Grace, rebels wore badges and carried the banner of the Five Wounds"
+          },
+          {
+            "hint": "implications for royal authority",
+            "bullet": "implications for royal authority → Aske enforced strict military discipline: every man paid fairly for food, no looting occurred, and rebel captains restored"
+          },
+          {
+            "hint": "Wearing the Five Wounds",
+            "bullet": "Wearing the Five Wounds → Unable to defeat them by force"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Henry VIII’s Deceit → How did Henry VIII and Norfolk persuade 30,000 pilgrims to disband?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Mixed Causes & Aske’s Oath → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor Oct–Nov 1536 clearly and weigh both short-term limits and long-term impact for Pilgrimage of Grace",
+        "prose_hash": "fc7231ea31",
+        "prose_fp": "981cf49b",
+        "question_hash": "a8fcde81b5"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Pontefract Articles",
+            "bullet": "Pontefract Articles → Doncaster truce, 24 Pontefract Articles & bogus royal York Parliament promise"
+          },
+          {
+            "hint": "Norfolk accepted the 24",
+            "bullet": "Norfolk accepted the 24 → Outnumbered, Henry VIII and his government’s reaction relied carefully on tactical deceit"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → Instructed secretly to buy winter time, the Duke of Norfolk met Aske at Doncaster Bridge and urged rebels"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Once the host scattered"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Retaliation & Impact → What was Henry’s retaliation and impact after Bigod’s 1537 revolt?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Implications for Royal Authority → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor Dec 1536 clearly and weigh both short-term limits and long-term impact for Pontefract Articles",
+        "prose_hash": "3432eb11cb",
+        "prose_fp": "00db4d75",
+        "question_hash": "13d9db4d7f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "the impact of the",
+            "bullet": "the impact of the → Bigod excuse -> 216 executions, Stronger Council of North & 1540 closures"
+          },
+          {
+            "hint": "Council of the North",
+            "bullet": "Council of the North → Henry never intended to honour promises wrung from him by armed subjects"
+          },
+          {
+            "hint": "Using Bigods tiny 1537",
+            "bullet": "Using Bigods tiny 1537 → When impatient Catholic zealot Sir Francis Bigod staged a tiny fresh rising in Cumberland in January 1537, Henry"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Across Tudor Britain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.2",
+            "bullet": "KT 2.2 → How did Charles I’s Divine Right spark Civil War and forge the New Model Army?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Henry VIII’s Deceit → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1537–1540 clearly and weigh both short-term limits and long-term impact for the impact of the",
+        "prose_hash": "fd7c10d43c",
+        "prose_fp": "e7958493",
+        "question_hash": "913b8efb5d"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Charles I",
+            "bullet": "Charles I → Divine Right doctrine clashes with 1628 Petition of Right & Commons tax consent"
+          },
+          {
+            "hint": "Divine Right of Kings",
+            "bullet": "Divine Right of Kings → King James I and his son Charles I passionately preached the Divine Right of Kings, believing God alone"
+          },
+          {
+            "hint": "parliamentary authority",
+            "bullet": "parliamentary authority → MPs disagreed sharply"
+          },
+          {
+            "hint": "1628 Petition of Right",
+            "bullet": "1628 Petition of Right → To rule without MPs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Ship Money & Religion → How did Ship Money and Laud’s Scottish war wreck Charles’s personal rule?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 2.2",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1603–1629 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1603–1629 clearly and weigh both short-term limits and long-term impact for Charles I",
+        "prose_hash": "e14678cbcf",
+        "prose_fp": "ad5bcaf3",
+        "question_hash": "d249e5f63f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Ship Money",
+            "bullet": "Ship Money → Inland Ship Money trial + Laud’s Scottish Prayer Book defeat"
+          },
+          {
+            "hint": "John Hampden",
+            "bullet": "John Hampden → Understanding the causes of the English Revolution means examining both money and faith during Charles’s personal rule"
+          },
+          {
+            "hint": "William Laud",
+            "bullet": "William Laud → Blocked from parliamentary grants, Charles revived archaic medieval levies like Ship Money, extending coastal naval taxes inland in"
+          },
+          {
+            "hint": "Hampdens 1637 Ship Money",
+            "bullet": "Hampdens 1637 Ship Money → Cornered by bankruptcy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Grand Remonstrance & Raid → How did the 1641 Grand Remonstrance and Five Members raid start war?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Divine Right vs Parliament → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1629–1640 clearly and weigh both short-term limits and long-term impact for Ship Money",
+        "prose_hash": "66c0307d0f",
+        "prose_fp": "dbc88b28",
+        "question_hash": "ab4ff81e03"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "John Pym",
+            "bullet": "John Pym → Irish Rebellion, Grand Remonstrance & 4 Jan 1642 armed Commons raid"
+          },
+          {
+            "hint": "Grand Remonstrance",
+            "bullet": "Grand Remonstrance → Parliament’s leader John Pym seized control in 1641, executing minister Strafford and banning Ship Money and Star Chamber"
+          },
+          {
+            "hint": "4 January 1642",
+            "bullet": "4 January 1642 → Yet MPs split bitterly that autumn after an Irish Catholic rebellion broke out"
+          },
+          {
+            "hint": "the Five Members",
+            "bullet": "the Five Members → After years of deadlock"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The New Model Army → What made Parliament’s 1645 New Model Army revolutionary?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Ship Money & Religion → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1640–1642 clearly and weigh both short-term limits and long-term impact for John Pym",
+        "prose_hash": "c55b655cf4",
+        "prose_fp": "c3f30b0a",
+        "question_hash": "d93947fba3"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Oliver Cromwell",
+            "bullet": "Oliver Cromwell → Taxpayer-funded standing army promoting soldiers strictly by merit"
+          },
+          {
+            "hint": "New Model Army",
+            "bullet": "New Model Army → Three years of indecisive battles between amateur county militias frustrated energetic Parliamentarian commanders like Oliver Cromwell"
+          },
+          {
+            "hint": "Thomas Fairfax",
+            "bullet": "Thomas Fairfax → Amateur aristocratic generals hesitated to crush their own king decisively"
+          },
+          {
+            "hint": "Created in 1645 under",
+            "bullet": "Created in 1645 under → Four months later"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Naseby Breaks Charles I → How did victory at Naseby reshape power by 1646?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Grand Remonstrance & Raid → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor Feb 1645 clearly and weigh both short-term limits and long-term impact for Oliver Cromwell",
+        "prose_hash": "ecf9c171a6",
+        "prose_fp": "2b09681d",
+        "question_hash": "c63cabfb68"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Battle of Naseby",
+            "bullet": "Battle of Naseby → 14 June 1645 Naseby victory captures King’s secret letters; 1646 surrender"
+          },
+          {
+            "hint": "Ironside",
+            "bullet": "Ironside → Four months after formation, the New Model Army faced Charles I’s veteran Cavaliers at the Battle of Naseby"
+          },
+          {
+            "hint": "Cromwells Ironsides crushed Charles",
+            "bullet": "Cromwells Ironsides crushed Charles → While Prince Rupert’s horse rode off plundering baggage wagons, Cromwell’s disciplined Ironside cavalry smashed the exposed royal infantry"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → With the King defeated"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.3",
+            "bullet": "KT 2.3 → Why did the English Revolution execute a monarch and spark Leveller democracy—yet end with Restoration in"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to The New Model Army → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1645–1646 clearly and weigh both short-term limits and long-term impact for Battle of Naseby",
+        "prose_hash": "d624725f5a",
+        "prose_fp": "c10b1265",
+        "question_hash": "a53bd9a152"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Agitators",
+            "bullet": "Agitators → Agreement of the People demands manhood votes vs Ireton’s property line"
+          },
+          {
+            "hint": "John Lilburne",
+            "bullet": "John Lilburne → Victory in 1646 unleashed the New Model Army and the growth of political radicalism during the Civil War"
+          },
+          {
+            "hint": "Levellers",
+            "bullet": "Levellers → Unpaid soldiers elected trooper Agitators and backed London writer John Lilburne and his radical Levellers"
+          },
+          {
+            "hint": "Putney Debates",
+            "bullet": "Putney Debates → Beyond Putney"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Diggers & Radical Backlash → How far did Diggers go in 1649, and why did Cromwell crush them?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 2.3",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1647 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1647 clearly and weigh both short-term limits and long-term impact for Agitators",
+        "prose_hash": "f0cdb175d2",
+        "prose_fp": "06433ca5",
+        "question_hash": "d278aa1831"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Gerrard Winstanley",
+            "bullet": "Gerrard Winstanley → St George’s Hill collective farming + Burford Leveller suppression"
+          },
+          {
+            "hint": "Diggers",
+            "bullet": "Diggers → Even bolder groups blossomed while war raged"
+          },
+          {
+            "hint": "Quakers",
+            "bullet": "Quakers → In April 1649, former cloth merchant Gerrard Winstanley led peaceful Diggers onto common land at St George’s Hill"
+          },
+          {
+            "hint": "Winstanleys Diggers farmed common",
+            "bullet": "Winstanleys Diggers farmed common → Meanwhile with the King"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Trial of Charles I → Why was Charles I put on trial and executed in January 1649?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Putney Debates & Levellers → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1648–1649 clearly and weigh both short-term limits and long-term impact for Gerrard Winstanley",
+        "prose_hash": "13a27af45a",
+        "prose_fp": "5d644b6b",
+        "question_hash": "b66cf0cbbc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Prides Purge",
+            "bullet": "Prides Purge → 1648 Second Civil War, Pride’s Purge -> Rump Parliament tries King"
+          },
+          {
+            "hint": "Rump Parliament",
+            "bullet": "Rump Parliament → Meanwhile, imprisoned Charles I sparked a brief Second Civil War in 1648 by secretly enlisting Scottish troops"
+          },
+          {
+            "hint": "20 January 1649",
+            "bullet": "20 January 1649 → Calling him \"that man of blood\", Colonel Thomas Pride barred conservative MPs in Pride’s Purge"
+          },
+          {
+            "hint": "30 January 1649",
+            "bullet": "30 January 1649 → With the throne empty"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Oliver Cromwell’s Republic → How did Oliver Cromwell govern Britain during the Commonwealth?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Diggers & Radical Backlash → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor Dec 1648–Jan 1649 clearly and weigh both short-term limits and long-term impact for Prides Purge",
+        "prose_hash": "3f11423c09",
+        "prose_fp": "0fd3ab59",
+        "question_hash": "2be7e2d042"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Commonwealth",
+            "bullet": "Commonwealth → Monarchy abolished, Lord Protector, strict Puritan morals"
+          },
+          {
+            "hint": "Oliver Cromwell",
+            "bullet": "Oliver Cromwell → Abolishing monarchy and the House of Lords, England became a Commonwealth republic under Oliver Cromwell"
+          },
+          {
+            "hint": "Lord Protector",
+            "bullet": "Lord Protector → After crushing royalists ruthlessly in Ireland and Scotland, Cromwell dismissed corrupt Rump MPs at gunpoint in April 1653"
+          },
+          {
+            "hint": "Major-Generals",
+            "bullet": "Major-Generals → Judging 1646 to 1689"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Short & Long-Term Impact → What was the short and long-term impact of the English Revolution?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Trial of Charles I → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1649–1660 clearly and weigh both short-term limits and long-term impact for Commonwealth",
+        "prose_hash": "a03589de17",
+        "prose_fp": "d205660f",
+        "question_hash": "89826c14d7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Cromwells Commonwealth",
+            "bullet": "Cromwells Commonwealth → 1660 Restoration reversal vs 1688 Glorious Revolution & 1689 Bill of Rights"
+          },
+          {
+            "hint": "1688 Glorious Revolution",
+            "bullet": "1688 Glorious Revolution → Weighing the short and long-term impact of the English Revolution exposes sharp contrasts"
+          },
+          {
+            "hint": "1689 Bill of Rights",
+            "bullet": "1689 Bill of Rights → In the short term, 1660 Restoration brought back bishops, nobles, and King Charles II; regicides were dug up"
+          },
+          {
+            "hint": "Short-term 1660 Restoration brought",
+            "bullet": "Short-term 1660 Restoration brought → From 1689 onward"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.4",
+            "bullet": "KT 2.4 → Why did British colonists rebel over representation in 1776, and how did losing America reshape reform"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Oliver Cromwell’s Republic → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1660–1689 clearly and weigh both short-term limits and long-term impact for Cromwells Commonwealth",
+        "prose_hash": "6019c96713",
+        "prose_fp": "75fa3249",
+        "question_hash": "89c12291b2"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "George III",
+            "bullet": "George III → £140m war debt -> 1765 Stamp Act -> \"No taxation without representation!\""
+          },
+          {
+            "hint": "1765 Stamp Act",
+            "bullet": "1765 Stamp Act → Victory over France in the 1763 Seven Years’ War left King George III ’s government with staggering £140"
+          },
+          {
+            "hint": "No taxation without representation!",
+            "bullet": "No taxation without representation! → Believing American colonists owed fair payment for British redcoat protection, Parliament passed the 1765 Stamp Act forcing colonists"
+          },
+          {
+            "hint": "To clear Seven Years",
+            "bullet": "To clear Seven Years → Yet Parliament doubled down"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Boston Clashes Escalate → How did the Boston Massacre and Tea Party wreck relations with Britain?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 2.4",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1763–1766 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1763–1766 clearly and weigh both short-term limits and long-term impact for George III",
+        "prose_hash": "195835ffe3",
+        "prose_fp": "b09ca73b",
+        "question_hash": "bb87e48e9e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Declaratory Act",
+            "bullet": "Declaratory Act → Declaratory Act, 1770 Boston Massacre & 1773 Boston Tea Party"
+          },
+          {
+            "hint": "Crispus Attucks",
+            "bullet": "Crispus Attucks → Parliament repealed stamp duties only while passing the Declaratory Act insisting London still held absolute authority to tax"
+          },
+          {
+            "hint": "Boston Massacre",
+            "bullet": "Boston Massacre → New import tariffs poisoned the relationship between the government and people even further"
+          },
+          {
+            "hint": "Boston Tea Party",
+            "bullet": "Boston Tea Party → By spring 1775"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "From Protest to War → How did Lexington and Thomas Paine’s Common Sense spark independence?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Taxation Without MPs → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1767–1774 clearly and weigh both short-term limits and long-term impact for Declaratory Act",
+        "prose_hash": "5774aea59b",
+        "prose_fp": "2243d777",
+        "question_hash": "325f55ebfe"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Lexington and Concord",
+            "bullet": "Lexington and Concord → 1775 Lexington fighting + 120k copies of Paine’s 1776 Common Sense"
+          },
+          {
+            "hint": "Thomas Paine",
+            "bullet": "Thomas Paine → Fighting broke out in April 1775 at Lexington and Concord when redcoats marched to seize colonial gunpowder stores"
+          },
+          {
+            "hint": "Phillis Wheatley",
+            "bullet": "Phillis Wheatley → Yet even then, most American leaders hoped to reconcile with George III while ditching Parliament’s taxes"
+          },
+          {
+            "hint": "After 1775 skirmishes at",
+            "bullet": "After 1775 skirmishes at → Backed by Paine’s ideas"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Independence & Paris Treaty → How did the colonies win independence by the 1783 Treaty of Paris?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Boston Clashes Escalate → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1775–1776 clearly and weigh both short-term limits and long-term impact for Lexington and Concord",
+        "prose_hash": "0d325c2ccd",
+        "prose_fp": "09215d2b",
+        "question_hash": "c1e7af966f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "4 July 1776",
+            "bullet": "4 July 1776 → 4 July 1776 Declaration, French alliance, 1781 Yorktown & 1783 Paris"
+          },
+          {
+            "hint": "Declaration of Independence",
+            "bullet": "Declaration of Independence → On 4 July 1776, Congress adopted Thomas Jefferson’s Declaration of Independence"
+          },
+          {
+            "hint": "George Washington",
+            "bullet": "George Washington → It proclaimed unalienable rights to \"Life, Liberty, and the Pursuit of Happiness\" even while southern slavery survived"
+          },
+          {
+            "hint": "Yorktown",
+            "bullet": "Yorktown → Back inside Britain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Impact on Britain → What was the impact and significance of the American Revolution for Britain?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to From Protest to War → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1776–1783 clearly and weigh both short-term limits and long-term impact for 4 July 1776",
+        "prose_hash": "d937e467e4",
+        "prose_fp": "a806cf29",
+        "question_hash": "c49315f5a5"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Defeat weakened George IIIs",
+            "bullet": "Defeat weakened George IIIs → Royal cabinet prestige weakened; British cities demand MPs like Boston"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Key point 2 → Assessing the impact and significance of the American Revolution highlights fierce shockwaves inside Britain itself"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → Humiliated in Parliament, King George III abandoned direct personal meddling in choosing prime ministers, strengthening cabinet power under"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Across the Atlantic and Europe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.1",
+            "bullet": "KT 3.1 → Did the 1832 Great Reform Act bring genuine democracy to Britain, or merely protect wealthy elites"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Independence & Paris Treaty → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1783–1830s clearly and weigh both short-term limits and long-term impact for Defeat weakened George IIIs",
+        "prose_hash": "d4408ab57a",
+        "prose_fp": "74c05c79",
+        "question_hash": "e55825d37f"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "rotten boroughs",
+            "bullet": "rotten boroughs → Rotten boroughs, zero MPs for Manchester, 1815 Corn Laws"
+          },
+          {
+            "hint": "Old Sarum",
+            "bullet": "Old Sarum → Before 1832, Britain’s Parliament looked frozen inside the Middle Ages"
+          },
+          {
+            "hint": "Corn Laws",
+            "bullet": "Corn Laws → Fewer than four hundred thousand wealthy landowners could vote, casting ballots openly in public without a secret ballot"
+          },
+          {
+            "hint": "Uninhabited rotten boroughs like",
+            "bullet": "Uninhabited rotten boroughs like → As hunger bit"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Peterloo Massacre → What happened at Peterloo in 1819, and how did government react?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 3.1",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1789–1815 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1789–1815 clearly and weigh both short-term limits and long-term impact for rotten boroughs",
+        "prose_hash": "6c78f00c3d",
+        "prose_fp": "663f63f6",
+        "question_hash": "b4f3fcd604"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "radical protest",
+            "bullet": "radical protest → 60,000 peaceful protesters charged + harsh Six Acts"
+          },
+          {
+            "hint": "William Cobbett",
+            "bullet": "William Cobbett → Hunger and banned assemblies fuelled waves of peaceful radical protest after 1815"
+          },
+          {
+            "hint": "16 August 1819",
+            "bullet": "16 August 1819 → Journalist William Cobbett slashed his Political Register price to two pence, reaching thousands of cottages, while popular speakers"
+          },
+          {
+            "hint": "St Peters Field, Manchester",
+            "bullet": "St Peters Field, Manchester → Eleven years later"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Reform Crisis & Bristol → How did Political Unions and 1831 riots push Earl Grey to reform?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Old Corruption & War Fear → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 16 Aug 1819 clearly and weigh both short-term limits and long-term impact for radical protest",
+        "prose_hash": "9154927f3e",
+        "prose_fp": "67a44ff5",
+        "question_hash": "69a8ce5376"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Earl Grey",
+            "bullet": "Earl Grey → Birmingham Political Union, Bristol Queen Square fires & \"Go for gold!\""
+          },
+          {
+            "hint": "Birmingham Political Union",
+            "bullet": "Birmingham Political Union → Pressure returned irresistibly in 1830 after France toppled its king cleanly and Earl Grey formed Britain’s first Whig"
+          },
+          {
+            "hint": "Bristol Reform Riots",
+            "bullet": "Bristol Reform Riots → Thomas Attwood’s Birmingham Political Union deliberately united rich factory owners with skilled workers"
+          },
+          {
+            "hint": "Cross-class Political Unions, Francis",
+            "bullet": "Cross-class Political Unions, Francis → Passed in June"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Great Reform Act Terms → Who gained and who missed out under the 1832 Great Reform Act?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Peterloo Massacre → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1830–1832 clearly and weigh both short-term limits and long-term impact for Earl Grey",
+        "prose_hash": "bbd3c7b010",
+        "prose_fp": "2f7c8586",
+        "question_hash": "6ad86fa266"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "The 1832 Act abolished",
+            "bullet": "The 1832 Act abolished → 56 rotten boroughs cut & cities gain MPs; workers & women excluded"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Key point 2 → Passed in June 1832, the Great Reform Act, causes and impact permanently broke aristocratic control over rotten boroughs"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → Fifty-six tiny seats like Old Sarum lost every MP, and thirty small boroughs lost one seat"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Because workers felt betrayed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Further Reform & 1867 Act → Why did 1832 make further reform culminating in 1867 inevitable?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Reform Crisis & Bristol → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor Jun 1832 clearly and weigh both short-term limits and long-term impact for The 1832 Act abolished",
+        "prose_hash": "e4fe979570",
+        "prose_fp": "60b60a70",
+        "question_hash": "02f4615c18"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1867 Second Reform Act",
+            "bullet": "1867 Second Reform Act → 1832 proved Parliament could change; 1867 Act doubles voters to 2.5m"
+          },
+          {
+            "hint": "1832 proved ancient voting",
+            "bullet": "1832 proved ancient voting → Whig leaders hoped 1832 would be a \"final\" boundary locking workers out permanently"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → Instead, it shattered the myth that Parliament could never be rebuilt—making further reform inevitable"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → By 1867"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.2",
+            "bullet": "KT 3.2 → Why did Chartism fail by 1848 yet see five of its Six Points become British law?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Great Reform Act Terms → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1832–1867 clearly and weigh both short-term limits and long-term impact for 1867 Second Reform Act",
+        "prose_hash": "b5446fe808",
+        "prose_fp": "75c021a8",
+        "question_hash": "cebd2cc2e2"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Chartism, causes, actions and",
+            "bullet": "Chartism, causes, actions and → 1832 exclusion, 1834 Poor Law workhouses & Tolpuddle crackdown"
+          },
+          {
+            "hint": "1834 Poor Law Amendment",
+            "bullet": "1834 Poor Law Amendment → Tracing Chartism, causes, actions and impact begins with sharp working-class betrayal after 1832"
+          },
+          {
+            "hint": "workhouses",
+            "bullet": "workhouses → Once £10 middle-class voters entered Parliament, Whig MPs passed the hated 1834 Poor Law Amendment Act, shutting outdoor"
+          },
+          {
+            "hint": "William Lovett",
+            "bullet": "William Lovett → Across mill towns"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Moral vs Physical Force → What were the Six Points, and how did Chartists split on tactics?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 3.2",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1832–1838 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1832–1838 clearly and weigh both short-term limits and long-term impact for Chartism, causes, actions and",
+        "prose_hash": "1b4a15323e",
+        "prose_fp": "b283f719",
+        "question_hash": "fc288b2f13"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Six Points",
+            "bullet": "Six Points → Six democratic demands vs bitter split over petitions or armed threat"
+          },
+          {
+            "hint": "actions",
+            "bullet": "actions → Mass support surged behind the Charter’s Six Points: universal male votes, secret ballots, ending MP property rules, paying"
+          },
+          {
+            "hint": "Moral Force",
+            "bullet": "Moral Force → Crucially, Chartist leaders split furiously over actions, fighting over strategy while governments braced quietly"
+          },
+          {
+            "hint": "Feargus OConnor",
+            "bullet": "Feargus OConnor → When petitions met mockery"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Petitions & Newport Rising → Why did the 1839 Newport Rising and 1842 Petition fail to move MPs?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Why Workers Turned Chartist → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1838–1842 clearly and weigh both short-term limits and long-term impact for Six Points",
+        "prose_hash": "2c814fe3e7",
+        "prose_fp": "2cd25e94",
+        "question_hash": "33b94a0d39"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1.28 million signatures",
+            "bullet": "1.28 million signatures → 1.28m rejected -> 22 killed at Westgate Hotel; 3.3m Plug Strikes crushed"
+          },
+          {
+            "hint": "Westgate Hotel",
+            "bullet": "Westgate Hotel → In July 1839, Chartists wheeled a massive scroll bearing 1.28 million signatures into Parliament—only for MPs to laugh"
+          },
+          {
+            "hint": "Newport Rising",
+            "bullet": "Newport Rising → Days later, frustration exploded into armed insurrection when John Frost led three thousand South Wales miners and ironworkers"
+          },
+          {
+            "hint": "1842 second petition",
+            "bullet": "1842 second petition → Turning to one last push"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Kennington Common 1848 → What happened at Kennington Common and to William Cuffay in 1848?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Moral vs Physical Force → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1839–1842 clearly and weigh both short-term limits and long-term impact for 1.28 million signatures",
+        "prose_hash": "6310777b19",
+        "prose_fp": "d54939ce",
+        "question_hash": "52e0b129eb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Kennington Common",
+            "bullet": "Kennington Common → 85k special constables, mocked signatures & William Cuffay’s exile"
+          },
+          {
+            "hint": "William Cuffay",
+            "bullet": "William Cuffay → As democratic revolutions toppled kings across Europe in 1848, Chartism staged one final dramatic surge"
+          },
+          {
+            "hint": "Blocked by Wellingtons 85,000",
+            "bullet": "Blocked by Wellingtons 85,000 → Feargus O’Connor summoned supporters to Kennington Common in London on 10 April 1848 to carry a third petition"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → After 1848"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Short & Long-Term Impact → Why did Chartism fail by 1850 yet win five of six points by 1918?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Petitions & Newport Rising → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 10 Apr 1848 clearly and weigh both short-term limits and long-term impact for Kennington Common",
+        "prose_hash": "7aba0bd8e4",
+        "prose_fp": "0f30ecdd",
+        "question_hash": "95a77a9645"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "impact",
+            "bullet": "impact → 1850s prosperity faded rallies vs 1858, 1872, 1911 & 1918 Acts passing 5/6"
+          },
+          {
+            "hint": "five of the Six",
+            "bullet": "five of the Six → In the short term, Chartism collapsed quickly after 1848"
+          },
+          {
+            "hint": "Short-term divisions and 1850s",
+            "bullet": "Short-term divisions and 1850s → Divided tactics between Moral and Physical Force combined with 1850s Victorian prosperity and O’Connor’s failed Land Plan to"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Over the next seventy years"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.3",
+            "bullet": "KT 3.3 → Why did single-issue campaigning groups succeed where violent protests often failed in nineteenth-century Britain?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Kennington Common 1848 → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1850s–1918 clearly and weigh both short-term limits and long-term impact for impact",
+        "prose_hash": "e806c92028",
+        "prose_fp": "300680b1",
+        "question_hash": "1f67c7a0e1"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Anti-Slavery movement",
+            "bullet": "Anti-Slavery movement → Personal memoirs, Wedgwood cameos, 300k sugar boycott & Wilberforce bills"
+          },
+          {
+            "hint": "Olaudah Equiano",
+            "bullet": "Olaudah Equiano → Between 1787 and 1875, focused protest and change: campaigning groups and their methods and impact transformed British society"
+          },
+          {
+            "hint": "Josiah Wedgwood",
+            "bullet": "Josiah Wedgwood → First came the Anti-Slavery movement, led jointly by Black survivors and British Quakers"
+          },
+          {
+            "hint": "William Wilberforce",
+            "bullet": "William Wilberforce → Five years after 1833"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Anti-Corn Law League → Why did Cobden and Bright’s Anti-Corn Law League succeed in 1846?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 3.3",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1787–1833 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1787–1833 clearly and weigh both short-term limits and long-term impact for Anti-Slavery movement",
+        "prose_hash": "50fc595368",
+        "prose_fp": "b96a86b0",
+        "question_hash": "f719c5c688"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Richard Cobden",
+            "bullet": "Richard Cobden → Wealthy mill funding, Penny Post, Exeter Hall rallies & 1845 Irish famine"
+          },
+          {
+            "hint": "John Bright",
+            "bullet": "John Bright → While Chartists battled rejection in London, Manchester mill owners Richard Cobden and John Bright launched the Anti-Corn Law"
+          },
+          {
+            "hint": "Anti-Corn Law League",
+            "bullet": "Anti-Corn Law League → Their clear single goal was repealing 1815 grain tariffs that kept bread expensive"
+          },
+          {
+            "hint": "1845 Irish Potato Famine",
+            "bullet": "1845 Irish Potato Famine → While bosses wanted cheap bread"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Factory Reformers → How did Lord Shaftesbury and factory reformers protect women and children?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Anti-Slavery Movement → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1838–1846 clearly and weigh both short-term limits and long-term impact for Richard Cobden",
+        "prose_hash": "8cd109aea1",
+        "prose_fp": "eb6946ad",
+        "question_hash": "11fe618ef4"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "factory reformers",
+            "bullet": "factory reformers → Yorkshire Slavery campaign & 1832 Sadler report win 1833, 1842 & 1847 Acts"
+          },
+          {
+            "hint": "Richard Oastler",
+            "bullet": "Richard Oastler → Ironically, some anti-Corn Law mill bosses fought stubbornly against factory reformers trying to shorten sixteen-hour textile shifts for"
+          },
+          {
+            "hint": "Ten Hours Movement",
+            "bullet": "Ten Hours Movement → Yorkshire Tory activist Richard Oastler shocked newspapers by calling child cotton-mill toil \"Yorkshire Slavery,\" uniting northern Ten Hours"
+          },
+          {
+            "hint": "Lord Shaftesbury",
+            "bullet": "Lord Shaftesbury → Beyond mill gates"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Social Reformers → How did Elizabeth Fry and Edwin Chadwick change prisons and public health?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Anti-Corn Law League → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1830–1850 clearly and weigh both short-term limits and long-term impact for factory reformers",
+        "prose_hash": "6190724e44",
+        "prose_fp": "e6ed6862",
+        "question_hash": "b188811dc0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "social reformers",
+            "bullet": "social reformers → Newgate prison schools & 1842 Report -> 1875 Health Act"
+          },
+          {
+            "hint": "Elizabeth Fry",
+            "bullet": "Elizabeth Fry → Driven by Christian charity and empirical evidence, nineteenth-century social reformers reshaped daily urban life"
+          },
+          {
+            "hint": "Edwin Chadwick",
+            "bullet": "Edwin Chadwick → Visiting London’s filthy Newgate Gaol in 1813, Quaker Elizabeth Fry found three hundred ragged women and children crammed"
+          },
+          {
+            "hint": "1875 Public Health Act",
+            "bullet": "1875 Public Health Act → Looking across all four groups"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Why Campaigns Won → Why did focused campaigning groups win change where Chartism stalled?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Factory Reformers → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1813–1875 clearly and weigh both short-term limits and long-term impact for social reformers",
+        "prose_hash": "fbebaf547f",
+        "prose_fp": "8a1cf113",
+        "question_hash": "59b599f61b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Narrow single-issue aims avoided",
+            "bullet": "Narrow single-issue aims avoided → Single-goal focus, eyewitness proof, boycotts & parliamentary allies"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Key point 2 → Comparing all four movements explains campaigning groups and their methods and impact across Victorian Britain"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → Unlike 1839 Newport Chartists who threatened MPs with revolution, these groups used shocking eyewitness proof—such as Equiano’s book"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → By 1875"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.4",
+            "bullet": "KT 3.4 → How did trade unionism survive Tolpuddle’s defeat to win national recognition through Matchgirls and Dockers by"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Social Reformers → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1787–1875 clearly and weigh both short-term limits and long-term impact for Narrow single-issue aims avoided",
+        "prose_hash": "b43b7b90ee",
+        "prose_fp": "bebba919",
+        "question_hash": "a4fbc94dae"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1799–1800 Combination Acts",
+            "bullet": "1799–1800 Combination Acts → 1824 Combination Repeal -> Owen’s 500k GNCTU crushed by employer lockouts"
+          },
+          {
+            "hint": "1824",
+            "bullet": "1824 → Tracing Workers movements reveals how hard ordinary labourers fought merely to bargain collectively"
+          },
+          {
+            "hint": "Robert Owen",
+            "bullet": "Robert Owen → Fearing French revolution, Tory MPs banned all unions via the 1799–1800 Combination Acts"
+          },
+          {
+            "hint": "Grand National Consolidation Trades",
+            "bullet": "Grand National Consolidation Trades → Meanwhile in Dorset"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Tolpuddle Martyrs → Why were the Tolpuddle Martyrs transported, and how did unions win pardons?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 3.4",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1824–1834 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1824–1834 clearly and weigh both short-term limits and long-term impact for 1799–1800 Combination Acts",
+        "prose_hash": "bfe898dacc",
+        "prose_fp": "05dd9d10",
+        "question_hash": "7b257e9f6e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "George Loveless",
+            "bullet": "George Loveless → Wage cut 9s->7s; 1797 secret-oath charge -> 7-yr exile -> 1836–38 pardon"
+          },
+          {
+            "hint": "Tolpuddle Martyrs",
+            "bullet": "Tolpuddle Martyrs → Days after Owen formed the GNCTU, rural despair struck in Dorset"
+          },
+          {
+            "hint": "Dorset labourers led by",
+            "bullet": "Dorset labourers led by → Having had weekly pay cut from nine shillings down to seven, Methodist preacher George Loveless and five Tolpuddle"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → After 1834 setbacks"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "New Model Unions → How did New Model Unions win legal rights by 1875, yet who missed out?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Early Unions & GNCTU → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1834–1838 clearly and weigh both short-term limits and long-term impact for George Loveless",
+        "prose_hash": "7bcdee886b",
+        "prose_fp": "644c8ef1",
+        "question_hash": "b945ec6526"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "New Model Unions",
+            "bullet": "New Model Unions → 1s weekly fees, welfare benefits, 1871 Act -> left unskilled labourers out"
+          },
+          {
+            "hint": "Amalgamated Society of Engineers",
+            "bullet": "Amalgamated Society of Engineers → Learning from 1834 defeats, skilled engineers, carpenters, and printers pivoted toward cautious New Model Unions after 1850, led"
+          },
+          {
+            "hint": "1871 Trade Union Act",
+            "bullet": "1871 Trade Union Act → Instead of planning general strikes, members paid steep one-shilling weekly dues funding sickness, unemployment, and funeral insurance—negotiating calmly"
+          },
+          {
+            "hint": "Respectable high-fee New Model",
+            "bullet": "Respectable high-fee New Model → In the late 1880s"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Match Girls & Dockers’ Strikes → How did the 1888 match girls’ and 1889 dockers’ strikes launch New Unionism?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Tolpuddle Martyrs → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1851–1875 clearly and weigh both short-term limits and long-term impact for New Model Unions",
+        "prose_hash": "c0349554e1",
+        "prose_fp": "19fc4e88",
+        "question_hash": "7966946f20"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "new unionism",
+            "bullet": "new unionism → 1,400 Matchgirls beat Bryant & May; Dockers win 6d \"Tanner\""
+          },
+          {
+            "hint": "match girls and dockers",
+            "bullet": "match girls and dockers → Everything burst open in the late 1880s through militant new unionism —specifically the famous match girls’ and dockers’"
+          },
+          {
+            "hint": "Sarah Chapman",
+            "bullet": "Sarah Chapman → In July 1888, 1,400 young women at Bow’s Bryant & May match factory walked out led by worker"
+          },
+          {
+            "hint": "Annie Besant",
+            "bullet": "Annie Besant → Over the 1890s"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Impact of Trade Unionism → What impact did late nineteenth-century trade unionism have by 1900?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to New Model Unions → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1888–1889 clearly and weigh both short-term limits and long-term impact for new unionism",
+        "prose_hash": "a670c79351",
+        "prose_fp": "a7f4afd6",
+        "question_hash": "5730033e5e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Labour Representation Committee",
+            "bullet": "Labour Representation Committee → Union membership doubles to 2m -> 1900 Labour Representation Committee"
+          },
+          {
+            "hint": "Union membership doubled toward",
+            "bullet": "Union membership doubled toward → Assessing the development of trade unionism and its impact by 1900 reveals a dramatic leap in working-class confidence"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → Within three years of the 1888–89 strikes, national union membership doubled toward two million as gasworkers, railwaymen, and"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Into the twentieth century"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.1",
+            "bullet": "KT 4.1 → Why did women finally win equal voting rights by 1928 after decades of peaceful and militant"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Match Girls & Dockers’ Strikes → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1890–1900 clearly and weigh both short-term limits and long-term impact for Labour Representation Committee",
+        "prose_hash": "200e3657ce",
+        "prose_fp": "e6434e59",
+        "question_hash": "ecffb3a704"
+      }
+    ],
+    "lesson_13": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1882 Married Womens Property",
+            "bullet": "1882 Married Womens Property → Barred from MPs/juries & general votes despite earning half male pay"
+          },
+          {
+            "hint": "Sophia Duleep Singh",
+            "bullet": "Sophia Duleep Singh → By 1900, British law treated women as second-class citizens inside the home and workplace"
+          },
+          {
+            "hint": "Despite the 1882 Property",
+            "bullet": "Despite the 1882 Property → Even after the 1882 Married Women’s Property Act allowed wives to keep their own earnings, women still could"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → To challenge this inequality"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Peaceful NUWSS Suffragist Methods → How did Millicent Fawcett’s NUWSS campaign for women’s suffrage?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 4.1",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1867–1897 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1867–1897 clearly and weigh both short-term limits and long-term impact for 1882 Married Womens Property",
+        "prose_hash": "f702a49ff4",
+        "prose_fp": "67eaa5e7",
+        "question_hash": "8ca5d8dcb5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Millicent Garrett Fawcett",
+            "bullet": "Millicent Garrett Fawcett → Peaceful petitions, 1913 Great Pilgrimage & Labour alliances"
+          },
+          {
+            "hint": "National Union of Womens",
+            "bullet": "National Union of Womens → In 1897, Millicent Garrett Fawcett united local societies into the National Union of Women’s Suffrage Societies, known as"
+          },
+          {
+            "hint": "Suffragists",
+            "bullet": "Suffragists → Rejecting violence, Fawcett relied on patient constitutional lobbying to prove women were fit for citizenship"
+          },
+          {
+            "hint": "Formed in 1897, Fawcetts",
+            "bullet": "Formed in 1897, Fawcetts → Yet patience wore thin"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Pankhursts & Militant Suffragettes → Why did the Pankhursts launch militant \"Deeds, not words\" tactics?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Why Women Wanted the Vote → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1897–1914 clearly and weigh both short-term limits and long-term impact for Millicent Garrett Fawcett",
+        "prose_hash": "23410cebcd",
+        "prose_fp": "7c77447d",
+        "question_hash": "fd26c5506a"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Emmeline Pankhurst",
+            "bullet": "Emmeline Pankhurst → Conciliation Bills blocked -> WSPU arson, window-smashing & 1913 Derby death"
+          },
+          {
+            "hint": "Womens Social and Political",
+            "bullet": "Womens Social and Political → Frustrated by forty years of polite failure, Emmeline Pankhurst and daughters Christabel and Sylvia founded the Women’s Social"
+          },
+          {
+            "hint": "Suffragettes",
+            "bullet": "Suffragettes → Adopting the sharp motto \"Deeds, not words\", these Suffragettes dressed in purple, white, and green sashes to seize"
+          },
+          {
+            "hint": "Emily Wilding Davison",
+            "bullet": "Emily Wilding Davison → In fierce retaliation"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Police Repression & Hunger Strikes → How did the government respond to Suffragette protests and hunger strikes?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Peaceful NUWSS Suffragist Methods → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1903–1913 clearly and weigh both short-term limits and long-term impact for Emmeline Pankhurst",
+        "prose_hash": "308a913bfd",
+        "prose_fp": "710ecf82",
+        "question_hash": "9ec82760da"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "responses",
+            "bullet": "responses → Black Friday violence, force-feeding & 1913 Cat and Mouse Act"
+          },
+          {
+            "hint": "Cat and Mouse Act",
+            "bullet": "Cat and Mouse Act → Parliament and police responses hardened fiercely against WSPU unrest"
+          },
+          {
+            "hint": "Sylvia Pankhurst",
+            "bullet": "Sylvia Pankhurst → On \"Black Friday\" in November 1910, mounted officers battered protesting women outside Parliament for six hours"
+          },
+          {
+            "hint": "Ministers met WSPU hunger",
+            "bullet": "Ministers met WSPU hunger → Then in August 1914"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "War Effort, 1918 & 1928 Acts → Why did women finally win the vote in 1918 and full equality in 1928?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Pankhursts & Militant Suffragettes → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1909–1914 clearly and weigh both short-term limits and long-term impact for responses",
+        "prose_hash": "5fffda6d50",
+        "prose_fp": "8eb2fe1b",
+        "question_hash": "6ab960d076"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "individuals",
+            "bullet": "individuals → Munitions work + soldiers’ roll crisis -> 1918 Act -> 1928 Equal Act"
+          },
+          {
+            "hint": "1918 Representation of the",
+            "bullet": "1918 Representation of the → When the First World War erupted in August 1914, key individuals like Fawcett and Emmeline Pankhurst paused suffrage"
+          },
+          {
+            "hint": "1928 Equal Franchise Act",
+            "bullet": "1928 Equal Franchise Act → Close to one million women replaced conscripted men inside munitions factories, farms, and hospitals as \"Canary Girls\""
+          },
+          {
+            "hint": "Close to a million",
+            "bullet": "Close to a million → Thus by 1928"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.2",
+            "bullet": "KT 4.2 → How far did women achieve equality during the second half of the 20th century?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Police Repression & Hunger Strikes → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1914–1928 clearly and weigh both short-term limits and long-term impact for individuals",
+        "prose_hash": "fe02bbe6f5",
+        "prose_fp": "c6458b46",
+        "question_hash": "debb4e9a6b"
+      }
+    ],
+    "lesson_14": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Ellen Wilkinson",
+            "bullet": "Ellen Wilkinson → Wartime nurseries closed; female wages ~53% of men; husband signature needed for loans"
+          },
+          {
+            "hint": "After 1945, nurseries closed",
+            "bullet": "After 1945, nurseries closed → Winning equal voting rights in 1928 did not give British women equal treatment at work, bank counters, or"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → During the Second World War, women again ran farms, anti-aircraft batteries, and aircraft plants, yet peace saw wartime"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → By June 1968"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Ford Dagenham Sewing Machinists Strike → How did 187 Ford Dagenham sewing machinists trigger national equal-pay reform?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 4.2",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1945–1967 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1945–1967 clearly and weigh both short-term limits and long-term impact for Ellen Wilkinson",
+        "prose_hash": "bd8f171d47",
+        "prose_fp": "4c011ea1",
+        "question_hash": "48f932d194"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Dagenham",
+            "bullet": "Dagenham → Car-seat walkout halted Ford lines -> Castle brokered 92% pay + equal pay law pledge"
+          },
+          {
+            "hint": "Rose Boland",
+            "bullet": "Rose Boland → Everything sharpened in June 1968 when 187 female sewing machinists at Ford’s giant car plant in Dagenham walked"
+          },
+          {
+            "hint": "Barbara Castle",
+            "bullet": "Barbara Castle → Ford had regraded their demanding car-seat upholstery stitching as \"unskilled\" Grade B work, paying them fifteen percent less"
+          },
+          {
+            "hint": "Stripped of skilled grading,",
+            "bullet": "Stripped of skilled grading, → Following Castle’s pledge"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Landmark 1970s Equality Laws → What rights did the 1970 Equal Pay and 1975 Sex Discrimination Acts guarantee?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Post-War Legal & Workplace Gaps → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor Jun 1968 clearly and weigh both short-term limits and long-term impact for Dagenham",
+        "prose_hash": "5a0e3303db",
+        "prose_fp": "8fdc5eba",
+        "question_hash": "3717671737"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Equal Pay Act",
+            "bullet": "Equal Pay Act → Outlawed unequal female pay bands + banned job, credit & education gender bias"
+          },
+          {
+            "hint": "Sex Discrimination Act",
+            "bullet": "Sex Discrimination Act → Shocked into urgency by Dagenham, Barbara Castle steered Parliament’s landmark Equal Pay Act onto the statute book, coming"
+          },
+          {
+            "hint": "The 1970 Equal Pay",
+            "bullet": "The 1970 Equal Pay → For the first time in British history, employers were legally barred from paying women less than men performing"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Alongside Westminster statutes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Grassroots Feminist Protest Movements → How did Women’s Liberation, refuges, and Greenham Common widen equality?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Ford Dagenham Sewing Machinists Strike → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1970–1975 clearly and weigh both short-term limits and long-term impact for Equal Pay Act",
+        "prose_hash": "1160e335f8",
+        "prose_fp": "2ea6e526",
+        "question_hash": "ce45aaf88f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Womens Liberation Movement",
+            "bullet": "Womens Liberation Movement → 4 Demands, Chiswick Refuge -> 1976 Act & Greenham Peace Camp"
+          },
+          {
+            "hint": "Greenham Common",
+            "bullet": "Greenham Common → Outside Parliament, the Women’s Liberation Movement turned private struggles into political action"
+          },
+          {
+            "hint": "Feminists demanded 24-hour nurseries",
+            "bullet": "Feminists demanded 24-hour nurseries → Over six hundred activists attended its 1970 Oxford conference to launch four bold demands: equal pay, equal education"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Into the late 20th century"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Top Offices & Remaining Gaps → Why do historians judge female equality by 2000 as progress yet unfinished?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Landmark 1970s Equality Laws → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 1970–1985 clearly and weigh both short-term limits and long-term impact for Womens Liberation Movement",
+        "prose_hash": "1f25afdf35",
+        "prose_fp": "c272bb65",
+        "question_hash": "5f9203ea9c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Margaret Thatcher",
+            "bullet": "Margaret Thatcher → First female PM & Speaker, yet part-time pay gaps & childcare barriers stay"
+          },
+          {
+            "hint": "Betty Boothroyd",
+            "bullet": "Betty Boothroyd → Political milestones accelerated rapidly after 1979"
+          },
+          {
+            "hint": "Women reached Downing Street,",
+            "bullet": "Women reached Downing Street, → Margaret Thatcher became Britain’s first female Prime Minister in 1979, and Betty Boothroyd became the first female Commons"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Looking overall at Part 4"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.3",
+            "bullet": "KT 4.3 → Why did the 1926 General Strike fail before Margaret Thatcher’s late 20th-century union reforms?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Grassroots Feminist Protest Movements → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1979–Present clearly and weigh both short-term limits and long-term impact for Margaret Thatcher",
+        "prose_hash": "9f4e8bf055",
+        "prose_fp": "1c200dcb",
+        "question_hash": "d0e0492e1e"
+      }
+    ],
+    "lesson_15": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Mine owners pushed 13%",
+            "bullet": "Mine owners pushed 13% → 13% pay cuts -> Red Friday 1925 truce -> Baldwin’s 9-month OMS stockpile & Samuel Report"
+          },
+          {
+            "hint": "Key point 2",
+            "bullet": "Key point 2 → By 1925, Britain’s traditional coal industry faced falling exports and bitter industrial conflict"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → Mine owners insisted that staying competitive meant slashing miners’ pay by thirteen percent and lengthening shifts"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → On 4 May 1926"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Nine Days of National Stoppage → What actions took place during the nine days of the 1926 General Strike?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 4.3",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1925–Apr 1926 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 1925–Apr 1926 clearly and weigh both short-term limits and long-term impact for Mine owners pushed 13%",
+        "prose_hash": "532dab8c43",
+        "prose_fp": "f5202cf6",
+        "question_hash": "829a67a240"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "General Strike",
+            "bullet": "General Strike → Trains, ports & press halted; OMS students ran food trucks -> TUC called off strike 12 May"
+          },
+          {
+            "hint": "Over 1.7 million workers",
+            "bullet": "Over 1.7 million workers → On 4 May 1926, over 1.7 million railwaymen, dockers, bus crews, steelworkers, and printers struck in solidarity with"
+          },
+          {
+            "hint": "Key point 3",
+            "bullet": "Key point 3 → Britain’s trains, ports, and newspapers halted overnight"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Even worse for the miners"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Propaganda & 1927 Union Limits → How did the government react to defeat unions in 1926–1927?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Coal Crisis & Red Friday → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor 4–12 May 1926 clearly and weigh both short-term limits and long-term impact for General Strike",
+        "prose_hash": "6f3a9bab77",
+        "prose_fp": "f4c0c35c",
+        "question_hash": "6e6c17a8ab"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "The British Gazette",
+            "bullet": "The British Gazette → British Gazette propaganda; miners starved back Nov 1926 -> 1927 Trade Disputes Act"
+          },
+          {
+            "hint": "The British Worker",
+            "bullet": "The British Worker → Control over news and communications proved decisive during the nine-day showdown"
+          },
+          {
+            "hint": "1927 Trade Disputes Act",
+            "bullet": "1927 Trade Disputes Act → Chancellor Winston Churchill edited the government’s strident daily newspaper, The British Gazette, branding strikers constitutional enemies while controlling"
+          },
+          {
+            "hint": "Churchills British Gazette framed",
+            "bullet": "Churchills British Gazette framed → Across the postwar decades"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "1970s Militancy & Grunwick Strike → How did 1970s strikes—from miners to Grunwick—shape public views of unions?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Nine Days of National Stoppage → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1926–1946 clearly and weigh both short-term limits and long-term impact for The British Gazette",
+        "prose_hash": "aaf851b8f6",
+        "prose_fp": "c3668690",
+        "question_hash": "e18a19a751"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Jayaben Desai",
+            "bullet": "Jayaben Desai → 1974 miners topple Heath + 1978–79 Winter of Discontent; Jayaben Desai’s Grunwick fight"
+          },
+          {
+            "hint": "Grunwick",
+            "bullet": "Grunwick → Between 1945 and 1978, British union power peaked as membership reached thirteen million"
+          },
+          {
+            "hint": "Peak 13m membership saw",
+            "bullet": "Peak 13m membership saw → National strikes by Arthur Scargill’s Yorkshire miners toppled Conservative Prime Minister Edward Heath’s power-sharing government in 1974"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Winning power in 1979"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Thatcher Reforms & 1984–85 Miners → How did Thatcher’s reforms and the 1984–85 Miners’ Strike change workers’ rights?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Propaganda & 1927 Union Limits → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1945–1979 clearly and weigh both short-term limits and long-term impact for Jayaben Desai",
+        "prose_hash": "8b0700f6e7",
+        "prose_fp": "b34ce34e",
+        "question_hash": "05a0f9b6e7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Margaret Thatcher",
+            "bullet": "Margaret Thatcher → 1980/82/84 Employment Acts + 1984–85 Miners defeated"
+          },
+          {
+            "hint": "1980, 1982, and 1984",
+            "bullet": "1980, 1982, and 1984 → Elected in 1979, Conservative Prime Minister Margaret Thatcher launched systematic trade union reform in the late 20th century"
+          },
+          {
+            "hint": "Arthur Scargill",
+            "bullet": "Arthur Scargill → Her 1980, 1982, and 1984 Employment Acts banned secondary \"flying\" picketing and ended forced \"closed shops\""
+          },
+          {
+            "hint": "Thatchers Employment Acts banned",
+            "bullet": "Thatchers Employment Acts banned → Across Britain’s long story"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.4",
+            "bullet": "KT 4.4 → How did discrimination, grassroots protest, and the 1981 Brixton Riots drive minority rights reform across post-war"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to 1970s Militancy & Grunwick Strike → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1979–1995 clearly and weigh both short-term limits and long-term impact for Margaret Thatcher",
+        "prose_hash": "0b84c42c61",
+        "prose_fp": "eb2df13c",
+        "question_hash": "1840095649"
+      }
+    ],
+    "lesson_16": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1948 British Nationality Act",
+            "bullet": "1948 British Nationality Act → 1948 British Nationality Act + labour shortages -> NHS/buses; racist lodging signs & 1958 Notting Hill"
+          },
+          {
+            "hint": "Empire Windrush",
+            "bullet": "Empire Windrush → Faced with severe postwar labour shortages across hospitals, London buses, and factories, Parliament passed the 1948 British Nationality"
+          },
+          {
+            "hint": "1958 Notting Hill riots",
+            "bullet": "1958 Notting Hill riots → On 22 June 1948, HMT Empire Windrush docked at Tilbury carrying Caribbean nurses, veterans, and builders"
+          },
+          {
+            "hint": "Claudia Jones",
+            "bullet": "Claudia Jones → To challenge open colour bars"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Boycotts & Race Relations Acts → How did the 1963 Bristol Bus Boycott spark Race Relations Acts?"
+          },
+          {
+            "hint": "AQA Paper 2A KT 4.4",
+            "bullet": "Anchor exact names, dates, and AQA factors from 1948–1958 for Level 4 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, protest against royal or parliamentary power"
+          },
+          {
+            "badge": "KEY TURNING POINT",
+            "stem": "Through ____________ and ____________, ordinary people or barons forced"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Over later centuries, ____________ proved significant because"
+          }
+        ],
+        "watch_out": "Anchor 1948–1958 clearly and weigh both short-term limits and long-term impact for 1948 British Nationality Act",
+        "prose_hash": "8f7ce33d7a",
+        "prose_fp": "cdd7db67",
+        "question_hash": "e33f9556c3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Dr Paul Stephenson",
+            "bullet": "Dr Paul Stephenson → 60-day Bristol bus boycott ended colour bar -> 1965, 1968 & 1976 CRE Acts"
+          },
+          {
+            "hint": "Bristol Bus Boycott",
+            "bullet": "Bristol Bus Boycott → Grassroots protests forced Westminster politicians to act against open discrimination"
+          },
+          {
+            "hint": "1965 Race Relations Act",
+            "bullet": "1965 Race Relations Act → In 1963, the Bristol Omnibus Company banned Black and Asian crews despite staffing shortages"
+          },
+          {
+            "hint": "1968 and 1976 Race",
+            "bullet": "1968 and 1976 Race → Yet despite written statutes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Sus Law & Mangrove Nine → How did Olive Morris and the Mangrove Nine resist unfair policing?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links back to Windrush & Multi-Racial Society → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTEST VS CROWN",
+            "stem": "Whereas authorities used ____________ to suppress dissent, protesters instead"
+          },
+          {
+            "badge": "CONSTITUTIONAL SHIFT",
+            "stem": "Once ____________ was secured, monarchs and MPs could no longer"
+          },
+          {
+            "badge": "LIMITS AT THE TIME",
+            "stem": "Even so, immediate gains stayed narrow because"
+          }
+        ],
+        "watch_out": "Anchor 1963–1976 clearly and weigh both short-term limits and long-term impact for Dr Paul Stephenson",
+        "prose_hash": "084ecf7b25",
+        "prose_fp": "ac306d0a",
+        "question_hash": "d0c27b968f"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Olive Morris",
+            "bullet": "Olive Morris → 1824 Sus Law targeting Black youths; 1971 Mangrove Nine trial wins historic police-racism ruling"
+          },
+          {
+            "hint": "Mangrove Nine",
+            "bullet": "Mangrove Nine → Even after the 1968 Act, Black communities across Notting Hill, Brixton, and Chapeltown faced heavy police harassment"
+          },
+          {
+            "hint": "Olive Morris resisted South",
+            "bullet": "Olive Morris resisted South → Using an outdated 1824 \"Sus Law\", officers stopped and searched young Black men disproportionately on city streets"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Ten years later in 1981"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Operation Swamp & Brixton Riots → What caused the April 1981 Brixton Riots and why did unrest spread nationwide?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links back to Boycotts & Race Relations Acts → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTOR LINK",
+            "stem": "Connecting ____________ with ____________ explains why"
+          },
+          {
+            "badge": "GOVERNMENT REACTION",
+            "stem": "Confronted by ____________, Westminster authorities shifted from"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "In the short term ____________ mattered, yet long term"
+          }
+        ],
+        "watch_out": "Anchor 1970–1980 clearly and weigh both short-term limits and long-term impact for Olive Morris",
+        "prose_hash": "a219aaff5e",
+        "prose_fp": "4f334fb5",
+        "question_hash": "3a59d7e7fc"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Operation Swamp 81",
+            "bullet": "Operation Swamp 81 → 50%+ youth unemployment + Operation Swamp ’81 -> Railton Road riots"
+          },
+          {
+            "hint": "Brixton Riots",
+            "bullet": "Brixton Riots → Deep frustration exploded in Brixton, South London, between 10 and 12 April 1981"
+          },
+          {
+            "hint": "Over 50% Black youth",
+            "bullet": "Over 50% Black youth → Youth unemployment among Black Brixton residents soared above fifty percent amidst recession and decaying housing"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Shocked by nationwide riots"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Scarman Report & Later Reform → What did the Scarman Report recommend, and what racial gaps persisted after 1981?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links back to Sus Law & Mangrove Nine → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CROSS-ERA COMPARE",
+            "stem": "Unlike ____________ in an earlier century, ____________ demonstrated"
+          },
+          {
+            "badge": "BARRIER BROKEN",
+            "stem": "Before ____________, excluded Britons lacked legal power because"
+          },
+          {
+            "badge": "HUMAN OUTCOME",
+            "stem": "For working-class families, women, and minorities, ____________ achieved"
+          }
+        ],
+        "watch_out": "Anchor 10–12 Apr 1981 clearly and weigh both short-term limits and long-term impact for Operation Swamp 81",
+        "prose_hash": "bdd3656952",
+        "prose_fp": "89992f13",
+        "question_hash": "3c802f2bd6"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Scarman Report",
+            "bullet": "Scarman Report → Scarman blamed deprivation & Swamp policing -> PACE 1984; denied institutional racism until 1999 Macpherson"
+          },
+          {
+            "hint": "minority rights",
+            "bullet": "minority rights → Published in November 1981, the Scarman Report transformed official debate over minority rights"
+          },
+          {
+            "hint": "1984 Police and Criminal",
+            "bullet": "1984 Police and Criminal → Judge Lord Scarman rejected conspiracy myths and pinned blame squarely on terrible unemployment, housing poverty, and loss of"
+          },
+          {
+            "hint": "Stephen Lawrence",
+            "bullet": "Stephen Lawrence → Reflecting on 800 years"
+          }
+        ],
+        "context": [
+          {
+            "hint": "850-Year Synthesis",
+            "bullet": "Completes the 850-year arc from 1215 Magna Carta to modern women’s, workers’, and minority equality laws"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links back to Operation Swamp & Brixton Riots → trace protest tactics, state responses, and factors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "7-FACTOR WEIGH",
+            "stem": "Although ____________ ignited unrest, ____________ was essential to"
+          },
+          {
+            "badge": "COLLECTIVE PRESSURE",
+            "stem": "By mobilising ____________ through communication and marches, ____________ forced"
+          },
+          {
+            "badge": "Q4 VERDICT",
+            "stem": "Ultimately, ____________ mattered most across centuries because"
+          }
+        ],
+        "watch_out": "Anchor Nov 1981–Present clearly and weigh both short-term limits and long-term impact for Scarman Report",
+        "prose_hash": "8f8c66eb78",
+        "prose_fp": "7207fb89",
+        "question_hash": "0abbc3dd75"
+      }
+    ]
+  }
+}

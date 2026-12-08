@@ -216,6 +216,7 @@ const UNIT_TIMESCALE_META = {
   aqa_elizabethan_england: { study_type: 'depth', start: 1568, end: 1603, span: 35 },
   aqa_germany: { study_type: 'period', start: 1890, end: 1945, span: 55 },
   aqa_health_people: { study_type: 'thematic', start: 1000, end: 2025, span: 1025 },
+  aqa_power_people: { study_type: 'thematic', start: 1170, end: 2015, span: 845 },
   aqa_norman_england: { study_type: 'depth', start: 1066, end: 1100, span: 34 },
   australia: { study_type: 'ks3_enquiry', start: 1770, end: 1901, span: 131 },
   cme_new: { study_type: 'period', start: 1945, end: 1995, span: 50 },
@@ -493,6 +494,9 @@ function getKeyStage(unitId, unitData) {
 function getBoardFamily(unitId) {
   if (unitId === 'edexcel_medicine' || unitId === 'aqa_health_people' || unitId === 'water_and_sanitation') {
     return 'health_medicine';
+  }
+  if (unitId === 'aqa_power_people' || unitId === 'monarchy_religion_power') {
+    return 'power_protest';
   }
   if (unitId === 'weimar_nazi_germany' || unitId === 'aqa_germany') {
     return 'germany_1918_45';

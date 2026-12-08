@@ -28,6 +28,7 @@ const DATA_DIR = path.join(ROOT_DIR, 'data');
 const CANONICAL_UNITS = [
   'american_west',
   'aqa_conflict_ww1',
+  'aqa_power_people',
   'aqa_norman_england',
   'australia',
   'cme_new',

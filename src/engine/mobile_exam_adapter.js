@@ -221,6 +221,15 @@ export const GCSE_EXAM_COURSES = [
     examBoard: 'AQA_8145',
   },
   {
+    id: 'aqa_power_people',
+    pillLabel: 'Power & People',
+    shortTitle: 'Britain: Power and the People, c1170–Present',
+    fullTitle: 'Britain: Power and the people: c1170 to the present day',
+    paperLabel: 'AQA 8145/2A/B · Paper 2 Sec A Thematic Study',
+    optionCode: '44m (inc. 4 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
     id: 'aqa_elizabethan_england',
     pillLabel: 'Elizabethan (AQA)',
     shortTitle: 'Elizabethan England, c1568–1603',
@@ -416,6 +425,12 @@ const CANONICAL_KT_TITLES = {
     KT2: 'Part 2: The Beginnings of Change (Renaissance & 18th Century)',
     KT3: 'Part 3: A Revolution in Medicine (19th Century)',
     KT4: 'Part 4: Modern Medicine (20th Century to Present)',
+  },
+  aqa_power_people: {
+    KT1: 'Part 1: Challenging authority and feudalism (c1170–1381)',
+    KT2: 'Part 2: Challenging royal authority (c1500–c1800)',
+    KT3: 'Part 3: Reform and reformers (1789–1900)',
+    KT4: 'Part 4: Equality and rights (c1900–Present)',
   },
   aqa_elizabethan_england: {
     KT1: 'Part 1: Elizabeth’s Court and Parliament, c1568–1603',

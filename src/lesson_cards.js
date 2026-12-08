@@ -306,6 +306,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'aqa_conflict_interwar' ||
     currentUnitId === 'aqa_cold_war' ||
     currentUnitId === 'aqa_health_people' ||
+    currentUnitId === 'aqa_power_people' ||
     currentUnitId === 'aqa_elizabethan_england' ||
     currentUnitId === 'aqa_norman_england' ||
     currentUnitId === 'ocr_persian_empire' ||
@@ -1292,6 +1293,49 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           enquiry: 'How did penicillin, two world wars, modern technology, Beveridge, and the 1948 NHS transform British healthcare across AQA’s seven factors?',
         },
       ];
+    } else if (currentUnitId === 'aqa_power_people') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: Challenging authority and feudalism (c1170–1381)',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#d97706',
+          image: '/images/aqa_power_people/cover_unit_power_people.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did Thomas Becket, King John’s Magna Carta, Simon de Montfort’s Parliament, and the 1381 Peasants’ Revolt challenge medieval feudal kingship?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: Challenging royal authority (c1500–c1800)',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_power_people/cover_era2_royal_authority.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did the Pilgrimage of Grace, the English Revolution, the Putney Debates, and the American Revolution redefine royal sovereignty and representation?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: Reform and reformers (1789–1900)',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #065f46, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_power_people/cover_era3_reform.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did Peterloo, the 1832 Reform Act, Chartism, Anti-Slavery, the Tolpuddle Martyrs, and New Unionism widen democracy and workers’ campaigning?',
+        },
+        {
+          id: 'KT4',
+          title: 'Part 4: Equality and rights (c1900–Present)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #4c1d95, #7c3aed)',
+          border: '#8b5cf6',
+          image: '/images/aqa_power_people/cover_era4_equality.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did Suffragettes, the 1918–28 votes, Ford Dagenham, the 1926 General Strike, Bristol Bus Boycott, and 1981 Brixton Scarman reshape modern equality?',
+        },
+      ];
     } else if (currentUnitId === 'aqa_elizabethan_england') {
       periods = [
         {
@@ -1398,12 +1442,17 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
 
       let foundAny = false;
       unitData.lessons.forEach((lesson, index) => {
+        const ktNormalized = lesson.key_topic
+          ? String(lesson.key_topic).toUpperCase().replace(/\s+/g, '')
+          : '';
         let isMatch =
           (lesson.id && lesson.id.startsWith(p.prefix)) ||
           (lesson.title && lesson.title.startsWith(p.prefix)) ||
           (lesson.key_topic &&
-            (String(lesson.key_topic).toUpperCase().startsWith(p.id) ||
-              String(lesson.key_topic).toUpperCase().includes(`(${p.id})`))) ||
+            (ktNormalized === p.id ||
+              ktNormalized.startsWith(`${p.id}.`) ||
+              ktNormalized.startsWith(`${p.id}:`) ||
+              ktNormalized.includes(`(${p.id})`))) ||
           (lesson.id && p.id && lesson.id.startsWith(`lesson_${p.id.replace('KT', '')}_`));
 
         if (!isMatch && currentUnitId === 'cme_new') {
@@ -1463,6 +1512,8 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           } else if (currentUnitId === 'cme_new' && (index === 0 || lesson.id === 'lesson_0')) {
             shortCode = `Intro Lesson`;
             overlayBadge = `INTRO`;
+          } else if (lesson.key_topic && /^KT\s*\d+\.\d+/i.test(String(lesson.key_topic).trim())) {
+            shortCode = `${String(lesson.key_topic).trim()} • Lesson ${index + 1}`;
           }
 
           const topMediaHTML = renderLessonCardMediaHTML(lesson, currentUnitId, overlayBadge, p.border || '#1e3a8a');

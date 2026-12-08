@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
+  <title>Part 4 • Lesson 15: 1926 General Strike &amp; Union Reform | The History Revision Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4 landscape; margin: 0; }
+    :root { --paper: #fcfbf7; --ink: #0f172a; --muted: #475569; --border: #cbd5e1; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: #0b1120;
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    body {
+      width: 100vw; height: 100vh; overflow: hidden;
+      display: flex; align-items: center; justify-content: center; padding: 0;
+    }
+    .mat-container {
+      width: 1123px; height: 794px; flex-shrink: 0;
+      transform-origin: center center;
+      background: var(--paper); border-radius: 10px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      padding: 12px 18px 10px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      gap: 6px; position: relative; overflow: hidden; border: 2px solid #e2e8f0;
+    }
+    .sheet-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      background: #0f172a; color: #ffffff; padding: 8px 15px;
+      border-radius: 8px; border-bottom: 4px solid #f59e0b; flex-shrink: 0;
+    }
+    .header-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .eyebrow-row {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+    }
+    .pill-kt { background: #f59e0b; color: #0f172a; padding: 2px 8px; border-radius: 4px; }
+    .pill-dates {
+      background: rgba(56, 189, 248, 0.2); color: #7dd3fc;
+      border: 1px solid rgba(125, 211, 252, 0.4); padding: 2px 8px; border-radius: 4px;
+    }
+    .eyebrow-brand { color: #cbd5e1; font-weight: 700; }
+    .sheet-title {
+      font-family: 'Lora', Georgia, serif; font-size: 19.5px; font-weight: 700;
+      line-height: 1.18; color: #ffffff;
+    }
+    .header-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
+    .action-btn {
+      border: 1px solid rgba(255, 255, 255, 0.25); background: #1e293b; color: #f8fafc;
+      font-family: inherit; font-size: 11.5px; font-weight: 800; padding: 6px 12px;
+      border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+      transition: all 0.15s ease;
+    }
+    .action-btn:hover { background: #0284c7; border-color: #7dd3fc; }
+    .action-btn.primary-listen { background: linear-gradient(135deg, #0284c7, #2563eb); border-color: #7dd3fc; }
+    .action-btn.speaking { background: #d97706; border-color: #fde68a; color: #ffffff; }
+    .action-btn.stop-btn {
+      background: rgba(239, 68, 68, 0.2); border-color: rgba(248, 113, 113, 0.5);
+      color: #fca5a5; padding: 6px 9px; display: none;
+    }
+    .story-rows {
+      flex: 1; min-height: 0; display: flex; flex-direction: column;
+      justify-content: space-between; gap: 0;
+    }
+    .story-row {
+      flex: 1; min-height: 0; display: grid;
+      grid-template-columns: 1fr 72px 1fr 72px 1fr; align-items: stretch;
+    }
+    .arrow-col {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 4px; padding: 0 2px;
+    }
+    .arrow-pill {
+      font-size: 8.3px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.03em;
+      color: #0f172a; background: #e2e8f0; border: 1.5px solid #94a3b8;
+      padding: 3px 5px; border-radius: 5px; text-align: center; line-height: 1.15;
+      transition: all 0.2s ease;
+    }
+    .arrow-pill.active-bridge, .row-turn-badge.active-bridge {
+      background: #f59e0b !important; color: #0f172a !important;
+      border-color: #b45309 !important; transform: scale(1.07);
+      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.28);
+    }
+    .arrow-svg { width: 28px; height: 18px; }
+    .row-turn-connector {
+      height: 22px; flex: 0 0 22px; position: relative;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .row-turn-svg { width: 100%; height: 22px; display: block; }
+    .row-turn-badge {
+      position: absolute; background: #fef3c7; color: #92400e; border: 1.5px solid #d97706;
+      font-size: 8.8px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      padding: 1.5px 10px; border-radius: 999px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08); transition: all 0.2s ease;
+    }
+    .story-card {
+      background: #ffffff; border: 2px solid #cbd5e1; border-top-width: 5px;
+      border-radius: 9px; display: flex; flex-direction: column; overflow: hidden;
+      cursor: pointer; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+      transition: box-shadow 0.18s ease, outline 0.18s ease, border-color 0.18s ease;
+    }
+    .story-card:hover { border-color: #94a3b8; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1); }
+    .story-card.active-reading, .takeaway-box.active-reading {
+      outline: 3.5px solid #f59e0b; box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.25);
+    }
+    .card-c1 { border-top-color: #0284c7; --accent: #0369a1; --accent-soft: #e0f2fe; }
+    .card-c2 { border-top-color: #d97706; --accent: #b45309; --accent-soft: #fef3c7; }
+    .card-c3 { border-top-color: #dc2626; --accent: #b91c1c; --accent-soft: #fee2e2; }
+    .card-c4 { border-top-color: #7c3aed; --accent: #6d28d9; --accent-soft: #ede9fe; }
+    .card-c5 { border-top-color: #0d9488; --accent: #0f766e; --accent-soft: #ccfbf1; }
+    .card-outcome {
+      border-color: #1e3a8a; border-top-width: 5px; border-top-color: #1e3a8a;
+      background: #f8fafc; --accent: #1e3a8a; --accent-soft: #dbeafe;
+    }
+    .card-top {
+      display: flex; flex-direction: column; gap: 3px; padding: 5px 9px 5px;
+      background: #f8fafc; border-bottom: 1px solid #e2e8f0; flex-shrink: 0;
+    }
+    .card-outcome .card-top { background: #eff6ff; border-bottom-color: #bfdbfe; }
+    .card-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    .step-badge {
+      height: 18px; padding: 0 6px; border-radius: 4px; background: var(--accent); color: #ffffff;
+      font-size: 9.2px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .step-badge.outcome-badge { background: #1e3a8a; color: #fde68a; }
+    .card-top-right { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+    .step-date {
+      font-size: 9.4px; font-weight: 800; background: var(--accent-soft); color: var(--accent);
+      padding: 1.5px 7px; border-radius: 999px; white-space: nowrap;
+    }
+    .card-speak-btn {
+      width: 19px; height: 19px; border-radius: 4px; border: 1px solid #cbd5e1;
+      background: #ffffff; color: #334155; font-size: 10px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; transition: all 0.15s ease;
+    }
+    .card-speak-btn:hover, .card-speak-btn.playing {
+      background: #f59e0b; border-color: #d97706; color: #0f172a;
+    }
+    .step-heading {
+      font-size: 12.6px; font-weight: 900; color: #0f172a; line-height: 1.18; white-space: nowrap;
+    }
+    .card-visual {
+      height: 112px; background: #0f172a; position: relative; overflow: hidden;
+      flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+    }
+    .card-visual.light-matte { background: #f8fafc; padding: 3px; }
+    .card-visual.caviglioli-visual { background: #f8fafc; padding: 0; height: 122px; border-bottom: 1px solid #e2e8f0; }
+    .caviglioli-svg { width: 100%; height: 100%; display: block; }
+    .caviglioli-svg g { opacity: 1 !important; }
+    .action-btn.focus-mode-btn {
+      background: #4f46e5; border-color: #818cf8; color: #eef2ff;
+    }
+    .action-btn.focus-mode-btn.is-active {
+      background: #f59e0b; border-color: #fde68a; color: #0f172a;
+    }
+    #focus-nav-bar {
+      display: none; align-items: center; justify-content: space-between; gap: 14px;
+      background: #0f172a; color: #f8fafc; border-radius: 10px; padding: 10px 16px;
+      margin-top: auto; flex-shrink: 0; border: 1.5px solid #334155;
+    }
+    .focus-nav-btn {
+      background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px;
+      padding: 7px 14px; font-size: 12.5px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: all 0.15s ease;
+    }
+    .focus-nav-btn:hover:not(:disabled) { background: #334155; border-color: #94a3b8; }
+    .focus-nav-btn.primary { background: #0284c7; border-color: #38bdf8; color: #ffffff; }
+    .focus-nav-btn.primary:hover:not(:disabled) { background: #0369a1; }
+    .focus-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .focus-dots { display: flex; align-items: center; gap: 8px; }
+    .focus-dot {
+      height: 26px; min-width: 26px; padding: 0 8px; border-radius: 999px;
+      border: 1.5px solid #475569; background: #1e293b; color: #cbd5e1;
+      font-size: 11px; font-weight: 800; cursor: pointer; transition: all 0.15s ease;
+    }
+    .focus-dot.is-current {
+      background: #f59e0b; border-color: #fde68a; color: #0f172a; transform: scale(1.06);
+    }
+    .focus-bridge-banner {
+      display: none; align-items: center; justify-content: center; gap: 8px;
+      background: #fef3c7; border: 1.5px solid #f59e0b; color: #92400e;
+      border-radius: 999px; padding: 4px 14px; font-size: 12px; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.05em; margin: 0 auto 8px; width: fit-content;
+    }
+    body.qs-focus-mode .story-rows {
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      flex: 1; gap: 6px;
+    }
+    body.qs-focus-mode .story-row {
+      display: contents;
+    }
+    body.qs-focus-mode .arrow-col,
+    body.qs-focus-mode .row-turn-connector,
+    body.qs-focus-mode .bottom-strip,
+    body.qs-focus-mode .story-card:not(.focus-current) {
+      display: none !important;
+    }
+    body.qs-focus-mode .story-card.focus-current {
+      width: 760px; max-width: 100%; border-width: 2.5px; border-top-width: 7px;
+      border-radius: 14px; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+      cursor: default;
+    }
+    body.qs-focus-mode .story-card.focus-current .card-top { padding: 12px 18px 10px; gap: 6px; }
+    body.qs-focus-mode .story-card.focus-current .step-badge { height: 24px; padding: 0 10px; font-size: 11.5px; }
+    body.qs-focus-mode .story-card.focus-current .step-date { font-size: 12px; padding: 3px 11px; }
+    body.qs-focus-mode .story-card.focus-current .card-speak-btn { width: 28px; height: 28px; font-size: 14px; }
+    body.qs-focus-mode .story-card.focus-current .step-heading { font-size: 21px; }
+    body.qs-focus-mode .story-card.focus-current .card-visual { height: 248px; }
+    body.qs-focus-mode .story-card.focus-current .card-visual.caviglioli-visual { height: 262px; }
+    body.qs-focus-mode .story-card.focus-current .stat-strip { font-size: 13px; padding: 6px 18px; }
+    body.qs-focus-mode .story-card.focus-current .card-body { padding: 16px 20px 18px; }
+    body.qs-focus-mode .story-card.focus-current .story-text { font-size: 17.5px; line-height: 1.5; }
+    body.qs-focus-mode #focus-nav-bar { display: flex; }
+    body.qs-focus-mode .focus-bridge-banner.is-visible { display: inline-flex; }
+    @media print {
+      #focus-nav-bar, .focus-bridge-banner { display: none !important; }
+      body.qs-focus-mode .story-rows { display: flex !important; flex-direction: column !important; align-items: stretch !important; }
+      body.qs-focus-mode .story-row { display: grid !important; }
+      body.qs-focus-mode .arrow-col,
+      body.qs-focus-mode .row-turn-connector,
+      body.qs-focus-mode .bottom-strip,
+      body.qs-focus-mode .story-card { display: flex !important; }
+      body.qs-test-me-active .qs-blank:not(.qs-revealed) {
+        background: #ffffff !important;
+        border: none !important;
+        border-bottom: 1.5px solid #0f172a !important;
+        border-radius: 0 !important;
+        color: #475569 !important;
+        padding: 0 7px !important;
+      }
+      body.qs-test-me-active .caviglioli-svg .svg-recall:not(.qs-revealed) {
+        filter: none !important;
+        opacity: 0.12 !important;
+      }
+    }
+    .action-btn.test-me-btn {
+      background: #065f46; border-color: #10b981; color: #ecfdf5;
+    }
+    .action-btn.test-me-btn.is-active {
+      background: #10b981; border-color: #6ee7b7; color: #052e16;
+    }
+    body.qs-test-me-active .qs-blank {
+      color: #92400e !important;
+      background: #fef3c7 !important;
+      border: 1.5px dashed #d97706 !important;
+      border-radius: 4px;
+      padding: 0 5px !important;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      cursor: pointer !important;
+      user-select: none;
+      transition: all 0.16s ease;
+    }
+    body.qs-test-me-active .qs-blank.qs-revealed {
+      color: #065f46 !important;
+      background: #d1fae5 !important;
+      border: 1.5px solid #10b981 !important;
+      letter-spacing: normal;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall {
+      filter: blur(4.2px);
+      cursor: pointer;
+      transition: filter 0.18s ease;
+    }
+    body.qs-test-me-active .caviglioli-svg .svg-recall.qs-revealed {
+      filter: none;
+      fill: #065f46 !important;
+    }
+    .card-visual .bg-blur {
+      position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px);
+      object-fit: cover; filter: blur(10px) brightness(0.42); pointer-events: none;
+    }
+    .card-visual img.archival-contain {
+      position: relative; z-index: 1; max-width: 100%; max-height: 100%;
+      width: auto; height: 100%; object-fit: contain; display: block;
+    }
+    .card-visual img.archival-landscape {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .stat-strip {
+      background: #f1f5f9; border-top: 1px solid #cbd5e1; border-bottom: 1px solid #e2e8f0;
+      color: #0f172a; font-size: 9.6px; font-weight: 800; padding: 2.5px 9px;
+      display: flex; align-items: center; gap: 5px; flex-shrink: 0; letter-spacing: 0.01em;
+      white-space: nowrap; overflow: hidden;
+    }
+    .stat-dot { width: 6.5px; height: 6.5px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+    .partition-visual {
+      background: #f8fafc; display: grid; grid-template-columns: 82px 1fr;
+      align-items: center; padding: 4px 8px; gap: 8px;
+    }
+    .partition-visual img {
+      width: 78px; height: 104px; object-fit: contain; background: #ffffff;
+      border: 1px solid #cbd5e1; border-radius: 4px;
+    }
+    .partition-bars { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .p-bar-title { font-size: 8.8px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; color: #0f766e; }
+    .split-track {
+      display: flex; height: 21px; border-radius: 5px; overflow: hidden;
+      border: 1.5px solid #0f172a; font-size: 9.2px; font-weight: 900; white-space: nowrap;
+    }
+    .split-jewish {
+      background: #ea580c; color: #ffffff; display: flex; align-items: center; justify-content: center; padding: 0 3px;
+    }
+    .split-arab {
+      background: repeating-linear-gradient(-45deg, #fef08a, #fef08a 5px, #fde047 5px, #fde047 10px);
+      color: #0f172a; display: flex; align-items: center; justify-content: center;
+      border-left: 1.5px solid #0f172a; padding: 0 3px;
+    }
+    .p-legend { font-size: 9.3px; line-height: 1.24; color: #1e293b; font-weight: 600; }
+    .card-body { padding: 6px 9px; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+    .story-text { font-size: 11.7px; line-height: 1.35; color: #1e293b; font-weight: 500; }
+    .story-text strong {
+      color: #0f172a; font-weight: 800; background: #fef9c3; padding: 0 1.5px; border-radius: 2px;
+    }
+    .bottom-strip { display: grid; grid-template-columns: 1.12fr 1.38fr; gap: 12px; flex-shrink: 0; }
+    .takeaway-box {
+      background: #eff6ff; border: 2px solid #1e3a8a; border-left-width: 6px; border-radius: 8px;
+      padding: 6px 11px; display: flex; flex-direction: column; justify-content: center; gap: 2px;
+      cursor: pointer; transition: outline 0.18s ease, box-shadow 0.18s ease;
+    }
+    .strip-label { font-size: 9px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.08em; color: #1e3a8a; }
+    .takeaway-text { font-size: 11.6px; line-height: 1.32; font-weight: 700; color: #0f172a; }
+    .vocab-box {
+      background: #ffffff; border: 2px solid #cbd5e1; border-radius: 8px; padding: 6px 10px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: center;
+    }
+    .vocab-item { border-left: 3px solid #f59e0b; padding-left: 7px; font-size: 10.3px; line-height: 1.24; color: #334155; }
+    .vocab-item strong { display: block; font-size: 11px; font-weight: 900; color: #0f172a; margin-bottom: 1px; }
+    .sheet-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 8.6px; color: #64748b; font-weight: 600; padding: 0 2px; flex-shrink: 0;
+    }
+    @media print {
+      html, body { background: #ffffff; width: auto; height: auto; overflow: visible; padding: 0; display: block; }
+      .mat-container {
+        transform: none !important; box-shadow: none; border: none; border-radius: 0;
+        background: #ffffff; width: 297mm; height: 210mm;
+      }
+      .sheet-header {
+        background: #ffffff !important; color: #0f172a !important;
+        border: 2px solid #0f172a !important; border-bottom: 4px solid #0f172a !important;
+      }
+      .sheet-title { color: #0f172a !important; }
+      .pill-dates { background: #f1f5f9 !important; color: #0f172a !important; border-color: #64748b !important; }
+      .eyebrow-brand { color: #334155 !important; }
+      .card-visual { background: #f1f5f9 !important; }
+      .card-visual .bg-blur { display: none !important; }
+      .story-text strong { background: none !important; text-decoration: underline; text-decoration-thickness: 1.5px; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body data-self-fit="true">
+  <main class="mat-container" id="visual-story-sheet">
+    <header class="sheet-header">
+      <div class="header-left">
+        <div class="eyebrow-row">
+          <span class="pill-kt">Part 4 • Lesson 15</span>
+          <span class="pill-dates">1926–1995</span>
+          <span class="eyebrow-brand">1-Page Quick Story • Tap Any Stage to Listen</span>
+        </div>
+        <h1 class="sheet-title" style="font-size:19.5px;">1926 General Strike &amp; Union Reform</h1>
+      </div>
+      <div class="header-actions no-print" style="flex-shrink:0; gap:6px;">
+        <button type="button" class="action-btn focus-mode-btn" id="btn-focus-mode" onclick="toggleFocusMode()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Zoom into one stage at a time — calm focus view for pupils or whiteboard">
+          <span id="focus-mode-icon">🎬</span> <span id="focus-mode-label">Step-by-Step</span>
+        </button>
+        <button type="button" class="action-btn test-me-btn" id="btn-test-me" onclick="toggleQuickStoryTestMe()" style="padding:5px 10px; font-size:11px; white-space:nowrap;" title="Hide 2 key terms per card with first-letter cues — tap to check your memory">
+          <span id="test-me-icon">🧠</span> <span id="test-me-label">Test Me</span>
+        </button>
+        <button type="button" class="action-btn primary-listen" id="btn-read-aloud" onclick="toggleFullStoryAudio()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
+          <span id="read-icon">🎙️</span> <span id="read-label">Listen</span>
+        </button>
+        <button type="button" class="action-btn stop-btn" id="btn-stop-aloud" onclick="stopAllAudio()" title="Stop Narration">
+          ⏹️
+        </button>
+        <button type="button" class="action-btn" onclick="window.print()" style="padding:5px 10px; font-size:11px; white-space:nowrap;">
+          🖨️ Print A4
+        </button>
+      </div>
+    </header>
+
+    <section class="story-rows" aria-label="Five lesson stages and final outcome">
+      <div class="focus-bridge-banner no-print" id="focus-bridge-banner"></div>
+      <div class="story-row">
+        <article class="story-card card-c1" id="card-0" onclick="jumpToStage(0)">
+          <div class="card-top">
+            <div class="card-meta-row">
+              <span class="step-badge">Stage 1</span>
+              <div class="card-top-right">
+                <span class="step-date">1925–Apr 1926</span>
+                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(0);" title="Listen from Stage 1">🔊</button>
+              </div>
+            </div>
+            <h2 class="step-heading">Coal Crisis &amp; Red Friday</h2>
+          </div>
+          <div class="card-visual">
+            <img class="bg-blur" src="/images/aqa_power_people/l15_banner_general_strike_1926.jpg" alt="" aria-hidden="true" />
+            <img class="archival-contain" src="/images/aqa_power_people/l15_banner_general_strike_1926.jpg" alt="Coal Crisis &amp; Red Friday" />
+          </div>
+          <div class="stat-strip">
+            <span class="stat-dot"></span>
+            <span>13% Cut · 9m Subsidy</span>
+          </div>
+          <div class="card-body">
+            <p class="story-text">Behind 1925’s Red Friday truce, Baldwin built OMS reserves before coal pay cuts sparked the <strong>General Strike (1926)</strong>.</p>
+          </div>
+        </article>
+        <div class="arrow-col" aria-hidden="true">
+          <span class="arrow-pill" id="bridge-1">Coal Crisis &amp;<br/>Red Friday</span>
+          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <article class="story-card card-c2" id="card-1" onclick="jumpToStage(1)">
+          <div class="card-top">
+            <div class="card-meta-row">
+              <span class="step-badge">Stage 2</span>
+              <div class="card-top-right">
+                <span class="step-date">4–12 May 1926</span>
+                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(1);" title="Listen from Stage 2">🔊</button>
+              </div>
+            </div>
+            <h2 class="step-heading">Nine Days of General Strike</h2>
+          </div>
+          <div class="card-visual caviglioli-visual">
+            <svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cause and effect diagram">
+      <rect width="320" height="112" fill="#f8fafc"/>
+      <rect x="8" y="6" width="304" height="16" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+      <text x="160" y="17.2" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#92400e" letter-spacing="0.6">KT 4.3 • NINE DAYS OF GENERAL STRIK</text>
+      <g>
+            <rect x="10" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+            <circle cx="52" cy="44" r="9.5" fill="#0f172a"/>
+            <text x="52" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">1</text>
+            <text class="" x="52" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Nine Days of…</text>
+            <text class="" x="52" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">4–12 May 1926</text>
+            <text x="52" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Trains, ports &amp; p…</text>
+          </g><path d="M 97 64 H 113 M 108 59 L 114 64 L 108 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
+            <rect x="118" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+            <circle cx="160" cy="44" r="9.5" fill="#334155"/>
+            <text x="160" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">2</text>
+            <text class="" x="160" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Key Trigger</text>
+            <text class="svg-recall" x="160" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">1.7m TUC Strikers…</text>
+            <text x="160" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">1.7m Strikers · 9…</text>
+          </g><path d="M 205 64 H 221 M 216 59 L 222 64 L 216 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
+            <rect x="226" y="28" width="84" height="74" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+            <circle cx="268" cy="44" r="9.5" fill="#1e3a8a"/>
+            <text x="268" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">3</text>
+            <text class="svg-recall" x="268" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Shift / Impact</text>
+            <text class="" x="268" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Even worse for th…</text>
+            <text x="268" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Actions of strike…</text>
+          </g>
+    </svg>
+          </div>
+          <div class="card-body">
+            <p class="story-text"><strong>1.7 million workers</strong> halted rail and docks, yet OMS volunteers kept supplies moving until cautious TUC leaders quit.</p>
+          </div>
+        </article>
+        <div class="arrow-col" aria-hidden="true">
+          <span class="arrow-pill" id="bridge-2">Nine Days<br/>(May 1926)</span>
+          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <article class="story-card card-c3" id="card-2" onclick="jumpToStage(2)">
+          <div class="card-top">
+            <div class="card-meta-row">
+              <span class="step-badge">Stage 3</span>
+              <div class="card-top-right">
+                <span class="step-date">1926–1946</span>
+                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(2);" title="Listen from Stage 3">🔊</button>
+              </div>
+            </div>
+            <h2 class="step-heading">Propaganda &amp; 1927 Act</h2>
+          </div>
+          <div class="card-visual">
+            <img class="bg-blur" src="/images/aqa_power_people/l12_b4_dock_strike_committee_1889.jpg" alt="" aria-hidden="true" />
+            <img class="archival-contain" src="/images/aqa_power_people/l12_b4_dock_strike_committee_1889.jpg" alt="Propaganda &amp; 1927 Act" />
+          </div>
+          <div class="stat-strip">
+            <span class="stat-dot"></span>
+            <span>British Gazette · 1927 Act</span>
+          </div>
+          <div class="card-body">
+            <p class="story-text">Fierce <strong>reactions</strong> saw Churchill’s <strong>British Gazette</strong> sway opinion before Baldwin passed the harsh <strong>1927 Trade Disputes Act</strong>.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="row-turn-connector" aria-hidden="true">
+        <svg class="row-turn-svg" viewBox="0 0 1087 22" preserveAspectRatio="none">
+          <path d="M 930 0 L 930 11 L 156 11 L 156 20" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4" />
+          <polygon points="156,22 150,15 162,15" fill="#d97706" />
+        </svg>
+        <span class="row-turn-badge" id="bridge-3">Propaganda &amp; 1927 Act</span>
+      </div>
+
+      <div class="story-row">
+        <article class="story-card card-c4" id="card-3" onclick="jumpToStage(3)">
+          <div class="card-top">
+            <div class="card-meta-row">
+              <span class="step-badge">Stage 4</span>
+              <div class="card-top-right">
+                <span class="step-date">1945–1979</span>
+                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(3);" title="Listen from Stage 4">🔊</button>
+              </div>
+            </div>
+            <h2 class="step-heading">1970s Surge &amp; Grunwick</h2>
+          </div>
+          <div class="card-visual caviglioli-visual">
+            <svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison diagram">
+    <rect width="320" height="112" fill="#f8fafc"/>
+    <rect x="8" y="8" width="148" height="96" rx="7" fill="#ffffff" stroke="#3b82f6" stroke-width="1.8"/>
+    <rect x="8" y="8" width="148" height="22" rx="6" fill="#1e40af"/>
+    <text x="82" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#ffffff">▲ CHALLENGERS / REFORM</text>
+    
+      <text class="svg-recall" x="16" y="46" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#1e3a8a">• 13m Unionists, Edwa…</text>
+      <text x="27" y="58" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">13m Unionists · Grunwick</text>
+      <text class="" x="16" y="76" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#1e3a8a">• Core Demand</text>
+      <text x="27" y="88" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">1974 miners topple Heat…</text>
+
+    <rect x="164" y="8" width="148" height="96" rx="7" fill="#ffffff" stroke="#ef4444" stroke-width="1.8"/>
+    <rect x="164" y="8" width="148" height="22" rx="6" fill="#dc2626"/>
+    <text x="238" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#ffffff">✗ CROWN / STATE RESPONSE</text>
+    
+      <text class="" x="172" y="46" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#991b1b">✗ Immediate Action</text>
+      <text x="183" y="58" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">Jayaben Desai’s Grunwic…</text>
+      <text class="svg-recall" x="172" y="76" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#991b1b">✗ Wider Constraint</text>
+      <text x="183" y="88" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">Winning power in 1979</text>
+  </svg>
+          </div>
+          <div class="card-body">
+            <p class="story-text"><strong>Jayaben Desai</strong> rallied twenty thousand pickets at Grunwick (1976–78) before 1979 Winter of Discontent backlash.</p>
+          </div>
+        </article>
+        <div class="arrow-col" aria-hidden="true">
+          <span class="arrow-pill" id="bridge-4">1970s Surge<br/>&amp; Grunwick</span>
+          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <article class="story-card card-c5" id="card-4" onclick="jumpToStage(4)">
+          <div class="card-top">
+            <div class="card-meta-row">
+              <span class="step-badge">Stage 5</span>
+              <div class="card-top-right">
+                <span class="step-date">1979–1995</span>
+                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(4);" title="Listen from Stage 5">🔊</button>
+              </div>
+            </div>
+            <h2 class="step-heading">Thatcher Reforms &amp; Miners</h2>
+          </div>
+          <div class="card-visual">
+            <img class="bg-blur" src="/images/aqa_power_people/ki_margaret_thatcher.jpg" alt="" aria-hidden="true" />
+            <img class="archival-contain" src="/images/aqa_power_people/ki_margaret_thatcher.jpg" alt="Thatcher Reforms &amp; Miners" />
+          </div>
+          <div class="stat-strip">
+            <span class="stat-dot"></span>
+            <span>Secret Ballots · 1984–85</span>
+          </div>
+          <div class="card-body">
+            <p class="story-text"><strong>Margaret Thatcher</strong>’s Employment Acts and coal stockpiles crushed 1984’s ballotless Miners’ Strike during <strong>trade union reform in the late 20th century</strong>.</p>
+          </div>
+        </article>
+        <div class="arrow-col" aria-hidden="true">
+          <span class="arrow-pill" id="bridge-5">Thatcher Laws<br/>&amp; Miners</span>
+          <svg class="arrow-svg" viewBox="0 0 28 18" fill="none"><path d="M2 9h22m0 0l-6-6m6 6l-6 6" stroke="#1e3a8a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <article class="story-card card-outcome" id="card-5" onclick="jumpToStage(5)">
+          <div class="card-top">
+            <div class="card-meta-row">
+              <span class="step-badge outcome-badge">Stage 6</span>
+              <div class="card-top-right">
+                <span class="step-date">AQA 8145/2A/B • KT 4.3</span>
+                <button type="button" class="card-speak-btn no-print" onclick="event.stopPropagation(); jumpToStage(5);" title="Listen from Stage 6">🔊</button>
+              </div>
+            </div>
+            <h2 class="step-heading">AQA Paper 2A Exam &amp; Factor Link</h2>
+          </div>
+          <div class="card-visual caviglioli-visual">
+            <svg class="caviglioli-svg" viewBox="0 0 320 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cause and effect diagram">
+      <rect width="320" height="112" fill="#f8fafc"/>
+      <rect x="8" y="6" width="304" height="16" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+      <text x="160" y="17.2" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#92400e" letter-spacing="0.6">AQA PAPER 2A (8145/2A/B) TARIFF LINK</text>
+      <g>
+            <rect x="10" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+            <circle cx="52" cy="44" r="9.5" fill="#0f172a"/>
+            <text x="52" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">1</text>
+            <text class="" x="52" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Q1 (8m)</text>
+            <text class="" x="52" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Source utility</text>
+            <text x="52" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Content + Date</text>
+          </g><path d="M 97 64 H 113 M 108 59 L 114 64 L 108 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
+            <rect x="118" y="28" width="84" height="74" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+            <circle cx="160" cy="44" r="9.5" fill="#334155"/>
+            <text x="160" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">2</text>
+            <text class="" x="160" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Q2 / Q3</text>
+            <text class="svg-recall" x="160" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Significance /</text>
+            <text x="160" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">Compare 2 eras</text>
+          </g><path d="M 205 64 H 221 M 216 59 L 222 64 L 216 69" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g>
+            <rect x="226" y="28" width="84" height="74" rx="7" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+            <circle cx="268" cy="44" r="9.5" fill="#1e3a8a"/>
+            <text x="268" y="47.4" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="900" fill="#ffffff">3</text>
+            <text class="svg-recall" x="268" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.8" font-weight="900" fill="#0f172a">Q4 (16+4)</text>
+            <text class="" x="268" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">3+ AQA Factors</text>
+            <text x="268" y="94" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.2" font-weight="700" fill="#475569">2+ Parts Verdict</text>
+          </g>
+    </svg>
+          </div>
+          <div class="card-body">
+            <p class="story-text">Link <strong>Coal Crisis & Red Friday</strong> through to <strong>Thatcher Reforms & 1984–85…</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <nav id="focus-nav-bar" class="no-print" aria-label="Step-by-Step stage navigation">
+      <button type="button" class="focus-nav-btn" id="focus-btn-prev" onclick="stepFocusStage(-1)">← Previous</button>
+      <div class="focus-dots" id="focus-dots">
+        <button type="button" class="focus-dot is-current" data-focus-idx="0" onclick="setFocusStage(0)">1</button><button type="button" class="focus-dot" data-focus-idx="1" onclick="setFocusStage(1)">2</button><button type="button" class="focus-dot" data-focus-idx="2" onclick="setFocusStage(2)">3</button><button type="button" class="focus-dot" data-focus-idx="3" onclick="setFocusStage(3)">4</button><button type="button" class="focus-dot" data-focus-idx="4" onclick="setFocusStage(4)">5</button><button type="button" class="focus-dot" data-focus-idx="5" onclick="setFocusStage(5)">⚡</button>
+      </div>
+      <button type="button" class="focus-nav-btn primary" id="focus-btn-next" onclick="stepFocusStage(1)">Next Stage →</button>
+    </nav>
+
+    <section class="bottom-strip">
+      <div class="takeaway-box" id="takeaway-box" onclick="jumpToStage(6)">
+        <span class="strip-label">💡 The Big Story in One Sentence</span>
+        <p class="takeaway-text">Advance state preparation, media framing, union splits, and anti-strike statutes broke both the 1926 General Strike and 1984–85 Miners’ Strike.</p>
+      </div>
+      <div class="vocab-box" aria-label="Three key words">
+        <div class="vocab-item">
+          <strong>Red Friday (1925)</strong>
+          July 1925 government coal subsidy that delayed conflict for nine months while ministers prepared OMS plans.
+        </div>
+        <div class="vocab-item">
+          <strong>General Strike (1926)</strong>
+          Nine-day May 1926 walkout by 1.7 million TUC workers supporting coal miners facing pay cuts.
+        </div>
+        <div class="vocab-item">
+          <strong>Organisation for the Maintenance of Supplies</strong>
+          Government body created in 1925 to stockpile fuel and recruit middle-class strikebreaking volunteers.
+        </div>
+        <div class="vocab-item">
+          <strong>1927 Trade Disputes Act</strong>
+          Conservative statute banning sympathy strikes and cutting automatic trade-union political funding to Labour.
+        </div>
+        <div class="vocab-item">
+          <strong>Jayaben Desai (Grunwick)</strong>
+          Inspirational South Asian strike leader at Willesden’s Grunwick plant (1976–78) fighting for union recognition.
+        </div>
+        <div class="vocab-item">
+          <strong>Winter of Discontent</strong>
+          Bitter 1978–79 wave of public-sector strikes whose uncollected rubbish boosted Margaret Thatcher’s 1979 win.
+        </div>
+      </div>
+    </section>
+
+    <footer class="sheet-footer">
+      <span>The History Revision Hub • Britain: Power and the people: c1170 to the present day (Part 4 • Lesson 15)</span>
+      <span>Authentic Archival Sources: </span>
+    </footer>
+  </main>
+
+  <script>
+    function fitSheetToViewport() {
+      const sheet = document.getElementById('visual-story-sheet');
+      if (!sheet) return;
+      const pad = 16;
+      const availW = Math.max(320, window.innerWidth - pad);
+      const availH = Math.max(240, window.innerHeight - pad);
+      const scale = Math.min(availW / 1123, availH / 794, 1.18);
+      sheet.style.transform = `scale(${scale.toFixed(4)})`;
+    }
+    window.addEventListener('resize', fitSheetToViewport);
+    window.addEventListener('DOMContentLoaded', fitSheetToViewport);
+    fitSheetToViewport();
+
+    const AUDIO_STEPS = [
+      { src: null, text: "Behind 1925s Red Friday truce, Baldwin assembled OMS reserves before the 1926 coal strike.", cardId: 'card-0', bridgeId: null, bridgeHoldMs: 0 },
+      { src: null, text: "One point seven million strikers stopped rail and docks before cautious TUC leaders surrendered.", cardId: 'card-1', bridgeId: 'bridge-1', bridgeHoldMs: 1900 },
+      { src: null, text: "Churchills British Gazette shaped opinion before Baldwin passed the 1927 Trade Disputes Act.", cardId: 'card-2', bridgeId: 'bridge-2', bridgeHoldMs: 1900 },
+      { src: null, text: "Jayaben Desai rallied twenty thousand pickets at Grunwick before Winter of Discontent backlash.", cardId: 'card-3', bridgeId: 'bridge-3', bridgeHoldMs: 2300 },
+      { src: null, text: "Thatchers Employment Acts and coal stocks broke the ballotless 1984–85 Miners Strike.", cardId: 'card-4', bridgeId: 'bridge-4', bridgeHoldMs: 2100 },
+      { src: null, text: "Exam Link for KT 4.3. Link Coal Crisis & Red Friday through to Thatcher Reforms & 1984–85… using AQA's factors and exact dates.", cardId: 'card-5', bridgeId: 'bridge-5', bridgeHoldMs: 2100 },
+      { src: null, text: "State preparation, media control, union splits, and strict statutes broke strikes in 1926 and 1985.", cardId: 'takeaway-box', bridgeId: null, bridgeHoldMs: 0 },
+    ];
+
+    const player = new Audio();
+    player.preload = 'none';
+    let mode = 'idle';
+    let usingSynth = false;
+    let currentStepIdx = 0;
+    let bridgeTimer = null;
+
+    function clearVisualHighlights() {
+      if (bridgeTimer) {
+        clearTimeout(bridgeTimer);
+        bridgeTimer = null;
+      }
+      document.querySelectorAll('.story-card, .takeaway-box').forEach((el) => el.classList.remove('active-reading'));
+      document.querySelectorAll('.arrow-pill, .row-turn-badge').forEach((el) => el.classList.remove('active-bridge'));
+      document.querySelectorAll('.card-speak-btn').forEach((el) => el.classList.remove('playing'));
+    }
+
+    function updateHeaderButtons() {
+      const btnMain = document.getElementById('btn-read-aloud');
+      const icon = document.getElementById('read-icon');
+      const label = document.getElementById('read-label');
+      const btnStop = document.getElementById('btn-stop-aloud');
+      if (!btnMain || !icon || !label || !btnStop) return;
+
+      if (mode === 'playing') {
+        btnMain.classList.add('speaking');
+        icon.textContent = '⏸️';
+        label.textContent = 'Pause Story';
+        btnStop.style.display = 'inline-flex';
+      } else if (mode === 'paused') {
+        btnMain.classList.add('speaking');
+        icon.textContent = '▶️';
+        label.textContent = 'Resume Story';
+        btnStop.style.display = 'inline-flex';
+      } else {
+        btnMain.classList.remove('speaking');
+        icon.textContent = '🎙️';
+        label.textContent = 'Listen to Story';
+        btnStop.style.display = 'none';
+      }
+    }
+
+    function applyStepHighlight(idx, skipBridgeLead) {
+      clearVisualHighlights();
+      const step = AUDIO_STEPS[idx];
+      if (!step) return;
+      if (qsFocusMode && idx < FOCUS_COUNT) {
+        setFocusStage(idx);
+      }
+      const cardEl = document.getElementById(step.cardId);
+      const cardBtns = document.querySelectorAll('.card-speak-btn');
+      if (idx < cardBtns.length) cardBtns[idx].classList.add('playing');
+
+      if (!skipBridgeLead && step.bridgeId) {
+        const bEl = document.getElementById(step.bridgeId);
+        if (bEl) bEl.classList.add('active-bridge');
+        bridgeTimer = setTimeout(() => {
+          if (bEl) bEl.classList.remove('active-bridge');
+          if (cardEl) cardEl.classList.add('active-reading');
+        }, step.bridgeHoldMs);
+      } else if (cardEl) {
+        cardEl.classList.add('active-reading');
+      }
+    }
+
+    function speakFallbackStep(idx) {
+      const step = AUDIO_STEPS[idx];
+      if (!step || !('speechSynthesis' in window) || !step.text) {
+        stopAllAudio();
+        return;
+      }
+      usingSynth = true;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(step.text);
+      utter.lang = 'en-GB';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        if (mode === 'playing' && currentStepIdx === idx) {
+          playStepAt(idx + 1, false);
+        }
+      };
+      utter.onerror = () => stopAllAudio();
+      window.speechSynthesis.speak(utter);
+    }
+
+    function playStepAt(idx, jumpedDirectly) {
+      if (idx < 0 || idx >= AUDIO_STEPS.length) {
+        stopAllAudio();
+        return;
+      }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
+      currentStepIdx = idx;
+      mode = 'playing';
+      usingSynth = false;
+      updateHeaderButtons();
+      applyStepHighlight(idx, Boolean(jumpedDirectly));
+
+      const step = AUDIO_STEPS[idx];
+      if (!step.src) {
+        speakFallbackStep(idx);
+        return;
+      }
+      player.onended = () => {
+        if (mode === 'playing') {
+          playStepAt(idx + 1, false);
+        }
+      };
+      player.onerror = () => speakFallbackStep(idx);
+      const isLocalHost =
+        typeof location !== 'undefined' &&
+        (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+      player.src =
+        !isLocalHost && String(step.src || '').startsWith('/audio/')
+          ? 'https://media.historyrevisionhub.co.uk' + step.src
+          : step.src;
+      player.play().catch(() => speakFallbackStep(idx));
+    }
+
+    function jumpToStage(targetIdx) {
+      if (mode === 'playing' && currentStepIdx === targetIdx) {
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
+        mode = 'paused';
+        updateHeaderButtons();
+        return;
+      }
+      if (mode === 'paused' && currentStepIdx === targetIdx) {
+        mode = 'playing';
+        updateHeaderButtons();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(targetIdx));
+        return;
+      }
+      playStepAt(targetIdx, true);
+    }
+
+    function toggleFullStoryAudio() {
+      if (mode === 'playing') {
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.pause();
+        else player.pause();
+        mode = 'paused';
+        updateHeaderButtons();
+      } else if (mode === 'paused') {
+        mode = 'playing';
+        updateHeaderButtons();
+        if (usingSynth && 'speechSynthesis' in window) window.speechSynthesis.resume();
+        else player.play().catch(() => speakFallbackStep(currentStepIdx));
+      } else {
+        playStepAt(0, false);
+      }
+    }
+
+    function stopAllAudio() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      player.pause();
+      player.currentTime = 0;
+      player.onended = null;
+      usingSynth = false;
+      mode = 'idle';
+      currentStepIdx = 0;
+      clearVisualHighlights();
+      updateHeaderButtons();
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (qsFocusMode) {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          stepFocusStage(1);
+          return;
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          stepFocusStage(-1);
+          return;
+        } else if (e.key === 'Escape') {
+          toggleFocusMode(false);
+          return;
+        }
+      }
+      if (mode === 'idle') return;
+      if (e.key === ' ') {
+        e.preventDefault();
+        toggleFullStoryAudio();
+      } else if (e.key === 'ArrowDown' || (e.key === 'ArrowRight' && e.altKey)) {
+        e.preventDefault();
+        playStepAt(Math.min(AUDIO_STEPS.length - 1, currentStepIdx + 1), true);
+      } else if (e.key === 'ArrowUp' || (e.key === 'ArrowLeft' && e.altKey)) {
+        e.preventDefault();
+        playStepAt(Math.max(0, currentStepIdx - 1), true);
+      }
+    });
+
+    const FOCUS_BRIDGES = ["Coal Crisis & Red Friday","Nine Days (May 1926)","Propaganda & 1927 Act","1970s Surge & Grunwick","Thatcher Laws & Miners"];
+    const FOCUS_COUNT = 6;
+    let qsFocusMode = false;
+    let qsFocusIdx = 0;
+
+    function setFocusStage(idx) {
+      qsFocusIdx = Math.max(0, Math.min(FOCUS_COUNT - 1, idx));
+      document.querySelectorAll('.story-card').forEach((card, i) => {
+        card.classList.toggle('focus-current', i === qsFocusIdx);
+      });
+      document.querySelectorAll('.focus-dot').forEach((dot, i) => {
+        dot.classList.toggle('is-current', i === qsFocusIdx);
+      });
+      const prevBtn = document.getElementById('focus-btn-prev');
+      const nextBtn = document.getElementById('focus-btn-next');
+      if (prevBtn) prevBtn.disabled = qsFocusIdx === 0;
+      if (nextBtn) {
+        nextBtn.disabled = qsFocusIdx >= FOCUS_COUNT - 1;
+        nextBtn.textContent = qsFocusIdx >= FOCUS_COUNT - 1 ? 'Story Complete ✓' : 'Next Stage →';
+      }
+      const banner = document.getElementById('focus-bridge-banner');
+      if (banner) {
+        if (qsFocusIdx > 0 && FOCUS_BRIDGES[qsFocusIdx - 1]) {
+          banner.textContent = '↳ Because of previous stage: ' + FOCUS_BRIDGES[qsFocusIdx - 1];
+          banner.classList.add('is-visible');
+        } else {
+          banner.classList.remove('is-visible');
+        }
+      }
+    }
+
+    function stepFocusStage(delta) {
+      const next = Math.max(0, Math.min(FOCUS_COUNT - 1, qsFocusIdx + delta));
+      setFocusStage(next);
+      if (mode === 'playing') {
+        playStepAt(next, true);
+      }
+    }
+
+    function toggleFocusMode(forceState) {
+      qsFocusMode = typeof forceState === 'boolean' ? forceState : !qsFocusMode;
+      document.body.classList.toggle('qs-focus-mode', qsFocusMode);
+      const btn = document.getElementById('btn-focus-mode');
+      const lbl = document.getElementById('focus-mode-label');
+      if (btn) btn.classList.toggle('is-active', qsFocusMode);
+      if (lbl) lbl.textContent = qsFocusMode ? 'Show All 6' : 'Step-by-Step';
+      if (qsFocusMode) {
+        setFocusStage(Math.min(currentStepIdx, FOCUS_COUNT - 1));
+      }
+    }
+    window.toggleFocusMode = toggleFocusMode;
+    window.setFocusStage = setFocusStage;
+    window.stepFocusStage = stepFocusStage;
+
+    let qsTestMeActive = false;
+    function makeFirstLetterCue(str) {
+      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or']);
+      const words = String(str || '').trim().split(/\s+/).filter(Boolean);
+      return words
+        .map((w) => {
+          const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
+          if (!m) return w;
+          const [, pre, core, post] = m;
+          if (KEEP.has(core.toLowerCase()) || core.length <= 2 && !/^\d+$/.test(core)) return w;
+          if (/^\d/.test(core)) {
+            const pct = core.endsWith('%') ? '%' : '';
+            if (core.length === 1) return pre + '?' + post;
+            return pre + core[0] + '••' + pct + post;
+          }
+          return pre + core[0] + '•••' + post;
+        })
+        .join(' ');
+    }
+    function setQuickStoryTestMe(enabled) {
+      qsTestMeActive = Boolean(enabled);
+      document.body.classList.toggle('qs-test-me-active', qsTestMeActive);
+      const btn = document.getElementById('btn-test-me');
+      const lbl = document.getElementById('test-me-label');
+      const ico = document.getElementById('test-me-icon');
+      if (btn) btn.classList.toggle('is-active', qsTestMeActive);
+      if (lbl) lbl.textContent = qsTestMeActive ? 'Show All' : 'Test Me';
+      if (ico) ico.textContent = qsTestMeActive ? '👁️' : '🧠';
+
+      document.querySelectorAll('.story-card').forEach((card) => {
+        const terms = Array.from(card.querySelectorAll('.story-text strong, .story-text b'));
+        const maskedAnswers = [];
+        terms.forEach((el, idx) => {
+          if (!el.dataset.qsOrig) el.dataset.qsOrig = el.textContent;
+          if (qsTestMeActive && idx < 2) {
+            el.classList.add('qs-blank');
+            el.classList.remove('qs-revealed');
+            el.textContent = makeFirstLetterCue(el.dataset.qsOrig);
+            const cleanAns = el.dataset.qsOrig.replace(/[^A-Za-z0-9\s]/g, '').trim().toLowerCase();
+            if (cleanAns.length >= 4) maskedAnswers.push(cleanAns);
+          } else {
+            el.classList.remove('qs-blank', 'qs-revealed');
+            el.textContent = el.dataset.qsOrig;
+          }
+        });
+        // Auto-prevent SVG giveaways: if any visible SVG text repeats a masked prose answer, blur it too
+        card.querySelectorAll('.caviglioli-svg text').forEach((tEl) => {
+          if (qsTestMeActive && maskedAnswers.length > 0 && !tEl.classList.contains('svg-recall')) {
+            const txt = String(tEl.textContent || '').replace(/[^A-Za-z0-9\s]/g, '').toLowerCase();
+            if (maskedAnswers.some((ans) => txt.includes(ans))) {
+              tEl.classList.add('svg-recall', 'svg-auto-recall');
+            }
+          } else if (!qsTestMeActive && tEl.classList.contains('svg-auto-recall')) {
+            tEl.classList.remove('svg-recall', 'svg-auto-recall', 'qs-revealed');
+          }
+        });
+      });
+      if (!qsTestMeActive) {
+        document.querySelectorAll('.svg-recall.qs-revealed').forEach((el) => el.classList.remove('qs-revealed'));
+      }
+    }
+    function toggleQuickStoryTestMe() {
+      setQuickStoryTestMe(!qsTestMeActive);
+    }
+    window.setQuickStoryTestMe = setQuickStoryTestMe;
+
+    document.addEventListener('click', (ev) => {
+      if (!qsTestMeActive) return;
+      const blank = ev.target.closest('.qs-blank');
+      if (blank) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        const nowRevealed = blank.classList.toggle('qs-revealed');
+        blank.textContent = nowRevealed ? blank.dataset.qsOrig : makeFirstLetterCue(blank.dataset.qsOrig);
+        return;
+      }
+      const svgRec = ev.target.closest('.svg-recall');
+      if (svgRec) {
+        ev.stopPropagation();
+        ev.preventDefault();
+        svgRec.classList.toggle('qs-revealed');
+      }
+    }, true);
+
+    window.addEventListener('beforeunload', stopAllAudio);
+  </script>
+</body>
+</html>
