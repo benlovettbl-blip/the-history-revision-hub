@@ -1199,3 +1199,87 @@ dialog.hh-cai-dialog::backdrop {
     grid-template-columns: 1fr;
   }
 }
+
+/* Perspective Pair Dual-Voice Primary Extracts inside Evidence Dossier */
+.hh-cai-pp-wrap {
+  margin: 10px 0 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hh-cai-pp-framing {
+  margin: 0;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border-left: 3px solid #6366f1;
+  border-radius: 6px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: #334155;
+}
+
+.hh-cai-pp-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.hh-cai-pp-side {
+  background: #fdfbf7;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.hh-cai-pp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.hh-cai-pp-badge {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #4338ca;
+  background: #eef2ff;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.hh-cai-pp-date {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.hh-cai-pp-title {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+.hh-cai-pp-quote {
+  margin: 0 0 6px;
+  padding: 8px 10px;
+  background: #ffffff;
+  border-left: 3px solid #cbd5e1;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: #1e293b;
+}
+
+.hh-cai-pp-prov {
+  margin: 0;
+  font-size: 0.74rem;
+  color: #64748b;
+  font-style: italic;
+}

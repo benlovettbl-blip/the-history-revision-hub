@@ -12,6 +12,16 @@ import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import { shareResearchLabCase } from './engine/share_utils.js';
+import {
+  LAB_CHANGELOG_NOTES,
+  NEXT_EXPERIMENT_PROPOSALS,
+  fetchLabPublicStats,
+  getSavedExperimentVote,
+  isLabFeedbackAllowed,
+  renderLabFeedbackStripHtml,
+  bindLabFeedbackContainer,
+  submitLabVote,
+} from './engine/lab_feedback_widget.js';
 
 const CAI_STORAGE_PREFIX = 'hh_cai_completed_v1_';
 const HCUT_STORAGE_PREFIX = 'hh_hcut_completed_v1_';
@@ -229,6 +239,65 @@ export async function renderResearchLabsGallery(options = {}) {
   };
 
   let xarchFetchRequested = false;
+  let liveLabStats = { totalSignals: 0, byLab: {}, votes: {} };
+  const feedbackAllowed = isLabFeedbackAllowed();
+
+  const hydrateLiveLabStats = () => {
+    const signalsBadge = container.querySelector('[data-rlab-signals-badge]');
+    const signalsCountEl = container.querySelector('[data-rlab-signals-count]');
+    const totalSignals = Number(liveLabStats?.totalSignals || 0);
+    if (signalsBadge && signalsCountEl) {
+      signalsBadge.hidden = totalSignals <= 0;
+      if (totalSignals > 0) {
+        signalsCountEl.textContent = `${totalSignals.toLocaleString()} tester signal${totalSignals === 1 ? '' : 's'} logged`;
+      }
+    }
+
+    const ballotList = container.querySelector('[data-rlab-ballot-list]');
+    if (!ballotList) return;
+    const votes = liveLabStats?.votes || {};
+    const totalVotes = NEXT_EXPERIMENT_PROPOSALS.reduce(
+      (sum, p) => sum + Number(votes[p.id] || 0),
+      0,
+    );
+    const savedVote = getSavedExperimentVote();
+    ballotList.querySelectorAll('[data-rlab-ballot-card]').forEach((card) => {
+      const pid = card.dataset.rlabBallotCard;
+      const count = Number(votes[pid] || 0);
+      const pct = totalVotes > 0 ? Math.round((count / totalVotes) * 100) : 0;
+      const countEl = card.querySelector('[data-rlab-vote-count]');
+      const fillEl = card.querySelector('[data-rlab-vote-fill]');
+      const btnEl = card.querySelector('[data-rlab-vote-proposal]');
+      if (countEl) {
+        countEl.textContent =
+          totalVotes > 0 ? `${count.toLocaleString()} (${pct}%)` : `${count.toLocaleString()} votes`;
+      }
+      if (fillEl) {
+        fillEl.style.width = `${pct}%`;
+      }
+      const isPicked = savedVote === pid;
+      card.classList.toggle('is-voted', isPicked);
+      if (btnEl) {
+        btnEl.setAttribute('aria-pressed', isPicked ? 'true' : 'false');
+        btnEl.disabled = Boolean(savedVote);
+        btnEl.innerHTML = isPicked
+          ? '<i class="fa-solid fa-check" aria-hidden="true"></i><span>Voted</span>'
+          : '<i class="fa-solid fa-thumbs-up" aria-hidden="true"></i><span>Vote Next</span>';
+      }
+    });
+  };
+
+  if (feedbackAllowed) {
+    fetchLabPublicStats()
+      .then((stats) => {
+        if (stats) {
+          liveLabStats = stats;
+          hydrateLiveLabStats();
+        }
+      })
+      .catch(() => {});
+  }
+
   const ensureXarchLoaded = () => {
     if (filterState.xarchData || filterState.xarchLoading || xarchFetchRequested) return;
     xarchFetchRequested = true;
@@ -727,6 +796,110 @@ export async function renderResearchLabsGallery(options = {}) {
         : '';
 
     const xarchPoolBadge = filterState.xarchData ? xarchSources.length.toLocaleString() : '2,056';
+    const activeLabSlug = isXarchTab
+      ? 'cross-archive'
+      : isHcutTab
+        ? 'historians-cut'
+        : 'evidence-audit';
+    const savedVote = getSavedExperimentVote();
+    const totalSignals = Number(liveLabStats?.totalSignals || 0);
+    const votesMap = liveLabStats?.votes || {};
+    const totalBallotVotes = NEXT_EXPERIMENT_PROPOSALS.reduce(
+      (sum, p) => sum + Number(votesMap[p.id] || 0),
+      0,
+    );
+
+    const labNotesDrawerHtml = `
+      <details class="hh-rlab-notes-drawer">
+        <summary>
+          <span class="hh-rlab-notes-summary-left">
+            <i class="fa-solid fa-wrench" aria-hidden="true"></i>
+            <strong>Lab Notes: Shaped by Testers</strong>
+            <span class="hh-rlab-notes-pill">Recent Updates</span>
+          </span>
+          <span class="hh-rlab-notes-hint">View what changed</span>
+        </summary>
+        <div class="hh-rlab-notes-body">
+          ${LAB_CHANGELOG_NOTES.map(
+            (item) => `
+              <div class="hh-rlab-note-item">
+                <span class="hh-rlab-note-meta">${escHtml(item.date)} · ${escHtml(item.tag)}</span>
+                <p>${escHtml(item.note)}</p>
+              </div>
+            `,
+          ).join('')}
+        </div>
+      </details>
+    `;
+
+    const rdFooterHtml = feedbackAllowed
+      ? `
+        <section class="hh-rlab-rd-footer" aria-label="Open History R&amp;D Feedback and Experiment Ballot">
+          ${renderLabFeedbackStripHtml({
+            labId: activeLabSlug,
+            caseId: '',
+            title: `How is ${heroTitle} working for you?`,
+          })}
+
+          <section id="hh-rlab-next-ballot" class="hh-rlab-ballot-section" aria-labelledby="hh-rlab-ballot-title">
+            <div class="hh-rlab-ballot-head">
+              <div>
+                <span class="hh-rlab-fb-pill">Public R&amp;D Ballot · 1 Tap</span>
+                <h2 id="hh-rlab-ballot-title" class="hh-rlab-ballot-title">Vote on the Next History Lab</h2>
+                <p class="hh-rlab-ballot-sub">
+                  Pick the prototype you want us to build and open for testing next. Anonymous counter only — zero login or personal data.
+                </p>
+              </div>
+              <div class="hh-rlab-ballot-status" data-rlab-ballot-status role="status" aria-live="polite">
+                ${savedVote ? 'Thanks — your anonymous vote is counted.' : ''}
+              </div>
+            </div>
+
+            <div class="hh-rlab-ballot-grid" data-rlab-ballot-list>
+              ${NEXT_EXPERIMENT_PROPOSALS.map((prop) => {
+                const count = Number(votesMap[prop.id] || 0);
+                const pct = totalBallotVotes > 0 ? Math.round((count / totalBallotVotes) * 100) : 0;
+                const isPicked = savedVote === prop.id;
+                return `
+                  <article class="hh-rlab-ballot-card ${isPicked ? 'is-voted' : ''}" data-rlab-ballot-card="${escHtml(prop.id)}">
+                    <div class="hh-rlab-ballot-card-top">
+                      <span class="hh-rlab-ballot-icon" aria-hidden="true">
+                        <i class="fa-solid ${escHtml(prop.icon)}"></i>
+                      </span>
+                      <span class="hh-rlab-ballot-stage">${escHtml(prop.badge)}</span>
+                    </div>
+                    <h3 class="hh-rlab-ballot-card-title">${escHtml(prop.title)}</h3>
+                    <p class="hh-rlab-ballot-card-desc">${escHtml(prop.summary)}</p>
+                    <div class="hh-rlab-ballot-meter-wrap">
+                      <div class="hh-rlab-ballot-meter" aria-hidden="true">
+                        <div class="hh-rlab-ballot-fill" data-rlab-vote-fill style="width:${pct}%"></div>
+                      </div>
+                      <span class="hh-rlab-ballot-count" data-rlab-vote-count>
+                        ${totalBallotVotes > 0 ? `${count.toLocaleString()} (${pct}%)` : `${count.toLocaleString()} votes`}
+                      </span>
+                    </div>
+                    <button
+                      type="button"
+                      class="hh-rlab-ballot-btn"
+                      data-rlab-vote-proposal="${escHtml(prop.id)}"
+                      aria-pressed="${isPicked ? 'true' : 'false'}"
+                      ${savedVote ? 'disabled' : ''}
+                    >
+                      ${
+                        isPicked
+                          ? '<i class="fa-solid fa-check" aria-hidden="true"></i><span>Voted</span>'
+                          : '<i class="fa-solid fa-thumbs-up" aria-hidden="true"></i><span>Vote Next</span>'
+                      }
+                    </button>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </section>
+        </section>
+      `
+      : '';
+
     const loadMoreHtml =
       isXarchTab && filtered.length > visibleXarchSlice.length
         ? `
@@ -744,14 +917,37 @@ export async function renderResearchLabsGallery(options = {}) {
         <header class="hh-rlab-hero ${isXarchTab ? 'is-xarch' : ''}">
           <div class="hh-rlab-hero-inner">
             <div class="hh-rlab-kicker-row">
-              <span class="hh-rlab-kicker">
-                <i class="fa-solid fa-flask-vial" aria-hidden="true"></i>
-                Research Labs · Historical Investigation Studio
-              </span>
-              <span class="hh-rlab-progress-badge">
-                <i class="fa-solid fa-award" aria-hidden="true"></i>
-                ${heroProgress}
-              </span>
+              <div class="hh-rlab-kicker-group">
+                <span class="hh-rlab-kicker">
+                  <i class="fa-solid fa-flask-vial" aria-hidden="true"></i>
+                  Research Labs · Open History R&amp;D
+                </span>
+                <span class="hh-rlab-public-pill">
+                  <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                  Public Beta · No Login Needed
+                </span>
+                <span class="hh-rlab-signals-badge" data-rlab-signals-badge ${totalSignals > 0 ? '' : 'hidden'}>
+                  <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                  <span data-rlab-signals-count>${totalSignals.toLocaleString()} tester signal${totalSignals === 1 ? '' : 's'} logged</span>
+                </span>
+              </div>
+              <div class="hh-rlab-hero-actions">
+                <span class="hh-rlab-progress-badge">
+                  <i class="fa-solid fa-award" aria-hidden="true"></i>
+                  ${heroProgress}
+                </span>
+                <button
+                  type="button"
+                  class="hh-rlab-hero-share-btn"
+                  data-rlab-share-hub
+                  data-rlab-share-lab="${escHtml(activeLabSlug)}"
+                  data-rlab-share-title="${escHtml(heroTitle)}"
+                  title="Copy public link to this Research Lab"
+                >
+                  <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+                  <span>Share Lab</span>
+                </button>
+              </div>
             </div>
             <h1 id="hh-rlab-hero-title" class="hh-rlab-hero-title">
               ${heroTitle}
@@ -759,6 +955,17 @@ export async function renderResearchLabsGallery(options = {}) {
             <p class="hh-rlab-hero-sub">
               ${heroSubtitle}
             </p>
+            ${
+              feedbackAllowed
+                ? `<div class="hh-rlab-hero-rd-bar">
+                     <span>Test our live history prototypes and tap to shape what ships next.</span>
+                     <a href="#hh-rlab-next-ballot" class="hh-rlab-hero-jump" data-rlab-jump-ballot>
+                       <span>Vote on Next Lab</span>
+                       <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+                     </a>
+                   </div>`
+                : ''
+            }
           </div>
         </header>
 
@@ -772,7 +979,7 @@ export async function renderResearchLabsGallery(options = {}) {
           >
             <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
             <span>Evidence Audit</span>
-            <span class="hh-rlab-lab-badge">${allCases.length}</span>
+            <span class="hh-rlab-lab-badge is-live-beta">Live Beta · ${allCases.length}</span>
           </button>
           <button
             type="button"
@@ -794,9 +1001,11 @@ export async function renderResearchLabsGallery(options = {}) {
           >
             <i class="fa-solid fa-compass" aria-hidden="true"></i>
             <span>Cross-Archive Explorer</span>
-            <span class="hh-rlab-lab-badge">${xarchPoolBadge}</span>
+            <span class="hh-rlab-lab-badge is-beta">Beta · ${xarchPoolBadge}</span>
           </button>
         </div>
+
+        ${labNotesDrawerHtml}
 
         ${introBanner}
 
@@ -868,10 +1077,64 @@ export async function renderResearchLabsGallery(options = {}) {
         </div>
 
         ${loadMoreHtml}
+
+        ${rdFooterHtml}
       </section>
     `;
 
     // Bind events
+    bindLabFeedbackContainer(container);
+
+    const shareHubBtn = container.querySelector('[data-rlab-share-hub]');
+    if (shareHubBtn) {
+      shareHubBtn.addEventListener('click', () => {
+        shareResearchLabCase({
+          lab: shareHubBtn.dataset.rlabShareLab || 'evidence-audit',
+          caseId: '',
+          title: shareHubBtn.dataset.rlabShareTitle || '',
+          btnEl: shareHubBtn,
+        });
+      });
+    }
+
+    const jumpBallotLink = container.querySelector('[data-rlab-jump-ballot]');
+    if (jumpBallotLink) {
+      jumpBallotLink.addEventListener('click', (e) => {
+        const target = container.querySelector('#hh-rlab-next-ballot');
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    }
+
+    container.querySelectorAll('[data-rlab-vote-proposal]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const proposalId = btn.dataset.rlabVoteProposal;
+        if (!proposalId || getSavedExperimentVote()) return;
+        const statusEl = container.querySelector('[data-rlab-ballot-status]');
+        container.querySelectorAll('[data-rlab-vote-proposal]').forEach((b) => {
+          b.disabled = true;
+        });
+        if (statusEl) statusEl.textContent = 'Recording anonymous vote…';
+        try {
+          const res = await submitLabVote(proposalId);
+          liveLabStats = {
+            ...liveLabStats,
+            votes: res.votes || liveLabStats.votes || {},
+          };
+          hydrateLiveLabStats();
+          if (statusEl) statusEl.textContent = 'Thanks — your anonymous vote is counted.';
+        } catch (err) {
+          container.querySelectorAll('[data-rlab-vote-proposal]').forEach((b) => {
+            b.disabled = false;
+          });
+          if (statusEl) {
+            statusEl.textContent = err?.message || 'Unable to record vote right now.';
+          }
+        }
+      });
+    });
     container.querySelectorAll('[data-rlab-tab]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const rawTab = btn.dataset.rlabTab;

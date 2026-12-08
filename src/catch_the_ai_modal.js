@@ -11,6 +11,11 @@
 import './catch_the_ai_modal.css';
 import { getAssetUrl } from './engine/assets.js';
 import { shareResearchLabCase } from './engine/share_utils.js';
+import {
+  isLabFeedbackAllowed,
+  renderLabFeedbackStripHtml,
+  bindLabFeedbackContainer,
+} from './engine/lab_feedback_widget.js';
 
 let casesDataPromise = null;
 const unitDataCache = new Map();
@@ -131,12 +136,44 @@ async function resolveCaseSources(caseObj) {
       originRef,
       title: cleanTitle,
       text: src?.text || src?.content || src?.quote || '',
+      perspectivePair: src?.perspective_pair || null,
       image: src?.image || src?.image_url || '',
       caption: src?.caption || src?.image_caption || src?.context || '',
       citation: src?.citation || '',
       lessonTitle: src?._lessonTitle || '',
     };
   });
+}
+
+function renderPerspectivePairHtml(pp) {
+  if (!pp || (!pp.side_a && !pp.side_b)) return '';
+  const sidesHtml = [pp.side_a, pp.side_b]
+    .filter(Boolean)
+    .map((side) => {
+      const hasMeta = side.actor_badge || side.date;
+      return `
+        <div class="hh-cai-pp-side">
+          ${
+            hasMeta
+              ? `<div class="hh-cai-pp-head">
+                   ${side.actor_badge ? `<span class="hh-cai-pp-badge">${escHtml(side.actor_badge)}</span>` : ''}
+                   ${side.date ? `<span class="hh-cai-pp-date">${escHtml(side.date)}</span>` : ''}
+                 </div>`
+              : ''
+          }
+          ${side.title ? `<div class="hh-cai-pp-title">${escHtml(side.title)}</div>` : ''}
+          ${side.text ? `<blockquote class="hh-cai-pp-quote">${escHtml(side.text)}</blockquote>` : ''}
+          ${side.provenance ? `<p class="hh-cai-pp-prov">${escHtml(side.provenance)}</p>` : ''}
+        </div>
+      `;
+    })
+    .join('');
+  return `
+    <div class="hh-cai-pp-wrap">
+      ${pp.framing_note ? `<p class="hh-cai-pp-framing">${escHtml(pp.framing_note)}</p>` : ''}
+      <div class="hh-cai-pp-grid">${sidesHtml}</div>
+    </div>
+  `;
 }
 
 function getCitePromptForVerdict(verdict) {
@@ -555,9 +592,30 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
                </div>`
             : ''
         }
+        ${renderLabFeedbackStripHtml({
+          labId: 'evidence-audit',
+          caseId: caseObj.id,
+          title: 'Rate this Evidence Audit case',
+          compact: true,
+        })}
       </section>
     `;
   }
+
+  const midCaseFeedbackHtml =
+    !state.checked && isLabFeedbackAllowed()
+      ? `
+        <details class="hh-rlab-fb-mini-details">
+          <summary>Report a glitch or rate this lab</summary>
+          ${renderLabFeedbackStripHtml({
+            labId: 'evidence-audit',
+            caseId: caseObj.id,
+            title: 'Rate this Evidence Audit case',
+            compact: true,
+          })}
+        </details>
+      `
+      : '';
 
   const activeIdx = sentences.findIndex((s) => s.id === state.activeSentenceId);
   const activeSentence = activeIdx >= 0 ? sentences[activeIdx] : sentences[0] || null;
@@ -604,6 +662,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
               : ''
           }
           ${src.text ? `<blockquote class="hh-cai-source-text">${escHtml(src.text)}</blockquote>` : ''}
+          ${src.perspectivePair ? renderPerspectivePairHtml(src.perspectivePair) : ''}
           ${src.caption ? `<p class="hh-cai-source-caption">${escHtml(src.caption)}</p>` : ''}
           ${src.citation ? `<p class="hh-cai-source-citation">${escHtml(src.citation)}</p>` : ''}
         </article>
@@ -717,6 +776,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
           ${sentencesHtml}
         </div>
         ${summaryHtml}
+        ${midCaseFeedbackHtml}
       </section>
 
       <aside class="hh-cai-pane hh-cai-sources-pane" aria-label="Primary Evidence Dossier">
@@ -733,6 +793,7 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
   `;
 
   // Bind delegated interactions for this render pass
+  bindLabFeedbackContainer(dlg);
   dlg.onclick = (e) => {
     const shareBtn = e.target.closest('[data-cai-share]');
     if (shareBtn) {

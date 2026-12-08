@@ -15,6 +15,11 @@ import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import { shareResearchLabCase } from './engine/share_utils.js';
 import {
+  isLabFeedbackAllowed,
+  renderLabFeedbackStripHtml,
+  bindLabFeedbackContainer,
+} from './engine/lab_feedback_widget.js';
+import {
   derivePairSignals,
   getLensOptions,
   evaluateLens,
@@ -852,6 +857,20 @@ function renderModal({ indexData, state, hydratedMap }) {
         ${renderLabCardHtml({ anchor, echo, state, indexData })}
       `;
 
+  const xarchFeedbackHtml = isLabFeedbackAllowed()
+    ? `
+      <details class="hh-rlab-fb-mini-details">
+        <summary>Report a glitch or rate Cross-Archive Explorer</summary>
+        ${renderLabFeedbackStripHtml({
+          labId: 'cross-archive',
+          caseId: anchor.uid,
+          title: 'Rate Cross-Archive Explorer',
+          compact: true,
+        })}
+      </details>
+    `
+    : '';
+
   const matchesListHtml = activeMatches.length
     ? activeMatches
         .map(({ source: m, score }) => {
@@ -984,6 +1003,7 @@ function renderModal({ indexData, state, hydratedMap }) {
     <div class="hh-xarch-workspace" data-mobile-pane="${escHtml(state.mobilePane)}">
       <section class="hh-xarch-pane hh-xarch-left-pane" aria-label="Side-by-Side Source Comparison">
         ${compareLeftHtml}
+        ${xarchFeedbackHtml}
       </section>
 
       <aside class="hh-xarch-pane hh-xarch-matches-pane" aria-label="Matched Historical Sources">
@@ -1001,6 +1021,7 @@ function renderModal({ indexData, state, hydratedMap }) {
     </div>
   `;
 
+  bindLabFeedbackContainer(dlg);
   dlg.onclick = (e) => {
     if (e.target.closest('[data-xarch-close]')) {
       dlg.close();

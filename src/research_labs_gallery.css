@@ -28,6 +28,14 @@
   margin-bottom: 10px;
 }
 
+.hh-rlab-kicker-group,
+.hh-rlab-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
 .hh-rlab-kicker {
   display: inline-flex;
   align-items: center;
@@ -41,6 +49,90 @@
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+}
+
+.hh-rlab-public-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid rgba(110, 231, 183, 0.45);
+  color: #d1fae5;
+  font-size: 0.71rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.hh-rlab-signals-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(251, 191, 36, 0.18);
+  border: 1px solid rgba(251, 191, 36, 0.42);
+  color: #fef08a;
+  font-size: 0.71rem;
+  font-weight: 800;
+}
+
+.hh-rlab-signals-badge[hidden] {
+  display: none;
+}
+
+.hh-rlab-hero-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.hh-rlab-hero-share-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.hh-rlab-hero-rd-bar {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.hh-rlab-hero-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #1e1b4b;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.14s ease, background-color 0.14s ease;
+}
+
+.hh-rlab-hero-jump:hover {
+  background: #f5f3ff;
+  transform: translateY(-1px);
 }
 
 .hh-rlab-progress-badge {
@@ -132,6 +224,135 @@
 .hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-pilot {
   background: #fbbf24;
   color: #1e1b4b;
+}
+
+.hh-rlab-lab-badge.is-live-beta {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-live-beta {
+  background: #34d399;
+  color: #064e3b;
+}
+
+.hh-rlab-lab-badge.is-beta {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-beta {
+  background: #38bdf8;
+  color: #082f49;
+}
+
+/* Lab Notes: Shaped by Testers Drawer */
+.hh-rlab-notes-drawer {
+  margin-bottom: 16px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.hh-rlab-notes-drawer > summary {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #1e293b;
+}
+
+.hh-rlab-notes-drawer > summary::-webkit-details-marker {
+  display: none;
+}
+
+.hh-rlab-notes-summary-left {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hh-rlab-notes-summary-left::before {
+  content: '';
+  width: 0.55em;
+  height: 0.55em;
+  border-right: 2px solid #4f46e5;
+  border-bottom: 2px solid #4f46e5;
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.hh-rlab-notes-drawer[open] > summary .hh-rlab-notes-summary-left::before {
+  transform: rotate(45deg);
+}
+
+.hh-rlab-notes-summary-left i {
+  color: #4f46e5;
+}
+
+.hh-rlab-notes-pill {
+  font-size: 0.69rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.hh-rlab-notes-hint {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+.hh-rlab-notes-drawer[open] .hh-rlab-notes-hint {
+  display: none;
+}
+
+.hh-rlab-notes-body {
+  padding: 4px 16px 14px;
+  border-top: 1px solid #e2e8f0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.hh-rlab-note-item {
+  padding-top: 10px;
+}
+
+.hh-rlab-note-meta {
+  display: inline-block;
+  font-size: 0.71rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #4f46e5;
+  margin-bottom: 3px;
+}
+
+.hh-rlab-note-item p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #334155;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hh-rlab-notes-drawer::details-content {
+    transition: block-size 0.24s ease, content-visibility 0.24s ease;
+    transition-behavior: allow-discrete;
+  }
 }
 
 .hh-rlab-hcut-intro {
@@ -757,6 +978,180 @@
   color: #64748b;
 }
 
+/* Open R&D Feedback & Next-Experiment Ballot */
+.hh-rlab-rd-footer {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hh-rlab-ballot-section {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.hh-rlab-ballot-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.hh-rlab-ballot-title {
+  margin: 6px 0 4px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hh-rlab-ballot-sub {
+  margin: 0;
+  max-width: 72ch;
+  font-size: 0.85rem;
+  line-height: 1.48;
+  color: #475569;
+}
+
+.hh-rlab-ballot-status {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #047857;
+}
+
+.hh-rlab-ballot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+  gap: 14px;
+}
+
+.hh-rlab-ballot-card {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 15px;
+  border-radius: 13px;
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.hh-rlab-ballot-card.is-voted {
+  border-color: #4f46e5;
+  background: #eef2ff;
+}
+
+.hh-rlab-ballot-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.hh-rlab-ballot-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #e0e7ff;
+  color: #3730a3;
+  font-size: 0.9rem;
+}
+
+.hh-rlab-ballot-stage {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.hh-rlab-ballot-card-title {
+  margin: 0 0 5px;
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.hh-rlab-ballot-card-desc {
+  margin: 0 0 12px;
+  font-size: 0.8rem;
+  line-height: 1.44;
+  color: #475569;
+  flex: 1;
+}
+
+.hh-rlab-ballot-meter-wrap {
+  margin-bottom: 10px;
+}
+
+.hh-rlab-ballot-meter {
+  height: 7px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.hh-rlab-ballot-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #4f46e5, #0ea5e9);
+  transition: width 0.25s ease;
+}
+
+.hh-rlab-ballot-count {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #475569;
+}
+
+.hh-rlab-ballot-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e1b4b;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.hh-rlab-ballot-btn:hover:not(:disabled) {
+  border-color: #4f46e5;
+  background: #eef2ff;
+}
+
+.hh-rlab-ballot-btn[aria-pressed='true'] {
+  background: #1e1b4b;
+  border-color: #1e1b4b;
+  color: #ffffff;
+}
+
+.hh-rlab-ballot-btn:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+
 @media (max-width: 768px) {
   .hh-rlab-page {
     padding: 12px 12px 96px;
@@ -764,6 +1159,14 @@
 
   .hh-rlab-hero {
     padding: 20px 18px;
+  }
+
+  .hh-rlab-ballot-section {
+    padding: 16px 14px;
+  }
+
+  .hh-rlab-ballot-grid {
+    grid-template-columns: 1fr;
   }
 
   .hh-rlab-select,

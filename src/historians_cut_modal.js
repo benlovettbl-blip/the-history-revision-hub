@@ -10,6 +10,11 @@
 import './historians_cut_modal.css';
 import { getAssetUrl } from './engine/assets.js';
 import { shareResearchLabCase } from './engine/share_utils.js';
+import {
+  isLabFeedbackAllowed,
+  renderLabFeedbackStripHtml,
+  bindLabFeedbackContainer,
+} from './engine/lab_feedback_widget.js';
 
 let casesDataPromise = null;
 const unitDataCache = new Map();
@@ -487,9 +492,30 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
           </div>
           <p>${escHtml(caseObj.modelSynthesis || '')}</p>
         </div>
+        ${renderLabFeedbackStripHtml({
+          labId: 'historians-cut',
+          caseId: caseObj.id,
+          title: "Rate this Historian's Cut pilot",
+          compact: true,
+        })}
       </section>
     `
     : '';
+
+  const midCaseFeedbackHtml =
+    !state.checked && isLabFeedbackAllowed()
+      ? `
+        <details class="hh-rlab-fb-mini-details">
+          <summary>Report a glitch or rate this pilot</summary>
+          ${renderLabFeedbackStripHtml({
+            labId: 'historians-cut',
+            caseId: caseObj.id,
+            title: "Rate this Historian's Cut pilot",
+            compact: true,
+          })}
+        </details>
+      `
+      : '';
 
   const sourcesHtml = resolvedSources
     .map((src) => {
@@ -695,6 +721,7 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
         </section>
 
         ${summaryHtml}
+        ${midCaseFeedbackHtml}
       </section>
 
       <aside class="hh-hcut-pane hh-hcut-sources-pane" aria-label="Primary Evidence Dossier">
@@ -711,6 +738,7 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
     </div>
   `;
 
+  bindLabFeedbackContainer(dlg);
   dlg.onclick = (e) => {
     const shareBtn = e.target.closest('[data-hcut-share]');
     if (shareBtn) {
