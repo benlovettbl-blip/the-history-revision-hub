@@ -253,6 +253,23 @@ async function runSync(preferDataJs = false) {
     return false;
   }
 
+  // Step 1c-cal: 3-Tier Model Answer & Examiner Calibration Gate (GCSE & KS3)
+  const calibrationAuditorPath = path.join(ROOT_DIR, 'scripts', 'audit_model_calibration.cjs');
+  if (fs.existsSync(calibrationAuditorPath) && !unitId.startsWith('ks2_') && unitId !== 'trip_ypres') {
+    console.log(`\n[Step 1c-cal/6] 🎯 Auditing 3-tier model calibration against examiner_memory_bank.json for ${unitId}...`);
+    try {
+      execSync(`node scripts/audit_model_calibration.cjs ${unitId} --strict`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+    } catch (err) {
+      console.error(
+        `❌ Fatal: 3-Tier Model Calibration Gate failed for ${unitId}. Author/fix models against data/calibration/examiner_memory_bank.json (or proactively ask the user for Deep Research / examiner reports if adding a new exam board). Build aborted.`,
+      );
+      return false;
+    }
+  }
+
   // Step 1d: KS3 Workbook Stage Synchronization & Paragraph Anchor Guardrail
   const KS3_UNITS = [
     'great_war_part2',

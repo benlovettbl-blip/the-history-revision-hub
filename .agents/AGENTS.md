@@ -59,9 +59,10 @@ Read the matching `SKILL.md` in `.agents/skills/` before running specialized wor
 4. **Christine Counsell Storytelling & Zero AI/Edutainment Jargon:**
    - Ban corporate AI phrases (*"Specification Mastery & Synthesis"*, *"Holistic Framework"*) and never display **"Hinge"** in visible UI/print labels (use **`"Class Discussion"`** or **`"Quick Check"`**).
    - **Narrative Craft, Forward Chronology & Block-5 Landings:** Never open paragraphs with mark-scheme signposting (*"X illuminates..."*). Open inside the scene with concrete particulars, dilemmas, quotes, and causal contrasts in natural past tense (zero present-tense shifts, zero `&`, solemn dignity on atrocities). Story enquiries MUST advance forward Block 1→5 (zero flashbacks, out-of-period objects, or pre-chewed *"Historians argue..."* Block 5s; use thematic badges on thematic lessons). Close Block 5 with a **1-sentence natural landing** (*full-circle echo*, *quiet human aftermath*, *forward hinge*, or *unresolved tension*—no repetitive formula).
-5. **Specification Word-Lock & Zero Beyond-Spec Answers:**
-   - Register every exam unit in `public/data/specifications/` + `data/specifications/spec_unit_registry.json` at Step 0. Every substantive spec phrase MUST appear verbatim in `lesson.narrative_blocks` of **that exact Key Topic**, `spec_trees`, and `mindmaps`. Pass `node scripts/audit_gcse_spec_word_lock.cjs <unit_id> --strict` (`0` KT gaps) BEFORE `sync_unit_studio_media.mjs`.
-   - Read `units/<unit_id>/data.js` + spec JSON before writing any mock model answer/WAGOLL; never pad narrow stems with untaught external treaties/events (flag thin stems instead).
+5. **Spec Word-Lock, Day-1 Model Calibration & Proactive Prompts:**
+   - Register exam units in `public/data/specifications/` + `data/specifications/spec_unit_registry.json` at Step 0; match spec wording verbatim across `narrative_blocks`, `spec_trees`, and `mindmaps`, passing `audit_gcse_spec_word_lock.cjs <unit_id> --strict` before `sync_unit_studio_media.mjs`.
+   - Author all GCSE & KS3 models on Day 1 from `data/calibration/examiner_memory_bank.json` (tier keys, timed word budgets, SPaG, zero untaught external facts), enforced by `sync_unit.cjs` (`audit_model_calibration.cjs <unit_id> --strict`); treat `data/<unit>.json` as single source of truth after bootstrap.
+   - **Proactive User Reminder:** Never expect the user to remember calibration or spec steps—if a new board/spec (Eduqas, OCR B, iGCSE, A-Level) lacks Deep Research, mark schemes, or memory-bank rules, proactively ask/remind the user upfront.
 
 ---
 
