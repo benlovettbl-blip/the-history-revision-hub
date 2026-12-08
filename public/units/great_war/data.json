@@ -133,16 +133,6 @@
           "teacher_guidance": "In-depth tactical and strategic analysis by The Armchair Historian: Prussian needle-guns, rail logistics, Krupp breech-loading artillery, and the Siege of Paris. Recommended Watch Window: 01:30–08:00 • Lesson Phase: High-Attainer Stretch & Military Analysis. Tone Alert: Deep military and technological history.",
           "viewing_task": "<ol><li><strong>[03:00] Recall:</strong> At which decisive frontier fortress did Field Marshal Helmuth von Moltke encircle Emperor Napoleon III and 100,000 French soldiers in September 1870?</li><li><strong>[05:30] Explain:</strong> How did Prussian mastery of modern railway mobilisation and Krupp steel rifled artillery revolutionise 19th-century European warfare?</li><li><strong>[07:15] Challenge:</strong> Analyse the siege of Paris (September 1870–January 1871) and the Paris Commune: how did civilian suffering and revolutionary uprising intensify Franco-German hatred?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> The Battle of Sedan.</li><li><strong>Explain:</strong> The Prussian General Staff used comprehensive railway timetables to mobilise hundreds of thousands of reservists to the frontier in days, far outstripping French preparations. Furthermore, Krupp steel breech-loading cannons had twice the range and rate of fire of French bronze muzzle-loaders, allowing Prussian batteries to destroy French positions from beyond retaliatory range.</li><li><strong>Challenge:</strong> Prussian bombardment and the starvation of Paris (where citizens were reduced to eating horses, dogs, and zoo animals) created deep psychological trauma. When the revolutionary Paris Commune was subsequently crushed with 20,000 French deaths, French society blamed Prussian militarism for tearing their nation apart, cementing generational enmity.</li></ol>"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=o_PKusG7NFs",
-          "title": "\"The Great War\" 1 | What Made Germany So Successful Before World War 1?",
-          "duration": "23 mins 7 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Authoritative archival documentary exploring Germany's explosive economic expansion between 1871 and 1914: steel production overtaking Britain, chemical dominance, and population growth. Recommended Watch Window: 02:00–07:30 • Lesson Phase: Guided Instruction & Economic Deconstruction. Tone Alert: Scholarly archival documentary.",
-          "viewing_task": "<ol><li><strong>[03:15] Recall:</strong> By 1914, by how much had unified Germany's steel production overtaken that of Great Britain, the original \"workshop of the world\"?</li><li><strong>[05:10] Explain:</strong> Describe how Germany's world-leading electrical, chemical, and precision engineering sectors created a sense of national invincibility and technological superiority.</li><li><strong>[07:00] Challenge:</strong> Evaluate how rapid German industrialisation created domestic political tension between the conservative Junker military aristocracy and the rising socialist working-class SPD electorate.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Germany produced over 17 million tons of steel annually by 1914, more than double Great Britain's 7.6 million tons.</li><li><strong>Explain:</strong> German chemical conglomerates like Bayer, BASF, and Hoechst produced over 80% of the world's synthetic dyes, pharmaceuticals, and industrial fertilizers, while engineering giants like Siemens and AEG dominated global electrical infrastructure, fostering imperial confidence that German science and industry were destined to dominate Europe.</li><li><strong>Challenge:</strong> While heavy industry made Germany an economic superpower, political power remained concentrated in the autocratic Kaiser and aristocratic Prussian military elite. As the socialist SPD grew into the largest party in the Reichstag, conservative elites feared socialist revolution at home, viewing aggressive imperial foreign policy and military expansion as a way to rally patriotic national unity and neutralise working-class dissent.</li></ol>"
         }
       ],
       "skill": "Change & Continuity: Balance of Power & Revanche",
@@ -788,105 +778,31 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Having led Prussia since 1862 and built Germany through war, Imperial Chancellor Otto von Bismarck now worked to preserve peace. Above all, he dreaded a war on two fronts against vengeful France in the west and Russia in the east. His golden rule was keeping France isolated without any strong European ally.</p><p class=\"prose-p\">Bismarck signed a defensive 1879 Dual Alliance with neighbouring Austria-Hungary for security. He then agreed the secret 1887 Reinsurance Treaty with Tsarist Russia, ruled by the Russian emperor, promising mutual neutrality. That delicate web of treaties held firm only as long as Bismarck remained in office.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Alliance Strategy",
-            "title": "Bismarck’s Web of Alliances: Isolating France (1873–1890)",
-            "default_index": 0,
-            "caption": "Click each treaty to see how Chancellor Bismarck kept France without allies and prevented a two-front war.",
-            "items": [
+            "layout": "domino",
+            "placement": "stage",
+            "eyebrow": "Diplomatic Architecture • 1871–1887",
+            "title": "How Bismarck Built Germany’s Protective Alliance Web",
+            "nodes": [
               {
-                "tab_label": "1. Three Emperors (1873)",
-                "title": "League of the Three Emperors (Dreikaiserbund)",
-                "dates": "1873 (Renewed 1881)",
-                "badge": "Conservative Monarchs",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Signatories",
-                    "value": "Germany, Austria-Hungary & Russia"
-                  },
-                  {
-                    "label": "Core Aim",
-                    "value": "Stop Austro-Russian Balkan Clashes"
-                  },
-                  {
-                    "label": "Effect on France",
-                    "value": "Left Republican France Alone"
-                  }
-                ],
-                "takeaway": "Bismarck bound the three conservative eastern emperors together so defeated France could find no partner for a war of revenge."
+                "date": "1871",
+                "title": "Fear of a Two-Front War",
+                "detail": "Seizing Alsace-Lorraine made France Germany’s permanent enemy, so Bismarck vowed never to fight France and Russia together.",
+                "hinge": "Berlin needed loyal eastern partners to keep Paris isolated."
               },
               {
-                "tab_label": "2. Dual Alliance (1879)",
-                "title": "The Austro-German Dual Alliance",
-                "dates": "October 1879",
-                "badge": "Central European Bedrock",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Signatories",
-                    "value": "Germany & Austria-Hungary"
-                  },
-                  {
-                    "label": "Treaty Pledge",
-                    "value": "Mutual Aid If Attacked by Russia"
-                  },
-                  {
-                    "label": "Duration",
-                    "value": "Lasted Right Until 1918"
-                  }
-                ],
-                "takeaway": "Forged a permanent military shield across Central Europe while strictly defensive so Vienna could not drag Berlin into reckless wars."
+                "date": "1879",
+                "title": "Dual Alliance with Austria",
+                "detail": "Germany promised Austria-Hungary full military aid if Russia attacked, locking Central Europe into a tight defensive pact.",
+                "hinge": "Backing Vienna still carried danger unless Russia stayed friendly with Berlin."
               },
               {
-                "tab_label": "3. Triple Alliance (1882)",
-                "title": "Italy Joins the Triple Alliance",
-                "dates": "May 1882",
-                "badge": "Southern Flank Secured",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Signatories",
-                    "value": "Germany, Austria-Hungary & Italy"
-                  },
-                  {
-                    "label": "Italian Motive",
-                    "value": "Anger Over French Seizure of Tunis"
-                  },
-                  {
-                    "label": "Treaty Pledge",
-                    "value": "Aid If France Attacked Germany/Italy"
-                  }
-                ],
-                "takeaway": "Exploiting Franco-Italian colonial rivalry in North Africa, Bismarck locked Italy into his bloc and tightened France’s diplomatic isolation."
-              },
-              {
-                "tab_label": "4. Reinsurance (1887)",
-                "title": "Secret Reinsurance Treaty with Russia",
-                "dates": "18 June 1887 – 1890",
-                "badge": "Two-Front Shield",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Signatories",
-                    "value": "Germany & Tsarist Russia"
-                  },
-                  {
-                    "label": "Secret Promise",
-                    "value": "Neutrality Unless Unprovoked Attack"
-                  },
-                  {
-                    "label": "1890 Turning Point",
-                    "value": "Dropped by Kaiser Wilhelm II"
-                  }
-                ],
-                "takeaway": "Bismarck’s masterstroke prevented his nightmare of a Franco-Russian two-front war—until Wilhelm II let it lapse in 1890."
+                "date": "1887",
+                "title": "Secret Reinsurance Treaty",
+                "detail": "Bismarck signed a secret pledge with Tsar Alexander III promising German neutrality if Austria attacked Russia first."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Bismarck think Germany needed secret promises to Russia alongside its Austrian alliance?",
+            "prose_hash": "4eadd9e069b2"
           }
         }
       ],
@@ -2485,100 +2401,34 @@
           "image_alt": "Archival naval photograph of the Imperial German Navy gunboat SMS Panther anchored on calm harbour water with twin funnels and white hull",
           "caption": "The Second Moroccan Crisis — Gunboat SMS Panther (July 1911): Dispatched by Berlin to the Atlantic port of Agadir to intimidate France, provoking Chancellor David Lloyd George’s Mansion House warning that Britain would fight rather than accept humiliation.",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Interactive Foreign Policy Shift",
-            "title": "Bismarck’s Cautious Diplomacy (1871–90) ↔ Wilhelm II’s \"Weltpolitik\" (1890–1911)",
-            "default_index": 0,
-            "caption": "Slide or click across the three stages to compare how Germany’s foreign policy changed dramatically after 1890.",
-            "stops": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Foreign Policy Shift • 1871–1911",
+            "title": "Bismarck’s Caution vs Kaiser Wilhelm II’s Weltpolitik",
+            "sides": {
+              "a": "Bismarck’s Caution (1871–1890)",
+              "b": "Wilhelm II’s Weltpolitik (1890–1911)"
+            },
+            "rows": [
               {
-                "short_label": "1. Bismarck (1871–90)",
-                "label": "Bismarck’s Cautious Balance (\"Satiated Power\")",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Bismarck declared Germany a satisfied European power, avoiding overseas naval clashes with Britain and keeping Russia friendly so France stayed isolated.",
-                "traits": [
-                  {
-                    "category": "Main Priority",
-                    "glyph": "law",
-                    "value": "European Stability & Peace"
-                  },
-                  {
-                    "category": "Russian Tie",
-                    "glyph": "leader",
-                    "value": "1887 Reinsurance Treaty Kept"
-                  },
-                  {
-                    "category": "Colonial View",
-                    "glyph": "language",
-                    "value": "Wary of Expensive Colonies"
-                  },
-                  {
-                    "category": "Impact on Britain",
-                    "glyph": "people",
-                    "value": "No Naval Threat to Royal Navy"
-                  }
-                ]
+                "criterion": "Russia & Alliances",
+                "a": "Kept Russia tied to Berlin via the 1887 Reinsurance Treaty, leaving France alone.",
+                "b": "Dropped the Russian treaty in 1890, driving Russia into the 1894 Franco-Russian Alliance."
               },
               {
-                "short_label": "2. 1890 Dismissal",
-                "label": "1890 Turning Point: \"Dropping the Pilot\"",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Ambitious 29-year-old Kaiser Wilhelm II forced Bismarck to resign in March 1890 and refused to renew the secret Reinsurance Treaty with Russia.",
-                "traits": [
-                  {
-                    "category": "Decision Maker",
-                    "glyph": "leader",
-                    "value": "Kaiser Wilhelm II Takes Control"
-                  },
-                  {
-                    "category": "Fatal Blunder",
-                    "glyph": "law",
-                    "value": "Russian Treaty Dropped (1890)"
-                  },
-                  {
-                    "category": "1894 Result",
-                    "glyph": "people",
-                    "value": "France & Russia Sign Alliance"
-                  },
-                  {
-                    "category": "Strategic Cost",
-                    "glyph": "language",
-                    "value": "Two-Front Nightmare Created"
-                  }
-                ]
+                "criterion": "Britain & Colonies",
+                "a": "Avoided costly overseas clashes so Britain saw no reason to join France.",
+                "b": "Demanded \"a place in the sun\" and sparked the 1905 and 1911 Moroccan Crises."
               },
               {
-                "short_label": "3. Weltpolitik (1897–1911)",
-                "label": "Wilhelm II’s Aggressive \"Weltpolitik\" (\"World Policy\")",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Demanding \"a place in the sun\", Wilhelm built a battle fleet and staged gunboat crises in Morocco (1905, 1911) that drove Britain, France, and Russia together.",
-                "traits": [
-                  {
-                    "category": "Global Ambition",
-                    "glyph": "leader",
-                    "value": "\"A Place in the Sun\" (1897)"
-                  },
-                  {
-                    "category": "Naval Challenge",
-                    "glyph": "law",
-                    "value": "Tirpitz’s High Seas Fleet"
-                  },
-                  {
-                    "category": "Moroccan Tests",
-                    "glyph": "language",
-                    "value": "Tangier (1905) & Agadir (1911)"
-                  },
-                  {
-                    "category": "Backfire",
-                    "glyph": "people",
-                    "value": "Cemented Anglo-French Entente"
-                  }
-                ]
+                "criterion": "Result",
+                "a": "Kept Europe’s rival blocs unbalanced in Berlin’s favour.",
+                "b": "Pushed Britain into the 1904 and 1907 Ententes, leaving Germany encircled."
               }
-            ]
+            ],
+            "outcome": "Dropping Bismarck’s restraint turned isolated France into the hub of the Triple Entente.",
+            "discussion_prompt": "How did dropping one Russian treaty in 1890 reshape Europe’s map by 1907?",
+            "prose_hash": "0ba9e6c26423"
           }
         }
       ],
@@ -4046,105 +3896,37 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> In February 1912, British War Secretary Lord Haldane travelled to Berlin hoping to negotiate a peaceful pause in the battleship race. He offered Germany colonial gains in Africa if Berlin slowed dreadnought building. Behind closed doors, however, Kaiser Wilhelm II and Admiral Tirpitz made an unacceptable demand.</p><p class=\"prose-p\">Germany refused to slow shipbuilding without a British neutrality pledge in a European war, which meant abandoning France and Russia. After Haldane returned empty-handed, Britain recalled battleships from the Mediterranean to guard North Sea waters, while France agreed to patrol the Mediterranean. Two rival fleets now faced each other across grey home seas.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Naval Breakdown",
-            "title": "Why Naval Supremacy Mattered: Four Turning Points (1889–1914)",
-            "default_index": 0,
-            "caption": "Click each stage to trace how the Anglo-German battleship race poisoned relations between London and Berlin.",
-            "items": [
+            "layout": "domino",
+            "placement": "stage",
+            "eyebrow": "Arms Escalation • 1889–1912",
+            "title": "How the Anglo-German Naval Race Spiralled",
+            "nodes": [
               {
-                "tab_label": "1. Two-Power Rule (1889)",
-                "title": "Island Survival & The Two-Power Standard",
-                "dates": "Naval Defence Act 1889",
-                "badge": "60%+ Imported Food",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Island Reality",
-                    "value": "Over 60% of Food Came by Sea"
-                  },
-                  {
-                    "label": "Legal Rule",
-                    "value": "Equal Next 2 Fleets Combined"
-                  },
-                  {
-                    "label": "1889 Rivals",
-                    "value": "Originally Aimed at France & Russia"
-                  }
-                ],
-                "takeaway": "Unlike continental powers with huge armies, Britain faced rapid starvation and loss of empire if any rival fleet controlled the English Channel or North Sea."
+                "date": "1889",
+                "title": "Britain’s Two-Power Standard",
+                "detail": "Parliament committed the Royal Navy to remain stronger than the world’s next two fleets combined.",
+                "hinge": "Britain treated home-water sea command as survival, not vanity."
               },
               {
-                "tab_label": "2. Risk Theory (1898)",
-                "title": "Admiral von Tirpitz & German \"Risk Theory\"",
-                "dates": "1898 & 1900 Naval Laws",
-                "badge": "North Sea Challenge",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Architect",
-                    "value": "Admiral Alfred von Tirpitz"
-                  },
-                  {
-                    "label": "Core Gamble",
-                    "value": "Inflict Costly Battle Damage"
-                  },
-                  {
-                    "label": "British View",
-                    "value": "Direct Threat to Home Waters"
-                  }
-                ],
-                "takeaway": "Tirpitz hoped a strong German fleet would scare Britain into staying neutral, but instead it convinced London that Germany was its main military threat."
+                "date": "1898–1900",
+                "title": "Tirpitz’s \"Risk Theory\"",
+                "detail": "German Navy Laws built a High Seas Fleet large enough to cripple Britain in any North Sea battle.",
+                "hinge": "London read German battleships directly across the North Sea as a direct threat."
               },
               {
-                "tab_label": "3. Dreadnought (1906)",
-                "title": "HMS Dreadnought Resets the Naval Clock",
-                "dates": "February 1906",
-                "badge": "10 × 12-Inch Guns",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Firepower",
-                    "value": "10 × 12-Inch Heavy Guns"
-                  },
-                  {
-                    "label": "Propulsion",
-                    "value": "21-Knot Steam Turbines"
-                  },
-                  {
-                    "label": "Paradox",
-                    "value": "Wiped Out Pre-1906 Lead"
-                  }
-                ],
-                "takeaway": "By turning all earlier battleships into slow \"five-minute ships\", Dreadnought accidentally let German shipyards compete almost from zero."
+                "date": "1906",
+                "title": "HMS Dreadnought Revolution",
+                "detail": "Britain launched HMS Dreadnought, making every older battleship obsolete and resetting the race from zero.",
+                "hinge": "Germany matched Dreadnought slipways, triggering fierce panic in Britain by 1909."
               },
               {
-                "tab_label": "4. North Sea Guard (1912)",
-                "title": "Failed Haldane Talks & Fleet Redeployment",
-                "dates": "1912–1914 (29 vs 17 Ships)",
-                "badge": "Anglo-French Naval Pact",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Feb 1912",
-                    "value": "Haldane Berlin Mission Fails"
-                  },
-                  {
-                    "label": "1912 Shift",
-                    "value": "Royal Navy Guards North Sea"
-                  },
-                  {
-                    "label": "1914 Score",
-                    "value": "Britain 29 Dreadnoughts vs 17"
-                  }
-                ],
-                "takeaway": "When Berlin refused to slow construction without a British neutrality pledge, Britain pulled battleships home from the Mediterranean and agreed to guard France’s northern coast."
+                "date": "1912",
+                "title": "Haldane Mission Fails",
+                "detail": "Talks collapsed; Britain outbuilt Germany 29 to 17 and moved France’s fleet to watch the Mediterranean."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did HMS Dreadnought’s launch in 1906 give Germany a short-lived chance to catch up?",
+            "prose_hash": "4179ad43ac4a"
           }
         }
       ],
@@ -7218,105 +7000,37 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> On 23 July 1914, Austria-Hungary sent an impossibly harsh ultimatum of ten demands to Serbia. Belgrade was given just forty-eight hours to accept every word. Ministers in Vienna wrote those terms deliberately to ensure Serbia would reject them and give Austria-Hungary an excuse to declare war.</p><p class=\"prose-p\">Hoping for peace, Serbia accepted nine of the ten demands, but rejected Clause Six. That clause threatened Serbian independence by demanding that Austrian police be allowed into Belgrade to arrest dissidents. Refusing any talks, Austria-Hungary declared war on 28 July 1914 and shelled Belgrade across the River Danube.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Interactive Crisis Countdown",
-            "title": "The July Crisis Escalation: Four Fatal Steps (5–30 July 1914)",
-            "default_index": 0,
-            "caption": "Click each date to trace how Sarajevo turned from a Balkan murder inquiry into a continental war.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Chain Reaction • July–August 1914",
+            "title": "Five Weeks from Sarajevo to World War",
+            "nodes": [
               {
-                "tab_label": "1. Blank Cheque (5 Jul)",
-                "title": "Germany’s Unconditional \"Blank Cheque\"",
-                "dates": "5–6 July 1914 (Berlin)",
-                "badge": "Reckless Guarantee",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Key Leaders",
-                    "value": "Wilhelm II & Bethmann-Hollweg"
-                  },
-                  {
-                    "label": "Promise",
-                    "value": "Full German Backing Regardless"
-                  },
-                  {
-                    "label": "Effect on Vienna",
-                    "value": "Emboldened Hawks to Strike Serbia"
-                  }
-                ],
-                "takeaway": "Confident that Germany would fight Russia if needed, Austrian leaders spent three weeks drafting an ultimatum Serbia could never fully accept."
+                "date": "5 July",
+                "title": "Germany’s \"Blank Cheque\"",
+                "detail": "Berlin promised unconditional backing if Vienna struck Serbia, assuming Russia would back down.",
+                "hinge": "Confident of German support, Austria drafted impossible demands."
               },
               {
-                "tab_label": "2. Ultimatum (23 Jul)",
-                "title": "Austria’s Harsh Ten-Point Ultimatum",
-                "dates": "23 July 1914 (48-Hour Limit)",
-                "badge": "Sovereignty Trap",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Time Limit",
-                    "value": "Strict 48-Hour Deadline"
-                  },
-                  {
-                    "label": "Key Demand",
-                    "value": "Austrian Police Inside Serbia"
-                  },
-                  {
-                    "label": "Serbian Reply",
-                    "value": "Accepted 9 of 10 Demands"
-                  }
-                ],
-                "takeaway": "Designed deliberately to be rejected, Point 6 demanded Austro-Hungarian officials operate inside Serbia—violating Serbian national independence."
+                "date": "23 & 28 July",
+                "title": "Ultimatum & War on Serbia",
+                "detail": "Vienna delivered a harsh ultimatum and declared war on Serbia on 28 July despite Serbian concessions.",
+                "hinge": "Shelling Belgrade triggered Russian military preparations."
               },
               {
-                "tab_label": "3. War on Serbia (28 Jul)",
-                "title": "Austria Rejects Reply & Shells Belgrade",
-                "dates": "28 July 1914",
-                "badge": "First Shots Fired",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Diplomatic Break",
-                    "value": "Austrian Envoy Leaves Belgrade"
-                  },
-                  {
-                    "label": "28 July Act",
-                    "value": "War Declared by Telegram"
-                  },
-                  {
-                    "label": "Military Opening",
-                    "value": "Danube Gunboats Shell Belgrade"
-                  }
-                ],
-                "takeaway": "Even Kaiser Wilhelm noted that Serbia’s conciliatory reply removed every reason for war, yet Vienna rushed to declare war before mediators could intervene."
+                "date": "30–31 July",
+                "title": "Railway Mobilisations",
+                "detail": "Tsar Nicholas II ordered full Russian mobilisation; rigid German railway timetables demanded striking France first.",
+                "hinge": "Generals treated mobilisation orders as irreversible acts of war."
               },
               {
-                "tab_label": "4. Mobilisation (30 Jul)",
-                "title": "Tsar Nicholas II Orders General Mobilisation",
-                "dates": "30 July 1914 (St Petersburg)",
-                "badge": "Alliance Clock Starts",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Russian Motive",
-                    "value": "Refused Repeat of 1908 Shame"
-                  },
-                  {
-                    "label": "Scale",
-                    "value": "Millions Called Up by Rail"
-                  },
-                  {
-                    "label": "German Reaction",
-                    "value": "Triggered Schlieffen Timetable"
-                  }
-                ],
-                "takeaway": "Bound by Slavic prestige to defend Serbia, Russian general mobilisation started the countdown for German generals whose war plan required striking France first."
+                "date": "4 August",
+                "title": "Schlieffen Plan & Britain Enters",
+                "detail": "German troops invaded neutral Belgium to outflank France, bringing Britain into the war that night."
               }
-            ]
+            ],
+            "discussion_prompt": "Once Austria shelled Belgrade on 28 July, was railway mobilisation impossible to halt?",
+            "prose_hash": "2212f59af4fa"
           }
         },
         {
@@ -8660,105 +8374,34 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Two pistol shots in Sarajevo in June 1914 set off forty years of European rivalry. Across thirty minutes in your summative assessment, you will explain why war broke out in 1914. To reach top marks, write three developed PEEL paragraphs examining three distinct causes.</p><p class=\"prose-p\">Support every opening point with precise historical evidence and detailed explanation showing how each rivalry increased danger. Pace your thirty minutes carefully from the start. NO conclusion is required, as your task asks for strictly 3 developed PEEL paragraphs only without repeating points at the end.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Assessment Essay Planner",
-            "title": "Deconstructing 1914: The Four M-A-I-N Causes of War",
-            "default_index": 0,
-            "caption": "Click each M-A-I-N factor to review precise dates, factual evidence, and causal links for your three PEEL paragraphs.",
-            "items": [
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Long & Short Causes • 1871–1914",
+            "title": "How M-A-I-N Forces Combined in 1914",
+            "cards": [
               {
-                "tab_label": "1. Militarism",
-                "title": "Militarism: Naval Race & War Timetables",
-                "dates": "1898–1914",
-                "badge": "Arms & War Plans",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Naval Flashpoint",
-                    "value": "HMS Dreadnought (1906) & Tirpitz"
-                  },
-                  {
-                    "label": "1909 Panic",
-                    "value": "\"We Want Eight\" Battleship Drive"
-                  },
-                  {
-                    "label": "Land Plan",
-                    "value": "Schlieffen Plan (42-Day Sweep)"
-                  }
-                ],
-                "takeaway": "Massive conscript armies, the Anglo-German Dreadnought race, and rigid railway timetables meant generals pushed politicians to strike first in July 1914."
+                "badge": "Militarism",
+                "title": "Arms Race & Timetables",
+                "summary": "Dreadnought spending and rigid mobilisation plans turned crisis diplomacy into a race to strike first."
               },
               {
-                "tab_label": "2. Alliances",
-                "title": "Alliances: Two Armed European Camps",
-                "dates": "1879–1907",
-                "badge": "Chain Reaction",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Triple Alliance",
-                    "value": "Germany, Austria-Hungary & Italy (1882)"
-                  },
-                  {
-                    "label": "Triple Entente",
-                    "value": "France, Russia & Britain (1894–1907)"
-                  },
-                  {
-                    "label": "1914 Trigger",
-                    "value": "5 July Blank Cheque & 1839 Treaty"
-                  }
-                ],
-                "takeaway": "Intended for deterrence, rival alliances trapped Germany in encirclement fears and turned an Austro-Serbian clash into a five-power European war."
+                "badge": "Alliances",
+                "title": "Two Armed Blocs",
+                "summary": "Triple Alliance and Triple Entente pledges turned a Balkan quarrel into a continental war."
               },
               {
-                "tab_label": "3. Imperialism",
-                "title": "Imperialism: Weltpolitik & Moroccan Crises",
-                "dates": "1884–1911",
-                "badge": "Global Rivalry",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1884–85 Summit",
-                    "value": "Berlin Conference & Scramble"
-                  },
-                  {
-                    "label": "German Shift",
-                    "value": "Wilhelm II’s Weltpolitik (1890s)"
-                  },
-                  {
-                    "label": "Showdowns",
-                    "value": "Tangier (1905) & SMS Panther (1911)"
-                  }
-                ],
-                "takeaway": "Instead of breaking the Entente Cordiale, German gunboat diplomacy in Morocco isolated Berlin at Algeciras (1906) and united Britain and France."
+                "badge": "Imperialism",
+                "title": "Colonial Friction",
+                "summary": "Kaiser Wilhelm II’s Moroccan crises deepened mutual suspicion between Berlin, Paris, and London."
               },
               {
-                "tab_label": "4. Nationalism",
-                "title": "Nationalism: French Revanche & Balkan Fury",
-                "dates": "1871–1914",
-                "badge": "Alsace & Sarajevo",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Western Grievance",
-                    "value": "Alsace-Lorraine & French Revanche"
-                  },
-                  {
-                    "label": "Balkan Crises",
-                    "value": "Bosnia (1908) & Balkan Wars (1912–13)"
-                  },
-                  {
-                    "label": "28 June 1914",
-                    "value": "Princip Assassinates Archduke"
-                  }
-                ],
-                "takeaway": "Forty years of French anger over Alsace-Lorraine combined with explosive South-Slav nationalism in Bosnia and Serbia to light the fuse at Sarajevo."
+                "badge": "Nationalism",
+                "title": "Alsace & Sarajevo Spark",
+                "summary": "French grievance over Alsace-Lorraine and Serbian nationalism lit the powder keg in Bosnia."
               }
-            ]
+            ],
+            "discussion_prompt": "Which of the four M-A-I-N causes made a local Balkan murder turn into a world war?",
+            "prose_hash": "7c4b308320a8"
           }
         },
         {

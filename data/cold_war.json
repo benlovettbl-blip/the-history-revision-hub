@@ -555,82 +555,34 @@
           "date_badge": "1917–1945",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Mistrust between Moscow and the West began decades before 1945, straight after Russia’s Bolshevik Revolution of 1917 brought Vladimir Lenin’s communists to power. In 1918, Britain, France, and America sent troops to Russian ports to help anti-Bolshevik White armies fight Lenin. That intervention left deep suspicion long before the United States of America and the USSR fought Hitler together.</p><p class=\"prose-p\">Defeating Nazi Germany in 1945 removed their shared enemy and exposed two opposite economic systems. America championed free-market capitalism, where private owners ran businesses for profit. By contrast, Soviet command socialism ended private ownership so state planners in Moscow controlled every factory, farm, and bank.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Ideological Comparison",
-            "title": "Two Rival Superpower Worldviews: US Capitalism & Multi-Party Democracy vs Soviet Command Socialism & One-Party Rule",
-            "default_index": 0,
-            "caption": "Click each tab to compare why Washington and Moscow saw each other’s economic and political systems as a mortal threat after 1945.",
-            "items": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Ideological Divide • 1917–1945",
+            "title": "US Free-Market Capitalism vs Soviet Command Socialism",
+            "sides": {
+              "a": "US Free-Market Capitalism",
+              "b": "Soviet Command Socialism"
+            },
+            "rows": [
               {
-                "tab_label": "1. USA: Capitalism & Democracy",
-                "title": "United States: Free-Market Capitalism & Multi-Party Rule",
-                "dates": "Constitutional Liberal Democracy • Washington, D.C.",
-                "badge": "Private Enterprise",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Economy",
-                    "value": "Private Business, Profit & Open Trade"
-                  },
-                  {
-                    "label": "Politics",
-                    "value": "Free Multi-Party Elections & Ballots"
-                  },
-                  {
-                    "label": "Civil Rights",
-                    "value": "Uncensored Press & Protected Speech"
-                  }
-                ],
-                "takeaway": "Americans believed individual liberty depended on private property and rival political parties, viewing Soviet one-party state control as tyranny."
+                "criterion": "Ownership",
+                "a": "Private individuals and corporations owned factories, land, and banks for profit.",
+                "b": "The Soviet state confiscated private industry so Moscow planners owned factories, farms, and banks."
               },
               {
-                "tab_label": "2. USSR: Command Socialism",
-                "title": "Soviet Union: State-Planned Socialism & One-Party Rule",
-                "dates": "Marxist-Leninist State (Founded 1917–22) • Moscow",
-                "badge": "State Ownership",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Economy",
-                    "value": "Private Property Abolished; Moscow Plans All"
-                  },
-                  {
-                    "label": "Politics",
-                    "value": "Communist Party Politburo Dictatorship"
-                  },
-                  {
-                    "label": "Media & Law",
-                    "value": "Strict State Censorship & Secret Police"
-                  }
-                ],
-                "takeaway": "Soviet ideology dismissed Western democracy as a sham serving wealthy bosses, insisting true equality required state-owned factories and farms."
+                "criterion": "1917–1918 Rift",
+                "a": "America and Britain backed anti-Bolshevik forces in Russia’s 1918 Civil War.",
+                "b": "Lenin’s 1917 Bolshevik Revolution vowed to overturn capitalist empires worldwide."
               },
               {
-                "tab_label": "3. Why Coexistence Failed",
-                "title": "1945 Clash: Why Wartime Partners Turned Into Rivals",
-                "dates": "May 1945 Defeat of Hitler → Cold War Deadlock",
-                "badge": "Zero Trust",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "US Fear",
-                    "value": "World Communist Revolution Spreading West"
-                  },
-                  {
-                    "label": "Soviet Fear",
-                    "value": "Capitalist Encirclement & Invasion"
-                  },
-                  {
-                    "label": "Post-1945 Result",
-                    "value": "Rival Spheres Across Ruined Europe"
-                  }
-                ],
-                "takeaway": "Once their shared enemy Adolf Hitler was defeated in May 1945, each superpower assumed the other’s system was plotting its destruction."
+                "criterion": "Core Goal",
+                "a": "Protected private wealth, consumer choice, and open global trade.",
+                "b": "Promised planned production to eliminate private bosses and class inequality."
               }
-            ]
+            ],
+            "outcome": "Before Hitler forced an alliance in 1941, two rival blueprints for human society already deeply mistrusted each other.",
+            "discussion_prompt": "Why did distrust between Washington and Moscow date back to 1917 rather than starting in 1945?",
+            "prose_hash": "0d24b5d4970d"
           },
           "theme_heading": "The 1917 Revolution, Intervention & Rival Economies (1917–1924)"
         },
@@ -2484,100 +2436,34 @@
           "date_badge": "Aug 1945",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across eastern Germany in summer 1945, Soviet troops dismantled factories and railway lines to ship home as war damages, or reparations. Because Nazi invasion had ruined western Russia, Stalin demanded $20 billion in German reparations, with $10 billion going straight to the USSR. Truman and Attlee refused, remembering how crushing reparations had wrecked the Weimar Republic after 1919.</p><p class=\"prose-p\">Supervised by the Allied Control Council, each power took reparations mainly from its own share of the four occupation zones. Moscow also traded eastern food for limited western factory machines. Splitting Germany’s economy by zone ended the wartime Grand Alliance and hardened Europe into two rival camps.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 9 Historical Interpretations",
-            "title": "Who Broke the Grand Alliance (1945)? \"The Traditional View\" ↔ Mutual Fear ↔ \"The Modern View\"",
-            "default_index": 1,
-            "caption": "Slide or click across the three interpretations to weigh why historians disagree over who caused the 1945 breakdown between Yalta and Potsdam.",
-            "stops": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Potsdam Conference • July 1945",
+            "title": "Deadlock Over Germany: Who Broke the Grand Alliance?",
+            "sides": {
+              "a": "Stalin’s Demands",
+              "b": "Truman & Attlee’s Refusal"
+            },
+            "rows": [
               {
-                "short_label": "1. The Traditional View",
-                "label": "The Traditional View: Stalin’s Expansion & Broken Promises",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Early Western historians blamed Joseph Stalin for tearing up Yalta’s Declaration on Liberated Europe, arresting democratic Poles, and forcing communist rule on Eastern Europe.",
-                "traits": [
-                  {
-                    "category": "Key Evidence",
-                    "glyph": "law",
-                    "value": "Yalta Free-Election Pledge Broken"
-                  },
-                  {
-                    "category": "Polish Action",
-                    "glyph": "leader",
-                    "value": "Pro-Soviet Lublin Regime Imposed"
-                  },
-                  {
-                    "category": "Core Motive",
-                    "glyph": "people",
-                    "value": "Aggressive Communist Empire-Building"
-                  },
-                  {
-                    "category": "US Role",
-                    "glyph": "language",
-                    "value": "Defensive Reaction to Soviet Takeovers"
-                  }
-                ]
+                "criterion": "Reparations",
+                "a": "Demanded $20 billion from Germany (half for the USSR) to rebuild devastated Soviet cities.",
+                "b": "Refused harsh payments, fearing a crushed Germany would collapse like in the 1920s."
               },
               {
-                "short_label": "2. Mutual Fear",
-                "label": "Balanced Synthesis: A Tragic Spiral of Mutual Fear",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Later historians argue neither side wanted a new war in 1945, but Soviet security fears after 27 million dead collided with Western democratic principles.",
-                "traits": [
-                  {
-                    "category": "Soviet Trauma",
-                    "glyph": "people",
-                    "value": "27m War Dead → Demand for Buffer Zone"
-                  },
-                  {
-                    "category": "Western Principle",
-                    "glyph": "law",
-                    "value": "1939 War Fought for Polish Freedom"
-                  },
-                  {
-                    "category": "Leadership Shift",
-                    "glyph": "leader",
-                    "value": "FDR’s Death Brought Tougher Truman"
-                  },
-                  {
-                    "category": "Key Historian",
-                    "glyph": "language",
-                    "value": "John Lewis Gaddis (Post-Revisionist)"
-                  }
-                ]
+                "criterion": "Occupation Zones",
+                "a": "Stripped machinery from the Soviet eastern zone and insisted on rich Ruhr industry.",
+                "b": "Limited Soviets mainly to their own zone plus modest industrial swaps from western zones."
               },
               {
-                "short_label": "3. The Modern View",
-                "label": "The Modern View (Revisionist): US Dollar & Atomic Diplomacy",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "summary": "Revisionist historians since the 1960s argue Washington’s push for open capitalist markets and Truman’s atomic intimidation at Potsdam backed Moscow into a corner.",
-                "traits": [
-                  {
-                    "category": "Atomic Leverage",
-                    "glyph": "leader",
-                    "value": "16 July Trinity Test Used at Potsdam"
-                  },
-                  {
-                    "category": "Economic Push",
-                    "glyph": "law",
-                    "value": "US Demand for Open Capitalist Trade"
-                  },
-                  {
-                    "category": "Soviet Aim",
-                    "glyph": "people",
-                    "value": "Defensive Border Shield, Not World War"
-                  },
-                  {
-                    "category": "Key Historian",
-                    "glyph": "language",
-                    "value": "William Appleman Williams (1959)"
-                  }
-                ]
+                "criterion": "Result",
+                "a": "Saw Western refusal as betrayal after 27 million Soviet war deaths.",
+                "b": "Left Germany’s four zones divided economically, ending wartime unity."
               }
-            ]
+            ],
+            "outcome": "With Hitler gone, clashing plans for German factories and reparations fractured the wartime Grand Alliance at Potsdam.",
+            "discussion_prompt": "Could Truman and Stalin have compromised at Potsdam over Germany’s $20 billion reparations?",
+            "prose_hash": "026ed97b585e"
           }
         }
       ],
@@ -6174,105 +6060,29 @@
           "date_badge": "1963",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> During the Cuban Missile Crisis at DEFCON 2, urgent messages between Moscow and Washington took hours to decode and deliver. Shaken by how close the world had come to catastrophe, both leaders acted to speed up communication. In June 1963, Washington and Moscow installed a direct \"hotline\" teletype link for rapid crisis talks.</p><p class=\"prose-p\">Two months later, in August 1963, the United States, Britain, and the Soviet Union signed the Partial Nuclear Test Ban Treaty. This landmark agreement outlawed nuclear tests in the atmosphere, underwater, and in outer space. Having stared into the nuclear abyss over Cuba, both superpowers stepped cautiously back toward calmer restraint.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Crisis Aftermath",
-            "title": "After the Thirteen Days (1963–68): Moscow–Washington Hotline, 1963 Partial Test Ban Treaty, MAD Deterrence & Khrushchev’s Fall",
-            "default_index": 0,
-            "caption": "Click each outcome to see how staring into the nuclear abyss at DEFCON 2 reshaped superpower rules after October 1962.",
-            "items": [
+            "layout": "ripple",
+            "placement": "stage",
+            "eyebrow": "De-Escalation • 1962–1963",
+            "title": "Immediate, Medium, and Long-Term Ripples of the Cuban Crisis",
+            "bands": [
               {
-                "tab_label": "1. Direct Hotline (1963)",
-                "title": "The Moscow–Washington Direct \"Hotline\"",
-                "dates": "Established 20 June 1963",
-                "badge": "Instant Crisis Link",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1962 Problem",
-                    "value": "Telegrams Took 6–12 Hours to Decode"
-                  },
-                  {
-                    "label": "1963 Fix",
-                    "value": "24-Hour Encrypted Teletype Link"
-                  },
-                  {
-                    "label": "Purpose",
-                    "value": "Prevent Accidental Nuclear Miscalculation"
-                  }
-                ],
-                "takeaway": "Shocked by communication delays during \"Black Saturday\", Washington and Moscow wired a direct teletype link between the Pentagon and the Kremlin."
+                "horizon": "Immediate • June 1963",
+                "title": "Direct Moscow–Washington Hotline",
+                "detail": "Kennedy and Khrushchev installed a direct teleprinter hotline so future crises would not stall waiting for slow coded telegrams."
               },
               {
-                "tab_label": "2. Test Ban Treaty (1963)",
-                "title": "The Partial Nuclear Test Ban Treaty",
-                "dates": "Signed 5 August 1963 (USA, USSR & Britain)",
-                "badge": "First Arms Control",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Banned Tests",
-                    "value": "Atmosphere, Outer Space & Underwater"
-                  },
-                  {
-                    "label": "Still Allowed",
-                    "value": "Underground Nuclear Detonations"
-                  },
-                  {
-                    "label": "1968 Follow-Up",
-                    "value": "Nuclear Non-Proliferation Treaty"
-                  }
-                ],
-                "takeaway": "Marked the first major Cold War nuclear arms agreement, cutting radioactive fallout and opening the door to later talks."
+                "horizon": "Medium-Term • August 1963",
+                "title": "Partial Test Ban Treaty",
+                "detail": "The US, USSR, and Britain banned nuclear weapons tests in the atmosphere, outer space, and underwater."
               },
               {
-                "tab_label": "3. MAD Deterrence",
-                "title": "Mutually Assured Destruction (MAD)",
-                "dates": "1960s Strategic Balance of Terror",
-                "badge": "Mutual Suicide",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Logic",
-                    "value": "First Strike Triggers Total Retaliation"
-                  },
-                  {
-                    "label": "Soviet Drive",
-                    "value": "Built ICBMs to Match US Arsenal by 1969"
-                  },
-                  {
-                    "label": "European Effect",
-                    "value": "Neither Side Risked Direct Shooting War"
-                  }
-                ],
-                "takeaway": "Because submarines and hardened silos guaranteed second-strike annihilation, nuclear war became collective suicide rather than a usable military option."
-              },
-              {
-                "tab_label": "4. Khrushchev’s Fall (1964)",
-                "title": "Humiliation in Moscow: Khrushchev Ousted",
-                "dates": "14 October 1964 • Replaced by Leonid Brezhnev",
-                "badge": "Kremlin Reckoning",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Public Optics",
-                    "value": "US Removal of Turkish Missiles Kept Secret"
-                  },
-                  {
-                    "label": "Politburo Anger",
-                    "value": "Blamed for Reckless Cuban \"Hare-Brained\" Gamble"
-                  },
-                  {
-                    "label": "New Leader",
-                    "value": "Hardliner Leonid Brezhnev Takes Power"
-                  }
-                ],
-                "takeaway": "Because Kennedy’s Turkish missile concession remained secret, Khrushchev looked as if he had backed down—contributing to his removal by Soviet hardliners in 1964."
+                "horizon": "Long-Term • Post-1962",
+                "title": "Stepping Back From the Abyss",
+                "detail": "Having stared directly at nuclear destruction during the Thirteen Days, both superpowers sought clearer crisis guardrails."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did thirteen days of nuclear terror produce faster communication treaties than years of polite summits?",
+            "prose_hash": "aa9210610de8"
           }
         }
       ],
@@ -9609,82 +9419,29 @@
           "date_badge": "1979–1985",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> By 1982, weary Moscow families queued outside half-empty shops after eighteen years of economic stagnation under Soviet leader Leonid Brezhnev. State farms missed grain targets and factories fell behind Western computer technology. Meanwhile, keeping pace in the arms race swallowed a quarter of Soviet national wealth.</p><p class=\"prose-p\">Worse followed after Moscow invaded Afghanistan in December 1979, getting trapped in a ten-year war against US-armed guerrillas called the mujahideen. In 1983, US President Ronald Reagan raised pressure further with his Strategic Defence Initiative (SDI), a space missile shield nicknamed \"Star Wars\". Bankrupt and overstretched, Moscow could no longer afford an endless Cold War.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Causal Breakdown",
-            "title": "Why Soviet Power Crumbled in the 1980s: Economic Stagnation, The Afghan Quagmire & Reagan’s Arms Race",
-            "default_index": 0,
-            "caption": "Click each crisis pillar to see how three converging pressures bankrupted the Soviet superpower before 1985.",
-            "items": [
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Internal & External Strain • 1979–1985",
+            "title": "Three Weaknesses Undermining the USSR in the 1980s",
+            "cards": [
               {
-                "tab_label": "1. Economic Stagnation",
-                "title": "Brezhnev’s \"Era of Stagnation\" & Consumer Scarcity",
-                "dates": "1970s – Early 1980s Command Economy",
-                "badge": "Queues & Lag",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Military Drain",
-                    "value": "~25% of Soviet Wealth Spent on Arms"
-                  },
-                  {
-                    "label": "Tech Gap",
-                    "value": "Factories Lagged Far Behind Western Computers"
-                  },
-                  {
-                    "label": "Daily Life",
-                    "value": "Missed Grain Targets; Food & Shoe Queues"
-                  }
-                ],
-                "takeaway": "Central state planning poured billions into tanks and missiles while collective farms failed and ordinary Soviet families queued hours for basic goods."
+                "badge": "Economy",
+                "title": "Brezhnev-Era Stagnation",
+                "summary": "Central planning prioritised tanks over consumer goods, leaving Soviet citizens facing empty shelves and falling growth."
               },
               {
-                "tab_label": "2. Afghan Quagmire",
-                "title": "Moscow’s Bleeding Wound: The War in Afghanistan",
-                "dates": "December 1979 – February 1989 (10-Year War)",
-                "badge": "\"Soviet Vietnam\"",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Guerrilla Foes",
-                    "value": "US-Armed Mujahideen Mountain Fighters"
-                  },
-                  {
-                    "label": "Human Cost",
-                    "value": "Over 15,000 Soviet Soldiers Killed"
-                  },
-                  {
-                    "label": "Financial Drain",
-                    "value": "~$8 Billion Per Year & Shattered Morale"
-                  }
-                ],
-                "takeaway": "Invading Afghanistan in December 1979 killed Détente and trapped the Red Army in an unwinnable ten-year guerrilla war that drained Soviet money and morale."
+                "badge": "1979–1989",
+                "title": "Afghan Quagmire",
+                "summary": "Soviet troops bogged down fighting US-backed Mujahideen guerrillas across Afghanistan’s mountains, draining lives and money."
               },
               {
-                "tab_label": "3. Reagan’s Arms Race",
-                "title": "Reagan’s Defence Surge & \"Star Wars\" (SDI)",
-                "dates": "1981–1985 \"Second Cold War\" Escalation",
-                "badge": "Tech Pressure",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Rhetoric",
-                    "value": "Branded the USSR an \"Evil Empire\" (1983)"
-                  },
-                  {
-                    "label": "March 1983 SDI",
-                    "value": "Proposed Space-Based Laser Missile Shield"
-                  },
-                  {
-                    "label": "Kremlin Dilemma",
-                    "value": "Bankrupt USSR Could Not Match US Microchips"
-                  }
-                ],
-                "takeaway": "Ronald Reagan’s trillions in high-tech defence spending and Strategic Defence Initiative (\"Star Wars\") exposed that the stalled Soviet economy could no longer compete."
+                "badge": "1983 Arms Race",
+                "title": "Reagan’s SDI (\"Star Wars\")",
+                "summary": "US plans for space missile shields threatened high-tech spending the struggling Soviet economy could not match."
               }
-            ]
+            ],
+            "discussion_prompt": "Were Soviet troubles in the 1980s driven more by broken central planning or by outside US pressure?",
+            "prose_hash": "1a7e9080fc83"
           }
         },
         {
@@ -11441,100 +11198,34 @@
           "date_badge": "1945–1991",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> From the 1953 CIA coup codenamed Operation Ajax against Iran’s leader Mohammad Mossaddegh to Latin America’s military \"Dirty Wars\", superpower meddling scarred four continents. Direct war between America and the Soviet Union was avoided only through MAD (Mutually Assured Destruction). Leaders knew nuclear weapons transformed superpower war into collective suicide.</p><p class=\"prose-p\">Even during calmer 1970s détente talks that slowed missile building, both capitals kept competing through proxy wars and covert plots. Nuclear fear kept Europe’s frontier cold for forty-six years only by turning much of the wider world into a battlefield.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 9 Thematic Perspectives",
-            "title": "Was the Cold War Ever Truly 'Cold'? Europe’s 'Long Peace' ↔ Nuclear Terror & Espionage ↔ Global Proxy Wars",
-            "default_index": 1,
-            "caption": "Slide or click across the three dimensions—European deterrence, covert brinkmanship, and Global South proxy wars—to compare how the Cold War operated between 1945 and 1991.",
-            "stops": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Global Assessment • 1945–1991",
+            "title": "Why the Cold War Was Never Truly \"Cold\"",
+            "sides": {
+              "a": "Europe: Deterrence & Détente",
+              "b": "Global South: Coups & Proxy Wars"
+            },
+            "rows": [
               {
-                "short_label": "1. Europe’s \"Long Peace\"",
-                "label": "Cold in Europe: 0 Direct US–USSR Battles (1945–91)",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "summary": "The 'Long Peace' view highlights how MAD nuclear deterrence and NATO–Warsaw Pact borders prevented World War Three in Europe between 1945 and 1991.",
-                "traits": [
-                  {
-                    "category": "Direct Clashes",
-                    "glyph": "law",
-                    "value": "Zero Direct US vs Red Army Battles"
-                  },
-                  {
-                    "category": "Key Restraint",
-                    "glyph": "leader",
-                    "value": "MAD Made Total War Mutual Suicide"
-                  },
-                  {
-                    "category": "1970s Thaw",
-                    "glyph": "language",
-                    "value": "Détente, SALT I & Helsinki Accords"
-                  },
-                  {
-                    "category": "Blind Spot",
-                    "glyph": "people",
-                    "value": "Eurocentric: Ignores Global South"
-                  }
-                ]
+                "criterion": "Armed Clash",
+                "a": "US and Soviet armies never fired directly on each other across divided Berlin.",
+                "b": "Millions died in proxy conflicts across Korea, Vietnam, Afghanistan, Angola, and Central America."
               },
               {
-                "short_label": "2. Nuclear Terror & Spies",
-                "label": "Frozen Fear: Brinkmanship, Covert Coups & Police States",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Even without direct US–Soviet battle, millions lived under four-minute nuclear warning sirens, Stasi police surveillance, and CIA/KGB covert coups.",
-                "traits": [
-                  {
-                    "category": "1962 Brink",
-                    "glyph": "leader",
-                    "value": "Cuban Missile Crisis Reached DEFCON 2"
-                  },
-                  {
-                    "category": "Covert Coups",
-                    "glyph": "law",
-                    "value": "CIA Operation Ajax (Iran 1953) & Guatemala"
-                  },
-                  {
-                    "category": "Police States",
-                    "glyph": "people",
-                    "value": "KGB, Berlin Wall & East German Stasi"
-                  },
-                  {
-                    "category": "Tech Race",
-                    "glyph": "language",
-                    "value": "Sputnik, Apollo 11 & Tens of Thousands of Warheads"
-                  }
-                ]
+                "criterion": "Intervention",
+                "a": "Mutually Assured Destruction (MAD) deterred open tank battles inside Europe.",
+                "b": "Covert coups toppled elected governments, such as Iran (1953 Ajax) and Chile."
               },
               {
-                "short_label": "3. Global Proxy Wars",
-                "label": "Scorching Hot Globally: 20 Million Dead Across Four Continents",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Global archival evidence across Asia, Africa, the Middle East, and Latin America exposes two decades of proxy bloodshed behind Europe’s frozen frontlines.",
-                "traits": [
-                  {
-                    "category": "Total Toll",
-                    "glyph": "people",
-                    "value": "Over 20 Million Killed (1945–1991)"
-                  },
-                  {
-                    "category": "Asian Wars",
-                    "glyph": "leader",
-                    "value": "Korea (3m Dead) & Vietnam (2m+ Dead)"
-                  },
-                  {
-                    "category": "Wider Fronts",
-                    "glyph": "law",
-                    "value": "Afghanistan, Angola & Latin \"Dirty Wars\""
-                  },
-                  {
-                    "category": "Global Contrast",
-                    "glyph": "language",
-                    "value": "Cold in Europe, Burning in Global South"
-                  }
-                ]
+                "criterion": "Everyday Cost",
+                "a": "Treaties like SALT gradually lowered missile tension in northern capitals.",
+                "b": "Dictatorships in Latin America waged brutal \"Dirty Wars\" with Cold War backing."
               }
-            ]
+            ],
+            "outcome": "Nuclear peace held between Washington and Moscow mainly because superpower rivalry shifted its bloodshed onto Asia, Africa, and Latin America.",
+            "discussion_prompt": "Does calling 1945–1991 a \"Cold War\" unfairly centre Europe while hiding bloodshed across the Global South?",
+            "prose_hash": "f795ae2c5710"
           },
           "theme_heading": "An Era of Total War Without Direct Armageddon"
         }

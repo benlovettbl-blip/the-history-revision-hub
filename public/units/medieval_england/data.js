@@ -729,105 +729,68 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 5 January 1066, England’s pious King **Edward the Confessor** died at Westminster after reigning for twenty-four years. Because he died childless with no direct heir, rival claimants immediately prepared to fight over the throne.</p><p class=\"prose-p\">In Anglo-Saxon England, a council of earls and bishops called the **Witan** held the constitutional right to elect the monarch. Hours after Edward’s burial in **Westminster Abbey**, the Witan made a swift choice. They crowned England’s wealthiest nobleman, **Harold Godwinson**, Earl of Wessex, as King Harold II.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 7 Succession Crisis • January 1066",
-            "title": "January 1066: Three Rivals for One English Crown",
-            "default_index": 0,
-            "caption": "Click each tab to compare why Edward the Confessor’s death sparked a three-way race for the throne of England.",
-            "items": [
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "1066 Succession Crisis",
+            "title": "January 1066: Comparing the Three Rivals for England",
+            "prose_hash": "1de0b6d202e0",
+            "cards": [
               {
-                "tab_label": "1. Witan’s Crisis",
-                "title": "5 January 1066: A Childless King & An Urgent Vote",
-                "dates": "5–6 January 1066 • Westminster Abbey",
-                "badge": "Power Vacuum",
-                "color": "#64748b",
-                "bg_color": "rgba(100, 116, 139, 0.2)",
-                "metrics": [
+                "badge": "English Claimant",
+                "title": "King Harold II",
+                "rows": [
                   {
-                    "label": "The Trigger",
-                    "value": "King Edward the Confessor Died With No Children"
+                    "label": "Claim",
+                    "value": "Named by dying Edward and elected by the Witan."
                   },
                   {
-                    "label": "Who Decided",
-                    "value": "The Witan (Council of Leading Earls & Bishops)"
+                    "label": "Strength",
+                    "value": "Richest earl in England with elite housecarls."
                   },
                   {
-                    "label": "Urgent Danger",
-                    "value": "Invasion Fleets Gathering in Normandy & Norway"
+                    "label": "Weakness",
+                    "value": "Exhausted army fighting two fronts north and south."
                   }
-                ],
-                "takeaway": "In Anglo-Saxon England, the crown did not pass automatically—the Witan needed a proven adult war-leader on the throne immediately."
+                ]
               },
               {
-                "tab_label": "2. Harold Godwinson",
-                "title": "King Harold II (Earl of Wessex)",
-                "dates": "Crowned 6 January 1066 • English Claimant",
-                "badge": "Chosen by the Witan",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Main Claim",
-                    "value": "Named on Edward’s Deathbed & Elected by the Witan"
-                  },
-                  {
-                    "label": "Big Strength",
-                    "value": "Richest Earl in England With Elite Housecarl Troops"
-                  },
-                  {
-                    "label": "Key Weakness",
-                    "value": "Accused of Breaking His 1064 Sacred Oath to William"
-                  }
-                ],
-                "takeaway": "Backed by English nobles and crowned within twenty-four hours, Harold held England—but had to defend both north and south coasts at once."
-              },
-              {
-                "tab_label": "3. William of Normandy",
+                "badge": "Norman Claimant",
                 "title": "Duke William of Normandy",
-                "dates": "1051 Promise • 1064 Relics Oath",
-                "badge": "Backed by the Pope",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
+                "rows": [
                   {
-                    "label": "Main Claim",
-                    "value": "1051 Promise From Edward & Harold’s 1064 Oath"
+                    "label": "Claim",
+                    "value": "1051 royal promise and Harold’s 1064 relics oath."
                   },
                   {
-                    "label": "Big Strength",
-                    "value": "Papal Banner, Heavy Cavalry Knights & Archers"
+                    "label": "Strength",
+                    "value": "Pope’s banner, heavy knights, and feigned-retreat tactics."
                   },
                   {
-                    "label": "Key Challenge",
-                    "value": "Had to Ship Thousands of Men & Horses Across Channel"
+                    "label": "Challenge",
+                    "value": "Needed to ship an army across the English Channel."
                   }
-                ],
-                "takeaway": "By branding Harold an oath-breaker, William won Pope Alexander II’s blessing and turned his invasion into a holy war."
+                ]
               },
               {
-                "tab_label": "4. Harald Hardrada",
-                "title": "King Harald Hardrada of Norway",
-                "dates": "300 Viking Longships • September 1066",
-                "badge": "Feared Viking Warrior",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
+                "badge": "Viking Claimant",
+                "title": "King Harald Hardrada",
+                "rows": [
                   {
-                    "label": "Main Claim",
-                    "value": "Older Viking Pact Between Magnus & Harthacnut"
+                    "label": "Claim",
+                    "value": "Older royal pact linking Norway to England’s throne."
                   },
                   {
-                    "label": "Big Strength",
-                    "value": "Veteran Warrior Backed by Harold’s Rebel Brother Tostig"
+                    "label": "Strength",
+                    "value": "Feared warrior landing 300 Viking longships in Yorkshire."
                   },
                   {
-                    "label": "Fatal Gamble",
-                    "value": "Caught Unarmoured at Stamford Bridge (25 Sept 1066)"
+                    "label": "Outcome",
+                    "value": "Caught unarmoured and killed at Stamford Bridge."
                   }
-                ],
-                "takeaway": "Hardrada’s northern invasion failed at Stamford Bridge, yet it exhausted Harold’s best housecarls just days before William landed in Sussex."
+                ]
               }
-            ]
+            ],
+            "discussion_prompt": "Which rival held the strongest legal claim—and why did battlefield strength matter more?"
           }
         },
         {
@@ -3010,105 +2973,40 @@ export default {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** revealed a sweeping transfer of English landownership. Native **Anglo-Saxon thegns** lost their estates as over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this strict **feudal system**, William legally owned all of England and leased manors to barons in return for military knights. Twenty years after Hastings, sword, stone, and parchment had remade the kingdom forever.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 7 Power & Land Control • 1066–1086",
+            "layout": "pyramid",
+            "placement": "stage",
+            "eyebrow": "Feudal Hierarchy · 1086",
             "title": "How William’s Feudal Pyramid Locked Down England",
-            "default_index": 0,
-            "caption": "Click each level of the feudal hierarchy to see how William traded stolen English land for loyal soldiers and taxes.",
-            "items": [
+            "prose_hash": "11a02b864bfd",
+            "left_flow": "Land & Protection ↓",
+            "right_flow": "Loyalty, Knights & Labour ↑",
+            "tiers": [
               {
-                "tab_label": "1. The King",
-                "title": "Top of the Pyramid: King William I Owns All England",
-                "dates": "1066–1087 • Royal Monopoly of Land",
-                "badge": "Supreme Landowner",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Legal Rule",
-                    "value": "Every Acre in England Belonged Directly to the King"
-                  },
-                  {
-                    "label": "Royal Share",
-                    "value": "Kept ~20% as Royal Estates & Hunting Forests"
-                  },
-                  {
-                    "label": "1086 Check",
-                    "value": "Domesday Book Recorded Every Manor’s Exact Tax Value"
-                  }
-                ],
-                "takeaway": "Nobody in Norman England truly 'owned' land anymore—everyone below the King merely rented it in return for strict loyalty."
+                "rank": "1",
+                "title": "King William I",
+                "badge": "All Land Owned",
+                "role": "Legally owned all English land and taxed every manor via Domesday."
               },
               {
-                "tab_label": "2. Norman Barons",
-                "title": "Tenants-in-Chief: ~200 Norman Barons & Bishops",
-                "dates": "Over 80% of Saxon Landlords Dispossessed",
-                "badge": "Great Landholders",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Who Lost Out",
-                    "value": "4,000+ Anglo-Saxon Thegns Stripped of Their Manors"
-                  },
-                  {
-                    "label": "Sacred Duty",
-                    "value": "Knelt to Swear Feudal Homage & Fealty to William"
-                  },
-                  {
-                    "label": "Price of Land",
-                    "value": "Supplied Fixed Quotas of Armed Knights & Royal Taxes"
-                  }
-                ],
-                "takeaway": "By sweeping away the old English nobility, William put trusted French-speaking allies in charge of every shire and castle."
+                "rank": "2",
+                "title": "~200 Tenants-in-Chief",
+                "badge": "80%+ Farmland",
+                "role": "Loyal Norman barons held huge estates in return for military knights."
               },
               {
-                "tab_label": "3. Norman Knights",
-                "title": "Under-Tenants: Approximately 5,000 Mounted Knights",
-                "dates": "40 Days’ Free Military Service Each Year",
-                "badge": "Instant Army",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Land Grant",
-                    "value": "Granted Smaller Manors ('Knight’s Fees') by Barons"
-                  },
-                  {
-                    "label": "Military Duty",
-                    "value": "40 Days’ Armed Warhorse & Castle-Guard Service Yearly"
-                  },
-                  {
-                    "label": "Local Policing",
-                    "value": "Crushed Local Saxon Unrest From Motte-and-Bailey Forts"
-                  }
-                ],
-                "takeaway": "Without paying a standing wage bill, William could summon thousands of heavily armoured horsemen anywhere in England."
+                "rank": "3",
+                "title": "Norman Knights",
+                "badge": "Mounted Force",
+                "role": "Provided armed military service to hold castles and crush Saxon revolts."
               },
               {
-                "tab_label": "4. English Peasants",
-                "title": "Base of the Pyramid: ~2 Million Villeins & Freemen",
-                "dates": "90% of England’s Population",
-                "badge": "Bonded Farm Labour",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Daily Work",
-                    "value": "Farmed the Baron’s & Knight’s Strips Without Pay"
-                  },
-                  {
-                    "label": "Unfree Status",
-                    "value": "Villeins Could Not Leave the Manor or Marry Freely"
-                  },
-                  {
-                    "label": "Bottom Line",
-                    "value": "English Sweat & Harvests Fed the Entire Norman Elite"
-                  }
-                ],
-                "takeaway": "For ordinary English villagers, 1066 swapped Anglo-Saxon lords for harsher Norman masters backed by stone castles and royal law."
+                "rank": "4",
+                "title": "Tied Anglo-Saxon Villagers",
+                "badge": "Dispossessed",
+                "role": "Saxon thegns lost land while villagers worked manors under Norman lords."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did owning all English land make William far safer than wooden castles alone?"
           }
         }
       ],
@@ -4738,100 +4636,34 @@ export default {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Their quarrel ignited over separate Church courts governed by **Canon Law**. Those courts forbade shedding blood and punished violent crimes only with **defrocking** or a pilgrimage. Claiming **Benefit of Clergy**, literate churchmen whom Henry called **\"criminous clerks\"** escaped royal hanging simply by reading a Latin psalm.</p><p class=\"prose-p\">In January 1164, Henry summoned the bishops and issued the **Constitutions of Clarendon**, demanding royal trials for defrocked priests. Becket furiously refused to seal the document and fled across the Channel into six years of exile in France.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 7 Church vs State Showdown • January 1164",
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Church vs State · Jan 1164",
             "title": "Crown vs Church: The 1164 Constitutions of Clarendon Clash",
-            "default_index": 1,
-            "caption": "Slide or click across the three positions to see why King Henry II and Archbishop Becket collided over 'criminous clerks'.",
-            "stops": [
+            "prose_hash": "4762b44fe52f",
+            "sides": {
+              "a": "King Henry II (Royal Courts)",
+              "b": "Archbishop Becket (Church Courts)"
+            },
+            "rows": [
               {
-                "short_label": "1. Henry II’s View",
-                "label": "One Royal Law for Every Subject ('King’s Justice')",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "summary": "King Henry II argued that England could never be peaceful while 1 in 6 adult men claimed clerical status to dodge the King’s courts for violent crimes.",
-                "traits": [
-                  {
-                    "category": "Scandal",
-                    "glyph": "law",
-                    "value": "100+ Murders Committed by 'Clerks' Since 1154"
-                  },
-                  {
-                    "category": "Loophole",
-                    "glyph": "language",
-                    "value": "Reading One Latin Psalm ('Neck Verse') Saved Criminals"
-                  },
-                  {
-                    "category": "Soft Penalty",
-                    "glyph": "people",
-                    "value": "Church Courts Used Fines or Penance—Never Hanging"
-                  },
-                  {
-                    "category": "Royal Goal",
-                    "glyph": "leader",
-                    "value": "Restore Strong Order Across the Whole Kingdom"
-                  }
-                ]
+                "criterion": "Who Tries Accused Priests?",
+                "a": "Defrocked priests must face royal judges under the King’s law.",
+                "b": "Church courts under Canon Law keep sole power over clergy."
               },
               {
-                "short_label": "2. 1164 Clarendon",
-                "label": "January 1164: Clause 3 of the Constitutions of Clarendon",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "summary": "Summoning bishops and barons to Clarendon Palace, Henry II wrote down 16 ancient royal customs demanding two-stage justice for guilty churchmen—which Becket refused to seal.",
-                "traits": [
-                  {
-                    "category": "Clause 3 Rule",
-                    "glyph": "law",
-                    "value": "Church Tries Priest → Defrocks Him → King’s Court Punishes"
-                  },
-                  {
-                    "category": "Papal Ban",
-                    "glyph": "language",
-                    "value": "Bishops Barred From Appealing to Rome Without Royal Leave"
-                  },
-                  {
-                    "category": "Becket’s Stand",
-                    "glyph": "leader",
-                    "value": "Refused His Seal: 'God Will Not Judge Twice for One Sin'"
-                  },
-                  {
-                    "category": "Outcome",
-                    "glyph": "people",
-                    "value": "Becket Charged at Northampton & Fled Into 6-Year Exile"
-                  }
-                ]
+                "criterion": "Toughest Punishment",
+                "a": "Royal gallows can hang murderers and robbers to keep order.",
+                "b": "Church courts forbid bloodshed, giving only defrocking or pilgrimage."
               },
               {
-                "short_label": "3. Becket’s View",
-                "label": "Sacred Freedom of the Catholic Church ('Canon Law')",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "summary": "Archbishop Becket insisted that priests were anointed servants of God under the Pope’s Canon Law—putting secular royal judges below spiritual authority.",
-                "traits": [
-                  {
-                    "category": "Higher Law",
-                    "glyph": "leader",
-                    "value": "Clergy Answered to the Pope & Canon Law, Not Kings"
-                  },
-                  {
-                    "category": "Double Trial",
-                    "glyph": "law",
-                    "value": "Defrocking PLUS Royal Hanging Punished Twice"
-                  },
-                  {
-                    "category": "Weapon Used",
-                    "glyph": "language",
-                    "value": "Excommunicated Bishops & Nobles Loyal to Henry II"
-                  },
-                  {
-                    "category": "1174 Result",
-                    "glyph": "people",
-                    "value": "After Becket’s Martyrdom, Henry Dropped Clause 3"
-                  }
-                ]
+                "criterion": "Highest Authority",
+                "a": "No literate \"criminous clerk\" should escape royal justice via a psalm.",
+                "b": "Church independence answers to God and Rome above any king."
               }
-            ]
+            ],
+            "outcome": "Becket refused to seal the Constitutions of Clarendon and fled into six years of exile in France.",
+            "discussion_prompt": "Could Henry and Becket have compromised at Clarendon without one side losing its core authority?"
           }
         },
         {
@@ -6713,7 +6545,32 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Runnymede brought immediate civil war rather than peace across England. Within ten weeks, John persuaded **Pope Innocent III** to annul **Magna Carta** as an illegal bargain forced at sword-point. Furious rebel barons invited **Prince Louis of France** to invade England and claim the crown in 1216.</p><p class=\"prose-p\">In October 1216, fast tides swallowed John’s treasure carts in the Wash days before the feverish king died. Wise regent **William Marshal** swiftly reissued the charter for nine-year-old **Henry III**, turning a failed peace deal into a lasting limit on royal power.</p>",
           "image": "/images/ks3_med7/med7_l4_b4_dover_castle_barons_war_1216.jpg",
           "image_alt": "Massive square twelfth-century ragstone Great Tower keep and corner turrets of Dover Castle standing beneath a clear blue sky in Kent",
-          "caption": "The Great Tower Keep of Dover Castle, Kent: Besieged by French Prince Louis and rebel barons during the 1216 First Barons’ War after Pope Innocent III annulled Magna Carta, before King John’s death allowed regent William Marshal to reissue the charter for nine-year-old Henry III."
+          "caption": "The Great Tower Keep of Dover Castle, Kent: Besieged by French Prince Louis and rebel barons during the 1216 First Barons’ War after Pope Innocent III annulled Magna Carta, before King John’s death allowed regent William Marshal to reissue the charter for nine-year-old Henry III.",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "1215–1225 Impact",
+            "title": "Why Magna Carta Mattered: Immediate Shock to Lasting Law",
+            "prose_hash": "8138586aeddd",
+            "bands": [
+              {
+                "horizon": "Immediate Shock (1215)",
+                "title": "Pope Annulled Charter & Civil War Erupted",
+                "detail": "Within ten weeks Pope Innocent III cancelled Magna Carta, triggering civil war and Prince Louis’s invasion."
+              },
+              {
+                "horizon": "Medium-Term (1216–1225)",
+                "title": "William Marshal Reissued the Charter",
+                "detail": "After John died in October 1216, wise regent William Marshal reissued Magna Carta for young Henry III."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Even the King Stood Beneath the Law",
+                "detail": "Clause 39’s promise of lawful trial turned a failed 1215 peace deal into a lasting limit on royal power."
+              }
+            ],
+            "discussion_prompt": "If Magna Carta failed as a peace deal in 1215, why did it survive to limit future kings?"
+          }
         }
       ],
       "tasks": [
@@ -8448,105 +8305,37 @@ export default {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Alarmed by rising wage bills, wealthy lords in Parliament struck back with the **1351 Statute of Labourers**. That strict royal law froze peasant wages strictly at **pre-plague levels** and banned farmhands from leaving their home villages.</p><p class=\"prose-p\">Defiant workers risked the stocks or being branded on the forehead with a hot iron letter **\"F\"** (for Falsity). Worse still, the **1363 Sumptuary Laws** set strict clothing rules. They banned commoners from wearing fur, silk, or fine dyed cloth above their rank, deepening rural anger.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 7 Economic & Social Chain Reaction • 1349–1381",
-            "title": "How Plague Shortages & The 1351 Statute of Labourers Sparked Anger",
-            "default_index": 0,
-            "caption": "Click each step to trace how the Black Death gave surviving peasants rare bargaining power—and how lords tried to crush it by law.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Causation Chain · 1348–1381",
+            "title": "From Plague to Rebellion: Four Links to 1381",
+            "prose_hash": "4518bc9b68e8",
+            "nodes": [
               {
-                "tab_label": "1. Labour Shortage",
-                "title": "1348–1350: Empty Cottages & Unharvested Fields",
-                "dates": "Over One-Third to Half of England Dead",
-                "badge": "Demographic Shock",
-                "color": "#64748b",
-                "bg_color": "rgba(100, 116, 139, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Population Drop",
-                    "value": "40%–50% of English Villagers Died in Two Years"
-                  },
-                  {
-                    "label": "Countryside Crisis",
-                    "value": "Wheat Rotted Uncut in Overgrown Lordly Fields"
-                  },
-                  {
-                    "label": "Lords’ Problem",
-                    "value": "Too Few Surviving Reapers & Ploughmen to Work Estates"
-                  }
-                ],
-                "takeaway": "Land was suddenly cheap and plentiful, while surviving farm workers had become the scarcest resource in England."
+                "date": "1348–1350",
+                "title": "Black Death",
+                "detail": "Plague killed nearly half of England’s population.",
+                "hinge": "emptied fields"
               },
               {
-                "tab_label": "2. Worker Power",
-                "title": "1349–1351: Peasants Demand Double Pay & Freedom",
-                "dates": "Supply & Demand Flipped Upside Down",
-                "badge": "Rising Wages",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Wage Surge",
-                    "value": "Surviving Workers Demanded Double or Triple Daily Pay"
-                  },
-                  {
-                    "label": "Walking Away",
-                    "value": "Bonded Villeins Slipped Away to Rival Lords Paying Cash"
-                  },
-                  {
-                    "label": "Feudal Refusal",
-                    "value": "Refused Unpaid Week-Work on the Manor Demesne"
-                  }
-                ],
-                "takeaway": "For the first time since 1066, desperate landowners had to compete for peasant labour instead of ordering serfs around."
+                "date": "1349–1351",
+                "title": "Labour Shortage",
+                "detail": "Scarce villeins demanded double pay and left harsh estates.",
+                "hinge": "lords struck back"
               },
               {
-                "tab_label": "3. 1351 Wage Freeze",
-                "title": "1351 Statute of Labourers: Lords Strike Back",
-                "dates": "Passed by Landowner-Dominated Parliament (1351)",
-                "badge": "Harsh Repression",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Wage Cap",
-                    "value": "Legally Froze All Farm Pay at Pre-1346 Plague Levels"
-                  },
-                  {
-                    "label": "Punishments",
-                    "value": "Stocks & Jail for Asking or Paying Higher Wages"
-                  },
-                  {
-                    "label": "1361 Branding",
-                    "value": "Runaway Serfs Branded With a Red-Hot Iron 'F' (Falsity)"
-                  }
-                ],
-                "takeaway": "Instead of accepting fair market wages, noblemen used Parliament’s courts and branding irons to force peasants back into serfdom."
+                "date": "1351–1363",
+                "title": "Wage & Dress Laws",
+                "detail": "Statute of Labourers froze wages and 1363 laws banned fine cloth.",
+                "hinge": "war tax spark"
               },
               {
-                "tab_label": "4. Boiling Point",
-                "title": "1363 Sumptuary Laws & 1377–1381 Poll Taxes",
-                "dates": "30 Years of Resentment → May 1381 Spark",
-                "badge": "Revolt Ignited",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1363 Clothing Ban",
-                    "value": "Sumptuary Laws Banned Commoners Wearing Fur, Silk or Fine Cloth"
-                  },
-                  {
-                    "label": "1381 Poll Tax",
-                    "value": "Flat 12 Pence Per Adult—Rich Duke Paid Same as Poor Ploughman"
-                  },
-                  {
-                    "label": "30 May 1381",
-                    "value": "Brentwood Villagers Chased Out Tax Collector John Bampton"
-                  }
-                ],
-                "takeaway": "Wage caps, status bans, and unfair war taxes turned post-plague hope into the explosive 1381 Peasants’ Revolt."
+                "date": "1377–1381",
+                "title": "Poll Tax Revolt",
+                "detail": "Three flat 12-pence taxes ignited Brentwood and the march on London."
               }
-            ]
+            ],
+            "discussion_prompt": "Which single link in this chain turned quiet resentment into armed rebellion?"
           }
         },
         {

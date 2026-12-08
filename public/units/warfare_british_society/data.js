@@ -17571,7 +17571,7 @@ export default {
                 "badge": "Spin Broken",
                 "color": "#b45309",
                 "title": "Uncensored Images Spark Acute Casualty Concern",
-                "prose": "Over time, Total War survival pressure gave way to professional forces scrutinized closely by satellite television; raw footage from the Falklands, Baghdad, and Afghanistan shattered tidy official narratives."
+                "prose": "Over time, Total War survival pressure gave way to professional forces scrutinised closely by satellite television; raw footage from the Falklands, Baghdad, and Afghanistan shattered tidy official narratives."
               },
               {
                 "tab_label": "3. Mass Street Dissent",
@@ -20898,7 +20898,7 @@ export default {
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (3 PEEL Paragraphs • Wide SFD • Explicit Bookend Links)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>One vital reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was <strong>precision high-tech weaponry</strong>. During \"Shock and Awe\" from 20 March, radar-evading stealth aircraft and Tomahawk cruise missiles crippled Baghdad’s command centres, with over 65% of munitions GPS- or laser-guided compared with under 10% in 1991. Meanwhile, Challenger 2 thermal sights let British crews smash outdated enemy tanks miles away through dark desert sandstorms alongside helicopter support. Therefore, precision high-tech weaponry explains why Coalition forces defeated Saddam’s regular army so rapidly.</p><p>A second reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was superior <strong>surveillance techniques</strong>. Orbital sensors, radar aircraft, and unmanned Predator drones hovered continuously above desert highways, tracking Iraqi columns straight through blinding dust storms and beaming live target video to bombers without risking pilots. Inside command tents, digital \"Blue Force\" screens prevented friendly fire while jammers drowned Iraqi radios and leaflets urged desertion. Consequently, surveillance techniques enabled Coalition forces to defeat Iraq’s regular army so rapidly.</p><p>A third and final reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was <strong>Iraqi military weakness after UN sanctions</strong>. Although Saddam held ~350,000 troops on paper, years of UN sanctions left rusty 1970s Soviet gear, broken supply lines, and collapsing morale—allowing career professional Coalition forces (~250,000 US and 46,000 British troops) to capture Basra and Baghdad by 9 April in twenty-one days. As a result, overwhelming tech against a hollowed-out army ensured rapid conventional defeat.</p>",
+                "text": "<p>One vital reason why British and allied Coalition forces achieved such a rapid military outcome against Saddam Hussein’s Iraqi forces in the Iraq War (2003) was <strong>precision high-tech weaponry</strong>. During \"Shock and Awe\" from 20 March, radar-evading stealth aircraft and Tomahawk cruise missiles crippled Baghdad’s command centres, with over 65% of munitions GPS- or laser-guided compared with under 10% in 1991. Meanwhile, Challenger 2 thermal sights let British crews smash outdated enemy tanks miles away through dark desert sandstorms alongside helicopter support. Therefore, precision high-tech weaponry explains why Coalition forces defeated Saddam’s regular army so rapidly.</p><p>A second reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was superior <strong>surveillance techniques</strong>. Orbital sensors, radar aircraft, and unmanned Predator drones hovered continuously above desert highways, tracking Iraqi columns straight through blinding dust storms and beaming live target video to bombers without risking pilots. Inside command tents, digital \"Blue Force\" screens prevented friendly fire while jammers drowned Iraqi radios and leaflets urged desertion. Consequently, surveillance techniques enabled Coalition forces to defeat Iraq’s regular army so rapidly.</p><p>A third and final reason why Coalition forces defeated Saddam Hussein’s regular Iraqi army so rapidly in March–April 2003 was <strong>Iraqi military weakness after UN sanctions</strong>. Although Saddam held ~350,000 troops on paper, years of UN sanctions left rusty 1970s Soviet gear, broken supply lines, and collapsing morale—allowing career professional Coalition forces (~250,000 US and 46,000 British troops) to capture Basra and Baghdad by 9 April in twenty-one days. As a result, overwhelming tech against a hollowed-out army ensured rapid conventional defeat.</p>",
                 "verdict": "12/12 marks — Three richly developed PEEL paragraphs (two stimulus points + own knowledge) with unmistakable bookend links to the question."
               }
             }
@@ -22188,7 +22188,7 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 6",
@@ -23602,7 +23602,7 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 10",
@@ -25027,7 +25027,7 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 14",
@@ -25695,7 +25695,7 @@ export default {
                 "badge": "8 March 1941",
                 "color": "#b91c1c",
                 "title": "Glamour Beneath Chandeliers — And Sudden Strike",
-                "prose": "Hammersmith Palais, Paramount, and underground Café de Paris packed out with swing dancers. When a bomb smashed through Café de Paris roof on 8 March 1941 killing bandleader Snakehips Johnson and 34 guests, resilient London bands kept swinging the next week."
+                "prose": "Hammersmith Palais, Supreme, and underground Café de Paris packed out with swing dancers. When a bomb smashed through Café de Paris roof on 8 March 1941 killing bandleader Snakehips Johnson and 34 guests, resilient London bands kept swinging the next week."
               },
               {
                 "tab_label": "2. Pub Sing-Songs",
@@ -26441,7 +26441,7 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 18",
@@ -27866,7 +27866,7 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 22",
@@ -29283,7 +29283,7 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 26",

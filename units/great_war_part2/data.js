@@ -2328,45 +2328,37 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Steel tracks clanked through Somme craters at Flers-Courcelette in September 1916 as Britain’s first Mark I tanks flattened uncut German wire. Determined to break the bloody stalemate after 1916, British commanders overhauled weapons, artillery science, and small-unit platoon training. Infantry learned flexible tactical movement.</p><p class=\"prose-p\">Artillery surveyors used flash-spotting and sound-ranging to pinpoint German guns before assaults began, while timed creeping barrages shielded advancing infantry behind walls of bursting shells. Guided by spotter aircraft overhead, these combined-arms tactics smashed Germany’s fortified Hindenburg Line during the 1918 Hundred Days Offensive.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Steel tracks clanked through Somme craters at Flers-Courcelette in September 1916 as Britain’s first Mark I tanks flattened uncut German wire. Determined to break the bloody stalemate after 1916, British commanders overhauled weapons, artillery science, and small-unit platoon training. Infantry learned flexible tactical movement.</p><p class=\"prose-p\">Artillery surveyors used flash-spotting and sound-ranging to pinpoint German guns before assaults began, while timed creeping barrages shielded advancing infantry behind walls of bursting shells. Guided by spotter aircraft overhead, these combined-arms tactics smashed Germany’s fortified Hindenburg Line during the 1918 Hundred Days Offensive.</p>",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Tactical Evolution Stepper (1916–1918)",
-            "title": "How British Tactics Evolved From Somme Mud to 1918 Breakthrough",
-            "default_index": 0,
-            "steps": [
+            "layout": "domino",
+            "placement": "stage",
+            "eyebrow": "Combined-Arms Learning • 1916–1918",
+            "title": "How Allied Tactics Broke the Trench Deadlock",
+            "nodes": [
               {
-                "tab_label": "1. Sept 1916 Tanks",
                 "date": "Sept 1916",
-                "badge": "Flers-Courcelette",
-                "color": "#0284c7",
-                "title": "Mark I Tanks Enter Battle on the Somme",
-                "prose": "At Flers-Courcelette in September 1916, British crews drove the first Mark I tanks across shell craters to crush tangled German barbed wire and shelter advancing infantry."
+                "title": "First Tanks at the Somme",
+                "detail": "Mark I tanks crossed barbed wire and machine-gun fire, though early mechanical breakdowns slowed attacks.",
+                "hinge": "Armour needed tighter co-operation with infantry, aircraft, and big guns."
               },
               {
-                "tab_label": "2. Sound-Ranging",
-                "date": "1917",
-                "badge": "Artillery Science",
-                "color": "#d97706",
-                "title": "Flash-Spotting & Sound-Ranging Pinpoint German Guns",
-                "prose": "Artillery surveyors measured sound waves and gun flashes from enemy batteries, enabling British heavy guns to knock out German artillery accurately before an assault began."
+                "date": "Sound & Flash",
+                "title": "Scientific Artillery Targeting",
+                "detail": "Acoustic sound-ranging, flash-spotting, and aerial photos located hidden German batteries before assaults began.",
+                "hinge": "Gunners could now neutralise enemy cannon on day one without long warning bombardments."
               },
               {
-                "tab_label": "3. Creeping Barrage",
-                "date": "1917–1918",
-                "badge": "Infantry Shield",
-                "color": "#059669",
-                "title": "Creeping Barrages & Spotter Aircraft Coordinate Attacks",
-                "prose": "Timed curtains of bursting shells moved steadily ahead of British platoons to pin defenders underground while spotter aircraft overhead radioed real-time corrections."
+                "date": "Timed Fire",
+                "title": "Disciplined Creeping Barrage",
+                "detail": "Moving shells stepped forward in measured lifts just ahead of infantry, pinning defenders inside dugouts.",
+                "hinge": "Precision shells let soldiers reach enemy parapets before machine-gunners surfaced."
               },
               {
-                "tab_label": "4. Hundred Days",
                 "date": "Aug–Nov 1918",
-                "badge": "Hindenburg Line Broken",
-                "color": "#dc2626",
-                "title": "Combined-Arms Assault Smashes the Hindenburg Line",
-                "prose": "Integrating tanks, creeping barrages, spotter aircraft, and trained infantry squads in the 1918 Hundred Days Offensive broke Germany’s fortified Hindenburg Line across France."
+                "title": "Hundred Days Breakthrough",
+                "detail": "Combined tanks, infantry, aircraft, and scientific artillery shattered the Hindenburg Line across open country."
               }
             ],
-            "caption": "Step through all four innovations—or tap Show All—to see how British combined-arms tactics evolved between 1916 and 1918."
+            "discussion_prompt": "Why did artillery science matter just as much as tanks in breaking the Western Front stalemate?",
+            "prose_hash": "1ee97df5e0d8"
           }
         }
       ],
@@ -5163,105 +5155,34 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Printed call-up notices landed on kitchen tables while stern local elders filled crowded tribunal rooms in January 1916. Western Front slaughter had drained Britain’s pool of willing volunteers. Politicians fought fierce parliamentary debates over compulsory state service versus traditional British personal liberty.</p><p class=\"prose-p\">In January 1916, Parliament broke with centuries of tradition by passing the Military Service Act, imposing compulsory conscription on unmarried men aged eighteen to forty-one. Around 16,000 conscientious objectors appealed to Military Service Tribunals on moral grounds, often facing harsh prison and hard labour.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Printed call-up notices landed on kitchen tables while stern local elders filled crowded tribunal rooms in January 1916. Western Front slaughter had drained Britain’s pool of willing volunteers. Politicians fought fierce parliamentary debates over compulsory state service versus traditional British personal liberty.</p><p class=\"prose-p\">In January 1916, Parliament broke with centuries of tradition by passing the Military Service Act, imposing compulsory conscription on unmarried men aged eighteen to forty-one. Around 16,000 conscientious objectors appealed to Military Service Tribunals on moral grounds, often facing harsh prison and hard labour.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 State Power & Conscience",
-            "title": "1916 Conscription & Conscience: How Britain Enforced Compulsory Service",
-            "default_index": 0,
-            "caption": "Click each tab to explore how Parliament introduced conscription in 1916 and how Britain’s 16,000 Conscientious Objectors (\"Conchies\") responded.",
-            "items": [
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Home Front Law • 1916–1918",
+            "title": "Conscription and Conscientious Objectors in 1916",
+            "cards": [
               {
-                "tab_label": "1. Conscription Acts",
-                "title": "The Military Service Acts (Jan & May 1916)",
-                "dates": "January 1916 (Single Men) • May 1916 (Married Men)",
-                "badge": "End of Volunteering",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Age Range",
-                    "value": "Men Aged 18 to 41 (Extended to 51 in 1918)"
-                  },
-                  {
-                    "label": "Key Trigger",
-                    "value": "Heavy 1915 Western Front Casualties"
-                  },
-                  {
-                    "label": "Conscience Clause",
-                    "value": "Allowed Claims on Moral or Religious Grounds"
-                  }
-                ],
-                "takeaway": "For the first time in British history, the state legally compelled ordinary male citizens to fight—conscripting 2.5 million men between 1916 and 1918."
+                "badge": "Jan 1916",
+                "title": "Volunteer Pool Drained",
+                "summary": "With heavy casualty lists, Parliament passed the Military Service Act forcing single men aged 18–41 to enlist."
               },
               {
-                "tab_label": "2. Local Tribunals",
-                "title": "2,000 Local Military Service Tribunals",
-                "dates": "Spring 1916 – November 1918",
-                "badge": "Public Questioning",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Panel Members",
-                    "value": "Local Councillors, Magistrates & Military Rep"
-                  },
-                  {
-                    "label": "Main Applicants",
-                    "value": "Skilled Workers, Sole Breadwinners & Pacifists"
-                  },
-                  {
-                    "label": "Public Mood",
-                    "value": "Harsh Cross-Examination & Press Hostility"
-                  }
-                ],
-                "takeaway": "Around 16,000 men claimed conscientious objection (mostly Quakers, Christian pacifists, and socialists), but patriotic tribunal panels rejected most requests for full exemption."
+                "badge": "16,000 Men",
+                "title": "Conscientious Objectors",
+                "summary": "Around 16,000 men refused to fight on religious, moral, or political grounds, appealing before local tribunals."
               },
               {
-                "tab_label": "3. Alternativists",
-                "title": "Non-Combatant Corps & Ambulance Service",
-                "dates": "~10,000–14,000 Objectors Accepted Non-Weapon Roles",
-                "badge": "Saving Lives Unarmed",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Frontline Medical",
-                    "value": "Friends’ Ambulance Unit & Stretcher-Bearers"
-                  },
-                  {
-                    "label": "Army Logistics",
-                    "value": "Non-Combatant Corps (NCC — No Weapons)"
-                  },
-                  {
-                    "label": "Home Front Work",
-                    "value": "Farming, Timber & Hospital Orderlies"
-                  }
-                ],
-                "takeaway": "Most objectors (\"Alternativists\") refused to kill but willingly risked shellfire unarmed as stretcher-bearers or worked on farms and roads."
+                "badge": "Tribunals",
+                "title": "Harsh Questioning & White Feathers",
+                "summary": "Local tribunals frequently mocked objectors as \"shirkers\" while civilians handed out white feathers of cowardice."
               },
               {
-                "tab_label": "4. Absolutists",
-                "title": "Absolutist Objectors & The \"Richmond Sixteen\"",
-                "dates": "~1,500 Refused All War Work • ~6,000 Imprisoned",
-                "badge": "Solitary Cells & Hard Labour",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Core Principle",
-                    "value": "Any War Service Aided Industrial Killing"
-                  },
-                  {
-                    "label": "June 1916 Crisis",
-                    "value": "Richmond 16 Sent to France & Sentenced to Death"
-                  },
-                  {
-                    "label": "Outcome",
-                    "value": "Commuted to 10 Years’ Hard Labour; 73+ Died"
-                  }
-                ],
-                "takeaway": "Absolutists endured solitary confinement, silence rules, and hard labour in prisons like Dartmoor and Wakefield rather than wear uniform."
+                "badge": "Consequence",
+                "title": "Medics, Prison & Hard Labour",
+                "summary": "Some drove ambulances at the front, while refusers endured solitary cells, hard labour, and post-war lost votes."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did local tribunals treat religious and political objectors so differently in 1916?",
+            "prose_hash": "f2d34b5f9c52"
           }
         },
         {
@@ -6666,82 +6587,29 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his Fourteen Points idealism. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Clashing Peace Visions",
-            "title": "The Big Three at Paris (Jan–June 1919): Why Was Compromise So Difficult?",
-            "default_index": 0,
-            "caption": "Click each Allied leader to compare what France, the USA, and Britain demanded at the Paris Peace Conference—and why none left fully satisfied.",
-            "items": [
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Paris Peace Conference • 1919",
+            "title": "The Competing Aims of the Big Three",
+            "cards": [
               {
-                "tab_label": "1. Clemenceau (France)",
-                "title": "Georges Clemenceau (\"The Tiger\") — Security & Revenge",
-                "dates": "Prime Minister of France • Invaded Twice (1870 & 1914)",
-                "badge": "Crush German Threat",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "French Losses",
-                    "value": "1.4 Million Dead; NE Mines & Farms Ruined"
-                  },
-                  {
-                    "label": "Border Goal",
-                    "value": "Return Alsace-Lorraine & Detach Rhineland"
-                  },
-                  {
-                    "label": "Military & Cash",
-                    "value": "Cripple German Army & Heavy Reparations"
-                  }
-                ],
-                "takeaway": "Sharing a land border with a larger German population, Clemenceau feared another invasion within a generation unless Germany was permanently weakened."
+                "badge": "Woodrow Wilson • USA",
+                "title": "Fourteen Points & League",
+                "summary": "Wanted a fair peace, self-determination, and a League of Nations; America suffered far fewer losses than France."
               },
               {
-                "tab_label": "2. Wilson (USA)",
-                "title": "Woodrow Wilson — Idealism & The Fourteen Points",
-                "dates": "US President • Entered War April 1917",
-                "badge": "\"Peace Without Victory\"",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "US Losses",
-                    "value": "~116,000 Dead; US Mainland Untouched"
-                  },
-                  {
-                    "label": "Core Blueprint",
-                    "value": "Fourteen Points & Self-Determination"
-                  },
-                  {
-                    "label": "Top Priority",
-                    "value": "League of Nations Collective Security"
-                  }
-                ],
-                "takeaway": "Wilson warned that a vengeful treaty would breed future war, yet the US Senate later refused to ratify Versailles or join his League of Nations."
+                "badge": "Georges Clemenceau • France",
+                "title": "Security & Weakened Germany",
+                "summary": "After losing 1.4 million dead and ruined northern farms, demanded heavy reparations, border buffers, and strict disarmament."
               },
               {
-                "tab_label": "3. Lloyd George (UK)",
-                "title": "David Lloyd George — The Pragmatic Middle Ground",
-                "dates": "British Prime Minister • Dec 1918 Election Winner",
-                "badge": "Trade & Naval Safety",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Home Pressure",
-                    "value": "Voters & Press Demanded \"Make Germany Pay\""
-                  },
-                  {
-                    "label": "Empire & Sea",
-                    "value": "Eliminate German Fleet & Gain Colonies"
-                  },
-                  {
-                    "label": "Private Fear",
-                    "value": "Starving Germany Could Spark Communism"
-                  }
-                ],
-                "takeaway": "Caught between angry British voters and economic common sense, Lloyd George wanted Germany punished—but rich enough to buy British exports and block Bolshevism."
+                "badge": "David Lloyd George • Britain",
+                "title": "Trade Revival & Compromise",
+                "summary": "Sought German naval cuts and colonies while avoiding harsh terms that could wreck trade or spark revenge."
               }
-            ]
+            ],
+            "discussion_prompt": "Why was it almost impossible for Clemenceau and Wilson to agree on punishing Germany?",
+            "prose_hash": "fdea286ff5ed"
           }
         },
         {
@@ -6789,45 +6657,29 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Angry crowds packed Berlin streets outside the Reichstag in summer 1919, waving black banners against the newly signed Treaty of Versailles. Inside the fledgling Weimar Republic, enraged nationalists branded democratic politicians traitors for accepting Allied terms, tainting Germany’s young democracy from its earliest months.</p><p class=\"prose-p\">Doubts gripped victorious capitals almost immediately too. French Marshal Ferdinand Foch dismissed Versailles in 1919 as \"not peace\" but \"an armistice for twenty years.\" Across the Atlantic in November 1919, the US Senate rejected both Versailles and Wilson’s League of Nations, dividing the Allies.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Angry crowds packed Berlin streets outside the Reichstag in summer 1919, waving black banners against the newly signed Treaty of Versailles. Inside the fledgling Weimar Republic, enraged nationalists branded democratic politicians traitors for accepting Allied terms, tainting Germany’s young democracy from its earliest months.</p><p class=\"prose-p\">Doubts gripped victorious capitals almost immediately too. French Marshal Ferdinand Foch dismissed Versailles in 1919 as \"not peace\" but \"an armistice for twenty years.\" Across the Atlantic in November 1919, the US Senate rejected both Versailles and Wilson’s League of Nations, dividing the Allies.</p>",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Immediate 1919 Backlash Stepper",
-            "title": "Why the June 1919 Treaty Sparked Protests and Doubts Across Capitals",
-            "default_index": 0,
-            "steps": [
+            "layout": "ripple",
+            "placement": "stage",
+            "eyebrow": "Aftermath • 1919–1939",
+            "title": "Immediate, Medium, and Long-Term Ripples of Versailles",
+            "bands": [
               {
-                "tab_label": "1. Berlin Protests",
-                "date": "Summer 1919",
-                "badge": "German Outrage",
-                "color": "#dc2626",
-                "title": "Crowds Pack Outside Berlin’s Reichstag",
-                "prose": "Furious Berlin crowds waved black banners outside the Reichstag in summer 1919, condemning Article 231 War Guilt, lost territory, and reparations as a dictated humiliation."
+                "horizon": "Immediate • June 1919",
+                "title": "Shock & \"Diktat\" Fury in Berlin",
+                "detail": "Crowds protested the dictated treaty’s War Guilt clause (Article 231), lost land, and £6.6 billion reparations."
               },
               {
-                "tab_label": "2. Weimar Stigma",
-                "date": "June 1919",
-                "badge": "Domestic Backlash",
-                "color": "#d97706",
-                "title": "Nationalists Brand Democratic Signers as Traitors",
-                "prose": "Right-wing nationalists inside Germany attacked the newly formed Weimar Republic’s democratic leaders as traitors for signing Allied peace terms under threat of renewed invasion."
+                "horizon": "Medium-Term • 1920s Germany",
+                "title": "Weimar Branded \"Traitors\"",
+                "detail": "Far-right groups smeared democratic Weimar politicians as traitors for signing an unjust, non-negotiated settlement."
               },
               {
-                "tab_label": "3. Foch’s Warning",
-                "date": "1919",
-                "badge": "French Doubt",
-                "color": "#0284c7",
-                "title": "Marshal Foch Warns of an Armistice for Twenty Years",
-                "prose": "Believing Versailles failed to strip Germany of long-term military power permanently, French Marshal Ferdinand Foch warned in 1919 that it was only an armistice for twenty years."
-              },
-              {
-                "tab_label": "4. US Rejection",
-                "date": "Nov 1919",
-                "badge": "Allied Split",
-                "color": "#7c3aed",
-                "title": "US Senate Rejects Versailles and the League of Nations",
-                "prose": "In November 1919, the United States Senate voted down both the Treaty of Versailles and President Wilson’s League of Nations, leaving Allied enforcement divided at birth."
+                "horizon": "Long-Term • 1919–1939",
+                "title": "US Rejection & Foch’s Warning",
+                "detail": "The US Senate refused to join the League of Nations, while Marshal Foch warned: \"This is not peace. It is an armistice for twenty years.\""
               }
             ],
-            "caption": "Step through all four 1919 reactions—or tap Show All—to see why Versailles left both Germany and the Allies unsettled."
+            "discussion_prompt": "Why did Marshal Foch think Versailles caused only a twenty-year truce instead of lasting peace?",
+            "prose_hash": "a4594c43d263"
           }
         }
       ],

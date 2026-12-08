@@ -9889,7 +9889,7 @@
                 "label": "Dubček’s \"Socialism with a Human Face\" (April 1968)",
                 "color": "#38bdf8",
                 "bg_color": "rgba(56,189,248,0.22)",
-                "summary": "April 1968 Action Programme: abolished press censorship, curbed the StB, and decentralized factories while pledging loyalty to the Warsaw Pact.",
+                "summary": "April 1968 Action Programme: abolished press censorship, curbed the StB, and decentralised factories while pledging loyalty to the Warsaw Pact.",
                 "traits": [
                   {
                     "category": "Warsaw Pact",
@@ -12313,13 +12313,13 @@
           "question": "Why did President Lyndon Johnson limit the US response to the August 1968 Soviet invasion of Czechoslovakia to verbal protest?",
           "q": "Why did President Lyndon Johnson limit the US response to the August 1968 Soviet invasion of Czechoslovakia to verbal protest?",
           "options": [
-            "Unwillingness to risk nuclear war inside the Soviet sphere while US forces were stretched abroad",
+            "US troops were tied down in the Vietnam War while Washington respected spheres of influence",
             "Because NATO had officially dissolved following the 1962 Cuban Missile Crisis",
             "Because Czechoslovakia was a neutral Western European democracy outside Europe",
             "Because Alexander Dubček formally invited Soviet troops to restore order"
           ],
-          "answer": "Unwillingness to risk nuclear war inside the Soviet sphere while US forces were stretched abroad",
-          "a": "Unwillingness to risk nuclear war inside the Soviet sphere while US forces were stretched abroad",
+          "answer": "US troops were tied down in the Vietnam War while Washington respected spheres of influence",
+          "a": "US troops were tied down in the Vietnam War while Washington respected spheres of influence",
           "explanation": "Respecting unofficial Cold War spheres of influence—while distracted by the 1968 US election and overseas commitments—Washington avoided risking thermonuclear confrontation in Eastern Europe."
         },
         {

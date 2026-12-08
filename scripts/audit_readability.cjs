@@ -1029,6 +1029,56 @@ function auditNonNarrativeSurfaces(unitId, data, cohort, violations) {
       violations.push(`[spec_tree] Failed to parse ${specTreePath}: ${err.message}`);
     }
   }
+
+  // 14. Concept / Visual Organisers (`block.concept_widget` & `lesson.concept_organisers`)
+  const ORGANISER_SKIP_KEYS = new Set([
+    'type',
+    'layout',
+    'placement',
+    'color',
+    'bg_color',
+    'icon',
+    'theme',
+    'accent',
+    'prose_hash',
+    'id',
+    'portrait',
+    'svg',
+  ]);
+  const walkOrganiser = (node, pfx, seenSet) => {
+    if (!node) return;
+    if (typeof node === 'string') {
+      const clean = node.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      if (clean && !seenSet.has(clean)) {
+        seenSet.add(clean);
+        checkLexicalAndSpelling(clean, cohort, pfx, violations, { banMarian: true });
+      }
+      return;
+    }
+    if (Array.isArray(node)) {
+      node.forEach((item) => walkOrganiser(item, pfx, seenSet));
+      return;
+    }
+    if (typeof node === 'object') {
+      for (const [k, v] of Object.entries(node)) {
+        if (ORGANISER_SKIP_KEYS.has(k)) continue;
+        walkOrganiser(v, pfx, seenSet);
+      }
+    }
+  };
+  allLessons.forEach((lesson, lIdx) => {
+    const L = lIdx + 1;
+    (lesson.narrative_blocks || []).forEach((blk, bIdx) => {
+      if (blk && blk.concept_widget && typeof blk.concept_widget === 'object') {
+        walkOrganiser(blk.concept_widget, `[organiser L${L}.S${bIdx + 1}]`, new Set());
+      }
+    });
+    (lesson.concept_organisers || []).forEach((org, oIdx) => {
+      if (org && typeof org === 'object') {
+        walkOrganiser(org, `[organiser L${L}.BP${oIdx + 1}]`, new Set());
+      }
+    });
+  });
 }
 
 function auditUnit(unitId, auditOpts = {}) {
@@ -1095,6 +1145,25 @@ function auditUnit(unitId, auditOpts = {}) {
       orGlossMatches.forEach((m) => {
         oralWarnings.push(`${ref}: Mid-sentence ", or ..." gloss "${m.trim()}" (check oral read-aloud rhythm)`);
       });
+      if (block.concept_widget && typeof block.concept_widget === 'object') {
+        const cwStrings = [];
+        const collectCw = (n) => {
+          if (!n) return;
+          if (typeof n === 'string') cwStrings.push(n);
+          else if (Array.isArray(n)) n.forEach(collectCw);
+          else if (typeof n === 'object') {
+            for (const [k, v] of Object.entries(n)) {
+              if (['type', 'layout', 'placement', 'color', 'bg_color', 'icon', 'theme', 'accent', 'prose_hash', 'id', 'portrait', 'svg'].includes(k)) continue;
+              collectCw(v);
+            }
+          }
+        };
+        collectCw(block.concept_widget);
+        const cwWc = cwStrings.join(' ').replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+        if (cwWc > 150) {
+          oralWarnings.push(`${ref}: Visual organiser has ${cwWc}w (>150w text-diet target)`);
+        }
+      }
       checkLexicalAndSpelling(raw, cohort, `${ref}:`, violations, {
         banMarian: cohort !== 'GCSE',
       });

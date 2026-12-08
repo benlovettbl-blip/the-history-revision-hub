@@ -13,6 +13,7 @@
 
 import { getLessonMockQuestions } from './mock_exam_bank_data.js';
 import { getLessonTierCapCallout } from './examiner_cap_rules.js';
+import { formatMultiPartExamStemHtml } from './exam_stem_formatter.js';
 
 // Timer tracking state keyed by question id
 if (typeof window !== 'undefined') {
@@ -84,8 +85,12 @@ export function getRecommendedExamMins(marks, unitId = '') {
   const m = parseInt(marks, 10) || 4;
   if (m <= 2) return 3;
   if (m <= 4) return 5;
+  if (m === 5) return 6;
+  if (m === 6) return 7;
   if (m <= 8) return String(unitId || '').startsWith('aqa_') ? 10 : 12;
+  if (m <= 10) return 12;
   if (m <= 12) return String(unitId || '').startsWith('aqa_') ? 15 : 18;
+  if (m <= 15) return 18;
   return 25;
 }
 
@@ -681,22 +686,9 @@ export function initLessonExamPractice(unitId, lesson) {
       ? `<span style="background: #ecfdf5; color: #065f46; border: 1.5px solid #10b981; font-size: 0.85rem; font-weight: 800; padding: 4px 10px; border-radius: 7px;"><i class="fa-solid fa-book-open"></i> ${q.mockTitle || 'In Printed Workbook'}</span>`
       : `<span style="background: #eff6ff; color: #1e40af; border: 1.5px solid #93c5fd; font-size: 0.85rem; font-weight: 700; padding: 4px 10px; border-radius: 7px;"><i class="fa-solid fa-layer-group"></i> ${q.mockTitle || 'Extra Exam Practice'}</span>`;
 
-    let rawStem = String(q.questionText || '');
-    if (q.stimulus && q.stimulus.length > 0) {
-      rawStem = rawStem
-        .replace(/\s*(?:<br\s*\/?>|\n)*\s*You may use the following(?:\s+in\s+your\s+answer)?\s*:[\s\S]*$/i, '')
-        .replace(/\s*(?:<br\s*\/?>|\n)*\s*You must also use information of your own\.?[\s\S]*$/i, '');
-    }
-    rawStem = rawStem
-      .replace(/^(?:Question|Q)\s*\d+(?:\s*\([a-d]\))?\s*[:.-]\s*/i, '')
-      .replace(/^\d+(?:\s*\([a-d]\))?\.\s+/, '')
-      .replace(
-        /\s*(?:\[\s*\d+\s*(?:\+\s*\d+\s*)?(?:marks?|m|spag)[^\]]*\]|\(\s*\d+\s*(?:\+\s*\d+\s*)?(?:marks?|spag)[^)]*\))\.?/gi,
-        '',
-      )
-      .trim();
-    const cleanProjectorStem =
-      typeof window.formatBold === 'function' ? window.formatBold(rawStem) : rawStem;
+    const cleanProjectorStem = formatMultiPartExamStemHtml(q.questionText || '', {
+      mode: 'projector',
+    });
 
     const modal = document.createElement('div');
     modal.id = 'exam-projector-modal';

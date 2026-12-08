@@ -386,6 +386,39 @@ function main() {
         driftErrors.push(`[${unitId}] Missing or empty registered Master Textbook PDF: public/pdfs/${pdfName}`);
       }
     }
+
+    // 6. Concept / Visual Organiser `prose_hash` drift lock (when stamped)
+    const stripProse = (s) =>
+      String(s || '')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\*\*/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    srcLessons.forEach((lesson, lIdx) => {
+      const blks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
+      const fullLessonHash = sha1Short(blks.map((b) => stripProse(b && (b.text || b.content))).join('\n'));
+      blks.forEach((blk, bIdx) => {
+        const cw = blk && blk.concept_widget;
+        if (!cw || typeof cw !== 'object' || !cw.prose_hash) return;
+        const expected =
+          cw.placement === 'post_stage_5'
+            ? fullLessonHash
+            : sha1Short(stripProse(blk.text || blk.content));
+        if (cw.prose_hash !== expected) {
+          driftErrors.push(
+            `[${unitId}] L${lIdx + 1}.S${bIdx + 1} Visual Organiser prose_hash is stale (${cw.prose_hash} != ${expected}) — co-adapt organiser with edited narrative`
+          );
+        }
+      });
+      (lesson.concept_organisers || []).forEach((org, oIdx) => {
+        if (!org || typeof org !== 'object' || !org.prose_hash) return;
+        if (org.prose_hash !== fullLessonHash) {
+          driftErrors.push(
+            `[${unitId}] L${lIdx + 1} Big-Picture Visual Organiser #${oIdx + 1} prose_hash is stale (${org.prose_hash} != ${fullLessonHash}) — co-adapt organiser with edited narrative`
+          );
+        }
+      });
+    });
   }
 
   if (driftErrors.length === 0) {

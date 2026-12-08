@@ -1049,45 +1049,37 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Following another military victory at the Battle of Buxar, Robert Clive met defeated Mughal Emperor Shah Alam II in 1765. Inside Clive’s army tent, the Emperor signed the Treaty of Allahabad, handing the Company a power called the Diwani. The Diwani gave a London trading firm the legal right to collect land taxes across Bengal, Bihar, and Orissa.</p>\n<p class=\"prose-p\">Instead of shipping British silver, the Company used Bengali land taxes to buy Indian cloth and silk. When drought ruined crops, Company collectors still stripped villages bare, triggering the 1770 Bengal famine in which ten million people starved. In 165 years, a small London trading company had turned itself into Bengal’s military ruler.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Following another military victory at the Battle of Buxar, Robert Clive met defeated Mughal Emperor Shah Alam II in 1765. Inside Clive’s army tent, the Emperor signed the Treaty of Allahabad, handing the Company a power called the Diwani. The Diwani gave a London trading firm the legal right to collect land taxes across Bengal, Bihar, and Orissa.</p>\n<p class=\"prose-p\">Instead of shipping British silver, the Company now used taxes taken from Bengali peasants to buy Indian cloth and silk. When severe drought ruined crops, Company tax collectors still stripped villages bare to protect profits. This ruthless tax squeeze triggered the 1770 Bengal famine, in which ten million people starved to death.</p>",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Causal Mechanism Stepper",
-            "title": "How a London Trading Firm Became Bengal’s Tax Ruler (1600–1765)",
-            "default_index": 0,
-            "steps": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Causal Mechanism • 1600–1770",
+            "title": "From Trading Ships to Ruler in Bengal",
+            "nodes": [
               {
-                "tab_label": "1. 1600 Charter",
-                "date": "31 Dec 1600",
-                "badge": "Joint-Stock Monopoly",
-                "color": "#0284c7",
-                "title": "Private Investor Capital Backed by Royal Monopoly",
-                "prose": "Queen Elizabeth I granted 218 London merchants exclusive English trading rights east of the Cape of Good Hope, allowing private investors to pool £68,000 for armed spice voyages without spending Crown tax revenue."
+                "date": "1600",
+                "title": "Royal Trading Charter",
+                "detail": "Elizabeth I gave the East India Company a spice and textile trade monopoly.",
+                "hinge": "Rival Europeans pushed merchants to build defences."
               },
               {
-                "tab_label": "2. Armed Forts",
-                "date": "1615–1690",
-                "badge": "Coastal Forts",
-                "color": "#d97706",
-                "title": "Mughal Permits Turned Into Fortified Sepoy Bases",
-                "prose": "Operating initially as humble petitioners at Emperor Jahangir’s court, Company agents fortified coastal warehouses at Surat, Madras, Bombay, and Calcutta and trained uniformed Indian infantry called sepoys."
+                "date": "1690s–1750s",
+                "title": "Armed Coastal Forts",
+                "detail": "Walled forts at Bombay, Madras, and Calcutta raised private sepoy armies.",
+                "hinge": "Forts let the Company meddle in Mughal succession."
               },
               {
-                "tab_label": "3. 1757 Plassey",
-                "date": "23 June 1757",
-                "badge": "Corporate Kingmaking",
-                "color": "#dc2626",
-                "title": "Indian Bankers, Secret Bribes & Monsoon Artillery",
-                "prose": "Backed by wealthy Jagat Seth bankers, Robert Clive bribed commander Mir Jafar to keep his troops motionless during the monsoon downpour at Plassey, overthrowing Nawab Siraj ud-Daulah and looting Bengal’s treasury."
+                "date": "1757",
+                "title": "Battle of Plassey",
+                "detail": "Robert Clive bribed Mir Jafar and defeated Siraj-ud-Daulah to install a puppet ruler.",
+                "hinge": "Court control made merchants Bengal’s real power."
               },
               {
-                "tab_label": "4. 1765 Diwani",
-                "date": "August 1765",
-                "badge": "Sovereign Tax Engine",
-                "color": "#15803d",
-                "title": "Indian Peasant Taxes Finance Company Goods & Armies",
-                "prose": "Under the Treaty of Allahabad, Emperor Shah Alam II surrendered the Diwani of Bengal, Bihar, and Orissa—allowing Company clerks to tax twenty million people, stop shipping British silver, and fund a vast sepoy army."
+                "date": "1765–1770",
+                "title": "Diwani Tax Rule & Famine",
+                "detail": "The Company seized Bengal’s tax powers; heavy demands worsened the 1770 famine (10 million dead)."
               }
             ],
-            "caption": "Step through all four stages—or tap Show All—to see how trade privileges escalated into sovereign territorial rule."
+            "discussion_prompt": "When did the Company stop acting like traders and begin ruling as a state?",
+            "prose_hash": "16c1e6d7f169"
           }
         }
       ],
@@ -3060,122 +3052,35 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Slavery did not only happen on distant plantations across the Atlantic. Throughout the eighteenth century, returning planters, sea captains, and merchants brought enslaved Africans into London, Bristol, Liverpool, and Portsmouth. Over eight hundred British newspaper runaway notices offered gold guineas to recapture young people who escaped.</p>\n<p class=\"prose-p\">These adverts record teenagers like Hannibal in London and Pembroke in Liverpool fleeing into city streets to claim freedom. In June 1772, senior judge Lord Mansfield heard the famous James Somerset case. He ruled that masters in England could not forcibly drag an escaped person onto a slave ship.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Slavery did not only happen on distant plantations across the Atlantic. Throughout the eighteenth century, returning planters, sea captains, and merchants brought enslaved Africans into London, Bristol, Liverpool, and Portsmouth. Over eight hundred British newspaper runaway notices offered gold guineas to recapture young people who escaped.</p>\n<p class=\"prose-p\">These adverts record teenagers like Hannibal in London and Pembroke in Liverpool fleeing into city streets to claim freedom. In June 1772, senior judge Lord Mansfield heard the famous James Somerset case. He ruled that masters in England could not forcibly drag an escaped person onto a slave ship.</p>",
           "concept_widget": {
-            "type": "archival_ledger",
-            "eyebrow": "Primary Database Explorer",
-            "title": "Runaway Slaves in Britain (1750s–1772)",
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Primary Database Ledger • 1700–1772",
+            "title": "Runaway Notices and Legal Resistance in Britain",
             "archive_source": "University of Glasgow Database (runaways.gla.ac.uk) • 800+ Newspaper Notices",
-            "default_index": 0,
-            "records": [
+            "cards": [
               {
-                "tab_label": "London Docks (1765)",
-                "ref": "Public Ledger • Dec 1765",
-                "category": "Dockside Self-Liberation",
-                "color": "#0284c7",
-                "title": "Hannibal (Age 16) Escapes the Ship Boscawen at Shadwell Dock",
-                "quote": "Ran away from the Ship Boscawen, lying at Shadwell Dock, a Negro Boy named Hannibal, about sixteen years of age... Whoever brings him back shall receive One Guinea reward.",
-                "fields": [
-                  {
-                    "label": "Location",
-                    "value": "Shadwell Dock, River Thames, London"
-                  },
-                  {
-                    "label": "Age & Status",
-                    "value": "16 years old • Held aboard merchant vessel"
-                  },
-                  {
-                    "label": "Bounty Offered",
-                    "value": "One Guinea (21 shillings)"
-                  },
-                  {
-                    "label": "Survival Network",
-                    "value": "London’s free Black & seafaring dock community"
-                  }
-                ],
-                "significance": "Enslaved teenagers brought into London docks actively escaped into working-class maritime neighbourhoods to claim their own freedom."
+                "badge": "800+ Notices",
+                "title": "Africans Sold & Hunted",
+                "summary": "British newspapers printed over 800 runaway notices offering gold guineas to recapture enslaved people in port cities."
               },
               {
-                "tab_label": "Liverpool (1770)",
-                "ref": "Liverpool General Advertiser • Sept 1770",
-                "category": "Slave-Port Resistance",
-                "color": "#dc2626",
-                "title": "Pembroke (Age 22) Flees the Brig Havanna on the River Mersey",
-                "quote": "Run away from on board the Brig Havanna, a Negro Man named Pembroke, about twenty-two years of age, speaks good English... Two Guineas reward and reasonable charges.",
-                "fields": [
-                  {
-                    "label": "Location",
-                    "value": "Liverpool Docks (Britain’s #1 slaving port)"
-                  },
-                  {
-                    "label": "Age & Skill",
-                    "value": "22 years old • Fluent English-speaking mariner"
-                  },
-                  {
-                    "label": "Bounty Offered",
-                    "value": "Two Guineas + capture expenses"
-                  },
-                  {
-                    "label": "Risk Faced",
-                    "value": "Kidnap & forced re-sale to Caribbean plantations"
-                  }
-                ],
-                "significance": "Even in Liverpool—whose merchants financed hundreds of slave ships—captives held on the Mersey resisted bondage on British soil."
+                "badge": "London Teenager",
+                "title": "Hannibal’s Escape",
+                "summary": "Teenagers like Hannibal slipped into busy London streets where dockworkers and servants could help hide fugitives."
               },
               {
-                "tab_label": "West End (1770)",
-                "ref": "Public Advertiser • Aug 1770",
-                "category": "Townhouse Bondage",
-                "color": "#d97706",
-                "title": "Frances & Dolly Escape Together from Cavendish Square, London",
-                "quote": "Absconded from their Master’s service in Holles Street, Cavendish Square, two Negro Young Women named Frances and Dolly, wearing printed cotton gowns.",
-                "fields": [
-                  {
-                    "label": "Location",
-                    "value": "Cavendish Square, West End of London"
-                  },
-                  {
-                    "label": "Household Type",
-                    "value": "Wealthy absentee planter / merchant residence"
-                  },
-                  {
-                    "label": "Method",
-                    "value": "Coordinated joint escape by two young women"
-                  },
-                  {
-                    "label": "Myth Shattered",
-                    "value": "Proves domestic bondage inside elite English homes"
-                  }
-                ],
-                "significance": "Wealthy colonial families paraded unpaid enslaved servants inside aristocratic London squares—until those women walked out together."
+                "badge": "Liverpool Dock",
+                "title": "Pembroke’s Flight",
+                "summary": "In Liverpool, notices hunted fugitives like Pembroke, showing slaveholding existed on British soil, not only overseas."
               },
               {
-                "tab_label": "Somerset Ruling (1772)",
-                "ref": "Court of King’s Bench • 22 June 1772",
-                "category": "Landmark Court Verdict",
-                "color": "#15803d",
-                "title": "Somerset v Stewart: Granville Sharp Stops Forced Deportation",
-                "quote": "The state of slavery is so odious, that nothing can be suffered to support it, but positive law. Whatever inconveniences may follow from the decision, the black must be discharged.",
-                "fields": [
-                  {
-                    "label": "Freedom-Seeker",
-                    "value": "James Somerset (escaped Charles Stewart in London)"
-                  },
-                  {
-                    "label": "Legal Ally",
-                    "value": "Granville Sharp & London’s Black spectators"
-                  },
-                  {
-                    "label": "What It Won",
-                    "value": "Masters could not forcibly ship captives out of England"
-                  },
-                  {
-                    "label": "What Stayed Legal",
-                    "value": "Colonial plantation slavery & British slave ships"
-                  }
-                ],
-                "significance": "Somerset’s courage won a vital legal shield inside England in 1772, yet left overseas chattel law intact—setting up the 1783 Zong clash."
+                "badge": "June 1772",
+                "title": "Somerset Ruling",
+                "summary": "Lord Mansfield ruled James Somerset could not be forced back to the Caribbean, weakening slaveholders’ legal grip in England."
               }
             ],
-            "caption": "Inspect all four 18th-century records from Glasgow’s Runaway Slaves in Britain archive to answer Stage 4 in your Cornell notes."
+            "discussion_prompt": "Why did newspaper notices offering guineas disappear quickly after Lord Mansfield’s 1772 ruling?",
+            "prose_hash": "30602c4348ed"
           }
         },
         {
@@ -5114,100 +5019,34 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Worn down by years of failed jungle marches and deadly tropical fevers, Britain finally asked for peace. In 1739, Jamaica’s Governor Edward Trelawny sent officers into the mountains under a white truce flag to meet Maroon leaders. The landmark 1739 peace treaty officially recognised Maroon freedom and guaranteed 1,500 sovereign acres of mountain land.</p>\n<p class=\"prose-p\">Yet peace came with a painful compromise. British officials insisted that Maroon fighters must help colonial authorities by returning enslaved fugitives who escaped plantations in the future. Even with that bitter clause, forcing King George II’s empire to sign a treaty proved that African resistance could defeat British military power.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Worn down by years of failed jungle marches and deadly tropical fevers, Britain finally asked for peace. In 1739, Jamaica’s Governor Edward Trelawny sent officers into the mountains under a white truce flag to meet Maroon leaders. The landmark 1739 peace treaty officially recognised Maroon freedom and guaranteed 1,500 sovereign acres of mountain land.</p>\n<p class=\"prose-p\">Yet peace came with a painful compromise. British officials insisted that Maroon fighters must help colonial authorities by returning enslaved fugitives who escaped plantations in the future. Even with that bitter clause, forcing King George II’s empire to sign a treaty proved that African resistance could defeat British military power.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 8 Historical Judgement",
-            "title": "The 1739 Maroon Treaty: Victory, Freedom & Difficult Compromises",
-            "default_index": 1,
-            "caption": "Slide or click across the three interpretations to weigh what Jamaican Maroons won—and what they were forced to concede—in the 1739 Peace Treaty.",
-            "stops": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Treaty Balance • Jamaica, 1739",
+            "title": "The 1739 Maroon Treaty: Victory or Compromise?",
+            "sides": {
+              "a": "Maroon Gains & Autonomy",
+              "b": "Colonial Terms & Limits"
+            },
+            "rows": [
               {
-                "short_label": "1. Triumph of Freedom",
-                "label": "Military Victory Over Empire ('Triumph of Freedom')",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "After decades of failed British jungle campaigns, Governor Edward Trelawny had to ask the Maroons for peace—legally recognising free Black self-rule inside a slave colony.",
-                "traits": [
-                  {
-                    "category": "Military Feat",
-                    "glyph": "leader",
-                    "value": "Humbled Regular British Army Regiments"
-                  },
-                  {
-                    "category": "Legal Freedom",
-                    "glyph": "law",
-                    "value": "Crown Recognised Permanent Maroon Liberty"
-                  },
-                  {
-                    "category": "Sovereign Land",
-                    "glyph": "people",
-                    "value": "1,500+ Acres of Tax-Free Mountain Land"
-                  },
-                  {
-                    "category": "Self-Rule",
-                    "glyph": "language",
-                    "value": "Maroon Chiefs Judged Their Own Communities"
-                  }
-                ]
+                "criterion": "Freedom & Land",
+                "a": "Recognised legal freedom and 1,500 sovereign acres in Jamaica’s mountains.",
+                "b": "Confined communities to fixed mountain settlements under British treaty supervision."
               },
               {
-                "short_label": "2. Uneasy Survival",
-                "label": "Pragmatic Truce Under Siege ('Uneasy Survival')",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "summary": "Cut off from fresh gunpowder on a British-ruled island after years of scorched-earth raids on mountain crops, Maroon leaders signed to secure their families’ survival.",
-                "traits": [
-                  {
-                    "category": "Supply Pressure",
-                    "glyph": "clothes",
-                    "value": "Shortages of Gunpowder, Salt & Iron Tools"
-                  },
-                  {
-                    "category": "Burned Crops",
-                    "glyph": "people",
-                    "value": "British Raids Destroyed Nanny Town Gardens"
-                  },
-                  {
-                    "category": "Colonial Watch",
-                    "glyph": "law",
-                    "value": "Two White Superintendents Posted in Towns"
-                  },
-                  {
-                    "category": "Fixed Borders",
-                    "glyph": "leader",
-                    "value": "Banned From Growing Sugarcane or Expanding"
-                  }
-                ]
+                "criterion": "Self-Rule",
+                "a": "Cudjoe’s people governed their own towns and raised independent crops.",
+                "b": "Required a British superintendent to reside inside the Maroon community."
               },
               {
-                "short_label": "3. Divide-and-Rule",
-                "label": "The Painful Fugitive Clause ('Colonial Divide-and-Rule')",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "summary": "Britain’s toughest treaty demand forced Maroons to capture newly escaped plantation runaways and help crush future slave rebellions—dividing free Maroons from enslaved Africans.",
-                "traits": [
-                  {
-                    "category": "Fugitive Clause",
-                    "glyph": "law",
-                    "value": "Bound to Return Escaped Plantation Runaways"
-                  },
-                  {
-                    "category": "Cash Bounty",
-                    "glyph": "clothes",
-                    "value": "Paid Colonial Rewards Per Returned Fugitive"
-                  },
-                  {
-                    "category": "Imperial Shield",
-                    "glyph": "leader",
-                    "value": "Called Out to Suppress 1760 Tacky’s Revolt"
-                  },
-                  {
-                    "category": "Tragic Cost",
-                    "glyph": "people",
-                    "value": "Protected Sugar Estates From Mass Escape"
-                  }
-                ]
+                "criterion": "Wider Enslavement",
+                "a": "Stopped brutal British mountain raids that had failed to defeat them.",
+                "b": "Forced Maroons to capture and return future runaways from sugar estates."
               }
-            ]
+            ],
+            "outcome": "Years of undefeated guerrilla warfare forced Britain to recognise Maroon freedom, though treaty terms divided free Maroons from newly enslaved workers.",
+            "discussion_prompt": "Why did Britain agree to leave 1,500 acres self-governing if it still wanted to protect sugar plantations?",
+            "prose_hash": "c1a703d24f08"
           }
         }
       ],
@@ -7155,45 +6994,37 @@ export default {
           "image_alt": "October 1774 Philip Dawe mezzotint titled The Bostonians Paying the Excise-Man, or Tarring & Feathering showing Boston protesters beneath the Liberty Tree with an upside-down Stamp Act sign forcing East India tea down a tarred customs officer’s throat while tea chests are dumped from a ship behind them",
           "caption": "The Bostonians Paying the Excise-Man, or Tarring & Feathering (Philip Dawe, London, October 1774, Metropolitan Museum of Art): Beneath a Liberty Tree bearing an inverted Stamp Act sign, colonists force East India tea down customs official John Malcolm’s throat to defy the 1773 Tea Act monopoly.",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Escalation Stepper",
-            "title": "The Imperial Escalation Ratchet (1763–1774)",
-            "default_index": 0,
-            "steps": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Escalation Sequence • 1763–1775",
+            "title": "How Imperial Taxes Triggered Colonial Rebellion",
+            "nodes": [
               {
-                "tab_label": "1. 1763 Debt & Line",
-                "date": "Oct 1763",
-                "badge": "£133m War Debt",
-                "color": "#0284c7",
-                "title": "Victory Over France Creates Debt and a Frontier Ban",
-                "prose": "Winning the Seven Years’ War doubled Britain’s national debt to £133 million, while King George III’s 1763 Proclamation banned settlers and land speculators from crossing the Appalachian Mountains."
+                "date": "1763",
+                "title": "Debt & Proclamation Line",
+                "detail": "War debts reached £133 million; Britain taxed colonies and banned settlement west of the Appalachians.",
+                "hinge": "Colonists resented taxes while barred from frontier land."
               },
               {
-                "tab_label": "2. 1765 Stamp Act",
-                "date": "1765–1766",
-                "badge": "Constitutional Clash",
-                "color": "#d97706",
-                "title": "Unvoted Direct Taxes Spark Coordinated Boycotts",
-                "prose": "When Westminster taxed colonial newspapers, deeds, and playing cards without a single American MP sitting in Parliament, colonists united behind \"No taxation without representation\" and boycotted British imports."
+                "date": "1765",
+                "title": "Stamp Act Backlash",
+                "detail": "Paper taxes sparked \"No taxation without representation\" boycotts and Sons of Liberty protests.",
+                "hinge": "Repeal calmed protests, yet London still claimed taxing power."
               },
               {
-                "tab_label": "3. 1770–73 Boston",
-                "date": "1770 & Dec 1773",
-                "badge": "Corporate Tea Monopoly",
-                "color": "#dc2626",
-                "title": "Street Bloodshed & 342 East India Company Tea Chests",
-                "prose": "After redcoats shot dead five Bostonians in 1770, Parliament’s 1773 Tea Act granted the struggling East India Company a colonial monopoly; disguised Sons of Liberty dumped £10,000 of tea into Boston Harbour."
+                "date": "1770–1773",
+                "title": "Boston Massacre & Tea Act",
+                "detail": "Soldiers killed five in Boston (1770); the 1773 Tea Act backed Company tea sales.",
+                "hinge": "Patriots saw cheap tea as a tax trap."
               },
               {
-                "tab_label": "4. 1774 Coercive Acts",
-                "date": "Spring 1774",
-                "badge": "Point of No Return",
-                "color": "#7c2d12",
-                "title": "Collective Punishment Unites Twelve Colonies",
-                "prose": "Instead of isolating Massachusetts, blockading Boston’s port and imposing military governance convinced twelve colonies to convene the First Continental Congress and stockpile militia weapons."
+                "date": "1773–1774",
+                "title": "Tea Party & Coercive Acts",
+                "detail": "Patriots dumped 342 tea chests into Boston Harbour; closing the port united twelve colonies."
               }
             ],
-            "caption": "Toggle between Interactive Diagram and Archival Photo—or tap Show All—to trace how tax disputes turned into armed rebellion."
+            "discussion_prompt": "Could Britain have kept the thirteen colonies by dropping taxes and withdrawing troops?",
+            "prose_hash": "92414f2424f7"
           }
         },
         {
@@ -8924,100 +8755,34 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In July 1776, colonial leaders met at the Continental Congress in Philadelphia to break away from King George III. Virginia planter Thomas Jefferson wrote the Declaration of Independence, proclaiming all men created equal with rights to life and liberty. Yet an enslaved teenager named Robert Hemings served Jefferson in that very city.</p>\n<p class=\"prose-p\">London writer Samuel Johnson mocked rebel slaveholders for demanding liberty while whipping captive workers. In fact, forty-one of the fifty-six men who signed the Declaration personally owned enslaved people. When the United States won freedom for white colonists, half a million Black people stayed in chattel slavery.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In July 1776, colonial leaders met at the Continental Congress in Philadelphia to break away from King George III. Virginia planter Thomas Jefferson wrote the Declaration of Independence, proclaiming all men created equal with rights to life and liberty. Yet an enslaved teenager named Robert Hemings served Jefferson in that very city.</p>\n<p class=\"prose-p\">London writer Samuel Johnson mocked rebel slaveholders for demanding liberty while whipping captive workers. In fact, forty-one of the fifty-six men who signed the Declaration personally owned enslaved people. When the United States won freedom for white colonists, half a million Black people stayed in chattel slavery.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 8 Enlightenment Contradiction",
-            "title": "The 1776 Paradox of Liberty: \"All Men Are Created Equal\" vs Enslavement",
-            "default_index": 1,
-            "caption": "Slide or click across the three viewpoints to explore the contradiction at the heart of America’s 1776 Declaration of Independence.",
-            "stops": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Ideological Contradiction • 1776",
+            "title": "The Paradox of Liberty in 1776",
+            "sides": {
+              "a": "Patriot Ideals of Freedom",
+              "b": "Reality of Enslavement"
+            },
+            "rows": [
               {
-                "short_label": "1. Universal Promise",
-                "label": "Enlightenment Natural Rights (4 July 1776)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.18)",
-                "summary": "Meeting in Philadelphia, the Continental Congress adopted Thomas Jefferson’s revolutionary claim that governments exist only by consent of the governed to protect equal human rights.",
-                "traits": [
-                  {
-                    "category": "Core Ideal",
-                    "glyph": "language",
-                    "value": "\"All Men Are Created Equal\" With Natural Rights"
-                  },
-                  {
-                    "category": "Three Rights",
-                    "glyph": "law",
-                    "value": "\"Life, Liberty and the Pursuit of Happiness\""
-                  },
-                  {
-                    "category": "Break With Crown",
-                    "glyph": "leader",
-                    "value": "Rejected Hereditary Rule Under King George III"
-                  },
-                  {
-                    "category": "Global Echo",
-                    "glyph": "people",
-                    "value": "Inspired Future Abolitionists & Rights Campaigns"
-                  }
-                ]
+                "criterion": "Written Words",
+                "a": "Jefferson’s Declaration proclaimed \"all men are created equal\" with rights to liberty.",
+                "b": "500,000 enslaved people remained in chattel bondage across the thirteen colonies."
               },
               {
-                "short_label": "2. Slaveholder Reality",
-                "label": "The Hypocrisy of Slaveholding Founders (1776)",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "summary": "While demanding liberty from Britain, 41 of the 56 Declaration signatories personally enslaved African people—keeping roughly half a million Black men, women, and children in bondage.",
-                "traits": [
-                  {
-                    "category": "Author’s Estate",
-                    "glyph": "leader",
-                    "value": "Jefferson Enslaved 600+ People Over His Lifetime"
-                  },
-                  {
-                    "category": "Congressional Signers",
-                    "glyph": "people",
-                    "value": "41 of 56 Signatories Owned Enslaved People"
-                  },
-                  {
-                    "category": "Deleted Clause",
-                    "glyph": "language",
-                    "value": "South Carolina & Georgia Cut Anti-Slave-Trade Line"
-                  },
-                  {
-                    "category": "Legal Exclusion",
-                    "glyph": "law",
-                    "value": "500,000 Enslaved African Americans Denied Freedom"
-                  }
-                ]
+                "criterion": "The Founders",
+                "a": "Congress condemned King George III as a tyrant crushing American rights.",
+                "b": "41 of the 56 signers held enslaved workers; Robert Hemings served Jefferson in Philadelphia."
               },
               {
-                "short_label": "3. Seizing Freedom",
-                "label": "Black Agency: Loyalists, Petitioners & Escape (1775–83)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Enslaved African Americans refused to wait for slaveholders: tens of thousands escaped plantations to claim British freedom promises as Black Loyalists, while northern petitioners used 1776 ideals against slavery.",
-                "traits": [
-                  {
-                    "category": "Nov 1775 Offer",
-                    "glyph": "leader",
-                    "value": "Dunmore’s Proclamation Promised Rebels’ Slaves Liberty"
-                  },
-                  {
-                    "category": "Mass Escape",
-                    "glyph": "people",
-                    "value": "Thousands Joined British Lines & Ethiopian Regiment"
-                  },
-                  {
-                    "category": "1783 Evacuation",
-                    "glyph": "language",
-                    "value": "3,000 Named in Book of Negroes Sailed to Nova Scotia"
-                  },
-                  {
-                    "category": "Freedom Suits",
-                    "glyph": "law",
-                    "value": "Black Petitioners Pushed Northern States to Abolish"
-                  }
-                ]
+                "criterion": "British Rebuke",
+                "a": "Patriots argued Britain denied colonists self-government and property.",
+                "b": "Samuel Johnson asked why the loudest cries for liberty came from slave drivers."
               }
-            ]
+            ],
+            "outcome": "Independence secured political liberty for white property owners while leaving racial slavery embedded inside the new republic.",
+            "discussion_prompt": "Why did Samuel Johnson’s question expose a weakness at the heart of the Patriot cause?",
+            "prose_hash": "3df4a2818a97"
           }
         },
         {
@@ -9189,149 +8954,35 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In September 1783, Britain signed a peace treaty in Paris recognising United States independence, and George Washington demanded escaped captives back. British commander Sir Guy Carleton refused to break wartime promises of freedom. At New York Harbour, clerks recorded three thousand free Black Loyalists inside an official ledger called the Book of Negroes.</p>\n<p class=\"prose-p\">Those pages list carpenter Boston King beside Deborah Squash, who had escaped Washington’s own plantation. Holding freedom certificates, families sailed to cold Nova Scotia in Canada. After officials broke land promises there, veteran Thomas Peters led 1,196 settlers in 1792 to found Freetown in Sierra Leone.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In September 1783, Britain signed a peace treaty in Paris recognising United States independence, and George Washington demanded escaped captives back. British commander Sir Guy Carleton refused to break wartime promises of freedom. At New York Harbour, clerks recorded three thousand free Black Loyalists inside an official ledger called the Book of Negroes.</p>\n<p class=\"prose-p\">Those pages list carpenter Boston King beside Deborah Squash, who had escaped Washington’s own plantation. Holding freedom certificates, families sailed to cold Nova Scotia in Canada. After officials broke land promises there, veteran Thomas Peters led 1,196 settlers in 1792 to found Freetown in Sierra Leone.</p>",
           "concept_widget": {
-            "type": "archival_ledger",
-            "eyebrow": "Primary Database Explorer",
-            "title": "The 1783 \"Book of Negroes\" Harbour Roll (New York)",
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Primary Harbour Roll • 1783–1792",
+            "title": "The Book of Negroes and Black Loyalist Journeys",
             "archive_source": "The National Archives, Kew (PRO 30/55/100) • 3,000 Named Evacuees",
-            "default_index": 0,
-            "records": [
+            "cards": [
               {
-                "tab_label": "Deborah Squash",
-                "ref": "PRO 30/55/100 • Ship Polly (Apr 1783)",
-                "category": "Escaped Mount Vernon",
-                "color": "#047857",
-                "title": "Deborah Squash (Age 20) — Escaped General George Washington",
-                "quote": "Deborah Squash, 20, stout wench... Formerly slave to General Washington, came away about 4 years ago. General Birch’s Certificate.",
-                "fields": [
-                  {
-                    "label": "Former Enslaver",
-                    "value": "General George Washington (Mount Vernon, VA)"
-                  },
-                  {
-                    "label": "How She Escaped",
-                    "value": "Boarded HMS Savage on Potomac River (1781)"
-                  },
-                  {
-                    "label": "Evacuation Ship",
-                    "value": "Polly → Port Roseway, Nova Scotia"
-                  },
-                  {
-                    "label": "Essay Gold",
-                    "value": "Exposes the 1776 liberty paradox at its highest level"
-                  }
-                ],
-                "significance": "While Washington led the War of Independence in the name of liberty, twenty-year-old Deborah Squash had to flee his own Virginia plantation to British lines to become free."
+                "badge": "1783 Ledger",
+                "title": "3,000 Black Loyalists",
+                "summary": "Under Sir Guy Carleton, British clerks recorded 3,000 formerly enslaved people boarding ships out of New York."
               },
               {
-                "tab_label": "Harry Washington",
-                "ref": "PRO 30/55/100 • HMS L’Abondance (July 1783)",
-                "category": "Black Pioneers Corporal",
-                "color": "#0284c7",
-                "title": "Harry Washington (Age 43) — From Mount Vernon to Sierra Leone",
-                "quote": "Harry Washington, 43, fine fellow. Formerly the property of General Washington; left him 7 years ago. Wagoner to the Royal Artillery.",
-                "fields": [
-                  {
-                    "label": "Wartime Service",
-                    "value": "Corporal in British Black Pioneers & Artillery"
-                  },
-                  {
-                    "label": "1783 Destination",
-                    "value": "Birchtown, Nova Scotia (HMS L’Abondance)"
-                  },
-                  {
-                    "label": "1792 Migration",
-                    "value": "Sailed with 1,196 settlers to Freetown, Sierra Leone"
-                  },
-                  {
-                    "label": "1800 Stand",
-                    "value": "Led Sierra Leone settlers demanding democratic self-rule"
-                  }
-                ],
-                "significance": "Harry Washington escaped Mount Vernon in 1776, served seven years with British forces, and later challenged unfair colonial taxes in Sierra Leone."
+                "badge": "Named Voices",
+                "title": "Boston King & Deborah Squash",
+                "summary": "Freedom seekers like Boston King and Deborah Squash risked recapture at the docks to claim promised British freedom."
               },
               {
-                "tab_label": "Boston King",
-                "ref": "PRO 30/55/100 • HMS L’Abondance (July 1783)",
-                "category": "Memoirist & Preacher",
-                "color": "#d97706",
-                "title": "Boston King (Age 23) — Charleston Carpenter & Eyewitness Author",
-                "quote": "Boston King, 23, stout fellow. Formerly the property of Richard Waring of Charlestown, South Carolina; left him 4 years ago.",
-                "fields": [
-                  {
-                    "label": "Skilled Trade",
-                    "value": "Apprenticed ship & house carpenter"
-                  },
-                  {
-                    "label": "1783 Crisis",
-                    "value": "Terrified American masters in NY would re-kidnap evacuees"
-                  },
-                  {
-                    "label": "Nova Scotia",
-                    "value": "Built Birchtown chapel during famine winters"
-                  },
-                  {
-                    "label": "Published Record",
-                    "value": "Wrote 1798 London memoir of Black Loyalist life"
-                  }
-                ],
-                "significance": "Boston King’s entry and 1798 autobiography prove how fiercely Black Loyalists worked to build schools and churches despite receiving barren, rocky plots in Nova Scotia."
+                "badge": "Nova Scotia",
+                "title": "Broken Land Promises",
+                "summary": "In freezing Nova Scotia, Black Loyalists received tiny rocky plots or none, facing poverty and racist hostility."
               },
               {
-                "tab_label": "Thomas Peters",
-                "ref": "PRO 30/55/100 • Ship Joseph (Oct 1783)",
-                "category": "Sierra Leone Founder",
-                "color": "#7c3aed",
-                "title": "Sergeant Thomas Peters (Age 45) — Petitioning London for Justice",
-                "quote": "Thomas Peters, 45, ordinary fellow, Sergeant in the Black Pioneers. Formerly slave to William Campbell of Wilmington, North Carolina; left him in 1776.",
-                "fields": [
-                  {
-                    "label": "Military Rank",
-                    "value": "Sergeant, Black Pioneers (twice wounded in battle)"
-                  },
-                  {
-                    "label": "Broken Promise",
-                    "value": "Denied farmland for 6 years in Nova Scotia"
-                  },
-                  {
-                    "label": "1790 Mission",
-                    "value": "Crossed Atlantic to petition British Cabinet in London"
-                  },
-                  {
-                    "label": "1792 Fleet",
-                    "value": "Led 15 ships (1,196 people) to establish Freetown"
-                  }
-                ],
-                "significance": "When colonial officials cheated Black veterans out of promised farms, Sergeant Peters risked arrest to travel to London and win government backing for Freetown."
-              },
-              {
-                "tab_label": "Tappan Summit",
-                "ref": "Carleton–Washington Conference • May 1783",
-                "category": "Why the Roll Exists",
-                "color": "#dc2626",
-                "title": "Why Sir Guy Carleton Refused Washington’s Demand at Tappan",
-                "quote": "To deliver them up to their former masters would be a dishonourable violation of the public faith pledged to them by British Proclamations.",
-                "fields": [
-                  {
-                    "label": "American Demand",
-                    "value": "Article 7 of Paris Treaty forbade \"carrying away property\""
-                  },
-                  {
-                    "label": "British Stance",
-                    "value": "People freed by Crown proclamation were no longer property"
-                  },
-                  {
-                    "label": "Compromise Ledger",
-                    "value": "Every evacuee inspected & recorded at Fraunces Tavern"
-                  },
-                  {
-                    "label": "Total Freed",
-                    "value": "3,000+ men, women & children sailed out of New York"
-                  }
-                ],
-                "significance": "The Book of Negroes exists because Patriot leaders demanded human beings back as property—inadvertently creating the richest named archive of self-emancipation in the war."
+                "badge": "1792 Migration",
+                "title": "Thomas Peters to Sierra Leone",
+                "summary": "Loyalist veteran Thomas Peters petitioned London and led 1,196 settlers across the Atlantic to found Freetown in Sierra Leone."
               }
             ],
-            "caption": "Explore all five 1783 embarkation records—ideal firsthand evidence for your pp. 22–23 Milestone Essay on the 1776 paradox."
+            "discussion_prompt": "What does the 1792 voyage from Nova Scotia to Freetown reveal about what \"British freedom\" meant in practice?",
+            "prose_hash": "7991d2c074d8"
           }
         }
       ],
@@ -11000,82 +10651,37 @@ export default {
           "title": "Shattering Britain’s Invasion and the Birth of Haiti (1793–1804)",
           "date": "1793–1804",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Global Turning Point",
-            "title": "How Enslaved Revolutionaries Defeated Three Empires (1791–1804)",
-            "default_index": 0,
-            "caption": "Tap each stage to see how Toussaint Louverture and Jean-Jacques Dessalines shattered French, Spanish, and British armies to found independent Haiti.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Revolutionary Turning Points • 1791–1804",
+            "title": "How Enslaved Rebels Created Free Haiti",
+            "nodes": [
               {
-                "tab_label": "1. British Invasion (1793)",
-                "title": "Pitt’s Catastrophic Gamble for Sugar Wealth (1793–1798)",
-                "dates": "40,000+ British Casualties",
-                "badge": "Imperial Disaster",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.18)",
-                "metrics": [
-                  {
-                    "label": "War Aim",
-                    "value": "Prime Minister William Pitt Invaded Saint-Domingue to Seize French Sugar Ports and Restore Slavery"
-                  },
-                  {
-                    "label": "Twin Defeat",
-                    "value": "Louverture’s Mountain Guerrillas and Mosquito-Borne Yellow Fever Decimated British Regiments"
-                  },
-                  {
-                    "label": "1798 Evacuation",
-                    "value": "General Thomas Maitland Negotiated Full British Withdrawal After Losing £4 Million and ~40,000 Men"
-                  }
-                ],
-                "takeaway": "Britain’s worst Caribbean military disaster proved that maintaining plantation slavery by armed force was becoming ruinously expensive."
+                "date": "1791",
+                "title": "Saint-Domingue Uprising",
+                "detail": "Enslaved workers rose across France’s richest sugar colony, burning plantations under Toussaint Louverture’s leadership.",
+                "hinge": "Fear of slave uprisings spreading to Jamaica drew British troops into the island."
               },
               {
-                "tab_label": "2. Napoleon’s Trap (1802)",
-                "title": "Leclerc’s Expedition and Louverture’s Arrest (1802–1803)",
-                "dates": "Fort de Joux, Jura Mountains",
-                "badge": "Betrayal & Defiance",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "metrics": [
-                  {
-                    "label": "French Fleet",
-                    "value": "Napoleon Bonaparte Dispatched 30,000 Troops Under General Leclerc to Re-Impose Plantation Slavery"
-                  },
-                  {
-                    "label": "Truce Trap",
-                    "value": "Seized Under a Deceptive Parley, Louverture Died in an Icy French Alpine Prison in April 1803"
-                  },
-                  {
-                    "label": "Prophetic Warning",
-                    "value": "Louverture Declared Arresting Him Cut Only the Trunk of the Tree of Black Liberty—Its Roots Were Deep"
-                  }
-                ],
-                "takeaway": "News that Napoleon had restored slavery in Guadeloupe united Black and mixed-race commanders in an uncompromising war for independence."
+                "date": "1793–1798",
+                "title": "British Invasion Fails",
+                "detail": "Britain lost around 40,000 troops to Louverture’s disciplined army and yellow fever before retreating from the colony.",
+                "hinge": "Louverture’s victory forced France to reckon with an armed, self-ruling Black state."
               },
               {
-                "tab_label": "3. Free Haiti (1804)",
-                "title": "Victory at Vertières and the First Black Republic (1 Jan 1804)",
-                "dates": "Gonaïves, 1 January 1804",
-                "badge": "World Turning Point",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Final Victory",
-                    "value": "Jean-Jacques Dessalines Routed French Forces at the Battle of Vertières in November 1803"
-                  },
-                  {
-                    "label": "Indigenous Name",
-                    "value": "Renamed Saint-Domingue \"Ayiti\" (Haiti)—Its Original Taíno Name Meaning Land of High Mountains"
-                  },
-                  {
-                    "label": "Shockwave",
-                    "value": "Terrified British Planters Warned That Importing Fresh Captives Risked \"Another Saint-Domingue\" in Jamaica"
-                  }
-                ],
-                "takeaway": "Haiti became the world’s first independent Black republic and the only nation born from a victorious slave revolution."
+                "date": "1802",
+                "title": "Napoleon’s Deception",
+                "detail": "Napoleon sent troops to restore slavery and seized Louverture through a fake parley, imprisoning him in France.",
+                "hinge": "Betrayal convinced Jean-Jacques Dessalines that only total independence could protect freedom."
+              },
+              {
+                "date": "1804",
+                "title": "Republic of Haiti Born",
+                "detail": "Dessalines’s forces defeated the French army and proclaimed Haiti the world’s first free Black republic."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did British abolitionists closely watch events in Saint-Domingue during the 1790s?",
+            "prose_hash": "a90d9985782e"
           },
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Hoping to seize France’s rich sugar ports and crush the revolt, Prime Minister William Pitt sent British troops into Saint-Domingue in 1793. The invasion became a disaster. Over five years, Louverture’s army and yellow fever killed or crippled forty thousand British troops, forcing retreat in 1798.</p>\n<p class=\"prose-p\">In 1802, French ruler Napoleon Bonaparte sent a huge fleet to restore slavery and jailed Louverture in an icy mountain prison. Yet General Jean-Jacques Dessalines crushed Napoleon’s army. On 1 January 1804, Dessalines declared the independent republic of Haiti — shocking slaveholders everywhere.</p>",
           "source": {
@@ -12413,82 +12019,34 @@ export default {
           "title": "Monster Petitions and the 1833 Slavery Abolition Act (1832–1833)",
           "date": "1832–1833",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Causal Convergence",
-            "title": "Three Forces That Broke Planter Resistance in 1832–1833",
-            "default_index": 0,
-            "caption": "Tap each card to see how Jamaican resistance, women’s immediate-abolition petitions, and the 1832 Great Reform Act converged on Parliament.",
-            "items": [
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Four Pressure Fronts • 1831–1833",
+            "title": "How Planter Resistance Was Broken in Parliament",
+            "cards": [
               {
-                "tab_label": "1. Jamaican Shock",
-                "title": "Missionary Testimony From Jamaica Shocks Parliament (1832)",
-                "dates": "William Knibb’s 1832 Speaking Tour",
-                "badge": "Colonial Crisis",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Planter Backlash",
-                    "value": "White Colonial Mobs Burned Fourteen Baptist and Methodist Chapels Across Jamaica After Sharpe’s Revolt"
-                  },
-                  {
-                    "label": "Eyewitness Warning",
-                    "value": "Baptist Missionary William Knibb Told Packed British Halls Slavery Must End Now or Jamaica Would Explode Again"
-                  },
-                  {
-                    "label": "Commons Inquiry",
-                    "value": "MPs Realised Maintaining Slavery Would Require Permanent, Ruinously Expensive British Garrisons"
-                  }
-                ],
-                "takeaway": "Sam Sharpe’s uprising convinced British ministers that refusing emancipation guaranteed an unstoppable revolutionary war across the Caribbean."
+                "badge": "Eyewitness",
+                "title": "William Knibb’s Testimony",
+                "summary": "Baptist missionary William Knibb returned from Jamaica after the 1831 rebellion to expose brutal planter reprisals to British crowds."
               },
               {
-                "tab_label": "2. Women’s Petitions",
-                "title": "Elizabeth Heyrick and 1.3 Million Signatures (1824–1833)",
-                "dates": "Single Scroll Signed by 187,000 Women",
-                "badge": "Mass Pressure",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.18)",
-                "metrics": [
-                  {
-                    "label": "New Demand",
-                    "value": "Quaker Writer Elizabeth Heyrick Rejected Slow \"Gradual\" Reform in Favour of Immediate Abolition"
-                  },
-                  {
-                    "label": "Door-to-Door Drive",
-                    "value": "Ladies’ Anti-Slavery Associations Canvassed Towns Nationwide, Gathering Over 1.3 Million Signatures in 1833"
-                  },
-                  {
-                    "label": "Giant Petition",
-                    "value": "Four MPs Were Needed to Lift One Huge Roll Signed by 187,000 Women Onto the House of Commons Table"
-                  }
-                ],
-                "takeaway": "Relentless female grass-roots organising turned immediate emancipation into an unavoidable test for parliamentary candidates."
+                "badge": "Women’s Power",
+                "title": "1.3 Million Signatures",
+                "summary": "Elizabeth Heyrick demanded immediate abolition; women led massive petition drives, including 187,000 names on one scroll."
               },
               {
-                "tab_label": "3. 1832 Reform Act",
-                "title": "Sweeping Away Planters’ Rotten Boroughs (June 1832)",
-                "dates": "Thomas Fowell Buxton’s 1833 Bill",
-                "badge": "Westminster Shift",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Old Blocker",
-                    "value": "Wealthy Absentee Sugar Planters Had Bought \"Rotten Borough\" Seats to Veto Anti-Slavery Bills"
-                  },
-                  {
-                    "label": "New Electorate",
-                    "value": "The 1832 Great Reform Act Abolished 56 Rotten Boroughs and Enfranchised Anti-Slavery Industrial Cities"
-                  },
-                  {
-                    "label": "August 1833 Vote",
-                    "value": "Over 100 Newly Elected MPs Pledged Support, Allowing Buxton’s Slavery Abolition Act to Pass"
-                  }
-                ],
-                "takeaway": "Reforming Britain’s own voting map broke the West India Lobby’s stranglehold inside the House of Commons."
+                "badge": "1832 Reform Act",
+                "title": "Rotten Boroughs Cut",
+                "summary": "The Great Reform Act abolished 56 rotten boroughs, stripping pro-slavery absentee planters of safe parliamentary seats."
+              },
+              {
+                "badge": "1833 Act",
+                "title": "Buxton’s Parliamentary Push",
+                "summary": "With Thomas Fowell Buxton leading MPs inside Westminster, Parliament finally passed the Slavery Abolition Act."
               }
-            ]
+            ],
+            "discussion_prompt": "Which pressure mattered more in 1833: mass public petitions outside Parliament or losing rotten boroughs inside it?",
+            "prose_hash": "dccb1b2121ec"
           },
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Planters burned Baptist chapels and blamed missionaries, which backfired badly in Britain. Missionary William Knibb returned home in 1832 and warned packed British halls that slavery could never survive peacefully. Meanwhile, women’s groups inspired by Quaker writer Elizabeth Heyrick demanded immediate emancipation rather than slow reform.</p>\n<p class=\"prose-p\">Power in Westminster also shifted when the 1832 Great Reform Act stripped fifty-six rotten boroughs away from absentee sugar barons. Over 1.3 million Britons signed petitions, including 187,000 women on one giant scroll. Led by MP Thomas Fowell Buxton, Parliament passed the Slavery Abolition Act in August 1833.</p>",
           "source": {
@@ -12547,176 +12105,29 @@ export default {
           "title": "UCL T71 Records: The £20 Million Payout and Apprenticeship (1833–1837)",
           "date": "1833–1837",
           "concept_widget": {
-            "type": "archival_ledger",
-            "eyebrow": "Primary Database Explorer",
-            "title": "Follow the £20 Million: UCL Slave Compensation Ledger (1835–37)",
-            "archive_source": "UCL Legacies of British Slave-Ownership / TNA Series T71 (46,000 Awards)",
-            "default_index": 0,
-            "records": [
+            "layout": "scale",
+            "placement": "stage",
+            "eyebrow": "Primary Financial Ledger • UCL T71 (1833–1838)",
+            "title": "Where the £20 Million Abolition Payout Went",
+            "archive_source": "UCL Legacies of British Slavery (T71)",
+            "bars": [
               {
-                "tab_label": "John Gladstone (£106k)",
-                "ref": "TNA T71/885 & T71/887 • 9 Claims",
-                "category": "Largest Single Recipient",
-                "color": "#6d28d9",
-                "title": "John Gladstone MP — £106,769 for 2,508 People (Guiana & Jamaica)",
-                "quote": "Awarded across nine plantation claims in British Guiana (including Success Estate, Demerara) and Jamaica: £106,769 18s 9d for 2,508 enslaved men, women, and children.",
-                "fields": [
-                  {
-                    "label": "Westminster Link",
-                    "value": "MP & father of 4-time PM William Gladstone"
-                  },
-                  {
-                    "label": "Total State Award",
-                    "value": "£106,769 18s 9d (single biggest individual payout)"
-                  },
-                  {
-                    "label": "Enslaved People",
-                    "value": "2,508 people across Demerara & Jamaica"
-                  },
-                  {
-                    "label": "UCL Industrial Legacy",
-                    "value": "Liverpool docks & Grand Junction / Scottish railways"
-                  }
-                ],
-                "significance": "Britain’s largest compensation fortune went to the father of a future Prime Minister—and poured directly into 1830s British steam railway shares."
+                "label": "46,000 Slaveholders",
+                "value_label": "£20m (40% UK Budget)",
+                "percent": 100,
+                "color": "#991b1b",
+                "detail": "Britain borrowed £20 million to pay 46,000 owners, including John Gladstone (£106,769), British widows, and vicars."
               },
               {
-                "tab_label": "Earl of Harewood",
-                "ref": "TNA T71/877 & T71/899 • 6 Claims",
-                "category": "Aristocratic Peerage",
-                "color": "#b45309",
-                "title": "Henry Lascelles, 2nd Earl of Harewood — £26,309 (1,277 People)",
-                "quote": "Awarded across six sugar estates in Barbados and Jamaica to Henry Lascelles, 2nd Earl of Harewood (Yorkshire): £26,309 for 1,277 enslaved people.",
-                "fields": [
-                  {
-                    "label": "House of Lords",
-                    "value": "Yorkshire peer & West India planter dynasty"
-                  },
-                  {
-                    "label": "Total State Award",
-                    "value": "£26,309 across 6 Caribbean estates"
-                  },
-                  {
-                    "label": "Enslaved People",
-                    "value": "1,277 people in Jamaica & Barbados"
-                  },
-                  {
-                    "label": "UCL Cultural Legacy",
-                    "value": "Harewood House estate & Chippendale interiors"
-                  }
-                ],
-                "significance": "Explains why Parliament needed £20 million to pass the 1833 Act: aristocratic peers sitting in Westminster were compensating their own landed estates."
-              },
-              {
-                "tab_label": "Charles Blair (Dorset)",
-                "ref": "TNA T71/867 • Jamaica Claim #278",
-                "category": "Southern English Gentry",
-                "color": "#0284c7",
-                "title": "Trustees of Charles Blair (Dorset) — £4,442 for 218 People",
-                "quote": "Awarded to trustees of Charles Blair of Blandford, Dorset (great-grandfather of writer George Orwell): £4,442 15s 0d for 218 enslaved people on Retreat Estate, Jamaica.",
-                "fields": [
-                  {
-                    "label": "Residence",
-                    "value": "Blandford, Dorset (Southern England)"
-                  },
-                  {
-                    "label": "Total State Award",
-                    "value": "£4,442 15s 0d"
-                  },
-                  {
-                    "label": "Enslaved People",
-                    "value": "218 people in St Thomas-in-the-Vale, Jamaica"
-                  },
-                  {
-                    "label": "UCL Family Legacy",
-                    "value": "Trusts supporting generations of British professionals"
-                  }
-                ],
-                "significance": "Compensation funds quietly flowed into rural southern English family marriage trusts and country parishes far from any slave port."
-              },
-              {
-                "tab_label": "Nathaniel Wells (Bath)",
-                "ref": "TNA T71/879 • St Kitts Claims #404–406",
-                "category": "Spa-Town Proprietor",
-                "color": "#0f766e",
-                "title": "Nathaniel Wells of Bath — £1,357 Across Three St Kitts Estates",
-                "quote": "Awarded to Nathaniel Wells Esq. of Piercefield House and Park Street, Bath: £1,357 13s 2d across Vambelle’s and Fahie’s estates, St Christopher.",
-                "fields": [
-                  {
-                    "label": "Biography",
-                    "value": "Born enslaved in St Kitts; inherited Welsh father’s estates"
-                  },
-                  {
-                    "label": "British Residence",
-                    "value": "Park Street, Bath & Monmouthshire (High Sheriff 1818)"
-                  },
-                  {
-                    "label": "Total State Award",
-                    "value": "£1,357 13s 2d"
-                  },
-                  {
-                    "label": "Archive Nuance",
-                    "value": "Shows complex class & property ties uncovered by UCL"
-                  }
-                ],
-                "significance": "Fashionable spa towns like Bath housed dozens of compensated proprietors—including Wells, Britain’s first Black sheriff, who himself held apprentices in St Kitts."
-              },
-              {
-                "tab_label": "Widows, Vicars & Ports",
-                "ref": "UCL LBS Resident Britain Census (~3,000 Claims)",
-                "category": "Everyday Middle-Class Britain",
-                "color": "#d97706",
-                "title": "Country Vicars, Widows & Hampshire / Portsmouth Annuitants",
-                "quote": "Over 3,000 compensated claimants lived permanently inside Britain—around 40% of them women (widows and spinsters) alongside Anglican clergy and naval officers claiming £88–£250 on 2 to 8 enslaved people.",
-                "fields": [
-                  {
-                    "label": "Female Claimants",
-                    "value": "~40% of resident British awards went to widows/women"
-                  },
-                  {
-                    "label": "Typical Small Claim",
-                    "value": "£88 to £250 (willed as retirement annuities)"
-                  },
-                  {
-                    "label": "Towns Mapped",
-                    "value": "Portsmouth, Southampton, Bath, Bristol, Exeter, London"
-                  },
-                  {
-                    "label": "Where Capital Went",
-                    "value": "Great Western Railway, merchant banks & schools"
-                  }
-                ],
-                "significance": "Shatters the myth that only distant plantation barons owned enslaved people: ordinary middle-class Britons held human beings as pension investments."
-              },
-              {
-                "tab_label": "800,000 Freed (£0)",
-                "ref": "Slavery Abolition Act • 3 & 4 Will. IV c. 73",
-                "category": "Zero Redress + Apprenticeship",
-                "color": "#dc2626",
-                "title": "The 800,000 Enslaved People — £0.00 + 4 Years Unpaid Labour",
-                "quote": "Financial compensation awarded to the 800,000 enslaved men, women, and children freed across the British Empire: £0 0s 0d. Compulsory unpaid Apprenticeship for all over age six: 40+ hours weekly.",
-                "fields": [
-                  {
-                    "label": "Freed Citizens",
-                    "value": "800,000 people across Caribbean, Cape & Mauritius"
-                  },
-                  {
-                    "label": "Cash or Land Paid",
-                    "value": "£0.00 and zero acres of land"
-                  },
-                  {
-                    "label": "Second Payment",
-                    "value": "4–6 years unpaid Apprenticeship + prison treadmills"
-                  },
-                  {
-                    "label": "Taxpayer Debt",
-                    "value": "£20m loan paid off by British taxpayers until 2015"
-                  }
-                ],
-                "significance": "Enslavers were compensated twice—with £20 million in cash and four years of forced unpaid labour—until James Williams’s 1837 testimony helped bring down Apprenticeship."
+                "label": "Enslaved Cash Payout",
+                "value_label": "£0 (0%)",
+                "percent": 2,
+                "color": "#475569",
+                "detail": "Formerly enslaved people received £0 in compensation and were forced into unpaid 40+ hour Apprenticeship until 1838."
               }
             ],
-            "caption": "Compare elite MPs, everyday British claimants, and the £0 paid to freed people—key evidence for Stage 4 and your pp. 30–31 Myth vs Reality Grid."
+            "discussion_prompt": "What does James Williams’s 1837 account add that the UCL T71 payment ledgers leave silent?",
+            "prose_hash": "7f8bd77abf53"
           },
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> To win votes from pro-slavery MPs, Parliament struck a shocking financial deal in 1833. Britain borrowed £20 million — 40% of its yearly budget — to compensate 46,000 slaveholders for losing their \"property\". Between 1835 and 1837, claims enriched MP John Gladstone, paid £106,769, plus British widows and vicars, while enslaved people received not a penny.</p>\n<p class=\"prose-p\">Worse still, on 1 August 1834 only children under six became free straight away. Everyone else entered unpaid Apprenticeship, working over forty hours a week for former masters. Protesters faced shin-breaking prison treadmills until teenage Jamaican apprentice James Williams exposed the scandal across Britain in 1837.</p>",
           "source": {

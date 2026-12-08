@@ -849,105 +849,37 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In 1775, former Royal Navy pay agent Henry Cort of Fareham leased a quiet watermill forge at Funtley in southern Hampshire. Determined to purify coal-smelted metal, Cort built a reverberatory furnace chamber. Its arched brick roof bounced fierce coal heat onto molten pig iron without dirty coal smoke touching the metal.</p>\n<p class=\"prose-p\">Standing beside the glowing furnace door, skilled ironworkers called puddlers stirred the bubbling bath with long iron bars. Fresh air swirled through the liquid metal and burned away excess carbon and sulphur. Out came tough, malleable wrought iron refined entirely with cheap British coal.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In 1775, former Royal Navy pay agent Henry Cort of Fareham leased a quiet watermill forge at Funtley in southern Hampshire. Determined to purify coal-smelted metal, Cort built a reverberatory furnace chamber. Its arched brick roof bounced fierce coal heat onto molten pig iron without dirty coal smoke touching the metal.</p>\n<p class=\"prose-p\">Standing beside the glowing furnace door, skilled ironworkers called puddlers stirred the bubbling bath with long iron bars. Fresh air swirled through the liquid metal and burned away excess carbon and sulphur. Out came tough, malleable wrought iron refined entirely with cheap British coal.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Engineering Breakthrough",
-            "title": "How Henry Cort’s Puddling & Rolling Solved Britain’s Iron Crisis (1775–1787)",
-            "default_index": 0,
-            "caption": "Click each stage to trace how Fareham ironmaster Henry Cort turned brittle coal-smelted pig iron into tough Royal Navy wrought iron.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Technological Breakthrough • 1783–1787",
+            "title": "How Henry Cort Solved Britain’s Iron Crisis",
+            "nodes": [
               {
-                "tab_label": "1. Pig Iron Crisis",
-                "title": "Woodland Shortage & Brittle Pig Iron",
-                "dates": "1750–1775 • Pre-Cort Bottleneck",
-                "badge": "Resource Trap",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Timber Crisis",
-                    "value": "Oak Woodlands Stripped for Charcoal"
-                  },
-                  {
-                    "label": "Coal Flaw",
-                    "value": "Carbon & Sulphur Made Pig Iron Shatter"
-                  },
-                  {
-                    "label": "Naval Risk",
-                    "value": "50,000 Tons/Yr Imported from Sweden"
-                  }
-                ],
-                "takeaway": "Because British pit coal poisoned molten iron with sulphur, the Royal Navy depended dangerously on foreign Baltic iron for warship anchors and bolts."
+                "date": "Bottleneck",
+                "title": "Brittle Coke Pig Iron",
+                "detail": "Coal-smelted pig iron trapped carbon and sulphur, snapping easily instead of bending like Swedish wrought iron.",
+                "hinge": "Britain needed tough wrought iron without foreign timber."
               },
               {
-                "tab_label": "2. Puddling Furnace",
-                "title": "Cort’s Reverberatory Puddling Furnace at Funtley",
-                "dates": "Feb 1784 • Patent No. 1420",
-                "badge": "Sulphur Removed",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Bridge Wall",
-                    "value": "Kept Dirty Coal Separate from Molten Iron"
-                  },
-                  {
-                    "label": "Arched Roof",
-                    "value": "Bounced Clean 1,200°C Heat Downward"
-                  },
-                  {
-                    "label": "Puddler’s Bar",
-                    "value": "Stirred Metal to Burn Off Carbon"
-                  }
-                ],
-                "takeaway": "At Funtley Ironworks near Fareham, Cort refined cheap British pig iron using abundant pit coal without letting sulphur smoke touch the metal."
+                "date": "1783–1784",
+                "title": "Cort’s Puddling Furnace",
+                "detail": "Cort kept coal flames off the metal while workers stirred impurities out into glowing iron balls.",
+                "hinge": "Pure iron still needed faster shaping than slow hammering."
               },
               {
-                "tab_label": "3. Grooved Rollers",
-                "title": "Water-Powered Grooved Rolling Cylinders",
-                "dates": "Jan 1783 • Patent No. 1351",
-                "badge": "15× Faster",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Old Method",
-                    "value": "Slow Manual Forge Trip-Hammers"
-                  },
-                  {
-                    "label": "New Mechanism",
-                    "value": "Heavy Grooved Rollers Driven by River Meon"
-                  },
-                  {
-                    "label": "Slag Action",
-                    "value": "Squeezed Out Waste into Uniform Bars"
-                  }
-                ],
-                "takeaway": "Passing red-hot puddled blooms through grooved rollers expelled glassy slag and shaped standard iron bars fifteen times faster than hammering."
+                "date": "Rollers",
+                "title": "Grooved Shaping Rollers",
+                "detail": "Passing hot iron through grooved rollers squeezed out slag fifteen times faster than tilt-hammers.",
+                "hinge": "Faster bars ended Britain’s dependence on Swedish imports."
               },
               {
-                "tab_label": "4. 1787 Navy Trials",
-                "title": "Portsmouth Royal Dockyard Forge Tests",
-                "dates": "March 1787 • Admiralty Approval",
-                "badge": "400% Iron Surge",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Test Site",
-                    "value": "Portsmouth Dockyard Master Smiths"
-                  },
-                  {
-                    "label": "Stress Proof",
-                    "value": "Cold Corkscrew Twists & Sledgehammer Blows"
-                  },
-                  {
-                    "label": "Strategic Result",
-                    "value": "Beat Swedish Iron & Freed Royal Navy"
-                  }
-                ],
-                "takeaway": "Proving tougher than imported Swedish Orgrounds iron, Cort’s Hampshire process armoured Nelson’s fleet and built Britain’s bridges, mills, and railways."
+                "date": "1787",
+                "title": "Portsmouth Navy Trials",
+                "detail": "Portsmouth Dockyard tests proved Cort’s British wrought iron matched Swedish bars for ships, rails, and machines."
               }
-            ]
+            ],
+            "discussion_prompt": "Why was curing brittleness in coal-smelted iron more decisive than digging more ore?",
+            "prose_hash": "721de0beaf40"
           }
         },
         {
@@ -2479,100 +2411,34 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In 1832, Tory MP Michael Sadler chaired a parliamentary committee investigating child labour inside Britain’s textile mills. Twenty-two-year-old former mill operative Matthew Crabtree limped into Westminster to tell MPs what cheap cotton cost a child’s bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour days.</p>\n<p class=\"prose-p\">Whenever tired children nodded off toward evening, overlookers gave them heavy beatings across the shoulders with a leather strap to keep pace. Exhausted youngsters often fell asleep with supper unchewed in their mouths. Years of standing crookedly at tall frames caused permanent spinal stunting and bowed legs before adulthood.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In 1832, Tory MP Michael Sadler chaired a parliamentary committee investigating child labour inside Britain’s textile mills. Twenty-two-year-old former mill operative Matthew Crabtree limped into Westminster to tell MPs what cheap cotton cost a child’s bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour days.</p>\n<p class=\"prose-p\">Whenever slowing children nodded off toward evening, overlookers struck their shoulders with heavy leather strap beatings to keep pace. Exhausted youngsters often fell asleep with supper unchewed in their mouths. Years of standing crookedly at tall frames caused permanent spinal stunting and bowed legs before adulthood.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 8 Historical Interpretations",
-            "title": "Progress or Punishment? The 1832 Sadler Committee Debate",
-            "default_index": 1,
-            "caption": "Slide or click across the three viewpoints to judge whether early cotton mills brought national progress, human punishment, or urgent legal reform.",
-            "stops": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Parliamentary Inquiry • 1832",
+            "title": "Factory Masters vs Child Testimony (Sadler Report)",
+            "sides": {
+              "a": "Mill Owners’ Case",
+              "b": "Matthew Crabtree’s Evidence"
+            },
+            "rows": [
               {
-                "short_label": "1. Optimist View",
-                "label": "The Optimist View (Industrial Boom)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Mill owners and free-market defenders argued steam factories multiplied cloth output, lowered prices for ordinary families, and made Britain the 'Workshop of the World'.",
-                "traits": [
-                  {
-                    "category": "Production Leap",
-                    "glyph": "clothes",
-                    "value": "Cheap Mass-Produced Cotton Cloth for Millions"
-                  },
-                  {
-                    "category": "Steady Pay",
-                    "glyph": "people",
-                    "value": "Year-Round Factory Wages vs Seasonal Farm Work"
-                  },
-                  {
-                    "category": "Owner Argument",
-                    "glyph": "leader",
-                    "value": "Laissez-Faire Freedom Kept British Trade Ahead"
-                  },
-                  {
-                    "category": "Blind Spot",
-                    "glyph": "law",
-                    "value": "Ignored Exhaustion, Fines & Unguarded Gears"
-                  }
-                ]
+                "criterion": "Working Hours",
+                "a": "Claimed long shifts kept mills competitive and paid families wages they needed.",
+                "b": "Crabtree testified he started at eight, working 14 to 16 hours daily."
               },
               {
-                "short_label": "2. 1833 Factory Act",
-                "label": "Reform Through Law (1833)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Shocked by Michael Sadler’s 1832 Parliamentary Committee, Lord Ashley (Earl of Shaftesbury) proved Parliament had to step in and regulate private mill owners by law.",
-                "traits": [
-                  {
-                    "category": "Age Limit",
-                    "glyph": "law",
-                    "value": "Banned Children Under 9 in Textile Mills"
-                  },
-                  {
-                    "category": "Shift Cap",
-                    "glyph": "people",
-                    "value": "Max 8-Hour Day for Ages 9–13 + 2 Hours’ School"
-                  },
-                  {
-                    "category": "Enforcement",
-                    "glyph": "leader",
-                    "value": "Four Paid Factory Inspectors Appointed"
-                  },
-                  {
-                    "category": "Turning Point",
-                    "glyph": "language",
-                    "value": "Broke Pure Laissez-Faire to Protect Children"
-                  }
-                ]
+                "criterion": "Treatment",
+                "a": "Argued factory discipline taught habits of order and kept children off streets.",
+                "b": "Described overseers strapping exhausted children from afternoon until night to stay awake."
               },
               {
-                "short_label": "3. Pessimist View",
-                "label": "The Pessimist View (Human Cost)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Workers and witnesses like former child operative Matthew Crabtree testified that industrial wealth was bought with stolen childhoods, beatings, and crippled bodies.",
-                "traits": [
-                  {
-                    "category": "Factory Clock",
-                    "glyph": "law",
-                    "value": "14–16 Hour Shifts in 80°F Locked Rooms & Fines"
-                  },
-                  {
-                    "category": "Child Scavengers",
-                    "glyph": "clothes",
-                    "value": "Workhouse Orphans Crawling Under Moving Mules"
-                  },
-                  {
-                    "category": "Brutal Discipline",
-                    "glyph": "leader",
-                    "value": "Leather-Strap Beatings for Exhausted Children"
-                  },
-                  {
-                    "category": "Lifelong Harm",
-                    "glyph": "people",
-                    "value": "Crushed Fingers, Cotton Lung & Bowed Legs"
-                  }
-                ]
+                "criterion": "Impact",
+                "a": "Warned shortening hours would ruin Britain’s cotton export trade.",
+                "b": "Public shock at verified testimony forced Parliament to pass limits in 1833."
               }
-            ]
+            ],
+            "outcome": "The 1832 Sadler Committee’s spoken witness accounts cut past owners’ claims and built unstoppable pressure for the 1833 Factory Act.",
+            "discussion_prompt": "Why did reading Matthew Crabtree’s words shock middle-class voters more than abstract wage figures?",
+            "prose_hash": "d9a3267ebc31"
           }
         },
         {
@@ -4013,105 +3879,37 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In crowded slum courts, dozens of households queued to share one wooden privy built over an unlined pit. That single overflowing outdoor earth closet spilled raw sewage across communal alleyways and public courtyards where barefoot children played. No underground sewer drains carried the waste away.</p>\n<p class=\"prose-p\">Waste carters charged money to empty pits, so stingy landlords let human filth pile into rotting nightsoil dunghills beside cottage doorways for months. Every heavy rainstorm washed that waste downward through loose soil, seeping into groundwater wells below. Families unknowingly pumped contaminated water straight into their drinking jugs.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In crowded slum courts, dozens of households queued to share one wooden privy built over an unlined pit. That single overflowing outdoor earth closet spilled raw sewage across communal alleyways and public courtyards where barefoot children played. No underground sewer drains carried the waste away.</p>\n<p class=\"prose-p\">Waste carters charged money to empty pits, so stingy landlords let human filth pile into rotting nightsoil dunghills beside cottage doorways for months. Every heavy rainstorm washed that waste downward through loose soil, seeping into groundwater wells below. Families unknowingly pumped contaminated water straight into their drinking jugs.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Public Health Mechanism",
-            "title": "Why Laissez-Faire & Miasma Theory Failed Industrial Towns (1800–1854)",
-            "default_index": 0,
-            "caption": "Click each factor to see why booming Victorian factory towns became deadly cholera traps before clean water and interceptor sewers were built.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Urban Crisis & Reform • 1831–1865",
+            "title": "From Poisoned Slums to Bazalgette’s Sewers",
+            "nodes": [
               {
-                "tab_label": "1. Back-to-Back Slums",
-                "title": "Unregulated Speculative Slum Building",
-                "dates": "1800–1840 • Zero Building Rules",
-                "badge": "Airless Courts",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Urban Surge",
-                    "value": "Millions Crowded into Manchester, Leeds & London"
-                  },
-                  {
-                    "label": "Housing Type",
-                    "value": "Windowless Shared-Wall Back-to-Backs"
-                  },
-                  {
-                    "label": "Poorest Homes",
-                    "value": "Flooded Underground Cellars Oozing Sewage"
-                  }
-                ],
-                "takeaway": "With zero housing laws, private landlords crammed families into sunless courts and damp cellars right beside smoking mills."
+                "date": "Overcrowding",
+                "title": "Back-to-Back Housing",
+                "detail": "Rapid factory growth packed families into unventilated back-to-back brick rows with whole streets sharing single outdoor privies.",
+                "hinge": "Human waste seeped straight down through unpaved earth."
               },
               {
-                "tab_label": "2. Poisoned Pumps",
-                "title": "Overflowing Privies & Contaminated Wells",
-                "dates": "1830–1854 • Hidden Water Danger",
-                "badge": "Sewage Seepage",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Shared Toilets",
-                    "value": "Dozens of Families to One Outdoor Earth Privy"
-                  },
-                  {
-                    "label": "Courtyard Filth",
-                    "value": "Towering Nightsoil Dunghills Left for Months"
-                  },
-                  {
-                    "label": "Deadly Link",
-                    "value": "Rain Washed Cesspool Waste into Drinking Wells"
-                  }
-                ],
-                "takeaway": "Families unknowingly pumped invisible cholera bacteria into their kettles and cups from shallow street wells next to leaking cesspools."
+                "date": "Water Crisis",
+                "title": "Poisoned Wells & Rivers",
+                "detail": "Cesspits leaked into local street pumps and rivers used for drinking water.",
+                "hinge": "Contaminated water carried lethal bacteria silently from household to household."
               },
               {
-                "tab_label": "3. Miasma Mistake",
-                "title": "Blaming 'Bad Air' Instead of Dirty Water",
-                "dates": "Pre-1854 • Medical Misunderstanding",
-                "badge": "Wrong Cause",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Miasma Belief",
-                    "value": "Thought Foul Smells Spread Cholera & Typhus"
-                  },
-                  {
-                    "label": "Flawed Fix",
-                    "value": "Flushed Cesspools Straight into Drinking Rivers"
-                  },
-                  {
-                    "label": "1854 Breakthrough",
-                    "value": "Dr John Snow Mapped Soho’s Broad Street Pump"
-                  }
-                ],
-                "takeaway": "Because Victorian doctors could not yet prove germ theory, flushing foul smells into rivers often poisoned downstream drinking water even worse."
+                "date": "1831–1842",
+                "title": "Cholera & Miasma Mistake",
+                "detail": "Cholera struck in 1831; doctors blamed \"miasma\" (bad air), though Chadwick’s 1842 report proved filth shortened working-class lives.",
+                "hinge": "Even wrong miasma beliefs still pushed councils to clean streets and drains."
               },
               {
-                "tab_label": "4. Laissez-Faire Crack",
-                "title": "Ratepayer Resistance vs Cholera & Chadwick",
-                "dates": "1831–1848 • End of 'Leave Well Alone'",
-                "badge": "State Action",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Ratepayer Fear",
-                    "value": "Wealthy Voters Resisted Taxes for Poor Slums"
-                  },
-                  {
-                    "label": "1842 Evidence",
-                    "value": "Chadwick: 19-Yr Manchester Life vs 38 in Rutland"
-                  },
-                  {
-                    "label": "1858 Catalyst",
-                    "value": "'Great Stink' Forced MPs to Fund Bazalgette’s Sewers"
-                  }
-                ],
-                "takeaway": "Once cholera struck rich streets too and the 1858 Thames stench choked Westminster, Parliament abandoned laissez-faire and funded 82 miles of brick sewers."
+                "date": "1858–1865",
+                "title": "Great Stink & Interceptor Sewers",
+                "detail": "London’s 1858 Great Stink spurred Parliament to fund Joseph Bazalgette’s brick interceptor sewers, lifting urban life expectancy."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Parliament finally vote money for London’s sewers in 1858 after ignoring worker slums for decades?",
+            "prose_hash": "946e7831067c"
           }
         },
         {
@@ -5804,105 +5602,29 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Not one landlord or magistrate died during the Swing riots, yet Westminster answered smashed farm machinery with the gallows. In December 1830, Special Assize judges sat inside Winchester Great Hall to try three hundred Hampshire agricultural workers. Scarlet-robed judges turned the ancient courtroom into a stage for state retribution.</p>\n<p class=\"prose-p\">Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged at Winchester for striking magistrate Bingham Baring during an argument. Across southern England, courts sentenced over four hundred convicted farm hands to Australian penal transportation in chains. Families wept at Portsmouth quaysides while courtroom terror silenced rural protest across southern counties.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Not one landlord or magistrate died during the Swing riots, yet Westminster answered smashed farm machinery with the gallows. In December 1830, Special Assize judges sat inside Winchester Great Hall to try three hundred Hampshire agricultural workers. Scarlet-robed judges turned the ancient courtroom into a stage for state retribution.</p>\n<p class=\"prose-p\">Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged at Winchester for striking magistrate Bingham Baring during an argument. Across southern England, courts sentenced over four hundred convicted farm hands to Australian penal transportation in chains. Families wept at Portsmouth quaysides while courtroom terror silenced rural protest across southern counties.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 State Power & Protest",
-            "title": "State Repression: Special Assizes, Hanging & Transportation (1812–1834)",
-            "default_index": 2,
-            "caption": "Click each crisis to see how an unrepresented Parliament used troops, sabres, gallows, and penal ships against working-class protest.",
-            "items": [
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Arc of Protest & Law • 1812–1836",
+            "title": "How the State Met Worker Protest",
+            "bands": [
               {
-                "tab_label": "1. Luddites (1812)",
-                "title": "Capital Frame-Breaking Act & Northern Garrisons",
-                "dates": "1811–1816 • Crushing General Ludd",
-                "badge": "Death Penalty",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Worker Grievance",
-                    "value": "Steam Looms Slashed Skilled Weavers’ Wages"
-                  },
-                  {
-                    "label": "1812 Statute",
-                    "value": "Smashing Frames Made a Hanging Offence"
-                  },
-                  {
-                    "label": "Military Force",
-                    "value": "12,000 Troops Stationed in Mill Districts"
-                  }
-                ],
-                "takeaway": "With zero MPs speaking for textile workers, Parliament protected factory machinery with the gallows and more soldiers than Wellington had in Spain."
+                "horizon": "1812–1819 • Harsh Repression",
+                "title": "Luddites & Peterloo Cavalry",
+                "detail": "Parliament sent 12,000 troops against Nottinghamshire machine-breakers (1812) and cavalry charged 60,000 peaceful Manchester voters at Peterloo (1819)."
               },
               {
-                "tab_label": "2. Peterloo (1819)",
-                "title": "Yeomanry Sabres & The Tory Six Acts",
-                "dates": "Aug–Dec 1819 • Silencing Reformers",
-                "badge": "18 Killed • 600+ Hurt",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Peaceful Crowd",
-                    "value": "60,000 Families in Sunday Best at St Peter’s Field"
-                  },
-                  {
-                    "label": "Cavalry Attack",
-                    "value": "Manchester Yeomanry Charged With Drawn Sabres"
-                  },
-                  {
-                    "label": "Tory Six Acts",
-                    "value": "Banned Mass Meetings & Taxed Radical Papers"
-                  }
-                ],
-                "takeaway": "Instead of punishing the magistrates behind Peterloo, ministers congratulated them, jailed speaker Henry Hunt, and outlawed large reform rallies."
+                "horizon": "1830–1831 • Swing Riots Trials",
+                "title": "400+ Convicts Sent to Australia",
+                "detail": "After southern farm labourers smashed threshing machines, Winchester Special Assizes hanged 19-year-old Henry Cook and transported over 400 protesters."
               },
               {
-                "tab_label": "3. Winchester Assizes",
-                "title": "Winchester Great Hall Trials & Henry Cook’s Hanging",
-                "dates": "December 1830 • Hampshire Swing Vengeance",
-                "badge": "300 Tried at Winchester",
-                "color": "#dc2626",
-                "bg_color": "rgba(220, 38, 38, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Special Court",
-                    "value": "300 Hampshire Farmhands Tried in Great Hall"
-                  },
-                  {
-                    "label": "Public Hanging",
-                    "value": "19-Yr-Old Henry Cook Executed (Micheldever)"
-                  },
-                  {
-                    "label": "Penal Exile",
-                    "value": "Over 400 Swing Rioters Transported to Australia"
-                  }
-                ],
-                "takeaway": "Starving farmhands who smashed threshing machines for a 2s daily wage faced terrifying courtroom vengeance designed to break village solidarity."
-              },
-              {
-                "tab_label": "4. Tolpuddle (1834)",
-                "title": "Penal Transportation & Mass Union Backlash",
-                "dates": "1834–1836 • Dorset Friendly Society",
-                "badge": "Pardoned 1836",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Peaceful Action",
-                    "value": "Six Dorset Farmhands Formed Mutual Aid Union"
-                  },
-                  {
-                    "label": "Legal Trap",
-                    "value": "7 Years’ Exile Under 1797 Secret Oaths Law"
-                  },
-                  {
-                    "label": "Public Victory",
-                    "value": "100,000 Marched in London → Full Pardon (1836)"
-                  }
-                ],
-                "takeaway": "Harsh penal exile finally backfired at Tolpuddle: disciplined mass marches and petitions forced the Crown to pardon all six martyrs."
+                "horizon": "1834–1836 • Public Turning Point",
+                "title": "Tolpuddle Martyrs Win Pardons",
+                "detail": "When Dorset farmworkers were transported for swearing a union oath, 800,000 Britons signed petitions, winning their pardon in 1836."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did transportations succeed in silencing protesters in 1830 yet backfire publicly in 1834?",
+            "prose_hash": "a47bfc8efa74"
           }
         },
         {

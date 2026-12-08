@@ -528,105 +528,32 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Every barrel of Jamaican sugar and bale of colonial cotton unloaded in eighteenth-century London arrived under strict trade laws. Britain ran a closed mercantilist economic system designed to enrich the home country. Parliament enforced strict Navigation Acts compelling Caribbean and American colonies to ship raw sugar and cotton exclusively to British ports on British-built ships.</p>\n<p class=\"prose-p\">Foreign Dutch or French captains who tried trading directly with British colonies faced Royal Navy seizure at sea. Cheap colonial crops fed home workshops and turned into high-value manufactured exports. Locking out foreign rivals allowed British merchants and bankers to amass chests of gold coins and huge gold reserves.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Every barrel of Jamaican sugar and bale of colonial cotton unloaded in eighteenth-century London arrived under strict trade laws. Britain ran a closed mercantilist economic system designed to enrich the home country. Parliament enforced strict Navigation Acts compelling Caribbean and American colonies to ship raw sugar and cotton exclusively to British ports on British-built ships.</p>\n<p class=\"prose-p\">Foreign Dutch or French captains who tried trading directly with British colonies faced Royal Navy seizure at sea. Cheap colonial crops fed home workshops and turned into high-value manufactured exports. Locking out foreign rivals allowed British merchants and bankers to amass chests of gold coins and huge gold reserves.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Imperial Economics",
-            "title": "How Mercantilism & The Navigation Acts Worked (1660–1815)",
-            "default_index": 0,
-            "caption": "Click each step to trace how Parliament’s closed mercantilist trade loop enriched British ports and funded the Royal Navy.",
-            "items": [
+            "layout": "domino",
+            "placement": "stage",
+            "eyebrow": "Economic System • 1651–1776",
+            "title": "How Mercantilism and the Navigation Acts Worked",
+            "nodes": [
               {
-                "tab_label": "1. Navigation Acts",
-                "title": "Legal Monopoly on Colonial Shipping",
-                "dates": "Enacted 1660 • Enforced Until 1849",
-                "badge": "Closed Sea Trade",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Shipping Rule",
-                    "value": "Goods Carried Only on British-Built Ships"
-                  },
-                  {
-                    "label": "Crew Rule",
-                    "value": "At Least Three-Quarters British Sailors"
-                  },
-                  {
-                    "label": "Rival Ban",
-                    "value": "Dutch, French & Spanish Traders Locked Out"
-                  }
-                ],
-                "takeaway": "Parliament used the law to shut foreign merchant ships out of British colonies, forcing all trade through British docks such as London, Bristol, and Liverpool."
+                "date": "Goal",
+                "title": "Fixed Pie of Wealth",
+                "detail": "Mercantilist thinkers treated world trade like a fixed pie where a country grew richer by selling more than it bought.",
+                "hinge": "To capture that surplus, Parliament wrote strict shipping rules."
               },
               {
-                "tab_label": "2. Cheap Raw Goods",
-                "title": "Colonies Supply Raw Sugar, Cotton & Timber",
-                "dates": "Caribbean, Americas & India → Britain",
-                "badge": "Captive Suppliers",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Enumerated Goods",
-                    "value": "Raw Sugar, Cotton, Tobacco & Indigo"
-                  },
-                  {
-                    "label": "Price Effect",
-                    "value": "Colonies Forced to Sell Cheaply to Britain"
-                  },
-                  {
-                    "label": "Factory Input",
-                    "value": "Fed British Textile Mills & Refineries"
-                  }
-                ],
-                "takeaway": "Because colonies could not legally sell their most valuable crops directly to foreign buyers, British merchants obtained cheap raw materials in bulk."
+                "date": "1651 Onwards",
+                "title": "Navigation Acts Monopoly",
+                "detail": "Colonial sugar, tobacco, and cotton had to travel in English ships staffed mainly by English sailors.",
+                "hinge": "Direct foreign buyers were locked out so London merchants pocketed every profit."
               },
               {
-                "tab_label": "3. British Workshops",
-                "title": "Factories Turn Raw Materials Into Exports",
-                "dates": "1783–1850 Industrial Boom",
-                "badge": "Value Added at Home",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Home Industry",
-                    "value": "Woven Cloth, Iron Tools, Guns & Hardware"
-                  },
-                  {
-                    "label": "Captive Market",
-                    "value": "Exported Back to Colonies at High Profit"
-                  },
-                  {
-                    "label": "Colonial Rule",
-                    "value": "Local Rival Manufacturing Discouraged"
-                  }
-                ],
-                "takeaway": "Britain kept high-profit factory manufacturing at home while using overseas colonies as guaranteed markets for finished British goods."
-              },
-              {
-                "tab_label": "4. Treasure & Fleet",
-                "title": "Gold Reserves & Customs Taxes Fund the Navy",
-                "dates": "Treasury → Portsmouth Royal Dockyard",
-                "badge": "Self-Reinforcing Loop",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Mercantilist Goal",
-                    "value": "Export More Than Britain Imported (Gold Inflow)"
-                  },
-                  {
-                    "label": "State Revenue",
-                    "value": "Port Customs Duties Paid for Warships"
-                  },
-                  {
-                    "label": "Naval Shield",
-                    "value": "Armed Convoys Protected Merchant Fleets"
-                  }
-                ],
-                "takeaway": "Customs taxes and merchant wealth paid for Royal Navy battleships—which in turn policed the oceans and conquered new trading territories."
+                "date": "Funnel",
+                "title": "Ports & Customs Tax",
+                "detail": "Goods landed first in British ports, paying customs duties before British factories turned raw crops into higher-priced goods.",
+                "hinge": "Colonies became captive suppliers of cheap raw materials and captive buyers of British wares."
               }
-            ]
+            ],
+            "discussion_prompt": "Who gained the most from the Navigation Acts, and why did colonial merchants resent them?",
+            "prose_hash": "3adc5af17b9e"
           }
         },
         {
@@ -1933,105 +1860,37 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Washable, colourful Indian cottons flooded London shops and undercut heavier English wool and silk cloth. Threatened with ruin in 1719, crowds of protesting English weavers marched angrily on Westminster. Riotous London weavers even threw burning acid onto women caught wearing imported Indian calico dresses in the street.</p>\n<p class=\"prose-p\">Rather than preaching free trade to angry domestic voters, MPs stepped in to protect British workshops. Parliament passed the 1700 and 1721 Calico Acts, outlawing the sale or wearing of printed Indian cottons to shield home wool sales. Behind that protective legal wall, English inventors spent decades trying to copy Indian spinning by machine.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Washable, colourful Indian cottons flooded London shops and undercut heavier English wool and silk cloth. Threatened with ruin in 1719, crowds of protesting English weavers marched angrily on Westminster. Riotous London weavers even threw burning acid onto women caught wearing imported Indian calico dresses in the street.</p>\n<p class=\"prose-p\">Rather than preaching free trade to angry domestic voters, MPs stepped in to protect British workshops. Parliament passed the 1700 and 1721 Calico Acts, outlawing the sale or wearing of printed Indian cottons to shield home wool sales. Behind that protective legal wall, English inventors spent decades trying to copy Indian spinning by machine.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Economic Turning Point",
-            "title": "How British Tariffs & The 1765 Diwani Crushed Indian Handlooms",
-            "default_index": 0,
-            "caption": "Click through the four stages to see how India went from the world’s leading textile workshop (25% share) to a captive buyer of Lancashire cloth.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Economic Reversal • 1700–1850",
+            "title": "How Bengal’s Textile Crown Was Broken",
+            "nodes": [
               {
-                "tab_label": "1. Calico Acts (1700–21)",
-                "title": "Protectionism: Banning Indian Cloth in Britain",
-                "dates": "Calico Acts Passed 1700 & 1721",
-                "badge": "Shielding British Wool",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "London Protest",
-                    "value": "English Wool Weavers Rioted Outside Parliament"
-                  },
-                  {
-                    "label": "1721 Law",
-                    "value": "Banned Importing or Wearing Printed Indian Calico"
-                  },
-                  {
-                    "label": "Economic Purpose",
-                    "value": "Protected Domestic British Spinners & Weavers"
-                  }
-                ],
-                "takeaway": "Britain did not industrialise through free trade: Parliament first locked superior Indian printed cottons out of the British home market by law."
+                "date": "1700–1721",
+                "title": "Calico Acts Ban Imports",
+                "detail": "Parliament banned Indian cotton cloth in Britain to shelter young Lancashire workshops.",
+                "hinge": "Protection let British mills grow while Bengal led Asia."
               },
               {
-                "tab_label": "2. 1765 Bengal Diwani",
-                "title": "Taxing Bengali Peasants Instead of Paying Silver",
-                "dates": "Treaty of Allahabad (August 1765)",
-                "badge": "Silver Flow Reversed",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Before 1765",
-                    "value": "Europeans Paid Silver & Gold coins for Cloth"
-                  },
-                  {
-                    "label": "Diwani Grant",
-                    "value": "Company Collected Taxes Across 20M People"
-                  },
-                  {
-                    "label": "New Mechanism",
-                    "value": "Indian Land Taxes Used to Buy Indian Silk & Cloth"
-                  }
-                ],
-                "takeaway": "Once the East India Company seized Bengal’s tax revenues, it stopped shipping silver into India and bought Indian goods using Indians’ own tax money."
+                "date": "1765",
+                "title": "Bengal Diwani Control",
+                "detail": "Controlling Bengal’s taxes let the Company buy Indian cloth cheaply and break guild power.",
+                "hinge": "Political grip stripped weavers of fair local prices."
               },
               {
-                "tab_label": "3. One-Way Tariffs",
-                "title": "70% Tariff Wall vs Duty-Free Manchester Imports",
-                "dates": "1800 – 1835",
-                "badge": "Rigged Competition",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Tax on India",
-                    "value": "Up to 70%–80% Import Duty in British Ports"
-                  },
-                  {
-                    "label": "Tax on Britain",
-                    "value": "2.5%–3.5% Duty on Lancashire Cloth Entering India"
-                  },
-                  {
-                    "label": "Factory Edge",
-                    "value": "Steam Power Looms Spun Cheap Cloth in Bulk"
-                  }
-                ],
-                "takeaway": "Colonial law taxed Indian handloom exports out of Britain while opening Indian ports virtually duty-free to machine-made Lancashire cotton."
+                "date": "1813 Onwards",
+                "title": "One-Way Free Trade",
+                "detail": "Britain placed 70%+ tariffs on Indian cloth while forcing near-0% duties on Lancashire cotton entering India.",
+                "hinge": "Handloom weavers could not undercut untaxed steam mills."
               },
               {
-                "tab_label": "4. De-industrialisation",
-                "title": "Collapse of Dhaka & Artisanal Livelihoods",
-                "dates": "1813 – 1850",
-                "badge": "25% → Under 2%",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Global Share",
-                    "value": "Fell From ~25% (1750) to Under 2% (1900)"
-                  },
-                  {
-                    "label": "Urban Impact",
-                    "value": "Dhaka’s Celebrated Muslin Workshops Deserted"
-                  },
-                  {
-                    "label": "1834 Quote",
-                    "value": "Bentinck: Weavers’ Bones 'Bleaching the Plains'"
-                  }
-                ],
-                "takeaway": "Hundreds of thousands of skilled weaving families lost their trade and were pushed onto overcrowded farmland growing raw cotton for British mills."
+                "date": "Outcome",
+                "title": "Dhaka Emptied & Export Ruined",
+                "detail": "India flipped to exporting raw cotton as weaving hub Dhaka fell from 150,000 people to under 30,000."
               }
-            ]
+            ],
+            "discussion_prompt": "Was India’s textile collapse caused mainly by British steam machines or one-way tax laws?",
+            "prose_hash": "d0fd06acce6a"
           }
         },
         {
@@ -3324,105 +3183,37 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Anger boiled over in early 1857 when British officers issued Indian sepoys the new Pattern 1853 Enfield rifle. Loading the weapon meant biting open greased paper tubes with the teeth before pouring gunpowder down the barrel. Army workshops coated those cartridges with animal tallow to keep damp out.</p>\n<p class=\"prose-p\">Word swept army camps that the grease mixed cow and pig fat. Biting cow and pig fat violated sacred cows for Hindu soldiers and strictly forbidden pork for Muslim troops. Furious regiments feared British officers were defiling their faiths on purpose to plot forced conversion to Christianity.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Anger boiled over in early 1857 when British officers issued Indian sepoys the new Pattern 1853 Enfield rifle. Loading the weapon meant biting open greased paper tubes with the teeth before pouring gunpowder down the barrel. Army workshops coated those cartridges with animal tallow to keep damp out.</p>\n<p class=\"prose-p\">Word swept army camps that the grease mixed cow and pig fat. Biting cow and pig fat violated sacred cows for Hindu soldiers and strictly forbidden pork for Muslim troops. Furious regiments feared British officers were defiling their faiths on purpose to plot forced conversion to Christianity.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Causation Breakdown",
-            "title": "Why Enfields, Annexation & Taxes Sparked the 1857 Rebellion",
-            "default_index": 0,
-            "caption": "Click each factor to see how decades of simmering grievances combined with the greased Enfield cartridge spark in spring 1857.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Chain of Grievance • 1848–1857",
+            "title": "Why the 1857 Indian Uprising Exploded",
+            "nodes": [
               {
-                "tab_label": "1. Doctrine of Lapse",
-                "title": "Disinheriting Adopted Heirs & Seizing Kingdoms",
-                "dates": "1848 – 1856 (Governor-General Dalhousie)",
-                "badge": "Political Grievance",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Company Rule",
-                    "value": "Refused Adopted Hindu Male Heirs"
-                  },
-                  {
-                    "label": "States Annexed",
-                    "value": "Satara (1848), Nagpur (1853) & Jhansi (1854)"
-                  },
-                  {
-                    "label": "Key Rebel Leader",
-                    "value": "Rani Lakshmibai Dispossessed in Jhansi"
-                  }
-                ],
-                "takeaway": "Overturning centuries-old Hindu royal adoption custom convinced Indian rulers that no princely throne was safe from East India Company seizure."
+                "date": "1848–1856",
+                "title": "Doctrine of Lapse Seizures",
+                "detail": "Dalhousie seized Jhansi, Satara, and Nagpur whenever rulers died without a biological son.",
+                "hinge": "Overriding adoption rules threatened every Indian princely house."
               },
               {
-                "tab_label": "2. Shock of Awadh",
-                "title": "Annexing Awadh & Heavy Land Taxes (1856)",
-                "dates": "February 1856",
-                "badge": "Economic & Sepoy Anger",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Ruler Deposed",
-                    "value": "Loyal Ally Nawab Wajid Ali Shah Exiled"
-                  },
-                  {
-                    "label": "Army Link",
-                    "value": "~75,000 Bengal Army Sepoys Came From Awadh"
-                  },
-                  {
-                    "label": "Peasant Blow",
-                    "value": "Harsh Company Revenue Assessments Hit Families"
-                  }
-                ],
-                "takeaway": "Because most Bengal Army soldiers were recruited from Awadh villages, deposing their Nawab and taxing their families turned loyal sepoys against Company rule."
+                "date": "1856",
+                "title": "Awadh Annexed",
+                "detail": "Seizing loyal Awadh angered 75,000 Company sepoys from Awadh villages as pay and standing fell.",
+                "hinge": "Peasant anger spread straight into Company barracks."
               },
               {
-                "tab_label": "3. Caste & Faith Fears",
-                "title": "Overseas Service & Fear of Forced Conversion",
-                "dates": "1850s • General Service Enlistment Act (1856)",
-                "badge": "Religious Alarm",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1856 Army Act",
-                    "value": "Ordered New Recruits to Cross the Sea Overseas"
-                  },
-                  {
-                    "label": "Caste Fear",
-                    "value": "Crossing 'Black Water' Threatened High Caste"
-                  },
-                  {
-                    "label": "Social Changes",
-                    "value": "Christian Missionaries & Company Law Changes"
-                  }
-                ],
-                "takeaway": "Lower pay than white troops, blocked promotion, and aggressive missionary preaching bred deep suspicion that Britain planned to destroy Hindu and Muslim faith."
+                "date": "Early 1857",
+                "title": "Greased Enfield Cartridges",
+                "detail": "Rumours spread that new rifle cartridges used cow and pig fat, offending Hindus and Muslims.",
+                "hinge": "Harsh punishments turned religious fear into mutiny."
               },
               {
-                "tab_label": "4. Enfield Spark (1857)",
-                "title": "The Greased Pattern 1853 Enfield Cartridge",
-                "dates": "January – 10 May 1857 (Barrackpore & Meerut)",
-                "badge": "Immediate Trigger",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Loading Drill",
-                    "value": "Soldiers Had to Bite Open Greased Paper Tubes"
-                  },
-                  {
-                    "label": "Rumoured Grease",
-                    "value": "Beef Tallow (Sacred to Hindus) & Pork Lard (Haram)"
-                  },
-                  {
-                    "label": "10 May Meerut",
-                    "value": "85 Jailed Sepoys Freed; Rebels Marched to Delhi"
-                  }
-                ],
-                "takeaway": "The greased cartridge united Hindu and Muslim sepoys in shared outrage, igniting an armed uprising across northern and central India."
+                "date": "May 1857",
+                "title": "Meerut Mutiny & Delhi March",
+                "detail": "Meerut sepoys freed comrades, marched to Delhi, and proclaimed Emperor Bahadur Shah II their leader."
               }
-            ]
+            ],
+            "discussion_prompt": "Were the Enfield cartridges the root cause of 1857 or the spark on dry kindling?",
+            "prose_hash": "bc4c3e829004"
           }
         },
         {
@@ -6369,37 +6160,34 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In December 1911 at the grand Delhi Durbar, King George V sat enthroned beneath white marble pavilions before Indian princes. Trumpets and jewelled elephants proclaimed permanent British rule, yet protest bonfires were already burning across Calcutta. Outrage over the 1905 partition of Bengal—when British officials split the province in two—had sparked the Swadeshi (\"own-country\") movement.</p>\n<p class=\"prose-p\">Swadeshi campaigners boycotted and burned imported Lancashire cotton, spinning and wearing homespun Indian cloth called khadi instead. By 1914, nationalist leader Bal Gangadhar Tilak and the Indian National Congress were demanding Swaraj, meaning Indian self-rule. What began with British merchants buying Bengali cloth had come full circle in bonfires of Manchester cotton.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> In December 1911 at the grand Delhi Durbar, King George V sat enthroned beneath white marble pavilions before Indian princes. Trumpets and jewelled elephants proclaimed permanent British rule, yet protest bonfires were already burning across Calcutta. Outrage over the 1905 partition of Bengal—when British officials split the province in two—had sparked the Swadeshi (\"own-country\") movement.</p>\n<p class=\"prose-p\">Swadeshi campaigners boycotted and burned imported Lancashire cotton, spinning and wearing homespun Indian cloth called khadi instead. By 1914, nationalist leader Bal Gangadhar Tilak and the Indian National Congress were demanding Swaraj, meaning Indian self-rule. What began with British merchants buying Bengali cloth had come full circle in bonfires of Manchester cotton.</p>",
           "concept_widget": {
-            "type": "causal_stepper",
-            "eyebrow": "Year 8 Turning Point • 1905–1914",
-            "title": "Imperial Pageantry vs Swadeshi Protest (1905–1914)",
-            "default_index": 0,
-            "steps": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Two Visions of India • 1905–1914",
+            "title": "1911 Delhi Durbar vs Swadeshi and Swaraj",
+            "sides": {
+              "a": "1911 Imperial Pageantry",
+              "b": "Indian Nationalist Challenge"
+            },
+            "rows": [
               {
-                "tab_label": "1. 1905 Partition",
-                "date": "1905",
-                "badge": "Swadeshi Spark",
-                "color": "#d97706",
-                "title": "Partition of Bengal Sparks Cotton Bonfires",
-                "prose": "When British officials divided Bengal in 1905, protesters in Calcutta launched the Swadeshi movement, burning imported Lancashire cloth in public squares and choosing homespun Indian khadi instead."
+                "criterion": "Public Symbol",
+                "a": "King George V wore an imperial crown in Delhi as Indian princes bowed in homage.",
+                "b": "Swadeshi protesters burned imported Lancashire cotton to wear homespun cloth."
               },
               {
-                "tab_label": "2. 1911 Durbar",
-                "date": "Dec 1911",
-                "badge": "Imperial Spectacle",
-                "color": "#2563eb",
-                "title": "King George V’s Delhi Durbar",
-                "prose": "In December 1911, King George V appeared beneath white marble pavilions outside Delhi before gilded elephants and Indian princes to project unshakeable imperial authority."
+                "criterion": "Real Power",
+                "a": "Britain moved India’s capital from turbulent Calcutta to inland New Delhi.",
+                "b": "Bal Gangadhar Tilak declared \"Swaraj (self-rule) is my birthright\"."
               },
               {
-                "tab_label": "3. 1914 Swaraj",
-                "date": "By 1914",
-                "badge": "Nationalist Demand",
-                "color": "#dc2626",
-                "title": "Congress and Tilak Demand Swaraj (Self-Rule)",
-                "prose": "Beneath the pomp of the Durbar, Bal Gangadhar Tilak and Indian National Congress campaigners united economic boycotts with political demands for Swaraj, laying the groundwork for twentieth-century independence."
+                "criterion": "Underlying Message",
+                "a": "Projected permanence, hierarchy, and calm British command over India.",
+                "b": "Proved partition of Bengal (1905) could be forced into reversal by mass boycotts."
               }
             ],
-            "caption": "Step through each stage—or tap Show All—to see how British spectacle clashed with rising Indian self-rule demands between 1905 and 1914."
+            "outcome": "Pageantry masked a deep shift: Britain even reversed the 1905 Bengal partition, showing Indian nationalist pressure could move imperial policy.",
+            "discussion_prompt": "Why did Britain announce the reversal of the Bengal partition at the very Durbar meant to show total control?",
+            "prose_hash": "ad86a34e2bb4"
           }
         }
       ],

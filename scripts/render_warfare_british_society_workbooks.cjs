@@ -773,7 +773,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
   }));
 
   if (isSecA) {
-    const q1 = qs.find((q) => q.type === 'features_4m' || q.marks === 4) || {};
+    const q1 = qs.find((q) => /features/i.test(q.type || '') || q.marks === 6 || q.marks === 4) || {};
     const q2a = qs.find((q) => q.type === 'source_utility_8m' || q.type === 'utility_8m' || q.marks === 8) || {};
     const q2b = qs.find((q) => q.type === 'followup_4m') || qs[2] || {};
     const extra = LONDON_WW2_4P_EXTRAS[lesson.id];

@@ -14,6 +14,7 @@ import {
   getNonDuplicateExtraMockQuestions,
 } from './lesson_exam_practice_panel.js';
 import { buildBoardExaminerDrillOverride } from './examiner_cap_rules.js';
+import { formatMultiPartExamStemPlain } from './exam_stem_formatter.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 
@@ -517,13 +518,8 @@ function convertMarkdownInlineToHtml(raw) {
 }
 
 function cleanQuestionStem(rawQuestion) {
-  let s = stripHtml(convertMarkdownInlineToHtml(rawQuestion || ''));
-  // Remove leading numbering like "1.", "1(a).", "Question 3(a):" while keeping core wording
-  s = s.replace(/^(?:question\s*\d+(?:\s*\([a-d]\))?[\s.:–-]*)/i, '');
-  s = s.replace(/^(?:\d+\s*(?:\([a-d]\))?[\s.:–-]+)/i, '');
-  // Remove trailing [4 marks], (8 marks), [16 marks (+4 SPaG)] etc.
-  s = s.replace(/\s*[\[(]\s*\d+\s*(?:\+\s*\d+\s*)?marks?(?:\s*\(\+?\d+\s*spag\))?\s*[\])]\.?$/i, '');
-  return s.replace(/\s+/g, ' ').trim();
+  const s = stripHtml(convertMarkdownInlineToHtml(rawQuestion || ''));
+  return formatMultiPartExamStemPlain(s);
 }
 
 /**
@@ -598,8 +594,14 @@ export function normalizeExamTariff(qObj = {}) {
     };
   }
 
-  // OCR J198 6-mark Outline
-  if (parsedNum === 6 || rawType.includes('ocr_outline_6') || /\boutline\s+the\s+main\b/.test(rawText)) {
+  // OCR J198 6-mark Outline (never hijack Edexcel Paper 1 6-mark 3x2m Feature drills)
+  if (
+    rawType.includes('ocr_outline_6') ||
+    /\boutline\s+the\s+main\b/.test(rawText) ||
+    (parsedNum === 6 &&
+      !rawType.includes('feature') &&
+      !/\bdescribe\s+(?:one|two)\s+features?\b/.test(rawText))
+  ) {
     return {
       marks: 6,
       rawMarks: 6,
@@ -938,6 +940,17 @@ export function normalizeExamTariff(qObj = {}) {
     rawType.includes('feature') ||
     /\bdescribe\s+(?:one|two)\s+features?\s+of\b|\boutline\s+two\s+key\s+characteristics\b/.test(combined)
   ) {
+    if (parsedNum === 6 || rawType === 'features_6m') {
+      return {
+        marks: 6,
+        rawMarks: 6,
+        spagMarks: 0,
+        tariffKey: '6m',
+        badgeLabel: '6m Key Features (2+2+2)',
+        minsSuggested: 7,
+        family: 'features',
+      };
+    }
     return {
       marks: 4,
       rawMarks: parsedNum === 2 ? 2 : 4,
@@ -2422,6 +2435,18 @@ export function parseStemHighlight(questionStem, family) {
     };
   }
 
+  if (s.includes('\n')) {
+    const htmlLines = s
+      .split('\n')
+      .map((line) =>
+        escapeHtml(line).replace(
+          /^((?:1\([a-d]\)|\([a-d]\)))\s+/,
+          '<strong>$1</strong> ',
+        ),
+      )
+      .join('<br>');
+    return { html: htmlLines, trapWarning: '' };
+  }
   return {
     html: escapeHtml(s),
     trapWarning: '',

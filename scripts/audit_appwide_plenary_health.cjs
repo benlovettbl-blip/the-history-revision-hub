@@ -21,16 +21,26 @@ async function auditAllUnits() {
 
   for (const unitId of dirs) {
     if (unitId === 'trip_ypres') continue;
+    const dataJsonPath = path.join(rootDir, 'data', `${unitId}.json`);
     const dataJsPath = path.join(unitsDir, unitId, 'data.js');
-    if (!fs.existsSync(dataJsPath)) continue;
 
     let unit;
-    try {
-      const mod = await import(pathToFileURL(dataJsPath).href);
-      unit = mod.unitData || mod.default || mod[unitId];
-    } catch (e) {
-      console.warn(`Could not load ${unitId}: ${e.message}`);
-      continue;
+    if (fs.existsSync(dataJsonPath)) {
+      try {
+        unit = JSON.parse(fs.readFileSync(dataJsonPath, 'utf8'));
+      } catch (e) {
+        console.warn(`Could not parse data/${unitId}.json: ${e.message}`);
+      }
+    }
+    if (!unit && fs.existsSync(dataJsPath)) {
+      try {
+        if (typeof globalThis.window === 'undefined') globalThis.window = {};
+        const mod = await import(pathToFileURL(dataJsPath).href);
+        unit = mod.unitData || mod.default || mod[unitId] || globalThis.window.UNIT_DATA;
+      } catch (e) {
+        console.warn(`Could not load ${unitId}: ${e.message}`);
+        continue;
+      }
     }
 
     if (!unit || (!unit.lessons && !unit.subtopics)) continue;

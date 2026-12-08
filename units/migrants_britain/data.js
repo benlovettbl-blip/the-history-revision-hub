@@ -25552,11 +25552,11 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 6",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust. [2 marks] (c) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]",
+            "question": "1. Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust. [2 marks] (c) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]",
             "features": [
               {
                 "name": "Houses in Multiple Occupation (HMOs) in Notting Hill",
@@ -27228,11 +27228,11 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 10",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks] (c) Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]",
+            "question": "1. Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks] (c) Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]",
             "features": [
               {
                 "name": "All Saints Road in Notting Hill during the 1960s",
@@ -28903,11 +28903,11 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 14",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (1958). [2 marks] (b) Describe one feature of the murder of Kelso Cochrane and the reaction of the local community (1959). [2 marks] (c) Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]",
+            "question": "1. Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (1958). [2 marks] (b) Describe one feature of the murder of Kelso Cochrane and the reaction of the local community (1959). [2 marks] (c) Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]",
             "features": [
               {
                 "name": "the Notting Hill Riots (August–September 1958)",
@@ -30582,11 +30582,11 @@ export default {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 18",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks] (c) Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]",
+            "question": "1. Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks] (c) Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]",
             "features": [
               {
                 "name": "Claudia Jones and the 1959 Caribbean Carnival",

@@ -13,6 +13,10 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const DB_PATH = path.join(ROOT, 'public', 'database.json');
+const SCHEDULED_PATH = path.join(ROOT, 'src', 'data', 'scheduled_youtube_videos.json');
+const SCHEDULED_YT = fs.existsSync(SCHEDULED_PATH)
+  ? JSON.parse(fs.readFileSync(SCHEDULED_PATH, 'utf8'))
+  : {};
 
 const TRAILER_RE = /\b(trailer|teaser)\b/i;
 const KEEP_ALLOWLIST_RE = /After the War:\s*Official Book Trailer/i;
@@ -144,7 +148,13 @@ async function main() {
       const ytId = extractYouTubeId(url);
       if (ytId) {
         if (!ytMap.has(ytId)) ytMap.set(ytId, []);
-        ytMap.get(ytId).push({ unitId, location, title, url });
+        ytMap.get(ytId).push({
+          unitId,
+          location,
+          title,
+          url,
+          publish_at: v.publish_at || SCHEDULED_YT[ytId] || null,
+        });
       }
     };
 
@@ -180,10 +190,24 @@ async function main() {
   }
 
   let deadLinks = [];
+  let scheduledHidden = [];
   if (!offline && ytMap.size > 0) {
-    console.log(`🌐 Checking ${ytMap.size} unique YouTube links via oEmbed...`);
-    const ids = Array.from(ytMap.keys());
-    const results = await runPool(ids, 12, async (ytId) => {
+    const nowMs = Date.now();
+    const liveCheckIds = [];
+    for (const [ytId, refs] of ytMap.entries()) {
+      const schedIso = SCHEDULED_YT[ytId] || (refs.find((r) => r.publish_at) || {}).publish_at || null;
+      const schedMs = schedIso ? Date.parse(schedIso) : NaN;
+      if (!Number.isNaN(schedMs) && nowMs < schedMs) {
+        scheduledHidden.push({ ytId, releaseAt: schedIso, refs });
+      } else {
+        liveCheckIds.push(ytId);
+      }
+    }
+    if (scheduledHidden.length > 0) {
+      console.log(`⏳ Scheduled (auto-hidden in Hub until publish date): ${scheduledHidden.length} unique YouTube ID(s)`);
+    }
+    console.log(`🌐 Checking ${liveCheckIds.length} released YouTube links via oEmbed...`);
+    const results = await runPool(liveCheckIds, 12, async (ytId) => {
       const res = await checkYouTubeOEmbed(ytId);
       return { ytId, ...res };
     });

@@ -943,4 +943,46 @@ export const PEDAGOGY_RESEARCH_BANK = [
       },
     ],
   },
+  {
+    id: 'dual_coding_seven_visual_organisers',
+    author: 'Oliver Caviglioli, John Sweller, Richard Mayer & Henry Roediger',
+    affiliation: 'Dual Coding Theory / Cognitive Load Theory / Testing Effect',
+    category: 'Dual Coding & Cognitive Science',
+    categoryBadge: 'badge-indigo',
+    title: 'Collapsed Full-Width 7-Organiser Dual-Coding Architecture',
+    subtitle:
+      'Eliminating Split-Attention During Reading While Unlocking Spatial Schemas & Blur-to-Reveal Retrieval',
+    overview:
+      'Placing dense conceptual stepper boxes open alongside narrative reading imposes split-attention and redundancy load (Sweller), forcing working memory to juggle two competing text columns at once. By collapsing conceptual breakdowns into labelled full-width drawers beneath the prose—and routing every historical mechanism into 7 distinct spatial organisers rather than one generic card—pupils read calmly first and then inspect true visual structure.',
+    analysisHeading: 'Why Generic Sidebar Steppers Distract Readers',
+    analysisText:
+      'Narrow half-column steppers hide Side A behind a click when moving to Side B (violating Mayer’s spatial contiguity principle), duplicate reading load during first-time comprehension, and prematurely spoil later lesson stages when anchored to Stage 1 or 2.',
+    evidenceHeading: 'Cognitive & Disciplinary Grounding',
+    evidenceText:
+      'Paivio’s Dual Coding Theory and Caviglioli’s graphic-organiser framework show that spatial geometry (height for hierarchy, left-right opposition for clash, chevron chains for causation, proportional bars for scale) communicates relationships faster than prose alone. Roediger and Karpicke’s Testing Effect demonstrates that cued recall (masking details while retaining headings) strengthens durable schema retrieval.',
+    applicationHeading: 'Departmental & Platform Implementation (Visual Organiser Engine)',
+    implementation: [
+      '7 Semantic Organisers: Head-to-Head Clash, Horizontal Domino Chain, Comparison Matrix, Tapered Pyramid, Change & Continuity Track, Consequence Ripple, and Proportional Scale Bars.',
+      'Collapsed Full-Width Drawers + 70ch Reading Measure: Keeps reading panes uncluttered while previewing node headings in the collapsed bar for instant teacher orientation.',
+      'Anti-Spoiler Post-Stage-5 Placement: Moves whole-lesson syntheses directly above the writing task right after Stage 5, paired with a Class Discussion footer and prose_hash drift-lock.',
+      'Interactive Classroom Controls: Show All default, clicker-friendly Step-by-Step reveal, cross-row focus highlight, Enlarge whiteboard modal, and 1-tap Test Me blur-to-reveal retrieval.',
+    ],
+    protocolHeading: 'Classroom Protocol for History Teachers',
+    teacherProtocols: [
+      'Read the calm narrative stage first (or pair with its single archival plate) before opening the collapsed Visual Organiser drawer.',
+      'Project the organiser in Enlarge mode and switch to Step-by-Step or Test Me blur-reveal for cold-calling before pupils begin extended writing.',
+    ],
+    citations: [
+      'Caviglioli, O. (2019). Dual Coding with Teachers. John Catt Educational.',
+      'Mayer, R. E. (2020). Multimedia Learning (3rd ed.). Cambridge University Press.',
+      'Roediger, H. L., & Karpicke, J. D. (2006). "Test-enhanced learning: Taking memory tests improves long-term retention", Psychological Science, 17(3), pp. 249–255.',
+    ],
+    links: [
+      {
+        title: 'Oliver Caviglioli: Dual Coding with Teachers',
+        url: 'https://www.olicav.com/',
+        displayText: 'www.olicav.com',
+      },
+    ],
+  },
 ];

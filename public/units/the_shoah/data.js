@@ -808,100 +808,30 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> For centuries, medieval Christian anti-Judaism attacked Jews over religious belief, barring families from trades and expelling communities. Under those older religious laws, persecution could in theory end through Christian baptism and conversion. In the late nineteenth century, however, nationalist writers like Wilhelm Marr turned prejudice into something far deadlier.</p><p class=\"prose-p\">They invented modern racial antisemitism, using pseudo-scientific—or fake scientific—biological racism to claim Jewishness was a fixed danger carried in the blood. Adolf Hitler and the Nazi Party placed this racial lie at the centre of their totalitarian worldview. No act of conversion, loyalty, or service could shield a Jewish family from what followed.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 9 Conceptual Shift",
-            "title": "The Shift in Hatred: Medieval Religious Anti-Judaism ↔ 19th-Century Nationalism ↔ Pseudo-Scientific Racial Antisemitism",
-            "default_index": 2,
-            "caption": "Slide or click across the three historical stages to see why modern biological antisemitism left victims with no legal or religious escape.",
-            "stops": [
+            "layout": "continuity",
+            "placement": "stage",
+            "eyebrow": "Historical Context • Pre-1933",
+            "title": "From Religious Anti-Judaism to Nazi Racial Lie",
+            "shift_nodes": [
               {
-                "short_label": "1. Religious Anti-Judaism",
-                "label": "Medieval Christian Anti-Judaism (Middle Ages – 1700s)",
-                "color": "#64748b",
-                "bg_color": "rgba(100, 116, 139, 0.18)",
-                "summary": "Rooted in religious prejudice rather than biology: medieval rulers restricted guilds, imposed special taxes, and expelled communities—yet Christian baptism ended legal bans.",
-                "traits": [
-                  {
-                    "category": "Basis of Hostility",
-                    "glyph": "church",
-                    "value": "Religious Faith & Deicide Myth"
-                  },
-                  {
-                    "category": "Restrictions",
-                    "glyph": "law",
-                    "value": "Guild Bans & Forced Expulsions"
-                  },
-                  {
-                    "category": "Legal Escape",
-                    "glyph": "people",
-                    "value": "Christian Baptism Ended Bans"
-                  },
-                  {
-                    "category": "Core View",
-                    "glyph": "language",
-                    "value": "Targeted Belief, Not \"Blood\""
-                  }
-                ]
+                "date": "Medieval Europe",
+                "title": "Religious Anti-Judaism",
+                "detail": "Christian rulers expelled Jews, restricted trades, and spread false libels, though forced conversion theoretically ended hostility."
               },
               {
-                "short_label": "2. 19th-C. Nationalism",
-                "label": "Emancipation vs Extreme Nationalism (1800s)",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "summary": "Even after emancipation (such as 1871 in Germany) granted full civic equality, extreme nationalists attacked integrated Jewish citizens as \"outsiders\" to the nation.",
-                "traits": [
-                  {
-                    "category": "Civic Progress",
-                    "glyph": "law",
-                    "value": "1871 Equal German Citizenship"
-                  },
-                  {
-                    "category": "Nationalist Attack",
-                    "glyph": "people",
-                    "value": "Labelled \"Aliens\" to the Volk"
-                  },
-                  {
-                    "category": "1879 Shift",
-                    "glyph": "language",
-                    "value": "Wilhelm Marr Coins \"Antisemitism\""
-                  },
-                  {
-                    "category": "Target Group",
-                    "glyph": "church",
-                    "value": "Assimilated & Secular Citizens"
-                  }
-                ]
+                "date": "1870s–1900s",
+                "title": "Nationalist Pseudoscience",
+                "detail": "Writers like Wilhelm Marr twisted the term \"antisemitism\" to claim Jews were a separate, threatening biological group."
               },
               {
-                "short_label": "3. Racial Antisemitism",
-                "label": "Pseudo-Scientific Racial Antisemitism (Late 1800s – 1945)",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "summary": "False \"racial science\" claimed Jewishness was an unchangeable biological trait carried in the blood—Adopted by Hitler and the Nazi Party as the basis of totalitarian persecution.",
-                "traits": [
-                  {
-                    "category": "False Doctrine",
-                    "glyph": "language",
-                    "value": "Invented Biological \"Blood\" Trait"
-                  },
-                  {
-                    "category": "Escape Route",
-                    "glyph": "law",
-                    "value": "None — Conversion Gave Zero Safety"
-                  },
-                  {
-                    "category": "Nazi Legal Test",
-                    "glyph": "people",
-                    "value": "Defined by Grandparents’ Ancestry"
-                  },
-                  {
-                    "category": "Fatal Consequence",
-                    "glyph": "church",
-                    "value": "Used to Justify Total Annihilation"
-                  }
-                ]
+                "date": "1920s–1933",
+                "title": "Nazi Fixed Racial Ideology",
+                "detail": "Hitler fused older hatreds with false racial hierarchy, declaring Jews an unchangeable threat no conversion could alter."
               }
-            ]
+            ],
+            "continuity_anchor": "Nazi ideology did not invent anti-Jewish prejudice from nothing—it weaponised centuries of European hatred into state racial policy.",
+            "discussion_prompt": "How did 19th-century racial antisemitism differ fatally from older medieval religious prejudice?",
+            "prose_hash": "6a3cc05aa4e7"
           }
         }
       ],
@@ -2420,105 +2350,37 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Between 1933 and 1938, the Nazi regime and town councils passed over 400 anti-Jewish decrees that crushed everyday livelihoods. Under the forced Aryanisation of businesses, Jewish owners had to sell family shops and factories to non-Jewish buyers for tiny sums. Years of family work and savings vanished overnight.</p><p class=\"prose-p\">In Dresden, Jewish professor Victor Klemperer recorded in his diary how endless rules brought gradual \"social death\". Jewish families were barred from parks, cinemas, and state schools, confined to marked benches, and forbidden to own radios or pets. On familiar pavements, old friends increasingly looked away and crossed the road in silence.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Legal & Social Persecution",
-            "title": "Steps to 'Social Death' in Nazi Germany (1933–38): 1933 Civil Service Purge, 1935 Nuremberg Laws, Professional Bans & 'Aryanisation'",
-            "default_index": 0,
-            "caption": "Click each stage to trace how over 400 Nazi decrees stripped German Jews of their jobs, citizenship, property, and everyday public life.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Escalating Persecution • Germany, 1933–1938",
+            "title": "Step-by-Step Exclusion Before the War",
+            "nodes": [
               {
-                "tab_label": "1. 1933 Purge",
-                "title": "1933 Shop Boycott & Civil Service Purge",
-                "dates": "1 April & 7 April 1933",
-                "badge": "State Exclusion Begins",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.18)",
-                "metrics": [
-                  {
-                    "label": "1 April 1933",
-                    "value": "Nationwide SA Boycott of Jewish Shops"
-                  },
-                  {
-                    "label": "7 April 1933",
-                    "value": "Civil Service Law Dismisses Officials"
-                  },
-                  {
-                    "label": "Professions Hit",
-                    "value": "Judges, Teachers & University Scholars"
-                  }
-                ],
-                "takeaway": "Within ten weeks of Hitler becoming Chancellor, German law turned the state itself against loyal Jewish citizens like Professor Victor Klemperer."
+                "date": "1933",
+                "title": "Boycott & Civil Service Purge",
+                "detail": "SA troops picketed Jewish shops (1 April) and laws dismissed Jewish teachers, judges, and civil servants.",
+                "hinge": "Job losses stripped livelihoods and tested German bystanders."
               },
               {
-                "tab_label": "2. Nuremberg Laws",
-                "title": "The 1935 Nuremberg Laws: Stripping Citizenship",
-                "dates": "15 September 1935",
-                "badge": "Subjects, Not Citizens",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Citizenship Law",
-                    "value": "Reich Citizenship Revoked by Decree"
-                  },
-                  {
-                    "label": "Blood & Honour Law",
-                    "value": "Criminalised Intermarriage with Germans"
-                  },
-                  {
-                    "label": "Ancestry Chart",
-                    "value": "3 or 4 Jewish Grandparents = \"Full Jew\""
-                  }
-                ],
-                "takeaway": "Nazi racial ideology became official statute law, trapping even baptised Christians of Jewish ancestry inside racial persecution."
+                "date": "Sept 1935",
+                "title": "Nuremberg Race Laws",
+                "detail": "Laws stripped Jews of citizenship and banned marriage with non-Jewish Germans.",
+                "hinge": "Law now defined Jewish identity strictly by grandparents."
               },
               {
-                "tab_label": "3. Professional Bans",
-                "title": "400+ Decrees: Everyday Exclusion & Isolation",
-                "dates": "1935–1938 Across Germany",
-                "badge": "\"Social Death\"",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Livelihoods",
-                    "value": "Jewish Doctors & Lawyers Barred"
-                  },
-                  {
-                    "label": "Public Spaces",
-                    "value": "Banned from Schools, Parks & Cinemas"
-                  },
-                  {
-                    "label": "Daily Humiliation",
-                    "value": "Yellow Benches; Radios & Pets Seized"
-                  }
-                ],
-                "takeaway": "Historian Marion Kaplan calls this \"social death\": neighbours crossed the street to avoid greeting Jewish friends, isolating families before physical violence escalated."
+                "date": "1935–1938",
+                "title": "400+ Decrees & \"Social Death\"",
+                "detail": "Over 400 Nazi rules barred Jews from parks and professions while Aryanisation seized businesses.",
+                "hinge": "Legal isolation left families trapped without allies or assets."
               },
               {
-                "tab_label": "4. \"Aryanisation\"",
-                "title": "Systematic \"Aryanisation\" of Jewish Property",
-                "dates": "1937–1938 Economic Plunder",
-                "badge": "Forced Ruin",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Mechanism",
-                    "value": "Forced Sale of Shops & Factories"
-                  },
-                  {
-                    "label": "Sale Prices",
-                    "value": "Sold Far Below Value to \"Aryan\" Buyers"
-                  },
-                  {
-                    "label": "Escape Trap",
-                    "value": "Heavy Flight Taxes Stripped Savings"
-                  }
-                ],
-                "takeaway": "By robbing families of businesses and savings while foreign nations closed immigration quotas, Nazi policy impoverished those desperately trying to flee."
+                "date": "Nov 1938",
+                "title": "Kristallnacht Pogrom",
+                "detail": "Nazis burned 1,400 synagogues, wrecked 7,500 shops, killed at least 91 people, and jailed 30,000 men."
               }
-            ]
+            ],
+            "discussion_prompt": "How did small legal exclusions pave the way for state violence by November 1938?",
+            "prose_hash": "bd6eed04e5e5"
           }
         },
         {
@@ -4105,105 +3967,34 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Refusing to let hunger strip away their humanity, Warsaw families set up soup kitchens, secret schools, religious services, and cultural concerts. Historian Emanuel Ringelblum also gathered a secret team codenamed <em>Oyneg Shabes</em>, meaning \"Joy of the Sabbath\". Together they collected diaries, ration cards, drawings, and eyewitness accounts of Nazi crimes.</p><p class=\"prose-p\">In August 1942, as mass deportations emptied the ghetto, nineteen-year-old helper David Graber packed thousands of pages into metal boxes and milk cans. Volunteers buried them deep beneath cellar floors shortly before they were murdered. Dug from Warsaw’s ruins after the war, those rusted milk cans carried the voices of the ghetto into history.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Defending Human Dignity",
-            "title": "Spiritual & Cultural Resistance Inside the Ghettos: Emanuel Ringelblum's Oneg Shabbat, Secret Schools, Soup Kitchens & Secret Press",
-            "default_index": 0,
-            "caption": "Click each tab to explore how imprisoned Jewish communities defended truth, education, mutual care, and human dignity inside sealed ghettos.",
-            "items": [
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Warsaw Ghetto • 1940–1943",
+            "title": "Spiritual and Cultural Resistance Inside Warsaw",
+            "cards": [
               {
-                "tab_label": "1. Oneg Shabbat",
-                "title": "Emanuel Ringelblum’s Secret Oneg Shabbat Archive",
-                "dates": "1940–1943 • Warsaw Ghetto",
-                "badge": "35,000 Buried Pages",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Founder",
-                    "value": "Historian Dr Emanuel Ringelblum"
-                  },
-                  {
-                    "label": "Evidence Gathered",
-                    "value": "Diaries, Ration Cards, Essays & Reports"
-                  },
-                  {
-                    "label": "August 1942 Burial",
-                    "value": "Sealed in Tin Boxes & Aluminium Milk Cans"
-                  }
-                ],
-                "takeaway": "Buried beneath 68 Nowolipki Street by 19-year-old David Graber and unearthed after the war, the archive ensured victim voices—not Nazi propaganda—wrote history."
+                "badge": "Oyneg Shabes",
+                "title": "Hidden Milk Cans Archive",
+                "summary": "Historian Emanuel Ringelblum led secret writers gathering diaries and ghetto records, burying them in metal milk cans."
               },
               {
-                "tab_label": "2. Secret Schools",
-                "title": "Secret Schools, Libraries & Orphan Care",
-                "dates": "1940–1942 • Warsaw, Łódź & Vilna",
-                "badge": "Defying School Bans",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Hidden Lessons",
-                    "value": "Taught in Attics & Soup-Kitchen Corners"
-                  },
-                  {
-                    "label": "Youth Study",
-                    "value": "History, Literature, Science & Hebrew"
-                  },
-                  {
-                    "label": "Moral Exemplar",
-                    "value": "Dr Janusz Korczak’s Ghetto Orphanage"
-                  }
-                ],
-                "takeaway": "When Nazi decrees banned Jewish schooling to crush future generations, teachers and teenagers risked arrest daily to keep learning and hope alive."
+                "badge": "Education",
+                "title": "Secret Schools",
+                "summary": "When Nazis banned Jewish schools, teachers ran secret classrooms in crowded apartments to teach children illegally."
               },
               {
-                "tab_label": "3. Soup Kitchens",
-                "title": "Communal Self-Help & Public Soup Kitchens",
-                "dates": "1940–1942 • Fighting Starvation",
-                "badge": "100,000+ Daily Meals",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Official Ration",
-                    "value": "Barely 180–220 Calories Per Day"
-                  },
-                  {
-                    "label": "House Committees",
-                    "value": "Shared Fuel, Medicine & Child Care"
-                  },
-                  {
-                    "label": "Lifeline",
-                    "value": "Soup Kitchens & Brave Child Smugglers"
-                  }
-                ],
-                "takeaway": "Against engineered famine and typhus, volunteer house committees and soup kitchens fought to keep vulnerable neighbours and orphans alive."
+                "badge": "Mutual Care",
+                "title": "House Soup Kitchens",
+                "summary": "Neighbourhood house committees shared scarce bread, organised soup kitchens, and sheltered orphans from starvation."
               },
               {
-                "tab_label": "4. Secret Press",
-                "title": "Underground Newspapers, Prayer & Cultural Life",
-                "dates": "1940–1943 • Spiritual Defiance",
-                "badge": "Refusing Dehumanisation",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Secret Press",
-                    "value": "Yiddish, Polish & Hebrew News Bulletins"
-                  },
-                  {
-                    "label": "Cultural Life",
-                    "value": "Symphony Concerts, Plays & Poetry"
-                  },
-                  {
-                    "label": "Faith & Tradition",
-                    "value": "Hidden Sabbath & Passover Services"
-                  }
-                ],
-                "takeaway": "Underground bulletins broke Nazi information isolation, warning communities about Treblinka while sustaining spiritual and cultural solidarity."
+                "badge": "Dignity",
+                "title": "Concerts & Religious Services",
+                "summary": "Ghetto orchestras, poets, and illegal prayer circles defended human dignity in defiance of Nazi dehumanisation."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Ringelblum’s team treat burying truthful diaries as a vital act of resistance?",
+            "prose_hash": "fc6be6124195"
           }
         }
       ],
@@ -9118,105 +8909,34 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Most ordinary people across Nazi-occupied Europe were neither SS killers nor active rescuers, but silent bystanders. Millions watched Jewish neighbours humiliated in the street and marched to railway stations without stepping forward. While fear of the Gestapo silenced many, everyday moral indifference allowed daytime roundups to run smoothly.</p><p class=\"prose-p\">Across hundreds of towns, local residents also profited directly once Jewish families were taken away. Neighbours bid eagerly at public auctions of stolen furniture and coats, while others began moving into apartments left behind. Reflecting on this silence, British historian Ian Kershaw wrote that \"the road to Auschwitz was built by hatred, but paved with indifference.\"</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Moral Choice & Responsibility",
-            "title": "Perpetrators, Collaborators, Bystanders & Rescuers Across Occupied Europe",
-            "default_index": 0,
-            "caption": "Click each role identified by historian Raul Hilberg to examine how human choices shaped the Holocaust across continental Europe.",
-            "items": [
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Human Choices • Occupied Europe, 1939–1945",
+            "title": "Roles Across Nazi-Occupied Europe",
+            "cards": [
               {
-                "tab_label": "1. Perpetrators",
-                "title": "Perpetrators & \"Desk Murderers\" (Schreibtischtäter)",
-                "dates": "SS, Order Police & State Bureaucrats",
-                "badge": "Machinery of Murder",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Direct Killers",
-                    "value": "SS Camp Guards, Einsatzgruppen & Police"
-                  },
-                  {
-                    "label": "Desk Officials",
-                    "value": "Lawyers, Doctors & Ministry Clerks"
-                  },
-                  {
-                    "label": "Rail Logistics",
-                    "value": "Deutsche Reichsbahn Billed Per Passenger Km"
-                  }
-                ],
-                "takeaway": "Raul Hilberg showed continental genocide depended not only on armed SS fanatics, but on salaried civil servants scheduling deportation trains on time."
+                "badge": "Perpetrators",
+                "title": "Desk Murderers & SS Planners",
+                "summary": "Officials like Adolf Eichmann coordinated railway timetables and deportation quotas from quiet office desks."
               },
               {
-                "tab_label": "2. Collaborators",
-                "title": "European Collaborators & Auxiliary Forces",
-                "dates": "1941–1944 • All-European Complicity",
-                "badge": "Local Enforcement",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Vichy France (1942)",
-                    "value": "French Police Seized 13,000+ at Vél d’Hiv"
-                  },
-                  {
-                    "label": "Hungary (1944)",
-                    "value": "437,000 Deported in 54 Days with Gendarmes"
-                  },
-                  {
-                    "label": "Eastern Front",
-                    "value": "Auxiliary Police Assisted Mass Shootings"
-                  }
-                ],
-                "takeaway": "Without non-German regimes, local police forces, and informers identifying Jewish residents, the SS lacked the manpower to hunt victims across a continent."
+                "badge": "Collaborators",
+                "title": "Vichy Police & Hungarian Allies",
+                "summary": "Local regimes and police forces in Vichy France (Vel d’Hiv) and Hungary rounded up Jewish neighbours alongside German units."
               },
               {
-                "tab_label": "3. Bystanders",
-                "title": "Bystanders: Fear, Material Gain & Indifference",
-                "dates": "The Silent Majority Across Europe",
-                "badge": "Silence & Profit",
-                "color": "#64748b",
-                "bg_color": "rgba(100, 116, 139, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Public Sight",
-                    "value": "Watched Neighbours Marched to Stations"
-                  },
-                  {
-                    "label": "Material Complicity",
-                    "value": "Bought Stolen Goods at Municipal Auctions"
-                  },
-                  {
-                    "label": "Historian’s Verdict",
-                    "value": "\"Built by Hatred, Paved with Indifference\""
-                  }
-                ],
-                "takeaway": "While brutal Nazi terror deterred many, widespread indifference—and eagerness to acquire deported families’ homes and furniture—isolated victims completely."
+                "badge": "Bystanders",
+                "title": "Silence & Street Auctions",
+                "summary": "Many non-Jewish citizens looked away, benefited professionally, or bought deported neighbours’ furniture at public auctions."
               },
               {
-                "tab_label": "4. Rescuers",
-                "title": "Righteous Among the Nations: Moral Courage",
-                "dates": "Citizens, Villages & Diplomats Who Acted",
-                "badge": "99% Saved in Denmark",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Denmark (Oct 1943)",
-                    "value": "7,200+ Ferried to Neutral Sweden by Boat"
-                  },
-                  {
-                    "label": "Le Chambon (France)",
-                    "value": "Pastor Trocmé’s Village Hid ~3,500 Refugees"
-                  },
-                  {
-                    "label": "Diplomats & Students",
-                    "value": "Chiune Sugihara’s Visas & The White Rose"
-                  }
-                ],
-                "takeaway": "Though a small minority facing imprisonment or execution, rescuers proved that ordinary people always retained moral choice."
+                "badge": "Rescuers",
+                "title": "Denmark & Le Chambon",
+                "summary": "Danish citizens ferried over 7,000 Jews to Sweden; villagers in Le Chambon-sur-Lignon sheltered thousands of children."
               }
-            ]
+            ],
+            "discussion_prompt": "What does comparing Vichy collaboration with Danish rescue reveal about moral choice under occupation?",
+            "prose_hash": "ef995ea13fd7"
           }
         },
         {
@@ -10791,82 +10511,29 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> In November 1945, Britain, America, France, and the Soviet Union opened the International Military Tribunal in the German city of Nuremberg. Judges rejected the excuse of following superior orders and ruled that leaders were personally responsible for crimes against humanity. Twelve defendants among the top Nazi leadership were sentenced to death.</p><p class=\"prose-p\">Meanwhile, Polish-Jewish legal scholar Raphael Lemkin, who had lost forty-nine relatives in the Shoah, created a new word for this crime. Combining Greek and Latin roots, Lemkin coined \"genocide\" to mean the deliberate destruction of an entire people. His tireless work secured the 1948 United Nations Genocide Convention under world law.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Legacy in International Law",
-            "title": "Post-War Justice & International Law: 1945–46 Nuremberg IMT, Raphael Lemkin's 'Genocide' & The 1948 UN Genocide Convention",
-            "default_index": 0,
-            "caption": "Click each milestone to trace how Allied prosecutors and Polish-Jewish jurist Raphael Lemkin transformed international human rights law after 1945.",
-            "items": [
+            "layout": "ripple",
+            "placement": "stage",
+            "eyebrow": "Law & Memory • 1944–1948",
+            "title": "How the Shoah Changed International Law",
+            "bands": [
               {
-                "tab_label": "1. Nuremberg IMT (1945–46)",
-                "title": "The International Military Tribunal at Nuremberg",
-                "dates": "November 1945 – October 1946",
-                "badge": "No \"Superior Orders\" Excuse",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Allied Bench",
-                    "value": "Britain, USA, USSR & France Prosecuting"
-                  },
-                  {
-                    "label": "Key Principle",
-                    "value": "\"Following Orders\" Rejected as a Defence"
-                  },
-                  {
-                    "label": "Verdicts",
-                    "value": "21 Tried in Dock; 12 Sentenced to Death"
-                  }
-                ],
-                "takeaway": "Using thousands of captured Nazi documents as undeniable proof, Nuremberg established that state leaders bear personal criminal responsibility for Crimes Against Humanity."
+                "horizon": "1944 • Naming the Crime",
+                "title": "Raphael Lemkin Coins \"Genocide\"",
+                "detail": "Legal scholar Raphael Lemkin united Greek \"genos\" (race/people) and Latin \"cide\" (killing) to name the deliberate destruction of a people."
               },
               {
-                "tab_label": "2. Raphael Lemkin (1944)",
-                "title": "Raphael Lemkin Coins the Legal Term \"Genocide\"",
-                "dates": "1944 • Axis Rule in Occupied Europe",
-                "badge": "Naming a Crime Without a Name",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Personal Loss",
-                    "value": "Polish-Jewish Jurist Who Lost 49 Relatives"
-                  },
-                  {
-                    "label": "Word Origin",
-                    "value": "Greek genos (people) + Latin -cide (killing)"
-                  },
-                  {
-                    "label": "Legal Meaning",
-                    "value": "Deliberate Destruction of a National/Ethnic Group"
-                  }
-                ],
-                "takeaway": "Churchill had called Nazi mass murder \"a crime without a name\"; Lemkin forged the precise legal concept needed to outlaw the destruction of entire peoples."
+                "horizon": "1945–1946 • Accountability",
+                "title": "Nuremberg International Trials",
+                "detail": "Allied judges prosecuted surviving Nazi leaders for Crimes Against Humanity, establishing that \"following orders\" was no defence."
               },
               {
-                "tab_label": "3. UN Convention (1948)",
-                "title": "The United Nations Genocide Convention",
-                "dates": "Adopted 9 December 1948 (Paris)",
-                "badge": "Universal Legal Duty",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.18)",
-                "metrics": [
-                  {
-                    "label": "UN Vote",
-                    "value": "Unanimously Adopted by General Assembly"
-                  },
-                  {
-                    "label": "Core Obligation",
-                    "value": "Signatories Must Prevent & Punish Genocide"
-                  },
-                  {
-                    "label": "Paired Landmark",
-                    "value": "Next Day: Universal Declaration of Human Rights"
-                  }
-                ],
-                "takeaway": "Through Lemkin’s tireless campaigning at the United Nations, genocide became an international crime whether committed in wartime or peacetime."
+                "horizon": "1948 • Global Treaty",
+                "title": "UN Genocide Convention",
+                "detail": "The United Nations passed the Genocide Convention alongside the Universal Declaration of Human Rights to bind future states."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did Lemkin believe ordinary words for murder could not describe what Nazi Germany had committed?",
+            "prose_hash": "a81feaa8be4d"
           }
         },
         {

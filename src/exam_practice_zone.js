@@ -1,3 +1,5 @@
+import { formatMultiPartExamStemHtml } from './engine/exam_stem_formatter.js';
+
 export function getStructureStrip(questionObj, marks, unitId = '') {
   const qText =
     (questionObj && (questionObj.question || questionObj.question_text || questionObj.text)) || '';
@@ -195,7 +197,7 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
 </ul>`;
   }
 
-  // 1. Feature Question (2 Marks in Paper 1 Western Front / Whitechapel Q1a/Q1b & Paper 2 Early Elizabethan England Q1a/Q1b)
+  // 1. Feature Question (6m 3×2m OR 2 Marks in Paper 1 Western Front / Whitechapel Q1a/Q1b & Paper 2 Early Elizabethan England Q1a/Q1b)
   if (
     marks === 2 ||
     qType.includes('feature') ||
@@ -203,6 +205,14 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     ((qNum.startsWith('Q1(A)') || qNum.startsWith('Q1(B)')) &&
       (unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain' || unitId === 'warfare_british_society' || unitId === 'eee'))
   ) {
+    if (marks === 6 || /\(c\)\s*describe\s+one\s+feature/i.test(qText)) {
+      return `<strong>6-Mark Key Features Structure Strip (3 × 2m):</strong>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Section A (Historic Environment) 3-part feature drill: 2 marks per sub-question (7 mins total).</div>
+<ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
+  <li><strong>Feature Identification [1 Mark per part]:</strong> State one valid historical characteristic clearly for 1(a), 1(b), and 1(c).</li>
+  <li><strong>Supporting Detail [1 Mark per part]:</strong> Add one specific factual detail to develop each feature (locations, procedures, dates, names, or institutions).</li>
+</ul>`;
+    }
     return `<strong>2-Mark Feature Structure Strip:</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Section A (Historic Environment) &amp; Paper 2 (Early Elizabethan England) specification format: 2 marks per feature.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
@@ -474,6 +484,7 @@ export function getPacingMinutes(marks, unitId = '', qType = '', qText = '') {
   // Medicine Through Time, Crime & Punishment, Warfare & British Society, and Migrants in Britain (Paper 1)
   if (normUnit.includes('medicine') || normUnit === 'crime_punishment' || normUnit === 'migrants_britain' || normUnit === 'warfare_british_society') {
     if (marks === 2) return 3; // 2m Feature
+    if (marks === 6) return 7; // 3 × 2m Features
     if (marks === 4) {
       if (normType.includes('follow') || normText.includes('follow')) return 5;
       return 6; // Similarity/diff
@@ -1397,25 +1408,32 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     let marks =
       currentQuestion.marks || parseInt((currentQuestion.type || '0').replace(/[^0-9]/g, '')) || 0;
     let displayQText = currentQuestion.question || '';
-    if (/describe two features of/i.test(displayQText)) {
-      displayQText = displayQText.replace(/describe two features of/i, 'Describe one feature of');
-      marks = 2;
-    } else if (/explain two consequences of/i.test(displayQText)) {
-      displayQText = displayQText.replace(
-        /explain two consequences of/i,
-        'Explain one consequence of',
-      );
-      marks = 4;
-    } else if (
-      currentQuestion.type === 'consequence' ||
-      /explain (?:one|two) consequence/i.test(displayQText)
-    ) {
-      marks = 4;
-    } else if (
-      currentQuestion.type === 'feature' ||
-      /describe (?:one|two) feature/i.test(displayQText)
-    ) {
-      marks = 2;
+    const isMultiPartFeatureQuestion =
+      currentQuestion.type === 'features_6m' ||
+      marks === 6 ||
+      (/(?:^|[\s:])(?:1\s*)?\(a\)\s+(?!\/)/i.test(displayQText) &&
+        /\s+(?:1\s*)?\(b\)\s+(?!\/)/i.test(displayQText));
+    if (!isMultiPartFeatureQuestion) {
+      if (/describe two features of/i.test(displayQText)) {
+        displayQText = displayQText.replace(/describe two features of/i, 'Describe one feature of');
+        marks = 2;
+      } else if (/explain two consequences of/i.test(displayQText)) {
+        displayQText = displayQText.replace(
+          /explain two consequences of/i,
+          'Explain one consequence of',
+        );
+        marks = 4;
+      } else if (
+        currentQuestion.type === 'consequence' ||
+        /explain (?:one|two) consequence/i.test(displayQText)
+      ) {
+        marks = 4;
+      } else if (
+        currentQuestion.type === 'feature' ||
+        /describe (?:one|two) feature/i.test(displayQText)
+      ) {
+        marks = 2;
+      }
     }
     if (!marks) marks = 4;
     const curUnit = window.currentUnitId || unitData.id || '';
@@ -1427,7 +1445,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
       ? ' &bull; <span style="background:#dbeafe; color:#1e40af; padding:2px 7px; border-radius:4px; font-size:0.78rem;">HUB UNSEEN PRACTICE</span>'
       : '';
     qMeta.innerHTML = `<i class="fa-solid fa-book-open"></i> ${currentQuestion.blockTitle} &bull; ${formatExamTypeLabel(currentQuestion.type || marks + '-mark')}${extraTag}`;
-    qText.textContent = displayQText;
+    qText.innerHTML = formatMultiPartExamStemHtml(displayQText, { mode: 'projector' });
 
     const isInterpQuestion =
       /interpretation/i.test(displayQText) ||

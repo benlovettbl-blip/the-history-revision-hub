@@ -2,8 +2,31 @@
  * Video Utilities for GCSE History Revision Hub
  * - Duration parsing and formatting
  * - Duration-based sorting (shortest to longest)
+ * - Scheduled YouTube release-date gating
  * - Sidebar video badge generation
  */
+import scheduledYouTubeVideos from '../data/scheduled_youtube_videos.json' with { type: 'json' };
+
+/**
+ * Returns true if a video has reached its scheduled publish time (or has none).
+ * Checks both per-video `publish_at` and the central scheduled YouTube release registry.
+ * @param {object} video
+ * @param {number} [nowMs=Date.now()]
+ * @returns {boolean}
+ */
+export function isVideoReleased(video, nowMs = Date.now()) {
+  if (!video) return false;
+  if (video.publish_at) {
+    const pubMs = Date.parse(video.publish_at);
+    if (!Number.isNaN(pubMs) && nowMs < pubMs) return false;
+  }
+  const ytId = extractYouTubeId(video.url) || (video.id && String(video.id).length === 11 ? String(video.id) : null);
+  if (ytId && scheduledYouTubeVideos && scheduledYouTubeVideos[ytId]) {
+    const schedMs = Date.parse(scheduledYouTubeVideos[ytId]);
+    if (!Number.isNaN(schedMs) && nowMs < schedMs) return false;
+  }
+  return true;
+}
 
 /**
  * Parses duration strings into total seconds.
@@ -109,14 +132,7 @@ export function getSortedLessonVideos(lesson) {
 
   const nowMs = Date.now();
   return [...rawVideos]
-    .filter((v) => {
-      if (!v) return false;
-      if (v.publish_at) {
-        const pubMs = Date.parse(v.publish_at);
-        if (!Number.isNaN(pubMs) && nowMs < pubMs) return false;
-      }
-      return true;
-    })
+    .filter((v) => isVideoReleased(v, nowMs))
     .sort((a, b) => {
       const aHub = a && a.hub_original ? 0 : 1;
       const bHub = b && b.hub_original ? 0 : 1;
@@ -278,7 +294,10 @@ export function renderBlockVideoMicroPillHTML(lesson, blockIndex1Based) {
  */
 export function renderUnitVideoLibraryHTML(unitData, unitId = '') {
   if (!unitData) return '';
-  const unitVideos = Array.isArray(unitData.unit_videos) ? unitData.unit_videos.filter(Boolean) : [];
+  const nowMs = Date.now();
+  const unitVideos = Array.isArray(unitData.unit_videos)
+    ? unitData.unit_videos.filter((v) => isVideoReleased(v, nowMs))
+    : [];
   const lessons = Array.isArray(unitData.lessons) ? unitData.lessons : [];
 
   const lessonGroups = [];

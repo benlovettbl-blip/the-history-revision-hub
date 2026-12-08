@@ -27,10 +27,16 @@
 /weimar-nazi-germany*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/russia-and-the-soviet-union*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /usa-1954-1975*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /gcse-crime-punishment-c1000-present*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/gcse-warfare-and-british-society-london-ww2*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /gcse-anglo-saxon-norman-england-1060-1088*
@@ -52,6 +58,9 @@
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /aqa-gcse-conflict-interwar-1918-1939*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/aqa-gcse-conflict-first-world-war-1894-1918*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /aqa-gcse-cold-war-1945-1972*

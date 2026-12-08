@@ -1063,100 +1063,34 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Roman governors built grand aqueducts and marble baths to display imperial power and civilised prestige—an ideal called <em>Romanitas</em>—rather than fight unseen germs. Across Britain, these costly stone networks depended completely on Rome’s central imperial administration, army engineers, and Roman taxes.</p><p class=\"prose-p\">When the Roman legions withdrew from Britain in AD 410, skilled engineers and tax money vanished overnight. Weeds cracked the stone aqueducts and scavengers melted down lead pipes, leaving British towns without piped water for a thousand years.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 7 Roman Turning Point",
-            "title": "Did Roman Public Health Help Everyone? Forts & Towns vs Lead Pipes & Collapse",
-            "default_index": 1,
-            "caption": "Slide or click across the three views to judge how far Roman aqueducts and baths truly improved health in Britain.",
-            "stops": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Assessment • Roman Britain",
+            "title": "Did Roman Public Health Help Everyone?",
+            "sides": {
+              "a": "Imperial Engineering Showcase",
+              "b": "Limits & AD 410 Collapse"
+            },
+            "rows": [
               {
-                "short_label": "1. Imperial Showcase",
-                "label": "Forts, Towns & Romanitas (AD 43–300)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "In army forts and walled towns like Londinium, Eboracum, and Bath, Roman engineers built clean spring aqueducts, cheap public baths, and stone flushing latrines.",
-                "traits": [
-                  {
-                    "category": "Clean Water",
-                    "glyph": "law",
-                    "value": "Gravity Aqueducts & Castella Water Towers"
-                  },
-                  {
-                    "category": "Daily Washing",
-                    "glyph": "people",
-                    "value": "Public Thermae Open for One Tiny Copper Coin"
-                  },
-                  {
-                    "category": "Imperial Pride",
-                    "glyph": "leader",
-                    "value": "Built to Show Off Romanitas & Civilised Power"
-                  },
-                  {
-                    "category": "Army Health",
-                    "glyph": "clothes",
-                    "value": "Kept Legionaries Fit in Crowded Castra Forts"
-                  }
-                ]
+                "criterion": "Water & Baths",
+                "a": "Stone aqueducts fed public fountains, flushed stone latrines, and heated thermae bathhouses.",
+                "b": "Grand stone plumbing mainly served forts, towns, and elite villas—not rural huts."
               },
               {
-                "short_label": "2. Hidden Dangers",
-                "label": "Rural Britons, Parasites & Lead Pipes",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Most ordinary Celtic farming families still lived in country villages without pipes, while town baths and latrines secretly spread worms, dysentery, and lead poisoning.",
-                "traits": [
-                  {
-                    "category": "Shared Sponge",
-                    "glyph": "people",
-                    "value": "Communal Tersorium Spread Gut Germs in Latrines"
-                  },
-                  {
-                    "category": "Dirty Pools",
-                    "glyph": "clothes",
-                    "value": "Rarely Drained Warm Baths Held Whipworm Eggs"
-                  },
-                  {
-                    "category": "Toxic Plumbing",
-                    "glyph": "law",
-                    "value": "Lead Pipes Caused Slow Lead Poisoning (Plumbism)"
-                  },
-                  {
-                    "category": "Countryside Gap",
-                    "glyph": "leader",
-                    "value": "90% of Rural Britons Still Used Streams & Wells"
-                  }
-                ]
+                "criterion": "Identity",
+                "a": "Clean bathing and stone drains displayed Romanitas (\"Roman-ness\") across conquered Britain.",
+                "b": "Most rural Britons stayed in timber roundhouses relying on streams and cesspits."
               },
               {
-                "short_label": "3. AD 410 Collapse",
-                "label": "When the Legions Left (After AD 410)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Because Roman waterworks relied completely on imperial taxes, army engineers, and enslaved labour, everything fell into ruin once the legions left Britain in AD 410.",
-                "traits": [
-                  {
-                    "category": "Lost Taxes",
-                    "glyph": "leader",
-                    "value": "No Roman Governors or Councils Left to Pay Upkeep"
-                  },
-                  {
-                    "category": "Broken Stone",
-                    "glyph": "law",
-                    "value": "Aqueducts Choked With Mud, Weeds & Rubble"
-                  },
-                  {
-                    "category": "Stolen Metal",
-                    "glyph": "clothes",
-                    "value": "Lead Water Pipes Dug Up & Melted Down"
-                  },
-                  {
-                    "category": "1,000-Year Gap",
-                    "glyph": "language",
-                    "value": "City-Wide Piped Water Vanished Across Britain"
-                  }
-                ]
+                "criterion": "Durability",
+                "a": "Demonstrated central taxes could build public sanitation at continental scale.",
+                "b": "When Roman troops left in AD 410, towns emptied and aqueducts crumbled."
               }
-            ]
+            ],
+            "outcome": "Roman sanitation proved state wealth could engineer clean water, yet faded fast once imperial taxes vanished.",
+            "discussion_prompt": "Why did Roman aqueducts collapse in Britain once imperial legions and tax collectors left in AD 410?",
+            "prose_hash": "e3326f873eb7"
           }
         }
       ],
@@ -2974,105 +2908,34 @@ export default {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Alarmed by rotting waste after repeated plague outbreaks, Parliament met in 1388 and passed England’s first national health law, the Statute of Cambridge. It threatened heavy £20 fines against anyone dumping animal entrails, offal, or dung into town rivers and ditches.</p><p class=\"prose-p\">Court rolls in Coventry show aldermen banning waste in the River Sherbourne and building rubbish dumps outside the walls. Medieval leaders clearly tried to fight filth, yet councils lacked tax money, mechanical pumps, and full-time inspectors to keep towns clean.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 7 Medieval Comparison",
-            "title": "Medieval Towns vs Monasteries: Why Was Clean Water So Unequal?",
-            "default_index": 0,
-            "caption": "Click each card to compare crowded market boroughs, rich monasteries, and medieval laws like the 1388 Statute of Cambridge.",
-            "items": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Comparison • Medieval Britain",
+            "title": "Monasteries vs Crowded Medieval Towns",
+            "sides": {
+              "a": "Monastic Water Systems",
+              "b": "Town Sanitation Limits"
+            },
+            "rows": [
               {
-                "tab_label": "1. Market Towns",
-                "title": "Crowded Medieval Boroughs & Polluted Wells",
-                "dates": "1100–1348 • Everyday Town Life",
-                "badge": "High Filth Risk",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Streets",
-                    "value": "Unpaved Muddy Lanes & Overhanging Jetties"
-                  },
-                  {
-                    "label": "Dirty Trades",
-                    "value": "Butchers’ Offal, Tanners’ Urine & Cloth Dyes"
-                  },
-                  {
-                    "label": "Toilets",
-                    "value": "Unlined Backyard Cesspits Leaking Into Wells"
-                  }
-                ],
-                "takeaway": "Because growing market towns had no underground sewers or water pumps, noisy street trades polluted the same rivers families drank from."
+                "criterion": "Water Supply",
+                "a": "Monks built lead pipes, settling tanks, and wash-houses flushed by diverted streams.",
+                "b": "Towns relied on muddy rivers and private wells next to leaky cesspits."
               },
               {
-                "tab_label": "2. Monasteries",
-                "title": "Walled Cloisters, Lead Pipes & Settling Tanks",
-                "dates": "c. 1165 • Canterbury & Titchfield Abbey",
-                "badge": "Best Medieval Hygiene",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Church Wealth",
-                    "value": "Tithes & Land Paid for Lead Water Conduits"
-                  },
-                  {
-                    "label": "Clean Design",
-                    "value": "5 Settling Tanks Filtered Spring Water First"
-                  },
-                  {
-                    "label": "Daily Rules",
-                    "value": "Monks Washed at Lavatorium Before Meals"
-                  }
-                ],
-                "takeaway": "Wealthy, educated monks lived behind quiet stone walls and engineered pure spring water to flush their kitchens, infirmaries, and latrines."
+                "criterion": "Money & Rules",
+                "a": "Abbeys held steady endowments and clear rules for clean drinking vs waste.",
+                "b": "Towns lacked permanent taxes, pumps, or inspectors even after the 1388 Statute."
               },
               {
-                "tab_label": "3. Town Clean-Ups",
-                "title": "Gong Farmers, Rakers & The 1388 Law",
-                "dates": "1348–1421 • Fighting Back Against Filth",
-                "badge": "£20 Fines in 1388",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Night Workers",
-                    "value": "Gong Farmers Dug Out Cesspits After Dark"
-                  },
-                  {
-                    "label": "Local Courts",
-                    "value": "Rakers Cleared Lanes & Court Leets Fined Dumpers"
-                  },
-                  {
-                    "label": "National Law",
-                    "value": "1388 Statute of Cambridge Banned River Dumping"
-                  }
-                ],
-                "takeaway": "Medieval town councils hated dirt and passed real laws—including £20 fines—to keep streets and rivers clean."
-              },
-              {
-                "tab_label": "4. Why Towns Lost",
-                "title": "No Germ Science, Small Budgets & Weak Enforcement",
-                "dates": "1348–1500 • The Missing Pieces",
-                "badge": "Miasma Trap",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Wrong Belief",
-                    "value": "Blamed Bad Smells (Miasma), Stars & Sin"
-                  },
-                  {
-                    "label": "Hidden Killer",
-                    "value": "Missed Fleas & Rats Spreading 1348 Black Death"
-                  },
-                  {
-                    "label": "Money Gap",
-                    "value": "Tiny Town Taxes Could Not Fund Stone Sewers"
-                  }
-                ],
-                "takeaway": "Medieval councils cared about cleanliness, but without taxes, steam pumps, police, or knowledge of germs, they could not stop deadly epidemics."
+                "criterion": "Public Reach",
+                "a": "Kept monks notably healthier inside quiet walled cloisters.",
+                "b": "Outside abbey walls, citizens still dumped butchers’ waste and filth into streets."
               }
-            ]
+            ],
+            "outcome": "Medieval builders knew how to engineer clean water—the missing piece in towns was steady public tax money and enforcement.",
+            "discussion_prompt": "If medieval monks knew how to run lead pipes and settling tanks, why did nearby towns stay filthy?",
+            "prose_hash": "178779386dc1"
           }
         }
       ],
@@ -6214,105 +6077,34 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In October 1831, ships from the Baltic brought a deadly waterborne disease into the port of Sunderland: Asiatic cholera. Catastrophic dehydration thickened victims’ blood and turned their skin blue, earning it the fearful nickname the \"Blue Death\". By 1832, the epidemic had caused over 52,000 fatalities across Great Britain.</p><p class=\"prose-p\">Because doctors still blamed foul miasma air, councils burned barrels of pitch and tar to purify foul air in the streets. Tar smoke could not stop cholera bacteria seeping from leaking cesspools into shared water pumps.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In October 1831, ships from the Baltic brought a deadly waterborne disease into the port of Sunderland: Asiatic cholera. Catastrophic dehydration thickened victims’ blood and turned their skin blue, earning it the fearful nickname the \"Blue Death\". By 1832, the epidemic had caused over 52,000 fatalities across Great Britain.</p><p class=\"prose-p\">Because doctors still blamed foul miasma air, councils burned barrels of pitch and tar to purify foul air in the streets. Tar smoke could not stop cholera bacteria seeping from leaking cesspools into shared water pumps.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 7 Disease Detective",
-            "title": "Miasma ('Bad Air') vs Waterborne Germs: Why Victorian Doctors Missed the Killer",
-            "default_index": 0,
-            "caption": "Click each tab to discover why Victorian authorities burned tar barrels for bad smells while invisible cholera bacteria spread through drinking water.",
-            "items": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Competing Theories • 1831–1854",
+            "title": "Miasma \"Bad Air\" vs Waterborne Reality",
+            "sides": {
+              "a": "Miasma Theory (\"Bad Air\")",
+              "b": "Waterborne Reality"
+            },
+            "rows": [
               {
-                "tab_label": "1. Blue Death (1831)",
-                "title": "Asiatic Cholera Hits Industrial Britain",
-                "dates": "October 1831–1832 • Sunderland to London",
-                "badge": "52,000+ Killed",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Arrival Port",
-                    "value": "Reached Sunderland by Ship in October 1831"
-                  },
-                  {
-                    "label": "Symptoms",
-                    "value": "Violent Dehydration Turned Victims’ Skin Blue"
-                  },
-                  {
-                    "label": "Speed",
-                    "value": "Healthy Adults Could Die Within Hours"
-                  }
-                ],
-                "takeaway": "Terrified townspeople nicknamed Asiatic cholera the 'Blue Death' because rapid fluid loss thickened blood and killed thousands in days."
+                "criterion": "Supposed Cause",
+                "a": "Medical consensus blamed rotting rubbish and foul smells for spreading cholera.",
+                "b": "Cholera bacteria actually spread through human sewage leaking into drinking water."
               },
               {
-                "tab_label": "2. Miasma Mistake",
-                "title": "Blaming Foul Smells Instead of Dirty Water",
-                "dates": "1831–1858 • Stubborn Medical Belief",
-                "badge": "Wrong Cause",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "Miasma Idea",
-                    "value": "Doctors Claimed Rotting Smells Poisoned Air"
-                  },
-                  {
-                    "label": "Useless Cure",
-                    "value": "Councils Burned Pitch & Tar Barrels in Streets"
-                  },
-                  {
-                    "label": "1858 Panic",
-                    "value": "MPs Hung Lime-Soaked Curtains in Parliament"
-                  }
-                ],
-                "takeaway": "Because microscopes and germ science were not yet accepted, even top reformers like Edwin Chadwick believed 'all smell is disease'."
+                "criterion": "City Action",
+                "a": "Councils burned tar and pitch barrels in streets and flushed drains into rivers.",
+                "b": "Flushing waste into rivers poisoned the exact pumps poorer families drank from."
               },
               {
-                "tab_label": "3. Poisoned Pumps",
-                "title": "Leaking Cesspools & Shared Street Wells",
-                "dates": "1800–1854 • Invisible Bacteria",
-                "badge": "Real Killer",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Shared Privies",
-                    "value": "Up to 60 Slum Residents Used One Privy Pit"
-                  },
-                  {
-                    "label": "Cracked Bricks",
-                    "value": "Raw Human Sewage Seeped Into Shallow Wells"
-                  },
-                  {
-                    "label": "Daily Danger",
-                    "value": "Families Drank Unboiled Cholera-Infected Water"
-                  }
-                ],
-                "takeaway": "Cholera was actually swallowed in dirty water whenever human waste from overflowing privies leaked into neighbourhood street pumps."
-              },
-              {
-                "tab_label": "4. Flushing Backfires",
-                "title": "200,000 Water Closets Poison the River Thames",
-                "dates": "1848–1858 • Road to the Great Stink",
-                "badge": "River Sewer",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "New Toilets",
-                    "value": "200,000 Flush Closets Emptied Into Old Drains"
-                  },
-                  {
-                    "label": "Fatal Loop",
-                    "value": "Water Companies Pumped Drinking Water From Thames"
-                  },
-                  {
-                    "label": "1858 Result",
-                    "value": "35°C Heatwave Forced £3m Grant for Bazalgette"
-                  }
-                ],
-                "takeaway": "Trying to wash smelly waste away without proper sewers turned the Thames into an open toilet—until the 1858 Great Stink forced Parliament to pay £3m."
+                "criterion": "Hidden Trap",
+                "a": "Foul smells disappeared briefly, fooling officials into thinking danger passed.",
+                "b": "Clear, cold pump water still looked safe even when carrying deadly cholera."
               }
-            ]
+            ],
+            "outcome": "Belief in bad air led councils to dump more sewage into rivers, making waterborne cholera deadlier.",
+            "discussion_prompt": "How did washing street filth into the River Thames accidentally worsen cholera outbreaks?",
+            "prose_hash": "5396d83e0008"
           }
         },
         {
@@ -8063,10 +7855,10 @@ export default {
           "id": "XoS68K916eo",
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=XoS68K916eo",
-          "title": "Government Action & The Public Health Act 1875 | GCSE History",
+          "title": "Government Action & The Public Health Act 1875",
           "duration": "3 mins 23 secs",
           "pathway": "Documentary Depth",
-          "teacher_guidance": "Clear synthesis examining the transition from permissive legislation (1848) to mandatory statutory intervention (1875). Recommended Watch Window: 00:00–03:20 • Lesson Phase: Statutory Synthesis & Laissez-Faire Shift. Tone Alert: Focused exam syllabus review of state intervention.",
+          "teacher_guidance": "Clear synthesis examining the transition from permissive legislation (1848) to mandatory statutory intervention (1875). Recommended Watch Window: 00:00–03:20 • Lesson Phase: Statutory Synthesis & Laissez-Faire Shift. Tone Alert: Focused historical review of state intervention.",
           "viewing_task": "[00:45] Recall: What was the defining difference between the 1848 Public Health Act (permissive) and the 1875 Public Health Act (compulsory)?\n[01:40] Explain: What mandatory duties were local town councils legally required to fulfill under the terms of the 1875 Act?\n[02:45] Challenge: Why did the British government abandon its long-standing ideology of 'laissez-faire' (leave alone) by the 1870s?",
           "model_answer": "Recall: The 1848 Act gave councils permission to set up health boards if they chose; the 1875 Act made public health measures legally compulsory nationwide.\nExplain: Councils had to appoint medical officers of health, provide clean water, collect refuse, inspect abattoirs, pave and light streets, and regulate sewage disposal.\nChallenge: The extension of the vote to urban working-class men in the 1867 Reform Act forced political parties to appeal to working voters by promising social reform, combined with Pasteur's scientific proof of Germ Theory in 1861."
         }
@@ -9501,105 +9293,37 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> In 1800, Britain’s smoky factory boomtowns were filthy death traps where urban infant mortality stood at over 50%. Under hands-off laissez-faire attitudes, private companies pumped brown river water into town streets. Meanwhile, poor families queued beside overflowing courtyard cesspools.</p><p class=\"prose-p\">By 1900, British industrial cities had been transformed by clean piped water and covered underground sewers. Working-class life spans rose steadily across the country. That rapid nineteenth-century breakthrough rested on four linked turning points: disease-mapping detective epidemiology, civil engineering, germ science, and compulsory law.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> In 1800, Britain’s smoky factory boomtowns were filthy death traps where urban infant mortality stood at over 50%. Under hands-off laissez-faire attitudes, private companies pumped brown river water into town streets. Meanwhile, poor families queued beside overflowing courtyard cesspools.</p><p class=\"prose-p\">By 1900, British industrial cities had been transformed by clean piped water and covered underground sewers. Working-class life spans rose steadily across the country. That rapid nineteenth-century breakthrough rested on four linked turning points: disease-mapping detective epidemiology, civil engineering, germ science, and compulsory law.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 7 Assessment Essay Planner",
-            "title": "How Four Breakthroughs Transformed Victorian Public Health (1854–1884)",
-            "default_index": 0,
-            "caption": "Click each factor to revise key dates, facts, and links for your three PEEL paragraphs and final evaluative conclusion.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Breakthrough Sequence • 1854–1875",
+            "title": "How Science Ended Britain’s Water Crisis",
+            "nodes": [
               {
-                "tab_label": "1. John Snow (1854)",
-                "title": "Detective Epidemiology & The Soho Spot Map",
-                "dates": "August–September 1854 • Soho, London",
-                "badge": "616 Deaths Mapped",
-                "color": "#38bdf8",
-                "bg_color": "rgba(56, 189, 248, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Key Evidence",
-                    "value": "Spot Map Clustered Around Broad Street Pump"
-                  },
-                  {
-                    "label": "Control Proof",
-                    "value": "0 Deaths Among 70 Beer-Drinking Brewery Men"
-                  },
-                  {
-                    "label": "Direct Action",
-                    "value": "Removing Pump Handle Stopped Outbreak Fast"
-                  }
-                ],
-                "takeaway": "Snow proved cholera was swallowed in dirty water rather than breathed in foul air, though many doctors doubted him until germs were seen."
+                "date": "1854",
+                "title": "John Snow Maps Soho",
+                "detail": "John Snow plotted Soho cholera deaths, traced them to the Broad Street pump, and removed its handle.",
+                "hinge": "Snow proved water spread cholera, yet safe sewers stayed unbuilt."
               },
               {
-                "tab_label": "2. Bazalgette (1858)",
-                "title": "The Great Stink & 82 Miles of Brick Sewers",
-                "dates": "1858–1865 • Civil Engineering Triumph",
-                "badge": "£3m Parliament Grant",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1858 Trigger",
-                    "value": "200,000 Closets + Heatwave Choked Parliament"
-                  },
-                  {
-                    "label": "Huge Scale",
-                    "value": "318 Million Bricks & 82 Miles of Main Sewers"
-                  },
-                  {
-                    "label": "Health Impact",
-                    "value": "Carried 420m Gallons/Day Downstream & Ended Cholera"
-                  }
-                ],
-                "takeaway": "Even though MPs acted to escape a bad smell, Bazalgette’s waterproof brick intercepting sewers physically separated sewage from London’s water."
+                "date": "1858–1865",
+                "title": "Bazalgette’s London Sewers",
+                "detail": "After the 1858 Great Stink, Joseph Bazalgette built brick interceptor sewers carrying waste downstream.",
+                "hinge": "Engineering saved lives before doctors agreed on germs."
               },
               {
-                "tab_label": "3. Germ Theory (1861)",
-                "title": "Pasteur’s Flasks & Koch’s Cholera Microbe",
-                "dates": "1861 & 1884 • Laboratory Proof",
-                "badge": "Miasma Defeated",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "1861 Pasteur",
-                    "value": "Swan-Neck Flasks Disproved Spontaneous Generation"
-                  },
-                  {
-                    "label": "1884 Koch",
-                    "value": "Isolated Comma-Shaped Vibrio cholerae Germ"
-                  },
-                  {
-                    "label": "Big Shift",
-                    "value": "Proved Snow Right With Undeniable Lab Science"
-                  }
-                ],
-                "takeaway": "Laboratory science destroyed old miasma excuses forever, giving reformers hard proof that unseen bacteria in dirty water killed people."
+                "date": "1861–1884",
+                "title": "Pasteur & Koch Prove Germs",
+                "detail": "Pasteur disproved spontaneous generation (1861) and Koch stained the cholera germ under microscopes (1884).",
+                "hinge": "Microscopes crushed miasma theory and backed clean water."
               },
               {
-                "tab_label": "4. 1875 Health Act",
-                "title": "Working-Class Votes & Compulsory National Law",
-                "dates": "1867 & 1875 • Disraeli’s Government",
-                "badge": "100% Compulsory",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "1867 Spark",
-                    "value": "Town Working Men Won the Vote in Elections"
-                  },
-                  {
-                    "label": "1875 Duties",
-                    "value": "Clean Water, Covered Sewers & Refuse Collection"
-                  },
-                  {
-                    "label": "Enforcement",
-                    "value": "Every Council Had to Hire a Medical Officer"
-                  }
-                ],
-                "takeaway": "Science and engineering showed how to beat disease, but only Parliament’s compulsory 1875 law forced every town council in Britain to act."
+                "date": "1875",
+                "title": "Compulsory Public Health Act",
+                "detail": "Parliament ordered every council to supply clean water, proper sewers, and trained health inspectors."
               }
-            ]
+            ],
+            "discussion_prompt": "Which shifted government action first: Snow’s map, the 1858 smell, or Koch’s microscope?",
+            "prose_hash": "4c0a94f18f42"
           }
         },
         {
@@ -9639,100 +9363,35 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Democratic reform sealed the final step in 1867 when working-class urban men won the parliamentary vote. Whereas Edwin Chadwick’s 1848 law had failed because local health boards were permissive, Prime Minister Benjamin Disraeli passed the compulsory Public Health Act of 1875.</p><p class=\"prose-p\">Every council now had to appoint a medical officer of health, pave streets, collect refuse, and provide clean piped water. Together, Snow’s map, Bazalgette’s sewers, Pasteur’s flasks, and Disraeli’s law turned deadly Victorian slums into cleaner modern cities.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Democratic reform sealed the final step in 1867 when working-class urban men won the parliamentary vote. Whereas Edwin Chadwick’s 1848 law had failed because local health boards were permissive, Prime Minister Benjamin Disraeli passed the compulsory Public Health Act of 1875.</p><p class=\"prose-p\">Every council now had to appoint a medical officer of health, pave streets, collect refuse, and provide clean piped water. Together, Snow’s map, Bazalgette’s sewers, Pasteur’s flasks, and Disraeli’s law turned deadly Victorian slums into cleaner modern cities.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 7 Role of Government",
-            "title": "From Laissez-Faire ('Leave Alone') to Compulsory Clean Water (1800–1875)",
-            "default_index": 2,
-            "caption": "Slide across the three stages to trace why Parliament finally forced every local council in Britain to build sewers and pipe clean water.",
-            "stops": [
+            "layout": "continuity",
+            "placement": "stage",
+            "eyebrow": "Role of Government • 1842–1875",
+            "title": "From Laissez-Faire to Compulsory Action",
+            "shift_nodes": [
               {
-                "short_label": "1. Laissez-Faire",
-                "label": "Laissez-Faire: 'Leave Well Alone' (1800–1847)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Early Victorian governments believed town health was none of their business, while wealthy ratepayers refused to pay extra taxes to clean up poor factory slums.",
-                "traits": [
-                  {
-                    "category": "Government View",
-                    "glyph": "leader",
-                    "value": "Hands-Off Belief That Private Markets Knew Best"
-                  },
-                  {
-                    "category": "Tax Resistance",
-                    "glyph": "law",
-                    "value": "Rich Ratepayers Blocked Spending on Poor Courts"
-                  },
-                  {
-                    "category": "Slum Reality",
-                    "glyph": "people",
-                    "value": "Over 50% Infant Mortality in Worst Factory Slums"
-                  },
-                  {
-                    "category": "Water Supply",
-                    "glyph": "clothes",
-                    "value": "Private Companies Pumped Dirty River Water"
-                  }
-                ]
+                "date": "Pre-1848",
+                "title": "Strict Laissez-Faire",
+                "detail": "Ministers insisted Parliament must not meddle in local taxes or property owners’ profits."
               },
               {
-                "short_label": "2. 1848 Permissive Act",
-                "label": "Chadwick & The Optional 1848 Law",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Shocked by Edwin Chadwick’s 1842 Sanitary Report and returning cholera, Parliament created a General Board of Health in 1848—but left council action optional.",
-                "traits": [
-                  {
-                    "category": "1842 Evidence",
-                    "glyph": "language",
-                    "value": "Chadwick Proved Filth Caused Sickness & Poverty"
-                  },
-                  {
-                    "category": "Fatal Loophole",
-                    "glyph": "law",
-                    "value": "Permissive Law Let Councils Choose to Do Nothing"
-                  },
-                  {
-                    "category": "Local Delay",
-                    "glyph": "leader",
-                    "value": "Most Town Councils Refused Expensive New Drains"
-                  },
-                  {
-                    "category": "1854 Shut-Down",
-                    "glyph": "people",
-                    "value": "Central Board Abolished After Ratepayer Anger"
-                  }
-                ]
+                "date": "1848",
+                "title": "Permissive Public Health Act",
+                "detail": "Councils \"may\" form health boards if ratepayers agreed, so stingy authorities simply ignored it."
               },
               {
-                "short_label": "3. 1875 Compulsory Act",
-                "label": "Votes, Science & Compulsory Clean Water (1875)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "After working-class town men won the vote in 1867 and Pasteur proved Germ Theory, Disraeli’s 1875 Public Health Act forced every council in Britain to clean up by law.",
-                "traits": [
-                  {
-                    "category": "1867 Reform",
-                    "glyph": "people",
-                    "value": "New Working-Class Voters Demanded Healthy Homes"
-                  },
-                  {
-                    "category": "Strict Law",
-                    "glyph": "law",
-                    "value": "Compulsory Clean Water, Covered Sewers & Rubbish"
-                  },
-                  {
-                    "category": "Expert Staff",
-                    "glyph": "leader",
-                    "value": "Every Town Appointed a Medical Officer of Health"
-                  },
-                  {
-                    "category": "1900 Result",
-                    "glyph": "language",
-                    "value": "Cholera Wiped Out & British Life Spans Rose"
-                  }
-                ]
+                "date": "1867",
+                "title": "Working-Class Vote",
+                "detail": "Urban working men won the vote, turning clean water and drains into election priorities for politicians."
+              },
+              {
+                "date": "1875",
+                "title": "Compulsory Public Health Act",
+                "detail": "Councils \"must\" provide clean water, sewers, and medical officers across every town in Britain."
               }
-            ]
+            ],
+            "continuity_anchor": "Clean water arrived only when deadly epidemics and newly enfranchised voters forced Parliament from optional advice (\"may\") to legal duty (\"must\").",
+            "discussion_prompt": "Why did the difference between the words \"may\" (1848) and \"must\" (1875) matter so much for ordinary streets?",
+            "prose_hash": "8794b0099458"
           }
         }
       ],
@@ -9741,7 +9400,7 @@ export default {
           "id": "kl8SoV8A7RI",
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=kl8SoV8A7RI",
-          "title": "GCSE History: Who was Edwin Chadwick & The 1842 Sanitary Report?",
+          "title": "Who was Edwin Chadwick & The 1842 Sanitary Report?",
           "duration": "6 mins 34 secs",
           "pathway": "Starter Hook",
           "teacher_guidance": "Explores Edwin Chadwick's pioneering 1842 Report on the Sanitary Condition of the Labouring Population and his economic argument for public health. Recommended Watch Window: 00:30–05:15 • Lesson Phase: Masterclass Starter & Economic Justification. Tone Alert: Clear analytical study connecting public health to national economic productivity.",
@@ -9763,10 +9422,10 @@ export default {
           "id": "ZzhVLS-pXFM",
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=ZzhVLS-pXFM",
-          "title": "GCSE History Rapid Revision: 19th Century Public Health Revolution",
+          "title": "19th Century Public Health Revolution: Rapid Review",
           "duration": "16 mins 35 secs",
           "pathway": "Enquiry Depth",
-          "teacher_guidance": "High-density synoptic overview connecting Chadwick, Snow, Pasteur, Bazalgette, and Disraeli's reforms into an exam-ready causal narrative. Recommended Watch Window: 00:00–08:30 • Lesson Phase: Revision Synthesis & Assessment Prep. Tone Alert: Comprehensive GCSE examiner-led structural breakdown.",
+          "teacher_guidance": "High-density synoptic overview connecting Chadwick, Snow, Pasteur, Bazalgette, and Disraeli's reforms into a clear causal narrative. Recommended Watch Window: 00:00–08:30 • Lesson Phase: Revision Synthesis & Assessment Prep. Tone Alert: Structured historical review of Victorian sanitary reform.",
           "viewing_task": "[02:15] Recall: Which four key factors drove public health progress between 1840 and 1875: Individuals, Science/Tech, Government, or Public Pressure?\n[05:40] Explain: How did Louis Pasteur's 1861 Germ Theory finally silence opponents of sewer spending by providing irrefutable microscopic proof?\n[07:50] Challenge: In an assessment essay, which individual made the greatest contribution to British water and sanitation: Chadwick, Snow, or Bazalgette? Justify your choice.",
           "model_answer": "Recall: A combination of all four: key individuals (Chadwick, Snow, Bazalgette), science/technology (microscopy, Germ Theory, Portland cement), government legislation (1875 Act), and public pressure (cholera terror, working-class franchise).\nExplain: Until 1861, ratepayers argued spending millions on sewers was wasted because disease came from air; Germ Theory proved microbes breed in filth and contaminated liquids, proving that water purification was a biological necessity.\nChallenge: An argument can be made for Bazalgette because his physical infrastructure eradicated cholera in practice for millions, or for Snow because his scientific proof altered human understanding, or for Chadwick because his reports initiated modern public health legislation."
         },

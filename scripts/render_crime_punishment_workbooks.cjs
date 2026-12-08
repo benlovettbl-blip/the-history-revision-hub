@@ -665,7 +665,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
   const provPill = PROVENANCE_PILL_ROTATION[idxInKt % PROVENANCE_PILL_ROTATION.length];
 
   if (isSecA) {
-    const q1Obj = qs.find((q) => q.type === 'features_4m') || qs[0];
+    const q1Obj = qs.find((q) => /features/i.test(q.type || '')) || qs[0];
     const q2aObj = qs.find((q) => q.type === 'utility_8m') || qs[1];
     const q2bObj = qs.find((q) => q.type === 'followup_4m') || qs[2];
     const extra = WHITECHAPEL_4P_EXTRAS[lesson.id];

@@ -33,6 +33,7 @@ import { renderGcseDoNowPanelHTML, initGcseDoNowEngine } from './gcse_donow_engi
 import { getLessonInfographicCount, getLessonInfographicsSync } from '../infographic_viewer.js';
 import { updateLeitnerBox, generateQuestionId } from '../storage.js';
 import { getSourceTourForAsset } from './source_tour_engine.js';
+import { formatMultiPartExamStemHtml } from './exam_stem_formatter.js';
 
 
 // Canonical Key Stage Taxonomy Constants
@@ -775,38 +776,7 @@ export function getWbThinStripStylesHTML() {
 }
 
 export function cleanStemForStripSummary(rawText) {
-  if (!rawText) return 'Click to open question';
-  let s = String(rawText)
-    .replace(/^Describe two features of[^\n:]+:\s*\n?(?=\s*\(a\))/i, '')
-    .replace(/\s*You may use the following(?:\s+in\s+your\s+answer)?\s*:[\s\S]*$/i, '')
-    .replace(/\s*You must also use information of your own\.?[\s\S]*$/i, '')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\*\*/g, '')
-    .replace(
-      /\s*(?:\[\s*\d+\s*(?:\+\s*\d+\s*)?(?:marks?|m|spag)[^\]]*\]|\(\s*\d+\s*(?:\+\s*\d+\s*)?(?:marks?|spag)[^)]*\))\.?/gi,
-      '',
-    )
-    .replace(/\s*\[\s*\d+\s*(?:\+|marks?|spag)[^\]]*$/i, '')
-    .replace(/\s*\((?:P|Para\s*)\d+\)\s*\.?$/i, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-  s = s
-    .replace(
-      /^(?:Enquiry:|Task\s*\d+[\.:\s-]*|Question\s*\d+(?:\s*\([a-d]\))?[\.:\s-]*|Q\d+(?:\s*\([a-d]\))?[\.:\s-]*|\d+\s*\([a-d]\)[\.:\s-]*|\d+\s*[\.\):]\s+)/i,
-      '',
-    )
-    .trim();
-  if (s && !/[.?!:;]['"”’)\]]*$/.test(s)) {
-    s += '.';
-  }
-  // Format split Edexcel Paper 1 Section A Q1(a) & Q1(b) two-part stems cleanly on two lines
-  if (/^\(a\)\s+Describe one feature/i.test(s) && /\s+\(b\)\s+Describe one feature/i.test(s)) {
-    s = s
-      .replace(/^\(a\)\s+/i, '<strong>1(a)</strong> ')
-      .replace(/\s+\(b\)\s+/i, ' <span style="color:#64748b;font-weight:600;">[2m]</span><br><strong>1(b)</strong> ')
-      + ' <span style="color:#64748b;font-weight:600;">[2m]</span>';
-  }
-  return s || String(rawText).replace(/<[^>]+>/g, ' ').trim();
+  return formatMultiPartExamStemHtml(rawText, { mode: 'strip' });
 }
 
 export function extractEmbeddedStimulusBullets(rawText) {
@@ -3996,9 +3966,10 @@ export function renderLessonLaunchpad({
     });
   }
 
-  // 3. Video Tab (present across 213 / 213 lessons)
+  // 3. Video Tab (only show when at least one released video exists)
+  const releasedVideos = getSortedLessonVideos(videos);
   const hasVideo = Boolean(
-    (videos && videos.length > 0) || (htmlVideo && htmlVideo.trim().length > 0),
+    releasedVideos.length > 0 || (htmlVideo && htmlVideo.trim().length > 0),
   );
   if (hasVideo) {
     tabs.push({

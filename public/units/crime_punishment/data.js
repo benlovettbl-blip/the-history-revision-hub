@@ -23464,10 +23464,10 @@ const crimePunishmentData = {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of housing and poor relief in Whitechapel, c1870–c1900: (a) Describe one feature of the Peabody Estate. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks] (c) Describe one feature of sweated trades (such as tailoring or matchbox making) in Whitechapel. [2 marks]",
+            "question": "Q1. Describe one feature of each aspect of housing and poor relief in Whitechapel, c1870–c1900: (a) Describe one feature of the Peabody Estate. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks] (c) Describe one feature of sweated trades (such as tailoring or matchbox making) in Whitechapel. [2 marks]",
             "features": [
               {
                 "name": "The 1881 Peabody Estate (Royal Mint Street)",
@@ -25014,10 +25014,10 @@ const crimePunishmentData = {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]",
+            "question": "Q1. Describe one feature of each aspect of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]",
             "features": [
               {
                 "name": "Common Lodging Houses (\"Doss-Houses\")",
@@ -26563,10 +26563,10 @@ const crimePunishmentData = {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs made Whitechapel difficult to police, c1870–c1900. [2 marks]",
+            "question": "Q1. Describe one feature of each aspect of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs made Whitechapel difficult to police, c1870–c1900. [2 marks]",
             "features": [
               {
                 "name": "Work of an H Division ‘Beat Constable’",
@@ -28177,10 +28177,10 @@ const crimePunishmentData = {
         "questions": [
           {
             "tariff": "6 marks",
-            "type": "features_4m",
+            "type": "features_6m",
             "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of responses to the Whitechapel murders in 1888: (a) Describe one feature of CID investigative policing techniques in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee. [2 marks] (c) Describe one feature of the rivalry between the Metropolitan Police and the City of London Police in 1888. [2 marks]",
+            "question": "Q1. Describe one feature of each aspect of responses to the Whitechapel murders in 1888: (a) Describe one feature of CID investigative policing techniques in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee. [2 marks] (c) Describe one feature of the rivalry between the Metropolitan Police and the City of London Police in 1888. [2 marks]",
             "features": [
               {
                 "name": "CID Investigative Policing Techniques in 1888",

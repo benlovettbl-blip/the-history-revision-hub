@@ -798,7 +798,7 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum, eraMeta) {
   }));
 
   if (isSecA) {
-    const q1 = qs.find((q) => q.type === 'features_4m' || q.marks === 4) || {};
+    const q1 = qs.find((q) => /features/i.test(q.type || '') || q.marks === 6 || q.marks === 4) || {};
     const q2a = qs.find((q) => q.type === 'utility_8m' || q.marks === 8) || {};
     const q2b = qs.find((q) => q.type === 'followup_4m') || qs[2] || {};
     const feats = q1.features || [];

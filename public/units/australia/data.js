@@ -1103,100 +1103,34 @@ export default {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Back in London, eighteenth-century European property law judged land ownership by iron ploughs, stone walls, fences and permanent towns. Relying on Cook’s misleading journal notes calling First Nations peoples primitive nomads, British lawyers declared Australia <em>terra nullius</em>. That Latin legal phrase meant \"land belonging to nobody\".</p>\n<p class=\"prose-p\">By claiming Indigenous clans did not farm or own their homelands, London erased 65,000 years of lawful care on paper. Unlike in North America, the British Crown left no treaties signed with Indigenous clan elders. One false Latin label stripped First Nations peoples of legal land rights for the next two centuries.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 8 Conceptual Clash",
-            "title": "65,000 Years of First Nations Connection ↔ Cook's Broken 1768 Orders ↔ The Legal Fiction of Terra Nullius",
-            "default_index": 2,
-            "caption": "Slide or click across the three positions to see how British colonial law erased 65,000 years of First Nations sovereignty without signing a single treaty.",
-            "stops": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Two Claims to One Continent • 1770",
+            "title": "First Nations Stewardship vs Terra Nullius",
+            "sides": {
+              "a": "65,000 Years of Stewardship",
+              "b": "British Legal Fiction"
+            },
+            "rows": [
               {
-                "short_label": "1. First Nations Law",
-                "label": "65,000 Years of First Nations Custodianship & Sovereignty",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.18)",
-                "summary": "Over 250 distinct First Nations cared for ancestral Country through Songlines, customary law, seasonal movement, and skilled fire-stick land management.",
-                "traits": [
-                  {
-                    "category": "Sovereign Nations",
-                    "glyph": "people",
-                    "value": "250+ Distinct Language Groups"
-                  },
-                  {
-                    "category": "Land Care",
-                    "glyph": "language",
-                    "value": "Fire-Stick Farming & Yam Beds"
-                  },
-                  {
-                    "category": "Sacred Law",
-                    "glyph": "church",
-                    "value": "Songlines & Boundary Protocols"
-                  },
-                  {
-                    "category": "True Status",
-                    "glyph": "law",
-                    "value": "Inhabited & Governed Continent"
-                  }
-                ]
+                "criterion": "Land Care",
+                "a": "Over 250 language groups managed Country through seasonal firestick burning, fish traps, and songlines.",
+                "b": "British officials judged land \"unowned\" because they saw no European ploughs or fences."
               },
               {
-                "short_label": "2. 1768 Consent Orders",
-                "label": "Admiralty Secret Instructions (July 1768 – August 1770)",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "summary": "Cook's locked 1768 Admiralty orders explicitly instructed him to claim new lands 'with the consent of the natives'—an order he broke on Possession Island.",
-                "traits": [
-                  {
-                    "category": "Written Rule",
-                    "glyph": "law",
-                    "value": "Seek 'Consent of the Natives'"
-                  },
-                  {
-                    "category": "Botany Bay (Apr 1770)",
-                    "glyph": "people",
-                    "value": "Gweagal Clearly Defended Shore"
-                  },
-                  {
-                    "category": "Possession Is. (Aug 1770)",
-                    "glyph": "leader",
-                    "value": "Flag Raised Without Negotiation"
-                  },
-                  {
-                    "category": "Cook's Report",
-                    "glyph": "language",
-                    "value": "Dismissed Clans as Unfarming"
-                  }
-                ]
+                "criterion": "1770 Orders",
+                "a": "Secret Admiralty orders told Captain Cook to take land only \"with the consent of the natives\".",
+                "b": "Joseph Banks dismissed locals as scattered wanderers and Cook claimed New South Wales without any treaty."
               },
               {
-                "short_label": "3. Terra Nullius Myth",
-                "label": "The Legal Fiction of Terra Nullius ('Nobody's Land', 1770–1992)",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "summary": "Using narrow European property rules demanding fences, iron ploughs, and stone towns, British jurists declared Australia legally unowned—signing zero treaties.",
-                "traits": [
-                  {
-                    "category": "European Test",
-                    "glyph": "law",
-                    "value": "Demanded Fences & Iron Ploughs"
-                  },
-                  {
-                    "category": "Treaties Signed",
-                    "glyph": "language",
-                    "value": "Zero Treaties (Unlike NZ & US)"
-                  },
-                  {
-                    "category": "Human Impact",
-                    "glyph": "people",
-                    "value": "Two Centuries of Dispossession"
-                  },
-                  {
-                    "category": "Legal Overturn",
-                    "glyph": "leader",
-                    "value": "Demolished by 1992 Mabo Ruling"
-                  }
-                ]
+                "criterion": "Long Legacy",
+                "a": "Continuous spiritual, legal, and ecological ties bound communities to Country.",
+                "b": "Terra nullius (\"nobody’s land\") erased Indigenous sovereignty in British courts for 222 years."
               }
-            ]
+            ],
+            "outcome": "By calling a managed, populated continent empty, Britain justified seizing land without treaty or payment.",
+            "discussion_prompt": "How did Cook’s 1770 claim on Possession Island break his own secret Admiralty instructions?",
+            "prose_hash": "ae679d62539a"
           }
         }
       ],
@@ -2766,105 +2700,37 @@ export default {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For decades, British courts punished convicted offenders by shipping them across the Atlantic to work on North American plantations. That outlet slammed shut in 1783 with the loss of American colonies after the War of Independence. Meanwhile, Britain’s harsh Bloody Code punished over two hundred minor thefts, packing county jails to bursting.</p>\n<p class=\"prose-p\">Desperate officials crammed thousands of prisoners into old dismasted warships—rotting Thames hulks converted into floating prisons along London’s river. Deadly typhus fever and filthy overcrowding soon swept through the damp wooden holds. To clear the Thames crisis, Prime Minister William Pitt ordered a remote new convict colony at Botany Bay.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Causal Mechanism",
-            "title": "Why Britain Chose Botany Bay (1783–1787): American Independence, The Bloody Code & Thames Prison Hulks",
-            "default_index": 0,
-            "caption": "Click each step to trace how losing the Thirteen Colonies and overcrowding on rotting Thames prison hulks drove Parliament to send the First Fleet 15,000 miles to Australia.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Imperial Pressure Valve • 1783–1788",
+            "title": "Why Britain Sent Convicts to Botany Bay",
+            "nodes": [
               {
-                "tab_label": "1. 1783 US Loss",
-                "title": "American Independence Closes Convict Transportation",
-                "dates": "1776–1783 • Atlantic Crisis",
-                "badge": "Route Closed",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Pre-1776 System",
-                    "value": "~50,000 Convicts Sent to America"
-                  },
-                  {
-                    "label": "1783 Treaty",
-                    "value": "Independent USA Refuses Convicts"
-                  },
-                  {
-                    "label": "Immediate Effect",
-                    "value": "Thousands Backlogged in British Jails"
-                  }
-                ],
-                "takeaway": "Defeat in the American Revolutionary War suddenly shut off the penal safety valve Britain had relied upon for over sixty years."
+                "date": "1783",
+                "title": "Loss of American Colonies",
+                "detail": "US independence closed Maryland and Virginia ports where Britain had dumped convicts for decades.",
+                "hinge": "Harsh sentences kept piling up with nowhere overseas left."
               },
               {
-                "tab_label": "2. Bloody Code",
-                "title": "Urban Poverty & Britain's Harsh 'Bloody Code'",
-                "dates": "1780s • Georgian Britain",
-                "badge": "Overflowing Jails",
-                "color": "#7c3aed",
-                "bg_color": "rgba(124, 58, 237, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Harsh Statutes",
-                    "value": "200+ Capital Property Offences"
-                  },
-                  {
-                    "label": "Typical Crimes",
-                    "value": "Petty Theft of Bread, Cloth or Tools"
-                  },
-                  {
-                    "label": "Sentences",
-                    "value": "7 Years, 14 Years or Life Exile"
-                  }
-                ],
-                "takeaway": "Rapid urban growth and harsh property laws filled county prisons with poor, mostly young urban offenders rather than hardened violent criminals."
+                "date": "1780s",
+                "title": "The Bloody Code Fills Jails",
+                "detail": "Over 200 crimes carried death, yet judges transported thousands for petty thefts like shoes or silk.",
+                "hinge": "County prisons overflowed fast, forcing temporary floating cages."
               },
               {
-                "tab_label": "3. Prison Hulks",
-                "title": "Disease & Overcrowding on Thames Prison Hulks",
-                "dates": "1776–1786 • Thames & Portsmouth",
-                "badge": "Public Health Crisis",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Floating Prisons",
-                    "value": "Dismasted Warships Moored in Rivers"
-                  },
-                  {
-                    "label": "Deadly Conditions",
-                    "value": "Chains, Damp Holds & Typhus ('Gaol Fever')"
-                  },
-                  {
-                    "label": "Political Fear",
-                    "value": "MPs Feared Contagion & Escapes"
-                  }
-                ],
-                "takeaway": "Rotting river hulks along the Thames and at Portsmouth turned a sentencing backlog into a visible, deadly scandal right beside London."
+                "date": "Crisis",
+                "title": "Rotting Thames Prison Hulks",
+                "detail": "Disused warships in the Thames crammed chained prisoners into stinking, typhus-ridden holds.",
+                "hinge": "Lord Sydney sought a distant, permanent penal colony."
               },
               {
-                "tab_label": "4. Botany Bay",
-                "title": "William Pitt's 1786 Botany Bay Decision",
-                "dates": "August 1786 – May 1787",
-                "badge": "Penal Colony Founded",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Prime Minister",
-                    "value": "William Pitt the Younger Approves Plan"
-                  },
-                  {
-                    "label": "Dual Purpose",
-                    "value": "Exile Convicts & Gain Pacific Naval Base"
-                  },
-                  {
-                    "label": "May 1787",
-                    "value": "Arthur Phillip Sails with 11 Ships"
-                  }
-                ],
-                "takeaway": "Botany Bay solved Britain's prison crisis by banishing convicts 15,000 miles away while staking a permanent British strategic foothold in the Pacific."
+                "date": "1787–1788",
+                "title": "First Fleet to Sydney Cove",
+                "detail": "Eleven ships under Arthur Phillip carried 736 convicts to Botany Bay, settling Sydney Cove in January 1788."
               }
-            ]
+            ],
+            "discussion_prompt": "Was Botany Bay chosen mainly to punish criminals or empty overflowing Thames hulks?",
+            "prose_hash": "8de3d4da2fa2"
           }
         },
         {
@@ -4954,100 +4820,34 @@ export default {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In November 1789, Governor Phillip ordered marines to kidnap Wangal warrior Woollarawarre Bennelong from Manly beach. Held under guard at Sydney’s Government House, Bennelong quickly mastered English before escaping back to his clan. Even so, he later chose diplomacy to mediate between grieving Indigenous Eora clans and Phillip.</p>\n<p class=\"prose-p\">In late 1792, Bennelong sailed to England with Phillip, arriving in London in 1793 where accounts reported he met King George III. When he returned to Sydney in 1795, however, harsh new British officials shunned him while frontier violence strained clan ties. Rejected by colonists and isolated from home life, Bennelong died painfully trapped between two worlds.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 8 Responses to Invasion",
-            "title": "Caught Between Two Worlds (1789–1802): Bennelong's Cross-Cultural Diplomacy ↔ Tragic Alienation ↔ Pemulwuy's Armed Resistance",
-            "default_index": 1,
-            "caption": "Slide or click across the three viewpoints to compare how Eora leaders Woollarawarre Bennelong and Pemulwuy responded to the British invasion of Sydney Country.",
-            "stops": [
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Two Eora Responses • 1788–1802",
+            "title": "Diplomacy vs Armed Resistance in Sydney",
+            "sides": {
+              "a": "Bennelong: Diplomacy & Cost",
+              "b": "Pemulwuy: Guerrilla Resistance"
+            },
+            "rows": [
               {
-                "short_label": "1. Bennelong: Envoy",
-                "label": "Woollarawarre Bennelong: Forced Capture & Diplomacy (1789–1793)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.18)",
-                "summary": "Kidnapped on Governor Phillip's orders in 1789, Wangal elder Bennelong learned English, mediated talks, and sailed to London in 1792–1793 seeking mutual respect.",
-                "traits": [
-                  {
-                    "category": "Clan & Country",
-                    "glyph": "people",
-                    "value": "Senior Wangal Man of the Eora"
-                  },
-                  {
-                    "category": "Nov 1789",
-                    "glyph": "leader",
-                    "value": "Seized at Manly Cove by Marines"
-                  },
-                  {
-                    "category": "Diplomatic Role",
-                    "glyph": "language",
-                    "value": "Translator & Envoy to London (1793)"
-                  },
-                  {
-                    "category": "Strategic Aim",
-                    "glyph": "law",
-                    "value": "Negotiate Coexistence Through Kinship"
-                  }
-                ]
+                "criterion": "Strategy",
+                "a": "After capture in 1789, Bennelong learned English, brokered parleys with Governor Phillip, and sailed to London.",
+                "b": "Bidjigal warrior Pemulwuy led twelve years of raids (1790–1802) burning farms and spearing supply parties."
               },
               {
-                "short_label": "2. Between Worlds",
-                "label": "Trapped Between Two Worlds: Broken Colonial Promises (1795–1813)",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "summary": "After returning from England in 1795 onto land ravaged by 1789 smallpox and expanding farms, Bennelong was patronised by British officials and isolated between two worlds.",
-                "traits": [
-                  {
-                    "category": "1789 Backdrop",
-                    "glyph": "people",
-                    "value": "Gal-galla Smallpox Killed 50–70%"
-                  },
-                  {
-                    "category": "British Attitude",
-                    "glyph": "clothes",
-                    "value": "Demanded Assimilation, Denied Rights"
-                  },
-                  {
-                    "category": "Land Loss",
-                    "glyph": "law",
-                    "value": "Farms Cleared Sacred Eora Country"
-                  },
-                  {
-                    "category": "Human Cost",
-                    "glyph": "language",
-                    "value": "Diplomacy Could Not Halt Invasion"
-                  }
-                ]
+                "criterion": "Outcome",
+                "a": "Returned to Sydney caught between two worlds, rejected by white society and estranged from kin.",
+                "b": "Shot dead by British settlers in 1802, his severed head sent to Joseph Banks in London."
               },
               {
-                "short_label": "3. Pemulwuy: War",
-                "label": "Pemulwuy: Bidjigal 'Rainbow Warrior' & Frontier War (1790–1802)",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "summary": "Rejecting compromise, Bidjigal elder Pemulwuy united Sydney Basin clans in a 12-year guerrilla war, burning settler crops and attacking Parramatta before his 1802 assassination.",
-                "traits": [
-                  {
-                    "category": "Clan & Role",
-                    "glyph": "people",
-                    "value": "Bidjigal Elder & Karadji (Cleverman)"
-                  },
-                  {
-                    "category": "Tactics",
-                    "glyph": "language",
-                    "value": "Crop Raids & Guerrilla Ambushes"
-                  },
-                  {
-                    "category": "March 1797",
-                    "glyph": "leader",
-                    "value": "Led 100 Warriors at Parramatta"
-                  },
-                  {
-                    "category": "1801–1802",
-                    "glyph": "law",
-                    "value": "Outlawed by Gov. King & Shot (1802)"
-                  }
-                ]
+                "criterion": "Significance",
+                "a": "Showed Aboriginal leaders tried skilled cross-cultural diplomacy before conflict hardened.",
+                "b": "Demonstrated fierce, coordinated resistance that challenged the Frontier Myth."
               }
-            ]
+            ],
+            "outcome": "Both paths faced brutal colonial reality: neither Bennelong’s diplomacy nor Pemulwuy’s arms halted European seizure of Eora land.",
+            "discussion_prompt": "Why is remembering both Bennelong and Pemulwuy essential for understanding early Sydney?",
+            "prose_hash": "4bf8336c0881"
           }
         },
         {
@@ -9009,105 +8809,35 @@ export default {
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> After 1901 Federation, laws denied First Nations peoples full citizenship rights in their own homelands. State boards also forcibly removed Indigenous children from their families, creating the lifelong trauma of the Stolen Generations. On 26 January 1938 in Sydney, activists staged a Day of Mourning protesting 150 years of dispossession.</p>\n<p class=\"prose-p\">Later, Torres Strait Islander Eddie Mabo fought a ten-year court battle for his ancestral Meriam island gardens. Through its historic 1992 Mabo decision, Australia’s High Court recognised Indigenous Native Title in law. Over two centuries after Cook’s flag on Possession Island, Australian courts finally overturned the colonial myth of <em>terra nullius</em>.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 8 Long-Term Legacy",
-            "title": "From Exclusion to Legal Reckoning (1901–1992): White Australia, Stolen Generations, 1938 Day of Mourning & The Mabo Decision",
-            "default_index": 0,
-            "caption": "Click each milestone to trace how First Nations campaigners challenged colonial exclusion and overturned the 200-year myth of terra nullius.",
-            "items": [
+            "layout": "continuity",
+            "placement": "stage",
+            "eyebrow": "Struggle for Rights • 1901–1992",
+            "title": "From Exclusion to the Mabo Ruling",
+            "shift_nodes": [
               {
-                "tab_label": "1. 1901 Federation",
-                "title": "1901 Federation & The White Australia Policy",
-                "dates": "1 January 1901 • Commonwealth Founded",
-                "badge": "Constitutional Exclusion",
-                "color": "#64748b",
-                "bg_color": "rgba(100, 116, 139, 0.18)",
-                "metrics": [
-                  {
-                    "label": "1901 Constitution",
-                    "value": "Excluded First Nations from Census"
-                  },
-                  {
-                    "label": "Voting & Rights",
-                    "value": "Denied Equal Federal Citizenship"
-                  },
-                  {
-                    "label": "1901 Restriction Act",
-                    "value": "50-Word Dictation Test Bars Migrants"
-                  }
-                ],
-                "takeaway": "When the six colonies united in 1901, the new democratic Commonwealth locked out non-European migrants and excluded Australia's First Peoples."
+                "date": "1901",
+                "title": "Federation Excludes First Nations",
+                "detail": "Australia’s constitution excluded Aboriginal people from the national census and federal voting rights."
               },
               {
-                "tab_label": "2. Stolen Children",
-                "title": "'Protection' Boards & The Stolen Generations",
-                "dates": "Late 1800s – 1970s • State Removals",
-                "badge": "Forced Assimilation",
-                "color": "#b91c1c",
-                "bg_color": "rgba(185, 28, 28, 0.2)",
-                "metrics": [
-                  {
-                    "label": "State Laws",
-                    "value": "Forcibly Removed Aboriginal Children"
-                  },
-                  {
-                    "label": "Institutions",
-                    "value": "Banned Languages, Kinship & Culture"
-                  },
-                  {
-                    "label": "Lasting Trauma",
-                    "value": "Intergenerational Grief Across Families"
-                  }
-                ],
-                "takeaway": "State governments used 'protection' laws to tear thousands of Indigenous children from their parents in a deliberate effort to erase First Nations culture."
+                "date": "1910s–1970s",
+                "title": "Stolen Generations Policy",
+                "detail": "State protectors forcibly removed tens of thousands of mixed-heritage children to erase Indigenous identity."
               },
               {
-                "tab_label": "3. 1938 Mourning",
-                "title": "The 1938 Day of Mourning & Citizen Rights Protest",
-                "dates": "26 January 1938 • Australian Hall, Sydney",
-                "badge": "Civil Rights Milestone",
-                "color": "#d97706",
-                "bg_color": "rgba(217, 119, 6, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Key Leaders",
-                    "value": "Jack Patten, William Ferguson & Cooper"
-                  },
-                  {
-                    "label": "150th Anniversary",
-                    "value": "Marked 1788 as Dispossession, Not Pride"
-                  },
-                  {
-                    "label": "Core Demand",
-                    "value": "Full Citizen Status & Equal Laws"
-                  }
-                ],
-                "takeaway": "As official parades celebrated 150 years since the First Fleet, Aboriginal leaders gathered in Sydney to launch the modern national civil rights movement."
+                "date": "1938",
+                "title": "Day of Mourning Protest",
+                "detail": "Aboriginal leaders William Cooper and Jack Patten marched in Sydney demanding full citizenship and equality."
               },
               {
-                "tab_label": "4. 1992 Mabo Ruling",
-                "title": "Eddie Koiki Mabo & The 1992 High Court Decision",
-                "dates": "3 June 1992 • High Court of Australia",
-                "badge": "Terra Nullius Overturned",
-                "color": "#059669",
-                "bg_color": "rgba(5, 150, 105, 0.18)",
-                "metrics": [
-                  {
-                    "label": "Lead Plaintiff",
-                    "value": "Meriam Campaigner Eddie Koiki Mabo"
-                  },
-                  {
-                    "label": "Historic Verdict",
-                    "value": "Rejected Terra Nullius as False"
-                  },
-                  {
-                    "label": "Legal Legacy",
-                    "value": "Recognised Indigenous Native Title"
-                  }
-                ],
-                "takeaway": "After a ten-year legal battle, the High Court ruled that First Nations peoples held customary ownership before 1788—finally demolishing terra nullius."
+                "date": "1992",
+                "title": "Mabo High Court Victory",
+                "detail": "Eddie Mabo’s ten-year legal battle struck down terra nullius and recognised native title on Mer Island."
               }
-            ]
+            ],
+            "continuity_anchor": "Across ninety-one years of exclusion and child removal, First Nations survival and legal activism steadily overturned terra nullius.",
+            "discussion_prompt": "Why was Eddie Mabo’s victory in 1992 a turning point in Australian law, not just symbolic recognition?",
+            "prose_hash": "913068322f96"
           }
         }
       ],

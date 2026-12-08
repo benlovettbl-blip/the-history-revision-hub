@@ -143,6 +143,10 @@ const VALID_TASK_TYPES = new Set([
   'historical_interpretations',
   'short_answer',
   'two_sided_argument',
+  'source_clues',
+  'historical_explanation',
+  'evaluative_essay',
+  'big_question',
 ]);
 
 NON_GCSE_UNITS.forEach((unitId) => {

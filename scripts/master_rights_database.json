@@ -14168,6 +14168,54 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_Loos-Hulluch_trench_system_July_1917.jpg",
           "asset_path": "/images/great_war_part2/gw2_l2_b1_aerial_trench_system_loos_1917.jpg"
+        },
+        {
+          "unit_id": "edexcel_medicine",
+          "lesson_num": 1,
+          "lesson_title": "KT1: Medicine in Medieval England, c1250–c1500",
+          "source_id": "Workbook Cover (KT1)",
+          "artifact_title": "Plague Sufferers Covered in Buboes (Toggenburg Bible, Lichtensteig, Switzerland)",
+          "date": "1411",
+          "creator": "Chaplain Dietrich of Lichtensteig (Scribe) & Anonymous Swiss Illuminator",
+          "repository": "Kupferstichkabinett, Staatliche Museen zu Berlin / Wikimedia Commons",
+          "accession_id": "Kupferstichkabinett Berlin MS 78 E 1, fol. 42v",
+          "rights_status": "Public Domain (1411 Medieval Illuminated Manuscript)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Egyptian_plague_of_boils_in_the_Toggenburg_Bible.jpg",
+          "asset_path": "/units/edexcel_medicine/assets/authentic_medieval.jpg",
+          "visual_inspection_verified": "Verified via read_file: Toggenburg Bible (1411) miniature showing two boil-covered sufferers in bed as a bearded figure scatters ashes in the blue sky above."
+        },
+        {
+          "unit_id": "edexcel_medicine",
+          "lesson_num": 6,
+          "lesson_title": "KT2: The Medical Renaissance in England, c1500–c1700",
+          "source_id": "Workbook Cover (KT2)",
+          "artifact_title": "Prima Musculorum Tabula (First Plate of the Muscles), De Humani Corporis Fabrica Libri Septem, p. 170",
+          "date": "1543",
+          "creator": "Andreas Vesalius (woodcut attributed to Jan Stefan van Calcar / Workshop of Titian)",
+          "repository": "Wellcome Collection, London / Wikimedia Commons",
+          "accession_id": "De humani corporis fabrica (Basel: Johannes Oporinus, 1543), p. 170",
+          "rights_status": "Public Domain (1543 Printed Woodcut)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_p170.jpg",
+          "asset_path": "/units/edexcel_medicine/assets/authentic_renaissance.jpg",
+          "visual_inspection_verified": "Verified via read_file: woodcut plate titled ANDREAE VESALII BRUXELLENSIS PRIMA MUSCULORUM TABULA (p. 170) showing an anatomical flayed muscle figure standing before a classical landscape."
+        },
+        {
+          "unit_id": "edexcel_medicine",
+          "lesson_num": 21,
+          "lesson_title": "KT5: The British Sector of the Western Front, 1914–18",
+          "source_id": "Workbook Cover (KT5)",
+          "artifact_title": "We Are Making a New World (Oil on Canvas)",
+          "date": "1918",
+          "creator": "Paul Nash (1889–1946)",
+          "repository": "Imperial War Museums, London",
+          "accession_id": "Art.IWM ART 1146",
+          "rights_status": "Public Domain (Official British War Memorials Committee Commission; creator died 1946)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.iwm.org.uk/collections/item/object/205193892",
+          "asset_path": "/units/edexcel_medicine/assets/authentic_western_front.jpg",
+          "visual_inspection_verified": "Verified via read_file: Paul Nash 1918 oil painting We Are Making a New World depicting shattered leafless tree trunks, mud mounds, and a white sun rising over blood-red clouds."
         }
       ],
       "exam_board": "Pearson Edexcel GCSE (9–1) Option 11",
@@ -56086,6 +56134,23 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:The_Central_Criminal_Court,_Old_Bailey_-_geograph.org.uk_-_5923124.jpg",
           "asset_path": "/images/crime_punishment/cinema/kt4_old_bailey_exterior.jpg",
           "caption": "Columns, carved pediment inscription, and gilded dome of the Central Criminal Court (Old Bailey) in London."
+        },
+        {
+          "unit_id": "crime_punishment",
+          "lesson_num": 10,
+          "lesson_id": "lesson_3_2",
+          "lesson_title": "KT 3.2: Ending Witchcraft Prosecutions (1736) & The Tolpuddle Martyrs (1834–36)",
+          "source_id": "Narrative Plate 2 / Lesson 3.2 Cameo",
+          "artifact_title": "Ancient sycamore tree on the village green at Tolpuddle, Dorset beneath which George Loveless and five farm labourers met in 1833–34",
+          "date": "2009-11-19",
+          "creator": "Gillian Moy",
+          "repository": "Geograph Britain and Ireland / Wikimedia Commons",
+          "accession_id": "Geograph #1592486 (File:The_Green_at_Tolpuddle_-_geograph.org.uk_-_1592486.jpg)",
+          "rights_status": "CC BY-SA 2.0 (Creative Commons Attribution-Share Alike 2.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Green_at_Tolpuddle_-_geograph.org.uk_-_1592486.jpg",
+          "asset_path": "/images/crime_punishment/q09_cp_tolpuddle_sycamore_tree.jpg",
+          "visual_inspection_verified": "Verified via read_file: photograph of the Tolpuddle Martyrs Sycamore Tree on Tolpuddle village green, Dorset, with thatched cottage and roadside plaque."
         }
       ]
     },

@@ -3136,7 +3136,7 @@ window.UNIT_DATA = {
                 "badge": "Public Shock",
                 "color": "#dc2626",
                 "title": "Americans Tired of Gang Warfare",
-                "prose": "Instead of emptying prisons, Prohibition enriched violent syndicates, corrupted police, and turned millions of ordinary drinkers into cynical lawbreakers."
+                "prose": "Instead of emptying prisons, Prohibition enriched violent crime gangs, corrupted police, and turned millions of ordinary drinkers into cynical lawbreakers."
               },
               {
                 "tab_label": "3. Tax Revenue",

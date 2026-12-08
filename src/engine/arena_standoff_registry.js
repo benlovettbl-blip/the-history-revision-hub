@@ -118,6 +118,37 @@ export const ARENA_STANDOFF_REGISTRY = {
   aqa_norman_england: AQA_NORMAN_ENGLAND_STANDOFFS,
 };
 
+function normalizeStandoffPair(raw, lesson) {
+  if (!raw || typeof raw !== 'object') return raw;
+  if (raw.roleA && raw.roleB) return raw;
+  const sideA = raw.left || raw.side_a;
+  const sideB = raw.right || raw.side_b;
+  if (sideA && sideB) {
+    const toRole = (side, fallbackLabel) => {
+      const name = side.name || side.label || fallbackLabel;
+      const title = side.title || side.label || '';
+      const pts = Array.isArray(side.points) ? side.points.filter(Boolean) : [];
+      const objective = side.objective || (pts.length > 0 ? pts.join(' • ') : (title || name));
+      const starter = side.starter || (pts[0] ? `&ldquo;The strongest evidence supports ${title || name}: ${pts[0]}&rdquo;` : `&ldquo;The evidence proves ${title || name} was decisive because...&rdquo;`);
+      return {
+        name,
+        title,
+        objective,
+        starter,
+        keyTerms: side.keyTerms || [],
+      };
+    };
+    return {
+      ...raw,
+      title: raw.title || raw.prompt || lesson?.title || 'Historical Debate',
+      subtitle: raw.subtitle || lesson?.title || '',
+      roleA: toRole(sideA, 'Perspective A'),
+      roleB: toRole(sideB, 'Perspective B'),
+    };
+  }
+  return raw;
+}
+
 /**
  * Retrieves the curated Standoff duel pair for a given unit and lesson.
  * Falls back to an academically rigorous Causal / Historiographical debate if uncurated.
@@ -130,19 +161,19 @@ export function getArenaStandoffPair(unitId, lessonId, lesson) {
   const unitRegistry = ARENA_STANDOFF_REGISTRY[normUnit];
   if (unitRegistry) {
     if (unitRegistry[normLesson]) {
-      return unitRegistry[normLesson];
+      return normalizeStandoffPair(unitRegistry[normLesson], lesson);
     }
     // Try matching numeric index (e.g. lesson_1 from 1)
     const numMatch = normLesson.match(/\d+/);
     if (numMatch) {
       const numKey = 'lesson_' + numMatch[0];
-      if (unitRegistry[numKey]) return unitRegistry[numKey];
+      if (unitRegistry[numKey]) return normalizeStandoffPair(unitRegistry[numKey], lesson);
     }
     // Try matching formatted key e.g. lesson_1_1
     const ktMatch = normLesson.match(/\d+[\._]\d+/);
     if (ktMatch) {
       const formattedKt = 'lesson_' + ktMatch[0].replace('.', '_');
-      if (unitRegistry[formattedKt]) return unitRegistry[formattedKt];
+      if (unitRegistry[formattedKt]) return normalizeStandoffPair(unitRegistry[formattedKt], lesson);
     }
   }
 

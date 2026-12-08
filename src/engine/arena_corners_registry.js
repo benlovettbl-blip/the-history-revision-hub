@@ -146,9 +146,29 @@ export function getArenaCornersData(unitId, lessonId, lesson) {
     }
 
     if (entry && entry.corners && entry.corners.length >= 4) {
+      const palette = [
+        { corner: 'Corner 1', location: 'Front Left', color: '#dc2626', bg: '#fef2f2', border: '#fca5a5', badgeBg: '#fee2e2' },
+        { corner: 'Corner 2', location: 'Front Right', color: '#2563eb', bg: '#eff6ff', border: '#93c5fd', badgeBg: '#dbeafe' },
+        { corner: 'Corner 3', location: 'Back Left', color: '#d97706', bg: '#fffbeb', border: '#fcd34d', badgeBg: '#fef3c7' },
+        { corner: 'Corner 4', location: 'Back Right', color: '#059669', bg: '#ecfdf5', border: '#6ee7b7', badgeBg: '#d1fae5' },
+      ];
+      const normalizedCorners = entry.corners.map((c, idx) => {
+        const pal = palette[idx % palette.length];
+        if (c && c.title && c.detail && c.color && c.location) return c;
+        const rawStmt = (c && (c.statement || c.detail || c.title)) || '';
+        return {
+          ...pal,
+          ...c,
+          corner: (c && c.corner && c.corner.length > 2) ? c.corner : pal.corner,
+          location: (c && c.location) || pal.location,
+          color: (c && c.color) || pal.color,
+          title: (c && c.title) || (c && c.label && c.label.length > 2 ? c.label : `Position ${c?.label || idx + 1}`),
+          detail: (c && c.detail) || rawStmt,
+        };
+      });
       return {
-        enquiry: entry.enquiry,
-        cornerItems: entry.corners
+        enquiry: entry.enquiry || entry.title || lesson?.enquiry_question || lesson?.enquiryQuestion || lesson?.title || 'Which historical factor mattered most?',
+        cornerItems: normalizedCorners
       };
     }
   }

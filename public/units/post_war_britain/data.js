@@ -432,100 +432,29 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside her home at 62 Nelson Street in Manchester in October 1903, widow Emmeline Pankhurst met with her daughters to launch a bolder campaign. MPs had ignored polite petitions for forty years. Together they founded the Women’s Social and Political Union (WSPU) under the motto \"Deeds, not words\".</p><p class=\"prose-p\">When a London newspaper mocked WSPU campaigners as \"Suffragettes\", members proudly adopted the name. Organised like a disciplined army, Suffragettes heckled Liberal ministers, chained themselves to iron railings, and disrupted political meetings. Their direct action kept votes for women on Britain’s front pages.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 9 Historical Interpretations",
-            "title": "Winning Votes for Women: NUWSS Persuasion [Fawcett] ↔ WSPU 'Deeds, Not Words' [Pankhurst] ↔ 1914–18 Wartime Work",
-            "default_index": 1,
-            "caption": "Slide or click across the three positions to judge whether peaceful Suffragists, militant Suffragettes, or First World War munitions service won the 1918 vote.",
-            "stops": [
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Democratic Campaign • 1897–1918",
+            "title": "How Women Won the Vote by 1918",
+            "cards": [
               {
-                "short_label": "1. NUWSS Persuasion",
-                "label": "Constitutional Campaigning: Fawcett’s NUWSS ('The Modern View')",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "summary": "Many modern historians argue Millicent Fawcett’s 50,000+ law-abiding Suffragists built deep cross-party backing and an electoral alliance with Labour without alienating undecided MPs.",
-                "traits": [
-                  {
-                    "category": "Core Strategy",
-                    "glyph": "law",
-                    "value": "Peaceful Petitions, Marches & Lobbying MPs"
-                  },
-                  {
-                    "category": "Scale by 1914",
-                    "glyph": "people",
-                    "value": "Over 50,000 Members in 400+ Branches"
-                  },
-                  {
-                    "category": "Political Lever",
-                    "glyph": "leader",
-                    "value": "1912 Election Fighting Fund Backing Labour"
-                  },
-                  {
-                    "category": "Key Limitation",
-                    "glyph": "language",
-                    "value": "Easy for Newspapers & Asquith to Ignore"
-                  }
-                ]
+                "badge": "NUWSS • 1897",
+                "title": "Fawcett’s Peaceful Persuasion",
+                "summary": "Millicent Fawcett’s Suffragists organised marches, petitions, and MPs’ pledges to prove women deserved citizenship."
               },
               {
-                "short_label": "2. WSPU Militancy",
-                "label": "Militant Direct Action: Pankhurst’s WSPU ('Deeds, Not Words')",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "summary": "Founded in Manchester in 1903, Emmeline Pankhurst’s Suffragettes smashed windows, chained themselves to railings, and endured hunger strikes—forcing votes for women onto every front page.",
-                "traits": [
-                  {
-                    "category": "Core Tactics",
-                    "glyph": "leader",
-                    "value": "Railings, Window-Smashing & Arson (1912–14)"
-                  },
-                  {
-                    "category": "Prison Ordeal",
-                    "glyph": "people",
-                    "value": "Holloway Hunger Strikes & Forced Feeding"
-                  },
-                  {
-                    "category": "Traditional View",
-                    "glyph": "language",
-                    "value": "Heroic Shock Tactics Broke Political Apathy"
-                  },
-                  {
-                    "category": "Backlash Risk",
-                    "glyph": "law",
-                    "value": "Gave Anti-Suffrage MPs Excuse to Delay Bills"
-                  }
-                ]
+                "badge": "WSPU • 1903",
+                "title": "Pankhursts: \"Deeds, Not Words\"",
+                "summary": "Suffragettes broke windows, chained themselves to railings, and endured hunger strikes and force-feeding in prison."
               },
               {
-                "short_label": "3. 1914–18 Total War",
-                "label": "Wartime Catalyst & Coalition Reform (1914–1918)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Suspending militancy in August 1914, 1.5 million women worked in munitions factories, farms, and hospitals—giving Asquith and Lloyd George a dignified reason to pass the 1918 Representation of the People Act.",
-                "traits": [
-                  {
-                    "category": "Home Front Role",
-                    "glyph": "clothes",
-                    "value": "1.5M Women in Munitions ('Canary Girls') & Land"
-                  },
-                  {
-                    "category": "Political Shift",
-                    "glyph": "leader",
-                    "value": "1916 Lloyd George Coalition Replaced Asquith"
-                  },
-                  {
-                    "category": "Feb 1918 Act",
-                    "glyph": "law",
-                    "value": "8.4M Women Aged 30+ (Property) Enfranchised"
-                  },
-                  {
-                    "category": "1928 Completion",
-                    "glyph": "people",
-                    "value": "Equal Franchise Act Granted Votes at Age 21"
-                  }
-                ]
+                "badge": "1914–1918",
+                "title": "Wartime Service & 1918 Act",
+                "summary": "Millions of women ran munitions factories and farms; the 1918 Act enfranchised women over 30 with property qualifications."
               }
-            ]
+            ],
+            "discussion_prompt": "What mattered more in 1918: peaceful marches, militant Suffragette protests, or women’s wartime factory service?",
+            "prose_hash": "a5e92ecc2078"
           }
         },
         {
@@ -2498,128 +2427,34 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> On 5 July 1948, Welsh Health Minister Aneurin Bevan launched the National Health Service (NHS) at Park Hospital near Manchester. Thirteen-year-old patient Sylvia Diggory shook his hand on the ward. Months earlier, doctors in the British Medical Association (BMA) had threatened a boycott, fearing lower pay as state employees.</p><p class=\"prose-p\">Bevan won senior consultants over with private-bed pay, joking that he had \"stuffed their mouths with gold\". Opening on schedule, the NHS guaranteed universal medical care free at the point of delivery. Across Britain, mothers no longer had to count coins before calling a doctor.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Welfare Blueprint",
-            "title": "Beveridge’s 'Five Giants' & Labour’s Welfare State (1942–1948)",
-            "default_index": 0,
-            "caption": "Click each of Sir William Beveridge’s 'Five Giant Evils' (Cmd. 6404, Dec 1942) to see how post-war reforms tackled it 'from the cradle to the grave'.",
-            "items": [
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Welfare Blueprint • 1942–1948",
+            "title": "Beveridge’s Five Giants and Labour’s Reforms",
+            "cards": [
               {
-                "tab_label": "1. Want (Poverty)",
-                "title": "Slaying 'Want' — Universal Social Security",
-                "dates": "Family Allowances (1945) • National Insurance (1946) • National Assistance (1948)",
-                "badge": "End of Destitution",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pre-War Problem",
-                    "value": "Hated 1930s Means Test & Victorian Workhouses"
-                  },
-                  {
-                    "label": "1946 Insurance",
-                    "value": "Compulsory Weekly Stamp for Sickness & Pensions"
-                  },
-                  {
-                    "label": "1948 Safety Net",
-                    "value": "National Assistance Act Abolished the Poor Law"
-                  }
-                ],
-                "takeaway": "Workers, employers, and the state paid into one national fund so sickness, old age, widowhood, or job loss never again plunged families into the workhouse."
+                "badge": "Want",
+                "title": "Social Security (1946–1948)",
+                "summary": "National Insurance and Assistance Acts replaced hated Means Tests with cradle-to-grave sickness, pension, and unemployment support."
               },
               {
-                "tab_label": "2. Disease (Illness)",
-                "title": "Slaying 'Disease' — The National Health Service",
-                "dates": "NHS Act (Nov 1946) • 'Appointed Day' Launch (5 July 1948)",
-                "badge": "Free at Point of Need",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pre-War Problem",
-                    "value": "Women & Children Charged Fees for GP Visits"
-                  },
-                  {
-                    "label": "Architect",
-                    "value": "Health Minister Aneurin 'Nye' Bevan"
-                  },
-                  {
-                    "label": "Core Principle",
-                    "value": "Funded by General Taxation — Free for All"
-                  }
-                ],
-                "takeaway": "Overcoming BMA doctors’ resistance by allowing consultants private pay-beds, Bevan nationalised 2,688 hospitals and made GP, hospital, dental, and optical care free."
+                "badge": "Disease",
+                "title": "Free NHS (July 1948)",
+                "summary": "Aneurin Bevan created the National Health Service, delivering doctors, hospitals, and treatment free at point of use."
               },
               {
-                "tab_label": "3. Ignorance",
-                "title": "Slaying 'Ignorance' — Free Secondary Education",
-                "dates": "Butler Education Act (1944) • School Leaving Age Raised to 15 (1947)",
-                "badge": "Secondary School for All",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pre-War Problem",
-                    "value": "80% Left Elementary School at Age 14 Due to Fees"
-                  },
-                  {
-                    "label": "1944 Reform",
-                    "value": "Abolished Fees at All State Secondary Schools"
-                  },
-                  {
-                    "label": "Tripartite System",
-                    "value": "11-Plus Exam: Grammar, Technical & Secondary Modern"
-                  }
-                ],
-                "takeaway": "Every child gained free secondary schooling to age 15 (implemented by Labour in 1947), opening university pathways to working-class grammar-school pupils."
+                "badge": "Ignorance & Squalor",
+                "title": "Schools & Decent Homes",
+                "summary": "Beveridge targeted poor schooling and crowded slums, spurring Labour’s huge post-war council house building drive."
               },
               {
-                "tab_label": "4. Squalor (Slums)",
-                "title": "Slaying 'Squalor' — Council Homes & New Towns",
-                "dates": "New Towns Act (1946) • Town & Country Planning Act (1947)",
-                "badge": "1M+ Post-War Homes",
-                "color": "#a855f7",
-                "bg_color": "rgba(168, 85, 247, 0.22)",
-                "metrics": [
-                  {
-                    "label": "1945 Crisis",
-                    "value": "4M Homes Damaged or Destroyed in the Blitz"
-                  },
-                  {
-                    "label": "Council Build",
-                    "value": "Over 1 Million New Homes Built by 1951 (80% Council)"
-                  },
-                  {
-                    "label": "New Towns",
-                    "value": "Stevenage, Crawley, Harlow & Milton Keynes Planned"
-                  }
-                ],
-                "takeaway": "Emergency prefabs, spacious council estates with indoor bathrooms, and green-belt New Towns replaced bombed-out Victorian back-to-back slums."
-              },
-              {
-                "tab_label": "5. Idleness (Jobs)",
-                "title": "Slaying 'Idleness' — Full Employment & Nationalisation",
-                "dates": "1944 White Paper • 1946–49 Public Ownership Acts",
-                "badge": "Full Employment",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Pre-War Trauma",
-                    "value": "nearly 3 Million Unemployed in 1932 & Jarrow March"
-                  },
-                  {
-                    "label": "State Ownership",
-                    "value": "Coal (1947), Railways, Electricity, Gas & Bank of England"
-                  },
-                  {
-                    "label": "1948 Jobless Rate",
-                    "value": "Held Below 2% Through Keynesian Investment"
-                  }
-                ],
-                "takeaway": "By managing demand and taking 20% of vital industries into public ownership, Attlee’s government kept post-war workers in steady wages able to fund National Insurance."
+                "badge": "Idleness",
+                "title": "Full Employment Pledge",
+                "summary": "Attlee’s 1945 government backed public industries and economic planning to stop 1930s mass unemployment returning."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did the 1945 public welcome Beveridge’s Five Giants plan so strongly after five years of war?",
+            "prose_hash": "a802cb0c39ab"
           }
         }
       ],
@@ -4634,105 +4469,34 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> In late August 1958, white Teddy Boy gangs armed with iron bars and petrol bombs attacked Black residents in Notting Hill, London. Instead of protecting Black families, police officers frequently arrested residents who tried to defend their own homes.</p><p class=\"prose-p\">Trinidad-born activist Claudia Jones had recently founded the <em>West Indian Gazette</em> newspaper in Brixton. Refusing to let street terror silence her community, she answered hatred with public joy. In January 1959, she staged an indoor Caribbean Carnival at St Pancras Town Hall, planting the seed of London’s annual Notting Hill Carnival.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Citizenship & Experience",
-            "title": "Invitation vs Reality (1948–1958): Why Windrush Pioneers Came & What They Faced",
-            "default_index": 0,
-            "caption": "Click each stage to compare Britain’s legal invitation to Commonwealth citizens with the everyday reality of life in 1950s Britain.",
-            "items": [
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Post-War Migration • 1948–1959",
+            "title": "Windrush Welcome vs the British Colour Bar",
+            "sides": {
+              "a": "Invitation & Citizenship",
+              "b": "Colour Bar & Resilience"
+            },
+            "rows": [
               {
-                "tab_label": "1. Labour Shortage",
-                "title": "Post-War Reconstruction & Direct Recruitment",
-                "dates": "1945 – late 1950s",
-                "badge": "Rebuilding Britain",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Labour Deficit",
-                    "value": "Over 1 Million Workers Needed After WWII Losses"
-                  },
-                  {
-                    "label": "Key Employers",
-                    "value": "NHS Hospitals, British Rail & London Transport"
-                  },
-                  {
-                    "label": "Caribbean Drive",
-                    "value": "Direct Recruiting Offices Opened in Barbados & Jamaica"
-                  }
-                ],
-                "takeaway": "Many Caribbean arrivals—including returning RAF wartime servicemen—answered urgent British government appeals to staff hospitals, buses, railways, and factories."
+                "criterion": "Legal Status",
+                "a": "The 1948 British Nationality Act recognised Caribbean newcomers as full Commonwealth citizens.",
+                "b": "Signs reading \"No Blacks, No Irish, No Dogs\" blocked housing and better-paid jobs."
               },
               {
-                "tab_label": "2. 1948 Act",
-                "title": "The British Nationality Act 1948 (Legal Equality)",
-                "dates": "Passed July 1948 (11 & 12 Geo. 6, c. 56)",
-                "badge": "Full Citizens (CUKC)",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Legal Status",
-                    "value": "Citizen of the United Kingdom and Colonies (CUKC)"
-                  },
-                  {
-                    "label": "Scope",
-                    "value": "~800 Million Empire & Commonwealth Subjects"
-                  },
-                  {
-                    "label": "Statutory Rights",
-                    "value": "Unrestricted Entry, Work & Parliamentary Vote"
-                  }
-                ],
-                "takeaway": "Windrush passengers did not arrive as foreign immigrants: under British law they were equal British citizens holding British passports and full voting rights."
+                "criterion": "Economy",
+                "a": "NHS hospitals, London Transport, and British Rail actively recruited workers in Barbados and Jamaica.",
+                "b": "Qualified arrivals were pushed into low-paid night shifts and overcrowded shared rooms."
               },
               {
-                "tab_label": "3. The 'Colour Bar'",
-                "title": "Everyday Racism: The Informal 'Colour Bar'",
-                "dates": "1948 – 1965 (No Anti-Discrimination Laws)",
-                "badge": "Legal Vacuum",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Private Housing",
-                    "value": "'No Blacks, No Irish, No Dogs' Window Signs"
-                  },
-                  {
-                    "label": "Employment",
-                    "value": "Skilled Workers Pushed Into Low-Paid Shifts"
-                  },
-                  {
-                    "label": "Aug 1958 Crisis",
-                    "value": "White 'Teddy Boy' Mob Attacks in Notting Hill"
-                  }
-                ],
-                "takeaway": "Because British law contained zero bans on racial discrimination before 1965, landlords, banks, pubs, and employers openly excluded Black and Asian citizens."
-              },
-              {
-                "tab_label": "4. Self-Help",
-                "title": "Community Resilience: 'Pardner' Savings & Carnival",
-                "dates": "1950s – January 1959",
-                "badge": "Agency & Pride",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Housing Solution",
-                    "value": "'Pardner' / Susu Rotating Savings Bought Homes"
-                  },
-                  {
-                    "label": "Black Press",
-                    "value": "Claudia Jones Founded West Indian Gazette (1958)"
-                  },
-                  {
-                    "label": "Cultural Reply",
-                    "value": "Jan 1959 St Pancras Carnival → Notting Hill Carnival"
-                  }
-                ],
-                "takeaway": "Refused bank mortgages, Caribbean families pooled weekly 'pardner' funds to buy freehold houses and answered racist violence with political organisation and cultural pride."
+                "criterion": "Community Response",
+                "a": "Built vital post-war public services across British cities.",
+                "b": "Families pooled \"pardner\" savings; after 1958 Notting Hill riots, Claudia Jones launched the 1959 Carnival."
               }
-            ]
+            ],
+            "outcome": "Caribbean Britons overcame open discrimination with \"pardner\" finance and proud public culture led by Claudia Jones.",
+            "discussion_prompt": "How did the gap between the 1948 Nationality Act and street-level signs shape Windrush families’ daily lives?",
+            "prose_hash": "0ab625eb57bd"
           }
         }
       ],
@@ -6406,105 +6170,37 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Passengers waiting in the rain in early 1963 watched buses fail to arrive because the state-owned Bristol Omnibus Company had a shortage of 200 staff. Even so, general manager Ian Patey enforced an open \"colour bar\", or racial hiring ban. Black and Asian workers could clean garage pits, yet Patey hired no Black drivers or conductors.</p><p class=\"prose-p\">Local leaders of the Transport and General Workers’ Union (TGWU) shamefully backed the company’s ban. White bus crews claimed hiring Black staff would cut their overtime pay. They even threatened an immediate strike if a non-white conductor boarded a bus.</p>",
           "concept_widget": {
-            "type": "profile_deck",
-            "eyebrow": "Year 9 Civil Rights Campaign",
-            "title": "Anatomy of the 1963 Bristol Bus Boycott: How Direct Action Changed British Law",
-            "default_index": 0,
-            "caption": "Click each stage from April to August 1963 to trace how Bristol campaigners defeated the bus 'colour bar' and inspired the Race Relations Acts.",
-            "items": [
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Civil Rights Campaign • 1963–1968",
+            "title": "How the 1963 Bristol Bus Boycott Changed Law",
+            "nodes": [
               {
-                "tab_label": "1. TGWU Colour Bar",
-                "title": "The Bus 'Colour Bar' & Union Complicity",
-                "dates": "1955 – April 1963",
-                "badge": "200 Vacancies Unfilled",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Company Rule",
-                    "value": "Black Workers Kept in Canteens & Maintenance Pits"
-                  },
-                  {
-                    "label": "Platform Ban",
-                    "value": "Zero Black or Asian Drivers or Conductors Hired"
-                  },
-                  {
-                    "label": "Union Stance",
-                    "value": "Local TGWU Branch Voted to Refuse Mixed Crews"
-                  }
-                ],
-                "takeaway": "Even though state-owned Bristol Omnibus Company was short of 200 crew members, managers and local TGWU officials enforced an unwritten ban on non-white platform staff."
+                "date": "1950s–1963",
+                "title": "Bristol Omnibus Colour Bar",
+                "detail": "Managers and the TGWU union blocked Black and Asian bus crew applicants despite shortages.",
+                "hinge": "Youth worker Paul Stephenson decided to expose the ban."
               },
               {
-                "tab_label": "2. Guy Bailey Test",
-                "title": "Paul Stephenson’s Test Case with Guy Bailey",
-                "dates": "April 1963",
-                "badge": "Discrimination Proved",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Organisers",
-                    "value": "Paul Stephenson, Roy Hackett, Owen Henry & Audley Evans"
-                  },
-                  {
-                    "label": "Applicant",
-                    "value": "18-Year-Old Boys’ Brigade Officer Guy Bailey"
-                  },
-                  {
-                    "label": "Smoking Gun",
-                    "value": "Interview Cancelled the Moment Race Was Mentioned"
-                  }
-                ],
-                "takeaway": "Inspired by Rosa Parks and the 1955 Montgomery Bus Boycott, Youth Worker Paul Stephenson proved to journalists that Bristol Omnibus rejected qualified Black applicants solely on race."
+                "date": "April 1963",
+                "title": "Guy Bailey Rejected",
+                "detail": "Trained applicant Guy Bailey had his interview cancelled once managers saw he was Black.",
+                "hinge": "Stephenson, Roy Hackett, and Owen Henry launched a boycott."
               },
               {
-                "tab_label": "3. 4-Month Boycott",
-                "title": "Citywide Boycott, Student March & National Allies",
-                "dates": "30 April – August 1963",
-                "badge": "Cross-City Solidarity",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "metrics": [
-                  {
-                    "label": "Consumer Action",
-                    "value": "3,000+ West Indians & White Allies Refused Buses"
-                  },
-                  {
-                    "label": "May 1963 March",
-                    "value": "Bristol University Students Picketed Bus Station"
-                  },
-                  {
-                    "label": "Political Backing",
-                    "value": "MP Tony Benn, Harold Wilson & Sir Learie Constantine"
-                  }
-                ],
-                "takeaway": "Falling ticket revenue, student marches, Trinidadian High Commissioner Learie Constantine’s intervention, and national TV headlines turned a local dispute into a moral test for Britain."
+                "date": "May–Aug 1963",
+                "title": "Four-Month Boycott",
+                "detail": "Black passengers, students, and MP Tony Benn boycotted buses until ticket losses grew.",
+                "hinge": "Lost income and press shaming forced management to retreat."
               },
               {
-                "tab_label": "4. Victory & Law",
-                "title": "28 August 1963 Surrender & Race Relations Acts",
-                "dates": "28 Aug 1963 • 1965 & 1968 Acts",
-                "badge": "Statutory Reform",
-                "color": "#10b981",
-                "bg_color": "rgba(16, 185, 129, 0.2)",
-                "metrics": [
-                  {
-                    "label": "28 Aug 1963",
-                    "value": "Ban Lifted Same Day as MLK’s 'I Have a Dream' Speech"
-                  },
-                  {
-                    "label": "Sept 1963",
-                    "value": "Raghbir Singh Hired as First Non-White Conductor"
-                  },
-                  {
-                    "label": "1965 & 1968 Acts",
-                    "value": "Banned Public (1965), Housing & Job Racism (1968)"
-                  }
-                ],
-                "takeaway": "Peaceful direct action broke the Bristol colour bar and propelled Prime Minister Harold Wilson’s government to pass Britain’s first statutory anti-discrimination laws."
+                "date": "1963–1968",
+                "title": "Victory & Race Relations Acts",
+                "detail": "Bristol ended its ban in August 1963, inspiring Britain’s 1965 and 1968 Race Relations Acts."
               }
-            ]
+            ],
+            "discussion_prompt": "Why did one city bus boycott inspire national laws in Westminster?",
+            "prose_hash": "ed22210dcd7a"
           }
         },
         {
@@ -8700,100 +8396,34 @@ export default {
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Behind an ordinary suburban road in York, heavy blast doors led underground into the York Cold War Bunker, opened in 1961. Ordinary British families had no public nuclear blast shelters of their own. Quietly, however, the Home Office built twenty-nine regional command centres for volunteers of the Royal Observer Corps (ROC).</p><p class=\"prose-p\">Protected by metre-thick concrete walls, air filters, and tinned food, sixty volunteer officers could work sealed underground for 30 days. Using Geiger counters and Perspex triangulation map boards, crews tracked nuclear blasts and radiation levels. Their warnings mapped deadly fallout clouds drifting across northern England.</p>",
           "concept_widget": {
-            "type": "spectrum_slider",
-            "eyebrow": "Year 9 Cold War Home Front",
-            "title": "1980s Nuclear Civil Defence: 'Protect and Survive' ↔ ROC Underground Bunkers ↔ 'Protest and Survive'",
-            "default_index": 1,
-            "caption": "Slide or click across the three viewpoints to see why official government nuclear survival advice sparked fierce public scepticism and protest in 1980s Britain.",
-            "stops": [
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Nuclear Anxiety • Britain, 1961–1980s",
+            "title": "Protect and Survive vs CND and Greenham Common",
+            "sides": {
+              "a": "State Plans & Secret Bunkers",
+              "b": "Public Protest & Scepticism"
+            },
+            "rows": [
               {
-                "short_label": "1. Official Advice",
-                "label": "Home Office Reassurance: 'Protect and Survive' (May 1980)",
-                "color": "#2563eb",
-                "bg_color": "rgba(37, 99, 235, 0.2)",
-                "summary": "Published as Cold War tensions flared in 1980, the Thatcher government’s 32-page booklet told British families they could survive a nuclear attack at home using everyday household items.",
-                "traits": [
-                  {
-                    "category": "Warning Time",
-                    "glyph": "law",
-                    "value": "Four-Minute Siren Warning Before Impact"
-                  },
-                  {
-                    "category": "DIY 'Inner Core'",
-                    "glyph": "clothes",
-                    "value": "Unscrewed Doors, Sandbags & Mattresses Under Stairs"
-                  },
-                  {
-                    "category": "Window Advice",
-                    "glyph": "language",
-                    "value": "Whitewash Glass to Reflect Thermal Flash"
-                  },
-                  {
-                    "category": "Stay-Put Rule",
-                    "glyph": "people",
-                    "value": "Remain Indoors for 14 Days With Tinned Food & Radio"
-                  }
-                ]
+                "criterion": "Official Defence",
+                "a": "Secret ROC concrete bunkers (like York, 1961) tracked fallout clouds for officials and emergency services.",
+                "b": "Critics noted ordinary families had no public nuclear shelters at all."
               },
               {
-                "short_label": "2. Bunker Reality",
-                "label": "State Infrastructure: Secret Government & ROC Bunkers (1961–80s)",
-                "color": "#f59e0b",
-                "bg_color": "rgba(245, 158, 11, 0.2)",
-                "summary": "Unlike Switzerland or Sweden, Britain built zero public fallout shelters for ordinary citizens—reserving blast-proof concrete bunkers for regional government and Royal Observer Corps (ROC) tracking teams.",
-                "traits": [
-                  {
-                    "category": "Public Shelters",
-                    "glyph": "people",
-                    "value": "Zero Public Nuclear Bunkers Built for Civilians"
-                  },
-                  {
-                    "category": "ROC Network",
-                    "glyph": "law",
-                    "value": "1,500 Monitoring Posts & 29 Regional HQs (e.g. York)"
-                  },
-                  {
-                    "category": "Bunker Spec",
-                    "glyph": "leader",
-                    "value": "Filtered Air, Diesel Generators & 30-Day Rations"
-                  },
-                  {
-                    "category": "1955 Secret",
-                    "glyph": "language",
-                    "value": "Strath Report Warned 10 H-Bombs Meant 12M Dead"
-                  }
-                ]
+                "criterion": "1980 Advice",
+                "a": "Government booklets \"Protect and Survive\" told households to whitewash windows and hide under kitchen doors.",
+                "b": "Campaigners mocked official leaflets in E.P. Thompson’s \"Protest and Survive\"."
               },
               {
-                "short_label": "3. Mass Opposition",
-                "label": "Public Outrage: 'Protest and Survive' & Greenham Common (1980–83)",
-                "color": "#ef4444",
-                "bg_color": "rgba(239, 68, 68, 0.2)",
-                "summary": "Historian E. P. Thompson mocked whitewashed windows and wooden doors as a fatal illusion, helping swell CND membership above 100,000 and inspiring the Greenham Common Women’s Peace Camp.",
-                "traits": [
-                  {
-                    "category": "Counter-Pamphlet",
-                    "glyph": "language",
-                    "value": "E. P. Thompson’s Protest and Survive Sold 100k+"
-                  },
-                  {
-                    "category": "1979 NATO Trigger",
-                    "value": "96 US Tomahawk Cruise Missiles Sited in Britain",
-                    "glyph": "leader"
-                  },
-                  {
-                    "category": "Dec 1982 Action",
-                    "glyph": "people",
-                    "value": "30,000 Women 'Embraced the Base' (9-Mile Fence)"
-                  },
-                  {
-                    "category": "Popular Culture",
-                    "glyph": "clothes",
-                    "value": "When the Wind Blows (1982) & BBC Threads (1984)"
-                  }
-                ]
+                "criterion": "Public Action",
+                "a": "Governments insisted US Cruise missiles deterred Soviet attack.",
+                "b": "Women’s Peace Camp at Greenham Common and CND marches demanded nuclear disarmament."
               }
-            ]
+            ],
+            "outcome": "Instead of reassuring families, secret bunkers and DIY survival leaflets fuelled Britain’s largest anti-nuclear peace movement.",
+            "discussion_prompt": "Why did \"Protect and Survive\" make many British families more frightened rather than calmer?",
+            "prose_hash": "3892afa92c1a"
           }
         },
         {

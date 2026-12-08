@@ -68,6 +68,10 @@ import './viva_studio.js';
 import './lesson_chrome_v2.css';
 import { initLessonChromeV2 } from './lesson_chrome_v2.js';
 import {
+  renderVisualOrganiserDrawerHTML,
+  bindVisualOrganiser,
+} from './visual_organiser_engine.js';
+import {
   getExtensionsForLessonSync,
   matchExtensionForBlock,
   renderInlineExtensionPillHTML,
@@ -4361,6 +4365,7 @@ export function renderLesson(lesson) {
       }
     }
 
+    const postStage5Organisers = [];
     lesson.narrative_blocks.forEach((block, index) => {
       if (block.type === 'interactive_hotspot_map') {
         htmlNarrative += renderInteractiveHotspotMapHTML(block, index);
@@ -5794,17 +5799,37 @@ export function renderLesson(lesson) {
             block.slide_compare.after_image),
       );
       const hasConceptWidget = Boolean(
-        block.concept_widget && typeof block.concept_widget === 'object' && block.concept_widget.type,
+        block.concept_widget &&
+          typeof block.concept_widget === 'object' &&
+          (block.concept_widget.type || block.concept_widget.layout),
       );
       const hasPureVisual = Boolean(
         !hasStageHookMap &&
           !hasSlideCompare &&
-          !hasConceptWidget &&
           effectiveImage &&
           (!block.image_context || isCme),
       );
-      const hasSideMedia = hasPureVisual || hasStageHookMap || hasSlideCompare || hasConceptWidget;
+      const hasSideMedia = hasPureVisual || hasStageHookMap || hasSlideCompare;
       const isReversed = hasSideMedia ? visualPlateCounter++ % 2 === 1 : index % 2 === 1;
+
+      let blockOrganiserDrawerHtml = '';
+      if (hasConceptWidget) {
+        if (block.concept_widget.placement === 'post_stage_5') {
+          postStage5Organisers.push({ cw: block.concept_widget, stageIdx: index });
+        } else {
+          const voId = `hh-vo-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
+          blockOrganiserDrawerHtml = renderVisualOrganiserDrawerHTML(block.concept_widget, {
+            id: voId,
+            isKs2,
+            isPostStage5: false,
+          });
+          const cwRef = block.concept_widget;
+          window.postRenderHooks.push(() => {
+            const el = document.getElementById(voId);
+            if (el) bindVisualOrganiser(el, cwRef, { isKs2 });
+          });
+        }
+      }
 
       let stageQ = stageObj ? (stageObj.question || '') : '';
       if (!stageQ && matchedWbStage) {
@@ -5956,7 +5981,7 @@ export function renderLesson(lesson) {
               ? `<div class="narrative-stage-eyebrow" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">${stageVideoPillHtml}</div>`
               : '';
 
-      const hasHookOrSlideCol = hasStageHookMap || hasSlideCompare || hasConceptWidget;
+      const hasHookOrSlideCol = hasStageHookMap || hasSlideCompare;
       const chunkFrameStyle = isHeaderUnified
         ? `display: flex; flex-direction: column; margin-bottom: 0; padding: 18px 22px; background: ${bg}; border: 0; border-radius: 0; box-shadow: none; min-width: 0;`
         : `display: flex; flex-direction: column; margin-bottom: ${hasSideMedia ? '0' : '6px'}; padding: 14px 18px; background: ${bg}; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #3b82f6; box-shadow: 0 2px 5px rgba(0,0,0,0.04); flex: ${hasHookOrSlideCol ? '1 1 46%' : '1 1 58%'}; min-width: 0;`;
@@ -5986,7 +6011,7 @@ export function renderLesson(lesson) {
       const narrativeChunkHtml = `
               <div id="para-${index + 1}" class="narrative-chunk ${hasSideMedia ? '' : 'standalone-narrative-chunk'}${hasHookOrSlideCol ? ' stage-hook-narrative-chunk' : ''}" style="${chunkFrameStyle} transition: background-color 0.25s ease, box-shadow 0.25s ease;">
                 ${isHeaderUnified ? stageEyebrowHtml : headerBlockHtml}
-                <div class="narrative-text" style="width: 100%; ${hasSideMedia ? '' : 'max-width: 82ch;'} line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.12rem;">${styledContent}</div>
+                <div class="narrative-text" style="width: 100%; ${hasSideMedia ? '' : 'max-width: 70ch;'} line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.12rem;">${styledContent}</div>
                 ${cameoBlockCalloutHtml}
                 ${inlineExtCalloutHtml}
               </div>
@@ -6052,59 +6077,6 @@ export function renderLesson(lesson) {
               </div>
               <div class="stage-hook-mode-pane is-hidden" data-hook-mode-pane="slide" hidden="hidden">
                 ${slideCompareHtml}
-              </div>
-            </div>
-          </div>
-        `;
-      } else if (hasStageHookMap && hasConceptWidget) {
-        const hookMapHtml = renderInteractiveHotspotMapHTML(block.stage_hook_map, index, {
-          isStageHook: true,
-        });
-        const conceptWidgetHtml = renderConceptWidgetHTML(block.concept_widget, index);
-        const dualHookId = `dual-stage-hook-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
-
-        window.postRenderHooks.push(() => {
-          const wrap = document.getElementById(dualHookId);
-          if (!wrap || wrap.dataset.modeBound === '1') return;
-          wrap.dataset.modeBound = '1';
-          const btns = wrap.querySelectorAll('[data-hook-mode-btn]');
-          const panes = wrap.querySelectorAll('[data-hook-mode-pane]');
-          btns.forEach((btn) => {
-            btn.addEventListener('click', () => {
-              const targetMode = btn.getAttribute('data-hook-mode-btn');
-              btns.forEach((b) => {
-                const active = b.getAttribute('data-hook-mode-btn') === targetMode;
-                b.classList.toggle('is-active', active);
-                b.setAttribute('aria-pressed', active ? 'true' : 'false');
-              });
-              panes.forEach((p) => {
-                const show = p.getAttribute('data-hook-mode-pane') === targetMode;
-                p.classList.toggle('is-hidden', !show);
-                if (show) {
-                  p.removeAttribute('hidden');
-                } else {
-                  p.setAttribute('hidden', 'hidden');
-                }
-              });
-            });
-          });
-        });
-
-        topNarrativeHtml = `
-          ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row has-dual-hook-modes${isReversed ? ' row-reversed' : ''}"${isHeaderUnified ? '' : ` style="${isReversed ? 'flex-direction: row-reverse;' : ''}"`}>
-            ${narrativeChunkHtml}
-            <div class="stage-hook-map-col" id="${dualHookId}">
-              <div class="stage-hook-mode-bar no-print" role="group" aria-label="Stage visual mode">
-                <button type="button" class="stage-hook-mode-btn is-active" data-hook-mode-btn="widget" aria-pressed="true">Concept diagram</button>
-                <span class="stage-hook-mode-sep" aria-hidden="true">|</span>
-                <button type="button" class="stage-hook-mode-btn" data-hook-mode-btn="pins" aria-pressed="false">Interactive map</button>
-              </div>
-              <div class="stage-hook-mode-pane" data-hook-mode-pane="widget">
-                ${conceptWidgetHtml}
-              </div>
-              <div class="stage-hook-mode-pane is-hidden" data-hook-mode-pane="pins" hidden="hidden">
-                ${hookMapHtml}
               </div>
             </div>
           </div>
@@ -6198,79 +6170,6 @@ export function renderLesson(lesson) {
             </div>
           </div>
         `;
-      } else if (hasConceptWidget && effectiveImage) {
-        const conceptWidgetHtml = renderConceptWidgetHTML(block.concept_widget, index);
-        const isSvgPlate = /\.svg(?:[?#]|$)/i.test(effectiveImage);
-        const plateMaxImgHeight = isSvgPlate ? '360px' : '265px';
-        const dualHookId = `dual-widget-plate-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
-        const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
-        const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
-        const defaultToPlate = block.default_visual_mode === 'plate';
-        const visualPlatePaneHtml = `
-          <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
-            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${defaultToPlate ? '' : 'loading="lazy" fetchpriority="low" '}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
-            ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
-            ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
-          </div>
-        `;
-
-        window.postRenderHooks.push(() => {
-          const wrap = document.getElementById(dualHookId);
-          if (!wrap || wrap.dataset.modeBound === '1') return;
-          wrap.dataset.modeBound = '1';
-          const btns = wrap.querySelectorAll('[data-hook-mode-btn]');
-          const panes = wrap.querySelectorAll('[data-hook-mode-pane]');
-          btns.forEach((btn) => {
-            btn.addEventListener('click', () => {
-              const targetMode = btn.getAttribute('data-hook-mode-btn');
-              btns.forEach((b) => {
-                const active = b.getAttribute('data-hook-mode-btn') === targetMode;
-                b.classList.toggle('is-active', active);
-                b.setAttribute('aria-pressed', active ? 'true' : 'false');
-              });
-              panes.forEach((p) => {
-                const show = p.getAttribute('data-hook-mode-pane') === targetMode;
-                p.classList.toggle('is-hidden', !show);
-                if (show) {
-                  p.removeAttribute('hidden');
-                } else {
-                  p.setAttribute('hidden', 'hidden');
-                }
-              });
-            });
-          });
-        });
-
-        topNarrativeHtml = `
-          ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row has-dual-hook-modes${isReversed ? ' row-reversed' : ''}"${isHeaderUnified ? '' : ` style="${isReversed ? 'flex-direction: row-reverse;' : ''}"`}>
-            ${narrativeChunkHtml}
-            <div class="stage-hook-map-col concept-widget-col" id="${dualHookId}">
-              <div class="stage-hook-mode-bar no-print" role="group" aria-label="Stage visual mode">
-                <button type="button" class="stage-hook-mode-btn is-active" data-hook-mode-btn="${defaultToPlate ? 'plate' : 'widget'}" aria-pressed="true">${defaultToPlate ? 'Archival photo' : 'Interactive diagram'}</button>
-                <span class="stage-hook-mode-sep" aria-hidden="true">|</span>
-                <button type="button" class="stage-hook-mode-btn" data-hook-mode-btn="${defaultToPlate ? 'widget' : 'plate'}" aria-pressed="false">${defaultToPlate ? 'Interactive diagram' : 'Archival photo'}</button>
-              </div>
-              <div class="stage-hook-mode-pane${defaultToPlate ? ' is-hidden' : ''}" data-hook-mode-pane="widget"${defaultToPlate ? ' hidden="hidden"' : ''}>
-                ${conceptWidgetHtml}
-              </div>
-              <div class="stage-hook-mode-pane${defaultToPlate ? '' : ' is-hidden'}" data-hook-mode-pane="plate"${defaultToPlate ? '' : ' hidden="hidden"'}>
-                ${visualPlatePaneHtml}
-              </div>
-            </div>
-          </div>
-        `;
-      } else if (hasConceptWidget) {
-        const conceptWidgetHtml = renderConceptWidgetHTML(block.concept_widget, index);
-        topNarrativeHtml = `
-          ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row concept-widget-only-row${isReversed ? ' row-reversed' : ''}"${isHeaderUnified ? '' : ` style="${isReversed ? 'flex-direction: row-reverse;' : ''}"`}>
-            ${narrativeChunkHtml}
-            <div class="stage-hook-map-col concept-widget-col">
-              ${conceptWidgetHtml}
-            </div>
-          </div>
-        `;
       } else if (hasPureVisual) {
         const rawContent = (block.content || block.text || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
         const rawWordCount = rawContent.split(/\s+/).filter(Boolean).length;
@@ -6360,6 +6259,7 @@ export function renderLesson(lesson) {
             <div class="${stageContainerClasses}" data-narrative-block-idx="${index}"${studioAudioAttr}>
               ${topNarrativeHtml}
               ${bottomStageCheckHtml}
+              ${blockOrganiserDrawerHtml}
               ${blockSourceHtml}
             </div>
           `;
@@ -7363,6 +7263,30 @@ export function renderLesson(lesson) {
       textbookLabel: tbLocatorForSpotlight ? tbLocatorForSpotlight.fullLabel : '',
       tbLocator: tbLocatorForSpotlight || null,
     });
+    const allBigPictureOrganisers = [
+      ...postStage5Organisers.map((entry, i) => ({ cw: entry.cw, suffix: `s${entry.stageIdx}-${i}` })),
+      ...(Array.isArray(lesson.concept_organisers)
+        ? lesson.concept_organisers.filter((x) => x && typeof x === 'object').map((cw, i) => ({ cw, suffix: `l-${i}` }))
+        : []),
+    ];
+    if (allBigPictureOrganisers.length > 0) {
+      const bpHtml = allBigPictureOrganisers
+        .map(({ cw, suffix }) => {
+          const bpId = `hh-vo-bp-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${suffix}`;
+          const drawerHtml = renderVisualOrganiserDrawerHTML(cw, {
+            id: bpId,
+            isKs2,
+            isPostStage5: true,
+          });
+          window.postRenderHooks.push(() => {
+            const el = document.getElementById(bpId);
+            if (el) bindVisualOrganiser(el, cw, { isKs2 });
+          });
+          return drawerHtml;
+        })
+        .join('\n');
+      htmlNarrative += `<div class="hh-vo-big-picture-stack no-print">${bpHtml}</div>`;
+    }
     htmlNarrative += '</div>';
 
     if (lesson.key_individual && !renderedKeyIndividual) {
@@ -10586,7 +10510,27 @@ export function renderLesson(lesson) {
             </div>
           `;
         } else if (isFeatures) {
-          stampHtml = `
+          const isThreePartFeatures =
+            parseInt(q.marks, 10) === 6 ||
+            /\(c\)\s*describe\s+one\s+feature/i.test(q.question || '');
+          stampHtml = isThreePartFeatures
+            ? `
+            <div class="edexcel-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #0284c7; border-radius: 8px; background: #f0f9ff; padding: 12px 16px;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; border-bottom: 1.5px solid #bae6fd; padding-bottom: 6px;">
+                <span style="font-weight: 800; font-size: 0.92rem; color: #0369a1; text-transform: uppercase; letter-spacing: 0.5px;"><i class="fa-solid fa-list-check" style="margin-right: 6px;"></i> Edexcel 6-Mark '3 × Describe One Feature' Structure Strip</span>
+                <span style="background: #0284c7; color: white; font-size: 0.78rem; font-weight: 700; padding: 2px 8px; border-radius: 12px;">[6 marks &bull; 7 mins]</span>
+              </div>
+              <div style="display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; font-size: 0.88rem; line-height: 1.4; color: #0f172a;">
+                <span style="background: #0284c7; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">1(a)</span>
+                <div><strong>Feature 1(a) [2 Marks]:</strong> <em>"One feature of [topic] was..."</em> [1m] + <em>"Specifically, [supporting historical factual detail]..."</em> [1m]</div>
+                <span style="background: #0284c7; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">1(b)</span>
+                <div><strong>Feature 1(b) [2 Marks]:</strong> <em>"One feature of [topic] was..."</em> [1m] + <em>"Specifically, [supporting historical factual detail]..."</em> [1m]</div>
+                <span style="background: #0284c7; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">1(c)</span>
+                <div><strong>Feature 1(c) [2 Marks]:</strong> <em>"One feature of [topic] was..."</em> [1m] + <em>"Specifically, [supporting historical factual detail]..."</em> [1m]</div>
+              </div>
+            </div>
+          `
+            : `
             <div class="edexcel-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #0284c7; border-radius: 8px; background: #f0f9ff; padding: 12px 16px;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; border-bottom: 1.5px solid #bae6fd; padding-bottom: 6px;">
                 <span style="font-weight: 800; font-size: 0.92rem; color: #0369a1; text-transform: uppercase; letter-spacing: 0.5px;"><i class="fa-solid fa-list-check" style="margin-right: 6px;"></i> Edexcel 4-Mark 'Describe Two Features' Structure Strip</span>
@@ -10922,8 +10866,7 @@ export function renderLesson(lesson) {
 
         const { marks, projectorMarksLabel, qCode, pillLabel } = inferQuestionMarksAndCode(q, qIdx);
         const targetMins =
-          parseInt(q.targetMins, 10) ||
-          getRecommendedExamMins(marks, `${q.type || ''} ${q.tariff || ''} ${q.question || ''}`);
+          parseInt(q.targetMins, 10) || getRecommendedExamMins(marks, unitId);
         const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
         if (isGCSE) {
@@ -11124,7 +11067,16 @@ export function renderLesson(lesson) {
         `;
       });
 
-      greenQuestionEntries.forEach(({ q, qIdx, meta }) => {
+      const extractFirstWorkbookPage = (label) => {
+        const m = String(label || '').match(/\b(?:Pages?|P{1,2}\.)\s*(\d+)/i);
+        return m ? parseInt(m[1], 10) : Number.MAX_SAFE_INTEGER;
+      };
+      const sortedGreenEntries = greenQuestionEntries
+        .map((entry, idx) => ({ entry, idx, firstPage: extractFirstWorkbookPage(entry.meta?.label) }))
+        .sort((a, b) => (a.firstPage !== b.firstPage ? a.firstPage - b.firstPage : a.idx - b.idx))
+        .map((x) => x.entry);
+
+      sortedGreenEntries.forEach(({ q, qIdx, meta }) => {
         htmlExamPractice += renderQuestion(q, qIdx, meta);
       });
       blueQuestionEntries.forEach(({ q, qIdx, meta }) => {
