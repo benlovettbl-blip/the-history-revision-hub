@@ -36,7 +36,6 @@ import { getUnitCatalogEntry, isStaffModeActive } from './data/unit_resources_ca
 import {
   isUnitAllowedForSchool,
   isRankingsBannerEnabledForSchool,
-  isChessClubEnabledForSchool,
   getActiveSchoolConfig,
   getActiveSchoolSlug,
   isStaffShowAllOverride,
@@ -696,99 +695,6 @@ export function renderDashboard() {
     `;
   }
 
-  // Academic Enrichment & Co-Curricular Section (Staff Mode Only — hidden from Pupil Mode)
-  if (isStaffModeActive()) {
-    html += `
-    <div id="enrichment-section" style="margin-top: 36px; padding-top: 26px; border-top: 1.5px solid var(--border-glass, #e2e8f0);">
-      <div style="margin-bottom: 16px;">
-        <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a); display: flex; align-items: center; gap: 8px;">
-          <i class="fa-solid fa-award" style="color: #f59e0b;"></i>
-          <span>Co-Curricular &amp; Academic Enrichment</span>
-        </h3>
-        <p style="margin: 3px 0 0 0; font-size: 0.8rem; color: var(--text-muted, #64748b);">
-          Beyond the specification: external essay competitions, historical writing awards, and house strategic tournaments
-        </p>
-      </div>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px;">
-        
-        <!-- Masterpiece Gallery Spotlight -->
-        <div style="background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%); border: 1.5px solid #fdba74; border-radius: 14px; padding: 18px 20px; box-shadow: 0 4px 14px rgba(234, 88, 12, 0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
-          <div style="display: flex; align-items: center; gap: 12px; min-width: 220px; flex: 1;">
-            <div style="width: 44px; height: 44px; border-radius: 10px; background: #ea580c; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; box-shadow: 0 4px 10px rgba(234, 88, 12, 0.25);">
-              <i class="fa-solid fa-palette"></i>
-            </div>
-            <div>
-              <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 2px;">
-                <span style="font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; background: #c2410c; color: #ffffff; padding: 2px 7px; border-radius: 10px;">Art History</span>
-                <span style="font-size: 0.72rem; font-weight: 700; color: #9a3412;">Audio-Guided Visual Culture</span>
-              </div>
-              <div style="font-size: 0.92rem; font-weight: 700; color: #7c2d12;">
-                The Masterpiece Gallery
-              </div>
-            </div>
-          </div>
-          <button class="btn-pedagogy-primary" onclick="window.switchView('masterpiece')" style="background: #c2410c; border-color: #9a3412; padding: 8px 14px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; border-radius: 6px; cursor: pointer; color: #ffffff; flex-shrink: 0;">
-            <span>Enter Gallery</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </button>
-        </div>
-
-        <!-- Competition Spotlight -->
-        <div style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #fde68a; border-radius: 14px; padding: 18px 20px; box-shadow: 0 4px 14px rgba(245, 158, 11, 0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
-          <div style="display: flex; align-items: center; gap: 12px; min-width: 220px; flex: 1;">
-            <div style="width: 44px; height: 44px; border-radius: 10px; background: #f59e0b; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; box-shadow: 0 4px 10px rgba(245, 158, 11, 0.25);">
-              <i class="fa-solid fa-trophy"></i>
-            </div>
-            <div>
-              <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 2px;">
-                <span style="font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; background: #d97706; color: #ffffff; padding: 2px 7px; border-radius: 10px;">Enrichment</span>
-                <span style="font-size: 0.72rem; font-weight: 700; color: #92400e;">History Awards &amp; Essay Prizes</span>
-              </div>
-              <div style="font-size: 0.92rem; font-weight: 700; color: #78350f;">
-                National Historical Competitions
-              </div>
-            </div>
-          </div>
-          <button class="btn-pedagogy-primary" onclick="window.switchView('competitions')" style="background: #d97706; border-color: #b45309; padding: 8px 14px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; border-radius: 6px; cursor: pointer; color: #ffffff; flex-shrink: 0;">
-            <span>Explore Prizes</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </button>
-        </div>
-
-        ${
-          isChessClubEnabledForSchool()
-            ? `
-        <!-- Chess Club Spotlight -->
-        <div style="background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%); border: 1.5px solid #ddd6fe; border-radius: 14px; padding: 18px 20px; box-shadow: 0 4px 14px rgba(139, 92, 246, 0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
-          <div style="display: flex; align-items: center; gap: 12px; min-width: 220px; flex: 1;">
-            <div style="width: 44px; height: 44px; border-radius: 10px; background: #8b5cf6; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; box-shadow: 0 4px 10px rgba(139, 92, 246, 0.25);">
-              <i class="fa-solid fa-chess-knight"></i>
-            </div>
-            <div>
-              <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 2px;">
-                <span style="font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; background: #7c3aed; color: #ffffff; padding: 2px 7px; border-radius: 10px;">Co-Curricular</span>
-                <span style="font-size: 0.72rem; font-weight: 700; color: #6d28d9;">House Strategy League</span>
-              </div>
-              <div style="font-size: 0.92rem; font-weight: 700; color: #4c1d95;">
-                Chess &amp; Tactical Analysis
-              </div>
-            </div>
-          </div>
-          <button class="btn-pedagogy-primary" onclick="window.switchView('chess')" style="background: #7c3aed; border-color: #6d28d9; padding: 8px 14px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; border-radius: 6px; cursor: pointer; color: #ffffff; flex-shrink: 0;">
-            <span>Strategy Hub</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </button>
-        </div>
-        `
-            : ''
-        }
-
-      </div>
-    </div>
-  `;
-  }
-
   html += `
         </div>
         <aside class="hh-dash-rail no-print" aria-label="Study Tools &amp; Daily Spotlight">
@@ -1107,8 +1013,6 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
   if (isKs2Portal) {
     if (document.body) document.body.classList.add('ks2-mode-active');
     applyUnifiedFilter('ks2', { persist: false });
-    const enrichmentSection = container.querySelector('#enrichment-section');
-    if (enrichmentSection) enrichmentSection.style.display = 'none';
     const toolbar = container.querySelector('.homepage-nav-toolbar');
     if (toolbar) toolbar.style.display = 'none';
 
