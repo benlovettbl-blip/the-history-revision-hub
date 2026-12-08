@@ -1171,8 +1171,28 @@ export default {
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "model_answer": "A primary reason was Henry VIII’s dynastic desperation for a legitimate male heir. Catherine of Aragon had failed to produce a surviving son, and Henry feared the Tudor dynasty would collapse into civil war without a male successor. Because Emperor Charles V controlled Pope Clement VII after 1527, the Pope refused an annulment, driving Henry to break with Rome so he could marry Anne Boleyn.<br><br>Furthermore, Henry desired absolute royal sovereignty and Church wealth. Guided by Thomas Cromwell, Parliament banned legal appeals to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. Subordinating the Church also opened the door to seizing vast church revenues and monastic lands, enriching the Crown and binding English nobles to the Reformation.",
-          "model": "A primary reason was Henry VIII’s dynastic desperation for a legitimate male heir. Catherine of Aragon had failed to produce a surviving son, and Henry feared the Tudor dynasty would collapse into civil war without a male successor. Because Emperor Charles V controlled Pope Clement VII after 1527, the Pope refused an annulment, driving Henry to break with Rome so he could marry Anne Boleyn.<br><br>Furthermore, Henry desired absolute royal sovereignty and Church wealth. Guided by Thomas Cromwell, Parliament banned legal appeals to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. Subordinating the Church also opened the door to seizing vast church revenues and monastic lands, enriching the Crown and binding English nobles to the Reformation."
+          "model_answer": "One key reason King Henry VIII broke with the Roman Catholic Church was his urgent need for a male heir. By 1527, Catherine of Aragon had only one surviving child, Princess Mary, and Henry feared civil war without a son. He wanted an annulment to marry Anne Boleyn, but Emperor Charles V—Catherine’s nephew—held Pope Clement VII prisoner in Rome and blocked it. Therefore, Henry broke with the Roman Catholic Church to secure a new marriage and a son.\n\nAnother key reason was Henry’s desire for royal power and Church wealth. Guided by Thomas Cromwell, Parliament halted church taxes called annates paid to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. As a result, keeping Church taxes and opening the way to seize monastery wealth drove Henry to break with Rome between 1527 and 1534.",
+          "model": "One key reason King Henry VIII broke with the Roman Catholic Church was his urgent need for a male heir. By 1527, Catherine of Aragon had only one surviving child, Princess Mary, and Henry feared civil war without a son. He wanted an annulment to marry Anne Boleyn, but Emperor Charles V—Catherine’s nephew—held Pope Clement VII prisoner in Rome and blocked it. Therefore, Henry broke with the Roman Catholic Church to secure a new marriage and a son.\n\nAnother key reason was Henry’s desire for royal power and Church wealth. Guided by Thomas Cromwell, Parliament halted church taxes called annates paid to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. As a result, keeping Church taxes and opening the way to seize monastery wealth drove Henry to break with Rome between 1527 and 1534.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One reason Henry VIII broke with Rome was because he wanted a son. His wife Catherine of Aragon only had a daughter called Mary, and Henry wanted to marry Anne Boleyn instead. The Pope said no to ending the marriage, so Henry got angry.\n\nAnother reason was money and power. Henry wanted to be in charge of the English Church and take its wealth instead of paying the Pope.",
+              "verdict": "You clearly state Henry's wish for a son and for Church money. To move up to Developing, add specific dates and names such as Pope Clement VII, Emperor Charles V, and the 1534 Act of Supremacy."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One reason Henry VIII broke with Rome was his need for a male heir. By 1527, Catherine of Aragon only had a daughter, Princess Mary, and Henry wanted to marry Anne Boleyn. However, Pope Clement VII refused an annulment because Catherine’s nephew, Emperor Charles V, held him prisoner in Rome.\n\nAnother reason was royal power and Church money. Thomas Cromwell used Parliament to stop church taxes going to Rome and passed the 1534 Act of Supremacy. This made Henry Supreme Head of the Church of England instead of the Pope, giving the Crown control over Church wealth.",
+              "verdict": "Strong Year 7 detail on Catherine of Aragon, Emperor Charles V, Thomas Cromwell, and the 1534 Act of Supremacy. To reach Top Model, finish both paragraphs with an explicit 'Therefore...' or 'As a result...' link back to why Henry broke with Rome."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key reason King Henry VIII broke with the Roman Catholic Church was his urgent need for a male heir. By 1527, Catherine of Aragon had only one surviving child, Princess Mary, and Henry feared civil war without a son. He wanted an annulment to marry Anne Boleyn, but Emperor Charles V—Catherine’s nephew—held Pope Clement VII prisoner in Rome and blocked it. Therefore, Henry broke with the Roman Catholic Church to secure a new marriage and a son.\n\nAnother key reason was Henry’s desire for royal power and Church wealth. Guided by Thomas Cromwell, Parliament halted church taxes called annates paid to Rome in 1533 and passed the 1534 Act of Supremacy, making Henry Supreme Head of the Church of England. As a result, keeping Church taxes and opening the way to seize monastery wealth drove Henry to break with Rome between 1527 and 1534.",
+              "verdict": "Full marks! Two focused Year 7 PEEL paragraphs backed up with 1527–1534 dates, key figures (Charles V, Pope Clement VII, Thomas Cromwell), and explicit wrap-up links back to the question."
+            }
+          }
         }
       ],
       "right_page_task": {
@@ -3014,8 +3034,28 @@ export default {
             "Evidence (Mary I, 1553–1558): Cite Mary restoring the Pope’s authority, reviving heresy laws, and burning nearly 300 Protestants at the stake.",
             "Explanation (Elizabeth I, 1559): Contrast this with Elizabeth taking the moderate title 'Supreme Governor' and imposing 12d Sunday recusancy fines rather than burning dissenters, seeking outward conformity rather than 'windows into men’s souls'."
           ],
-          "model_answer": "One key difference was how the two queens enforced religious conformity and treated dissenters. Under Mary I (1553–1558), England restored papal authority and revived medieval heresy laws, burning nearly 300 Protestants at the stake to enforce strict Catholicism. In contrast, Elizabeth I’s 1559 Religious Settlement established a moderate Protestant 'Middle Way' (Via Media): she took the compromise title 'Supreme Governor' and fined Catholic recusants 12 pence for missing Sunday services rather than executing them for their private beliefs.",
-          "model": "One key difference was how the two queens enforced religious conformity and treated dissenters. Under Mary I (1553–1558), England restored papal authority and revived medieval heresy laws, burning nearly 300 Protestants at the stake to enforce strict Catholicism. In contrast, Elizabeth I’s 1559 Religious Settlement established a moderate Protestant 'Middle Way' (Via Media): she took the compromise title 'Supreme Governor' and fined Catholic recusants 12 pence for missing Sunday services rather than executing them for their private beliefs."
+          "model_answer": "One clear difference was how the two queens treated religious opponents. Between 1553 and 1558, Queen Mary I restored the Pope’s authority and burned almost three hundred Protestants at the stake as heretics. In contrast, Elizabeth I’s 1559 Religious Settlement created a Protestant Middle Way (Via Media): she took the calmer title of Supreme Governor, kept traditional robes, and fined Catholic recusants 12 pence for missing Sunday church instead of executing them. Therefore, Elizabeth’s policy in 1559 aimed for outward obedience rather than Mary’s harsh burnings.",
+          "model": "One clear difference was how the two queens treated religious opponents. Between 1553 and 1558, Queen Mary I restored the Pope’s authority and burned almost three hundred Protestants at the stake as heretics. In contrast, Elizabeth I’s 1559 Religious Settlement created a Protestant Middle Way (Via Media): she took the calmer title of Supreme Governor, kept traditional robes, and fined Catholic recusants 12 pence for missing Sunday church instead of executing them. Therefore, Elizabeth’s policy in 1559 aimed for outward obedience rather than Mary’s harsh burnings.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Mary I was a Catholic who burned Protestants who did not agree with her. In contrast, Elizabeth I was a Protestant who let people have their own private beliefs as long as they came to church on Sundays.",
+              "verdict": "You spot a clear difference between Mary I and Elizabeth I. To reach Developing, add exact facts such as how many Protestants Mary burned and the title or fine Elizabeth used in 1559."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One difference was how the two queens treated people with different religious beliefs. Under Mary I (1553–1558), England returned to the Pope’s rule and almost three hundred Protestants were burned at the stake as heretics. In contrast, Elizabeth I’s 1559 Settlement used a Middle Way with an English prayer book and fined Catholics 12 pence for missing Sunday church instead of burning them.",
+              "verdict": "Good comparison using exact numbers (almost 300 burned, 12-pence fine) and the Middle Way. To hit Top Model, include Elizabeth's 'Supreme Governor' title and finish with a clear final link explaining how this differed from Mary's policy."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One clear difference was how the two queens treated religious opponents. Between 1553 and 1558, Queen Mary I restored the Pope’s authority and burned almost three hundred Protestants at the stake as heretics. In contrast, Elizabeth I’s 1559 Religious Settlement created a Protestant Middle Way (Via Media): she took the calmer title of Supreme Governor, kept traditional robes, and fined Catholic recusants 12 pence for missing Sunday church instead of executing them. Therefore, Elizabeth’s policy in 1559 aimed for outward obedience rather than Mary’s harsh burnings.",
+              "verdict": "Full marks! One tight comparative PEEL paragraph contrasting Mary I’s papal rule and burnings with Elizabeth’s 1559 Via Media, Supreme Governor title, and 12-pence fines, ending with a clear link to the question."
+            }
+          }
         },
         {
           "id": "mrp_l2_q2_importance",
@@ -3065,8 +3105,28 @@ export default {
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "model_answer": "The 1559 Religious Settlement was of vital importance because it brought immediate domestic stability after decades of violent religious upheaval under Edward VI and Mary I. Through the Act of Supremacy and Act of Uniformity, Elizabeth created a moderate 'Middle Way' (Via Media) that blended Protestant doctrine with familiar Catholic traditions, using ambiguous communion wording in the 1559 Book of Common Prayer and retaining bishops and vestments so moderate Catholics did not rebel.<br><br>Furthermore, the settlement’s measured legal enforcement secured royal authority without provoking civil war. Taking the title 'Supreme Governor' rather than 'Supreme Head' calmed conservative consciences, while moderate 12-pence recusancy fines demanded outward Sunday conformity rather than 'making windows into men’s souls'. Consequently, the overwhelming majority of English parishes accepted the new national church peacefully.",
-          "model": "The 1559 Religious Settlement was of vital importance because it brought immediate domestic stability after decades of violent religious upheaval under Edward VI and Mary I. Through the Act of Supremacy and Act of Uniformity, Elizabeth created a moderate 'Middle Way' (Via Media) that blended Protestant doctrine with familiar Catholic traditions, using ambiguous communion wording in the 1559 Book of Common Prayer and retaining bishops and vestments so moderate Catholics did not rebel.<br><br>Furthermore, the settlement’s measured legal enforcement secured royal authority without provoking civil war. Taking the title 'Supreme Governor' rather than 'Supreme Head' calmed conservative consciences, while moderate 12-pence recusancy fines demanded outward Sunday conformity rather than 'making windows into men’s souls'. Consequently, the overwhelming majority of English parishes accepted the new national church peacefully."
+          "model_answer": "First, the 1559 Religious Settlement was vital for religious stability in England because its Middle Way (Via Media) united most worshippers after Mary I’s harsh rule. Through the 1559 Act of Uniformity, Elizabeth introduced one shared English prayer book with careful communion wording, while keeping traditional robes and ornaments so Protestants and moderate Catholics could kneel side by side. Therefore, this compromise prevented rebellion and brought religious stability to English parishes.\n\nSecond, the Settlement mattered because Elizabeth enforced it firmly without pushing moderates into revolt. In the 1559 Act of Supremacy, she took the calmer title Supreme Governor instead of Supreme Head, replaced bishops who refused loyalty oaths, and fined Catholic recusants 12 pence for missing Sunday church rather than policing private thoughts. As a result, most subjects accepted outward obedience, strengthening religious stability in England.",
+          "model": "First, the 1559 Religious Settlement was vital for religious stability in England because its Middle Way (Via Media) united most worshippers after Mary I’s harsh rule. Through the 1559 Act of Uniformity, Elizabeth introduced one shared English prayer book with careful communion wording, while keeping traditional robes and ornaments so Protestants and moderate Catholics could kneel side by side. Therefore, this compromise prevented rebellion and brought religious stability to English parishes.\n\nSecond, the Settlement mattered because Elizabeth enforced it firmly without pushing moderates into revolt. In the 1559 Act of Supremacy, she took the calmer title Supreme Governor instead of Supreme Head, replaced bishops who refused loyalty oaths, and fined Catholic recusants 12 pence for missing Sunday church rather than policing private thoughts. As a result, most subjects accepted outward obedience, strengthening religious stability in England.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "The 1559 Religious Settlement was important because it helped stop a civil war between Catholics and Protestants. Elizabeth made a Middle Way so both sides had things they liked in church, like keeping priests’ robes.\n\nIt was also important because Catholics were not burned at the stake like before. They just had to pay a fine if they skipped church on Sunday.",
+              "verdict": "You give two simple reasons why the 1559 Settlement calmed England. To move up to Developing, name the two 1559 Acts, Elizabeth's 'Supreme Governor' title, and the 12-pence recusant fine."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "The 1559 Religious Settlement was important for religious stability because it offered a careful compromise called the Middle Way. Through the Act of Uniformity, Elizabeth introduced an English prayer book with careful communion wording while keeping traditional robes and church ornaments, helping both Protestants and moderate Catholics worship together.\n\nIt was also important because Elizabeth enforced the Settlement calmly. Under the Act of Supremacy, she chose the title Supreme Governor rather than Supreme Head, and fined Catholic recusants 12 pence for missing Sunday services instead of policing secret thoughts or burning heretics.",
+              "verdict": "Strong knowledge of the Middle Way, the 1559 Acts, and the 12-pence fine. To reach Top Model, end both paragraphs with an explicit 'Therefore...' or 'As a result...' sentence linking directly to religious stability in England."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "First, the 1559 Religious Settlement was vital for religious stability in England because its Middle Way (Via Media) united most worshippers after Mary I’s harsh rule. Through the 1559 Act of Uniformity, Elizabeth introduced one shared English prayer book with careful communion wording, while keeping traditional robes and ornaments so Protestants and moderate Catholics could kneel side by side. Therefore, this compromise prevented rebellion and brought religious stability to English parishes.\n\nSecond, the Settlement mattered because Elizabeth enforced it firmly without pushing moderates into revolt. In the 1559 Act of Supremacy, she took the calmer title Supreme Governor instead of Supreme Head, replaced bishops who refused loyalty oaths, and fined Catholic recusants 12 pence for missing Sunday church rather than policing private thoughts. As a result, most subjects accepted outward obedience, strengthening religious stability in England.",
+              "verdict": "Full marks! Two balanced Year 7 PEEL paragraphs showing how both the Middle Way compromise and measured 12-pence fines secured religious stability in England, with explicit links at the end of each paragraph."
+            }
+          }
         }
       ],
       "right_page_task": {
@@ -4901,8 +4961,28 @@ export default {
             "Evidence: Cite the removal of towering medieval forecastles, longer narrower keels, and heavy long-range culverin cannons mounted on four-wheeled carriages.",
             "Explanation: Show how this let English captains out-sail heavier Spanish galleons, stay out of grappling range, and reload broadsides rapidly."
           ],
-          "model_answer": "One key feature of the English race-built warships designed by Sir John Hawkins was their streamlined, low-profile hull design built for speed and long-range gunnery. In detail, Hawkins cut down the towering forecastles and sterncastles found on traditional warships and lengthened the keel, making English galleons far faster and more manoeuvrable in Channel winds. Armed with long-range culverin cannons on fast-reloading carriages, these ships could stay safely outside Spanish boarding range while pounding enemy hulls with repeated broadsides.",
-          "model": "One key feature of the English race-built warships designed by Sir John Hawkins was their streamlined, low-profile hull design built for speed and long-range gunnery. In detail, Hawkins cut down the towering forecastles and sterncastles found on traditional warships and lengthened the keel, making English galleons far faster and more manoeuvrable in Channel winds. Armed with long-range culverin cannons on fast-reloading carriages, these ships could stay safely outside Spanish boarding range while pounding enemy hulls with repeated broadsides."
+          "model_answer": "One key feature of Sir John Hawkins’s race-built warships was their lower, faster hull built for long-range cannon fire. Without high castles, these nimble galleons easily out-sailed tall Spanish ships, staying safely beyond boarding reach to fire rapid broadsides from long-range brass culverin cannons.",
+          "model": "One key feature of Sir John Hawkins’s race-built warships was their lower, faster hull built for long-range cannon fire. Without high castles, these nimble galleons easily out-sailed tall Spanish ships, staying safely beyond boarding reach to fire rapid broadsides from long-range brass culverin cannons.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One key feature was that Sir John Hawkins’s race-built warships were lower and much faster than tall Spanish galleons.",
+              "verdict": "You accurately name one feature of the race-built ships. To reach Developing, add a second sentence explaining how this design helped English sailors in battle."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One key feature of Sir John Hawkins’s race-built warships was their lower, faster hulls. Because they had no towering castles, nimble English galleons could turn quickly in the Channel and stay safely away from Spanish boarding parties.",
+              "verdict": "Clear feature with good supporting detail on speed and dodging Spanish boarding. To reach Top Model, also name their long-range brass culverin cannons and rapid broadsides."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key feature of Sir John Hawkins’s race-built warships was their lower, faster hull built for long-range cannon fire. Without high castles, these nimble galleons easily out-sailed tall Spanish ships, staying safely beyond boarding reach to fire rapid broadsides from long-range brass culverin cannons.",
+              "verdict": "Full marks! Crisp, accurate Year 7 prose identifying the lower, faster race-built design and backing it up with specific detail on staying out of boarding range and firing long-range brass culverins."
+            }
+          }
         },
         {
           "id": "mrp_l3_q2_narrative",
@@ -4960,8 +5040,28 @@ export default {
             "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
             "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
           ],
-          "model_answer": "Initially, in July 1588, King Philip II’s 130 warships entered the English Channel under the Duke of Medina Sidonia in a tight defensive crescent formation, aiming to link up with the Duke of Parma’s army in the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the Armada up the Channel without letting the Spanish board, forcing Medina Sidonia to anchor off Calais.<br><br>A decisive turning point occurred around midnight on 7–8 August when the English sent eight blazing fireships packed with pitch and gunpowder drifting toward the crowded Calais anchorage. In panic, Spanish captains cut their heavy anchor cables and scattered into the dark, shattering their protective crescent.<br><br>Consequently, on 8 August at the Battle of Gravelines, English gunners closed in and battered the disorganised Spanish hulls. Unable to return down the Channel or anchor safely, the damaged fleet was driven north into fierce Atlantic gales ('the Protestant Wind'), wrecking dozens of ships along the coasts of Scotland and Ireland and ending Philip’s invasion.",
-          "model": "Initially, in July 1588, King Philip II’s 130 warships entered the English Channel under the Duke of Medina Sidonia in a tight defensive crescent formation, aiming to link up with the Duke of Parma’s army in the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the Armada up the Channel without letting the Spanish board, forcing Medina Sidonia to anchor off Calais.<br><br>A decisive turning point occurred around midnight on 7–8 August when the English sent eight blazing fireships packed with pitch and gunpowder drifting toward the crowded Calais anchorage. In panic, Spanish captains cut their heavy anchor cables and scattered into the dark, shattering their protective crescent.<br><br>Consequently, on 8 August at the Battle of Gravelines, English gunners closed in and battered the disorganised Spanish hulls. Unable to return down the Channel or anchor safely, the damaged fleet was driven north into fierce Atlantic gales ('the Protestant Wind'), wrecking dozens of ships along the coasts of Scotland and Ireland and ending Philip’s invasion."
+          "model_answer": "First, on 29 July 1588, the Duke of Medina Sidonia led 130 Spanish Armada ships into the English Channel in a tight crescent formation to collect the Duke of Parma’s army from the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the fleet beyond boarding reach until it anchored off Calais.\n\nBecause Parma’s troops were delayed, a decisive turning point came at midnight on 7–8 August when Drake launched eight blazing fireships packed with pitch and gunpowder. Panicked Spanish captains cut their anchor ropes and scattered into the North Sea, shattering their protective crescent.\n\nAs a result, English warships battered the scattered galleons at close range at Gravelines on 8 August. Driven north with no anchors, the crippled fleet fled around Scotland and Ireland, where fierce Atlantic storms wrecked dozens of ships and left only sixty-seven to limp home.",
+          "model": "First, on 29 July 1588, the Duke of Medina Sidonia led 130 Spanish Armada ships into the English Channel in a tight crescent formation to collect the Duke of Parma’s army from the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the fleet beyond boarding reach until it anchored off Calais.\n\nBecause Parma’s troops were delayed, a decisive turning point came at midnight on 7–8 August when Drake launched eight blazing fireships packed with pitch and gunpowder. Panicked Spanish captains cut their anchor ropes and scattered into the North Sea, shattering their protective crescent.\n\nAs a result, English warships battered the scattered galleons at close range at Gravelines on 8 August. Driven north with no anchors, the crippled fleet fled around Scotland and Ireland, where fierce Atlantic storms wrecked dozens of ships and left only sixty-seven to limp home.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "First, in July 1588, the Spanish Armada sailed into the English Channel in a crescent shape, and English ships shot at them from far away.\n\nNext, the Spanish stopped at Calais, where Francis Drake sent eight burning fireships into their fleet at night, making the Spanish ships scatter in panic.\n\nFinally, the English fought them at Gravelines and big storms wrecked Spanish ships around Scotland and Ireland.",
+              "verdict": "You put the three main events of 1588 in the right order. To move up to Developing, add exact dates, commanders such as Medina Sidonia and Lord Howard, and explain how one event caused the next."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "First, on 29 July 1588, 130 Spanish ships led by the Duke of Medina Sidonia entered the English Channel in a protective crescent formation. English captains used faster race-built galleons and culverin cannons to attack from afar before the Armada anchored off Calais.\n\nThis led to a turning point on the night of 7 August when Sir Francis Drake sent eight blazing fireships toward Calais. Terrified Spanish captains cut their anchor ropes and scattered, breaking their crescent formation.\n\nAs a result, English ships battered the disorganised fleet at the Battle of Gravelines on 8 August, before fierce storms wrecked dozens of vessels off Scotland and Ireland.",
+              "verdict": "Well-ordered 3-paragraph story with strong facts (130 ships, Medina Sidonia, 7–8 August, Gravelines). To hit Top Model, include the Duke of Parma's delayed army and show how cut anchors left Spain helpless against Atlantic storms."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "First, on 29 July 1588, the Duke of Medina Sidonia led 130 Spanish Armada ships into the English Channel in a tight crescent formation to collect the Duke of Parma’s army from the Netherlands. Using faster race-built galleons and long-range culverin cannons, Lord Howard and Sir Francis Drake harried the fleet beyond boarding reach until it anchored off Calais.\n\nBecause Parma’s troops were delayed, a decisive turning point came at midnight on 7–8 August when Drake launched eight blazing fireships packed with pitch and gunpowder. Panicked Spanish captains cut their anchor ropes and scattered into the North Sea, shattering their protective crescent.\n\nAs a result, English warships battered the scattered galleons at close range at Gravelines on 8 August. Driven north with no anchors, the crippled fleet fled around Scotland and Ireland, where fierce Atlantic storms wrecked dozens of ships and left only sixty-seven to limp home.",
+              "verdict": "Full marks! Three tightly linked chronological paragraphs tracing the campaign from the 29 July Channel crescent to the Calais fireships and Gravelines, using exact commanders, dates, and clear cause-and-effect links."
+            }
+          }
         }
       ],
       "right_page_task": {
@@ -6523,7 +6623,7 @@ export default {
           "type": "visual",
           "src": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
           "image": "/images/upgraded/ks3-early/mrp_l4_s4_bill_of_rights_1689_text.jpg",
-          "title": "Source E (Constitutional Monarchy): The Bill of Rights Parchment Roll (16 December 1689)",
+          "title": "Source E (Constitutional Monarchy): The Bill of Rights Printed Statute Text (16 December 1689)",
           "caption": "Printed statute text of the 1689 Bill of Rights ('An Act declaring the Rights and Liberties of the Subject, and settling the Succession of the Crown', 1 William & Mary Sess. 2 c. 2), establishing that monarchs cannot suspend laws, levy taxes, or raise standing armies without parliamentary consent.",
           "author": "Convention Parliament of England under William and Mary",
           "date": "16 December 1689",
@@ -6694,8 +6794,28 @@ export default {
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "model_answer": "A decisive factor was Charles I’s refusal to accept constitutional limits. Believing in the Divine Right of Kings, Charles had ruled without Parliament for eleven years during the Personal Rule and levied Ship Money without consent. Even after defeat at Naseby, he stalled peace negotiations, convincing MPs he could not be trusted to rule within the law.<br><br>Furthermore, Charles’s secret pact with the Scots provoked the Second Civil War in 1648, forcing soldiers to fight and die all over again and branding the King a 'man of blood' in the eyes of Oliver Cromwell and the New Model Army. Consequently, in December 1648, Colonel Pride purged moderate MPs, leaving the Rump Parliament to establish a High Court of Justice, convict Charles of treason, and execute him at Whitehall on 30 January 1649.",
-          "model": "A decisive factor was Charles I’s refusal to accept constitutional limits. Believing in the Divine Right of Kings, Charles had ruled without Parliament for eleven years during the Personal Rule and levied Ship Money without consent. Even after defeat at Naseby, he stalled peace negotiations, convincing MPs he could not be trusted to rule within the law.<br><br>Furthermore, Charles’s secret pact with the Scots provoked the Second Civil War in 1648, forcing soldiers to fight and die all over again and branding the King a 'man of blood' in the eyes of Oliver Cromwell and the New Model Army. Consequently, in December 1648, Colonel Pride purged moderate MPs, leaving the Rump Parliament to establish a High Court of Justice, convict Charles of treason, and execute him at Whitehall on 30 January 1649."
+          "model_answer": "One key reason Parliament put Charles I on trial and executed him was his refusal to share power under the law. Convinced of the Divine Right of Kings, Charles ruled without MPs for eleven years from 1629, taxed inland towns with Ship Money, and marched guards into Parliament in January 1642 to arrest Five MPs. Even after Oliver Cromwell’s New Model Army crushed him at Naseby in 1645, Charles resisted clear limits. Therefore, MPs came to believe he could never be trusted as king.\n\nAnother decisive reason was Charles’s betrayal in starting the 1648 Second Civil War. Secretly plotting with Scottish allies to restart bloodshed convinced army leaders he was a guilty “man of blood”. Consequently, Colonel Pride purged moderate MPs in December 1648, leaving the Rump Parliament to convict Charles of high treason and execute him outside Whitehall on 30 January 1649.",
+          "model": "One key reason Parliament put Charles I on trial and executed him was his refusal to share power under the law. Convinced of the Divine Right of Kings, Charles ruled without MPs for eleven years from 1629, taxed inland towns with Ship Money, and marched guards into Parliament in January 1642 to arrest Five MPs. Even after Oliver Cromwell’s New Model Army crushed him at Naseby in 1645, Charles resisted clear limits. Therefore, MPs came to believe he could never be trusted as king.\n\nAnother decisive reason was Charles’s betrayal in starting the 1648 Second Civil War. Secretly plotting with Scottish allies to restart bloodshed convinced army leaders he was a guilty “man of blood”. Consequently, Colonel Pride purged moderate MPs in December 1648, leaving the Rump Parliament to convict Charles of high treason and execute him outside Whitehall on 30 January 1649.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One reason Parliament executed Charles I was because he ruled without Parliament for eleven years and made people pay Ship Money. He also tried to arrest Five MPs in 1642, which started the Civil War.\n\nAnother reason was that Charles kept fighting even after he lost. Parliament thought he could not be trusted, so they put him on trial in 1649.",
+              "verdict": "You give two valid reasons why Parliament turned against Charles I. To reach Developing, include the Divine Right of Kings, the 1648 Second Civil War, and Pride's Purge."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One reason Parliament put Charles I on trial was his refusal to accept limits on his power. Believing in the Divine Right of Kings, he ruled without MPs for eleven years from 1629, forced inland towns to pay Ship Money, and marched guards into Parliament in 1642 to arrest Five MPs.\n\nAnother reason was the 1648 Second Civil War. Even after losing at the Battle of Naseby in 1645, Charles secretly plotted with Scottish allies to restart fighting. Angry army leaders called him a “man of blood”, used Pride’s Purge to clear moderate MPs, and convicted him of treason.",
+              "verdict": "Good explanation covering Divine Right, Ship Money, Naseby, and Pride's Purge. To hit Top Model, end both paragraphs with an explicit 'Therefore...' or 'Consequently...' link back to why Parliament put Charles on trial and executed him in January 1649."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key reason Parliament put Charles I on trial and executed him was his refusal to share power under the law. Convinced of the Divine Right of Kings, Charles ruled without MPs for eleven years from 1629, taxed inland towns with Ship Money, and marched guards into Parliament in January 1642 to arrest Five MPs. Even after Oliver Cromwell’s New Model Army crushed him at Naseby in 1645, Charles resisted clear limits. Therefore, MPs came to believe he could never be trusted as king.\n\nAnother decisive reason was Charles’s betrayal in starting the 1648 Second Civil War. Secretly plotting with Scottish allies to restart bloodshed convinced army leaders he was a guilty “man of blood”. Consequently, Colonel Pride purged moderate MPs in December 1648, leaving the Rump Parliament to convict Charles of high treason and execute him outside Whitehall on 30 January 1649.",
+              "verdict": "Full marks! Two crisp Year 7 PEEL paragraphs connecting Charles’s refusal to accept limits and his 1648 Second Civil War betrayal directly to his trial and execution on 30 January 1649."
+            }
+          }
         }
       ],
       "right_page_task": {
@@ -8555,15 +8675,35 @@ export default {
               }
             ]
           },
-          "model_answer": "One major consequence of the 1689 Bill of Rights was the permanent establishment of a constitutional monarchy in England. Specifically, Parliament offered the crown to William III and Mary II only on condition that they accepted statutory limits forbidding the monarch from suspending laws, levying taxes without parliamentary consent, or keeping a peacetime standing army. As a direct result, Parliamentary Sovereignty permanently replaced the Stuart doctrine of Divine Right.",
-          "model": "One major consequence of the 1689 Bill of Rights was the permanent establishment of a constitutional monarchy in England. Specifically, Parliament offered the crown to William III and Mary II only on condition that they accepted statutory limits forbidding the monarch from suspending laws, levying taxes without parliamentary consent, or keeping a peacetime standing army. As a direct result, Parliamentary Sovereignty permanently replaced the Stuart doctrine of Divine Right."
+          "model_answer": "One major consequence of the 1689 Bill of Rights was that it created a lasting constitutional monarchy in Britain. Parliament offered the crown to William III and Mary II only on condition that they accepted strict rules banning monarchs from suspending laws, raising taxes without MPs’ consent, keeping a peacetime army, or blocking Parliament with the royal veto. As a result, Divine Right ended forever and Parliament became the supreme lawmaking power in Britain.",
+          "model": "One major consequence of the 1689 Bill of Rights was that it created a lasting constitutional monarchy in Britain. Parliament offered the crown to William III and Mary II only on condition that they accepted strict rules banning monarchs from suspending laws, raising taxes without MPs’ consent, keeping a peacetime army, or blocking Parliament with the royal veto. As a result, Divine Right ended forever and Parliament became the supreme lawmaking power in Britain.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One consequence of the 1689 Bill of Rights was that the king and queen lost a lot of power. They were no longer allowed to charge taxes whenever they wanted without asking Parliament first.",
+              "verdict": "You correctly identify that monarchs lost control over taxes. To move up to Developing, name William and Mary, list other powers removed by the 1689 Bill of Rights, and explain how it ended Divine Right."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One consequence of the 1689 Bill of Rights was that monarchs could no longer rule on their own. Parliament only gave the crown to William III and Mary II when they agreed not to suspend laws, raise taxes without Parliament’s agreement, or keep a peacetime army. This ended the Divine Right of Kings in Britain.",
+              "verdict": "Clear explanation naming William III and Mary II and key rules in the Bill of Rights. To hit Top Model, include 'constitutional monarchy' and 'royal veto', and finish with a clear link back to the question."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One major consequence of the 1689 Bill of Rights was that it created a lasting constitutional monarchy in Britain. Parliament offered the crown to William III and Mary II only on condition that they accepted strict rules banning monarchs from suspending laws, raising taxes without MPs’ consent, keeping a peacetime army, or blocking Parliament with the royal veto. As a result, Divine Right ended forever and Parliament became the supreme lawmaking power in Britain.",
+              "verdict": "Full marks! Crisp Year 7 PEEL paragraph naming William III and Mary II, exact Bill of Rights limits, and linking cleanly to how it shifted real power to Parliament."
+            }
+          }
         },
         {
           "id": "mrp_l5_q2_turning_point",
           "type": "extended_writing",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
-          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
-          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (Balanced Essay + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (Balanced Essay + Verdict • 15 mins)",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (Balanced Essay + Verdict • 15 mins)",
           "question": "‘The execution of Charles I in 1649 was the most significant turning point in the struggle between Crown and Parliament.’ How far do you agree?",
           "prompt": "Weigh whether the radical trial and execution of Charles I (1649) or the permanent statutory settlement of the Bill of Rights (1689) was the more decisive turning point in the struggle between Crown and Parliament.",
           "scaffolding": {
@@ -8612,8 +8752,28 @@ export default {
             "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
-          "model_answer": "On the one hand, the public trial and execution of Charles I in January 1649 was a shocking revolutionary turning point. By convicting an anointed king of high treason against his own people and abolishing the monarchy to form the Commonwealth republic, Parliament shattered the old belief in the untouchable Divine Right of Kings.<br><br>On the other hand, the constitutional changes of 1649 proved short-lived compared with the 1688–1689 settlement. After Oliver Cromwell’s death, the monarchy was restored in 1660 and Stuart kings again clashed with MPs, whereas the 1688 Glorious Revolution and 1689 Bill of Rights bound William and Mary under written law—banning taxes, peacetime armies, or suspended laws without Parliament’s consent.<br><br>Overall, I mostly disagree that 1649 was the single most significant turning point. Although 1649 proved a tyrannical king could be removed, its republic collapsed within eleven years, whereas the 1689 Bill of Rights established the permanent constitutional monarchy that still governs Britain.",
-          "model": "On the one hand, the public trial and execution of Charles I in January 1649 was a shocking revolutionary turning point. By convicting an anointed king of high treason against his own people and abolishing the monarchy to form the Commonwealth republic, Parliament shattered the old belief in the untouchable Divine Right of Kings.<br><br>On the other hand, the constitutional changes of 1649 proved short-lived compared with the 1688–1689 settlement. After Oliver Cromwell’s death, the monarchy was restored in 1660 and Stuart kings again clashed with MPs, whereas the 1688 Glorious Revolution and 1689 Bill of Rights bound William and Mary under written law—banning taxes, peacetime armies, or suspended laws without Parliament’s consent.<br><br>Overall, I mostly disagree that 1649 was the single most significant turning point. Although 1649 proved a tyrannical king could be removed, its republic collapsed within eleven years, whereas the 1689 Bill of Rights established the permanent constitutional monarchy that still governs Britain."
+          "model_answer": "On the one hand, the public trial and execution of Charles I on 30 January 1649 was a shocking turning point. By convicting an anointed king of high treason against his own people and replacing the Crown with the Commonwealth republic, Parliament shattered the old belief in the Divine Right of Kings and proved rulers had to answer to the law.\n\nOn the other hand, the changes of 1649 proved temporary compared with 1689. After Cromwell died, the monarchy returned in the 1660 Restoration, and James II once again threatened Parliament’s authority. Only after the 1688 Glorious Revolution did the 1689 Bill of Rights bind William III and Mary II to written law, banning monarchs from suspending laws, raising taxes, or keeping a peacetime army without Parliament’s consent.\n\nOverall, I mostly disagree that 1649 was the single most important turning point. While executing Charles I set a bold warning that tyrants could be removed, its republic collapsed within eleven years, whereas the 1689 Bill of Rights created the permanent constitutional monarchy that still governs Britain.",
+          "model": "On the one hand, the public trial and execution of Charles I on 30 January 1649 was a shocking turning point. By convicting an anointed king of high treason against his own people and replacing the Crown with the Commonwealth republic, Parliament shattered the old belief in the Divine Right of Kings and proved rulers had to answer to the law.\n\nOn the other hand, the changes of 1649 proved temporary compared with 1689. After Cromwell died, the monarchy returned in the 1660 Restoration, and James II once again threatened Parliament’s authority. Only after the 1688 Glorious Revolution did the 1689 Bill of Rights bind William III and Mary II to written law, banning monarchs from suspending laws, raising taxes, or keeping a peacetime army without Parliament’s consent.\n\nOverall, I mostly disagree that 1649 was the single most important turning point. While executing Charles I set a bold warning that tyrants could be removed, its republic collapsed within eleven years, whereas the 1689 Bill of Rights created the permanent constitutional monarchy that still governs Britain.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "On the one hand, executing Charles I in 1649 was a massive event because Parliament had never killed a king in public before. It showed that kings could not do whatever they liked.\n\nOn the other hand, England got a king again later in 1660. Then in 1689, William and Mary signed the Bill of Rights, which stopped kings taxing without Parliament.\n\nOverall, I disagree because 1689 lasted longer than 1649.",
+              "verdict": "You give both sides and reach a simple verdict. To move up to Developing, add exact facts such as the Commonwealth republic, the 1660 Restoration under Charles II, and the 1688 Glorious Revolution, and explain why 1689 lasted longer."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "On the one hand, executing Charles I in January 1649 was a dramatic turning point. Putting an anointed king on public trial for treason and turning England into a Commonwealth republic shattered the idea of the Divine Right of Kings.\n\nOn the other hand, the changes of 1649 did not last. After Oliver Cromwell died, Charles II returned in the 1660 Restoration, and kings clashed with Parliament again. It took the 1688 Glorious Revolution and the 1689 Bill of Rights to ban monarchs from raising taxes or keeping armies without MPs’ consent.\n\nOverall, I mostly disagree with the statement because Cromwell’s republic collapsed in 1660, while the 1689 Bill of Rights created lasting rules that limited the monarch forever.",
+              "verdict": "Strong two-sided essay with clear facts on 1649, 1660, and 1689. To hit Top Model, sharpen how both events connect—showing that 1649 set the warning example, while 1689 locked Parliament's victory into permanent written law."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "On the one hand, the public trial and execution of Charles I on 30 January 1649 was a shocking turning point. By convicting an anointed king of high treason against his own people and replacing the Crown with the Commonwealth republic, Parliament shattered the old belief in the Divine Right of Kings and proved rulers had to answer to the law.\n\nOn the other hand, the changes of 1649 proved temporary compared with 1689. After Cromwell died, the monarchy returned in the 1660 Restoration, and James II once again threatened Parliament’s authority. Only after the 1688 Glorious Revolution did the 1689 Bill of Rights bind William III and Mary II to written law, banning monarchs from suspending laws, raising taxes, or keeping a peacetime army without Parliament’s consent.\n\nOverall, I mostly disagree that 1649 was the single most important turning point. While executing Charles I set a bold warning that tyrants could be removed, its republic collapsed within eleven years, whereas the 1689 Bill of Rights created the permanent constitutional monarchy that still governs Britain.",
+              "verdict": "Full marks! Balanced three-paragraph Year 7 essay weighing the dramatic warning of the 1649 execution against the permanent written laws of the 1689 Bill of Rights, reaching a clear, justified verdict."
+            }
+          }
         }
       ],
       "right_page_task": {

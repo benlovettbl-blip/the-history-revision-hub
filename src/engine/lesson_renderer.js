@@ -7393,6 +7393,93 @@ export function renderLesson(lesson) {
                   (t.question && t.question.includes('Explain why')),
               )));
 
+        const buildKs3ModelBoxHtml = (boxId, taskObj, fallbackModel, isLocalKs3Flag) => {
+          const tiers = taskObj?.model_tiers;
+          if (isLocalKs3Flag && tiers && typeof tiers === 'object' && Object.keys(tiers).length >= 2) {
+            const orderRank = (k) =>
+              k === 'tier_building' ? 1 : k === 'tier_developing' ? 2 : k === 'tier_top' ? 3 : 9;
+            const tierKeys = Object.keys(tiers).sort((a, b) => orderRank(a) - orderRank(b));
+            const defaultKey = tiers.tier_top ? 'tier_top' : tierKeys[tierKeys.length - 1];
+            const tabsHtml = tierKeys
+              .map((key, idx) => {
+                const t = tiers[key] || {};
+                const isActive = key === defaultKey;
+                const isTop = key === defaultKey;
+                const isMid = !isTop && idx > 0 && idx < tierKeys.length - 1;
+                const btnBg = isActive ? '#0f172a' : '#ffffff';
+                const btnColor = isActive ? '#ffffff' : '#334155';
+                const btnBorder = isActive ? '#0f172a' : '#cbd5e1';
+                const btnWeight = isActive ? '700' : '600';
+                const icon = isTop ? 'fa-star' : isMid ? 'fa-list-check' : 'fa-pen-to-square';
+                return `<button type="button" class="btn model-tier-tab-btn ${isActive ? 'active' : ''}" data-action="switch-model-tier" data-target-tier="ks3-tier-${key}-${boxId}" style="padding: 5px 11px; font-size: 0.78rem; font-weight: ${btnWeight}; border-radius: 6px; border: 1.5px solid ${btnBorder}; background: ${btnBg}; color: ${btnColor}; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;"><i class="fa-solid ${icon}"></i> ${t.title || key}</button>`;
+              })
+              .join('');
+            const panesHtml = tierKeys
+              .map((key, idx) => {
+                const t = tiers[key] || {};
+                const isActive = key === defaultKey;
+                const isTop = key === defaultKey;
+                const isMid = !isTop && idx > 0;
+                const rawText = String(t.text || '');
+                const plainWc = rawText.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+                const bodyHtml = rawText.includes('\n\n')
+                  ? rawText
+                      .split(/\n\s*\n/)
+                      .map((p) => `<p style="margin: 0 0 10px 0; line-height: 1.65;">${formatBold ? formatBold(p) : p}</p>`)
+                      .join('')
+                  : formatBold
+                    ? formatBold(rawText)
+                    : rawText;
+                const badgeBg = isTop ? '#dcfce7' : isMid ? '#e0f2fe' : '#ffedd5';
+                const badgeColor = isTop ? '#15803d' : isMid ? '#0369a1' : '#c2410c';
+                const vBorder = isTop ? '#10b981' : isMid ? '#0284c7' : '#f97316';
+                const vBg = isTop ? '#f0fdf4' : isMid ? '#f0f9ff' : '#fffaf5';
+                const vColor = isTop ? '#065f46' : isMid ? '#075985' : '#9a3412';
+                return `
+                  <div id="ks3-tier-${key}-${boxId}" class="model-tier-pane" style="display: ${isActive ? 'block' : 'none'};">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0;">
+                      <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="background: ${badgeBg}; color: ${badgeColor}; font-weight: 800; font-size: 0.74rem; padding: 2px 8px; border-radius: 4px; text-transform: uppercase;">${t.title || key}</span>
+                        ${t.level ? `<span style="font-size: 0.78rem; font-weight: 600; color: #64748b;">${t.level}</span>` : ''}
+                      </div>
+                      <span style="font-size: 0.75rem; font-weight: 700; color: #64748b; background: #f8fafc; padding: 2px 8px; border-radius: 12px; border: 1px solid #e2e8f0;">${plainWc} words</span>
+                    </div>
+                    <div style="font-family: 'Georgia', serif; font-size: 0.95rem; line-height: 1.65; color: #1e293b; margin-bottom: ${t.verdict ? '10px' : '0'};">${bodyHtml}</div>
+                    ${
+                      t.verdict
+                        ? `<div style="background: ${vBg}; border-left: 3.5px solid ${vBorder}; padding: 8px 12px; border-radius: 0 6px 6px 0; font-size: 0.83rem; line-height: 1.5; color: ${vColor};"><strong style="display: inline-flex; align-items: center; gap: 5px; margin-right: 6px;"><i class="fa-solid fa-pen-fancy"></i> Green-Pen Feedback:</strong>${formatBold ? formatBold(t.verdict) : t.verdict}</div>`
+                        : ''
+                    }
+                  </div>
+                `;
+              })
+              .join('');
+            return `
+              <div id="${boxId}" class="scaffold-box model-box model-tier-container" style="display: none; margin-top: 8px; padding: 14px 16px; background: #ffffff; border: 1.5px solid #16a34a; border-radius: 8px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;">
+                  <span style="font-family: 'Inter', sans-serif; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; color: #15803d; display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-circle-check"></i> Model Ladder &bull; For Green-Pen Review After Writing</span>
+                  <div style="display: flex; flex-wrap: wrap; gap: 6px;">${tabsHtml}</div>
+                </div>
+                ${panesHtml}
+              </div>
+            `;
+          }
+          return fallbackModel
+            ? `<div id="${boxId}" class="scaffold-box model-box" style="display: none; margin-top: 8px; padding: 14px 16px; background: #f8fafc; border-left: 4px solid #16a34a; border-radius: 6px; font-size: 0.95rem; color: #1e293b; line-height: 1.65; border: 1px solid #bbf7d0; font-family: 'Georgia', serif;">
+                ${isLocalKs3Flag ? `<div style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #15803d; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 4px; padding: 4px 10px; margin-bottom: 10px; display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-circle-check"></i> Model Answer (WAGOLL) &bull; For Green-Pen Review After Writing</div>` : ''}
+                ${fallbackModel.includes('\n\n')
+                  ? fallbackModel
+                      .split(/\n\s*\n/)
+                      .map((p) => `<p style="margin: 0 0 10px 0; line-height: 1.65;">${formatBold ? formatBold(p) : p}</p>`)
+                      .join('')
+                  : formatBold
+                    ? formatBold(fallbackModel)
+                    : fallbackModel
+                }
+              </div>`
+            : '';
+        };
+
         const stationTitle = isKs2
           ? 'Historian Writing Challenges &bull; Key Stage 2'
           : isKs3
@@ -8309,23 +8396,7 @@ export function renderLesson(lesson) {
               </button>
             `;
 
-            const ks3ModelDrawerHtml = modelAnswer
-              ? `<div id="ks3-model-${ks3TaskUid}" class="scaffold-box model-box" style="display: none; margin-top: 8px; padding: 14px 16px; background: #f8fafc; border-left: 4px solid #16a34a; border-radius: 6px; font-size: 0.95rem; color: #1e293b; line-height: 1.65; border: 1px solid #bbf7d0; font-family: 'Georgia', serif;">
-                  ${isLocalKs3 ? `<div style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #15803d; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 4px; padding: 4px 10px; margin-bottom: 10px; display: inline-flex; align-items: center; gap: 6px;"><i class="fa-solid fa-circle-check"></i> Model Answer (WAGOLL) &bull; For Green-Pen Review After Writing</div>` : ''}
-                  ${modelAnswer.includes('\n\n')
-                    ? modelAnswer
-                        .split(/\n\s*\n/)
-                        .map(
-                          (p) =>
-                            `<p style="margin: 0 0 10px 0; line-height: 1.65;">${formatBold ? formatBold(p) : p}</p>`,
-                        )
-                        .join('')
-                    : formatBold
-                      ? formatBold(modelAnswer)
-                      : modelAnswer
-                  }
-                </div>`
-              : '';
+            const ks3ModelDrawerHtml = buildKs3ModelBoxHtml(`ks3-model-${ks3TaskUid}`, task, modelAnswer, isLocalKs3);
 
             htmlTasks += `
               <div class="task-box extended-writing-task-card" style="margin-bottom: 2px; background: #ffffff;">
@@ -8399,7 +8470,7 @@ export function renderLesson(lesson) {
               ${task.starter ? `<div id="starter-${tIdx}" class="scaffold-box starter-box" style="display:none; margin-top: 8px;"><strong>Sentence Starter:</strong> ${task.starter}</div>` : ''}
               ${task.clue ? `<div id="clue-${tIdx}" class="scaffold-box clue-box" style="display:none; margin-top: 8px;"><strong>Clue Hint:</strong> ${task.clue}</div>` : ''}
               ${renderInlineTaskTimerBarHTML(fallbackUid, fallbackMins)}
-              ${task.model || task.model_answer || task.answer ? `<div id="model-${tIdx}" class="scaffold-box model-box" style="display:none; margin-top: 8px;">${formatBold(task.model || task.model_answer || task.answer)}</div>` : ''}
+              ${task.model || task.model_answer || task.answer ? buildKs3ModelBoxHtml(`model-${tIdx}`, task, task.model || task.model_answer || task.answer, isKs3) : ''}
             </div>
           `;
           })();

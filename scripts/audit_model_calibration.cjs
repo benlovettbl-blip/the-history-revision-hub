@@ -56,6 +56,35 @@ const OCR_UNITS = [
   'ocr_cleopatra',
 ];
 
+const KS3_Y7_UNITS = new Set([
+  'medieval_england',
+  'monarchy_religion_power',
+  'water_and_sanitation',
+  'first_british_empire',
+  'industrialisation_and_empire',
+]);
+
+const KS3_Y8_UNITS = new Set([
+  'second_british_empire',
+  'australia',
+  'great_war',
+  'great_war_part2',
+]);
+
+const KS3_Y9_UNITS = new Set([
+  'the_shoah',
+  'cold_war',
+  'post_war_britain',
+]);
+
+const KS3_UNITS = [
+  ...KS3_Y7_UNITS,
+  ...KS3_Y8_UNITS,
+  ...KS3_Y9_UNITS,
+];
+
+const KS3_UNIT_SET = new Set(KS3_UNITS);
+
 const AI_SHEEN_PATTERNS = [
   { label: 'etiology', rx: /\betiology\b/i },
   { label: 'manifestations', rx: /\bmanifestations?\b/i },
@@ -71,6 +100,31 @@ const AI_SHEEN_PATTERNS = [
   { label: 'explanatory framework', rx: /\bexplanatory framework\b/i },
   { label: 'institutional monopoly', rx: /\binstitutional monopoly\b/i },
   { label: 'theological framework', rx: /\btheological framework\b/i },
+];
+
+const KS3_EXTRA_SHEEN_PATTERNS = [
+  { label: 'combined-arms', rx: /\bcombined-arms\b/i },
+  { label: 'pragmatic wartime cooperation', rx: /\bpragmatic wartime cooperation\b/i },
+  { label: 'facade of unity', rx: /\bfacade of unity\b/i },
+  { label: 'diplomatic consensus', rx: /\bdiplomatic consensus\b/i },
+  { label: 'nuclear monopoly', rx: /\bnuclear monopoly\b/i },
+  { label: 'unyielding posture', rx: /\bunyielding posture\b/i },
+  { label: 'hostile spheres of influence', rx: /\bhostile spheres of influence\b/i },
+  { label: 'final rupture', rx: /\bfinal rupture\b/i },
+  { label: 'fiscal', rx: /\bfiscal\b/i },
+  { label: 'syndicate', rx: /\bsyndicate\b/i },
+  { label: 'bullion', rx: /\bbullion\b/i },
+  { label: 'enclaves', rx: /\benclaves?\b/i },
+  { label: 'bastions', rx: /\bbastions?\b/i },
+  { label: 'pamphleteers', rx: /\bpamphleteers?\b/i },
+  { label: 'clamour', rx: /\bclamour\b/i },
+  { label: 'outsourcing', rx: /\boutsourcing\b/i },
+  { label: 'austerity', rx: /\bausterity\b/i },
+  { label: 'titulary', rx: /\btitulary\b/i },
+  { label: 'supine', rx: /\bsupine\b/i },
+  { label: 'corvee', rx: /\bcorv[eé]e\b/i },
+  { label: 'grandees', rx: /\bgrandees?\b/i },
+  { label: 'remission', rx: /\bremission\b/i },
 ];
 
 function stripHtml(str) {
@@ -114,7 +168,31 @@ function parseMarks(q, ep) {
 function detectStem(q, ep, unitId = '') {
   const marks = parseMarks(q, ep);
   const text = String(q.question || q.prompt || '');
+  const titleStr = String(q.title || '');
   const qType = String(q.type || q.question_type || '').toLowerCase();
+
+  if (KS3_UNIT_SET.has(String(unitId))) {
+    const combined = `${titleStr} ${qType} ${text}`;
+    if (/two_features|two key features|describe\s+(?:one|two)\s+(?:key\s+)?features?/i.test(combined)) {
+      return 'ks3_two_features';
+    }
+    if (/one\s+consequence|one\s+way|short\s+explanation|short\s+comparison/i.test(combined)) {
+      return 'ks3_short_explain';
+    }
+    if (/narrative|narrative_account/i.test(`${titleStr} ${qType}`)) {
+      return 'ks3_narrative';
+    }
+    if (/causal\s+explanation|2\s*peel|explain\s+why/i.test(combined)) {
+      return 'ks3_causal_explain';
+    }
+    if (/how\s+far|judgement|evaluative|big\s+question|capstone\s+verdict|essay|to\s+what\s+extent/i.test(combined)) {
+      return 'ks3_judgement_essay';
+    }
+    if (/source|useful|inference|interpretation|clash\s+of\s+historians|ragatz|beckles/i.test(combined)) {
+      return 'ks3_source_interp';
+    }
+    return 'ks3_short_explain';
+  }
 
   if (String(unitId).startsWith('ocr_')) {
     const ocrKnown = new Set([
@@ -224,6 +302,9 @@ function detectStem(q, ep, unitId = '') {
 }
 
 function tierNumericRank(key, val) {
+  if (key === 'tier_building') return 1;
+  if (key === 'tier_developing') return 2;
+  if (key === 'tier_top') return 3;
   const km = String(key).match(/(\d+)/);
   if (km) return Number(km[1]);
   const sm = String(val?.score || '').match(/(\d+)/);
@@ -246,6 +327,7 @@ function parseArgs(argv) {
   }
   let units = PAPER1_UNITS;
   if (positional.length > 0) units = positional;
+  else if (flags.has('--ks3')) units = KS3_UNITS;
   else if (flags.has('--ocr')) units = OCR_UNITS;
   else if (flags.has('--aqa')) units = AQA_UNITS;
   else if (flags.has('--edexcel')) units = EDEXCEL_UNITS;
@@ -286,15 +368,27 @@ function main() {
     const stemBuckets = {};
     const sampleIssues = [];
 
-    for (const lesson of unitData.lessons || []) {
-      const eps = Array.isArray(lesson.exam_practice)
-        ? lesson.exam_practice
-        : lesson.exam_practice
-          ? [lesson.exam_practice]
-          : [];
+    const isKs3Unit = KS3_UNIT_SET.has(unitId);
 
-      for (const ep of eps) {
-        const qs = ep.questions || (ep.question ? [ep] : []);
+    for (const lesson of unitData.lessons || []) {
+      const itemGroups = isKs3Unit
+        ? [
+            {
+              ep: { isKs3TaskGroup: true },
+              qs: Array.isArray(lesson.tasks) ? lesson.tasks : lesson.tasks ? [lesson.tasks] : [],
+            },
+          ]
+        : (Array.isArray(lesson.exam_practice)
+            ? lesson.exam_practice
+            : lesson.exam_practice
+              ? [lesson.exam_practice]
+              : []
+          ).map((ep) => ({
+            ep,
+            qs: ep.questions || (ep.question ? [ep] : []),
+          }));
+
+      for (const { ep, qs } of itemGroups) {
         for (let qIdx = 0; qIdx < qs.length; qIdx++) {
           const q = qs[qIdx];
           totalQ++;
@@ -302,12 +396,13 @@ function main() {
 
           const stem = detectStem(q, ep, unitId);
           const marks = parseMarks(q, ep);
-          const qRef = `${lesson.id} Q${qIdx + 1}`;
+          const qRef = isKs3Unit ? `${lesson.id} Task${qIdx + 1}` : `${lesson.id} Q${qIdx + 1}`;
           const issues = [];
           const spec =
             (memoryBank.stems && memoryBank.stems[stem]) ||
             (memoryBank.aqa_stems && memoryBank.aqa_stems[stem]) ||
-            (memoryBank.ocr_stems && memoryBank.ocr_stems[stem]);
+            (memoryBank.ocr_stems && memoryBank.ocr_stems[stem]) ||
+            (memoryBank.ks3_stems && memoryBank.ks3_stems[stem]);
 
           if (!stem || !spec) {
             unclassified++;
@@ -345,6 +440,20 @@ function main() {
           if (hasScholar) {
             tierOrParityFails++;
             issues.push('scholar_tier');
+          }
+          if (isKs3Unit && ordered.length === 3) {
+            const ks3KeysOk =
+              ordered[0].key === 'tier_building' &&
+              ordered[1].key === 'tier_developing' &&
+              ordered[2].key === 'tier_top';
+            const ks3TitlesOk =
+              ordered[0].val?.title === 'Building' &&
+              ordered[1].val?.title === 'Developing' &&
+              ordered[2].val?.title === 'Top Model ★';
+            if (!ks3KeysOk || !ks3TitlesOk) {
+              tierOrParityFails++;
+              issues.push('ks3_tier_labels');
+            }
           }
 
           const rootModelText = String(q.model || q.model_answer || '');
@@ -396,6 +505,14 @@ function main() {
               topEnv = { min: 96, max: 150 };
               midEnv = { min: 50, max: 90 };
               lowEnv = { min: 28, max: 50 };
+            } else if (stem === 'ks3_two_features' && /describe\s+one\s+(?:key\s+)?feature/i.test(String(q.question || q.prompt || ''))) {
+              topEnv = budget.single_feature_top;
+              midEnv = budget.single_feature_mid;
+              lowEnv = budget.single_feature_low;
+            } else if ((stem === 'ks3_narrative' || stem === 'ks3_causal_explain') && KS3_Y9_UNITS.has(unitId)) {
+              topEnv = budget.y9_top_tier || topEnv;
+              midEnv = budget.y9_mid_tier || midEnv;
+              lowEnv = budget.y9_low_tier || lowEnv;
             }
             if (topEnv) bucket.targetTop = `${topEnv.min}-${topEnv.max}w`;
             if (midEnv) bucket.targetMid = `${midEnv.min}-${midEnv.max}w`;
@@ -426,7 +543,10 @@ function main() {
 
             // AI sheen check on top tier
             const plainTop = stripHtml(topText);
-            const sheenMatches = AI_SHEEN_PATTERNS.filter((p) => p.rx.test(plainTop)).map((p) => p.label);
+            const sheenPatterns = isKs3Unit
+              ? [...AI_SHEEN_PATTERNS, ...KS3_EXTRA_SHEEN_PATTERNS]
+              : AI_SHEEN_PATTERNS;
+            const sheenMatches = sheenPatterns.filter((p) => p.rx.test(plainTop)).map((p) => p.label);
             const allowOwnKnowledgeMeta = new Set([
               'edexcel_utility_8',
               'edexcel_interp_verdict_16',
@@ -549,6 +669,28 @@ function main() {
               if (sourceHits < 2) {
                 structFails++;
                 issues.push(`ocr_depth_sources_lt2(${sourceHits})`);
+              }
+            } else if (stem === 'ks3_causal_explain') {
+              if (paras.length !== 2) {
+                structFails++;
+                issues.push(`ks3_causal_paras=${paras.length}(expect 2)`);
+              }
+              const linkHits = paras.filter((p) =>
+                /(?:Therefore|Consequently|As a result|This meant|So this|This showed why)\b/i.test(p),
+              ).length;
+              if (linkHits < 2) {
+                structFails++;
+                issues.push(`ks3_causal_links=${linkHits}/2`);
+              }
+            } else if (stem === 'ks3_narrative') {
+              if (paras.length !== 3) {
+                structFails++;
+                issues.push(`ks3_narrative_paras=${paras.length}(expect 3)`);
+              }
+            } else if (stem === 'ks3_judgement_essay') {
+              if (paras.length < 3) {
+                structFails++;
+                issues.push(`ks3_judgement_paras=${paras.length}(expect >=3)`);
               }
             }
           }

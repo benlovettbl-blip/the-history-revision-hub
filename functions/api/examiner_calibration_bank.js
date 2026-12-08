@@ -8,7 +8,7 @@
  */
 
 export const EXAMINER_CALIBRATION_BANK = {
-  schemaVersion: 3,
+  schemaVersion: 4,
   universalRules: {
     zeroAiSheen:
       'Use natural, direct British Year 11 pupil English. Avoid academic or LLM thesaurus phrasing such as "etiology", "manifestations", "overarching framework", "hegemony", "paradigm", or "top-down relationship".',
@@ -261,7 +261,78 @@ export const EXAMINER_CALIBRATION_BANK = {
         'Guide three balanced thematic paragraphs weaving exact factual knowledge, analytical judgement, AND contextual evaluation comparing at least two prescribed ancient sources (genre, date, and political purpose) inside every paragraph — not bolted on at the end.',
     },
   },
+  ks3Stems: {
+    ks3_two_features: {
+      appliesTo: ['KS3 Key Feature / Two Key Features (5 mins)'],
+      wordBudget: { low: [20, 40], mid: [40, 60], top: [55, 85] },
+      coachingNotes:
+        'Guide the pupil to name two clear features (or one if only one is asked) and pair each one with a specific historical fact from the lesson, keeping sentences short and clear.',
+    },
+    ks3_short_explain: {
+      appliesTo: ['KS3 Short Explanation / 1 PEEL / Short Comparison (5 mins)'],
+      wordBudget: { low: [25, 45], mid: [45, 70], top: [65, 100] },
+      coachingNotes:
+        'Coach one crisp PEEL paragraph: make one clear point, back it up with a specific named fact or date from the lesson, and end with one sentence linking directly back to the question.',
+    },
+    ks3_source_interp: {
+      appliesTo: ['KS3 Source Enquiry / Historical Interpretations (5-10 mins)'],
+      wordBudget: { low: [30, 55], mid: [55, 85], top: [80, 130] },
+      coachingNotes:
+        'Help the pupil pick a short quote or specific detail from the source or both historians and explain what it shows using concrete knowledge from the lesson in plain English.',
+    },
+    ks3_narrative: {
+      appliesTo: ['KS3 Chronological Narrative (3 Short Paragraphs, 10 mins)'],
+      wordBudget: { low: [45, 95], mid: [80, 140], top: [115, 185] },
+      coachingNotes:
+        'Guide three short paragraphs in time order — beginning, turning point, and outcome — using simple linking phrases like "This led to" and "As a result" rather than complex academic phrasing.',
+    },
+    ks3_causal_explain: {
+      appliesTo: ['KS3 Causal Explanation (2 PEEL Paragraphs, 12 mins)'],
+      wordBudget: { low: [45, 95], mid: [80, 135], top: [110, 180] },
+      coachingNotes:
+        'Coach two clear PEEL paragraphs, each focused on one distinct reason with specific lesson facts and ending with a "Therefore..." sentence that mirrors the exact question wording.',
+    },
+    ks3_judgement_essay: {
+      appliesTo: ['KS3 Judgement / Evaluative Essay (12-15 mins)'],
+      wordBudget: { low: [60, 100], mid: [105, 150], top: [145, 210] },
+      coachingNotes:
+        'Help the pupil set out one strong paragraph agreeing with the statement, one paragraph showing the other side with specific facts, and a short final judgement weighing both.',
+    },
+  },
 };
+
+export function detectKs3Stem(payload) {
+  if (!payload || payload.keyStage !== 'KS3') return null;
+  if (payload.questionType !== 'workbook_task' && payload.questionType !== 'gcse_exam') return null;
+
+  const q = String(payload.questionText || '');
+  const label = String(payload.questionLabel || '');
+  const combined = `${label} ${q}`;
+
+  if (/two_features|describe\s+(?:one|two)\s+(?:key\s+)?features?/i.test(combined)) {
+    return 'ks3_two_features';
+  }
+  if (/narrative_account|write\s+a\s+narrative\s+account|\bnarrative\b/i.test(combined)) {
+    return 'ks3_narrative';
+  }
+  if (
+    /source_clues|historical_interpretations|\bsource\b|\buseful\b|\binfer|\binterpretation\b|ragatz|beckles/i.test(
+      combined,
+    )
+  ) {
+    return 'ks3_source_interp';
+  }
+  if (/evaluative_essay|big_question|how\s+far|capstone\s+verdict|to\s+what\s+extent/i.test(combined)) {
+    return 'ks3_judgement_essay';
+  }
+  if (/one\s+consequence|one\s+way|short\s+explanation|short\s+comparison/i.test(combined)) {
+    return 'ks3_short_explain';
+  }
+  if (/causal|explain\s+why|\bwhy\b/i.test(combined)) {
+    return 'ks3_causal_explain';
+  }
+  return 'ks3_short_explain';
+}
 
 export function detectOcrStem(payload) {
   if (!payload || payload.questionType !== 'gcse_exam') return null;
@@ -398,6 +469,17 @@ export function detectEdexcelStem(payload) {
 }
 
 export function getCoachCalibrationGuidance(payload) {
+  if (payload?.keyStage === 'KS3') {
+    const ks3Stem = detectKs3Stem(payload);
+    if (ks3Stem && EXAMINER_CALIBRATION_BANK.ks3Stems[ks3Stem]) {
+      return {
+        stem: ks3Stem,
+        coachingNotes: EXAMINER_CALIBRATION_BANK.ks3Stems[ks3Stem].coachingNotes,
+      };
+    }
+    return null;
+  }
+
   const label = String(payload?.questionLabel || '').toLowerCase();
   const tryOcr = () => {
     const ocrStem = detectOcrStem(payload);

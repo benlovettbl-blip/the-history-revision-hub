@@ -1725,8 +1725,29 @@ export default {
               }
             ]
           },
-          "model_answer": "A primary reason Britain claimed eastern Australia in 1770 was strategic imperial rivalry with France. Following Captain Cook’s voyage, the British Admiralty sought naval bases in the Pacific to protect valuable Asian trade routes and supply vital timber and flax for naval masts and sails.<br><br>Furthermore, the British declared Australia 'terra nullius' (nobody's land) because Indigenous Australians did not build European-style stone towns or cultivate fenced agricultural fields. By ignoring 65,000 years of Indigenous land management, British authorities justified seizing the continent without treaties, purchasing land, or recognising Aboriginal ownership.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
+          "model_answer": "One reason Britain claimed eastern Australia was rivalry with France. Although James Cook sailed on HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, secret Admiralty orders told him to find the Great Southern Land. Guided by Polynesian navigator Tupaia, Cook raised the Union Jack on Possession Island in August 1770 and claimed New South Wales for King George III without Indigenous consent. Therefore, rivalry with France drove Britain to claim eastern Australia.\n\nAnother reason Britain declared Australia <em>terra nullius</em> was narrow European property law. Even though Gweagal warriors defended Botany Bay in April 1770 and campfires showed people lived there, British lawyers judged ownership only by ploughs, fences, and stone towns. Using Cook’s misleading journal notes, London erased 65,000 years of First Nations care and signed no treaties. As a result, European property rules led Britain to declare Australia <em>terra nullius</em>.",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Britain claimed eastern Australia because it wanted to find new land in the Pacific before rival countries like France did. Captain James Cook sailed there on HMS <em>Endeavour</em> and put up the British flag to claim it for the king.\n\nBritain also called the land <em>terra nullius</em> because British officials thought nobody owned it. Indigenous people did not build stone towns or farms with fences, so Britain took the land without signing any treaties.",
+              "verdict": "Identifies European rivalry and the idea of 'nobody's land' simply, but lacks 1768–1770 dates, secret Admiralty orders, named places like Possession Island, and explicit causal links."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One reason Britain claimed eastern Australia was competition with France in the Pacific. Although Lieutenant James Cook sailed aboard HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, he carried secret Admiralty orders to search for the Great Southern Land. In August 1770, Cook raised the Union Jack on Possession Island and claimed the east coast for King George III.\n\nAnother reason was British ideas about land ownership. Even though Gweagal warriors met Cook at Botany Bay in 1770, European property law judged ownership by iron ploughs, fences, and permanent towns. Because First Nations peoples did not farm that way, London lawyers declared Australia <em>terra nullius</em>.",
+              "verdict": "Explains imperial rivalry and European property law using accurate dates and details, though each paragraph needs an explicit wrap-up link and mention of the Admiralty consent rule."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One reason Britain claimed eastern Australia was rivalry with France. Although James Cook sailed on HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, secret Admiralty orders told him to find the Great Southern Land. Guided by Polynesian navigator Tupaia, Cook raised the Union Jack on Possession Island in August 1770 and claimed New South Wales for King George III without Indigenous consent. Therefore, rivalry with France drove Britain to claim eastern Australia.\n\nAnother reason Britain declared Australia <em>terra nullius</em> was narrow European property law. Even though Gweagal warriors defended Botany Bay in April 1770 and campfires showed people lived there, British lawyers judged ownership only by ploughs, fences, and stone towns. Using Cook’s misleading journal notes, London erased 65,000 years of First Nations care and signed no treaties. As a result, European property rules led Britain to declare Australia <em>terra nullius</em>.",
+              "verdict": "Develops two clear PEEL paragraphs grounded in lesson evidence (1768 secret Admiralty orders, Tupaia, Botany Bay, Possession Island 1770, European property law) and ends both with explicit causal links."
+            }
+          },
+          "model": "One reason Britain claimed eastern Australia was rivalry with France. Although James Cook sailed on HMS <em>Endeavour</em> in 1768 to watch Venus from Tahiti, secret Admiralty orders told him to find the Great Southern Land. Guided by Polynesian navigator Tupaia, Cook raised the Union Jack on Possession Island in August 1770 and claimed New South Wales for King George III without Indigenous consent. Therefore, rivalry with France drove Britain to claim eastern Australia.\n\nAnother reason Britain declared Australia <em>terra nullius</em> was narrow European property law. Even though Gweagal warriors defended Botany Bay in April 1770 and campfires showed people lived there, British lawyers judged ownership only by ploughs, fences, and stone towns. Using Cook’s misleading journal notes, London erased 65,000 years of First Nations care and signed no treaties. As a result, European property rules led Britain to declare Australia <em>terra nullius</em>."
         }
       ],
       "quiz": [
@@ -3674,16 +3695,36 @@ export default {
           "feature_1": {
             "prompt": "Feature 1: Identify one physical condition or sanitation hazard on the prison hulks.",
             "starter": "One key feature was... For instance, prisoners endured...",
-            "model": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates."
+            "model": "One key feature was converting rotting, dismasted warships into floating prisons along the Thames. After losing the American colonies in 1783, Britain’s Bloody Code punished over two hundred minor thefts and packed county jails to bursting."
           },
           "feature_2": {
             "prompt": "Feature 2: Identify a second feature regarding hard labour, rations, or discipline.",
             "starter": "A second key feature was... Specifically, convicts were forced to...",
-            "model": "A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash."
+            "model": "A second key feature was filthy overcrowding in damp wooden holds. Desperate officials crammed thousands of prisoners together, allowing deadly typhus fever to sweep through the hulks until William Pitt ordered transportation to Australia."
           },
           "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates. A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash.",
-          "model": "One key feature was severe overcrowding and squalid, disease-ridden conditions below deck. For instance, decommissioned warship hulks on the Thames held hundreds of convicts packed together in darkness, where typhus (\"gaol fever\") and dysentery killed nearly 30% of inmates. A second key feature was gruelling physical hard labour in leg irons. Specifically, convicts were rowed ashore every day in heavy chains to dredge gravel from the Thames or construct military dockyards under threat of the cat-o'-nine-tails lash."
+          "model_answer": "One key feature was converting rotting, dismasted warships into floating prisons along the Thames. After losing the American colonies in 1783, Britain’s Bloody Code punished over two hundred minor thefts and packed county jails to bursting.\n\nA second key feature was filthy overcrowding in damp wooden holds. Desperate officials crammed thousands of prisoners together, allowing deadly typhus fever to sweep through the hulks until William Pitt ordered transportation to Australia.",
+          "model": "One key feature was converting rotting, dismasted warships into floating prisons along the Thames. After losing the American colonies in 1783, Britain’s Bloody Code punished over two hundred minor thefts and packed county jails to bursting.\n\nA second key feature was filthy overcrowding in damp wooden holds. Desperate officials crammed thousands of prisoners together, allowing deadly typhus fever to sweep through the hulks until William Pitt ordered transportation to Australia.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One key feature was that prisoners lived on old broken warships along the River Thames.\n\nA second key feature was that the ships were very crowded and dirty, so many convicts caught fevers and died.",
+              "verdict": "Names two valid features (old warships and crowded, dirty conditions), but needs specific lesson details such as the 1783 American crisis, Bloody Code, and typhus fever."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One key feature was using old dismasted warships as floating prisons along the River Thames. Britain needed them after losing its American colonies in 1783, while the Bloody Code filled county jails.\n\nA second key feature was severe overcrowding and deadly sickness. Thousands of convicts were packed into damp wooden holds where typhus fever spread quickly.",
+              "verdict": "Describes both floating warships and deadly typhus with accurate context from 1783, though adding details on minor thefts and rotting wooden holds will sharpen it."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key feature was converting rotting, dismasted warships into floating prisons along the Thames. After losing the American colonies in 1783, Britain’s Bloody Code punished over two hundred minor thefts and packed county jails to bursting.\n\nA second key feature was filthy overcrowding in damp wooden holds. Desperate officials crammed thousands of prisoners together, allowing deadly typhus fever to sweep through the hulks until William Pitt ordered transportation to Australia.",
+              "verdict": "Two distinct features backed by exact lesson details (rotting dismasted warships, 1783 American loss, Bloody Code over two hundred minor thefts, damp wooden holds, and typhus fever)."
+            }
+          }
         },
         {
           "id": "aus_l2_source_utility_sydney_cove",
@@ -3692,71 +3733,92 @@ export default {
           "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
           "question": "How useful are Sources A and B for an enquiry into the challenges faced by convicts and colonial authorities during the founding of Sydney Cove (1780–1792)?",
           "hints": [
-            "Content: Evaluate what the sources reveal about starvation, poor soil, lack of farming tools, and conflict.",
-            "Provenance: Consider the perspective of Governor Arthur Phillip and convict journal writers like Watkin Tench.",
-            "Judgment: Explain why both sources are useful despite selective viewpoints in official reports."
+            "Content: Evaluate what Source A shows about overflowing prison hulks and what Source B reveals about planning the 1787 voyage.",
+            "Provenance: Consider why Louis Garneray drew Portsmouth hulks and why Surgeon Arthur Bowes Smyth kept a medical shipboard journal aboard the Lady Penrhyn.",
+            "Limits & Context: Weigh what both sources reveal alongside what they leave out about the 1788–1790 starvation years at Sydney Cove."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Source A (Food Shortages & Soil)",
-                "prompt": "Explain what Source A shows about crop failures, rocky soil, and starvation rations, considering Governor Arthur Phillip’s viewpoint [2.3, 2.4]."
+                "col": "Paragraph 1: Source A (Prison Hulks Crisis)",
+                "prompt": "Explain what Louis Garneray’s drawing of Portsmouth prison hulks shows about the overcrowding and disease crisis that launched the First Fleet [2.1]."
               },
               {
-                "col": "Paragraph 2: Source B & Overall Usefulness",
-                "prompt": "Explain what Source B reveals about convict labour and harsh discipline, then sum up why both sources together are useful for a historian."
+                "col": "Paragraph 2: Source B & Limits (Voyage Planning vs Sydney Cove)",
+                "prompt": "Explain what Surgeon Bowes Smyth’s 1787 Lady Penrhyn journal shows about Arthur Phillip’s voyage care, and note what both sources omit about Sydney Cove [2.2–2.4]."
               }
             ],
             "sentence_starters": [
               "Source A is useful because it shows...",
-              "This matches what we know about the time, when...",
+              "This matches what happened in 1783, when...",
               "Source B is also useful because...",
-              "Taken together, both sources show..."
+              "However, neither source shows..."
             ],
             "connective_bank": [
               "Source A shows...",
-              "From my knowledge...",
-              "In contrast...",
-              "Because of its origin...",
+              "This mattered because...",
+              "Source B reveals...",
+              "However...",
               "Taken together..."
             ],
             "word_bank": [
               {
+                "term": "Louis Garneray",
+                "def": "Artist whose drawing of Portsmouth Harbour (Source A) shows dismasted warships converted into overcrowded prison hulks."
+              },
+              {
+                "term": "Bowes Smyth",
+                "def": "Surgeon aboard the First Fleet female convict transport Lady Penrhyn whose March 1787 journal (Source B) recorded ship numbers and fleet care."
+              },
+              {
                 "term": "First Fleet (1788)",
-                "def": "Conveyance of 11 ships carrying ~1,400 convicts, marines, and officials under Captain Arthur Phillip to establish the penal colony of New South Wales."
+                "def": "Convoy of 11 ships carrying around 750 convicts and 250 marines under Captain Arthur Phillip to establish New South Wales."
               },
               {
                 "term": "Governor Arthur Phillip",
-                "def": "First Governor of New South Wales (1788–1792) who established Sydney Cove and enforced strict food rationing to ensure colony survival."
+                "def": "First Governor of New South Wales (1788–1792) who enforced shipboard hygiene on the voyage and slashed rations during famine."
               },
               {
                 "term": "Sydney Cove",
                 "def": "Warrane, the sheltered deep-water cove in Port Jackson chosen for the First Fleet convict settlement due to its fresh water stream."
               },
               {
-                "term": "Watkin Tench",
-                "def": "Marine officer and perceptive diarist whose published accounts recorded convict hardships, starvation rations, and early encounters with the Eora."
-              },
-              {
-                "term": "starvation rations",
-                "def": "Severe food reductions (salt pork, flour, rice) imposed on convicts and marines due to crop failures and delays in supply ships from England."
-              },
-              {
-                "term": "Sirius shipwreck",
-                "def": "Loss of the colony's flagship HMS Sirius on the reef at Norfolk Island in March 1790, deepening the Sydney colony's famine crisis."
+                "term": "HMS Guardian",
+                "def": "Relief supply ship that struck an Antarctic iceberg in December 1789, ruining vital flour stores and deepening starvation at Sydney Cove."
               },
               {
                 "term": "Port Jackson",
-                "def": "Vast natural harbour north of Botany Bay, explored and chosen by Governor Phillip as the superior anchorage for the penal settlement."
+                "def": "Vast natural harbour north of Botany Bay, chosen by Governor Phillip as a deeper, sheltered anchorage with fresh water."
               },
               {
                 "term": "convict labour",
-                "def": "Forced manual labour (clearing scrub, building brick huts, hoeing rocky soil) performed by transported convicts under marine supervision."
+                "def": "Forced manual labour such as quarrying stone and clearing eucalyptus bush to build roads and storehouses under threat of the lash."
               }
             ]
           },
-          "model_answer": "Source A is useful for an enquiry into the founding of Sydney Cove because it reveals the severe food shortages and poor soil confronting the First Fleet. Governor Arthur Phillip records how convicts lacked farming tools and struggled to clear dense eucalyptus bush, showing how close the settlement came to starvation.<br><br>Source B is useful because it shows the strict military discipline enforced by colonial authorities to prevent mutiny. Together, both sources are highly valuable for understanding the harsh physical struggles of convicts and officers between 1788 and 1792.",
-          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)"
+          "model_answer": "Source A, Louis Garneray’s drawing of dismasted warships in Portsmouth Harbour, is useful for showing why Britain launched the First Fleet. After the 1783 American defeat closed overseas jails, typhus inside rotting hulks forced William Pitt to transport around 750 convicts, though it shows nothing after landing.\n\nSource B, Surgeon Arthur Bowes Smyth’s March 1787 journal aboard the <em>Lady Penrhyn</em>, is useful for showing Governor Arthur Phillip’s careful planning. Listing HMS <em>Sirius</em> and exact convict numbers reflects strict ship hygiene that kept voyage deaths under fifty. However, being written at Portsmouth, it misses the 1788–1790 starvation years at Sydney Cove, when sandy soil, broken tools, and the wreck of HMS <em>Guardian</em> forced slashed rations.",
+          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Source A is useful because it shows the crowded prison hulks that Britain used in the 1780s before sending convicts to Australia.\n\nSource B is useful because it is a ship surgeon’s diary from 1787 showing how the First Fleet sailed out to Sydney Cove.",
+              "verdict": "Recognises what both sources show about prison hulks and the First Fleet voyage, but needs specific details from each source and what they leave out about Sydney Cove."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "Source A, Garneray’s drawing of prison hulks in Portsmouth Harbour, is useful because it shows dismasted warships holding convicts after Britain lost America in 1783. This explains why overcrowding pushed William Pitt to send the First Fleet.\n\nSource B, Surgeon Bowes Smyth’s March 1787 journal aboard the <em>Lady Penrhyn</em>, is useful because it records HMS <em>Sirius</em> and convict numbers, though it stops before the starvation years at Sydney Cove.",
+              "verdict": "Uses specific details from both Source A and Source B with accurate 1783 and 1787 context, though it needs more on Phillip’s hygiene rules and the 1788–1790 landing hardships."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "Source A, Louis Garneray’s drawing of dismasted warships in Portsmouth Harbour, is useful for showing why Britain launched the First Fleet. After the 1783 American defeat closed overseas jails, typhus inside rotting hulks forced William Pitt to transport around 750 convicts, though it shows nothing after landing.\n\nSource B, Surgeon Arthur Bowes Smyth’s March 1787 journal aboard the <em>Lady Penrhyn</em>, is useful for showing Governor Arthur Phillip’s careful planning. Listing HMS <em>Sirius</em> and exact convict numbers reflects strict ship hygiene that kept voyage deaths under fifty. However, being written at Portsmouth, it misses the 1788–1790 starvation years at Sydney Cove, when sandy soil, broken tools, and the wreck of HMS <em>Guardian</em> forced slashed rations.",
+              "verdict": "Evaluates both Source A and Source B using exact provenance and content (Portsmouth hulks, Bowes Smyth 1787, HMS Sirius), balanced against what they omit about the 1788–1790 Sydney Cove famine."
+            }
+          },
+          "model": "Source A, Louis Garneray’s drawing of dismasted warships in Portsmouth Harbour, is useful for showing why Britain launched the First Fleet. After the 1783 American defeat closed overseas jails, typhus inside rotting hulks forced William Pitt to transport around 750 convicts, though it shows nothing after landing.\n\nSource B, Surgeon Arthur Bowes Smyth’s March 1787 journal aboard the <em>Lady Penrhyn</em>, is useful for showing Governor Arthur Phillip’s careful planning. Listing HMS <em>Sirius</em> and exact convict numbers reflects strict ship hygiene that kept voyage deaths under fifty. However, being written at Portsmouth, it misses the 1788–1790 starvation years at Sydney Cove, when sandy soil, broken tools, and the wreck of HMS <em>Guardian</em> forced slashed rations."
         }
       ],
       "quiz": [
@@ -5615,8 +5677,29 @@ export default {
               }
             ]
           },
-          "model_answer": "Initially, relations between the Eora people and British settlers deteriorated in 1788 as colonists cleared land, felled trees, and cut off Aboriginal hunting grounds and fishing coves around Sydney.<br><br>Following this, widespread frontier violence erupted as Indigenous clans fiercely defended their homelands. From 1790, Bidjigal warrior Pemulwuy led a brilliant 12-year guerrilla campaign, ambushing settlers, burning crops, and raiding colonial outposts along the Hawkesbury River.<br><br>Finally, British troops mounted revenge military expeditions, using muskets to overwhelm Indigenous spears. After Pemulwuy was killed in 1802, British expansion continued inland, displacing Aboriginal nations through violent frontier conflict.",
-          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)"
+          "model_answer": "First, Britain’s 1788 settlement cut Eora clans off from harbour coves, and in April 1789 the <em>gal-galla</em> smallpox epidemic killed 50–70% of the local population alongside vital elders. Although Governor Phillip kidnapped Wangal man Bennelong to mediate, settler expansion still pushed inland.\n\nConsequently, Bidjigal warrior Pemulwuy united Bidjigal, Eora, and Dharug clans from 1790 in twelve years of guerrilla raids, spearing livestock and burning farms. This peaked in March 1797 when Pemulwuy led a hundred warriors at the Battle of Parramatta, surviving seven buckshot wounds and escaping hospital in an iron leg-fetter.\n\nAs settler fences along the Hawkesbury River blocked Dharug families from yam beds, warriors raided riverside corn. Determined to keep the grain belt, Governor King outlawed Pemulwuy in May 1801 with shoot-on-sight orders, and marksmen ambushed and killed him in June 1802 as frontier conflict spread inland.",
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "First, British settlers took land around Sydney in 1788, and a bad smallpox sickness killed many Eora people in 1789.\n\nNext, a warrior named Pemulwuy fought back against the British by attacking farms and burning settler crops for many years.\n\nFinally, the British governor told settlers to shoot Pemulwuy, and soldiers killed him in 1802 so settlers kept taking more land.",
+              "verdict": "Outlines the sequence in three short paragraphs, but lacks key dates, named places like Parramatta and the Hawkesbury River, and causal links between events."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "First, British arrival at Sydney Cove in 1788 pushed Eora clans from their coast, while the 1789 smallpox outbreak killed over half the harbour population. Governor Phillip kidnapped Wangal man Bennelong to help translate, though peaceful talks could not stop settlers spreading inland.\n\nThis led to armed fighting from 1790, when Bidjigal warrior Pemulwuy united local clans in guerrilla raids. In March 1797, he led a hundred warriors at the Battle of Parramatta, surviving seven gunshot wounds and escaping hospital.\n\nAs fighting spread along the Hawkesbury River, Governor King outlawed Pemulwuy in 1801 and ordered settlers to shoot him on sight. Soldiers ambushed and killed him in June 1802.",
+              "verdict": "Tells the chronological story accurately with names and dates (1789 smallpox, Bennelong, Parramatta 1797, Governor King 1801), though causal links between phases could be developed further."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "First, Britain’s 1788 settlement cut Eora clans off from harbour coves, and in April 1789 the <em>gal-galla</em> smallpox epidemic killed 50–70% of the local population alongside vital elders. Although Governor Phillip kidnapped Wangal man Bennelong to mediate, settler expansion still pushed inland.\n\nConsequently, Bidjigal warrior Pemulwuy united Bidjigal, Eora, and Dharug clans from 1790 in twelve years of guerrilla raids, spearing livestock and burning farms. This peaked in March 1797 when Pemulwuy led a hundred warriors at the Battle of Parramatta, surviving seven buckshot wounds and escaping hospital in an iron leg-fetter.\n\nAs settler fences along the Hawkesbury River blocked Dharug families from yam beds, warriors raided riverside corn. Determined to keep the grain belt, Governor King outlawed Pemulwuy in May 1801 with shoot-on-sight orders, and marksmen ambushed and killed him in June 1802 as frontier conflict spread inland.",
+              "verdict": "Three tight chronological paragraphs tracing 1788–1802 from smallpox and Bennelong through Pemulwuy’s Parramatta raid to King’s 1801 outlaw order, linked clearly by cause and effect."
+            }
+          },
+          "model": "First, Britain’s 1788 settlement cut Eora clans off from harbour coves, and in April 1789 the <em>gal-galla</em> smallpox epidemic killed 50–70% of the local population alongside vital elders. Although Governor Phillip kidnapped Wangal man Bennelong to mediate, settler expansion still pushed inland.\n\nConsequently, Bidjigal warrior Pemulwuy united Bidjigal, Eora, and Dharug clans from 1790 in twelve years of guerrilla raids, spearing livestock and burning farms. This peaked in March 1797 when Pemulwuy led a hundred warriors at the Battle of Parramatta, surviving seven buckshot wounds and escaping hospital in an iron leg-fetter.\n\nAs settler fences along the Hawkesbury River blocked Dharug families from yam beds, warriors raided riverside corn. Determined to keep the grain belt, Governor King outlawed Pemulwuy in May 1801 with shoot-on-sight orders, and marksmen ambushed and killed him in June 1802 as frontier conflict spread inland."
         },
         {
           "id": "aus_l3_q2_importance",
@@ -5665,8 +5748,28 @@ export default {
               "Therefore..."
             ]
           },
-          "model_answer": "One reason Pemulwuy’s guerrilla campaign (1790–1802) was vitally important was that it united Sydney Basin clans in coordinated military resistance that seriously disrupted British colonial expansion. Recognising that British flintlock muskets were slow to reload, Bidjigal warrior Pemulwuy led raids burning settler maize fields and livestock across Parramatta and the Hawkesbury, culminating in the 1797 Battle of Parramatta. This proved that First Nations peoples actively defended Country rather than surrendering under terra nullius.<br><br>Furthermore, Pemulwuy’s twelve-year defiance became a powerful spiritual and political symbol of Indigenous survival. After surviving seven gunshot wounds in 1797 and escaping hospital with leg-irons still attached, many Eora people believed ancestral spirits protected him. His authority alarmed colonial officials so deeply that Governor King outlawed him in 1801, cementing Pemulwuy’s legacy as a pioneering leader of First Nations resistance.",
-          "model": "One reason Pemulwuy’s guerrilla campaign (1790–1802) was vitally important was that it united Sydney Basin clans in coordinated military resistance that seriously disrupted British colonial expansion. Recognising that British flintlock muskets were slow to reload, Bidjigal warrior Pemulwuy led raids burning settler maize fields and livestock across Parramatta and the Hawkesbury, culminating in the 1797 Battle of Parramatta. This proved that First Nations peoples actively defended Country rather than surrendering under terra nullius.<br><br>Furthermore, Pemulwuy’s twelve-year defiance became a powerful spiritual and political symbol of Indigenous survival. After surviving seven gunshot wounds in 1797 and escaping hospital with leg-irons still attached, many Eora people believed ancestral spirits protected him. His authority alarmed colonial officials so deeply that Governor King outlawed him in 1801, cementing Pemulwuy’s legacy as a pioneering leader of First Nations resistance."
+          "model_answer": "One reason Pemulwuy’s guerrilla campaign was important for Indigenous resistance was that it united Sydney Basin clans and threatened colonial food supplies. From 1790, Bidjigal warrior Pemulwuy brought Bidjigal, Eora, and Dharug fighters together to spear livestock, burn farms, and raid corn along the Hawkesbury River. In March 1797, he led a hundred warriors at the Battle of Parramatta. Consequently, Pemulwuy’s guerrilla campaign proved First Nations peoples actively defended Country against British colonisation.\n\nAnother reason his campaign was important was that his survival made him a lasting symbol of Indigenous resistance. After taking seven buckshot wounds at Parramatta, Pemulwuy escaped a guarded hospital wearing an iron leg-fetter. He alarmed officials so deeply that Governor Philip Gidley King issued a May 1801 outlaw order to shoot him on sight until his 1802 ambush. Therefore, Pemulwuy’s twelve-year stand inspired continued resistance against British colonisation.",
+          "model": "One reason Pemulwuy’s guerrilla campaign was important for Indigenous resistance was that it united Sydney Basin clans and threatened colonial food supplies. From 1790, Bidjigal warrior Pemulwuy brought Bidjigal, Eora, and Dharug fighters together to spear livestock, burn farms, and raid corn along the Hawkesbury River. In March 1797, he led a hundred warriors at the Battle of Parramatta. Consequently, Pemulwuy’s guerrilla campaign proved First Nations peoples actively defended Country against British colonisation.\n\nAnother reason his campaign was important was that his survival made him a lasting symbol of Indigenous resistance. After taking seven buckshot wounds at Parramatta, Pemulwuy escaped a guarded hospital wearing an iron leg-fetter. He alarmed officials so deeply that Governor Philip Gidley King issued a May 1801 outlaw order to shoot him on sight until his 1802 ambush. Therefore, Pemulwuy’s twelve-year stand inspired continued resistance against British colonisation.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One reason Pemulwuy’s campaign was important was that he led Aboriginal warriors to attack British farms and burn crops so settlers could not grow food easily.\n\nAnother reason it mattered was that he fought for twelve years and inspired other clans, even escaping after being shot and locked in hospital.",
+              "verdict": "Identifies Pemulwuy’s farm raids and twelve-year bravery simply, but lacks named clans, the 1797 Battle of Parramatta, Governor King’s 1801 proclamation, and explicit question links."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One reason Pemulwuy’s guerrilla campaign was important was that it disrupted British farming across the Sydney Basin. From 1790, he united Bidjigal, Eora, and Dharug warriors to spear livestock, burn settler crops, and lead a hundred fighters at the 1797 Battle of Parramatta.\n\nAnother reason it mattered was that Pemulwuy became a powerful symbol of defiance. After surviving seven buckshot wounds in 1797 and escaping hospital in leg-irons, he forced Governor King to declare him an outlaw in 1801 before his death in 1802.",
+              "verdict": "Explains both military disruption and Pemulwuy’s lasting defiance using exact facts from 1790–1802, though both paragraphs need explicit wrap-up links mirroring the question."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One reason Pemulwuy’s guerrilla campaign was important for Indigenous resistance was that it united Sydney Basin clans and threatened colonial food supplies. From 1790, Bidjigal warrior Pemulwuy brought Bidjigal, Eora, and Dharug fighters together to spear livestock, burn farms, and raid corn along the Hawkesbury River. In March 1797, he led a hundred warriors at the Battle of Parramatta. Consequently, Pemulwuy’s guerrilla campaign proved First Nations peoples actively defended Country against British colonisation.\n\nAnother reason his campaign was important was that his survival made him a lasting symbol of Indigenous resistance. After taking seven buckshot wounds at Parramatta, Pemulwuy escaped a guarded hospital wearing an iron leg-fetter. He alarmed officials so deeply that Governor Philip Gidley King issued a May 1801 outlaw order to shoot him on sight until his 1802 ambush. Therefore, Pemulwuy’s twelve-year stand inspired continued resistance against British colonisation.",
+              "verdict": "Develops two crisp PEEL paragraphs grounded in lesson facts (Bidjigal, Eora, Dharug unity, Hawkesbury raids, Parramatta 1797, hospital escape, King’s 1801 outlaw order) with explicit links back to the question."
+            }
+          }
         }
       ],
       "quiz": [
@@ -7433,7 +7536,7 @@ export default {
           "author": "Surveyor-General George Frankland on behalf of Governor George Arthur",
           "date": "c. 1829",
           "format": "visual",
-          "caption": "Governor George Arthur's Proclamation Board (c. 1829): Pictorial broadsheet issued during the Black War in Van Diemen's Land, designed to communicate through pictures that British law offered equal justice and punishment to both races (Tasmanian Museum and Art Gallery).",
+          "caption": "Governor George Arthur’s Proclamation Board (c. 1829): Pictorial broadsheet issued during the Black War in Van Diemen’s Land, designed to communicate through pictures that British law offered equal justice and punishment to both races (Tasmanian Museum and Art Gallery; this later 1866 lithograph reproduction was mistakenly printed with the header \"Governor Davey’s Proclamation 1816\").",
           "context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law.",
           "model_answer": "Arthur's proclamation board presents an idealised fiction of equal legal protection that completely contradicted the brutal reality of martial law, settler vigilantism, and the military Black Line.",
           "source_context": "Governor Arthur ordered painted boards nailed to trees during the Black War to show that white settlers and Indigenous people would be treated equally under British law.",
@@ -7568,8 +7671,28 @@ export default {
               "Therefore..."
             ]
           },
-          "model_answer": "Interpretations 1 and 2 differ fundamentally on both the nature and human scale of colonial frontier violence. Interpretation 1 (Henry Reynolds) argues that First Nations peoples fought an organised guerrilla war defending their lands in a “protracted, bloody war” that killed at least 20,000 Aboriginal people. In contrast, Interpretation 2 (Keith Windschuttle) denies that systematic warfare occurred at all, claiming clashes were merely “uncoordinated, small-scale criminal skirmishes” over livestock and alleging that high casualty figures were fabricated.",
-          "model": "Interpretations 1 and 2 differ fundamentally on both the nature and human scale of colonial frontier violence. Interpretation 1 (Henry Reynolds) argues that First Nations peoples fought an organised guerrilla war defending their lands in a “protracted, bloody war” that killed at least 20,000 Aboriginal people. In contrast, Interpretation 2 (Keith Windschuttle) denies that systematic warfare occurred at all, claiming clashes were merely “uncoordinated, small-scale criminal skirmishes” over livestock and alleging that high casualty figures were fabricated."
+          "model_answer": "Interpretations 1 and 2 disagree completely over whether colonial frontier conflict was an organised war of survival or minor crime. In Interpretation 1, historian Henry Reynolds (1981) argues that First Nations peoples resisted British rule from the start using “guerrilla tactics”, turning settlement into a “protracted, bloody war” that killed “at least 20,000 Aboriginal people” defending their lands.\n\nIn sharp contrast, Keith Windschuttle (2002) argues in Interpretation 2 that “no systematic warfare or frontier genocide” occurred. Instead, he dismisses clashes as “uncoordinated, small-scale criminal skirmishes” over “stolen goods and sheep” and claims higher death totals were “drastically fabricated”.",
+          "model": "Interpretations 1 and 2 disagree completely over whether colonial frontier conflict was an organised war of survival or minor crime. In Interpretation 1, historian Henry Reynolds (1981) argues that First Nations peoples resisted British rule from the start using “guerrilla tactics”, turning settlement into a “protracted, bloody war” that killed “at least 20,000 Aboriginal people” defending their lands.\n\nIn sharp contrast, Keith Windschuttle (2002) argues in Interpretation 2 that “no systematic warfare or frontier genocide” occurred. Instead, he dismisses clashes as “uncoordinated, small-scale criminal skirmishes” over “stolen goods and sheep” and claims higher death totals were “drastically fabricated”.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Interpretation 1 says that Indigenous people fought a bloody war against British settlers to protect their land, and thousands of Aboriginal people died.\n\nIn contrast, Interpretation 2 says there was no real war at all and only small fights happened over stolen sheep and goods.",
+              "verdict": "Spots the basic clash between a bloody war and small fights, but needs historian names, exact dates, and short verbatim quotes from both interpretations."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "Interpretations 1 and 2 disagree about how serious frontier violence was. Interpretation 1 by Henry Reynolds (1981) argues that Aboriginal people fought using guerrilla tactics in a “protracted, bloody war” that killed at least 20,000 people.\n\nIn contrast, Interpretation 2 by Keith Windschuttle (2002) claims there was “no systematic warfare” and says fighting was just small criminal skirmishes over stolen goods and sheep.",
+              "verdict": "Directly contrasts Reynolds and Windschuttle with accurate short quotes, though developing both sides further with how Windschuttle challenges death tolls will strengthen the comparison."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "Interpretations 1 and 2 disagree completely over whether colonial frontier conflict was an organised war of survival or minor crime. In Interpretation 1, historian Henry Reynolds (1981) argues that First Nations peoples resisted British rule from the start using “guerrilla tactics”, turning settlement into a “protracted, bloody war” that killed “at least 20,000 Aboriginal people” defending their lands.\n\nIn sharp contrast, Keith Windschuttle (2002) argues in Interpretation 2 that “no systematic warfare or frontier genocide” occurred. Instead, he dismisses clashes as “uncoordinated, small-scale criminal skirmishes” over “stolen goods and sheep” and claims higher death totals were “drastically fabricated”.",
+              "verdict": "Clearly defines the core clash over nature and scale, supporting both Reynolds (1981) and Windschuttle (2002) with precise quotes from each interpretation."
+            }
+          }
         },
         {
           "id": "aus_l4_q2_interp_why",
@@ -7625,8 +7748,28 @@ export default {
               "Therefore..."
             ]
           },
-          "model_answer": "One main reason why Interpretations 1 and 2 differ is that the two historians apply completely different rules for historical evidence. Writing in 1981, Henry Reynolds drew upon private settler letters, missionary journals, governors’ martial-law dispatches, and First Nations oral histories, recognising that stockmen maintained a code of silence after frontier killings like Myall Creek. In contrast, writing in 2002, Keith Windschuttle insisted on counting only deaths formally certified in British colonial court or coroner files; because perpetrators rarely reported massacres to magistrates, his narrow source filter produces a far lower estimate.",
-          "model": "One main reason why Interpretations 1 and 2 differ is that the two historians apply completely different rules for historical evidence. Writing in 1981, Henry Reynolds drew upon private settler letters, missionary journals, governors’ martial-law dispatches, and First Nations oral histories, recognising that stockmen maintained a code of silence after frontier killings like Myall Creek. In contrast, writing in 2002, Keith Windschuttle insisted on counting only deaths formally certified in British colonial court or coroner files; because perpetrators rarely reported massacres to magistrates, his narrow source filter produces a far lower estimate."
+          "model_answer": "One key reason Interpretations 1 and 2 differ is that the two historians rely on completely different types of evidence. Writing in 1981, Henry Reynolds examined private settler letters, missionary journals, governors’ martial-law orders, and First Nations oral histories because frontier killings were often hidden. For example, at Myall Creek in 1838, stockmen burned 28 Wirrayaraay victims’ bodies to hide the crime, and later settlers used poison and secrecy to escape the law.\n\nIn contrast, Keith Windschuttle (2002) insisted on counting only deaths written down in official British court or coroner files. Because perpetrators rarely reported secret frontier killings to magistrates, using only official records produces a far lower count.",
+          "model": "One key reason Interpretations 1 and 2 differ is that the two historians rely on completely different types of evidence. Writing in 1981, Henry Reynolds examined private settler letters, missionary journals, governors’ martial-law orders, and First Nations oral histories because frontier killings were often hidden. For example, at Myall Creek in 1838, stockmen burned 28 Wirrayaraay victims’ bodies to hide the crime, and later settlers used poison and secrecy to escape the law.\n\nIn contrast, Keith Windschuttle (2002) insisted on counting only deaths written down in official British court or coroner files. Because perpetrators rarely reported secret frontier killings to magistrates, using only official records produces a far lower count.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "The two historians disagree because they looked at different evidence from the past. Henry Reynolds read settlers’ diaries and Aboriginal stories, whereas Keith Windschuttle only trusted official court papers written by British officials.",
+              "verdict": "Identifies that the two historians used different types of evidence, but needs specific examples from the lesson like Myall Creek and why killings went unrecorded."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One reason Interpretations 1 and 2 differ is that the historians use different rules for evidence. Writing in 1981, Henry Reynolds used settler letters, missionary reports, and First Nations oral histories because many frontier killings were hidden.\n\nIn contrast, Keith Windschuttle in 2002 only accepted deaths recorded in official British court or coroner files, giving a much smaller total.",
+              "verdict": "Explains the difference in source rules between Reynolds and Windschuttle clearly, though linking to Lesson 4 examples like Myall Creek secrecy and martial law will sharpen it."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key reason Interpretations 1 and 2 differ is that the two historians rely on completely different types of evidence. Writing in 1981, Henry Reynolds examined private settler letters, missionary journals, governors’ martial-law orders, and First Nations oral histories because frontier killings were often hidden. For example, at Myall Creek in 1838, stockmen burned 28 Wirrayaraay victims’ bodies to hide the crime, and later settlers used poison and secrecy to escape the law.\n\nIn contrast, Keith Windschuttle (2002) insisted on counting only deaths written down in official British court or coroner files. Because perpetrators rarely reported secret frontier killings to magistrates, using only official records produces a far lower count.",
+              "verdict": "Explains clearly why the two historians reach opposite conclusions by contrasting Reynolds’s wider evidence and hidden frontier violence (such as Myall Creek 1838) with Windschuttle’s strict court-file rule."
+            }
+          }
         }
       ],
       "quiz": [
@@ -9413,8 +9556,8 @@ export default {
         {
           "id": "aus_l5_evaluative_essay_eureka",
           "type": "extended_writing",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
-          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (15 mins)",
           "question": "‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer.",
           "stimulus": [
             "The Ballarat gold rush, democratic manhood suffrage, and the Southern Cross flag",
@@ -9500,8 +9643,29 @@ export default {
               }
             ]
           },
-          "model_answer": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade were major political and economic turning points for colonial Australia. Anger over corrupt police raids and the 30-shilling monthly licence drove Ballarat miners under Peter Lalor to rebel beneath the Southern Cross flag; although troops stormed the stockade, public outrage abolished the licence and won manhood suffrage and the secret ballot, while gold trebled Australia’s settler population.<br><br>On the other hand, pastoral wool expansion and the Frontier Wars caused a deeper, more permanent transformation across the continent. Long before and after Eureka, wealthy British squatters occupied millions of acres of First Nations Country to graze merino sheep, driving violent dispossession that excluded Indigenous Australians from the new colonial democracy.<br><br>Overall, I mostly disagree that gold and Eureka were the single most important turning points. While Eureka reshaped settler voting rights and colonial wealth, the seizure of Indigenous land through pastoral expansion permanently remade ownership, law, and life across the entire continent.",
-          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)"
+          "model_answer": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade reshaped colonial wealth and settler democracy. Strikes at Ballarat and Bendigo ended eastern convict shipments and brought 500,000 free migrants, tripling Australia’s population to 1.2 million. When corrupt police raids over the 30-shilling licence drove Peter Lalor’s miners to fight beneath the Southern Cross flag on 3 December 1854, juries acquitted them and won Victoria’s secret ballot and male voting rights.\n\nOn the other hand, pastoral expansion and racial exclusion changed the continent more deeply. From the 1830s, squatters drove millions of Merino sheep across First Nations lands, destroying yam daisies and sparking frontier wars like the 1838 Myall Creek massacre. Even after Eureka, democracy excluded non-Europeans: mobs attacked Chinese miners at Lambing Flat in 1861, the 1901 Immigration Restriction Act created the White Australia Policy, and First Nations children were taken in the Stolen Generations.\n\nOverall, I mostly disagree with the statement. While gold and Eureka gave male settlers wealth and votes, the seizure of Indigenous land under <em>terra nullius</em> permanently remade ownership and rights across all of Australia until the 1992 Mabo ruling.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (15 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "On the one hand, the 1851 gold rush brought lots of new people to Australia, and the 1854 Eureka Stockade helped miners stop unfair licence fees and win the vote for men.\n\nOn the other hand, wealthy sheep farmers took huge amounts of Aboriginal land in the Frontier Wars, which changed who owned the whole country.\n\nOverall, I mostly disagree because taking Indigenous land affected Australia for much longer than the gold rush did.",
+              "verdict": "Shows basic awareness of both Eureka democracy and Indigenous land loss with a simple verdict, but lacks specific dates, names like Peter Lalor and Myall Creek, and developed explanation."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade brought huge change. After gold was found at Ballarat and Bendigo, half a million free migrants arrived and Melbourne grew rich. When Peter Lalor led diggers beneath the Southern Cross flag against the 30-shilling licence fee in December 1854, public sympathy later won male voting rights and the secret ballot.\n\nOn the other hand, sheep farming and the Frontier Wars transformed Australia even more deeply. Wealthy British squatters drove millions of Merino sheep onto First Nations lands, destroying yam daisies and sparking violent clashes like the 1838 Myall Creek massacre.\n\nOverall, I mostly disagree because losing their land and rights affected First Nations peoples far longer than gold mining reshaped settler politics.",
+              "verdict": "Balances Eureka’s democratic reforms against squatter land seizure with accurate evidence (Ballarat, Peter Lalor, 30-shilling licence, Merino sheep, Myall Creek), though the verdict needs more depth on 1901 limits."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade reshaped colonial wealth and settler democracy. Strikes at Ballarat and Bendigo ended eastern convict shipments and brought 500,000 free migrants, tripling Australia’s population to 1.2 million. When corrupt police raids over the 30-shilling licence drove Peter Lalor’s miners to fight beneath the Southern Cross flag on 3 December 1854, juries acquitted them and won Victoria’s secret ballot and male voting rights.\n\nOn the other hand, pastoral expansion and racial exclusion changed the continent more deeply. From the 1830s, squatters drove millions of Merino sheep across First Nations lands, destroying yam daisies and sparking frontier wars like the 1838 Myall Creek massacre. Even after Eureka, democracy excluded non-Europeans: mobs attacked Chinese miners at Lambing Flat in 1861, the 1901 Immigration Restriction Act created the White Australia Policy, and First Nations children were taken in the Stolen Generations.\n\nOverall, I mostly disagree with the statement. While gold and Eureka gave male settlers wealth and votes, the seizure of Indigenous land under <em>terra nullius</em> permanently remade ownership and rights across all of Australia until the 1992 Mabo ruling.",
+              "verdict": "Weighs Gold Rush wealth and Eureka’s democratic reforms against squatter land seizure, Lambing Flat, the 1901 White Australia Policy, and Stolen Generations, ending with a clear weighed verdict."
+            }
+          },
+          "model": "On the one hand, the 1851 Gold Rush and 1854 Eureka Stockade reshaped colonial wealth and settler democracy. Strikes at Ballarat and Bendigo ended eastern convict shipments and brought 500,000 free migrants, tripling Australia’s population to 1.2 million. When corrupt police raids over the 30-shilling licence drove Peter Lalor’s miners to fight beneath the Southern Cross flag on 3 December 1854, juries acquitted them and won Victoria’s secret ballot and male voting rights.\n\nOn the other hand, pastoral expansion and racial exclusion changed the continent more deeply. From the 1830s, squatters drove millions of Merino sheep across First Nations lands, destroying yam daisies and sparking frontier wars like the 1838 Myall Creek massacre. Even after Eureka, democracy excluded non-Europeans: mobs attacked Chinese miners at Lambing Flat in 1861, the 1901 Immigration Restriction Act created the White Australia Policy, and First Nations children were taken in the Stolen Generations.\n\nOverall, I mostly disagree with the statement. While gold and Eureka gave male settlers wealth and votes, the seizure of Indigenous land under <em>terra nullius</em> permanently remade ownership and rights across all of Australia until the 1992 Mabo ruling."
         }
       ],
       "quiz": [

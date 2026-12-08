@@ -1387,14 +1387,34 @@ export default {
               "Overall, I mostly..."
             ]
           },
-          "model_answer": "The factor that deserves the largest slice of my pie chart (40%) is **Mughal political fragmentation after 1707**, because without regional divisions inside India a small London trading firm could never have challenged a superpower producing a quarter of the world’s goods. While Emperor Jahangir was strong in 1615, the East India Company could only trade humbly from coastal factories.\n\nCrucially, fragmentation worked directly alongside **Clive’s bribery and sepoy firepower at Plassey (1757)**. Autonomous succession rivalries in Bengal enabled Robert Clive and the Jagat Seth bankers to bribe commander **Mir Jafar** into holding back most of Siraj ud-Daulah’s army, unlocking the **1765 Diwani** tax revenues over twenty million Bengalis.",
+          "model_answer": "The largest slice of my pie chart is the weakening of the Mughal Empire after 1707, because a small London company could never have beaten a united superpower. In 1615, Mughal Emperor Jahangir was so strong that English traders could only beg for coastal warehouses like Surat. Once the empire broke into rival provinces after 1707, local rulers like Nawab Siraj ud-Daulah faced internal enemies. As a result, Mughal weakness was the most decisive reason the East India Company seized Bengal by 1765, because it opened the door for British interference.\n\nCrucially, Mughal weakness worked alongside Clive’s bribery and sepoy troops at Plassey in June 1757. Backing a secret plot with Jagat Seth bankers, Robert Clive bribed general Mir Jafar to keep his troops motionless while dry British gunpowder shattered Siraj’s army. Therefore, these linked factors explain how the East India Company seized Bengal and won the 1765 Diwani tax rights.",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
             "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "mins": 10
+          "mins": 10,
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "The biggest slice of my pie chart is Plassey bribery in 1757. Robert Clive paid Nawab Siraj ud-Daulah’s general, Mir Jafar, to hold his soldiers back during the Battle of Plassey so the East India Company could win.\n\nBefore this, the Mughal Empire had also grown weaker after 1707. Because local rulers like Siraj ud-Daulah were divided, the Company gained control of Bengal by 1765.",
+              "verdict": "Identifies Plassey bribery and Mughal weakness with basic 1757 details, but needs fuller explanation of how the two causes worked together."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "The largest slice of my pie chart is Mughal weakness after 1707. While Emperor Jahangir was strong in 1615, Sir Thomas Roe had to ask politely for coastal factories like Surat. Once central Mughal power broke down, regional Nawabs ruled Bengal alone, which gave the East India Company room to expand its forts and sepoy armies.\n\nHowever, Mughal weakness worked alongside Robert Clive’s bribery at the Battle of Plassey in June 1757. With help from wealthy Jagat Seth bankers, Clive bribed Mir Jafar with the Nawab’s throne so British cannons defeated Siraj ud-Daulah, leading to the 1765 Diwani.",
+              "verdict": "Explains both Mughal weakness and Plassey bribery with accurate names and dates, but needs clearer closing links back to why the Company seized Bengal."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "The largest slice of my pie chart is the weakening of the Mughal Empire after 1707, because a small London company could never have beaten a united superpower. In 1615, Mughal Emperor Jahangir was so strong that English traders could only beg for coastal warehouses like Surat. Once the empire broke into rival provinces after 1707, local rulers like Nawab Siraj ud-Daulah faced internal enemies. As a result, Mughal weakness was the most decisive reason the East India Company seized Bengal by 1765, because it opened the door for British interference.\n\nCrucially, Mughal weakness worked alongside Clive’s bribery and sepoy troops at Plassey in June 1757. Backing a secret plot with Jagat Seth bankers, Robert Clive bribed general Mir Jafar to keep his troops motionless while dry British gunpowder shattered Siraj’s army. Therefore, these linked factors explain how the East India Company seized Bengal and won the 1765 Diwani tax rights.",
+              "verdict": "Two crisp PEEL paragraphs weighing Mughal weakness against Plassey bribery with exact evidence and explicit links back to the question."
+            }
+          }
         }
       ],
       "quiz": [
@@ -3514,8 +3534,28 @@ export default {
               "Taken together..."
             ]
           },
-          "model_answer": "In his May 1783 courtroom speech, Solicitor General John Lee systematically dehumanises captive Africans by declaring they *\"are goods and property\"* and claiming their drowning *\"is the same as if wood or horses had been thrown overboard.\"* This language stripped living men, women, and children of personhood under **chattel slavery**.\n\nHistorically, Captain Luke Collingwood had ordered **133 sick captives** thrown into the Caribbean Sea in 1781 because Liverpool insurers paid £30 per head for \"jettisoned cargo\" but nothing for natural deaths on the **Middle Passage**. Despite **Olaudah Equiano** and **Granville Sharp** exposing the transcript, not one sailor faced murder charges—proving eighteenth-century English law protected slave-trading profits over Black human life.",
-          "mins": 10
+          "model_answer": "In his May 1783 courtroom speech, Solicitor General John Lee treats captive Africans as objects rather than human beings by calling them “goods and property” and claiming their deaths were the same as throwing “wood or horses” overboard. This cruel wording showed how chattel slavery turned living men, women, and children into things to be bought and sold.\n\nIn 1781, Captain Luke Collingwood had ordered 133 chained captives drowned aboard the Liverpool ship Zong so the Gregson owners could claim £30 per person in lost-cargo insurance. Even after Olaudah Equiano and Granville Sharp exposed the crime, Lord Mansfield only ruled on the insurance claim and nobody was charged with murder, proving English law protected slave-trading profits over Black lives.",
+          "mins": 10,
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "In his speech, John Lee calls captive Africans “chattels or goods” and says drowning them is like throwing “wood or horses” overboard. This shows he did not treat them as real people. The 1783 Zong case reveals that English law cared more about slave-ship owners’ insurance money than African lives.",
+              "verdict": "Quotes two dehumanising phrases and makes a valid point about money over lives, but needs specific context from the 1781 Zong massacre."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "Solicitor General John Lee strips captive Africans of humanity by calling them “goods and property” and comparing them to “wood or horses”. He used these cruel words to argue that throwing people into the sea was not murder.\n\nIn 1781, Captain Luke Collingwood drowned 133 captives aboard the Zong so Liverpool owners could claim £30 per person in insurance. Because the 1783 trial only argued over insurance money and nobody faced murder charges, it reveals that English law protected slave-trading profits.",
+              "verdict": "Unpacks two clear quotes and links them to the 133 murdered captives and £30 insurance claim, though could mention Mansfield’s ruling and abolitionist witnesses."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "In his May 1783 courtroom speech, Solicitor General John Lee treats captive Africans as objects rather than human beings by calling them “goods and property” and claiming their deaths were the same as throwing “wood or horses” overboard. This cruel wording showed how chattel slavery turned living men, women, and children into things to be bought and sold.\n\nIn 1781, Captain Luke Collingwood had ordered 133 chained captives drowned aboard the Liverpool ship Zong so the Gregson owners could claim £30 per person in lost-cargo insurance. Even after Olaudah Equiano and Granville Sharp exposed the crime, Lord Mansfield only ruled on the insurance claim and nobody was charged with murder, proving English law protected slave-trading profits over Black lives.",
+              "verdict": "Directly analyses two verbatim courtroom phrases and integrates precise 1781–1783 Zong context to prove how English law shielded slave-trading profits."
+            }
+          }
         }
       ],
       "quiz": [
@@ -5329,8 +5369,28 @@ export default {
               "Therefore..."
             ]
           },
-          "model_answer": "Ragatz and Beckles offer sharply opposing views of agency in Jamaica. Ragatz claims colonial militias kept enslaved labourers *\"tightly subordinated\"* and turned Maroons into *\"rural auxiliaries\"*, whereas Beckles argues Africans waged *\"an unrelenting war of resistance\"* in which **Queen Nanny** *\"forced an empire to sign sovereign land treaties on African terms.\"*\n\nI placed my **[X] at 7/10** toward a Maroon victory. Although Ragatz rightly notes the painful 1739 compromise requiring Maroons to return future plantation runaways, British regiments had failed to conquer the Blue Mountains after a decade of **guerrilla warfare**, forcing Governor Trelawny to recognise Maroon legal freedom and **1,500 acres** of autonomous land.",
-          "mins": 10
+          "model_answer": "Ragatz and Beckles disagree sharply over how much power enslaved people held in Jamaica. Ragatz argues colonial militias kept workers “tightly subordinated” and that the 1739 treaties protected sugar plantations by making Maroons catch runaways. By contrast, Beckles shows enslaved Africans waged an “unrelenting war of resistance”, pointing to Queen Nanny forcing Britain to sign “sovereign land treaties on African terms”.\n\nI placed my [X] at 7/10 toward a Maroon victory. While Ragatz rightly notes the painful 1739 clause forcing Maroons to return future runaways, daily tool-breaking on estates and Queen Nanny’s camouflaged guerrilla ambushes in the Blue Mountains defeated British regiments, forcing Governor Trelawny to recognise Maroon freedom and 1,500 acres of land.",
+          "mins": 10,
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Lowell Ragatz thinks enslaved people in Jamaica were “tightly subordinated” and could not beat the British, whereas Hilary Beckles says they fought back through “guerrilla warfare” under Queen Nanny. I placed my [X] at 6/10 because the Maroons won freedom in 1739, even though they had to return runaways.",
+              "verdict": "Spots the basic disagreement between Ragatz and Beckles and gives a score, but needs clearer lesson evidence to justify the 1739 verdict."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "Ragatz and Beckles disagree about how successful resistance was in Jamaica. Ragatz claims militias kept workers “tightly subordinated” and the 1739 treaty turned Maroons into helpers catching runaways. In contrast, Beckles highlights daily tool-breaking and says Queen Nanny “humbled seasoned British regiments”.\n\nI placed my [X] at 7/10 toward a Maroon victory because Queen Nanny’s ambushes in the Blue Mountains forced Britain to sign the 1739 Peace Treaty, even though returning runaways was a bitter deal.",
+              "verdict": "Contrasts both historians with verbatim phrases and justifies a 7/10 score, though could unpack everyday sabotage and exact 1739 treaty terms further."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "Ragatz and Beckles disagree sharply over how much power enslaved people held in Jamaica. Ragatz argues colonial militias kept workers “tightly subordinated” and that the 1739 treaties protected sugar plantations by making Maroons catch runaways. By contrast, Beckles shows enslaved Africans waged an “unrelenting war of resistance”, pointing to Queen Nanny forcing Britain to sign “sovereign land treaties on African terms”.\n\nI placed my [X] at 7/10 toward a Maroon victory. While Ragatz rightly notes the painful 1739 clause forcing Maroons to return future runaways, daily tool-breaking on estates and Queen Nanny’s camouflaged guerrilla ambushes in the Blue Mountains defeated British regiments, forcing Governor Trelawny to recognise Maroon freedom and 1,500 acres of land.",
+              "verdict": "Clearly contrasts Ragatz and Beckles using short quotes and backs up a balanced 7/10 treaty judgement with precise Jamaican evidence."
+            }
+          }
         }
       ],
       "teacher_notes": {
@@ -7484,14 +7544,34 @@ export default {
               "Therefore..."
             ]
           },
-          "model_answer": "On my tension graph, I circled **Stage 5 (the December 1773 Boston Tea Party and 1774 Coercive Acts)** at 10/10 as the true Point of No Return. Earlier disputes like the **1765 Stamp Act** and even the **1770 Boston Massacre** had still proved reversible whenever Westminster repealed unpopular taxes.\n\nOnce the **Sons of Liberty** dumped **342 chests** of East India Company tea into Boston Harbour, however, Parliament abandoned compromise. By shutting Boston Port and suspending Massachusetts self-government under the **Coercive Acts**, King George III accidentally convinced all thirteen colonies that their constitutional liberties were in danger, uniting them in the First Continental Congress.",
+          "model_answer": "Earlier quarrels such as the 1765 Stamp Act and 1770 Boston Massacre did not cause war because both sides still pulled back. When Americans boycotted British goods over paying taxes without MPs, Parliament backed down and repealed the Stamp Act in 1766. Even after redcoats killed five colonists including Crispus Attucks in 1770, calm returned. Therefore, earlier stages did not shatter trust between Britain and the Thirteen Colonies because compromise still survived.\n\nBy contrast, the December 1773 Boston Tea Party was the Point of No Return because compromise ended. When the Sons of Liberty dumped 342 chests of tea worth £10,000 into Boston Harbour, Parliament passed the harsh 1774 Coercive Acts, closing Boston’s port and shutting down local elected government. As a result, this punishment permanently shattered trust between Britain and the Thirteen Colonies and united all thirteen colonies in resistance.",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
             "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "mins": 10
+          "mins": 10,
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "I circled the 1773 Boston Tea Party as the Point of No Return. The Sons of Liberty dressed up and threw 342 chests of tea into Boston Harbour because they hated paying British tea taxes without MPs in Parliament.\n\nEarlier, Britain had repealed taxes like the 1765 Stamp Act when Americans protested. This time King George III shut down Boston’s port, which broke trust with the colonies.",
+              "verdict": "Names the 1773 Boston Tea Party and compares it briefly to 1765, but needs stronger explanation of why earlier protests cooled down while 1773 did not."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "Earlier disputes between Britain and America did not cause war because compromise was still possible. After the 1765 Stamp Act caused angry boycotts by the Sons of Liberty, Parliament backed down and repealed the tax in 1766. Even after British redcoats killed five people including Crispus Attucks at the 1770 Boston Massacre, calm returned for a few years.\n\nHowever, the December 1773 Boston Tea Party was the Point of No Return because 342 chests worth £10,000 were destroyed. Parliament replied with the harsh 1774 Coercive Acts, closing Boston’s port and ending local government, which united the colonies against Britain.",
+              "verdict": "Contrasts earlier reversible crises with 1773–1774 using accurate details, but needs explicit closing links tying each paragraph back to shattered trust."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "Earlier quarrels such as the 1765 Stamp Act and 1770 Boston Massacre did not cause war because both sides still pulled back. When Americans boycotted British goods over paying taxes without MPs, Parliament backed down and repealed the Stamp Act in 1766. Even after redcoats killed five colonists including Crispus Attucks in 1770, calm returned. Therefore, earlier stages did not shatter trust between Britain and the Thirteen Colonies because compromise still survived.\n\nBy contrast, the December 1773 Boston Tea Party was the Point of No Return because compromise ended. When the Sons of Liberty dumped 342 chests of tea worth £10,000 into Boston Harbour, Parliament passed the harsh 1774 Coercive Acts, closing Boston’s port and shutting down local elected government. As a result, this punishment permanently shattered trust between Britain and the Thirteen Colonies and united all thirteen colonies in resistance.",
+              "verdict": "Two crisp PEEL paragraphs contrasting earlier reversible crises with 1773–1774, with precise facts and explicit links back to shattered trust."
+            }
+          }
         }
       ],
       "quiz": [
@@ -9555,13 +9635,33 @@ export default {
               "Overall, I mostly..."
             ]
           },
-          "model_answer": "On one hand, French military and naval intervention after 1777 was the decisive blow that turned a colonial rebellion into a global defeat for Britain. Once King Louis XVI entered the war in 1778, Britain had to divert Royal Navy squadrons to protect prized Caribbean sugar islands like Jamaica. At the **Siege of Yorktown in October 1781**, French warships under Admiral de Grasse sealed Chesapeake Bay while Franco-American troops bombarded General Cornwallis on land, forcing 8,000 British soldiers to surrender.\n\nOn the other hand, French intervention only happened because **Patriot resistance** first proved the revolution could survive. From **Lexington and Concord (1775)** and Thomas Paine’s *Common Sense* to George Washington keeping the Continental Army intact across vast distances, colonists denied Britain a quick victory. Above all, it was the Patriot triumph over General Burgoyne at **Saratoga in October 1777**—combined with **Lord Dunmore’s Proclamation** driving southern slaveholders into Patriot ranks—that persuaded France to sign an alliance.\n\nOverall, I agree with the statement to a large extent. Patriot resilience made British reconquest painfully slow and earned French backing at Saratoga, but Britain possessed the wealth and fleet to fight on until **French sea power at Yorktown** stripped the Royal Navy of command of the coast and forced the **1783 Treaty of Paris**.",
+          "model_answer": "On the one hand, French intervention after 1777 was the decisive military blow that broke Britain’s grip on America. Once King Louis XVI joined the war in 1778, Britain had to pull vital Royal Navy ships away to guard valuable Caribbean sugar islands. At the Siege of Yorktown in October 1781, French Admiral de Grasse sailed twenty-four warships into Chesapeake Bay to block any sea escape while George Washington trapped Lord Cornwallis on land, forcing 8,000 British troops to surrender.\n\nOn the other hand, French intervention would never have happened without determined Patriot resistance first. From Lexington and Concord in 1775 and Thomas Paine’s Common Sense in 1776 to Lord Dunmore’s Proclamation pushing southern planters toward rebellion, Americans denied Britain an easy victory. Crucially, trapping a British army at Saratoga in October 1777 proved the colonists could win and convinced France to join.\n\nOverall, I mostly agree with the statement. Patriot endurance kept the war alive and earned the French alliance at Saratoga, yet Britain’s navy could have kept fighting until French warships sealed the coast at Yorktown and forced the 1783 Treaty of Paris.",
           "hints": [
             "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
             "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
-          "mins": 15
+          "mins": 15,
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "On the one hand, France helped America win the war after 1778. French King Louis XVI sent warships and troops, and at Yorktown in 1781 French ships blocked the British army from escaping by sea so Cornwallis had to surrender.\n\nOn the other hand, American Patriots fought bravely from Lexington in 1775 and won a big victory at Saratoga in 1777. Overall, I partly agree because both France and the Patriots made Britain lose the war.",
+              "verdict": "Covers both French help and Patriot fighting with basic facts, but needs deeper explanation and a clearer weighed verdict."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "On the one hand, French help after 1778 was crucial to Britain’s defeat. King Louis XVI sent warships and soldiers, forcing Britain to move Royal Navy ships away to guard rich Caribbean sugar islands. At the Siege of Yorktown in October 1781, French Admiral de Grasse’s twenty-four warships blocked the sea while George Washington attacked on land, trapping Cornwallis and 8,000 British troops.\n\nOn the other hand, Patriot resistance kept the rebellion alive before France joined. Minutemen fought at Lexington in April 1775, Thomas Paine’s Common Sense persuaded colonists to reject the king, and victory at Saratoga in October 1777 proved America could defeat a British army.\n\nOverall, I mostly agree because French warships turned the war into a defeat at Yorktown, though Patriot resistance started the fight.",
+              "verdict": "Balances French naval power and Patriot resistance with strong evidence, though the final verdict needs to explain how the two causes depended on each other."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "On the one hand, French intervention after 1777 was the decisive military blow that broke Britain’s grip on America. Once King Louis XVI joined the war in 1778, Britain had to pull vital Royal Navy ships away to guard valuable Caribbean sugar islands. At the Siege of Yorktown in October 1781, French Admiral de Grasse sailed twenty-four warships into Chesapeake Bay to block any sea escape while George Washington trapped Lord Cornwallis on land, forcing 8,000 British troops to surrender.\n\nOn the other hand, French intervention would never have happened without determined Patriot resistance first. From Lexington and Concord in 1775 and Thomas Paine’s Common Sense in 1776 to Lord Dunmore’s Proclamation pushing southern planters toward rebellion, Americans denied Britain an easy victory. Crucially, trapping a British army at Saratoga in October 1777 proved the colonists could win and convinced France to join.\n\nOverall, I mostly agree with the statement. Patriot endurance kept the war alive and earned the French alliance at Saratoga, yet Britain’s navy could have kept fighting until French warships sealed the coast at Yorktown and forced the 1783 Treaty of Paris.",
+              "verdict": "Three balanced paragraphs weighing French naval power against Patriot endurance, closing with a clear judgement showing how Saratoga unlocked Yorktown."
+            }
+          }
         }
       ],
       "quiz": [
@@ -11821,14 +11921,34 @@ export default {
               "Therefore..."
             ]
           },
-          "model_answer": "At the peak of my pyramid stands **Toussaint Louverture and the Haitian Revolution (1791–1804)**, because for nearly twenty years Westminster MPs repeatedly voted down **William Wilberforce’s** moral bills while Caribbean slave trading remained profitable. When enslaved armies in **Saint-Domingue** defeated **40,000 British troops** and founded independent **Haiti in 1804**, British politicians suddenly feared that importing newly captured Africans into Jamaica would trigger another unstoppable revolution.\n\nCrucially, Caribbean resistance and British campaigning worked together. **Olaudah Equiano’s** 1789 memoir, **Thomas Clarkson’s** *Brookes* posters, and **300,000 British households** boycotting slave-grown sugar built overwhelming public pressure—allowing James Stephen and Wilberforce to align moral outrage with national security in the **25 March 1807 Slave Trade Abolition Act**.",
+          "model_answer": "At the peak of my pyramid stands Toussaint Louverture and the Haitian Revolution between 1791 and 1804, because moral speeches alone failed for twenty years. Rich sugar planters in Parliament blocked William Wilberforce’s bills eleven times while the trade remained profitable. However, after Louverture’s army and yellow fever killed or crippled 40,000 British troops in Saint-Domingue and independent Haiti was born in 1804, MPs feared importing new captives into Jamaica would ignite another revolution. Consequently, Haitian resistance made the slave trade look dangerous and helped secure the 1807 Act.\n\nCrucially, Caribbean fear worked together with British campaigning to force change. Olaudah Equiano’s 1789 memoir, Thomas Clarkson’s Brookes posters, 519 petitions, and 300,000 families joining the Sugar Boycott turned public opinion against the trade, letting James Stephen and Wilberforce turn crisis into law. Therefore, African resistance and British campaigning combined to secure the 1807 Act.",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
             "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "mins": 10
+          "mins": 10,
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "I put Toussaint Louverture and Haiti at the peak of my pyramid. In Saint-Domingue, enslaved people rebelled in 1791 and defeated British and French armies to create free Haiti in 1804, which scared British politicians.\n\nIn Britain, Thomas Clarkson collected shackles, Olaudah Equiano wrote his book, and William Wilberforce gave speeches in Parliament. Together, these pressures helped pass the 1807 Act.",
+              "verdict": "Identifies Haiti at the top and names key British campaigners, but needs clearer explanation of how fear and public pressure combined."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "At the peak of my pyramid is Toussaint Louverture and the Haitian Revolution from 1791 to 1804. William Wilberforce’s bills were blocked eleven times in Parliament while slave trading made huge profits. When Louverture’s fighters and yellow fever cost Britain 40,000 soldiers and Haiti became independent in 1804, MPs feared bringing new captives to Jamaica would spark another revolt.\n\nThis Caribbean fear worked alongside British campaigning. Olaudah Equiano’s 1789 autobiography, Thomas Clarkson’s Brookes ship posters, and 300,000 households joining the Sugar Boycott convinced the public slavery was wrong, helping James Stephen and Wilberforce pass the 1807 Act.",
+              "verdict": "Explains both Caribbean fear and British campaigning with solid evidence, but needs explicit closing links back to how they secured the 1807 Act."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "At the peak of my pyramid stands Toussaint Louverture and the Haitian Revolution between 1791 and 1804, because moral speeches alone failed for twenty years. Rich sugar planters in Parliament blocked William Wilberforce’s bills eleven times while the trade remained profitable. However, after Louverture’s army and yellow fever killed or crippled 40,000 British troops in Saint-Domingue and independent Haiti was born in 1804, MPs feared importing new captives into Jamaica would ignite another revolution. Consequently, Haitian resistance made the slave trade look dangerous and helped secure the 1807 Act.\n\nCrucially, Caribbean fear worked together with British campaigning to force change. Olaudah Equiano’s 1789 memoir, Thomas Clarkson’s Brookes posters, 519 petitions, and 300,000 families joining the Sugar Boycott turned public opinion against the trade, letting James Stephen and Wilberforce turn crisis into law. Therefore, African resistance and British campaigning combined to secure the 1807 Act.",
+              "verdict": "Two focused PEEL paragraphs defending Haiti as the peak cause and proving how Caribbean resistance and British campaigning combined to pass the 1807 Act."
+            }
+          }
         }
       ],
       "visual_story_sheet": {
@@ -13473,8 +13593,28 @@ export default {
               "Overall, I mostly..."
             ]
           },
-          "model_answer": "Although Parliament passed the legal statutes of 1833 and 1838 after the **1832 Great Reform Act** weakened the West India Lobby, emancipation was overwhelmingly **forced from below** by enslaved rebels and grassroots campaigners. In December 1831, **Deacon Samuel Sharpe** led **60,000 enslaved Jamaicans** in the **Baptist War**; the brutal hanging of 344 prisoners convinced missionary William Knibb and Cabinet ministers that plantation slavery could no longer be maintained by bayonets, while women-led anti-slavery societies delivered **1.3 million signatures** demanding immediate freedom.\n\nEven in 1833, Westminster protected slaveholders from above—borrowing **£20 million** to compensate 46,000 owners while giving enslaved people **not a penny** and binding them to unpaid **Apprenticeship** and prison treadmills. Only fresh Caribbean strikes and eighteen-year-old **James Williams’s** 1837 testimony forced colonial assemblies to grant full freedom two years early on **1 August 1838**.",
-          "mins": 12
+          "model_answer": "On the one hand, emancipation required laws passed from above by Westminster. Once the 1832 Great Reform Act stripped fifty-six rotten boroughs from sugar barons, MP Thomas Fowell Buxton could finally pass the Slavery Abolition Act in August 1833. Yet Parliament protected slaveholders even then, borrowing £20 million to pay 46,000 owners like John Gladstone while paying enslaved people nothing and forcing them into unpaid Apprenticeship.\n\nOn the other hand, MPs only acted because pressure from below made slavery impossible to keep. In 1823, 10,000 workers protested in Demerara, and in December 1831 Deacon Samuel Sharpe led 60,000 enslaved Jamaicans in the Baptist War, convincing missionary William Knibb and ministers that Britain could lose Jamaica. At home, Elizabeth Heyrick’s women’s groups helped collect 1.3 million signatures, and in 1837 teenage apprentice James Williams exposed brutal treadmills alongside fresh strikes and half a million signatures.\n\nOverall, emancipation was overwhelmingly forced from below. Parliament wrote the laws in 1833 and 1838, but Caribbean rebels, apprentices like James Williams, and ordinary British petitioners forced Westminster to grant full freedom on 1 August 1838.",
+          "mins": 12,
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "On the one hand, Parliament passed the 1833 Slavery Abolition Act to make slavery illegal in British colonies, and MPs like Thomas Fowell Buxton worked hard to get the law voted through.\n\nOn the other hand, enslaved people like Samuel Sharpe in Jamaica rebelled in 1831, and 1.3 million British people signed petitions. Overall, I think emancipation came mostly from ordinary people and enslaved rebels rather than just Parliament.",
+              "verdict": "Mentions both Parliament’s 1833 Act and Samuel Sharpe’s rebellion, but needs fuller evidence on Apprenticeship, the £20 million payout, and 1838."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "On the one hand, freedom required laws passed from above at Westminster. After the 1832 Great Reform Act took 56 rotten boroughs away from rich sugar planters, MP Thomas Fowell Buxton led Parliament to pass the Slavery Abolition Act in August 1833.\n\nOn the other hand, Parliament only acted because of huge pressure from below. In December 1831, Deacon Samuel Sharpe led 60,000 enslaved Jamaicans in the Baptist War, showing slavery could not hold by force, while Elizabeth Heyrick’s women’s groups helped gather 1.3 million petition signatures.\n\nOverall, emancipation was mostly forced from below because enslaved rebels and ordinary campaigners pushed MPs into ending slavery by 1838.",
+              "verdict": "Balances parliamentary reform with Samuel Sharpe’s strike and mass petitions, though adding the £20 million payout and James Williams’s 1837 evidence would make the verdict stronger."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "On the one hand, emancipation required laws passed from above by Westminster. Once the 1832 Great Reform Act stripped fifty-six rotten boroughs from sugar barons, MP Thomas Fowell Buxton could finally pass the Slavery Abolition Act in August 1833. Yet Parliament protected slaveholders even then, borrowing £20 million to pay 46,000 owners like John Gladstone while paying enslaved people nothing and forcing them into unpaid Apprenticeship.\n\nOn the other hand, MPs only acted because pressure from below made slavery impossible to keep. In 1823, 10,000 workers protested in Demerara, and in December 1831 Deacon Samuel Sharpe led 60,000 enslaved Jamaicans in the Baptist War, convincing missionary William Knibb and ministers that Britain could lose Jamaica. At home, Elizabeth Heyrick’s women’s groups helped collect 1.3 million signatures, and in 1837 teenage apprentice James Williams exposed brutal treadmills alongside fresh strikes and half a million signatures.\n\nOverall, emancipation was overwhelmingly forced from below. Parliament wrote the laws in 1833 and 1838, but Caribbean rebels, apprentices like James Williams, and ordinary British petitioners forced Westminster to grant full freedom on 1 August 1838.",
+              "verdict": "Three balanced paragraphs weighing Westminster statutes and the £20 million payout against Caribbean uprisings, petitions, and James Williams’s 1837 exposure to justify a clear final verdict."
+            }
+          }
         }
       ],
       "visual_story_sheet": {

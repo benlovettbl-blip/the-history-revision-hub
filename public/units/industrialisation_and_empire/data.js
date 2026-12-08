@@ -1496,8 +1496,29 @@ export default {
               "purifying coal-smelted metal"
             ]
           },
-          "model_answer": "A primary reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was his innovative combination of the puddling furnace and grooved rollers. By stirring pig iron in a reverberatory furnace with iron oxide, Cort burned away impurities using coal instead of scarce charcoal, while grooved rollers squeezed out slag fifteen times faster than traditional hammering.<br><br>Furthermore, the Royal Navy provided huge commercial demand. Britain’s dockyards needed thousands of durable iron hoops, bolts, and anchors to maintain naval supremacy. Cort's ability to produce cheap, high-quality British iron freed the Admiralty from dependence on expensive Swedish and Russian imports.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
+          "model_answer": "One key reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was urgent demand from the Royal Navy. Deforestation had used up England’s oak woods, while burning cheap pit coal made brittle pig iron poisoned by carbon and sulphur. Britain therefore bought 50,000 tons of costly Swedish iron each year for anchors. Consequently, nearby Portsmouth Dockyard needed tough British metal, pushing Cort toward his breakthrough in wrought iron production at Funtley in 1784.\n\nAnother crucial reason was how Cort combined his puddling furnace and grooved rollers. His 1784 arched furnace bounced pure heat onto molten iron without smoky coal touching it while puddlers stirred out impurities. His 1783 water-powered grooved rollers on the River Meon then squeezed out waste fifteen times faster than hammers. Therefore, these twin inventions produced Cort’s breakthrough in wrought iron production at Funtley in 1784.",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One reason Henry Cort succeeded at Funtley was because Britain needed strong iron for Royal Navy ships. Wood for charcoal was running out, and ordinary coal made weak iron that broke easily.\n\nAnother reason was that Cort invented new ways to clean and shape the metal. He used a special furnace and heavy rollers to turn bad iron into strong wrought iron in 1784.",
+              "verdict": "Gives two simple reasons for Cort’s success, but lacks specific facts like Swedish imports, the puddling furnace, or grooved rollers, and does not explain how they caused the breakthrough."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One reason Henry Cort made his breakthrough was the Royal Navy’s urgent need for strong iron. Britain’s oak forests had been cut down for charcoal, and cheap coal made brittle pig iron that snapped. Portsmouth Dockyard needed tough anchors, so Britain had to buy 50,000 tons of expensive Swedish iron every year.\n\nAnother reason was Cort’s new machines at Funtley. His 1784 puddling furnace used a curved brick roof to keep coal smoke off the molten iron while workers stirred out impurities. He also built water-powered grooved rollers on the River Meon that squeezed out waste fifteen times faster than hammers.",
+              "verdict": "Includes clear, accurate details from the lesson, such as 50,000 tons of Swedish iron, the 1784 puddling furnace, and grooved rollers, but needs explicit \"Therefore...\" or \"As a result...\" links back to why Cort succeeded at Funtley."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was urgent demand from the Royal Navy. Deforestation had used up England’s oak woods, while burning cheap pit coal made brittle pig iron poisoned by carbon and sulphur. Britain therefore bought 50,000 tons of costly Swedish iron each year for anchors. Consequently, nearby Portsmouth Dockyard needed tough British metal, pushing Cort toward his breakthrough in wrought iron production at Funtley in 1784.\n\nAnother crucial reason was how Cort combined his puddling furnace and grooved rollers. His 1784 arched furnace bounced pure heat onto molten iron without smoky coal touching it while puddlers stirred out impurities. His 1783 water-powered grooved rollers on the River Meon then squeezed out waste fifteen times faster than hammers. Therefore, these twin inventions produced Cort’s breakthrough in wrought iron production at Funtley in 1784.",
+              "verdict": "Two clear PEEL paragraphs grounded in specific lesson facts (50,000 tons of Swedish iron, Portsmouth Dockyard, 1784 puddling furnace, and 1783 grooved rollers), each closing with an explicit causal link back to the question."
+            }
+          },
+          "model": "One key reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was urgent demand from the Royal Navy. Deforestation had used up England’s oak woods, while burning cheap pit coal made brittle pig iron poisoned by carbon and sulphur. Britain therefore bought 50,000 tons of costly Swedish iron each year for anchors. Consequently, nearby Portsmouth Dockyard needed tough British metal, pushing Cort toward his breakthrough in wrought iron production at Funtley in 1784.\n\nAnother crucial reason was how Cort combined his puddling furnace and grooved rollers. His 1784 arched furnace bounced pure heat onto molten iron without smoky coal touching it while puddlers stirred out impurities. His 1783 water-powered grooved rollers on the River Meon then squeezed out waste fifteen times faster than hammers. Therefore, these twin inventions produced Cort’s breakthrough in wrought iron production at Funtley in 1784."
         }
       ],
       "prologue": "In the late 1700s, Britain stood on the brink of an industrial transformation. Colossal Royal Navy warships and new factories demanded thousands of tons of tough wrought iron, but British blast furnaces produced only brittle pig iron. By mastering chemistry and steam power, inventors unlocked modern industry. How did iron reshape Britain’s global power?",
@@ -2952,16 +2973,36 @@ export default {
           "feature_1": {
             "prompt": "Feature 1: Identify one dangerous physical hazard or task endured by child mill workers and provide supporting detail.",
             "starter": "One key feature of working conditions was... Specifically, this involved...",
-            "model": "One key feature was the extreme physical danger of working around unguarded machinery. Specifically, young children employed as \"scavengers\" had to crawl beneath fast-moving spinning mules, risking crushed fingers and severe injuries."
+            "model": "One key feature was the extreme danger of unguarded machinery in hot, dust-filled rooms. Tiny child scavengers crawled underneath moving spinning mules to sweep loose cotton scraps, risking crushed fingers or scalping, while cotton dust caused deadly lung illnesses like byssinosis."
           },
           "feature_2": {
             "prompt": "Feature 2: Identify a second feature regarding working hours, fatigue, or draconian factory discipline.",
             "starter": "A second key feature was... For example, this meant that...",
-            "model": "A second key feature was the excessively long working hours enforced by corporal punishment. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down."
+            "model": "A second key feature was exhausting shifts enforced by harsh punishment. Children like Matthew Crabtree worked fourteen to sixteen hours a day from age eight, and overlookers beat tired youngsters with leather straps."
           },
           "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature was the extreme physical danger of working around unguarded machinery. Specifically, young children employed as \"scavengers\" had to crawl beneath fast-moving spinning mules, risking crushed fingers and severe injuries. A second key feature was the excessively long working hours enforced by corporal punishment. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down.",
-          "model": "One key feature was the extreme physical danger of working around unguarded machinery. Specifically, young children employed as \"scavengers\" had to crawl beneath fast-moving spinning mules, risking crushed fingers and severe injuries. A second key feature was the excessively long working hours enforced by corporal punishment. For example, child apprentices worked 14- to 16-hour shifts, and overlookers routinely beat them with leather straps if they slowed down."
+          "model_answer": "One key feature was the extreme danger of unguarded machinery in hot, dust-filled rooms. Tiny child scavengers crawled underneath moving spinning mules to sweep loose cotton scraps, risking crushed fingers or scalping, while cotton dust caused deadly lung illnesses like byssinosis.\n\nA second key feature was exhausting shifts enforced by harsh punishment. Children like Matthew Crabtree worked fourteen to sixteen hours a day from age eight, and overlookers beat tired youngsters with leather straps.",
+          "model": "One key feature was the extreme danger of unguarded machinery in hot, dust-filled rooms. Tiny child scavengers crawled underneath moving spinning mules to sweep loose cotton scraps, risking crushed fingers or scalping, while cotton dust caused deadly lung illnesses like byssinosis.\n\nA second key feature was exhausting shifts enforced by harsh punishment. Children like Matthew Crabtree worked fourteen to sixteen hours a day from age eight, and overlookers beat tired youngsters with leather straps.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One key feature was that factory machines were very dangerous and injured young children.\n\nA second key feature was that children worked long shifts and were hit if they slowed down.",
+              "verdict": "Names two valid features (danger and long shifts), but lacks specific lesson details like scavengers, spinning mules, exact hours, or leather straps."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One key feature was the danger from unguarded factory machines. Children worked as scavengers, crawling under moving frames to sweep up cotton, which could easily crush their fingers.\n\nA second key feature was the exhausting hours and harsh punishment. Youngsters worked fourteen-hour days and were beaten with straps by overlookers.",
+              "verdict": "Describes two clear features with some supporting details such as scavengers and fourteen-hour days, though adding named testimony or lung disease facts would make it stronger."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key feature was the extreme danger of unguarded machinery in hot, dust-filled rooms. Tiny child scavengers crawled underneath moving spinning mules to sweep loose cotton scraps, risking crushed fingers or scalping, while cotton dust caused deadly lung illnesses like byssinosis.\n\nA second key feature was exhausting shifts enforced by harsh punishment. Children like Matthew Crabtree worked fourteen to sixteen hours a day from age eight, and overlookers beat tired youngsters with leather straps.",
+              "verdict": "Two distinct features backed by precise lesson details (scavengers under spinning mules, byssinosis, Matthew Crabtree, 14–16 hour shifts, and leather straps)."
+            }
+          }
         },
         {
           "id": "ie_l2_consequence_factory_act",
@@ -3008,8 +3049,29 @@ export default {
               "Lord Ashley (Shaftesbury)"
             ]
           },
-          "model_answer": "One significant consequence of the 1833 Factory Act was the introduction of statutory legal limits on child labour and independent factory inspectors. Specifically, the Act banned the employment of children under nine and limited nine- to thirteen-year-olds to an eight-hour workday. Crucially, appointing four independent government inspectors broke laissez-faire, establishing the legal principle that the state must protect vulnerable workers.",
-          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)"
+          "model_answer": "One major consequence of the 1833 Factory Act was that Parliament finally stepped in to protect working children with real legal limits. Led by Lord Shaftesbury, the law banned children under nine from textile mills, capped nine- to thirteen-year-olds at eight-hour shifts with two hours of daily schooling, and created four inspectors to check factories unannounced. Even though four inspectors could scarcely watch four thousand mills, this ended bosses’ unchecked rule and created lasting protections for working children in Britain.",
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One consequence of the 1833 Factory Act was that very young children were no longer allowed to work in textile mills. Older children also got shorter workdays and time for school, which improved their daily lives.",
+              "verdict": "Identifies a basic consequence for children’s hours and age limits, but leaves out exact ages, schooling hours, and the four factory inspectors."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One consequence of the 1833 Factory Act was that Parliament put legal limits on child labour in textile mills. Children under nine were banned from working, while children aged nine to thirteen were limited to eight-hour workdays and got two hours of schooling each day. This helped protect young children from the worst factory abuse.",
+              "verdict": "Includes accurate details like the ban under age nine and eight-hour limits, but misses the four factory inspectors and needs a stronger link explaining why this broke owners’ power."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One major consequence of the 1833 Factory Act was that Parliament finally stepped in to protect working children with real legal limits. Led by Lord Shaftesbury, the law banned children under nine from textile mills, capped nine- to thirteen-year-olds at eight-hour shifts with two hours of daily schooling, and created four inspectors to check factories unannounced. Even though four inspectors could scarcely watch four thousand mills, this ended bosses’ unchecked rule and created lasting protections for working children in Britain.",
+              "verdict": "A focused PEEL paragraph citing exact terms of the 1833 Act (under-nines banned, 8-hour limit, 2 hours schooling, 4 inspectors) and explaining how it broke bosses’ unchecked power."
+            }
+          },
+          "model": "One major consequence of the 1833 Factory Act was that Parliament finally stepped in to protect working children with real legal limits. Led by Lord Shaftesbury, the law banned children under nine from textile mills, capped nine- to thirteen-year-olds at eight-hour shifts with two hours of daily schooling, and created four inspectors to check factories unannounced. Even though four inspectors could scarcely watch four thousand mills, this ended bosses’ unchecked rule and created lasting protections for working children in Britain."
         }
       ],
       "prologue": "Dawn breaks over Leeds in 1830 as factory horns pierce the darkness. In cold attics, eight-year-old children hurry awake, terrified of arriving late and facing the overseer's leather strap. Once, families spun wool peacefully at home; now, deafening steam powerlooms rule their lives. How did the factory system transform everyday working life?",
@@ -4508,16 +4570,36 @@ export default {
           "feature_1": {
             "prompt": "Feature 1: Identify one structural or architectural feature of back-to-back houses and describe its impact on living conditions.",
             "starter": "One key feature of back-to-back housing was... Specifically, this meant that...",
-            "model": "One key feature of back-to-back housing was the total lack of through-ventilation. Specifically, houses shared walls on three sides, meaning windows only opened onto a narrow court, trapping dampness and coal soot inside."
+            "model": "One key feature of back-to-back housing was cramped building that trapped dampness and blocked fresh air. Houses shared brick walls on three sides down narrow, sunless courts in towns like Manchester, while poor families rented flooded earthen cellars."
           },
           "feature_2": {
             "prompt": "Feature 2: Identify a second feature concerning sanitation, privies, or water supply.",
             "starter": "A second key feature was... For instance, this involved...",
-            "model": "A second key feature was the primitive communal sanitation. For instance, up to a hundred residents shared a single outdoor cesspool privy, which frequently overflowed and contaminated local drinking water pumps."
+            "model": "A second key feature was filthy shared sanitation. Dozens of households shared one overflowing wooden privy over an unlined pit, and rain washed human waste straight into local drinking water wells."
           },
           "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature of back-to-back housing was the total lack of through-ventilation. Specifically, houses shared walls on three sides, meaning windows only opened onto a narrow court, trapping dampness and coal soot inside. A second key feature was the primitive communal sanitation. For instance, up to a hundred residents shared a single outdoor cesspool privy, which frequently overflowed and contaminated local drinking water pumps.",
-          "model": "One key feature of back-to-back housing was the total lack of through-ventilation. Specifically, houses shared walls on three sides, meaning windows only opened onto a narrow court, trapping dampness and coal soot inside. A second key feature was the primitive communal sanitation. For instance, up to a hundred residents shared a single outdoor cesspool privy, which frequently overflowed and contaminated local drinking water pumps."
+          "model_answer": "One key feature of back-to-back housing was cramped building that trapped dampness and blocked fresh air. Houses shared brick walls on three sides down narrow, sunless courts in towns like Manchester, while poor families rented flooded earthen cellars.\n\nA second key feature was filthy shared sanitation. Dozens of households shared one overflowing wooden privy over an unlined pit, and rain washed human waste straight into local drinking water wells.",
+          "model": "One key feature of back-to-back housing was cramped building that trapped dampness and blocked fresh air. Houses shared brick walls on three sides down narrow, sunless courts in towns like Manchester, while poor families rented flooded earthen cellars.\n\nA second key feature was filthy shared sanitation. Dozens of households shared one overflowing wooden privy over an unlined pit, and rain washed human waste straight into local drinking water wells.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One key feature was that back-to-back houses were packed tightly together with almost no light or fresh air inside.\n\nA second key feature was that families had no indoor toilets and had to share dirty outdoor privies.",
+              "verdict": "Gives two simple features (cramped dark rooms and shared outdoor toilets), but needs specific building and sanitation details from the lesson."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One key feature was the poor building design. Houses shared brick walls on three sides down narrow courts, which blocked out sunlight and fresh air while trapping damp.\n\nA second key feature was the shared toilets. Dozens of families queued for one overflowing outdoor privy that leaked waste onto the ground.",
+              "verdict": "Clear descriptions of three shared walls and overflowing outdoor privies, though adding details like flooded cellars or polluted water wells would lift it higher."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key feature of back-to-back housing was cramped building that trapped dampness and blocked fresh air. Houses shared brick walls on three sides down narrow, sunless courts in towns like Manchester, while poor families rented flooded earthen cellars.\n\nA second key feature was filthy shared sanitation. Dozens of households shared one overflowing wooden privy over an unlined pit, and rain washed human waste straight into local drinking water wells.",
+              "verdict": "Two clear features supported by precise lesson details (shared walls on three sides, flooded cellars, one shared wooden privy, and polluted drinking wells)."
+            }
+          }
         },
         {
           "id": "ie_l3_consequence_great_stink",
@@ -4564,8 +4646,29 @@ export default {
               "public health"
             ]
           },
-          "model_answer": "One decisive consequence of the 1858 Great Stink was that Parliament abandoned laissez-faire and funded Sir Joseph Bazalgette’s underground interceptor sewer network. During the blistering summer of 1858, the putrid stench of raw sewage in the Thames forced MPs to flee Westminster. In just eighteen days, Parliament granted £3 million to build 82 miles of brick interceptor sewers, redirecting London’s waste away from drinking water and permanently eliminating waterborne cholera.",
-          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)"
+          "model_answer": "One major consequence of the 1858 Great Stink was that Parliament finally abandoned its hands-off approach and paid for London’s modern sewer network. In July 1858, baking sewage in the Thames filled Westminster Palace with choking fumes, forcing MPs to flee even with disinfectant-soaked curtains. Terrified politicians voted £3 million within eighteen days, letting engineer Joseph Bazalgette build 82 miles of brick interceptor tunnels and 1,100 miles of street drains that carried waste downstream and banished cholera, transforming public health in Victorian London.",
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One consequence of the 1858 Great Stink was that the awful smell from the River Thames made politicians finally agree to build proper sewers in London, which helped make the city much cleaner and healthier.",
+              "verdict": "Spots the basic link between the smell and new sewers, but omits exact details like the £3 million grant, Joseph Bazalgette, and ending cholera."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One consequence of the 1858 Great Stink was that MPs finally paid for new underground sewers in London. Because raw sewage in the Thames smelled so awful during the hot summer of 1858, politicians voted £3 million for Joseph Bazalgette to build brick tunnels that carried waste away and stopped dangerous diseases.",
+              "verdict": "Includes key facts like the £3 million grant and Joseph Bazalgette, but could specify the 18-day vote, 82 miles of tunnels, and the end of cholera."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One major consequence of the 1858 Great Stink was that Parliament finally abandoned its hands-off approach and paid for London’s modern sewer network. In July 1858, baking sewage in the Thames filled Westminster Palace with choking fumes, forcing MPs to flee even with disinfectant-soaked curtains. Terrified politicians voted £3 million within eighteen days, letting engineer Joseph Bazalgette build 82 miles of brick interceptor tunnels and 1,100 miles of street drains that carried waste downstream and banished cholera, transforming public health in Victorian London.",
+              "verdict": "A tight PEEL paragraph combining exact evidence (July 1858 heatwave, £3 million in 18 days, Bazalgette’s 82 miles of brick tunnels) with a clear causal link to public health."
+            }
+          },
+          "model": "One major consequence of the 1858 Great Stink was that Parliament finally abandoned its hands-off approach and paid for London’s modern sewer network. In July 1858, baking sewage in the Thames filled Westminster Palace with choking fumes, forcing MPs to flee even with disinfectant-soaked curtains. Terrified politicians voted £3 million within eighteen days, letting engineer Joseph Bazalgette build 82 miles of brick interceptor tunnels and 1,100 miles of street drains that carried waste downstream and banished cholera, transforming public health in Victorian London."
         }
       ],
       "prologue": "In July 1858, a suffocating heatwave struck London. The River Thames, choked with raw sewage from three million residents, turned into a bubbling cesspool. The stench inside Parliament became so unbearable that MPs soaked curtains in lime to breathe. How did this environmental catastrophe force the greatest sewer engineering project in history?",
@@ -6152,16 +6255,36 @@ export default {
           "feature_1": {
             "prompt": "Feature 1: Identify the methods and tactics used by agricultural machine-breakers (e.g. nocturnal arson, sledgehammers, and threatening letters).",
             "starter": "One key feature of the Hampshire Swing Riots was... Specifically, this involved...",
-            "model": "One key feature of the Hampshire Swing Riots was the nocturnal sabotage of farm machinery accompanied by threatening letters. Specifically, labourers under the mythical name \"Captain Swing\" smashed iron threshing drums with sledgehammers and burned hayricks to protect winter jobs."
+            "model": "One key feature of the Hampshire Swing Riots was night-time machine-breaking and arson. Farmworkers facing winter hunger sent threatening letters signed \"Captain Swing\" demanding two shillings a day, then smashed threshing machines with sledgehammers and burned landlords’ hayricks."
           },
           "feature_2": {
             "prompt": "Feature 2: Identify the state’s draconian judicial response at the Winchester Special Assizes.",
             "starter": "A second key feature was... For example, this meant that...",
-            "model": "A second key feature was the severe judicial retribution by the state at the Winchester Special Assizes. For example, special judges tried over 300 Hampshire farmworkers, hanging nineteen-year-old Henry Cook and transporting 101 men to penal colonies in Australia."
+            "model": "A second key feature was harsh state punishment at the December 1830 Winchester trials. Judges tried three hundred Hampshire workers, hanged nineteen-year-old Henry Cook, and transported over four hundred farmhands to Australia."
           },
           "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One feature was the widespread destruction of agricultural machinery, where impoverished labourers smashed newly introduced threshing machines. Another feature was the delivery of threatening letters signed by the fictitious 'Captain Swing', warning landowners that their hayricks would be burned if wages were not raised.",
-          "model": "One feature was the widespread destruction of agricultural machinery, where impoverished labourers smashed newly introduced threshing machines. Another feature was the delivery of threatening letters signed by the fictitious 'Captain Swing', warning landowners that their hayricks would be burned if wages were not raised."
+          "model_answer": "One key feature of the Hampshire Swing Riots was night-time machine-breaking and arson. Farmworkers facing winter hunger sent threatening letters signed \"Captain Swing\" demanding two shillings a day, then smashed threshing machines with sledgehammers and burned landlords’ hayricks.\n\nA second key feature was harsh state punishment at the December 1830 Winchester trials. Judges tried three hundred Hampshire workers, hanged nineteen-year-old Henry Cook, and transported over four hundred farmhands to Australia.",
+          "model": "One key feature of the Hampshire Swing Riots was night-time machine-breaking and arson. Farmworkers facing winter hunger sent threatening letters signed \"Captain Swing\" demanding two shillings a day, then smashed threshing machines with sledgehammers and burned landlords’ hayricks.\n\nA second key feature was harsh state punishment at the December 1830 Winchester trials. Judges tried three hundred Hampshire workers, hanged nineteen-year-old Henry Cook, and transported over four hundred farmhands to Australia.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One key feature was that angry farmworkers broke new farming machines and set fire to haystacks at night.\n\nA second key feature was that judges punished the rioters very harshly in court afterwards.",
+              "verdict": "Identifies two valid features (machine-breaking and harsh court punishments), but needs specific names like Captain Swing, Winchester, Henry Cook, and transportation."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One key feature was smashing farm machines at night. Farmworkers sent warning letters signed \"Captain Swing\" demanding better pay, then broke threshing machines with sledgehammers.\n\nA second key feature was the harsh trials at Winchester. Judges put three hundred workers on trial and sent hundreds away to Australia in chains.",
+              "verdict": "Uses accurate lesson facts like Captain Swing letters, threshing machines, and Winchester trials, though adding the two-shilling wage demand and Henry Cook would make it complete."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key feature of the Hampshire Swing Riots was night-time machine-breaking and arson. Farmworkers facing winter hunger sent threatening letters signed \"Captain Swing\" demanding two shillings a day, then smashed threshing machines with sledgehammers and burned landlords’ hayricks.\n\nA second key feature was harsh state punishment at the December 1830 Winchester trials. Judges tried three hundred Hampshire workers, hanged nineteen-year-old Henry Cook, and transported over four hundred farmhands to Australia.",
+              "verdict": "Two crisp features packed with exact lesson details (Captain Swing letters, two shillings a day, threshing machines, Winchester trials, Henry Cook, and Australian transportation)."
+            }
+          }
         },
         {
           "id": "ie_l4_narrative_account_protest",
@@ -6220,8 +6343,29 @@ export default {
               "unlawful secret oaths"
             ]
           },
-          "model_answer": "Initially, in August 1819, 60,000 peaceful protesters gathered at St Peter's Field in Manchester demanding parliamentary reform. Magistrates sent cavalry charging into the crowd, killing eighteen and injuring hundreds in the 'Peterloo Massacre'.<br><br>Following this, desperate agricultural labourers in southern England launched the 1830 Swing Riots, smashing threshing machines and burning ricks to protest starvation wages.<br><br>Finally, when six Dorset farm workers formed an agricultural trade union in 1834, the government prosecuted them as the 'Tolpuddle Martyrs' and transported them to Australia, triggering mass working-class protests that forced their pardon.",
-          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)"
+          "model_answer": "First, on 16 August 1819, sixty thousand unarmed reformers gathered at St Peter’s Field in Manchester to hear Henry Hunt call for votes and cheaper bread. Panicked magistrates sent mounted Manchester Yeomanry troopers charging in with sabres, killing eighteen and injuring over six hundred in the Peterloo Massacre, before ministers passed the Six Acts banning mass rallies.\n\nBecause open meetings were shut down, rural anger boiled over in the winter of 1830 when threshing machines cut farm wages. Sending warning letters signed \"Captain Swing\", desperate Hampshire labourers smashed machines and burned hayricks, leading Winchester judges to hang nineteen-year-old Henry Cook and transport over four hundred workers to Australia.\n\nSeeing violent protest crushed, six peaceful Dorset labourers under George Loveless formed a Tolpuddle union in 1834. Magistrates still transported them under an old 1797 secret oaths law, sparking a 100,000-strong London march and 800,000-signature petition that won royal pardons in 1836.",
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "First, in 1819, a huge crowd met peacefully in Manchester to ask for the vote, but soldiers on horses attacked them and killed eighteen people at Peterloo.\n\nNext, in 1830, poor farmworkers in Hampshire smashed new threshing machines because they were hungry, and many were sent to Australia.\n\nFinally, in 1834, six farmworkers in Tolpuddle started a peaceful union, were sent to Australia too, and later got pardoned.",
+              "verdict": "Covers all three events in the right order, but leaves out key names, places, and explanations showing how each crackdown led to the next step."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "First, in August 1819, sixty thousand peaceful people gathered at St Peter’s Field in Manchester to demand the vote. Cavalry soldiers charged with swords, killing eighteen people in the Peterloo Massacre, and the government passed the Six Acts to ban big rallies.\n\nFollowing this, in 1830, starving southern farmworkers launched the Swing Riots. Sending letters signed \"Captain Swing\", they smashed threshing machines, so judges at Winchester hanged Henry Cook and transported hundreds to Australia.\n\nFinally, in 1834, six Dorset workers under George Loveless formed a peaceful union in Tolpuddle, were transported under an old law, and won pardons after huge marches.",
+              "verdict": "Shows a clear chronological story across all three events with accurate dates and names, though stronger links explaining how state repression shaped later peaceful protest would reach the top level."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "First, on 16 August 1819, sixty thousand unarmed reformers gathered at St Peter’s Field in Manchester to hear Henry Hunt call for votes and cheaper bread. Panicked magistrates sent mounted Manchester Yeomanry troopers charging in with sabres, killing eighteen and injuring over six hundred in the Peterloo Massacre, before ministers passed the Six Acts banning mass rallies.\n\nBecause open meetings were shut down, rural anger boiled over in the winter of 1830 when threshing machines cut farm wages. Sending warning letters signed \"Captain Swing\", desperate Hampshire labourers smashed machines and burned hayricks, leading Winchester judges to hang nineteen-year-old Henry Cook and transport over four hundred workers to Australia.\n\nSeeing violent protest crushed, six peaceful Dorset labourers under George Loveless formed a Tolpuddle union in 1834. Magistrates still transported them under an old 1797 secret oaths law, sparking a 100,000-strong London march and 800,000-signature petition that won royal pardons in 1836.",
+              "verdict": "Three well-linked chronological paragraphs showing how violent repression at Peterloo and Winchester pushed workers toward peaceful unionism at Tolpuddle, where mass public protest finally forced a royal pardon."
+            }
+          },
+          "model": "First, on 16 August 1819, sixty thousand unarmed reformers gathered at St Peter’s Field in Manchester to hear Henry Hunt call for votes and cheaper bread. Panicked magistrates sent mounted Manchester Yeomanry troopers charging in with sabres, killing eighteen and injuring over six hundred in the Peterloo Massacre, before ministers passed the Six Acts banning mass rallies.\n\nBecause open meetings were shut down, rural anger boiled over in the winter of 1830 when threshing machines cut farm wages. Sending warning letters signed \"Captain Swing\", desperate Hampshire labourers smashed machines and burned hayricks, leading Winchester judges to hang nineteen-year-old Henry Cook and transport over four hundred workers to Australia.\n\nSeeing violent protest crushed, six peaceful Dorset labourers under George Loveless formed a Tolpuddle union in 1834. Magistrates still transported them under an old 1797 secret oaths law, sparking a 100,000-strong London march and 800,000-signature petition that won royal pardons in 1836."
         }
       ],
       "prologue": "In 1830, threatening letters signed by the mysterious 'Captain Swing' arrived at manor houses across southern England. Starving farm labourers, displaced by mechanical threshing machines, assembled at midnight with hammers and firebrands. As burning hayricks lit the night sky, landowners panicked. Why did rural workers risk the gallows to smash farm machinery?",
@@ -7760,8 +7904,8 @@ export default {
         {
           "id": "ie_l5_evaluative_essay_reform_act",
           "type": "extended_writing",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
-          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (Balanced Arguments + Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (Balanced Arguments + Verdict • 15 mins)",
           "question": "“The 1832 Great Reform Act was passed because the ruling aristocracy feared violent revolution, rather than from a desire for democratic justice.” How far do you agree with this statement? Explain your answer.",
           "stimulus": [
             "The burning of Bristol and the \"Days of May\" run on the Bank of England (1831–1832)",
@@ -7814,8 +7958,29 @@ export default {
               "Secret Ballot Act (1872)"
             ]
           },
-          "model_answer": "On the one hand, fear of violent revolution was the immediate force that broke resistance to the 1832 Great Reform Act. After the House of Lords rejected the bill in October 1831, furious crowds torched Nottingham Castle and rioted for three days in Bristol, while Francis Place’s May 1832 \"Stop the Duke, Go for Gold!\" £1.5 million bank run convinced King William IV and the Lords that blocking reform risked armed uprising.<br><br>On the other hand, Prime Minister Earl Grey shaped the Act through calculated self-preservation—\"reform in order to preserve\"—rather than democratic justice. By abolishing 56 rotten boroughs like Old Sarum and extending votes only to men occupying property worth £10 a year, the Whigs won over wealthy middle-class factory owners while deliberately locking working-class labourers out of the electorate.<br><br>Overall, I strongly agree with the statement. Threat of revolution forced the ruling elite to yield in 1832, and the strict £10 property bar proves the aristocracy acted to save their own system rather than grant fair democracy to ordinary workers.",
-          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)"
+          "model_answer": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (Balanced Arguments + Verdict • 15 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "On the one hand, I agree because rich leaders were scared of angry crowds. People rioted and burned buildings in Bristol, and tried to take their gold out of the bank, which made the lords worried about a revolution.\n\nOn the other hand, the 1832 Reform Act did change some unfair things by taking votes away from empty villages and giving MPs to big cities.\n\nOverall, I mostly agree because they mainly passed the law to stop trouble.",
+              "verdict": "Shows a simple balanced structure with a basic verdict, but needs exact names, places, and facts like Earl Grey, Old Sarum, Francis Place, and the £10 rule."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "On the one hand, I agree that fear of revolution pushed the 1832 Great Reform Act through Parliament. When the House of Lords rejected Earl Grey’s bill, angry crowds rioted in Bristol and burned the Bishop’s Palace. During the Days of May in 1832, Francis Place encouraged people to drain gold from the Bank of England, scaring the Lords into giving way.\n\nOn the other hand, the Act did bring some real fairness to the voting map. Parliament abolished fifty-six empty rotten boroughs like Old Sarum and finally gave MPs to big factory towns like Manchester and Birmingham.\n\nOverall, I mostly agree because the £10 property rule still blocked ordinary workers from voting, showing rulers mostly acted to keep control rather than bring full democracy.",
+              "verdict": "Good two-sided answer with accurate evidence (Bristol riots, Francis Place, Old Sarum, and the £10 rule), though the counter-argument and final weighing could be developed slightly further."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice.",
+              "verdict": "Strong balanced Year 7 essay weighing both sides with exact lesson evidence (Bristol, Days of May, Old Sarum, Manchester, £10 property rule) and sustaining a clear, well-reasoned verdict."
+            }
+          },
+          "model": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice."
         }
       ],
       "prologue": "In May 1832, posters appeared across London: 'To stop the Duke, go for gold!' Middle-class reformers and working-class crowds united, demanding the vote and threatening financial ruin if Parliament refused reform. Staring into the abyss of revolution, King and peers surrendered. How did popular protest finally break the medieval electoral system?",

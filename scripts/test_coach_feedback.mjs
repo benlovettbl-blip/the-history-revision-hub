@@ -17,6 +17,7 @@ import {
   buildHydrogenSystemInstruction,
   detectAqaStem,
   detectEdexcelStem,
+  detectKs3Stem,
   detectOcrStem,
   getCoachCalibrationGuidance,
   handleCoachFeedbackRequest,
@@ -740,6 +741,59 @@ await runTest('OCR J198 calibration bank detects all 10 OCR stems, enforces Peri
     /\bhinge(?:\s+question)?\b/i,
   ];
   for (const [stemKey, entry] of Object.entries(EXAMINER_CALIBRATION_BANK.ocrStems)) {
+    for (const rx of bannedPatterns) {
+      assert.equal(rx.test(entry.coachingNotes), false, `Banned pattern ${rx} found in ${stemKey}`);
+    }
+  }
+});
+
+await runTest('KS3 calibration bank detects all 6 KS3 workbook_task stems, ignores stage_check, and contains zero banned patterns', () => {
+  const ks3Cases = [
+    [{ questionLabel: 'two_features', questionText: 'Describe two features of Norman motte-and-bailey castles.' }, 'ks3_two_features'],
+    [{ questionLabel: 'extended_writing', questionText: 'Explain one consequence of the motte-and-bailey blitz.' }, 'ks3_short_explain'],
+    [{ questionLabel: 'historical_interpretations', questionText: 'Explain how Ragatz and Beckles differ about enslaved resistance.' }, 'ks3_source_interp'],
+    [{ questionLabel: 'narrative_account', questionText: 'Write a narrative account analysing how Grand Alliance relations worsened in 1945.' }, 'ks3_narrative'],
+    [{ questionLabel: 'extended_writing', questionText: 'Explain why William of Normandy achieved victory at the Battle of Hastings in 1066.' }, 'ks3_causal_explain'],
+    [{ questionLabel: 'evaluative_essay', questionText: '"The Industrial Revolution mainly brought hardship." How far do you agree?' }, 'ks3_judgement_essay'],
+  ];
+
+  for (const [opts, expectedStem] of ks3Cases) {
+    const p = normalizeCoachPayload({
+      keyStage: 'KS3',
+      questionType: 'workbook_task',
+      pupilAnswer: 'Sample KS3 pupil draft answer.',
+      ...opts,
+    });
+    assert.equal(detectKs3Stem(p), expectedStem, `Expected ${expectedStem} for ${opts.questionText}`);
+  }
+
+  // stage_check MUST remain null
+  const stageP = normalizeCoachPayload({
+    keyStage: 'KS3',
+    questionType: 'stage_check',
+    questionText: 'Explain why William won at Hastings.',
+    pupilAnswer: 'William ordered feigned retreats.',
+  });
+  assert.equal(detectKs3Stem(stageP), null);
+  assert.equal(getCoachCalibrationGuidance(stageP), null);
+
+  // Hydrogen input injects KS3 guidance cleanly for workbook_task
+  const pCausal = normalizeCoachPayload({
+    keyStage: 'KS3',
+    questionType: 'workbook_task',
+    questionText: 'Explain why William won the Battle of Hastings in 1066.',
+    pupilAnswer: 'Harold had to fight Harald Hardrada first at Stamford Bridge.',
+  });
+  assert.match(buildHydrogenInput(pCausal, 'add_causal_link'), /EXAMINER_CALIBRATION_GUIDANCE \(stem: ks3_causal_explain\):/);
+
+  const bannedPatterns = [
+    /\b\d{1,2}\s*\/\s*\d{1,2}\s*(?:marks?)?\b/i,
+    /\blevel\s*[1-5]\b/i,
+    /\bgrade\s*[1-9]\b/i,
+    /\b(?:failed|failure|wrong|incorrect|weak|poor|terrible|awful|badly|rubbish)\b/i,
+    /\bhinge(?:\s+question)?\b/i,
+  ];
+  for (const [stemKey, entry] of Object.entries(EXAMINER_CALIBRATION_BANK.ks3Stems)) {
     for (const rx of bannedPatterns) {
       assert.equal(rx.test(entry.coachingNotes), false, `Banned pattern ${rx} found in ${stemKey}`);
     }

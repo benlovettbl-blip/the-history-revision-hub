@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "last_updated": "2026-12-07",
   "purpose": "Permanent Examiner Calibration Memory Bank combining official Pearson Edexcel 1HI0, AQA 8145, and OCR J198 marking/standardisation principles with senior examiner real-world timed-exam calibration. Feeds (1) automated GCSE/KS3 model-answer audit gates and (2) live AI Coach rubric diagnosis & feedback in functions/api/coach_feedback.js.",
   "confidentiality_note": "Contains strictly generic, abstracted exam-board methodology and word-count envelopes. Zero live exam paper text, candidate script quotes, or personal examiner details.",
@@ -648,6 +648,96 @@
         "0 SPaG marks on Depth Study Q10/15/20*.",
         "Half of the marks (10/20) are AO3: omitting contextual source comparison/evaluation caps scripts in Level 2/3.",
         "Ban 'Augustan propaganda' / 'all Romans xenophobic', Alexander battle mix-ups, and feature-film myths; tie Octavian's commemoration of Actium / source genres directly to argument."
+      ]
+    }
+  },
+  "ks3_stems": {
+    "ks3_two_features": {
+      "status": "LOCKED",
+      "applies_to": ["KS3 Key Feature / Two Key Features (5 mins)"],
+      "tier_labels": ["Building", "Developing", "Top Model ★"],
+      "word_budget": {
+        "top_tier": { "min": 55, "max": 85, "note": "Two crisp paragraphs naming two distinct features with one concrete supporting fact each (1-feature variant: 35-60w)." },
+        "mid_tier": { "min": 40, "max": 60 },
+        "low_tier": { "min": 20, "max": 40 },
+        "single_feature_top": { "min": 35, "max": 60 },
+        "single_feature_mid": { "min": 22, "max": 38 },
+        "single_feature_low": { "min": 12, "max": 25 }
+      },
+      "examiner_rules": [
+        "Clear, concrete Year 7-9 prose — zero A-Level jargon.",
+        "Each feature must include at least one specific historical detail rather than vague summary."
+      ]
+    },
+    "ks3_short_explain": {
+      "status": "LOCKED",
+      "applies_to": ["KS3 Short Explanation / 1 PEEL / Short Comparison (5 mins)"],
+      "tier_labels": ["Building", "Developing", "Top Model ★"],
+      "word_budget": {
+        "top_tier": { "min": 65, "max": 100, "note": "1 crisp PEEL paragraph with named evidence and an explicit link back to the question." },
+        "mid_tier": { "min": 45, "max": 70 },
+        "low_tier": { "min": 25, "max": 45 }
+      },
+      "examiner_rules": [
+        "Stay tightly focused on one clear consequence, difference, or reason without rambling."
+      ]
+    },
+    "ks3_source_interp": {
+      "status": "LOCKED",
+      "applies_to": ["KS3 Source Enquiry / Historical Interpretations (5-10 mins)"],
+      "tier_labels": ["Building", "Developing", "Top Model ★"],
+      "word_budget": {
+        "top_tier": { "min": 80, "max": 130, "note": "1-2 tight paragraphs grounding quotes/details from the source or both historians with exact lesson context." },
+        "mid_tier": { "min": 55, "max": 85 },
+        "low_tier": { "min": 30, "max": 55 }
+      },
+      "examiner_rules": [
+        "Keep language accessible to Year 7-9 while quoting or naming concrete source details."
+      ]
+    },
+    "ks3_narrative": {
+      "status": "LOCKED",
+      "applies_to": ["KS3 Chronological Narrative (3 Short Paragraphs, 10 mins)"],
+      "tier_labels": ["Building", "Developing", "Top Model ★"],
+      "word_budget": {
+        "top_tier": { "min": 115, "max": 160, "note": "Y7-Y8: 3 short chronological paragraphs (Beginning, Middle, Outcome) with clear causal connectives." },
+        "mid_tier": { "min": 80, "max": 120 },
+        "low_tier": { "min": 45, "max": 80 },
+        "y9_top_tier": { "min": 135, "max": 185 },
+        "y9_mid_tier": { "min": 95, "max": 140 },
+        "y9_low_tier": { "min": 55, "max": 95 }
+      },
+      "examiner_rules": [
+        "3 separate chronological paragraphs in clear third-person narrative prose — zero A-Level/AI phrasing."
+      ]
+    },
+    "ks3_causal_explain": {
+      "status": "LOCKED",
+      "applies_to": ["KS3 Causal Explanation (2 PEEL Paragraphs, 12 mins)"],
+      "tier_labels": ["Building", "Developing", "Top Model ★"],
+      "word_budget": {
+        "top_tier": { "min": 110, "max": 155, "note": "Y7-Y8: 2 developed PEEL paragraphs each mirroring question words and ending with an explicit 'Therefore/As a result' link." },
+        "mid_tier": { "min": 80, "max": 115 },
+        "low_tier": { "min": 45, "max": 80 },
+        "y9_top_tier": { "min": 130, "max": 180 },
+        "y9_mid_tier": { "min": 95, "max": 135 },
+        "y9_low_tier": { "min": 55, "max": 95 }
+      },
+      "examiner_rules": [
+        "Strictly 2 PEEL paragraphs with PEEL Bookend wrap-up links and age-calibrated Year 7-9 vocabulary."
+      ]
+    },
+    "ks3_judgement_essay": {
+      "status": "LOCKED",
+      "applies_to": ["KS3 Judgement / Evaluative Essay (2 PEELs + Verdict, 12-15 mins)"],
+      "tier_labels": ["Building", "Developing", "Top Model ★"],
+      "word_budget": {
+        "top_tier": { "min": 145, "max": 210, "note": "3+ paragraphs: On the one hand + On the other hand + weighed final verdict in natural Year 7-9 prose." },
+        "mid_tier": { "min": 105, "max": 150 },
+        "low_tier": { "min": 60, "max": 100 }
+      },
+      "examiner_rules": [
+        "Must balance both sides with concrete evidence and reach a clear final verdict."
       ]
     }
   }

@@ -1093,8 +1093,28 @@ export default {
             "model": "A second key feature was strong religious tradition centred in small market towns known as shtetls. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
           },
           "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centred in small market towns known as shtetls. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship.",
-          "model": "One key feature was the vibrant linguistic and cultural world of Yiddish literature, theatre, and education. For instance, millions of Jews across Poland and Lithuania spoke Yiddish as their primary language, supporting thousands of schools, newspapers, and community youth movements. A second key feature was strong religious tradition centred in small market towns known as shtetls. Specifically, daily life was anchored by the synagogue, traditional kosher observance, the Sabbath, and deep rabbinical scholarship."
+          "model_answer": "One key feature was a lively Yiddish-speaking culture across Poland and Eastern Europe. Millions spoke Yiddish daily, supporting busy Warsaw bookshops like Esther Gitlin’s, packed theatres, trade unions, and daily Yiddish newspapers.\n\nA second feature was the mix of tradition and modern life across small market towns called shtetls and cities like Vilna, known as the \"Jerusalem of the North\", where famous talmudic academies stood beside modern Hebrew schools and Zionist youth clubs.",
+          "model": "One key feature was a lively Yiddish-speaking culture across Poland and Eastern Europe. Millions spoke Yiddish daily, supporting busy Warsaw bookshops like Esther Gitlin’s, packed theatres, trade unions, and daily Yiddish newspapers.\n\nA second feature was the mix of tradition and modern life across small market towns called shtetls and cities like Vilna, known as the \"Jerusalem of the North\", where famous talmudic academies stood beside modern Hebrew schools and Zionist youth clubs.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One feature was that many Jewish families in Eastern Europe lived in small market towns called shtetls and spoke Yiddish at home.\n\nAnother feature was that big cities had Jewish newspapers, shops, and schools.",
+              "verdict": "Identifies two real features clearly, but needs named cities like Warsaw or Vilna and specific details on cultural and religious life."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One key feature was Yiddish culture in Poland and nearby countries. Millions of Jewish people spoke Yiddish at home and enjoyed daily Yiddish newspapers, lively theatres, and bookshops in cities like Warsaw.\n\nA second feature was strong community life in small shtetls and cities like Vilna, which had famous religious academies alongside schools.",
+              "verdict": "Names Yiddish culture, Warsaw, shtetls, and Vilna accurately. Add specific examples like Esther Gitlin’s bookshop, trade unions, and Zionist youth clubs for Top Model."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key feature was a lively Yiddish-speaking culture across Poland and Eastern Europe. Millions spoke Yiddish daily, supporting busy Warsaw bookshops like Esther Gitlin’s, packed theatres, trade unions, and daily Yiddish newspapers.\n\nA second feature was the mix of tradition and modern life across small market towns called shtetls and cities like Vilna, known as the \"Jerusalem of the North\", where famous talmudic academies stood beside modern Hebrew schools and Zionist youth clubs.",
+              "verdict": "Two crisp features backed by exact lesson evidence: Yiddish daily life, Warsaw bookshops and theatres, shtetls, Vilna’s talmudic academies, and youth clubs."
+            }
+          }
         },
         {
           "id": "shoah_l1_consequence_racial_antisemitism",
@@ -1141,8 +1161,28 @@ export default {
               "1871 legal emancipation"
             ]
           },
-          "model_answer": "One decisive consequence of the rise of 19th-century racial antisemitism was that anti-Jewish hostility became biological and inescapable rather than religious. Under pseudo-scientific theories pioneered by figures like Wilhelm Marr and Houston Stewart Chamberlain, Jews were classified as a distinct, unchangeable biological \"race\" rather than a religious group, meaning religious conversion or cultural assimilation could no longer offer protection. Specifically, this new racial ideology fuelled political antisemitic parties across Germany and Austria and legitimised violent, state-tolerated pogroms in the Russian Empire (such as the 1881–1884 pogrom waves), driving over two million traumatised Jews to flee Eastern Europe.",
-          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)"
+          "model_answer": "One major consequence of 19th-century racial antisemitism was that hatred became inescapable for European Jews. Unlike older Christian anti-Judaism, where baptism and conversion could end religious persecution, writers such as Wilhelm Marr in 1879 used pseudo-scientific biological racism to claim Jewishness was fixed in the blood. Even after German Jews won legal emancipation in 1871 and fought loyally in the First World War, Adolf Hitler and the Nazi Party placed this racial lie at the centre of their worldview. Consequently, neither conversion nor loyalty could shield Jewish families from Nazi persecution.",
+          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One consequence was that people began treating Jewish people as a separate race rather than just a religion. Because of this, Jewish families could not stay safe even if they changed their religion, which made hatred much worse later on.",
+              "verdict": "Spots the key shift from religion to race clearly, but needs named evidence such as Wilhelm Marr (1879) and an explicit link back to the question."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One consequence of 19th-century racial antisemitism was that Jewish people could no longer escape hatred by converting to Christianity. Writers like Wilhelm Marr in 1879 falsely claimed Jewishness was carried in the blood. Therefore, even loyal citizens could not protect themselves from prejudice, because Nazi leaders later used this racial idea to target every Jew.",
+              "verdict": "Uses accurate evidence from Wilhelm Marr (1879) and links to later Nazi targeting. Contrasting it directly with older Christian anti-Judaism and 1871 legal rights makes it even sharper."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One major consequence of 19th-century racial antisemitism was that hatred became inescapable for European Jews. Unlike older Christian anti-Judaism, where baptism and conversion could end religious persecution, writers such as Wilhelm Marr in 1879 used pseudo-scientific biological racism to claim Jewishness was fixed in the blood. Even after German Jews won legal emancipation in 1871 and fought loyally in the First World War, Adolf Hitler and the Nazi Party placed this racial lie at the centre of their worldview. Consequently, neither conversion nor loyalty could shield Jewish families from Nazi persecution.",
+              "verdict": "Crisp PEEL paragraph contrasting older religious hatred with Marr’s 1879 biological racism, citing 1871 emancipation and WWI service, and closing with a clear question link."
+            }
+          }
         }
       ],
       "quiz": [
@@ -2606,12 +2646,12 @@ export default {
         {
           "letter": "A",
           "type": "visual",
-          "title": "Source A (Archival Photograph): SA Stormtroopers Enforcing the Anti-Jewish Boycott in Berlin (1 April 1933)",
+          "title": "Source A (Archival Photograph): Armed SA Stormtrooper Enforcing the Anti-Jewish Boycott in Berlin (1 April 1933)",
           "image": "/images/the_shoah/shoah_l2_s0_sa_boycott_placard_1933_nara.jpg",
           "src": "/images/the_shoah/shoah_l2_s0_sa_boycott_placard_1933_nara.jpg",
           "is_artwork": false,
           "caption": "An armed SA stormtrooper stands guard outside the Hermann Tietz department store in Berlin on 1 April 1933 beside a Star of David painted on the glass and a placard reading \"Deutsche! Wehrt Euch! Kauft nicht bei Juden!\" (\"Germans! Defend yourselves! Do not buy from Jews!\", US National Archives NARA 541929).",
-          "citation": "German Federal Archives (Bundesarchiv Bild 102-14516).",
+          "citation": "US National Archives and Records Administration (NARA 541929).",
           "context": "On 1 April 1933, the Nazi state initiated its first nationwide, coordinated anti-Jewish action, followed six days later by the Law for the Restoration of the Professional Civil Service, which expelled Jews from universities, courts, and schools.",
           "question_badge": "Intimidation & Boycott",
           "question": "How did Nazi stormtroopers use public intimidation outside department stores in April 1933?",
@@ -2756,8 +2796,28 @@ export default {
               "Aryanisation"
             ]
           },
-          "model_answer": "Initially, following the assassination of German diplomat Ernst vom Rath in Paris, Joseph Goebbels delivered an inflammatory speech on 9 November 1938 inciting antisemitic violence across Germany.<br><br>During the night, SA stormtroopers and SS men unleashed the 'Night of Broken Glass' (Kristallnacht). Over 1,000 synagogues were torched, thousands of Jewish businesses destroyed, and 91 Jews murdered, while police and fire brigades were ordered not to intervene.<br><br>Finally, the Nazi regime blamed Jews for the destruction, imposing a 1 billion Reichsmark collective fine on the Jewish community and sending 30,000 Jewish men to concentration camps like Dachau.",
-          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)"
+          "model_answer": "First, soon after Adolf Hitler became Chancellor on 30 January 1933, Nazi persecution moved rapidly from street intimidation to legal exclusion. On 1 April 1933, SA stormtroopers picketed Jewish businesses, and on 7 April the Civil Service Law dismissed Jewish teachers, judges, and state officials from public life.\n\nThis early exclusion led directly to formal racial segregation in September 1935 through the Nuremberg Laws. The Reich Citizenship Law stripped German Jews of citizenship, while a companion law banned marriage between Jews and non-Jewish Germans. Combined with over 400 local bans and forced Aryanisation of family businesses, these decrees inflicted what Dresden professor Victor Klemperer called gradual \"social death\".\n\nConsequently, once Jewish citizens were isolated, state violence erupted during Kristallnacht on 9–10 November 1938. Ordered by Joseph Goebbels, SA and SS mobs burned over 1,400 synagogues, murdered at least 91 Jews, and sent 30,000 men to camps alongside a one-billion-mark fine, forcing nearly 10,000 children to flee on the Kindertransport while foreign borders stayed largely closed.",
+          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "First, in 1933, the Nazis started attacking German Jews by boycotting Jewish shops and stopping Jewish teachers and judges from keeping their jobs.\n\nNext, in 1935, the Nuremberg Laws took away Jewish citizenship and stopped Jews from marrying non-Jewish Germans, while rules banned them from parks and schools.\n\nFinally, in November 1938, Kristallnacht saw gangs burn synagogues and smash shops, and thousands of Jewish men were sent to camps before war began.",
+              "verdict": "Covers all three chronological stages in the right order, but needs exact dates, figures, and causal links explaining how legal exclusion prepared the way for violent terror."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "First, after Adolf Hitler became Chancellor in January 1933, the Nazis organised the April 1933 shop boycott using SA stormtroopers and passed a Civil Service Law sacking Jewish teachers, judges, and civil servants.\n\nThis led to harsher legal separation in September 1935, when the Nuremberg Laws stripped German Jews of citizenship and banned marriage with non-Jewish Germans. Over 400 anti-Jewish laws and forced Aryanisation of businesses left families isolated and poor.\n\nAs a result, persecution exploded into open terror during Kristallnacht on 9–10 November 1938. Nazi gangs burned over 1,400 synagogues, smashed 7,500 shops, killed at least 91 Jews, and sent 30,000 men to concentration camps, leaving families desperate to escape through schemes like the Kindertransport.",
+              "verdict": "Strong chronological narrative across 1933, 1935, and 1938 with accurate dates and statistics. Adding Victor Klemperer’s \"social death\" and tighter causal links between stages reaches Top Model."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "First, soon after Adolf Hitler became Chancellor on 30 January 1933, Nazi persecution moved rapidly from street intimidation to legal exclusion. On 1 April 1933, SA stormtroopers picketed Jewish businesses, and on 7 April the Civil Service Law dismissed Jewish teachers, judges, and state officials from public life.\n\nThis early exclusion led directly to formal racial segregation in September 1935 through the Nuremberg Laws. The Reich Citizenship Law stripped German Jews of citizenship, while a companion law banned marriage between Jews and non-Jewish Germans. Combined with over 400 local bans and forced Aryanisation of family businesses, these decrees inflicted what Dresden professor Victor Klemperer called gradual \"social death\".\n\nConsequently, once Jewish citizens were isolated, state violence erupted during Kristallnacht on 9–10 November 1938. Ordered by Joseph Goebbels, SA and SS mobs burned over 1,400 synagogues, murdered at least 91 Jews, and sent 30,000 men to camps alongside a one-billion-mark fine, forcing nearly 10,000 children to flee on the Kindertransport while foreign borders stayed largely closed.",
+              "verdict": "Three tightly linked chronological paragraphs tracing 1933 boycotts, the 1935 Nuremberg Laws and \"social death\", and the 1938 Kristallnacht pogrom with exact lesson evidence."
+            }
+          }
         }
       ],
       "quiz": [
@@ -4371,8 +4431,28 @@ export default {
               "spiritual resistance"
             ]
           },
-          "model_answer": "Sources A and B are both exceptionally useful for investigating living conditions and physical confinement in the Warsaw Ghetto.<br><br>Source A (Mary Berg’s secret diary) is highly useful for revealing the claustrophobic physical confinement and psychological defiance inside the Warsaw Ghetto from the intimate, contemporaneous perspective of a 16-year-old resident. Her firsthand record of towering brick walls, freezing children, and the 180-calorie daily starvation regime confirms the severe deprivation engineered by Nazi authorities, while her account of secret underground classes in cellars proves the persistence of spiritual resistance. As a personal diary written under mortal terror, its utility lies in its authentic reflection of daily trauma, though its scope is limited to her immediate observations.<br><br>Source B (the Oneg Shabbat archival records) is exceptionally useful as an underground, systematic documentary testament compiled by Emanuel Ringelblum's secret team. Buried in sealed aluminium milk cans beneath the ghetto rubble, it provides corroborated factual data on typhus epidemics, child food smuggling, and escalating mortality, completely free from Nazi censorship. Its provenance gives it supreme historical reliability.<br><br>Together, Sources A and B are profoundly useful: Source A captures the visceral, emotional reality of youth trapped behind walls, while Source B provides forensic historical evidence of collective resilience and documentation under mortal danger.",
-          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)"
+          "model_answer": "Mary Berg’s secret diary (Source A) is very useful because, as a young eyewitness inside Warsaw, she records the daily terror of \"180 calories a day\" of sawdust bread and children slipping through wall cracks to survive. This matches wider conditions in the 1.3-square-mile walled ghetto, where over 450,000 people were crowded behind a 3-metre brick wall and over 80,000 died of starvation and typhus, though her diary only covers what she personally witnessed.\n\nEmanuel Ringelblum’s Oneg Shabbat archive (Source B) is even stronger because his team systematically collected diaries, ration cards, and death reports, burying them in sealed milk cans in August 1942 free from Nazi censorship to preserve the full truth of ghetto life.",
+          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Source A is useful because Mary Berg writes that Jewish families only got 180 calories a day and children had to smuggle potatoes through cracks in the wall.\n\nSource B is also useful because Ringelblum’s group buried diaries and reports in milk cans to show the truth.",
+              "verdict": "Picks out accurate details from both sources, but needs contextual facts on the Warsaw Ghetto and comments on each source’s strengths and limits."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "Mary Berg’s diary (Source A) is useful because it describes life inside the Warsaw Ghetto at the time, such as tiny 180-calorie rations of sawdust bread and young children risking German gunfire to smuggle food through drainpipes.\n\nThe Oneg Shabbat archive (Source B) is also useful because Emanuel Ringelblum’s team hid records in milk cans without Nazi censorship, though Mary Berg only saw what happened around her own street.",
+              "verdict": "Explains what both sources show and begins to weigh reliability and scope. Adding exact ghetto figures (450,000 people, 1.3 square miles, 80,000 dead) elevates it to Top Model."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "Mary Berg’s secret diary (Source A) is very useful because, as a young eyewitness inside Warsaw, she records the daily terror of \"180 calories a day\" of sawdust bread and children slipping through wall cracks to survive. This matches wider conditions in the 1.3-square-mile walled ghetto, where over 450,000 people were crowded behind a 3-metre brick wall and over 80,000 died of starvation and typhus, though her diary only covers what she personally witnessed.\n\nEmanuel Ringelblum’s Oneg Shabbat archive (Source B) is even stronger because his team systematically collected diaries, ration cards, and death reports, burying them in sealed milk cans in August 1942 free from Nazi censorship to preserve the full truth of ghetto life.",
+              "verdict": "Balances source details, provenance strengths and limits, and exact contextual figures (450,000 trapped, 1.3 square miles, 80,000 deaths) in two concise paragraphs."
+            }
+          }
         }
       ],
       "quiz": [
@@ -6028,8 +6108,28 @@ export default {
               "eliminationist antisemitism"
             ]
           },
-          "model_answer": "Interpretations 1 and 2 offer sharply contrasting historical explanations for the motivations of ordinary German perpetrators during the Holocaust by bullets.<br><br>Interpretation 1, by historian Christopher Browning, argues that situational peer pressure, group conformity, and institutional obedience drove the men of Reserve Police Battalion 101 to commit mass murder. Browning highlights that Commander Major Trapp explicitly gave his men the option to step aside without punishment at Józefów, yet eighty percent chose to shoot because they feared seeming cowardly and did not want to leave the gruesome work to their comrades. Browning therefore portrays them as 'ordinary men' whose moral compass was broken by war and peer solidarity.<br><br>In direct contrast, Interpretation 2, by Daniel Goldhagen, argues that ordinary Germans killed willingly and enthusiastically because they were motivated by a deeply rooted, culturally ingrained 'eliminationist antisemitism.' Goldhagen rejects peer pressure as an excuse, contending that generations of antisemitic education had convinced ordinary Germans that Jewish people were mortal enemies who had to be exterminated.<br><br>Therefore, the fundamental difference is that Browning attributes perpetration to situational psychology and peer conformity, whereas Goldhagen attributes it to active ideological hatred and willing belief.",
-          "topic": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 12 mins)"
+          "model_answer": "Interpretations 1 and 2 clash directly over whether Reserve Police Battalion 101 murdered civilians out of social conformity or committed Nazi hatred. In Interpretation 1, Christopher Browning argues these middle-aged Hamburg reservists were \"ordinary men\", not fanatical SS believers; even when Major Wilhelm Trapp let them step out at Józefów, over 80% shot because of group conformity and fear of seeming cowardly to comrades during the 1941 \"Holocaust by Bullets\".\n\nBy contrast, Daniel Goldhagen argues in Interpretation 2 that peer pressure was not the cause. Instead, generations of \"eliminationist antisemitism\" led ordinary Germans to view Jews as enemies, so they shot men, women, and children willingly and without remorse out of ideological belief.",
+          "topic": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Interpretation 1 says the German policemen shot people mainly because of peer pressure and wanting to fit in with their group. However, Interpretation 2 disagrees and says they shot willingly because they truly hated Jewish people and believed killing them was right.",
+              "verdict": "Identifies the basic disagreement between peer pressure and hatred, but needs named historians, short quotes, and lesson context on Reserve Police Battalion 101."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "Interpretation 1 by Christopher Browning argues that the men of Reserve Police Battalion 101 were \"ordinary men\" who shot civilians at Józefów out of peer pressure and fear of looking cowardly, even when Major Trapp let them step out.\n\nIn contrast, Daniel Goldhagen’s Interpretation 2 argues they killed willingly because of deep \"eliminationist antisemitism\" across German culture, which made them believe murdering Jewish people was necessary rather than just following comrades.",
+              "verdict": "Contrasts Browning and Goldhagen accurately using key terms and quotes. Opening with a clear summary of the overall clash and adding wider 1941 context reaches Top Model."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "Interpretations 1 and 2 clash directly over whether Reserve Police Battalion 101 murdered civilians out of social conformity or committed Nazi hatred. In Interpretation 1, Christopher Browning argues these middle-aged Hamburg reservists were \"ordinary men\", not fanatical SS believers; even when Major Wilhelm Trapp let them step out at Józefów, over 80% shot because of group conformity and fear of seeming cowardly to comrades during the 1941 \"Holocaust by Bullets\".\n\nBy contrast, Daniel Goldhagen argues in Interpretation 2 that peer pressure was not the cause. Instead, generations of \"eliminationist antisemitism\" led ordinary Germans to view Jews as enemies, so they shot men, women, and children willingly and without remorse out of ideological belief.",
+              "verdict": "Defines the clash of views immediately, supports both historians with precise quotes and Battalion 101 evidence, and links directly to the 1941 \"Holocaust by Bullets\"."
+            }
+          }
         }
       ],
       "quiz": [
@@ -7710,8 +7810,28 @@ export default {
             "model": "A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits."
           },
           "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_answer": "One key feature was elaborate deception designed to prevent panic and revolt. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers. A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits.",
-          "model": "One key feature was elaborate deception designed to prevent panic and revolt. For example, camps like Treblinka were disguised as transit railway stations with fake ticket windows, clock faces, and signs directing victims to \"disinfection baths\" that were actually lethal gas chambers. A second key feature was the rapid, industrial speed of mass murder. Specifically, victims were forced into gas chambers within two hours of arrival, and enslaved Jewish prisoners (Sonderkommando) were forced at gunpoint to remove bodies and burn them in massive outdoor cremation pits."
+          "model_answer": "One key feature of the Operation Reinhard camps at Bełżec, Sobibór, and Treblinka was calculated deception to prevent panic. Exhausted families stepping off cattle trains saw fake station signs and were told they were entering showers.\n\nA second feature was their sole purpose of rapid mass murder with zero slave-labour selection. Almost every arrival was forced into gas chambers pumped with engine exhaust and killed within two hours, murdering roughly 1.7 million people in under two years.",
+          "model": "One key feature of the Operation Reinhard camps at Bełżec, Sobibór, and Treblinka was calculated deception to prevent panic. Exhausted families stepping off cattle trains saw fake station signs and were told they were entering showers.\n\nA second feature was their sole purpose of rapid mass murder with zero slave-labour selection. Almost every arrival was forced into gas chambers pumped with engine exhaust and killed within two hours, murdering roughly 1.7 million people in under two years.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One feature was that camps like Treblinka tricked arriving families using fake train station signs and lies about showers.\n\nAnother feature was that the camps were built only for killing, using gas chambers where people died quickly.",
+              "verdict": "Describes two accurate features, but needs named camps (Bełżec, Sobibór, Treblinka), exact details on engine-exhaust gas chambers, and killing times."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One key feature was deliberate deception upon arrival. Operation Reinhard camps like Treblinka, Bełżec, and Sobibór used fake station signs and lies about showers to calm families leaving packed cattle trains.\n\nA second feature was that these camps had no slave-labour selection, killing almost everyone in engine-exhaust gas chambers within two hours.",
+              "verdict": "Clearly identifies deception and rapid extermination at all three Operation Reinhard camps. Adding the overall death toll (1.7 million) completes the supporting detail."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key feature of the Operation Reinhard camps at Bełżec, Sobibór, and Treblinka was calculated deception to prevent panic. Exhausted families stepping off cattle trains saw fake station signs and were told they were entering showers.\n\nA second feature was their sole purpose of rapid mass murder with zero slave-labour selection. Almost every arrival was forced into gas chambers pumped with engine exhaust and killed within two hours, murdering roughly 1.7 million people in under two years.",
+              "verdict": "Two crisp features naming all three camps and backing each point with exact lesson details (fake signs, engine exhaust, two-hour murder, 1.7 million victims)."
+            }
+          }
         },
         {
           "id": "shoah_l5_explain_why_warsaw_uprising",
@@ -7760,8 +7880,28 @@ export default {
               "human dignity"
             ]
           },
-          "model_answer": "A primary reason Jewish fighters launched the Warsaw Ghetto Uprising in April 1943 was the definitive knowledge that mass deportation meant industrial slaughter. By early 1943, underground courier reports confirmed that over 265,000 Warsaw Jews deported during the Great Action of summer 1942 had been murdered in Treblinka's gas chambers. Underground resistance organisations, notably the Jewish Combat Organisation (ŻOB) led by 23-year-old Mordecai Anielewicz and the Jewish Military Union (ŻZW), recognised that the remaining 50,000 starving inhabitants were slated for complete liquidation.<br><br>Furthermore, the fighters were motivated by a desperate determination to die with honour and resist on their own terms. Armed with only smuggled pistols, homemade Molotov cocktails, and captured weapons, young fighters fought from interconnected cellars and sewer bunkers for nearly a month against heavily armed SS troops equipped with flame-throwers and artillery. As Anielewicz wrote, their armed resistance was not about military survival, but an uncompromising moral assertion of Jewish dignity and defiance against Nazi extermination.",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)"
+          "model_answer": "One key reason Jewish fighters in the Warsaw Ghetto launched an armed uprising in April 1943 was the certainty that German deportation meant immediate death. Underground reports proved that trains leaving Warsaw were taking families straight to Treblinka’s gas chambers rather than work camps, leaving the ghetto’s last 60,000 residents with no illusion of survival. Consequently, fighters chose to launch an armed uprising in April 1943 rather than board the cattle trains.\n\nAnother decisive reason was the determination of young Jews to defend human dignity on their own terms. Even knowing military rescue was impossible, 24-year-old Mordechai Anielewicz led the Jewish Combat Organisation (ŻOB), alongside the ŻZW, against German tanks using smuggled pistols, rifles, and homemade petrol bombs for 27 days until SS General Jürgen Stroop burned the ghetto down. Therefore, protecting Jewish honour in the face of extermination drove fighters to launch the April 1943 uprising.",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "One reason Jewish fighters in the Warsaw Ghetto fought back in April 1943 was that they knew German trains were taking people straight to be killed at Treblinka. Because of this, there was no hope in obeying German orders anymore.\n\nAnother reason was that young fighters wanted to stand up for their honour. They used hidden pistols and homemade petrol bombs to fight German soldiers instead of giving up quietly.",
+              "verdict": "Gives two valid reasons in separate paragraphs, but needs specific names (Mordechai Anielewicz, ŻOB), numbers (60,000 remaining, 27 days), and explicit wrap-up links."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One key reason Jewish fighters launched an uprising in April 1943 was that they knew deportation meant certain death at Treblinka. By April 1943, only around 60,000 Jews remained in Warsaw, and underground reports proved earlier trains had led straight to gas chambers. This meant fighters had nothing left to lose by refusing to board the trains.\n\nAnother reason was a determination to defend Jewish dignity and choose how to resist. Led by 24-year-old Mordechai Anielewicz, the Jewish Combat Organisation (ŻOB) and ŻZW used smuggled pistols and homemade petrol bombs from rooftops and bunkers, holding off German troops for 27 days.",
+              "verdict": "Develops two strong reasons with accurate names, weapons, and figures (60,000 residents, ŻOB, Anielewicz, 27 days). Close both paragraphs with explicit \"Therefore / Consequently\" question links."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One key reason Jewish fighters in the Warsaw Ghetto launched an armed uprising in April 1943 was the certainty that German deportation meant immediate death. Underground reports proved that trains leaving Warsaw were taking families straight to Treblinka’s gas chambers rather than work camps, leaving the ghetto’s last 60,000 residents with no illusion of survival. Consequently, fighters chose to launch an armed uprising in April 1943 rather than board the cattle trains.\n\nAnother decisive reason was the determination of young Jews to defend human dignity on their own terms. Even knowing military rescue was impossible, 24-year-old Mordechai Anielewicz led the Jewish Combat Organisation (ŻOB), alongside the ŻZW, against German tanks using smuggled pistols, rifles, and homemade petrol bombs for 27 days until SS General Jürgen Stroop burned the ghetto down. Therefore, protecting Jewish honour in the face of extermination drove fighters to launch the April 1943 uprising.",
+              "verdict": "Two crisp PEEL paragraphs combining exact evidence (Treblinka, 60,000 residents, Anielewicz, ŻOB/ŻZW, 27 days, Stroop) with explicit causal links mirroring the question."
+            }
+          }
         }
       ],
       "quiz": [
@@ -9210,9 +9350,9 @@ export default {
         {
           "letter": "A",
           "type": "visual",
-          "title": "Source A (Archival Photograph Plate): Selection on the Birkenau Railway Ramp (Auschwitz Album, May 1944)",
+          "title": "Source A (Railway Order & Archival Photograph): Deutsche Reichsbahn Deportation Order (1942) & Birkenau Railway Ramp (1944)",
           "text": "Deutsche Reichsbahn Direction Berlin, Operational Order No. 42/57: Concerning special train Da 20 departing Berlin-Moabit on 14 April 1942 to Warsaw Ghetto / Trawniki. Composition: 20 cattle wagons carrying 1,000 evacuees; 1 passenger coach for 15 police guards. Fare charged to Berlin Police Authority: 4 Reichspfennigs per person per track kilometre for adults; 2 Reichspfennigs for children under 10. Train must maintain standard timetable speed to avoid delaying military freight.",
-          "caption": "SS officers conduct the selection process on the newly extended railway spur inside Birkenau as Hungarian Jewish families disembark from cattle trucks, photographed by SS photographers Bernhardt Walter and Ernst Hofmann.",
+          "caption": "Two paired records of industrialised deportation: the 14 April 1942 Deutsche Reichsbahn operational timetable billing police 4 Reichspfennigs per adult kilometre to Warsaw/Trawniki, alongside an Auschwitz Album photograph of SS officers conducting selection on the Birkenau railway spur in May 1944 (Bernhardt Walter and Ernst Hofmann, Bundesarchiv / Yad Vashem).",
           "citation": "German Federal Archives (Bundesarchiv R 5, Deutsche Reichsbahn Records) / Yad Vashem.",
           "context": "In *The Destruction of the European Jews*, historian Raul Hilberg demonstrated that the genocide was executed not by monsters, but by clerks, engineers, and accountants operating standard administrative routines.",
           "question_badge": "Industrial Logistics",
@@ -9366,8 +9506,28 @@ export default {
               "Drancy transit camp"
             ]
           },
-          "model_answer": "Source C and Source D are both highly useful for investigating the contrasting responses of ordinary people and authorities to Nazi persecution and deportations across occupied Europe.<br><br>Source C (eyewitness testimony of a Danish fisherman) is extraordinarily useful for showing how civilian solidarity could frustrate Nazi extermination orders. Its content describes the secret October 1943 boatlift across the Øresund, which ferried over 7,200 Danish Jews (99% of the community) to safety in neutral Sweden. Its provenance as a firsthand account gives it high reliability for understanding the logistics, courage, and collective motivation of ordinary citizens who risked their lives without financial gain. However, as an individual perspective, it focuses on the success of the crossing rather than the high-level diplomatic leak that alerted Danish leaders.<br><br>In contrast, Source D (the Paris Prefecture of Police secret circular) is exceptionally useful as an official administrative document proving the active complicity of European collaborators. Issued in July 1942, it proves that over 4,500 French police officers enthusiastically executed Opération Vent Printanier, rounding up 13,152 Jewish people—including 4,115 children—at the Vélodrome d'Hiver with zero German SS involvement. The provenance provides unvarnished, official evidence of how foreign bureaucracies enabled the Holocaust.<br><br>Together, both sources are profoundly useful: Source C proves that rescue was possible when communities took collective moral action, while Source D proves that Nazi genocide was continent-wide and depended upon foreign collaboration.",
-          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)"
+          "model_answer": "Source C is highly useful for showing active rescue by ordinary citizens: this firsthand account describes how Danish fishermen, doctors, and neighbours hid families after Gestapo plans leaked in October 1943 and ferried over 7,200 Jews across the Øresund to neutral Sweden, saving over 99% of Denmark’s Jewish community. Its personal perspective reveals ordinary courage, though it covers only one local rescue network.\n\nConversely, Source D, an official Paris Prefecture of Police order from July 1942, provides reliable administrative proof of state collaboration. It records French police carrying out Opération Vent Printanier to arrest 13,152 Jews—including 4,115 children—at the Vélodrome d’Hiver before deportation through Drancy, proving how Nazi genocide depended on European authorities as well as German squads.",
+          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Source C is useful because it shows ordinary Danish people using fishing boats to save over 7,200 Jews by taking them to Sweden in October 1943.\n\nSource D is also useful because French police arrested over 13,000 Jewish people in Paris for the Nazis.",
+              "verdict": "Identifies key facts from both sources, but needs exact provenance comments explaining why a witness account and an official police record are valuable."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "Source C is useful because a Danish eyewitness shows how ordinary neighbours and fishermen risked their lives in October 1943 to ferry over 7,200 Jews across to neutral Sweden, saving nearly the whole community.\n\nIn contrast, Source D is an official Paris police record from July 1942 showing French authorities arrested 13,152 Jewish men, women, and children during the Vél’ d’Hiv roundup, though each source shows only one country’s response.",
+              "verdict": "Covers both rescue and collaboration with accurate numbers. Adding how Source C’s personal view contrasts with Source D’s official bureaucracy (Vichy France, Drancy) reaches Top Model."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "Source C is highly useful for showing active rescue by ordinary citizens: this firsthand account describes how Danish fishermen, doctors, and neighbours hid families after Gestapo plans leaked in October 1943 and ferried over 7,200 Jews across the Øresund to neutral Sweden, saving over 99% of Denmark’s Jewish community. Its personal perspective reveals ordinary courage, though it covers only one local rescue network.\n\nConversely, Source D, an official Paris Prefecture of Police order from July 1942, provides reliable administrative proof of state collaboration. It records French police carrying out Opération Vent Printanier to arrest 13,152 Jews—including 4,115 children—at the Vélodrome d’Hiver before deportation through Drancy, proving how Nazi genocide depended on European authorities as well as German squads.",
+              "verdict": "Weighs content, provenance, and limits of both sources cleanly, contrasting Danish civic rescue (7,200 saved) with Vichy French police collaboration (13,152 arrested)."
+            }
+          }
         }
       ],
       "quiz": [
@@ -9504,7 +9664,7 @@ export default {
           "options": [
             "Receiving special occupation pensions paid from Berlin treasuries",
             "Receiving permanent exemptions from all wartime labour conscription",
-            "Receiving full remission of municipal property and income taxes",
+            "Receiving full cancellation of municipal property and income taxes",
             "Public auctions of stolen furniture and moving into apartments"
           ],
           "answer": "Public auctions of stolen furniture and moving into apartments",
@@ -10920,8 +11080,8 @@ export default {
         {
           "id": "shoah_l7_evaluative_essay_liberation",
           "type": "extended_writing",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
-          "title": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
           "question": "‘The liberation of the concentration camps in 1945 marked the end of the suffering of Holocaust survivors.’ How far do you agree?",
           "stimulus": [
             "Allied soldiers liberating Bergen-Belsen, Dachau, and Auschwitz",
@@ -10973,8 +11133,28 @@ export default {
               "State of Israel (1948)"
             ]
           },
-          "model_answer": "On the one hand, Allied liberation in early 1945 ended systematic Nazi murder and daily camp terror. Soviet, British, and American soldiers halted the gas chambers and death marches and brought emergency water, food, and medical care to emaciated prisoners at camps such as Auschwitz and Bergen-Belsen.<br><br>On the other hand, deep physical and emotional suffering continued long after 1945. Thousands of weakened survivors died from typhus and malnutrition in the weeks after liberation, and most discovered that their entire families and pre-war communities had been murdered. Over 250,000 survivors remained in Displaced Persons camps across Germany and Austria while borders stayed shut—such as British barriers against ships like the SS Exodus in 1947—and those returning to Poland faced deadly hostility, including the July 1946 Kielce pogrom where 42 Jewish survivors were murdered.<br><br>Overall, I strongly disagree with the statement. Liberation in 1945 rescued survivors from Nazi annihilation, but bereavement, homelessness, and lifelong trauma meant their struggle to rebuild shattered lives lasted for decades.",
-          "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)"
+          "model_answer": "On the one hand, Allied liberation in early 1945 ended systematic Nazi murder and daily camp terror. When Soviet troops liberated around 7,000 survivors at Auschwitz on 27 January 1945 and Britain’s 11th Armoured Division entered Bergen-Belsen on 15 April 1945, they halted the death marches and brought urgent water, food, and medical care to tens of thousands of starving prisoners.\n\nOn the other hand, deep physical and emotional suffering lasted far beyond 1945. At Bergen-Belsen, thousands remained too weak to survive typhus and malnutrition in those first spring weeks, while survivors across Europe discovered that their families and thousand-year communities were gone among six million murdered Jews. With foreign borders largely shut, over 250,000 stateless people lived in Displaced Persons camps across Germany and Austria, ships like the <em>SS Exodus</em> were turned back from Palestine in 1947, and survivors returning to Poland faced deadly attacks such as the July 1946 Kielce pogrom.\n\nOverall, I strongly disagree with the statement. Although 1945 ended Nazi extermination, bereavement, displacement, and lifelong trauma meant survivors’ suffering continued for decades.",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "On the one hand, liberation in 1945 stopped the Nazi guards from running the camps and ended the gas chambers and death marches. Allied soldiers brought food, water, and doctors to help starving prisoners at camps like Bergen-Belsen and Auschwitz.\n\nOn the other hand, many people were still too sick to survive and died of typhus soon after. Most survivors had lost their families and lived in Displaced Persons camps for years.\n\nOverall, I disagree because liberation saved lives from the Nazis, yet survivors still faced terrible loss and homelessness.",
+              "verdict": "Balances both sides and gives a clear verdict, but needs exact dates, numbers, and named examples (e.g. 27 January 1945, 250,000 in DP camps, Kielce pogrom)."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "On the one hand, Allied liberation in early 1945 ended Nazi camp terror and saved thousands of lives. When Soviet soldiers entered Auschwitz in January 1945 and British troops liberated Bergen-Belsen in April 1945, they halted the death marches and provided urgent food and medical care.\n\nOn the other hand, liberation did not end survivors’ suffering. Thousands died from typhus in the first spring weeks, and almost everyone discovered their families and communities had been murdered. Over 250,000 homeless survivors waited in Displaced Persons camps while borders stayed closed, and returning Jews in Poland even faced violence like the 1946 Kielce pogrom.\n\nOverall, I mostly disagree because 1945 stopped Nazi murder, yet grief, illness, and homelessness continued long after liberation.",
+              "verdict": "Strong two-sided argument with accurate dates and examples (Auschwitz Jan 1945, Bergen-Belsen Apr 1945, 250,000 in DP camps, Kielce 1946). Adding exact camp figures and the SS Exodus completes Top Model."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "On the one hand, Allied liberation in early 1945 ended systematic Nazi murder and daily camp terror. When Soviet troops liberated around 7,000 survivors at Auschwitz on 27 January 1945 and Britain’s 11th Armoured Division entered Bergen-Belsen on 15 April 1945, they halted the death marches and brought urgent water, food, and medical care to tens of thousands of starving prisoners.\n\nOn the other hand, deep physical and emotional suffering lasted far beyond 1945. At Bergen-Belsen, thousands remained too weak to survive typhus and malnutrition in those first spring weeks, while survivors across Europe discovered that their families and thousand-year communities were gone among six million murdered Jews. With foreign borders largely shut, over 250,000 stateless people lived in Displaced Persons camps across Germany and Austria, ships like the <em>SS Exodus</em> were turned back from Palestine in 1947, and survivors returning to Poland faced deadly attacks such as the July 1946 Kielce pogrom.\n\nOverall, I strongly disagree with the statement. Although 1945 ended Nazi extermination, bereavement, displacement, and lifelong trauma meant survivors’ suffering continued for decades.",
+              "verdict": "Solemn, well-balanced judgement essay pairing exact liberation details (27 Jan and 15 Apr 1945) with post-war realities (typhus, 250,000 in DP camps, SS Exodus, Kielce 1946) and a decisive verdict."
+            }
+          }
         }
       ],
       "quiz": [

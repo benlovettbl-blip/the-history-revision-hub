@@ -14,11 +14,12 @@
 import {
   detectAqaStem,
   detectEdexcelStem,
+  detectKs3Stem,
   detectOcrStem,
   getCoachCalibrationGuidance,
 } from './examiner_calibration_bank.js';
 
-export { detectAqaStem, detectEdexcelStem, detectOcrStem, getCoachCalibrationGuidance };
+export { detectAqaStem, detectEdexcelStem, detectKs3Stem, detectOcrStem, getCoachCalibrationGuidance };
 
 const DECISIONS_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/decisions';
 const INTERACTIONS_ENDPOINT = 'https://generativelanguage.googleapis.com/v1/interactions';

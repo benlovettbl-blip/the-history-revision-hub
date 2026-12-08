@@ -141,8 +141,15 @@ function auditUnit(unitId) {
   workbookScripts.forEach((scriptPath) => {
     if (fs.existsSync(scriptPath)) {
       const scriptContent = fs.readFileSync(scriptPath, 'utf8');
-      // If the script defines stages, check that it also defines paraRef in stage data
-      if (scriptContent.includes('stages: [') && !scriptContent.includes('paraRef:')) {
+      // If the script defines hardcoded stages (and does not dynamically load lesson.workbook_stages), check that it also defines paraRef
+      const usesDynamicStages =
+        scriptContent.includes('lesson.workbook_stages') ||
+        scriptContent.includes('applyCanonicalStageOverrides');
+      if (
+        scriptContent.includes('stages: [') &&
+        !scriptContent.includes('paraRef:') &&
+        !usesDynamicStages
+      ) {
         errors.push(
           `Workbook script ${path.basename(scriptPath)} defines 'stages' but omits 'paraRef' badges.`,
         );
