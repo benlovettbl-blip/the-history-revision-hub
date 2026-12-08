@@ -11,21 +11,92 @@ import './lab_feedback_widget.css';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from '../utils/ks2_mode.js';
 
 export const LAB_VERDICTS = [
-  { id: 'brilliant', label: 'Brilliant', icon: 'fa-star' },
+  { id: 'works_well', label: 'Works well', icon: 'fa-circle-check' },
   { id: 'needs_tweaks', label: 'Promising, needs tweaks', icon: 'fa-sliders' },
-  { id: 'confusing', label: 'Confusing', icon: 'fa-circle-question' },
-  { id: 'buggy', label: 'Buggy', icon: 'fa-bug' },
+  { id: 'unclear_what_to_do', label: 'Unclear what to do', icon: 'fa-circle-question' },
+  { id: 'not_right_for_class', label: 'Not right for class', icon: 'fa-hand' },
 ];
 
-export const LAB_TAGS = [
-  { id: 'loved_sources', label: 'Loved the sources' },
-  { id: 'great_for_class', label: 'Great for class' },
-  { id: 'too_hard', label: 'Too hard' },
-  { id: 'too_easy', label: 'Too easy' },
-  { id: 'mobile_glitch', label: 'Mobile glitch' },
-  { id: 'want_more_topics', label: 'Want more topics' },
-  { id: 'slow_or_broken', label: 'Slow or broken' },
-];
+const LEGACY_VERDICT_LABELS = {
+  brilliant: 'Works well',
+  confusing: 'Unclear what to do',
+  buggy: 'Technical issue',
+};
+
+const TAG_DEFS = {
+  strong_historical_thinking: { id: 'strong_historical_thinking', label: 'Strong historical thinking' },
+  authentic_sources: { id: 'authentic_sources', label: 'Sources felt authentic' },
+  answer_debatable: { id: 'answer_debatable', label: 'Answer felt debatable' },
+  good_balance_fun_history: { id: 'good_balance_fun_history', label: 'Good balance of fun & history' },
+  felt_gimmicky: { id: 'felt_gimmicky', label: 'Felt gimmicky / light on history' },
+  too_long_for_lesson: { id: 'too_long_for_lesson', label: 'Too long for a lesson' },
+  respectful_and_balanced: { id: 'respectful_and_balanced', label: 'Respectful & balanced' },
+  tone_too_game_like: { id: 'tone_too_game_like', label: 'Tone felt too game-like' },
+  felt_one_sided: { id: 'felt_one_sided', label: 'Felt one-sided / unbalanced' },
+  unclear_instructions: { id: 'unclear_instructions', label: 'Unclear instructions' },
+  great_for_class: { id: 'great_for_class', label: 'Great for class' },
+  too_hard: { id: 'too_hard', label: 'Too hard' },
+  too_easy: { id: 'too_easy', label: 'Too easy' },
+  want_more_topics: { id: 'want_more_topics', label: 'Want more topics' },
+  technical_glitch: { id: 'technical_glitch', label: 'Technical glitch' },
+};
+
+export function getTagsForFeedbackContext({ profile = 'analytical', isSensitive = false } = {}) {
+  let keys;
+  if (profile === 'prototype' && isSensitive) {
+    keys = [
+      'respectful_and_balanced',
+      'tone_too_game_like',
+      'felt_one_sided',
+      'strong_historical_thinking',
+      'unclear_instructions',
+      'too_long_for_lesson',
+      'technical_glitch',
+    ];
+  } else if (profile === 'prototype') {
+    keys = [
+      'good_balance_fun_history',
+      'strong_historical_thinking',
+      'felt_gimmicky',
+      'unclear_instructions',
+      'too_long_for_lesson',
+      'too_hard',
+      'technical_glitch',
+    ];
+  } else if (profile === 'hub') {
+    keys = [
+      'strong_historical_thinking',
+      'great_for_class',
+      'unclear_instructions',
+      'want_more_topics',
+      'technical_glitch',
+    ];
+  } else if (isSensitive) {
+    keys = [
+      'respectful_and_balanced',
+      'felt_one_sided',
+      'strong_historical_thinking',
+      'authentic_sources',
+      'answer_debatable',
+      'unclear_instructions',
+      'technical_glitch',
+    ];
+  } else {
+    keys = [
+      'strong_historical_thinking',
+      'authentic_sources',
+      'answer_debatable',
+      'great_for_class',
+      'unclear_instructions',
+      'too_hard',
+      'too_easy',
+      'technical_glitch',
+    ];
+  }
+  return keys.map((k) => TAG_DEFS[k]).filter(Boolean);
+}
+
+export const LAB_TAGS = getTagsForFeedbackContext({ profile: 'analytical', isSensitive: false });
 
 export const LAB_ROLES = [
   { id: 'teacher', label: 'Teacher' },
@@ -78,6 +149,11 @@ export const NEXT_EXPERIMENT_PROPOSALS = [
 ];
 
 export const LAB_CHANGELOG_NOTES = [
+  {
+    date: 'Dec 2026',
+    tag: 'Research Labs & Evidence Audit',
+    note: 'Unified Escape Rooms and Story Prototypes into an Open R&D overview hub, simplified Evidence Audit Step 2 with Source A–E badges, removed XP from CME Courtyard, and added tone & balance feedback tags.',
+  },
   {
     date: 'Dec 2026',
     tag: 'Cross-Archive Explorer',
@@ -281,12 +357,22 @@ function getUiState(key) {
   return widgetUiState.get(key);
 }
 
-function renderCardInnerHtml({ labId, caseId = '', title = 'How is this Research Lab working?', compact = false }) {
+function renderCardInnerHtml({
+  labId,
+  caseId = '',
+  title = 'How is this Research Lab working?',
+  profile = 'analytical',
+  isSensitive = false,
+  reviewNote = '',
+}) {
   const key = makeFeedbackKey(labId, caseId);
   const sentVerdict = getSentLabVerdict(labId, caseId);
 
   if (sentVerdict) {
-    const verdictLabel = LAB_VERDICTS.find((v) => v.id === sentVerdict)?.label || sentVerdict;
+    const verdictLabel =
+      LAB_VERDICTS.find((v) => v.id === sentVerdict)?.label ||
+      LEGACY_VERDICT_LABELS[sentVerdict] ||
+      sentVerdict;
     return `
       <div class="hh-rlab-fb-sent-row" role="status" aria-live="polite">
         <span>
@@ -299,6 +385,7 @@ function renderCardInnerHtml({ labId, caseId = '', title = 'How is this Research
   }
 
   const st = getUiState(key);
+  const activeTags = getTagsForFeedbackContext({ profile, isSensitive });
 
   const verdictsHtml = LAB_VERDICTS.map(
     (v) => `
@@ -320,7 +407,7 @@ function renderCardInnerHtml({ labId, caseId = '', title = 'How is this Research
         <div>
           <div class="hh-rlab-fb-sublabel">Optional quick tags (up to 3)</div>
           <div class="hh-rlab-fb-chips" role="group" aria-label="Optional feedback tags">
-            ${LAB_TAGS.map((t) => {
+            ${activeTags.map((t) => {
               const active = st.tags.includes(t.id);
               return `
                 <button
@@ -382,6 +469,10 @@ function renderCardInnerHtml({ labId, caseId = '', title = 'How is this Research
       <div class="hh-rlab-fb-status" role="status" aria-live="polite"></div>
     `;
 
+  const reviewNoteHtml = reviewNote
+    ? `<p class="hh-rlab-fb-review-note">${escHtml(reviewNote)}</p>`
+    : '';
+
   return `
     <div class="hh-rlab-fb-head">
       <h3 class="hh-rlab-fb-title">
@@ -390,6 +481,7 @@ function renderCardInnerHtml({ labId, caseId = '', title = 'How is this Research
       </h3>
       <span class="hh-rlab-fb-pill">Tap-Only · Zero PII</span>
     </div>
+    ${reviewNoteHtml}
     <div class="hh-rlab-fb-verdicts" role="group" aria-label="${escHtml(title)}">
       ${verdictsHtml}
     </div>
@@ -402,6 +494,9 @@ export function renderLabFeedbackStripHtml({
   caseId = '',
   title = 'How is this Research Lab working for you?',
   compact = false,
+  profile = 'analytical',
+  isSensitive = false,
+  reviewNote = '',
 } = {}) {
   if (!isLabFeedbackAllowed()) return '';
   const sentVerdict = getSentLabVerdict(labId, caseId);
@@ -413,9 +508,12 @@ export function renderLabFeedbackStripHtml({
       data-lab-fb-case="${escHtml(caseId)}"
       data-lab-fb-title="${escHtml(title)}"
       data-lab-fb-compact="${compact ? '1' : '0'}"
+      data-lab-fb-profile="${escHtml(profile)}"
+      data-lab-fb-sensitive="${isSensitive ? '1' : '0'}"
+      data-lab-fb-review-note="${escHtml(reviewNote)}"
       aria-label="${escHtml(title)}"
     >
-      ${renderCardInnerHtml({ labId, caseId, title, compact })}
+      ${renderCardInnerHtml({ labId, caseId, title, profile, isSensitive, reviewNote })}
     </section>
   `;
 }
@@ -425,10 +523,12 @@ function rerenderWidgetNode(rootNode) {
   const labId = rootNode.dataset.labFbLab || 'research-labs-hub';
   const caseId = rootNode.dataset.labFbCase || '';
   const title = rootNode.dataset.labFbTitle || 'How is this Research Lab working for you?';
-  const compact = rootNode.dataset.labFbCompact === '1';
+  const profile = rootNode.dataset.labFbProfile || 'analytical';
+  const isSensitive = rootNode.dataset.labFbSensitive === '1';
+  const reviewNote = rootNode.dataset.labFbReviewNote || '';
   const sent = Boolean(getSentLabVerdict(labId, caseId));
   rootNode.classList.toggle('is-sent', sent);
-  rootNode.innerHTML = renderCardInnerHtml({ labId, caseId, title, compact });
+  rootNode.innerHTML = renderCardInnerHtml({ labId, caseId, title, profile, isSensitive, reviewNote });
 }
 
 export function bindLabFeedbackContainer(containerEl) {

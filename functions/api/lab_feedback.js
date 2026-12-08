@@ -12,17 +12,35 @@ const VALID_LABS = new Set([
   'evidence-audit',
   'historians-cut',
   'cross-archive',
+  'escape-rooms',
+  'story-sims',
   'research-labs-hub',
 ]);
 
 const VALID_VERDICTS = new Set([
-  'brilliant',
+  'works_well',
   'needs_tweaks',
+  'unclear_what_to_do',
+  'not_right_for_class',
+  // Legacy aliases retained for backward compatibility
+  'brilliant',
   'confusing',
   'buggy',
 ]);
 
 const VALID_TAGS = new Set([
+  'strong_historical_thinking',
+  'authentic_sources',
+  'answer_debatable',
+  'good_balance_fun_history',
+  'felt_gimmicky',
+  'too_long_for_lesson',
+  'respectful_and_balanced',
+  'tone_too_game_like',
+  'felt_one_sided',
+  'unclear_instructions',
+  'technical_glitch',
+  // Legacy tags retained for backward compatibility
   'loved_sources',
   'great_for_class',
   'too_hard',

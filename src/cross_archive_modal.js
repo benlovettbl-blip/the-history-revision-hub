@@ -866,6 +866,8 @@ function renderModal({ indexData, state, hydratedMap }) {
           caseId: anchor.uid,
           title: 'Rate Cross-Archive Explorer',
           compact: true,
+          profile: 'analytical',
+          isSensitive: isSolemn,
         })}
       </details>
     `

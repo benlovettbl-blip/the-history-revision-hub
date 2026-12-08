@@ -316,16 +316,6 @@ export function renderConsolidateStationHTML(lesson) {
 
           ${renderConsolidateLabPillHTML(unitId, lesson.id)}
 
-          ${
-            unitId === 'cme_new'
-              ? `
-            <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'cme_courtyard')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #d9a05b; background: linear-gradient(135deg, rgba(184, 115, 46, 0.28) 0%, rgba(143, 83, 25, 0.28) 100%); color: #fef3c7; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Chapter ${currentIdx + 1} of Courtyard of Two Keys (Dual-Perspective Archival Atlas)">
-              <span>🗝️</span> Archival Atlas (Ch. ${currentIdx + 1})
-            </button>
-          `
-              : ''
-          }
-
           <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'timeline')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #0284c7; background: rgba(2, 132, 199, 0.16); color: #7dd3fc; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
             <span>⏳</span> Timeline Blitz
           </button>

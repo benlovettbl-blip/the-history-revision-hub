@@ -612,6 +612,8 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
           caseId: caseObj.id,
           title: 'Rate this Evidence Audit case',
           compact: true,
+          profile: 'analytical',
+          isSensitive: isSolemn,
         })}
       </section>
     `;
@@ -627,6 +629,8 @@ function renderModal({ db, caseObj, unitCases, resolvedSources, state }) {
             caseId: caseObj.id,
             title: 'Rate this Evidence Audit case',
             compact: true,
+            profile: 'analytical',
+            isSensitive: isSolemn,
           })}
         </details>
       `

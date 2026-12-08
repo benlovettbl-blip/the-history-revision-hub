@@ -246,6 +246,256 @@
   color: #082f49;
 }
 
+.hh-rlab-lab-badge.is-review {
+  background: #ffe4e6;
+  color: #9f1239;
+}
+
+.hh-rlab-lab-tab.is-active .hh-rlab-lab-badge.is-review {
+  background: #fb7185;
+  color: #4c0519;
+}
+
+/* Overview 3-step micro-strip & 5-card Lab Bench */
+.hh-rlab-steps-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.hh-rlab-step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.hh-rlab-step-item strong {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 2px;
+}
+
+.hh-rlab-step-item span {
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #475569;
+}
+
+.hh-rlab-step-num {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: #1e1b4b;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.hh-rlab-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.hh-rlab-overview-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 18px 16px;
+  border-radius: 15px;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.15s ease, transform 0.14s ease, box-shadow 0.15s ease;
+}
+
+.hh-rlab-overview-card:hover {
+  border-color: #6366f1;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.1);
+}
+
+.hh-rlab-overview-card.is-review {
+  border-color: #fecdd3;
+  background: linear-gradient(180deg, #fff1f2 0%, #ffffff 38%);
+}
+
+.hh-rlab-overview-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.hh-rlab-overview-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 1rem;
+}
+
+.hh-rlab-overview-icon.is-amber {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.hh-rlab-overview-icon.is-sky {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.hh-rlab-overview-icon.is-gold {
+  background: #fef9c3;
+  color: #a16207;
+}
+
+.hh-rlab-overview-icon.is-rose {
+  background: #ffe4e6;
+  color: #be123c;
+}
+
+.hh-rlab-overview-title {
+  margin: 0 0 6px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hh-rlab-overview-desc {
+  margin: 0 0 16px;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #475569;
+  flex: 1;
+}
+
+.hh-rlab-overview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+/* Prototype Cover Cards (Escape Rooms & Story Prototypes) */
+.hh-rlab-proto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.hh-rlab-proto-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.hh-rlab-proto-card.is-review {
+  border-color: #fda4af;
+}
+
+.hh-rlab-proto-cover {
+  position: relative;
+  height: 180px;
+  background: #0f172a;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px 14px;
+}
+
+.hh-rlab-proto-cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hh-rlab-proto-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.45) 0%, rgba(15, 23, 42, 0.15) 45%, rgba(15, 23, 42, 0.88) 100%);
+}
+
+.hh-rlab-proto-cover-top,
+.hh-rlab-proto-title {
+  position: relative;
+  z-index: 1;
+}
+
+.hh-rlab-proto-cover-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hh-rlab-proto-era {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.72);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.hh-rlab-proto-title {
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.hh-rlab-proto-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 14px 15px 15px;
+}
+
+.hh-rlab-proto-sub {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+.hh-rlab-proto-desc {
+  margin: 0 0 12px;
+  font-size: 0.83rem;
+  line-height: 1.48;
+  color: #334155;
+  flex: 1;
+}
+
 /* Lab Notes: Shaped by Testers Drawer */
 .hh-rlab-notes-drawer {
   margin-bottom: 16px;
@@ -1182,7 +1432,10 @@
     flex: 1 1 100%;
   }
 
-  .hh-rlab-grid {
+  .hh-rlab-grid,
+  .hh-rlab-overview-grid,
+  .hh-rlab-proto-grid,
+  .hh-rlab-steps-strip {
     grid-template-columns: 1fr;
   }
 }

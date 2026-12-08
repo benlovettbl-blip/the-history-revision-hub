@@ -721,7 +721,6 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       saved.stamped[epIdx] = true;
       persistState(saved);
       courtyardFoley.warmChord();
-      window.hhAwardXp?.({ amount: 30, source: 'cme_courtyard', unitId: 'conflict_middle_east' });
       return true;
     }
     return false;
@@ -1152,7 +1151,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             </div>
           </div>
           <p style="margin:0 0 8px 0;font-size:0.78rem;color:#c8bca9;">
-            Stamp each chapter in chronological order (1914 → 1995) to unlock the next era—or launch directly from any lesson’s Arcade button to earn a Lesson Pass.
+            Explore chapters in chronological order (1914 → 1995) to compare paired Palestinian and Israeli archival perspectives.
           </p>
           <div class="cme-ct-chapter-grid">
             ${CME_COURTYARD_EPISODES.map((ch, idx) => {
@@ -2083,11 +2082,14 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                 ? `
                 <!-- Archival Documentary Cover Screen -->
                 <div class="cme-ct-cover-overlay cc-cover">
-                  ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • 12-CHAPTER ARCHIVAL ESCAPE ATLAS')}
-                  <div class="cme-ct-cover-kicker">🗝️ Archival Documentary Roleplay · 1914–1995</div>
+                  ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • RESEARCH LAB PROTOTYPE (UNDER REVIEW)')}
+                  <div class="cme-ct-cover-kicker">🗝️ Research Lab Prototype · Dual-Perspective Chronicle · 1914–1995</div>
                   <h2 class="cme-ct-cover-title">Courtyard of Two Keys:<br/>Two Families, One Land</h2>
                   <p class="cme-ct-cover-blurb">
-                    Eighty years, three generations, and two keys to the same Jaffa stone doorway. Explore 22 paired Palestinian &amp; Israeli archival scenes—gather keepsakes across shifting borders, tune shortwave wireless dials, challenge extremism face-to-face, and piece together history from both sides.
+                    Eighty years, three generations, and two keys to the same Jaffa stone doorway. Explore 22 paired Palestinian &amp; Israeli archival scenes—gather keepsakes across shifting borders, tune shortwave wireless dials, and piece together history from both sides.
+                  </p>
+                  <p style="margin:0 0 12px 0;padding:8px 11px;border-radius:8px;background:rgba(15,23,42,0.72);border:1px solid rgba(217,160,91,0.42);color:#fef3c7;font-size:0.77rem;line-height:1.45;max-width:58ch;">
+                    <strong>Prototype under educator review:</strong> We are testing whether an interactive dual-perspective format handles this history with the seriousness and balance it deserves. Zero XP or points — use <em>Rate Prototype</em> in the top bar to share your verdict.
                   </p>
                   <div class="cc-cover-actions" style="display:flex;gap:9px;flex-wrap:wrap;align-items:center;max-width:100%;">
                     ${
@@ -2098,7 +2100,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                         : ''
                     }
                     <button type="button" class="${hasProgress ? 'cme-ct-tool-btn' : 'cme-ct-climax-btn is-ready'} cc-cover-play-btn" id="ct-cover-start-btn" style="padding:10px 18px;font-size:0.86rem;">
-                      ${hasProgress ? '▶ Replay Ch. 1 (1914)' : '▶ Start Adventure — Jaffa & Haifa (1914)'}
+                      ${hasProgress ? '▶ Replay Ch. 1 (1914)' : '▶ Begin Chapter 1 — Jaffa & Haifa (1914)'}
                     </button>
                     <button type="button" class="cme-ct-tool-btn" id="ct-cover-chapters-btn" style="padding:9px 14px;font-size:0.82rem;">
                       📖 Chapters (${totalStamped}/12)

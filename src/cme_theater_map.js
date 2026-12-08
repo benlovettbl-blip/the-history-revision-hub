@@ -377,10 +377,6 @@ export function ensureCmeTheaterMapModalInDOM() {
               <span id="cme-map-zoom-level" style="font-size: 0.72rem; font-weight: 700; color: #38bdf8; min-width: 42px; text-align: center;">100%</span>
             </div>
 
-            <button type="button" id="cme-atlas-courtyard-btn" onclick="window.launchCmeCourtyardFromAtlas();" style="background: linear-gradient(135deg, #9a5b20 0%, #784212 100%); color: #fef3c7; border: 1px solid #f3c677; padding: 0 11px; height: 29px; border-radius: 6px; cursor: pointer; font-size: 0.73rem; font-weight: 800; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(217,160,91,0.28);" title="Step directly into this historical era inside Courtyard of Two Keys (Graphic Novel)">
-              <span>🗝️</span> <span>Step Into Era (Graphic Novel)</span>
-            </button>
-
             <div class="cme-shortcuts-hint-badge" style="display: flex; align-items: center; gap: 6px; background: #0f172a; padding: 4px 8px; border-radius: 6px; font-size: 0.7rem; color: #94a3b8; border: 1px solid #334155;">
               <span>Drag to pan &bull; Scroll to zoom</span>
             </div>

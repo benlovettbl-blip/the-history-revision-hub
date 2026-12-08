@@ -43,6 +43,11 @@ import {
 } from './data/escape_rooms_catalog.js';
 import { copyEscapeRoomShareLink } from './escape_rooms_gallery.js';
 import { getAssetUrl } from './engine/assets.js';
+import {
+  isLabFeedbackAllowed,
+  renderLabFeedbackStripHtml,
+  bindLabFeedbackContainer,
+} from './engine/lab_feedback_widget.js';
 
 function escHtml(str) {
   return String(str ?? '')
@@ -640,13 +645,6 @@ export async function renderArcadeView(options = {}) {
     const pools = buildArcadePools(unitData, unitId, currentScope);
     const totalUnitPts = getUnitArcadeTotalScore(unitId);
     const telemetry = getUnitHubTelemetry(unitId, pools);
-    const featuredShowcase = isEscapeRoomsEnabledForSchool()
-      ? VISUAL_SHOWCASES.find(
-          (s) =>
-            s.featuredUnits.includes(unitId) &&
-            s.featuredUnits.some((u) => isUnitAllowedForSchool(u)),
-        )
-      : null;
     const activeGameDef = ALL_MOUNTABLE_GAMES.find((g) => g.id === currentGameId) || null;
 
     const returnLabel =
@@ -790,16 +788,53 @@ export async function renderArcadeView(options = {}) {
       </header>
     `;
 
+    const activeEscapeLabSlug = activeEscapeMeta
+      ? activeEscapeMeta.category === 'escape'
+        ? 'escape-rooms'
+        : 'story-sims'
+      : '';
+    const canRateActivePrototype = Boolean(activeEscapeMeta && isLabFeedbackAllowed());
+    const activeProtoFeedbackHtml = canRateActivePrototype
+      ? `
+      <div id="arcade-prototype-feedback-panel" class="arcade-proto-fb-panel" hidden>
+        <div class="arcade-proto-fb-head">
+          <span>
+            <i class="fa-solid fa-flask-vial" aria-hidden="true"></i>
+            Research Lab Feedback · ${escHtml(activeEscapeMeta.shortTitle || activeEscapeMeta.title)}
+          </span>
+          <button type="button" class="arcade-proto-fb-close" id="arcade-proto-fb-close" aria-label="Close prototype feedback">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+        ${renderLabFeedbackStripHtml({
+          labId: activeEscapeLabSlug,
+          caseId: activeEscapeMeta.id,
+          title:
+            activeEscapeMeta.id === 'cme_courtyard'
+              ? 'Is this format clear, respectful, and balanced?'
+              : 'How is this prototype working?',
+          compact: true,
+          profile: 'prototype',
+          isSensitive: Boolean(activeEscapeMeta.isSensitive || activeEscapeMeta.id === 'cme_courtyard'),
+          reviewNote:
+            activeEscapeMeta.id === 'cme_courtyard'
+              ? 'We are testing whether an interactive dual-perspective format handles Conflict in the Middle East with the seriousness and balance it deserves.'
+              : '',
+        })}
+      </div>
+    `
+      : '';
+
     const activeTheatreBarHtml = `
       <header class="arcade-theatre-bar" role="toolbar" aria-label="Game Theatre Controls">
         <div class="arcade-theatre-left">
-          <button type="button" class="arcade-tb-btn" id="arcade-lobby-btn" title="${activeEscapeMeta ? 'Back to Escape Rooms' : 'Back to Games Hub'}">
+          <button type="button" class="arcade-tb-btn" id="arcade-lobby-btn" title="${activeEscapeMeta ? 'Back to Research Labs' : 'Back to Games Hub'}">
             <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-            <span>${activeEscapeMeta ? 'Missions' : 'Hub'}</span>
+            <span>${activeEscapeMeta ? 'Research Labs' : 'Hub'}</span>
           </button>
           <div class="arcade-tb-identity">
             <span class="arcade-tb-icon" aria-hidden="true">
-              <i class="fa-solid ${activeEscapeMeta ? 'fa-key' : activeDisplayMeta?.icon || 'fa-gamepad'}"></i>
+              <i class="fa-solid ${activeEscapeMeta ? 'fa-flask-vial' : activeDisplayMeta?.icon || 'fa-gamepad'}"></i>
             </span>
             <h1>${escHtml(activeEscapeMeta ? activeEscapeMeta.shortTitle : shortGameTitle)}</h1>
             <span class="arcade-tb-unit-pill" title="${escHtml(pools.unitTitle)}">${escHtml(pools.unitTitle)}</span>
@@ -815,13 +850,21 @@ export async function renderArcadeView(options = {}) {
           ${
             activeEscapeMeta
               ? `
-            <button type="button" class="arcade-tb-btn is-gold" id="arcade-share-mission-btn" title="Copy direct link to share this mission with pupils or colleagues">
+            ${
+              canRateActivePrototype
+                ? `<button type="button" class="arcade-tb-btn" id="arcade-prototype-feedback-btn" aria-expanded="false" title="Share anonymous tap-only feedback on this prototype">
+                     <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+                     <span>Rate Prototype</span>
+                   </button>`
+                : ''
+            }
+            <button type="button" class="arcade-tb-btn is-gold" id="arcade-share-mission-btn" title="Copy direct link to share this prototype with pupils or colleagues">
               <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
               <span>Share Link</span>
             </button>
             <button type="button" class="arcade-tb-btn" id="arcade-all-missions-btn">
-              <i class="fa-solid fa-key" aria-hidden="true"></i>
-              <span>All Missions</span>
+              <i class="fa-solid fa-flask-vial" aria-hidden="true"></i>
+              <span>All Labs</span>
             </button>
           `
               : `
@@ -863,9 +906,9 @@ export async function renderArcadeView(options = {}) {
             ? `
           <!-- Sleek 44px Mobile Game Bar (< 933px only; Desktop uses 48px Theatre Bar) -->
           <div class="arcade-mobile-gamebar" role="toolbar" aria-label="Active Game Controls">
-            <button type="button" class="arcade-mgb-back" id="arcade-mobile-lobby-btn" aria-label="${activeEscapeMeta ? 'Back to Escape Rooms' : 'Back to Games Hub'}">
+            <button type="button" class="arcade-mgb-back" id="arcade-mobile-lobby-btn" aria-label="${activeEscapeMeta ? 'Back to Research Labs' : 'Back to Games Hub'}">
               <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-              <span>${activeEscapeMeta ? 'Missions' : 'Games'}</span>
+              <span>${activeEscapeMeta ? 'Labs' : 'Games'}</span>
             </button>
             <div class="arcade-mgb-title" title="${escHtml(activeGameDef.title)}">
               <span>${activeGameDef.emoji}</span>
@@ -874,6 +917,13 @@ export async function renderArcadeView(options = {}) {
             ${
               activeEscapeMeta
                 ? `
+              ${
+                canRateActivePrototype
+                  ? `<button type="button" class="arcade-mgb-sfx" id="arcade-mobile-feedback-btn" aria-expanded="false" aria-label="Rate Prototype" title="Rate Prototype" style="width:auto;padding:0 9px;gap:4px;color:#c4b5fd;border-color:rgba(196,181,253,0.45);">
+                       <i class="fa-solid fa-comment-dots" aria-hidden="true"></i><span style="font-size:0.74rem;font-weight:800;">Rate</span>
+                     </button>`
+                  : ''
+              }
               <button type="button" class="arcade-mgb-sfx" id="arcade-mobile-share-btn" aria-label="Copy Share Link" title="Copy Share Link" style="width:auto;padding:0 9px;gap:5px;color:#fde047;border-color:rgba(250,204,21,0.45);">
                 <i class="fa-solid fa-share-nodes" aria-hidden="true"></i><span style="font-size:0.74rem;font-weight:800;">Share</span>
               </button>
@@ -893,6 +943,7 @@ export async function renderArcadeView(options = {}) {
         }
 
         ${isPlayingGame ? activeTheatreBarHtml : lobbyMastheadHtml}
+        ${isPlayingGame ? activeProtoFeedbackHtml : ''}
 
         <!-- Dynamic Viewport -->
         <div id="arcade-main-viewport"></div>
@@ -927,7 +978,7 @@ export async function renderArcadeView(options = {}) {
     const returnToLobbyOrMissions = () => {
       if (activeEscapeMeta && typeof window.switchView === 'function') {
         cleanupArcadeZone();
-        window.switchView('escape-rooms');
+        window.switchView('research-labs', null, false, { lab: activeEscapeLabSlug || 'escape-rooms' });
         return;
       }
       currentGameId = 'lobby';
@@ -981,8 +1032,26 @@ export async function renderArcadeView(options = {}) {
     });
     container.querySelector('#arcade-all-missions-btn')?.addEventListener('click', () => {
       cleanupArcadeZone();
-      window.switchView?.('escape-rooms');
+      window.switchView?.('research-labs', null, false, { lab: activeEscapeLabSlug || 'escape-rooms' });
     });
+
+    const protoFbPanel = container.querySelector('#arcade-prototype-feedback-panel');
+    if (protoFbPanel) {
+      bindLabFeedbackContainer(protoFbPanel);
+      const toggleProtoFb = () => {
+        const nextOpen = protoFbPanel.hidden;
+        protoFbPanel.hidden = !nextOpen;
+        container.querySelector('#arcade-prototype-feedback-btn')?.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+        container.querySelector('#arcade-mobile-feedback-btn')?.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+      };
+      container.querySelector('#arcade-prototype-feedback-btn')?.addEventListener('click', toggleProtoFb);
+      container.querySelector('#arcade-mobile-feedback-btn')?.addEventListener('click', toggleProtoFb);
+      container.querySelector('#arcade-proto-fb-close')?.addEventListener('click', () => {
+        protoFbPanel.hidden = true;
+        container.querySelector('#arcade-prototype-feedback-btn')?.setAttribute('aria-expanded', 'false');
+        container.querySelector('#arcade-mobile-feedback-btn')?.setAttribute('aria-expanded', 'false');
+      });
+    }
 
     const syncSoundButtons = (enabled) => {
       const deskBtn = container.querySelector('#arcade-sound-btn');
@@ -1028,7 +1097,7 @@ export async function renderArcadeView(options = {}) {
     let mountedStageEl = null;
 
     if (currentGameId === 'lobby') {
-      renderLobbyGrid(viewport, pools, featuredShowcase);
+      renderLobbyGrid(viewport, pools);
     } else {
       const gameDef = ALL_MOUNTABLE_GAMES.find((g) => g.id === currentGameId);
       if (gameDef && viewport) {
@@ -1040,7 +1109,7 @@ export async function renderArcadeView(options = {}) {
           unitData,
           scope: currentScope,
           onRoundComplete: () => {
-            awardArcadeRoundXp(unitId);
+            if (!activeEscapeMeta) awardArcadeRoundXp(unitId);
           },
         });
         activeGameCleanup = wrapMountResultCleanup(rawCleanup, stageEl);
@@ -1051,7 +1120,7 @@ export async function renderArcadeView(options = {}) {
     bindArcadeDisconnectGuards(container, shellEl, mountedStageEl);
   }
 
-  function renderLobbyGrid(viewport, pools, featuredShowcase) {
+  function renderLobbyGrid(viewport, pools) {
     if (!viewport) return;
 
     const weakSpotWord = isKs2Context ? 'tricky spots' : 'weak spots';
@@ -1066,7 +1135,7 @@ export async function renderArcadeView(options = {}) {
 
     const siegeFlagshipHtml = siegeGame
       ? `
-        <article class="gh-card gh-card--flagship gh-card--siege ${featuredShowcase ? '' : 'is-solo'}">
+        <article class="gh-card gh-card--flagship gh-card--siege is-solo">
           <div class="gh-siege-body">
             <div class="gh-flagship-meta">
               <span class="gh-flagship-eyebrow">
@@ -1089,34 +1158,6 @@ export async function renderArcadeView(options = {}) {
               <i class="fa-solid fa-database" aria-hidden="true"></i> ${escHtml(siegeGame.countFn(pools))}
             </span>
             <span class="gh-play-cue">Deploy Defences <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-          </footer>
-        </article>
-      `
-      : '';
-
-    const featuredShowcaseHtml = featuredShowcase
-      ? `
-        <article class="gh-card gh-card--flagship gh-card--escape">
-          <div class="gh-escape-cover">
-            <img src="${getAssetUrl(featuredShowcase.coverImage)}" alt="${escHtml(featuredShowcase.coverAlt)}" style="object-position:${featuredShowcase.coverPosition || 'center center'};" loading="lazy" />
-            <div class="gh-escape-scrim" aria-hidden="true"></div>
-            <div class="gh-escape-badges">
-              <span class="gh-flagship-eyebrow is-gold">
-                <i class="fa-solid fa-key" aria-hidden="true"></i> ${escHtml(featuredShowcase.categoryLabel)}
-              </span>
-              <span class="gh-era-chip">${escHtml(featuredShowcase.era)}</span>
-            </div>
-            <h3>
-              <button type="button" class="gh-card-launch" data-launch="${escHtml(featuredShowcase.id)}">${escHtml(featuredShowcase.title)}</button>
-            </h3>
-          </div>
-          <p class="gh-escape-desc">${escHtml(featuredShowcase.desc)}</p>
-          <footer class="gh-card-footer">
-            <button type="button" class="gh-share-btn" data-share-featured="${escHtml(featuredShowcase.id)}">
-              <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
-              <span>Share Link</span>
-            </button>
-            <span class="gh-play-cue">Play Mission <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
           </footer>
         </article>
       `
@@ -1157,47 +1198,12 @@ export async function renderArcadeView(options = {}) {
         })
         .join('');
 
-    const enforceKs2Fence = Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
-    const filteredMissions = ESCAPE_ROOMS_CATALOG.filter(
-      (s) =>
-        (!enforceKs2Fence || s.isKs2Safe) &&
-        (isUnitAllowedForSchool(s.defaultUnitId) ||
-          (Array.isArray(s.featuredUnits) && s.featuredUnits.some((u) => isUnitAllowedForSchool(u)))),
-    );
-    const missionCount = filteredMissions.length;
-
-    const escapeGalleryBridgeHtml =
-      isEscapeRoomsEnabledForSchool() && missionCount > 0
-        ? `
-      <aside class="gh-escape-strip" aria-label="Escape Rooms Gallery">
-        <div class="gh-escape-strip-left">
-          <div class="gh-escape-strip-icon" aria-hidden="true">
-            <i class="fa-solid fa-key"></i>
-          </div>
-          <div>
-            <h3>Escape Rooms &amp; Archival Missions</h3>
-            <p>${
-              enforceKs2Fence
-                ? `${missionCount} interactive Primary History ${missionCount === 1 ? 'mission' : 'missions'} with 1-click class share links.`
-                : `${missionCount} interactive poster-cover ${missionCount === 1 ? 'mission' : 'missions'} across GCSE, KS3 &amp; KS2 with 1-click class share links.`
-            }</p>
-          </div>
-        </div>
-        <button type="button" class="gh-escape-strip-btn" id="arcade-open-escape-gallery-btn">
-          <span>${missionCount === 1 ? 'Browse Mission' : `Browse All ${missionCount} Missions`}</span>
-          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-        </button>
-      </aside>
-    `
-        : '';
-
-    const hasAnyCoreOrSiege = Boolean(siegeFlagshipHtml || featuredShowcaseHtml || coreGames.length > 0);
+    const hasAnyCoreOrSiege = Boolean(siegeFlagshipHtml || coreGames.length > 0);
     viewport.innerHTML = `
       ${
-        siegeFlagshipHtml || featuredShowcaseHtml
-          ? `<section class="gh-spotlight-row ${siegeFlagshipHtml && featuredShowcaseHtml ? 'has-two' : 'has-one'}" aria-label="Featured">
+        siegeFlagshipHtml
+          ? `<section class="gh-spotlight-row has-one" aria-label="Featured">
               ${siegeFlagshipHtml}
-              ${featuredShowcaseHtml}
             </section>`
           : ''
       }
@@ -1218,21 +1224,7 @@ export async function renderArcadeView(options = {}) {
             ? `<div class="gh-empty-notice">All individual Games Hub activities are currently paused for your school.</div>`
             : ''
       }
-      ${escapeGalleryBridgeHtml}
     `;
-
-    viewport.querySelector('#arcade-open-escape-gallery-btn')?.addEventListener('click', () => {
-      cleanupArcadeZone();
-      window.switchView?.('escape-rooms');
-    });
-
-    viewport.querySelectorAll('[data-share-featured]').forEach((btn) => {
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const meta = getEscapeRoomById(btn.dataset.shareFeatured);
-        if (meta) copyEscapeRoomShareLink(meta, unitId, btn);
-      });
-    });
 
     viewport.querySelectorAll('.gh-card-launch').forEach((btn) => {
       btn.addEventListener('click', () => {

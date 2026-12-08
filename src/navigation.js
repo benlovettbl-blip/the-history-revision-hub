@@ -1911,17 +1911,33 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         if (options?.lab) {
           const rawLabLower = String(options.lab).toLowerCase();
           const normLab =
-            rawLabLower === 'hcut' ||
-            rawLabLower === 'historians-cut' ||
-            rawLabLower === 'historians_cut'
-              ? 'historians-cut'
-              : rawLabLower === 'xarch' ||
-                  rawLabLower === 'cross-archive' ||
-                  rawLabLower === 'cross_archive' ||
-                  rawLabLower === 'cross-archive-explorer'
-                ? 'cross-archive'
-                : 'evidence-audit';
-          url.searchParams.set('lab', normLab);
+            rawLabLower === 'overview'
+              ? 'overview'
+              : rawLabLower === 'hcut' ||
+                  rawLabLower === 'historians-cut' ||
+                  rawLabLower === 'historians_cut'
+                ? 'historians-cut'
+                : rawLabLower === 'xarch' ||
+                    rawLabLower === 'cross-archive' ||
+                    rawLabLower === 'cross_archive' ||
+                    rawLabLower === 'cross-archive-explorer'
+                  ? 'cross-archive'
+                  : rawLabLower === 'escape-rooms' ||
+                      rawLabLower === 'escape_rooms' ||
+                      rawLabLower === 'escape' ||
+                      rawLabLower === 'missions'
+                    ? 'escape-rooms'
+                    : rawLabLower === 'story-sims' ||
+                        rawLabLower === 'story_sims' ||
+                        rawLabLower === 'story' ||
+                        rawLabLower === 'prototypes'
+                      ? 'story-sims'
+                      : 'evidence-audit';
+          if (normLab === 'overview') {
+            url.searchParams.delete('lab');
+          } else {
+            url.searchParams.set('lab', normLab);
+          }
         } else {
           url.searchParams.delete('lab');
         }
@@ -2043,11 +2059,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
       globalNav.querySelectorAll('.nav-item').forEach((el) => el.classList.remove('active'));
       const activeGlobalId =
-        viewName === 'escape-rooms'
-          ? 'nav-global-escape-rooms'
-          : viewName === 'research-labs'
-            ? 'nav-global-research-labs'
-            : viewName === 'rankings'
+        viewName === 'escape-rooms' || viewName === 'research-labs'
+          ? 'nav-global-research-labs'
+          : viewName === 'rankings'
               ? 'nav-school-rankings'
               : viewName === 'department-portal' || viewName === 'curriculum'
                 ? 'nav-department-portal'
@@ -2093,8 +2107,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const { renderSchoolsShowcase } = await import('./schools_showcase.js');
     renderSchoolsShowcase();
   } else if (viewName === 'escape-rooms') {
-    const { renderEscapeRoomsGallery } = await import('./escape_rooms_gallery.js');
-    renderEscapeRoomsGallery(options || {});
+    const { renderResearchLabsGallery } = await import('./research_labs_gallery.js');
+    renderResearchLabsGallery({ ...(options || {}), lab: 'escape-rooms' });
   } else if (viewName === 'research-labs') {
     const { renderResearchLabsGallery } = await import('./research_labs_gallery.js');
     renderResearchLabsGallery(options || {});
@@ -2105,14 +2119,17 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       Boolean(options?.fromGlobal) ||
       window._unitReturnOrigin?.view === 'dashboard' ||
       window._unitReturnOrigin?.view === 'escape-rooms' ||
+      window._unitReturnOrigin?.view === 'research-labs' ||
       Boolean(options?.game && getEscapeRoomById(options.game) && !previousUnit);
     await loadUnit(targetUnit);
     if (isGlobalArcade) {
       if (!window._unitReturnOrigin && options?.game && getEscapeRoomById(options.game)) {
+        const escapeMeta = getEscapeRoomById(options.game);
         window._unitReturnOrigin = {
-          view: 'escape-rooms',
+          view: 'research-labs',
           unitId: null,
-          shortLabel: 'Escape Rooms',
+          shortLabel: 'Research Labs',
+          opts: { lab: escapeMeta?.category === 'escape' ? 'escape-rooms' : 'story-sims' },
         };
       }
       const globalNav = document.getElementById('sidebar-global-nav');
@@ -2122,7 +2139,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         globalNav.querySelectorAll('.nav-item').forEach((el) => el.classList.remove('active'));
         const activeId =
           options?.game && getEscapeRoomById(options.game)
-            ? 'nav-global-escape-rooms'
+            ? 'nav-global-research-labs'
             : 'nav-global-games-hub';
         document.getElementById(activeId)?.classList.add('active');
       }
@@ -2309,7 +2326,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       } else if (viewName === 'escape-rooms') {
         document.title = ESCAPE_ROOMS_GALLERY_SEO.seoTitle;
       } else if (viewName === 'research-labs') {
-        document.title = 'Research Labs — Evidence Audit | The History Revision Hub';
+        document.title = 'History Research Labs — Open History R&D | The History Revision Hub';
       } else if (viewName === 'mock-exams' || viewName === 'exam-practice') {
         document.title = unitTitleClean
           ? `Mock Exams & Mark Schemes — ${unitTitleClean}`

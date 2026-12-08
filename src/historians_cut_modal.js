@@ -497,6 +497,8 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
           caseId: caseObj.id,
           title: "Rate this Historian's Cut pilot",
           compact: true,
+          profile: 'analytical',
+          isSensitive: isSolemn,
         })}
       </section>
     `
@@ -512,6 +514,8 @@ function renderModal({ db, caseObj, allCases, resolvedSources, state }) {
             caseId: caseObj.id,
             title: "Rate this Historian's Cut pilot",
             compact: true,
+            profile: 'analytical',
+            isSensitive: isSolemn,
           })}
         </details>
       `
