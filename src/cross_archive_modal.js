@@ -1309,7 +1309,28 @@ export async function openCrossArchiveExplorer(
   sourceUid = '',
   { unitId = '', fromLesson = false, fromUrlBoot = false, replaceHistory = false } = {},
 ) {
-  if (!isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits())) {
+  const resolvedUnitId = String(
+    unitId || (sourceUid && String(sourceUid).includes('::') ? String(sourceUid).split('::')[0] : ''),
+  )
+    .trim()
+    .toLowerCase();
+  const isExplicitNonKs2Lesson = Boolean(
+    fromLesson && resolvedUnitId && !resolvedUnitId.startsWith('ks2_') && resolvedUnitId !== 'ks2_ww2',
+  );
+  let hasExplicitKs2UrlParam = false;
+  try {
+    if (typeof window !== 'undefined') {
+      const params = new URLSearchParams(window.location.search);
+      const stageParam = String(params.get('stage') || params.get('portal') || '').toLowerCase();
+      hasExplicitKs2UrlParam = stageParam === 'ks2';
+    }
+  } catch (_) {}
+
+  if (
+    !isStaffModeActive() &&
+    (hasExplicitKs2UrlParam ||
+      (!isExplicitNonKs2Lesson && (isKs2PortalSession() || hasOnlyKs2PinnedUnits())))
+  ) {
     return;
   }
 
@@ -1327,7 +1348,7 @@ export async function openCrossArchiveExplorer(
   dlg.innerHTML = `
     <div class="hh-xarch-loading">
       <i class="fa-solid fa-spinner fa-spin" style="font-size:1.5rem;margin-bottom:10px;display:block;color:#0369a1;"></i>
-      Loading Cross-Archive Explorer &amp; 2,056 primary sources…
+      Loading Cross-Archive Explorer…
     </div>
   `;
   if (!dlg.open) {

@@ -1559,7 +1559,7 @@ export function renderLesson(lesson) {
               ${
                 !isKs2 && unitId && !String(unitId).startsWith('ks2_') && sLetter
                   ? `<div class="no-print" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
-                      <button type="button" class="hh-find-similar-btn-v2" data-action="open-cross-archive" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}">
+                      <button type="button" class="hh-find-similar-btn-v2" data-action="open-cross-archive" data-unit-id="${unitId}" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}">
                         <i class="fa-solid fa-compass"></i> Find Similar Across History
                       </button>
                     </div>`
@@ -5589,7 +5589,7 @@ export function renderLesson(lesson) {
                 ${
                   !isKs2 && unitId && !String(unitId).startsWith('ks2_') && sLetter
                     ? `<div class="no-print" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
-                        <button type="button" class="hh-find-similar-btn-v2" data-action="open-cross-archive" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}">
+                        <button type="button" class="hh-find-similar-btn-v2" data-action="open-cross-archive" data-unit-id="${unitId}" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}">
                           <i class="fa-solid fa-compass"></i> Find Similar Across History
                         </button>
                       </div>`

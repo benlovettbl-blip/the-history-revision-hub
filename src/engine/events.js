@@ -9,6 +9,41 @@ import { openSourceTour } from './source_tour_engine.js';
 import { openExtensionSheet, printExtensionSheet } from '../extension_registry.js';
 
 export function initEventDelegation() {
+  // Graceful recovery when a Cloudflare Pages deploy rotates lazy Vite chunk hashes
+  // while a browser tab is still open (prevents silent dead clicks on Research Lab buttons).
+  const handleLazyChunkError = (err, labName, triggerEl) => {
+    console.error(`Failed to load ${labName}:`, err);
+    const msg = String(err?.message || err || '');
+    const isChunkErr =
+      /dynamically imported module|importing a module script|unable to preload|chunkloaderror|loading chunk|failed to fetch|mime type/i.test(
+        msg,
+      );
+    const isOffline = typeof navigator !== 'undefined' && navigator.onLine === false;
+    if (isChunkErr && !isOffline) {
+      try {
+        const lastReload = Number(sessionStorage.getItem('hh_preload_reload_ts') || 0);
+        if (Date.now() - lastReload > 15000) {
+          sessionStorage.setItem('hh_preload_reload_ts', String(Date.now()));
+          window.location.reload();
+          return;
+        }
+      } catch (_) {}
+    }
+    if (triggerEl && triggerEl.isConnected) {
+      const prevHtml = triggerEl.dataset.hhPrevHtml || triggerEl.innerHTML;
+      triggerEl.dataset.hhPrevHtml = prevHtml;
+      triggerEl.textContent = isOffline
+        ? 'Reconnect to open'
+        : 'Site updated — refresh page';
+      setTimeout(() => {
+        if (triggerEl.isConnected && triggerEl.dataset.hhPrevHtml) {
+          triggerEl.innerHTML = triggerEl.dataset.hhPrevHtml;
+          delete triggerEl.dataset.hhPrevHtml;
+        }
+      }, 3500);
+    }
+  };
+
   // Vocabulary Matching Game State
   let selectedTermIdx = null;
   let selectedTermEl = null;
@@ -396,7 +431,7 @@ export function initEventDelegation() {
         const initialTab = target?.dataset?.tab || 'film';
         import('../interactive_labs/funtley_1784_lab.js')
           .then((mod) => mod.openFuntley1784Lab({ initialTab }))
-          .catch((err) => console.error('Failed to load Funtley 1784 Lab:', err));
+          .catch((err) => handleLazyChunkError(err, 'Funtley 1784 Lab', target));
         break;
       }
 
@@ -407,7 +442,7 @@ export function initEventDelegation() {
         if (caseId || unitId) {
           import('../catch_the_ai_modal.js')
             .then((mod) => mod.openCatchTheAiCase(caseId, { unitId }))
-            .catch((err) => console.error('Failed to load Catch the AI Research Lab:', err));
+            .catch((err) => handleLazyChunkError(err, 'Evidence Audit Research Lab', caseTarget));
         }
         break;
       }
@@ -415,11 +450,12 @@ export function initEventDelegation() {
       case 'open-cross-archive': {
         const srcTarget = e.target.closest('[data-source-uid]') || target;
         const sourceUid = srcTarget?.dataset?.sourceUid || '';
-        const unitId = srcTarget?.dataset?.unitId || window.currentUnitId || '';
+        const uidPrefix = sourceUid.includes('::') ? sourceUid.split('::')[0] : '';
+        const unitId = srcTarget?.dataset?.unitId || uidPrefix || window.currentUnitId || '';
         if (sourceUid) {
           import('../cross_archive_modal.js')
             .then((mod) => mod.openCrossArchiveExplorer(sourceUid, { unitId, fromLesson: true }))
-            .catch((err) => console.error('Failed to load Cross-Archive Explorer:', err));
+            .catch((err) => handleLazyChunkError(err, 'Cross-Archive Explorer', srcTarget));
         }
         break;
       }
