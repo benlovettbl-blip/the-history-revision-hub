@@ -8,18 +8,23 @@
 .elz-shell {
   width: 100%;
   max-width: 100%;
-  min-height: 640px;
+  min-height: auto;
+  flex-shrink: 0;
   box-sizing: border-box;
   background: radial-gradient(circle at 18% 0%, #1f1218 0%, #0f172a 48%, #090d16 100%);
   color: #f8fafc;
   border-radius: 16px;
   border: 1.5px solid rgba(245, 158, 11, 0.42);
-  overflow: hidden;
+  overflow: visible;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   box-shadow: 0 22px 55px rgba(0, 0, 0, 0.55);
   position: relative;
   display: flex;
   flex-direction: column;
+}
+
+.elz-shell:not(.is-fullscreen) > .hh-er-brand-bar {
+  border-radius: 14px 14px 0 0;
 }
 
 .elz-shell *,
@@ -540,14 +545,14 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
   padding: 10px;
-  flex: 1;
-  align-items: stretch;
+  flex: 0 0 auto;
+  align-items: start;
   background: radial-gradient(circle at 50% 50%, #0d1424 0%, #04070f 100%);
 }
 
 .elz-single-source-wrap {
   padding: 10px;
-  flex: 1;
+  flex: 0 0 auto;
   display: flex;
   flex-direction: column;
   background: radial-gradient(circle at 50% 50%, #0d1424 0%, #04070f 100%);
@@ -561,17 +566,17 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  flex: 1;
+  flex: 0 0 auto;
 }
 
 .elz-loupe-stage-outer {
   position: relative;
-  flex: 1;
+  flex: 0 0 auto;
   padding: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 210px;
+  min-height: 165px;
   overflow: hidden;
   user-select: none;
   background: radial-gradient(circle at 50% 50%, #0e1628 0%, #050811 100%);
@@ -838,7 +843,14 @@
   display: grid;
   grid-template-columns: minmax(290px, 1.08fr) minmax(300px, 1fr);
   gap: 15px;
-  align-items: stretch;
+  align-items: start;
+}
+
+@media (min-width: 961px) {
+  .elz-visual-desk {
+    position: sticky;
+    top: 8px;
+  }
 }
 
 .elz-puzzle-card {
@@ -1163,8 +1175,7 @@
   gap: 3px;
 }
 
-/* >= 16px font-size prevents mobile browser auto-zoom on tap */
-.elz-cipher-slot-input {
+.elz-cipher-slot-btn {
   width: 42px;
   height: 38px;
   border-radius: 8px;
@@ -1176,6 +1187,16 @@
   font-size: 1.08rem;
   font-weight: 900;
   text-transform: uppercase;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.elz-cipher-slot-btn.is-filled {
+  border-color: #34d399;
+  background: rgba(6, 78, 59, 0.55);
+  color: #d1fae5;
 }
 
 /* Fotheringhay Dramatic Wax-Seal Trap Banner */
@@ -1244,10 +1265,11 @@
 .elz-shell.elz-is-fullscreen .elz-room-grid {
   grid-template-columns: minmax(380px, 1.14fr) minmax(360px, 0.96fr);
   gap: 20px;
+  align-items: start;
 }
 
 .elz-shell.elz-is-fullscreen .elz-loupe-stage-outer {
-  min-height: clamp(270px, 42vh, 450px);
+  min-height: clamp(220px, 34vh, 380px);
 }
 
 .elz-shell.elz-is-fullscreen .elz-loupe-img {
@@ -1375,4 +1397,354 @@
   .elz-topbar {
     padding: 6px 8px;
   }
+}
+
+/* ==========================================================================
+   v4 GOLD STANDARD: MODE SWITCH, LIVE EXTRACT, CAUSAL BUILDER & BDA MODE
+   ========================================================================== */
+.elz-mode-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.elz-mode-btn {
+  flex: 1 1 180px;
+  padding: 8px 12px;
+  border-radius: 9px;
+  border: 1.5px solid rgba(148, 163, 184, 0.4);
+  background: rgba(15, 23, 42, 0.86);
+  color: #cbd5e1;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.elz-mode-btn:hover {
+  border-color: #fbbf24;
+  color: #fef3c7;
+}
+
+.elz-mode-btn.is-active {
+  background: linear-gradient(135deg, #92400e, #78350f);
+  border-color: #fde047;
+  color: #fffbeb;
+}
+
+.elz-source-extract-card {
+  background: rgba(9, 13, 22, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 11px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.elz-source-extract-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.elz-source-extract-kicker {
+  font-size: 0.69rem;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+}
+
+.elz-source-extract-body {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: #f1f5f9;
+}
+
+.elz-source-extract-body p {
+  margin: 0;
+}
+
+.elz-a11y-clues-details {
+  margin-top: 6px;
+  border-top: 1px dashed rgba(148, 163, 184, 0.28);
+  padding-top: 6px;
+  font-size: 0.74rem;
+  color: #cbd5e1;
+}
+
+.elz-a11y-clues-details summary {
+  cursor: pointer;
+  font-weight: 800;
+  color: #fde68a;
+}
+
+.elz-a11y-clues-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+/* Room 2: Causal-Chain & Chronology Dependency Builder */
+.elz-causal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.elz-causal-row {
+  background: rgba(9, 13, 22, 0.9);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: 11px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.elz-causal-row.is-verified {
+  border-color: #34d399;
+  background: rgba(6, 78, 59, 0.25);
+}
+
+.elz-causal-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.elz-causal-head strong {
+  font-size: 0.84rem;
+  color: #fef3c7;
+}
+
+.elz-causal-head span {
+  font-size: 0.75rem;
+  color: #cbd5e1;
+  line-height: 1.38;
+}
+
+.elz-causal-sub-label {
+  font-size: 0.68rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fbbf24;
+  margin-top: 2px;
+}
+
+.elz-causal-pills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.elz-causal-role-col {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.elz-causal-btn,
+.elz-causal-role-btn {
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.34);
+  background: rgba(30, 41, 59, 0.85);
+  color: #e2e8f0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.3;
+  cursor: pointer;
+  text-align: left;
+}
+
+.elz-causal-btn {
+  text-align: center;
+  font-weight: 900;
+}
+
+.elz-causal-btn.is-selected,
+.elz-causal-role-btn.is-selected,
+.elz-option-btn.is-selected-choice {
+  background: linear-gradient(135deg, #92400e, #78350f);
+  border-color: #fde047;
+  color: #fffbeb;
+}
+
+.elz-audit-compound {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+[data-elz-submit]:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.elz-debrief-footer-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+@media (max-width: 720px) {
+  .elz-debrief-footer-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* BDA (2023) Easy-Read Mode Overrides inside .elz-shell */
+.elz-shell.hh-er-bda-mode,
+.elz-shell.hh-er-bda-mode .elz-cover-wrap,
+.elz-shell.hh-er-bda-mode .elz-room-wrap {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-topbar,
+.elz-shell.hh-er-bda-mode .elz-cover-info,
+.elz-shell.hh-er-bda-mode .elz-plate-frame,
+.elz-shell.hh-er-bda-mode .elz-puzzle-card,
+.elz-shell.hh-er-bda-mode .elz-visual-desk,
+.elz-shell.hh-er-bda-mode .elz-clue-note,
+.elz-shell.hh-er-bda-mode .elz-source-extract-card,
+.elz-shell.hh-er-bda-mode .elz-bolt-vault,
+.elz-shell.hh-er-bda-mode .elz-causal-row,
+.elz-shell.hh-er-bda-mode .elz-logged-strip,
+.elz-shell.hh-er-bda-mode .elz-story-box,
+.elz-shell.hh-er-bda-mode .elz-how-step,
+.elz-shell.hh-er-bda-mode .elz-trail-strip,
+.elz-shell.hh-er-bda-mode .elz-trail-node {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #94a3b8 !important;
+  box-shadow: none !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-option-btn,
+.elz-shell.hh-er-bda-mode .elz-bolt-btn,
+.elz-shell.hh-er-bda-mode .elz-causal-btn,
+.elz-shell.hh-er-bda-mode .elz-causal-role-btn,
+.elz-shell.hh-er-bda-mode .elz-logged-chip,
+.elz-shell.hh-er-bda-mode .elz-step-pill,
+.elz-shell.hh-er-bda-mode .elz-ctrl-btn,
+.elz-shell.hh-er-bda-mode .elz-mode-btn,
+.elz-shell.hh-er-bda-mode .elz-secondary-cta,
+.elz-shell.hh-er-bda-mode .elz-cipher-key-tile,
+.elz-shell.hh-er-bda-mode .elz-barrel-sym-btn,
+.elz-shell.hh-er-bda-mode .elz-cipher-slot-btn {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  font-size: max(15px, 0.94rem) !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-bolt-btn.is-selected,
+.elz-shell.hh-er-bda-mode .elz-causal-btn.is-selected,
+.elz-shell.hh-er-bda-mode .elz-causal-role-btn.is-selected,
+.elz-shell.hh-er-bda-mode .elz-option-btn.is-selected-choice,
+.elz-shell.hh-er-bda-mode .elz-mode-btn.is-active,
+.elz-shell.hh-er-bda-mode .elz-step-pill.is-active {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+  color: #0f172a !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-title,
+.elz-shell.hh-er-bda-mode .elz-sub,
+.elz-shell.hh-er-bda-mode .elz-kicker,
+.elz-shell.hh-er-bda-mode .elz-room-title,
+.elz-shell.hh-er-bda-mode .elz-room-kicker,
+.elz-shell.hh-er-bda-mode .elz-section-label,
+.elz-shell.hh-er-bda-mode .elz-source-extract-kicker,
+.elz-shell.hh-er-bda-mode .elz-source-extract-body,
+.elz-shell.hh-er-bda-mode .elz-bolt-label,
+.elz-shell.hh-er-bda-mode .elz-causal-head strong,
+.elz-shell.hh-er-bda-mode .elz-causal-head span,
+.elz-shell.hh-er-bda-mode .elz-causal-sub-label,
+.elz-shell.hh-er-bda-mode .elz-how-step strong,
+.elz-shell.hh-er-bda-mode .elz-how-step span,
+.elz-shell.hh-er-bda-mode .elz-trail-year,
+.elz-shell.hh-er-bda-mode .elz-trail-name,
+.elz-shell.hh-er-bda-mode .elz-trail-sub,
+.elz-shell.hh-er-bda-mode .elz-plate-caption,
+.elz-shell.hh-er-bda-mode .elz-source-caption-mini,
+.elz-shell.hh-er-bda-mode .elz-visual-desk-kicker,
+.elz-shell.hh-er-bda-mode .elz-logged-head,
+.elz-shell.hh-er-bda-mode .elz-logged-empty,
+.elz-shell.hh-er-bda-mode .elz-a11y-clues-details,
+.elz-shell.hh-er-bda-mode .elz-a11y-clues-details summary {
+  color: #1e293b !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  text-align: left !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-sub,
+.elz-shell.hh-er-bda-mode .elz-source-extract-body,
+.elz-shell.hh-er-bda-mode .elz-story-box {
+  font-size: max(16px, 1rem) !important;
+  line-height: 1.58 !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-intercept-strip,
+.elz-shell.hh-er-bda-mode .elz-cipher-slots,
+.elz-shell.hh-er-bda-mode .elz-solved-summary-chip,
+.elz-shell.hh-er-bda-mode .elz-feedback-banner {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-cipher-sym,
+.elz-shell.hh-er-bda-mode .elz-cipher-let,
+.elz-shell.hh-er-bda-mode .elz-barrel-sym-glyph,
+.elz-shell.hh-er-bda-mode .elz-barrel-sym-tag {
+  color: #0f172a !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-visual-desk-head {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-bottom-color: #cbd5e1 !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-plate-caption,
+.elz-shell.hh-er-bda-mode .elz-source-caption-mini {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-top-color: #cbd5e1 !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-dual-source-grid,
+.elz-shell.hh-er-bda-mode .elz-single-source-wrap,
+.elz-shell.hh-er-bda-mode .elz-source-pane,
+.elz-shell.hh-er-bda-mode .elz-loupe-stage-outer {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-pill,
+.elz-shell.hh-er-bda-mode .elz-hint-shimmer-btn {
+  background: #fef3c7 !important;
+  color: #0f172a !important;
+  border-color: #b45309 !important;
+}
+
+.elz-shell.hh-er-bda-mode .elz-step-pill.is-locked-step,
+.elz-shell.hh-er-bda-mode .elz-trail-node.is-locked-node {
+  opacity: 0.92 !important;
+  color: #334155 !important;
+  background: #e2e8f0 !important;
 }

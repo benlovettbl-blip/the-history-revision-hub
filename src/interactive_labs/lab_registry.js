@@ -38,29 +38,31 @@ const LAB_CATALOG = {
   'monarchy_religion_power:lesson_2:2': {
     labId: 'elizabeth_mary_escape',
     unitId: 'monarchy_religion_power',
+    stageMode: 'ks3',
     lessonIndex: 1,
     launcherIcon: 'fa-key',
     launcherLabel: 'Elizabeth I Escape Room',
-    kicker: '🎬 CINEMATIC HISTORY ESCAPE ROOM • MARY, QUEEN OF SCOTS (1568–1587)',
-    title: 'The Cipher of Fotheringhay: Escape of Mary, Queen of Scots (1568–1587)',
+    kicker: '🎬 ARCHIVAL INVESTIGATION • MARY, QUEEN OF SCOTS (1568–1587)',
+    title: 'The Cipher of Fotheringhay: Investigating Mary, Queen of Scots (1568–1587)',
     subtitle:
-      'Watch the Tudor cinematic opening and play as Mary, Queen of Scots across Lochleven Castle, the Northern Earls, Ridolfi, Throckmorton, and Babington beer-barrel cipher—while Sir Francis Walsingham closes the net.',
+      'Step in as a Privy Council Archival Investigator: examine Lochleven Castle, Tudor Latin portraits, Saxton’s 1579 map, and the 1586 Babington beer-barrel cipher to trace how four Catholic plots ended at Fotheringhay.',
     coverImg: '/images/upgraded/gcse-med-eee/eee_mary_queen_of_scots_hilliard.jpg',
-    badges: ['Official Escape Room', 'Cinematic Opening', 'Real 1586 Cipher', 'Fotheringhay Finale'],
+    badges: ['v4 History Escape Room', 'KS3 Mode', 'Real 1586 Cipher', 'Archival Self-Debrief'],
     loadMount: () => import('./elizabeth_mary_escape.js').then((m) => m.mountElizabethMaryEscape),
   },
   'eee:lesson_2_1:2': {
     labId: 'elizabeth_mary_escape',
     unitId: 'eee',
+    stageMode: 'gcse',
     lessonIndex: 4,
     launcherIcon: 'fa-key',
     launcherLabel: 'Mary, Queen of Scots Escape Room',
-    kicker: '🎬 CINEMATIC HISTORY ESCAPE ROOM • MARY, QUEEN OF SCOTS (1568–1587)',
-    title: 'The Cipher of Fotheringhay: Escape of Mary, Queen of Scots (1568–1587)',
+    kicker: '🎬 ARCHIVAL INVESTIGATION • MARY, QUEEN OF SCOTS (1568–1587)',
+    title: 'The Cipher of Fotheringhay: Investigating Mary, Queen of Scots (1568–1587)',
     subtitle:
-      'Play as Mary, Queen of Scots across the Northern Earls, Ridolfi, Throckmorton, and Babington Plots—decoding her real 1586 cipher before Walsingham’s trap snaps shut at Fotheringhay.',
+      'Audit authentic 1568–1586 records as a Privy Council Archival Investigator across Lochleven, Northern Earls, Ridolfi, Throckmorton, and the Babington cipher—rehearsing GCSE AO1–AO4 source utility and causation.',
     coverImg: '/images/upgraded/gcse-med-eee/eee_mary_queen_of_scots_hilliard.jpg',
-    badges: ['Official Escape Room', 'Cinematic Opening', 'Real 1586 Cipher', 'Edexcel KT2 Aligned'],
+    badges: ['v4 History Escape Room', 'GCSE AO1–AO4', 'Real 1586 Cipher', 'Edexcel KT2 Aligned'],
     loadMount: () => import('./elizabeth_mary_escape.js').then((m) => m.mountElizabethMaryEscape),
   },
   'ks2_stone_to_iron_age:lesson_5:2': {
@@ -192,6 +194,8 @@ export async function openInteractiveClassroomLab(labId, preferFullscreen = true
       stageEl,
       {},
       {
+        stageMode: entry.stageMode || 'gcse',
+        unitId: entry.unitId,
         autoFullscreen: preferFullscreen,
         onCloseModal: closeModal,
         onFullscreenChange: (isFs) => {
@@ -208,13 +212,9 @@ export function renderTopBarLabLauncherHTML() {
   return '';
 }
 
-export function renderConsolidateLabPillHTML(unitId, lessonId) {
-  const match = Object.entries(LAB_CATALOG).find(([k]) => k.startsWith(`${unitId}:${lessonId}:`));
-  if (!match || match[1].published === false) return '';
-  const spec = match[1];
-  const iconCls = spec.launcherIcon || 'fa-scroll';
-  const btnLabel = spec.launcherLabel || 'Fieldwork Lab';
-  return `<button type="button" class="btn-consolidate-lab-pill no-print" onclick="window.openInteractiveClassroomLab && window.openInteractiveClassroomLab('${spec.labId}', true)" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #d97706; background: rgba(217, 119, 6, 0.16); color: #fde68a; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Archival Fieldwork Lab: ${spec.title}"><i class="fa-solid ${iconCls}" style="color: #fbbf24;"></i> <span>${btnLabel}</span></button>`;
+export function renderConsolidateLabPillHTML() {
+  // Escape Room prototypes live exclusively inside Research Labs for now rather than inside core lessons.
+  return '';
 }
 
 if (typeof window !== 'undefined') {

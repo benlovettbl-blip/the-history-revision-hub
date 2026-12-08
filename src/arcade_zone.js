@@ -538,11 +538,11 @@ export async function renderArcadeView(options = {}) {
     container.innerHTML = `
       <div style="max-width:560px;margin:48px auto;padding:28px 24px;background:#ffffff;border:1.5px solid #e2e8f0;border-radius:16px;text-align:center;box-shadow:0 10px 28px rgba(15,23,42,0.06);">
         <div style="width:52px;height:52px;border-radius:14px;background:#fef3c7;color:#d97706;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:12px;">
-          <i class="fa-solid fa-key"></i>
+          <i class="fa-solid fa-flask-vial"></i>
         </div>
-        <h2 style="margin:0 0 8px 0;font-family:'Playfair Display',serif;font-size:1.35rem;color:#0f172a;">Escape Rooms Paused for Your School</h2>
+        <h2 style="margin:0 0 8px 0;font-family:'Playfair Display',serif;font-size:1.35rem;color:#0f172a;">Research Labs Prototypes Paused for Your School</h2>
         <p style="margin:0 0 18px 0;font-size:0.9rem;color:#475569;line-height:1.5;">
-          Your school has turned off Escape Rooms &amp; Missions for now. Head back to your History lessons.
+          Your school has turned off Research Labs prototypes for now. Head back to your History lessons.
         </p>
         <button type="button" onclick="window.switchView && window.switchView('dashboard')" style="padding:10px 18px;font-size:0.88rem;font-weight:700;background:#0f172a;color:#ffffff;border:none;border-radius:9px;cursor:pointer;">
           Back to Dashboard
@@ -685,11 +685,6 @@ export async function renderArcadeView(options = {}) {
       typeof document !== 'undefined' && Boolean(document.fullscreenElement || document.webkitFullscreenElement);
 
     const gameSwitcherOptionsHtml = [
-      ...(featuredShowcase
-        ? [
-            `<option value="${escHtml(featuredShowcase.id)}" ${currentGameId === featuredShowcase.id ? 'selected' : ''}>🗝️ ${escHtml(featuredShowcase.shortTitle || featuredShowcase.title.split(':')[0])}</option>`,
-          ]
-        : []),
       ...ARCADE_GAMES_CATALOG.filter((rawG) => isArcadeGameAllowedForSchool(rawG.id)).map((rawG) => {
         const g = getArcadeGameMeta(rawG, isKs2Context);
         return `<option value="${escHtml(g.id)}" ${currentGameId === g.id ? 'selected' : ''}>${g.emoji} ${escHtml(g.title)}</option>`;

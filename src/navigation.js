@@ -347,7 +347,7 @@ export function saveUnitReturnOrigin(customOrigin = null) {
     window._unitReturnOrigin = {
       view: 'escape-rooms',
       unitId: null,
-      shortLabel: 'Escape Rooms',
+      shortLabel: 'Research Labs',
       scrollY: currentScroll,
     };
     window._unitReturnOriginSavedTs = Date.now();
@@ -1112,7 +1112,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'profile') currentSectionLabel = 'Student Profile';
     else if (viewName === 'curriculum') currentSectionLabel = 'Curriculum Map';
     else if (viewName === 'schools') currentSectionLabel = 'For Schools & Departments';
-    else if (viewName === 'escape-rooms') currentSectionLabel = 'Escape Rooms & Missions';
+    else if (viewName === 'escape-rooms') currentSectionLabel = 'Research Labs';
     else if (viewName === 'department-portal') currentSectionLabel = 'Department Portal';
     else if (viewName === 'competitions') currentSectionLabel = 'Competitions & Awards';
     else if (viewName === 'chess') currentSectionLabel = 'Chess Club';
@@ -2851,9 +2851,11 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       switchView('arcade', unitId, false, { lessonScope: 'all', game: 'lobby' });
     };
   }
-  const navUnitEscapeRooms = document.getElementById('nav-unit-escape-rooms');
-  if (navUnitEscapeRooms) {
-    navUnitEscapeRooms.style.display = isEscapeRoomsEnabledForSchool() ? 'flex' : 'none';
+  const navUnitResearchLabs =
+    document.getElementById('nav-unit-research-labs') ||
+    document.getElementById('nav-unit-escape-rooms');
+  if (navUnitResearchLabs) {
+    navUnitResearchLabs.style.display = isEscapeRoomsEnabledForSchool() ? 'flex' : 'none';
   }
   const navUnitRankings = document.getElementById('nav-unit-school-rankings');
   if (navUnitRankings) {
@@ -3163,7 +3165,7 @@ if (typeof window !== 'undefined') {
     const curView = window.currentView || appStore?.state?.currentView || state.currentView || 'dashboard';
     saveUnitReturnOrigin(
       curView === 'escape-rooms'
-        ? { view: 'escape-rooms', unitId: null, shortLabel: 'Escape Rooms' }
+        ? { view: 'escape-rooms', unitId: null, shortLabel: 'Research Labs' }
         : { view: 'dashboard', unitId: null, shortLabel: 'Dashboard' },
     );
     let pinned = [];

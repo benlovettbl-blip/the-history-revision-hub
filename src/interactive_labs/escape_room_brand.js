@@ -1,25 +1,39 @@
 /**
- * The History Revision Hub — Unified History Escape Rooms & Cinema Engine (v3 Gold Standard)
+ * The History Revision Hub — Unified History Escape Rooms & Cinema Engine (v4 Gold Standard)
  *
  * Shared primitives across ALL Escape Rooms & Showcase Simulations:
  *  1. `renderEscapeBrandBarHTML` + `renderEscapeCoverSealHTML`
  *  2. `renderTaskDirectiveBannerHTML` — Crystal-clear "WHAT TO DO & WHY" pupil task instructions
- *  3. `renderArchivalLoupeFrameHTML` + `bindArchivalLoupeControls` — 2.4x Brass Magnifying Loupe
- *     directly over authentic paintings, maps, and manuscripts (+ 1-tap tablet zoom button)
+ *  3. `renderArchivalLoupeFrameHTML` + `bindArchivalLoupeDelegation` — 2.4x Brass Magnifying Loupe
  *  4. `renderHistoricalCaseFileHTML` — Historically grounded Evidence Case File (zero random trinkets!)
- *  5. `renderAtmosphericCinemaHTML` — Reusable Full-Bleed Atmospheric Cinema Stage for BOTH
- *     Cinematic Openings AND Multi-Beat Cinematic Endings
- *  6. `renderWorkbookCodeCardHTML` — Official Workbook Back-Cover Homework Verification Code Card
+ *  5. `renderAtmosphericCinemaHTML` + `createEscapeCinemaVoicePlayer` — Full-Bleed Voiced Cinema
+ *  6. `renderWorkbookCodeCardHTML` — Official Homework Verification Phrase Card
+ *  7. SEND / BDA (2023) Easy-Read & Line Focus Toolbar, Glossary Tooltips, Per-Source Read Aloud
+ *  8. Emotionally Safe Soft Pacing Timer (`createSoftPacingTimer` + `renderSoftPacingClockHTML`)
+ *  9. Non-Punitive 3-Tier NPC Hint Ladder (`createThreeTierHintController` + `renderThreeTierHintPanelHTML`)
+ * 10. Anti-Brute-Force Diagnostic Cooldown (`createDiagnosticCooldown` + `renderDiagnosticCooldownHTML`)
+ * 11. Mandatory 4-Step Automated Post-Escape Self-Debrief (`renderAutomatedSelfDebriefHTML` + `bindAutomatedSelfDebrief`)
  */
 
 import './escape_room_brand.css';
 import { resolveAudioUrl } from '../engine/assets.js';
+
+function escapeHtml(value = '') {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
 
 export function renderEscapeBrandBarHTML({
   eraTag = 'HISTORY ESCAPE ROOM',
   locksCracked = 0,
   totalLocks = 4,
   extraBadge = '',
+  timerHTML = '',
+  a11yControlsHTML = '',
 } = {}) {
   const safeTotal = Math.max(1, Number(totalLocks) || 4);
   const safeCracked = Math.max(0, Math.min(safeTotal, Number(locksCracked) || 0));
@@ -41,6 +55,8 @@ export function renderEscapeBrandBarHTML({
         <span class="hh-er-era-pill"><i class="fa-solid fa-key" aria-hidden="true"></i> ${eraTag}</span>
       </div>
       <div class="hh-er-brand-right">
+        ${a11yControlsHTML || ''}
+        ${timerHTML || ''}
         ${extraBadge || ''}
         <div class="hh-er-lock-meter ${allDone ? 'is-complete' : ''}" aria-live="polite">
           <span>${allDone ? '🔓' : '🔒'} ${safeCracked}/${safeTotal} LOCKS</span>
@@ -340,6 +356,7 @@ export function stopAllEscapeCinemaVoices() {
       entry.stop();
     } catch (_) {}
   });
+  stopEscapeReadAloud();
 }
 
 if (typeof window !== 'undefined') {
@@ -438,4 +455,1089 @@ export function createEscapeCinemaVoicePlayer(initialHostEl = null) {
   };
 
   return { play, replay, stop, setMuted, bindHost, destroy };
+}
+
+/* ==========================================================================
+   7. SEND / BDA (2023) ACCESSIBILITY, GLOSSARY TOOLTIPS & READ ALOUD
+   ========================================================================== */
+const A11Y_STORAGE_KEYS = {
+  bda: 'hh_er_bda_mode',
+  lineFocus: 'hh_er_line_focus',
+  hideTimer: 'hh_er_hide_timer',
+};
+
+function readStorageFlag(key, fallback = false) {
+  try {
+    if (typeof sessionStorage === 'undefined') return fallback;
+    const raw = sessionStorage.getItem(key);
+    if (raw === '1') return true;
+    if (raw === '0') return false;
+  } catch (_) {}
+  return fallback;
+}
+
+function writeStorageFlag(key, value) {
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem(key, value ? '1' : '0');
+    }
+  } catch (_) {}
+}
+
+let activeReadAloudAudio = null;
+let activeReadAloudBtn = null;
+
+export function stopEscapeReadAloud() {
+  if (activeReadAloudAudio) {
+    try {
+      activeReadAloudAudio.onended = null;
+      activeReadAloudAudio.onerror = null;
+      activeReadAloudAudio.pause();
+      activeReadAloudAudio.currentTime = 0;
+      activeReadAloudAudio.removeAttribute('src');
+    } catch (_) {}
+    activeReadAloudAudio = null;
+  }
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch (_) {}
+  }
+  if (activeReadAloudBtn) {
+    activeReadAloudBtn.classList.remove('is-speaking');
+    activeReadAloudBtn.setAttribute('aria-pressed', 'false');
+    activeReadAloudBtn = null;
+  }
+}
+
+export function speakEscapeSourceText(text = '', { audioUrl = '', btnEl = null } = {}) {
+  if (typeof window === 'undefined') return;
+  const wasSameBtn = Boolean(btnEl && activeReadAloudBtn === btnEl);
+  stopEscapeReadAloud();
+  if (wasSameBtn) return;
+
+  const cleanText = String(text || '').replace(/\s+/g, ' ').trim();
+  if (!audioUrl && !cleanText) return;
+
+  if (btnEl) {
+    activeReadAloudBtn = btnEl;
+    btnEl.classList.add('is-speaking');
+    btnEl.setAttribute('aria-pressed', 'true');
+  }
+
+  if (audioUrl && typeof Audio !== 'undefined') {
+    const audio = new Audio(resolveAudioUrl(audioUrl));
+    audio.volume = 0.96;
+    audio.onended = () => {
+      if (activeReadAloudAudio === audio) stopEscapeReadAloud();
+    };
+    audio.onerror = () => {
+      if (activeReadAloudAudio === audio) {
+        activeReadAloudAudio = null;
+        if (cleanText) speakViaSpeechSynthesis(cleanText);
+        else stopEscapeReadAloud();
+      }
+    };
+    activeReadAloudAudio = audio;
+    audio.play().catch(() => {
+      if (activeReadAloudAudio === audio) {
+        activeReadAloudAudio = null;
+        if (cleanText) speakViaSpeechSynthesis(cleanText);
+        else stopEscapeReadAloud();
+      }
+    });
+    return;
+  }
+
+  speakViaSpeechSynthesis(cleanText);
+}
+
+function speakViaSpeechSynthesis(cleanText) {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+    stopEscapeReadAloud();
+    return;
+  }
+  try {
+    const utter = new SpeechSynthesisUtterance(cleanText);
+    const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+    const ukVoice =
+      voices.find((v) => /en[-_]GB/i.test(v.lang)) ||
+      voices.find((v) => /^en/i.test(v.lang));
+    if (ukVoice) utter.voice = ukVoice;
+    utter.lang = ukVoice?.lang || 'en-GB';
+    utter.rate = 0.96;
+    utter.onend = () => stopEscapeReadAloud();
+    utter.onerror = () => stopEscapeReadAloud();
+    window.speechSynthesis.speak(utter);
+  } catch (_) {
+    stopEscapeReadAloud();
+  }
+}
+
+export function renderSourceReadAloudButtonHTML({
+  targetSelector = '',
+  text = '',
+  audioUrl = '',
+  label = 'Read Aloud',
+} = {}) {
+  return `
+    <button type="button"
+            class="hh-er-read-aloud-btn"
+            data-hh-read-aloud="1"
+            data-target-selector="${escapeHtml(targetSelector)}"
+            data-read-text="${escapeHtml(text)}"
+            data-audio-url="${escapeHtml(audioUrl)}"
+            aria-pressed="false"
+            title="Listen to this primary source read aloud">
+      <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+      <span>${escapeHtml(label)}</span>
+    </button>
+  `;
+}
+
+export function renderGlossaryTermHTML(term, definition) {
+  const safeTerm = escapeHtml(term);
+  const safeDef = escapeHtml(definition);
+  return `<span class="hh-er-glossary-wrap"><button type="button" class="hh-er-glossary-term" data-hh-glossary="1" aria-expanded="false">${safeTerm}</button><span class="hh-er-glossary-pop" role="tooltip"><strong>${safeTerm}:</strong> ${safeDef}</span></span>`;
+}
+
+export function renderEscapeA11yToolbarHTML({
+  bdaMode = false,
+  lineFocus = false,
+  timerHidden = false,
+  showTimerToggle = true,
+} = {}) {
+  const bdaActive = Boolean(bdaMode);
+  const focusActive = Boolean(lineFocus);
+  const timerActive = Boolean(timerHidden);
+  return `
+    <div class="hh-er-a11y-bar" role="toolbar" aria-label="Reading and Focus Options">
+      <button type="button"
+              class="hh-er-a11y-btn ${bdaActive ? 'is-active' : ''}"
+              data-hh-a11y="bda"
+              aria-pressed="${bdaActive}"
+              title="Switch to BDA-compliant Easy Read cream background and clear sans-serif text">
+        <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+        <span>Easy Read</span>
+      </button>
+      <button type="button"
+              class="hh-er-a11y-btn ${focusActive ? 'is-active' : ''}"
+              data-hh-a11y="line-focus"
+              aria-pressed="${focusActive}"
+              title="Highlight the active reading block to reduce screen distraction">
+        <i class="fa-solid fa-align-left" aria-hidden="true"></i>
+        <span>Line Focus</span>
+      </button>
+      ${
+        showTimerToggle
+          ? `<button type="button"
+                     class="hh-er-a11y-btn ${timerActive ? 'is-active' : ''}"
+                     data-hh-a11y="timer"
+                     aria-pressed="${timerActive}"
+                     title="Hide clock pressure and grant extra investigation time">
+               <i class="fa-solid fa-clock" aria-hidden="true"></i>
+               <span>${timerActive ? 'Extra Time On' : 'Hide Timer / Extra Time'}</span>
+             </button>`
+          : ''
+      }
+    </div>
+  `;
+}
+
+export function bindEscapeA11yDelegation(
+  rootEl,
+  { onToggleBda = null, onToggleLineFocus = null, onToggleTimer = null } = {},
+) {
+  if (!rootEl) return;
+
+  const syncButtons = (type, active) => {
+    rootEl.querySelectorAll(`[data-hh-a11y="${type}"]`).forEach((btn) => {
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      if (type === 'timer') {
+        const span = btn.querySelector('span');
+        if (span) span.textContent = active ? 'Extra Time On' : 'Hide Timer / Extra Time';
+      }
+    });
+  };
+
+  const applyFromStorage = () => {
+    const storedBda = readStorageFlag(A11Y_STORAGE_KEYS.bda, false);
+    const storedFocus = readStorageFlag(A11Y_STORAGE_KEYS.lineFocus, false);
+    const storedHideTimer = readStorageFlag(A11Y_STORAGE_KEYS.hideTimer, false);
+    rootEl.classList.toggle('hh-er-bda-mode', storedBda);
+    rootEl.classList.toggle('hh-er-line-focus', storedFocus);
+    syncButtons('bda', storedBda);
+    syncButtons('line-focus', storedFocus);
+    syncButtons('timer', storedHideTimer);
+  };
+
+  applyFromStorage();
+
+  if (rootEl.__hhA11yBound) return;
+  rootEl.__hhA11yBound = true;
+
+  const closeGlossaries = (exceptWrap = null) => {
+    rootEl.querySelectorAll('.hh-er-glossary-wrap.is-open').forEach((wrap) => {
+      if (wrap !== exceptWrap) {
+        wrap.classList.remove('is-open');
+        const btn = wrap.querySelector('[data-hh-glossary]');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  };
+
+  rootEl.addEventListener('click', (e) => {
+    const a11yBtn = e.target.closest('[data-hh-a11y]');
+    if (a11yBtn) {
+      const mode = a11yBtn.getAttribute('data-hh-a11y');
+      if (mode === 'bda') {
+        const next = !rootEl.classList.contains('hh-er-bda-mode');
+        rootEl.classList.toggle('hh-er-bda-mode', next);
+        writeStorageFlag(A11Y_STORAGE_KEYS.bda, next);
+        syncButtons('bda', next);
+        if (typeof onToggleBda === 'function') onToggleBda(next);
+      } else if (mode === 'line-focus') {
+        const next = !rootEl.classList.contains('hh-er-line-focus');
+        rootEl.classList.toggle('hh-er-line-focus', next);
+        writeStorageFlag(A11Y_STORAGE_KEYS.lineFocus, next);
+        syncButtons('line-focus', next);
+        if (typeof onToggleLineFocus === 'function') onToggleLineFocus(next);
+      } else if (mode === 'timer') {
+        const next = a11yBtn.getAttribute('aria-pressed') !== 'true';
+        writeStorageFlag(A11Y_STORAGE_KEYS.hideTimer, next);
+        syncButtons('timer', next);
+        if (typeof onToggleTimer === 'function') onToggleTimer(next);
+      }
+      return;
+    }
+
+    const glossaryBtn = e.target.closest('[data-hh-glossary]');
+    if (glossaryBtn) {
+      const wrap = glossaryBtn.closest('.hh-er-glossary-wrap');
+      if (wrap) {
+        const willOpen = !wrap.classList.contains('is-open');
+        closeGlossaries(wrap);
+        wrap.classList.toggle('is-open', willOpen);
+        glossaryBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      }
+      return;
+    }
+
+    if (!e.target.closest('.hh-er-glossary-wrap')) {
+      closeGlossaries();
+    }
+
+    const readBtn = e.target.closest('[data-hh-read-aloud]');
+    if (readBtn) {
+      const audioUrl = readBtn.getAttribute('data-audio-url') || '';
+      const selector = readBtn.getAttribute('data-target-selector') || '';
+      let text = readBtn.getAttribute('data-read-text') || '';
+      if (!text && selector) {
+        const targetEl = rootEl.querySelector(selector);
+        if (targetEl) text = targetEl.textContent || '';
+      }
+      speakEscapeSourceText(text, { audioUrl, btnEl: readBtn });
+    }
+  });
+
+  rootEl.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeGlossaries();
+    }
+  });
+}
+
+/* ==========================================================================
+   8. EMOTIONALLY SAFE SOFT PACING TIMER
+   ========================================================================== */
+function formatClockMMSS(totalSeconds = 0) {
+  const safe = Math.max(0, Math.floor(Number(totalSeconds) || 0));
+  const mins = Math.floor(safe / 60);
+  const secs = safe % 60;
+  return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+}
+
+export function createSoftPacingTimer({
+  targetMinutes = 20,
+  mode = 'countup',
+  startHidden = false,
+  extraTime = false,
+  onTick = null,
+  onTargetReached = null,
+} = {}) {
+  const targetSec = Math.max(60, Math.round((Number(targetMinutes) || 20) * 60));
+  let elapsedSec = 0;
+  let hidden = Boolean(startHidden || readStorageFlag(A11Y_STORAGE_KEYS.hideTimer, false));
+  let hasExtraTime = Boolean(extraTime || hidden);
+  let targetReachedFired = false;
+  let intervalId = null;
+
+  const getSnapshot = () => {
+    const targetReached = elapsedSec >= targetSec;
+    const remainingSec = Math.max(0, targetSec - elapsedSec);
+    const displaySec = mode === 'target' ? remainingSec : elapsedSec;
+    const formatted = formatClockMMSS(displaySec);
+    const targetMins = Math.round(targetSec / 60);
+    const label = hidden
+      ? 'Timer Hidden • Extra Time'
+      : hasExtraTime
+        ? `Elapsed ${formatClockMMSS(elapsedSec)} • Extra Time`
+        : mode === 'target'
+          ? `Target Window ${formatted}`
+          : `Elapsed ${formatted} • Target ${targetMins}m`;
+    return {
+      elapsedSec,
+      targetSec,
+      hidden,
+      extraTime: hasExtraTime,
+      targetReached,
+      mode,
+      formatted,
+      label,
+    };
+  };
+
+  const start = () => {
+    if (intervalId !== null) return;
+    intervalId = setInterval(() => {
+      elapsedSec += 1;
+      const snap = getSnapshot();
+      if (snap.targetReached && !hasExtraTime && !targetReachedFired) {
+        targetReachedFired = true;
+        if (typeof onTargetReached === 'function') onTargetReached(snap);
+      }
+      if (typeof onTick === 'function') onTick(snap);
+    }, 1000);
+  };
+
+  const pause = () => {
+    if (intervalId !== null) {
+      clearInterval(intervalId);
+      intervalId = null;
+    }
+  };
+
+  const reset = () => {
+    elapsedSec = 0;
+    targetReachedFired = false;
+    if (typeof onTick === 'function') onTick(getSnapshot());
+  };
+
+  const setHidden = (flag) => {
+    hidden = Boolean(flag);
+    hasExtraTime = hidden;
+    writeStorageFlag(A11Y_STORAGE_KEYS.hideTimer, hidden);
+    if (typeof onTick === 'function') onTick(getSnapshot());
+  };
+
+  const toggleHidden = () => {
+    setHidden(!hidden);
+    return hidden;
+  };
+
+  const setExtraTime = (flag) => {
+    hasExtraTime = Boolean(flag);
+    if (typeof onTick === 'function') onTick(getSnapshot());
+  };
+
+  const toggleExtraTime = () => {
+    setExtraTime(!hasExtraTime);
+    return hasExtraTime;
+  };
+
+  const destroy = () => {
+    pause();
+  };
+
+  return {
+    start,
+    pause,
+    reset,
+    setHidden,
+    toggleHidden,
+    setExtraTime,
+    toggleExtraTime,
+    getSnapshot,
+    destroy,
+  };
+}
+
+export function renderSoftPacingClockHTML(snapshot = {}, { allowExtraTimeToggle = true } = {}) {
+  const label = snapshot.label || 'Target 20m';
+  const extraOn = Boolean(snapshot.extraTime || snapshot.hidden);
+  return `
+    <div class="hh-er-soft-clock ${extraOn ? 'is-extra-time' : ''}" aria-live="off">
+      <i class="fa-regular fa-clock" aria-hidden="true"></i>
+      <span>${escapeHtml(label)}</span>
+      ${
+        allowExtraTimeToggle
+          ? `<button type="button"
+                     class="hh-er-soft-clock-btn ${extraOn ? 'is-active' : ''}"
+                     data-hh-timer-extra="1"
+                     aria-pressed="${extraOn}"
+                     title="Grant extra investigation time without timer pressure">
+               ${extraOn ? 'Extra Time Active' : '+ Extra Time'}
+             </button>`
+          : ''
+      }
+    </div>
+  `;
+}
+
+/* ==========================================================================
+   9. NON-PUNITIVE 3-TIER NPC HINT LADDER
+   ========================================================================== */
+export function createThreeTierHintController({
+  stages = {},
+  waitGateSeconds = 45,
+  onUpdate = null,
+} = {}) {
+  const gateSec = Math.max(10, Number(waitGateSeconds) || 45);
+  const store = {};
+
+  const ensureStage = (stageId, label = '') => {
+    if (!store[stageId]) {
+      const cfg = stages[stageId] || {};
+      store[stageId] = {
+        stageId,
+        label: label || cfg.label || stageId,
+        startedAt: 0,
+        lastRevealAt: 0,
+        wrongAttempts: 0,
+        revealedTier: 0,
+        completed: false,
+        completionMode: 'independent',
+        misconceptions: [],
+      };
+    }
+    return store[stageId];
+  };
+
+  Object.keys(stages || {}).forEach((id) => ensureStage(id));
+
+  const computeStageState = (stageId, now = Date.now()) => {
+    const rec = ensureStage(stageId);
+    if (!rec.startedAt) rec.startedAt = now;
+    const elapsedStart = Math.floor((now - rec.startedAt) / 1000);
+    const elapsedSinceReveal = rec.lastRevealAt ? Math.floor((now - rec.lastRevealAt) / 1000) : elapsedStart;
+    const nextTier = rec.revealedTier < 3 ? rec.revealedTier + 1 : null;
+
+    let canRevealNext = false;
+    let waitRemainingSec = 0;
+    if (nextTier === 1) {
+      const unlockedByErr = rec.wrongAttempts >= 1;
+      const unlockedByTime = elapsedStart >= gateSec;
+      canRevealNext = unlockedByErr || unlockedByTime;
+      waitRemainingSec = canRevealNext ? 0 : Math.max(0, gateSec - elapsedStart);
+    } else if (nextTier === 2) {
+      const unlockedByErr = rec.wrongAttempts >= 2;
+      const unlockedByTime = elapsedSinceReveal >= gateSec;
+      canRevealNext = unlockedByErr || unlockedByTime;
+      waitRemainingSec = canRevealNext ? 0 : Math.max(0, gateSec - elapsedSinceReveal);
+    } else if (nextTier === 3) {
+      const unlockedByErr = rec.wrongAttempts >= 3;
+      const unlockedByTime = elapsedSinceReveal >= gateSec;
+      canRevealNext = unlockedByErr || unlockedByTime;
+      waitRemainingSec = canRevealNext ? 0 : Math.max(0, gateSec - elapsedSinceReveal);
+    }
+
+    return {
+      ...rec,
+      misconceptions: [...rec.misconceptions],
+      nextTier,
+      canRevealNext,
+      waitRemainingSec,
+      waitGateSeconds: gateSec,
+    };
+  };
+
+  const enterStage = (stageId, label = '') => {
+    const rec = ensureStage(stageId, label);
+    if (!rec.startedAt) rec.startedAt = Date.now();
+    const state = computeStageState(stageId);
+    if (typeof onUpdate === 'function') onUpdate(state);
+    return state;
+  };
+
+  const recordWrongAttempt = (stageId, misconception = '') => {
+    const rec = ensureStage(stageId);
+    if (!rec.startedAt) rec.startedAt = Date.now();
+    rec.wrongAttempts += 1;
+    const clean = String(misconception || '').trim();
+    if (clean && !rec.misconceptions.includes(clean)) {
+      rec.misconceptions.push(clean);
+    }
+    const state = computeStageState(stageId);
+    if (typeof onUpdate === 'function') onUpdate(state);
+    return state;
+  };
+
+  const revealNextTier = (stageId) => {
+    const state = computeStageState(stageId);
+    if (!state.nextTier || !state.canRevealNext) return state;
+    const rec = ensureStage(stageId);
+    rec.revealedTier = state.nextTier;
+    rec.lastRevealAt = Date.now();
+    const nextState = computeStageState(stageId);
+    if (typeof onUpdate === 'function') onUpdate(nextState);
+    return nextState;
+  };
+
+  const markSolved = (stageId) => {
+    const rec = ensureStage(stageId);
+    rec.completed = true;
+    rec.completionMode =
+      rec.revealedTier === 0
+        ? 'independent'
+        : rec.revealedTier === 1
+          ? 'nudge'
+          : rec.revealedTier === 2
+            ? 'modelled'
+            : 'guided';
+    const state = computeStageState(stageId);
+    if (typeof onUpdate === 'function') onUpdate(state);
+    return state;
+  };
+
+  const getTelemetrySummary = () => {
+    const stageList = Object.values(store).map((rec) => computeStageState(rec.stageId));
+    const independentCount = stageList.filter((s) => s.completed && s.completionMode === 'independent').length;
+    const nudgeCount = stageList.filter((s) => s.completed && s.completionMode === 'nudge').length;
+    const modelledCount = stageList.filter((s) => s.completed && s.completionMode === 'modelled').length;
+    const guidedCount = stageList.filter((s) => s.completed && s.completionMode === 'guided').length;
+    const scaffoldedCount = nudgeCount + modelledCount + guidedCount;
+    const strengths = stageList
+      .filter((s) => s.completed && (s.completionMode === 'independent' || s.completionMode === 'nudge'))
+      .map((s) => s.label);
+    const allMisconceptions = stageList.flatMap((s) => s.misconceptions || []);
+    return {
+      stages: stageList,
+      totalStages: stageList.length,
+      independentCount,
+      nudgeCount,
+      modelledCount,
+      guidedCount,
+      scaffoldedCount,
+      strengths,
+      topMisconception: allMisconceptions[0] || '',
+    };
+  };
+
+  const reset = () => {
+    Object.keys(store).forEach((id) => {
+      store[id].startedAt = 0;
+      store[id].lastRevealAt = 0;
+      store[id].wrongAttempts = 0;
+      store[id].revealedTier = 0;
+      store[id].completed = false;
+      store[id].completionMode = 'independent';
+      store[id].misconceptions = [];
+    });
+  };
+
+  const restoreStage = (stageId, snap = {}) => {
+    const rec = ensureStage(stageId, snap.label || '');
+    rec.startedAt = Number(snap.startedAt) || Date.now();
+    rec.lastRevealAt = Number(snap.lastRevealAt) || 0;
+    rec.wrongAttempts = Math.max(0, Number(snap.wrongAttempts) || 0);
+    rec.revealedTier = Math.max(0, Math.min(3, Number(snap.revealedTier) || 0));
+    rec.completed = Boolean(snap.completed);
+    rec.completionMode = snap.completionMode || 'independent';
+    rec.misconceptions = Array.isArray(snap.misconceptions) ? [...snap.misconceptions] : [];
+  };
+
+  return {
+    enterStage,
+    recordWrongAttempt,
+    getStageState: (stageId) => computeStageState(stageId),
+    revealNextTier,
+    markSolved,
+    getTelemetrySummary,
+    restoreStage,
+    reset,
+  };
+}
+
+export function renderThreeTierHintPanelHTML({
+  stageId,
+  npcName = 'Senior Archivist',
+  npcRole = 'Archive Guide',
+  stageState = {},
+  tiers = {},
+  guidedActionLabel = 'Confirm Guided Link & Unlock Stage',
+  guidedBypassAttr = 'data-hh-guided-unlock',
+} = {}) {
+  const revealedTier = Number(stageState.revealedTier) || 0;
+  const nextTier = stageState.nextTier || null;
+  const canReveal = Boolean(stageState.canRevealNext);
+  const waitSec = Number(stageState.waitRemainingSec) || 0;
+
+  const tierEntries = [
+    { num: 1, title: 'Tier 1 • Heuristic Nudge', text: tiers.tier1 || '' },
+    { num: 2, title: 'Tier 2 • Worked Micro-Example', text: tiers.tier2 || '' },
+    { num: 3, title: 'Tier 3 • Guided Walkthrough', text: tiers.tier3 || '' },
+  ].filter((t) => revealedTier >= t.num && t.text);
+
+  const revealedHTML = tierEntries
+    .map(
+      (t) => `
+      <div class="hh-er-hint-tier is-tier-${t.num}">
+        <div class="hh-er-hint-tier-label">${t.title}</div>
+        <div class="hh-er-hint-tier-text">${t.text}</div>
+      </div>
+    `,
+    )
+    .join('');
+
+  let actionHTML = '';
+  if (nextTier && canReveal) {
+    actionHTML = `
+      <button type="button"
+              class="hh-er-hint-ask-btn"
+              data-hh-hint-reveal="${escapeHtml(stageId)}">
+        <i class="fa-solid fa-compass" aria-hidden="true"></i>
+        <span>Ask ${escapeHtml(npcName)}: Tier ${nextTier} Hint (No Penalty)</span>
+      </button>
+    `;
+  } else if (nextTier && waitSec > 0) {
+    actionHTML = `
+      <div class="hh-er-hint-wait-chip">
+        <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+        <span>Next ${escapeHtml(npcName)} nudge ready in ${waitSec}s (or after checking your answer)</span>
+      </div>
+    `;
+  }
+
+  const guidedBtnHTML =
+    revealedTier >= 3 && !stageState.completed
+      ? `
+      <button type="button"
+              class="hh-er-hint-guided-btn"
+              ${guidedBypassAttr}="${escapeHtml(stageId)}">
+        <i class="fa-solid fa-key" aria-hidden="true"></i>
+        <span>${escapeHtml(guidedActionLabel)}</span>
+      </button>
+    `
+      : '';
+
+  return `
+    <div class="hh-er-hint-desk" aria-label="Archive Guide Scaffolding Desk">
+      <div class="hh-er-hint-head">
+        <div>
+          <span class="hh-er-hint-npc">${escapeHtml(npcName)}</span>
+          <span class="hh-er-hint-role">• ${escapeHtml(npcRole)}</span>
+        </div>
+        <span class="hh-er-hint-badge">Zero-Penalty Support • ${revealedTier}/3</span>
+      </div>
+      ${revealedHTML ? `<div class="hh-er-hint-list">${revealedHTML}</div>` : ''}
+      <div class="hh-er-hint-actions">
+        ${actionHTML}
+        ${guidedBtnHTML}
+      </div>
+    </div>
+  `;
+}
+
+/* ==========================================================================
+   10. ANTI-BRUTE-FORCE DIAGNOSTIC COOLDOWN
+   ========================================================================== */
+export function createDiagnosticCooldown({
+  cooldownSeconds = 6,
+  onTick = null,
+  onReady = null,
+} = {}) {
+  const clampedSeconds = Math.max(5, Math.min(10, Math.round(Number(cooldownSeconds) || 6)));
+  let remaining = 0;
+  let feedback = '';
+  let timerId = null;
+
+  const stopTimer = () => {
+    if (timerId !== null) {
+      clearInterval(timerId);
+      timerId = null;
+    }
+  };
+
+  const trigger = (feedbackMessage = '') => {
+    stopTimer();
+    remaining = clampedSeconds;
+    feedback = String(feedbackMessage || '').trim();
+    if (typeof onTick === 'function') onTick(remaining, feedback);
+    timerId = setInterval(() => {
+      remaining = Math.max(0, remaining - 1);
+      if (typeof onTick === 'function') onTick(remaining, feedback);
+      if (remaining <= 0) {
+        stopTimer();
+        if (typeof onReady === 'function') onReady(feedback);
+      }
+    }, 1000);
+  };
+
+  const reset = () => {
+    stopTimer();
+    remaining = 0;
+    feedback = '';
+  };
+
+  return {
+    trigger,
+    isCoolingDown: () => remaining > 0,
+    getRemainingSeconds: () => remaining,
+    getFeedback: () => feedback,
+    reset,
+    destroy: stopTimer,
+  };
+}
+
+export function renderDiagnosticCooldownHTML({
+  remainingSec = 0,
+  feedbackMessage = '',
+  heading = 'Pause & Check the Evidence',
+} = {}) {
+  const sec = Math.max(0, Math.ceil(Number(remainingSec) || 0));
+  const msg = String(feedbackMessage || '').trim();
+  if (sec <= 0 && !msg) return '';
+  return `
+    <div class="hh-er-cooldown-box" role="status" aria-live="polite">
+      <div class="hh-er-cooldown-head">
+        <span><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i> ${escapeHtml(heading)}</span>
+        ${sec > 0 ? `<span class="hh-er-cooldown-pill">Ready to retry in ${sec}s</span>` : ''}
+      </div>
+      ${msg ? `<div class="hh-er-cooldown-msg">${escapeHtml(msg)}</div>` : ''}
+    </div>
+  `;
+}
+
+/* ==========================================================================
+   11. MANDATORY 4-STEP AUTOMATED POST-ESCAPE SELF-DEBRIEF
+   ========================================================================== */
+const COMPLETION_LABELS = {
+  independent: { text: 'Solved Independently', cls: 'is-independent' },
+  nudge: { text: 'Archivist Nudge', cls: 'is-nudge' },
+  modelled: { text: 'Worked Example', cls: 'is-modelled' },
+  guided: { text: 'Guided Walkthrough', cls: 'is-guided' },
+};
+
+export function renderAutomatedSelfDebriefHTML({
+  title = 'Historian’s Case Report',
+  stageMode = 'gcse',
+  telemetry = {},
+  evidenceLocker = [],
+  beyondTheRoom = '',
+  coldTransfer = {},
+  revisionCard = {},
+  verificationPhrase = '',
+  verificationSlotLabel = 'OFFICIAL ESCAPE VERIFICATION PHRASE',
+  savedResponse = '',
+  selectedChoice = '',
+  submitted = false,
+  selfChecks = [],
+} = {}) {
+  const isGcse = String(stageMode).toLowerCase() !== 'ks3';
+  const stageRows = Array.isArray(telemetry.stages) ? telemetry.stages : [];
+  const strengthsText =
+    Array.isArray(telemetry.strengths) && telemetry.strengths.length > 0
+      ? `Strong independent/scaffolded reasoning on: ${telemetry.strengths.join(', ')}.`
+      : 'Completed the full historical investigation and reviewed every evidence file.';
+  const misconceptionText = telemetry.topMisconception
+    ? `Check again: ${telemetry.topMisconception}`
+    : 'No repeated misconception flags recorded across your investigation.';
+
+  const masteryStripHTML = stageRows.length
+    ? `
+      <div class="hh-er-mastery-strip">
+        ${stageRows
+          .map((s) => {
+            const meta = COMPLETION_LABELS[s.completionMode] || COMPLETION_LABELS.independent;
+            return `
+              <div class="hh-er-mastery-chip ${meta.cls}">
+                <span class="hh-er-mastery-stage">${escapeHtml(s.label || s.stageId)}</span>
+                <span class="hh-er-mastery-mode">${meta.text}</span>
+              </div>
+            `;
+          })
+          .join('')}
+      </div>
+    `
+    : '';
+
+  const lockerHTML = (Array.isArray(evidenceLocker) ? evidenceLocker : [])
+    .map(
+      (item) => `
+      <div class="hh-er-locker-card">
+        <div class="hh-er-locker-top">
+          <span class="hh-er-locker-stage">${escapeHtml(item.stageLabel || '')}</span>
+          ${
+            isGcse && item.aoTag
+              ? `<span class="hh-er-locker-ao">${escapeHtml(item.aoTag)}</span>`
+              : !isGcse
+                ? `<span class="hh-er-locker-ao">How Historians Know</span>`
+                : ''
+          }
+        </div>
+        <div class="hh-er-locker-line"><strong>Substantive Knowledge:</strong> ${escapeHtml(item.substantive || '')}</div>
+        <div class="hh-er-locker-line"><strong>Disciplinary Habit:</strong> ${escapeHtml(item.disciplinary || '')}</div>
+      </div>
+    `,
+    )
+    .join('');
+
+  const isRankJustify = coldTransfer.type === 'rank_justify';
+  const startersHTML =
+    Array.isArray(coldTransfer.sentenceStarters) && coldTransfer.sentenceStarters.length > 0
+      ? `
+      <div class="hh-er-starter-row">
+        <span class="hh-er-starter-label">Optional starters:</span>
+        ${coldTransfer.sentenceStarters
+          .map(
+            (st) =>
+              `<button type="button" class="hh-er-starter-pill" data-hh-debrief-starter="${escapeHtml(st)}">${escapeHtml(st)}</button>`,
+          )
+          .join('')}
+      </div>
+    `
+      : '';
+
+  const rankOptionsHTML =
+    isRankJustify && Array.isArray(coldTransfer.options)
+      ? `
+      <div class="hh-er-rank-options">
+        ${coldTransfer.options
+          .map((opt) => {
+            const val = typeof opt === 'string' ? opt : opt.value || opt.label || '';
+            const lbl = typeof opt === 'string' ? opt : opt.label || opt.value || '';
+            const checked = selectedChoice === val ? 'checked' : '';
+            return `
+              <label class="hh-er-rank-option ${checked ? 'is-selected' : ''}">
+                <input type="radio" name="hh-er-cold-choice" value="${escapeHtml(val)}" ${checked} />
+                <span>${escapeHtml(lbl)}</span>
+              </label>
+            `;
+          })
+          .join('')}
+      </div>
+    `
+      : '';
+
+  const checkPrompts = Array.isArray(coldTransfer.selfCheckPrompts)
+    ? coldTransfer.selfCheckPrompts
+    : [
+        'Did you explain what the source or event reveals in context?',
+        'Did you back up your claim with one specific historical detail?',
+      ];
+
+  const modelRevealHTML = submitted
+    ? `
+      <div class="hh-er-model-box">
+        <div class="hh-er-model-kicker">Model Historian’s Response</div>
+        <div class="hh-er-model-text">${escapeHtml(coldTransfer.modelAnswer || '')}</div>
+        <div class="hh-er-selfcheck-list">
+          ${checkPrompts
+            .map((promptText, idx) => {
+              const checked = Boolean(selfChecks[idx]);
+              return `
+                <label class="hh-er-selfcheck-item ${idx % 2 === 0 ? 'is-tone-a' : 'is-tone-b'} ${checked ? 'is-checked' : ''}">
+                  <input type="checkbox" data-hh-debrief-check="${idx}" ${checked ? 'checked' : ''} />
+                  <span>${escapeHtml(promptText)}</span>
+                </label>
+              `;
+            })
+            .join('')}
+        </div>
+      </div>
+    `
+    : '';
+
+  const factsHTML = (Array.isArray(revisionCard.facts) ? revisionCard.facts : [])
+    .map((f) => `<li>${escapeHtml(f)}</li>`)
+    .join('');
+
+  const codeCardHTML = verificationPhrase
+    ? renderWorkbookCodeCardHTML({
+        slotLabel: verificationSlotLabel,
+        phrase: verificationPhrase,
+      })
+    : '';
+
+  return `
+    <section class="hh-er-debrief-shell" aria-label="${escapeHtml(title)}">
+      <div class="hh-er-debrief-banner">
+        <div class="hh-er-debrief-kicker">FILING THE HISTORIAN’S REPORT • AUTOMATED SELF-DEBRIEF</div>
+        <h2 class="hh-er-debrief-title">${escapeHtml(title)}</h2>
+      </div>
+
+      <div class="hh-er-debrief-step">
+        <div class="hh-er-debrief-step-head">Step 1 — Mastery Profile</div>
+        ${masteryStripHTML}
+        <div class="hh-er-telemetry-notes">
+          <div class="hh-er-telemetry-ok"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> ${escapeHtml(strengthsText)}</div>
+          <div class="hh-er-telemetry-flag"><i class="fa-solid fa-flag" aria-hidden="true"></i> ${escapeHtml(misconceptionText)}</div>
+        </div>
+      </div>
+
+      <div class="hh-er-debrief-step">
+        <div class="hh-er-debrief-step-head">Step 2 — Evidence Locker Replay &amp; Beyond the Room</div>
+        <div class="hh-er-locker-grid">${lockerHTML}</div>
+        ${
+          beyondTheRoom
+            ? `<div class="hh-er-beyond-box"><strong>Beyond the Room:</strong> ${escapeHtml(beyondTheRoom)}</div>`
+            : ''
+        }
+      </div>
+
+      <div class="hh-er-debrief-step">
+        <div class="hh-er-debrief-step-head">Step 3 — Cold-Transfer Check (Step Out of the Archive)</div>
+        <p class="hh-er-transfer-prompt">${escapeHtml(coldTransfer.prompt || '')}</p>
+        <form class="hh-er-transfer-form" data-hh-debrief-form="1">
+          ${rankOptionsHTML}
+          ${startersHTML}
+          <textarea class="hh-er-transfer-textarea"
+                    name="hh-er-cold-response"
+                    rows="3"
+                    placeholder="${escapeHtml(
+                      isRankJustify
+                        ? 'Write one clear sentence explaining your choice...'
+                        : 'Write two concise sentences in plain historical English...',
+                    )}">${escapeHtml(savedResponse)}</textarea>
+          <div class="hh-er-transfer-actions">
+            <button type="submit" class="hh-er-debrief-submit-btn" data-hh-debrief-submit="1">
+              ${submitted ? 'Update & Compare Model Answer' : 'Submit & Compare Model Answer'}
+            </button>
+          </div>
+        </form>
+        ${modelRevealHTML}
+      </div>
+
+      <div class="hh-er-debrief-step">
+        <div class="hh-er-debrief-step-head">Step 4 — Portable Case File Revision Card</div>
+        <div class="hh-er-revision-card" data-hh-revision-card="1">
+          <ul class="hh-er-revision-facts">${factsHTML}</ul>
+          ${
+            revisionCard.disciplinaryRule
+              ? `<div class="hh-er-revision-rule"><strong>Key Historical Rule:</strong> ${escapeHtml(revisionCard.disciplinaryRule)}</div>`
+              : ''
+          }
+          ${
+            savedResponse || selectedChoice
+              ? `<div class="hh-er-revision-pupil"><strong>Your Takeaway:</strong> ${escapeHtml(
+                  [selectedChoice, savedResponse].filter(Boolean).join(' — '),
+                )}</div>`
+              : ''
+          }
+        </div>
+        ${codeCardHTML}
+        <div class="hh-er-revision-actions">
+          <button type="button" class="hh-er-debrief-action-btn" data-hh-debrief-copy="1">
+            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+            <span>Copy Revision Card</span>
+          </button>
+          <button type="button" class="hh-er-debrief-action-btn" data-hh-debrief-print="1">
+            <i class="fa-solid fa-print" aria-hidden="true"></i>
+            <span>Print Revision Card</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+export function bindAutomatedSelfDebrief(
+  rootEl,
+  {
+    onSubmitColdTransfer = null,
+    onToggleSelfCheck = null,
+    buildRevisionCardText = null,
+    buildPrintableHTML = null,
+  } = {},
+) {
+  if (!rootEl || rootEl.__hhDebriefBound) return;
+  rootEl.__hhDebriefBound = true;
+
+  rootEl.addEventListener('click', (e) => {
+    const starterBtn = e.target.closest('[data-hh-debrief-starter]');
+    if (starterBtn) {
+      const starter = starterBtn.getAttribute('data-hh-debrief-starter') || '';
+      const textarea = rootEl.querySelector('.hh-er-transfer-textarea');
+      if (textarea) {
+        const cur = textarea.value.trim();
+        textarea.value = cur ? `${cur} ${starter}` : `${starter} `;
+        textarea.focus();
+      }
+      return;
+    }
+
+    const copyBtn = e.target.closest('[data-hh-debrief-copy]');
+    if (copyBtn) {
+      const cardEl = rootEl.querySelector('[data-hh-revision-card]');
+      const text =
+        typeof buildRevisionCardText === 'function'
+          ? buildRevisionCardText()
+          : (cardEl?.innerText || '').trim();
+      if (text) {
+        const labelEl = copyBtn.querySelector('span');
+        const confirmCopied = () => {
+          if (labelEl) {
+            const orig = labelEl.textContent;
+            labelEl.textContent = 'Copied!';
+            setTimeout(() => {
+              labelEl.textContent = orig || 'Copy Revision Card';
+            }, 1800);
+          }
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(confirmCopied).catch(() => {});
+        } else {
+          try {
+            const tmp = document.createElement('textarea');
+            tmp.value = text;
+            tmp.style.position = 'fixed';
+            tmp.style.opacity = '0';
+            document.body.appendChild(tmp);
+            tmp.select();
+            document.execCommand('copy');
+            tmp.remove();
+            confirmCopied();
+          } catch (_) {}
+        }
+      }
+      return;
+    }
+
+    const printBtn = e.target.closest('[data-hh-debrief-print]');
+    if (printBtn) {
+      const cardEl = rootEl.querySelector('[data-hh-revision-card]');
+      const html =
+        typeof buildPrintableHTML === 'function'
+          ? buildPrintableHTML()
+          : `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The History Revision Hub — Case File Revision Card</title><style>body{font-family:Arial,sans-serif;color:#1e293b;padding:28px;line-height:1.55;}h1{font-size:20px;margin:0 0 12px;}li{margin-bottom:6px;}</style></head><body><h1>The History Revision Hub — Case File Revision Card</h1>${cardEl ? cardEl.innerHTML : ''}<script>window.print();</script></body></html>`;
+      const win = window.open('', '_blank', 'width=760,height=640');
+      if (win) {
+        win.document.open();
+        win.document.write(html);
+        win.document.close();
+      }
+    }
+  });
+
+  rootEl.addEventListener('submit', (e) => {
+    const form = e.target.closest('[data-hh-debrief-form]');
+    if (!form) return;
+    e.preventDefault();
+    const textarea = form.querySelector('.hh-er-transfer-textarea');
+    const selectedRadio = form.querySelector('input[name="hh-er-cold-choice"]:checked');
+    const responseText = textarea ? textarea.value.trim() : '';
+    const choiceVal = selectedRadio ? selectedRadio.value : '';
+    if (typeof onSubmitColdTransfer === 'function') {
+      onSubmitColdTransfer({ responseText, selectedChoice: choiceVal });
+    }
+  });
+
+  rootEl.addEventListener('change', (e) => {
+    const chk = e.target.closest('[data-hh-debrief-check]');
+    if (chk && typeof onToggleSelfCheck === 'function') {
+      const idx = Number(chk.getAttribute('data-hh-debrief-check'));
+      onToggleSelfCheck(idx, Boolean(chk.checked));
+    }
+  });
 }

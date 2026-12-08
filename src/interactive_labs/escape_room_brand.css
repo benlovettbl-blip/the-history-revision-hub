@@ -13,9 +13,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
-  padding: 7px 14px;
+  padding: 5px 12px;
   background: linear-gradient(90deg, #090e1a 0%, #0f172a 55%, #172033 100%);
   border-bottom: 1.5px solid rgba(245, 158, 11, 0.45);
   color: #f8fafc;
@@ -98,7 +98,7 @@
 .hh-er-brand-right {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   flex-wrap: wrap;
 }
 
@@ -806,5 +806,809 @@
   }
   .hh-er-lock-pips {
     flex-wrap: wrap;
+  }
+}
+
+/* ==========================================================================
+   v4 GOLD STANDARD: SEND / BDA EASY-READ, LINE FOCUS, GLOSSARY & READ ALOUD
+   ========================================================================== */
+.hh-er-a11y-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hh-er-a11y-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  background: rgba(15, 23, 42, 0.85);
+  color: #e2e8f0;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.hh-er-a11y-btn:hover {
+  border-color: #fbbf24;
+  color: #fef3c7;
+}
+
+.hh-er-a11y-btn.is-active {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #0f172a;
+}
+
+.hh-er-read-aloud-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid rgba(56, 189, 248, 0.55);
+  background: rgba(14, 116, 144, 0.22);
+  color: #e0f2fe;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hh-er-read-aloud-btn:hover {
+  background: rgba(14, 116, 144, 0.38);
+}
+
+.hh-er-read-aloud-btn.is-speaking {
+  background: #0284c7;
+  border-color: #bae6fd;
+  color: #ffffff;
+}
+
+.hh-er-glossary-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.hh-er-glossary-term {
+  appearance: none;
+  background: none;
+  border: none;
+  border-bottom: 2px dotted #fbbf24;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  padding: 0 1px;
+  cursor: pointer;
+}
+
+.hh-er-glossary-pop {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: calc(100% + 6px);
+  bottom: auto;
+  min-width: 220px;
+  max-width: 300px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: #0f172a;
+  border: 1.5px solid #fbbf24;
+  color: #f8fafc;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: left;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
+  z-index: 60;
+}
+
+.hh-er-glossary-wrap.is-open .hh-er-glossary-pop {
+  display: block;
+}
+
+/* BDA (2023) Easy-Read Mode: Low-glare cream, >=16px clean sans-serif, 1.58 line-height, ragged right */
+.hh-er-bda-mode {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  text-align: left !important;
+}
+
+.hh-er-bda-mode p,
+.hh-er-bda-mode li,
+.hh-er-bda-mode blockquote,
+.hh-er-bda-mode .hh-er-task-what,
+.hh-er-bda-mode .hh-er-task-why,
+.hh-er-bda-mode .hh-er-cinema-narration,
+.hh-er-bda-mode .hh-er-hint-tier-text,
+.hh-er-bda-mode .hh-er-locker-line,
+.hh-er-bda-mode .hh-er-beyond-box,
+.hh-er-bda-mode .hh-er-transfer-prompt,
+.hh-er-bda-mode .hh-er-model-text {
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  font-size: max(16px, 1rem) !important;
+  line-height: 1.58 !important;
+  text-align: left !important;
+  letter-spacing: 0.01em;
+}
+
+.hh-er-bda-mode .hh-er-cinema-embers,
+.hh-er-bda-mode .hh-er-cinema-bg-blur {
+  display: none !important;
+  animation: none !important;
+}
+
+.hh-er-bda-mode .hh-er-prologue-stage,
+.hh-er-bda-mode .hh-er-cinema-canvas {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+}
+
+.hh-er-bda-mode .hh-er-cinema-heading,
+.hh-er-bda-mode .hh-er-cinema-narration,
+.hh-er-bda-mode .hh-er-cinema-credit {
+  color: #1e293b !important;
+}
+
+.hh-er-bda-mode .hh-er-task-banner,
+.hh-er-bda-mode .hh-er-hint-desk,
+.hh-er-bda-mode .hh-er-hint-tier,
+.hh-er-bda-mode .hh-er-casefile-bar,
+.hh-er-bda-mode .hh-er-casefile-slot,
+.hh-er-bda-mode .hh-er-debrief-shell,
+.hh-er-bda-mode .hh-er-debrief-step,
+.hh-er-bda-mode .hh-er-locker-card,
+.hh-er-bda-mode .hh-er-revision-card,
+.hh-er-bda-mode .hh-er-model-box {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #94a3b8 !important;
+}
+
+.hh-er-bda-mode .hh-er-task-what,
+.hh-er-bda-mode .hh-er-task-why,
+.hh-er-bda-mode .hh-er-task-kicker,
+.hh-er-bda-mode .hh-er-casefile-slot-title,
+.hh-er-bda-mode .hh-er-casefile-slot-sub,
+.hh-er-bda-mode .hh-er-hint-npc,
+.hh-er-bda-mode .hh-er-hint-tier-label,
+.hh-er-bda-mode .hh-er-hint-tier-text,
+.hh-er-bda-mode .hh-er-debrief-title,
+.hh-er-bda-mode .hh-er-debrief-step-head,
+.hh-er-bda-mode .hh-er-locker-stage,
+.hh-er-bda-mode .hh-er-locker-line,
+.hh-er-bda-mode .hh-er-beyond-box,
+.hh-er-bda-mode .hh-er-transfer-prompt,
+.hh-er-bda-mode .hh-er-model-text {
+  color: #1e293b !important;
+}
+
+.hh-er-bda-mode .hh-er-glossary-term {
+  border-bottom-color: #b45309;
+  color: #0f172a;
+}
+
+.hh-er-bda-mode .hh-er-glossary-pop {
+  background: #fffbeb;
+  color: #1e293b;
+  border-color: #b45309;
+}
+
+.hh-er-bda-mode .hh-er-mastery-chip,
+.hh-er-bda-mode .hh-er-rank-option,
+.hh-er-bda-mode .hh-er-beyond-box,
+.hh-er-bda-mode .hh-er-cooldown-box,
+.hh-er-bda-mode .hh-er-hint-wait-chip,
+.hh-er-bda-mode .hh-er-starter-pill,
+.hh-er-bda-mode .hh-er-debrief-action-btn,
+.hh-er-bda-mode .hh-er-hint-ask-btn,
+.hh-er-bda-mode .hh-er-hint-guided-btn,
+.hh-er-bda-mode .hh-er-read-aloud-btn {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+
+.hh-er-bda-mode .hh-er-mastery-stage,
+.hh-er-bda-mode .hh-er-mastery-mode,
+.hh-er-bda-mode .hh-er-revision-rule,
+.hh-er-bda-mode .hh-er-revision-pupil,
+.hh-er-bda-mode .hh-er-revision-facts,
+.hh-er-bda-mode .hh-er-telemetry-ok,
+.hh-er-bda-mode .hh-er-telemetry-flag,
+.hh-er-bda-mode .hh-er-starter-label,
+.hh-er-bda-mode .hh-er-model-kicker,
+.hh-er-bda-mode .hh-er-debrief-kicker,
+.hh-er-bda-mode .hh-er-locker-ao,
+.hh-er-bda-mode .hh-er-cooldown-head,
+.hh-er-bda-mode .hh-er-cooldown-msg {
+  color: #0f172a !important;
+}
+
+/* ADHD Line Focus Mode */
+.hh-er-line-focus .hh-er-debrief-step,
+.hh-er-line-focus .hh-er-hint-tier,
+.hh-er-line-focus .hh-er-locker-card,
+.hh-er-line-focus .hh-er-task-banner {
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.hh-er-line-focus:has(.hh-er-debrief-step:hover) .hh-er-debrief-step:not(:hover) {
+  opacity: 0.58;
+}
+
+.hh-er-line-focus .hh-er-debrief-step:hover,
+.hh-er-line-focus .hh-er-hint-tier:hover,
+.hh-er-line-focus .hh-er-locker-card:hover {
+  border-left: 4px solid #f59e0b !important;
+  opacity: 1 !important;
+}
+
+/* ==========================================================================
+   EMOTIONALLY SAFE SOFT PACING CLOCK
+   ========================================================================== */
+.hh-er-soft-clock {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(30, 41, 59, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  color: #e2e8f0;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.hh-er-soft-clock.is-extra-time {
+  background: rgba(6, 78, 59, 0.55);
+  border-color: rgba(52, 211, 153, 0.55);
+  color: #d1fae5;
+}
+
+.hh-er-soft-clock-btn {
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  background: rgba(245, 158, 11, 0.14);
+  color: #fde68a;
+  font-size: 0.68rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hh-er-soft-clock-btn.is-active {
+  background: #10b981;
+  border-color: #a7f3d0;
+  color: #022c22;
+}
+
+/* ==========================================================================
+   3-TIER NPC HINT DESK & ANTI-BRUTE-FORCE DIAGNOSTIC COOLDOWN
+   ========================================================================== */
+.hh-er-hint-desk {
+  background: rgba(15, 23, 42, 0.94);
+  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.hh-er-hint-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hh-er-hint-npc {
+  font-size: 0.82rem;
+  font-weight: 900;
+  color: #fde047;
+}
+
+.hh-er-hint-role {
+  font-size: 0.74rem;
+  color: #cbd5e1;
+  margin-left: 4px;
+}
+
+.hh-er-hint-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(6, 78, 59, 0.45);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #a7f3d0;
+}
+
+.hh-er-hint-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.hh-er-hint-tier {
+  background: rgba(30, 41, 59, 0.85);
+  border-left: 3.5px solid #fbbf24;
+  border-radius: 8px;
+  padding: 8px 11px;
+}
+
+.hh-er-hint-tier.is-tier-2 {
+  border-left-color: #38bdf8;
+}
+
+.hh-er-hint-tier.is-tier-3 {
+  border-left-color: #34d399;
+}
+
+.hh-er-hint-tier-label {
+  font-size: 0.7rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fde68a;
+  margin-bottom: 3px;
+}
+
+.hh-er-hint-tier-text {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: #f1f5f9;
+}
+
+.hh-er-hint-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hh-er-hint-ask-btn,
+.hh-er-hint-guided-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  border: 1.5px solid #fbbf24;
+  background: rgba(245, 158, 11, 0.18);
+  color: #fef3c7;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hh-er-hint-guided-btn {
+  border-color: #34d399;
+  background: rgba(5, 150, 105, 0.28);
+  color: #d1fae5;
+}
+
+.hh-er-hint-wait-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  color: #cbd5e1;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: rgba(30, 41, 59, 0.7);
+}
+
+.hh-er-cooldown-box {
+  background: rgba(120, 53, 15, 0.35);
+  border: 1.5px solid #f59e0b;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-top: 8px;
+}
+
+.hh-er-cooldown-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  font-weight: 900;
+  color: #fde68a;
+  margin-bottom: 4px;
+}
+
+.hh-er-cooldown-pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #0f172a;
+  border: 1px solid #fbbf24;
+  font-size: 0.72rem;
+}
+
+.hh-er-cooldown-msg {
+  font-size: 0.86rem;
+  line-height: 1.48;
+  color: #fef3c7;
+}
+
+/* ==========================================================================
+   4-STEP AUTOMATED POST-ESCAPE SELF-DEBRIEF
+   ========================================================================== */
+.hh-er-debrief-shell {
+  background: #0f172a;
+  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  border-radius: 14px;
+  padding: 18px;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.hh-er-debrief-banner {
+  border-bottom: 1px solid rgba(245, 158, 11, 0.28);
+  padding-bottom: 10px;
+}
+
+.hh-er-debrief-kicker {
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fbbf24;
+}
+
+.hh-er-debrief-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: #fef3c7;
+  margin: 4px 0 0;
+}
+
+.hh-er-debrief-step {
+  background: rgba(30, 41, 59, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 11px;
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.hh-er-debrief-step-head {
+  font-size: 0.82rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fde047;
+}
+
+.hh-er-mastery-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 8px;
+}
+
+.hh-er-mastery-chip {
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(15, 23, 42, 0.78);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hh-er-mastery-chip.is-independent {
+  border-color: #34d399;
+}
+
+.hh-er-mastery-chip.is-nudge,
+.hh-er-mastery-chip.is-modelled {
+  border-color: #38bdf8;
+}
+
+.hh-er-mastery-chip.is-guided {
+  border-color: #fbbf24;
+}
+
+.hh-er-mastery-stage {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.hh-er-mastery-mode {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #cbd5e1;
+}
+
+.hh-er-telemetry-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.hh-er-telemetry-ok {
+  color: #a7f3d0;
+}
+
+.hh-er-telemetry-flag {
+  color: #fde68a;
+}
+
+.hh-er-locker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 9px;
+}
+
+.hh-er-locker-card {
+  background: rgba(15, 23, 42, 0.82);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 9px;
+  padding: 10px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hh-er-locker-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hh-er-locker-stage {
+  font-size: 0.78rem;
+  font-weight: 900;
+  color: #fef3c7;
+}
+
+.hh-er-locker-ao {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  color: #fde68a;
+}
+
+.hh-er-locker-line {
+  font-size: 0.82rem;
+  line-height: 1.48;
+  color: #e2e8f0;
+}
+
+.hh-er-beyond-box {
+  background: rgba(30, 58, 138, 0.28);
+  border-left: 3.5px solid #60a5fa;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: #e0f2fe;
+}
+
+.hh-er-transfer-prompt {
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0;
+  color: #f8fafc;
+}
+
+.hh-er-transfer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.hh-er-rank-options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hh-er-rank-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(15, 23, 42, 0.72);
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.hh-er-rank-option.is-selected {
+  border-color: #fbbf24;
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.hh-er-starter-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hh-er-starter-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #cbd5e1;
+}
+
+.hh-er-starter-pill {
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  background: rgba(15, 23, 42, 0.85);
+  color: #fde68a;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hh-er-transfer-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 9px;
+  border: 1.5px solid rgba(251, 191, 36, 0.5);
+  background: #1e293b;
+  color: #f8fafc;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 10px 12px;
+}
+
+.hh-er-bda-mode .hh-er-transfer-textarea {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+
+.hh-er-debrief-submit-btn,
+.hh-er-debrief-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border-radius: 9px;
+  border: 1.5px solid #fbbf24;
+  background: #f59e0b;
+  color: #0f172a;
+  font-size: 0.84rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.hh-er-debrief-action-btn {
+  background: rgba(30, 41, 59, 0.9);
+  color: #fef3c7;
+}
+
+.hh-er-model-box {
+  background: rgba(6, 78, 59, 0.25);
+  border: 1.5px solid #34d399;
+  border-radius: 10px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hh-er-model-kicker {
+  font-size: 0.74rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #6ee7b7;
+}
+
+.hh-er-model-text {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #ecfdf5;
+}
+
+.hh-er-selfcheck-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hh-er-selfcheck-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.hh-er-selfcheck-item.is-tone-a {
+  background: rgba(14, 116, 144, 0.26);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.hh-er-selfcheck-item.is-tone-b {
+  background: rgba(146, 64, 14, 0.26);
+  border: 1px solid rgba(251, 191, 36, 0.4);
+}
+
+.hh-er-revision-card {
+  background: rgba(15, 23, 42, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  border-radius: 10px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.hh-er-revision-facts {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.hh-er-revision-rule,
+.hh-er-revision-pupil {
+  font-size: 0.84rem;
+  line-height: 1.48;
+  color: #e2e8f0;
+}
+
+.hh-er-revision-actions {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .hh-er-debrief-shell {
+    padding: 12px;
+  }
+  .hh-er-mastery-strip,
+  .hh-er-locker-grid {
+    grid-template-columns: 1fr;
+  }
+  .hh-er-a11y-bar {
+    width: 100%;
+  }
+  .hh-er-debrief-submit-btn,
+  .hh-er-debrief-action-btn {
+    width: 100%;
+    justify-content: center;
   }
 }
