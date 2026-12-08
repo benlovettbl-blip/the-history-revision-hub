@@ -86,6 +86,27 @@ async function main() {
     assert(unitPool.length >= 6, `Expected >= 6 spellable terms in ${unitId}, found ${unitPool.length}`);
   }
 
+  // 2b. Validate full adapter pool on data/medieval_england.json
+  const adapterUrl = pathToFileURL(
+    path.resolve(__dirname, '../src/arcade/arcade_data_adapter.js'),
+  ).href;
+  const adapter = await import(adapterUrl);
+  const medievalData = JSON.parse(
+    fs.readFileSync(path.resolve(__dirname, '../data/medieval_england.json'), 'utf8'),
+  );
+  const medievalPools = adapter.buildArcadePools(medievalData, 'medieval_england', 'all');
+  const medForge = medievalPools.lexiconForgePool || [];
+  assert(medForge.length >= 15, `Expected >= 15 terms in medieval_england, found ${medForge.length}`);
+  let authenticClozeCount = 0;
+  for (const w of medForge) {
+    assert(w.chunks.length >= 3, `${w.term}: expected >= 3 chunks, got ${w.chunks.length}`);
+    assert(!/\s/.test(w.tricky_span.text) && w.tricky_span.text.length >= 2, `${w.term}: invalid tricky_span "${w.tricky_span.text}"`);
+    if (!w.context_cloze.startsWith('Key term:')) authenticClozeCount += 1;
+    passed += 1;
+  }
+  const clozePct = Math.round((authenticClozeCount / medForge.length) * 100);
+  assert(clozePct >= 70, `Expected >= 70% authentic context clozes in medieval_england, got ${clozePct}%`);
+
   // 3. Spaced-Mastery Scheduler Tests
   const gcseCfg = getCohortConfig('weimar_nazi_germany', false);
   assert.strictEqual(gcseCfg.defaultStartStage, 4, 'GCSE starts at Diagnostic Pre-Check Stage 4');

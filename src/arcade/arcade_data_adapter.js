@@ -1993,21 +1993,54 @@ function buildDominoPool(
   });
 }
 
-function findNarrativeContextSentence(lesson, targetTerm) {
+function findNarrativeContextSentence(lesson, targetTerm, originalTerm = '') {
   if (!lesson || !targetTerm) return '';
-  const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
-  const escaped = String(targetTerm).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const termRe = new RegExp(`\\b${escaped}\\b`, 'i');
 
-  for (const blk of blocks) {
-    const plain = stripCleanText(blk?.text || '');
-    if (!plain || !termRe.test(plain)) continue;
-    const sentences = plain
+  const splitSentencesClean = (rawText) =>
+    stripCleanText(rawText)
       .replace(/(\d)\.(\d)/g, '$1_DOT_$2')
       .split(/(?<=[.!?])\s+/)
       .map((s) => s.replace(/_DOT_/g, '.').trim());
-    const hit = sentences.find((s) => s.length >= 24 && s.length <= 220 && termRe.test(s));
-    if (hit) return hit;
+
+  const candidateWords = [];
+  if (targetTerm.includes(' ')) {
+    targetTerm
+      .split(/\s+/)
+      .filter((w) => w.length >= 4)
+      .forEach((w) => candidateWords.push(w));
+  }
+  candidateWords.unshift(targetTerm);
+  if (originalTerm && originalTerm !== targetTerm) candidateWords.push(originalTerm);
+
+  const wordPatterns = candidateWords.map((w) => {
+    const esc = String(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(`\\b${esc}(?:s|es)?\\b`, 'i');
+  });
+
+  // 1. Check lesson.vocab_cloze_text first (pre-written unit vocabulary cloze passages)
+  if (lesson.vocab_cloze_text) {
+    const clozeSentences = splitSentencesClean(lesson.vocab_cloze_text);
+    for (const re of wordPatterns) {
+      const hit = clozeSentences.find((s) => {
+        const unbracketed = s.replace(/[\[\]]/g, '');
+        return unbracketed.length >= 24 && unbracketed.length <= 280 && re.test(unbracketed);
+      });
+      if (hit) {
+        return hit.replace(/[\[\]]/g, '');
+      }
+    }
+  }
+
+  // 2. Fall back to lesson.narrative_blocks
+  const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
+  for (const blk of blocks) {
+    const plain = stripCleanText(blk?.text || '');
+    if (!plain) continue;
+    const sentences = splitSentencesClean(plain);
+    for (const re of wordPatterns) {
+      const hit = sentences.find((s) => s.length >= 24 && s.length <= 280 && re.test(s));
+      if (hit) return hit;
+    }
   }
   return '';
 }
@@ -2029,23 +2062,25 @@ function buildLexiconForgePool(
         const rawTerm = stripCleanText(v.term || v.word || '');
         const coreTerm = extractCoreKeyword(rawTerm, true);
         if (!coreTerm) return;
-        const lowKey = coreTerm.toLowerCase();
-        if (seenTerms.has(lowKey)) return;
 
         const def = stripCleanText(v.definition || v.def || '');
-        const contextSentence = findNarrativeContextSentence(lesson, coreTerm);
+        const contextSentence = findNarrativeContextSentence(lesson, coreTerm, rawTerm);
         const item = analyzeSpellingTerm({
           id: generateQuestionId(unitId, lTitle, `lf_${coreTerm}`),
           term: rawTerm,
           coreTerm,
           definition: def,
           syllables: stripCleanText(v.syllables || ''),
+          phonetic: stripCleanText(v.phonetic || v.pronunciation || ''),
           contextSentence,
           lessonTitle: lTitle,
           lessonIdx: idx,
           audio: v.audio || null,
         });
         if (!item) return;
+        const lowKey = item.term.toLowerCase();
+        if (seenTerms.has(lowKey)) return;
+
         const check = validateSpellingWord(item);
         if (!check.ok) return;
 

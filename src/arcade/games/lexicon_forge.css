@@ -269,6 +269,43 @@
   background: #dbeafe;
 }
 
+.lf-audio-btn.is-speaking {
+  background: var(--lf-primary);
+  color: #ffffff;
+  border-color: var(--lf-primary-dark);
+}
+
+.lf-audio-hint {
+  width: 100%;
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--lf-muted);
+}
+
+.lf-display-drawer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 11px;
+  background: var(--lf-card-alt);
+  border: 1px solid var(--lf-border-strong);
+}
+
+.lf-phonetic-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 7px;
+  background: var(--lf-card);
+  border: 1px solid var(--lf-border-strong);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--lf-muted);
+  margin-left: 6px;
+}
+
 .lf-audio-btn--secondary {
   border-color: var(--lf-border-strong);
   background: var(--lf-card-alt);

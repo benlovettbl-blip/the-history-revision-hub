@@ -133,8 +133,10 @@ const RAW_CURATED_SPECS = [
     word_class: 'opaque_proper_noun',
     requires_capital: true,
     chunks: [
-      { text: 'Ver', role: 'syllable', gloss: null },
-      { text: 'sailles', role: 'tricky_syllable', gloss: 'French silent -illes ending' },
+      { text: 'V', role: 'syllable', gloss: null },
+      { text: 'er', role: 'syllable', gloss: null },
+      { text: 's', role: 'syllable', gloss: null },
+      { text: 'ailles', role: 'tricky_syllable', gloss: 'French silent -illes ending' },
     ],
     chunk_foils: [],
     tricky_sub: 'ailles',
@@ -252,8 +254,9 @@ const RAW_CURATED_SPECS = [
     word_class: 'opaque_proper_noun',
     requires_capital: true,
     chunks: [
-      { text: 'Pha', role: 'tricky_syllable', gloss: 'Greek "ph" sounds like /f/' },
-      { text: 'raoh', role: 'tricky_syllable', gloss: 'silent "a" before -oh' },
+      { text: 'Ph', role: 'tricky_syllable', gloss: 'Greek "ph" sounds like /f/' },
+      { text: 'ar', role: 'syllable', gloss: null },
+      { text: 'aoh', role: 'tricky_syllable', gloss: 'silent "a" before -oh' },
     ],
     chunk_foils: [],
     tricky_sub: 'aoh',
@@ -265,8 +268,10 @@ const RAW_CURATED_SPECS = [
     word_class: 'opaque_proper_noun',
     requires_capital: true,
     chunks: [
-      { text: 'Wei', role: 'tricky_syllable', gloss: 'German "ei" sounds like "eye"' },
-      { text: 'mar', role: 'syllable', gloss: null },
+      { text: 'W', role: 'syllable', gloss: null },
+      { text: 'ei', role: 'tricky_syllable', gloss: 'German "ei" sounds like "eye"' },
+      { text: 'm', role: 'syllable', gloss: null },
+      { text: 'ar', role: 'syllable', gloss: null },
     ],
     chunk_foils: [],
     tricky_sub: 'Wei',
@@ -321,8 +326,10 @@ const RAW_CURATED_SPECS = [
     word_class: 'opaque_proper_noun',
     requires_capital: true,
     chunks: [
-      { text: 'Blitz', role: 'syllable', gloss: 'German for lightning (-tz)' },
-      { text: 'krieg', role: 'tricky_syllable', gloss: 'German "ie" = /ee/ ("war")' },
+      { text: 'Bl', role: 'syllable', gloss: null },
+      { text: 'itz', role: 'syllable', gloss: 'German for lightning (-tz)' },
+      { text: 'kr', role: 'syllable', gloss: null },
+      { text: 'ieg', role: 'tricky_syllable', gloss: 'German "ie" = /ee/ ("war")' },
     ],
     chunk_foils: [],
     tricky_sub: 'krieg',
@@ -387,8 +394,10 @@ const RAW_CURATED_SPECS = [
     word_class: 'opaque_proper_noun',
     requires_capital: true,
     chunks: [
-      { text: 'Dik', role: 'tricky_syllable', gloss: 'German spelling with "k"' },
-      { text: 'tat', role: 'syllable', gloss: null },
+      { text: 'D', role: 'syllable', gloss: null },
+      { text: 'ik', role: 'tricky_syllable', gloss: 'German spelling with "k"' },
+      { text: 't', role: 'syllable', gloss: null },
+      { text: 'at', role: 'syllable', gloss: null },
     ],
     chunk_foils: [],
     tricky_sub: 'ik',
@@ -513,7 +522,8 @@ const RAW_CURATED_SPECS = [
     word_class: 'confusable',
     chunks: [
       { text: 'r', role: 'onset', gloss: null },
-      { text: 'eign', role: 'tricky_syllable', gloss: 'silent "g" (like sovereign)' },
+      { text: 'ei', role: 'tricky_syllable', gloss: 'vowel team "ei"' },
+      { text: 'gn', role: 'tricky_syllable', gloss: 'silent "g" (like sovereign)' },
     ],
     chunk_foils: [],
     tricky_sub: 'eign',
@@ -528,10 +538,11 @@ const RAW_CURATED_SPECS = [
     term: 'treaty',
     word_class: 'confusable',
     chunks: [
-      { text: 'treat', role: 'root', gloss: 'negotiate / deal with' },
+      { text: 'tr', role: 'onset', gloss: null },
+      { text: 'eat', role: 'root', gloss: 'negotiate / deal with (ea)' },
       { text: 'y', role: 'suffix', gloss: 'formal agreement' },
     ],
-    chunk_foils: ['ise', 'ment'],
+    chunk_foils: ['ment', 'ance'],
     tricky_sub: 'eaty',
     tricky_cue: 'Peace agreement ends in -y (treat-y); a long written essay is a treat-ise.',
     spellspeak_hint: 'TREAT-y',
@@ -545,7 +556,8 @@ const RAW_CURATED_SPECS = [
     word_class: 'confusable',
     chunks: [
       { text: 'se', role: 'prefix', gloss: 'apart / away' },
-      { text: 'cede', role: 'root', gloss: 'go / yield (single "c")' },
+      { text: 'c', role: 'root', gloss: 'single "c"' },
+      { text: 'ede', role: 'root', gloss: 'go / yield (-ede)' },
     ],
     chunk_foils: ['con', 'pre'],
     tricky_sub: 'cede',
@@ -562,7 +574,8 @@ const RAW_CURATED_SPECS = [
     requires_capital: true,
     chunks: [
       { text: 'Al', role: 'prefix', gloss: 'together (Latin ad)' },
-      { text: 'lies', role: 'root', gloss: 'ally changes y -> ies' },
+      { text: 'l', role: 'root', gloss: 'double "l"' },
+      { text: 'ies', role: 'suffix', gloss: 'ally changes y -> ies' },
     ],
     chunk_foils: ['ment', 'ance'],
     tricky_sub: 'llies',
@@ -728,7 +741,8 @@ const RAW_CURATED_SPECS = [
     term: 'Aqueduct',
     word_class: 'morphological',
     chunks: [
-      { text: 'Aque', role: 'root', gloss: 'water (a-q-u-e)' },
+      { text: 'A', role: 'root', gloss: 'water' },
+      { text: 'que', role: 'root', gloss: 'q-u-e (not aqua)' },
       { text: 'duct', role: 'root', gloss: 'channel / lead' },
     ],
     chunk_foils: ['tion', 'ment'],
@@ -740,7 +754,8 @@ const RAW_CURATED_SPECS = [
     term: 'Democracy',
     word_class: 'morphological',
     chunks: [
-      { text: 'Demo', role: 'root', gloss: 'people (Greek demos)' },
+      { text: 'De', role: 'root', gloss: 'people' },
+      { text: 'mo', role: 'root', gloss: 'Greek demos' },
       { text: 'cracy', role: 'suffix', gloss: 'rule by (-cracy)' },
     ],
     chunk_foils: ['ism', 'ity'],
@@ -765,8 +780,10 @@ const RAW_CURATED_SPECS = [
     term: 'Cholera',
     word_class: 'opaque_proper_noun',
     chunks: [
-      { text: 'Chol', role: 'tricky_syllable', gloss: 'Greek "ch" sounds like /k/' },
-      { text: 'era', role: 'syllable', gloss: null },
+      { text: 'Ch', role: 'tricky_syllable', gloss: 'Greek "ch" sounds like /k/' },
+      { text: 'ol', role: 'syllable', gloss: null },
+      { text: 'er', role: 'syllable', gloss: null },
+      { text: 'a', role: 'syllable', gloss: null },
     ],
     chunk_foils: [],
     tricky_sub: 'Chol',
@@ -830,7 +847,8 @@ const RAW_CURATED_SPECS = [
     term: 'Partition',
     word_class: 'morphological',
     chunks: [
-      { text: 'Part', role: 'root', gloss: 'divide / part' },
+      { text: 'Par', role: 'root', gloss: 'divide / part' },
+      { text: 't', role: 'root', gloss: 'single "t"' },
       { text: 'ition', role: 'suffix', gloss: 'act of dividing' },
     ],
     chunk_foils: ['ment', 'ance'],
@@ -895,8 +913,10 @@ const RAW_CURATED_SPECS = [
     word_class: 'opaque_proper_noun',
     requires_capital: true,
     chunks: [
-      { text: 'Reich', role: 'tricky_syllable', gloss: 'German ei + ch' },
-      { text: 'stag', role: 'syllable', gloss: 'parliament / diet (-s-tag)' },
+      { text: 'R', role: 'syllable', gloss: null },
+      { text: 'eich', role: 'tricky_syllable', gloss: 'German ei + ch' },
+      { text: 'st', role: 'syllable', gloss: null },
+      { text: 'ag', role: 'syllable', gloss: 'parliament / diet' },
     ],
     chunk_foils: [],
     tricky_sub: 'eich',
@@ -1004,7 +1024,8 @@ const RAW_CURATED_SPECS = [
     term: 'Plantation',
     word_class: 'morphological',
     chunks: [
-      { text: 'Plant', role: 'root', gloss: 'estate / plant' },
+      { text: 'Pl', role: 'root', gloss: null },
+      { text: 'ant', role: 'root', gloss: 'estate / plant' },
       { text: 'ation', role: 'suffix', gloss: 'place or system' },
     ],
     chunk_foils: ['ment', 'ance'],
@@ -1017,7 +1038,8 @@ const RAW_CURATED_SPECS = [
     word_class: 'morphological',
     requires_capital: true,
     chunks: [
-      { text: 'Chart', role: 'root', gloss: 'People’s Charter' },
+      { text: 'Ch', role: 'root', gloss: 'ch digraph' },
+      { text: 'art', role: 'root', gloss: 'People’s Charter' },
       { text: 'ism', role: 'suffix', gloss: 'political movement' },
     ],
     chunk_foils: ['ist', 'ery'],
@@ -1029,8 +1051,9 @@ const RAW_CURATED_SPECS = [
     term: 'Workhouse',
     word_class: 'morphological',
     chunks: [
-      { text: 'Work', role: 'root', gloss: 'labour' },
-      { text: 'house', role: 'root', gloss: 'building' },
+      { text: 'W', role: 'root', gloss: null },
+      { text: 'ork', role: 'root', gloss: 'labour' },
+      { text: 'house', role: 'root', gloss: 'building (silent e)' },
     ],
     chunk_foils: ['ship', 'hood'],
     tricky_sub: 'house',
@@ -1080,7 +1103,8 @@ const RAW_CURATED_SPECS = [
     term: 'Pasteurisation',
     word_class: 'morphological',
     chunks: [
-      { text: 'Pasteur', role: 'root', gloss: 'Louis Pasteur (-eur)' },
+      { text: 'Pas', role: 'root', gloss: 'Louis Pasteur' },
+      { text: 'teur', role: 'root', gloss: 'French -eur ending' },
       { text: 'isation', role: 'suffix', gloss: 'British -is- process' },
     ],
     chunk_foils: ['ment', 'ance'],
@@ -1132,7 +1156,8 @@ const RAW_CURATED_SPECS = [
     term: 'Boycott',
     word_class: 'opaque_proper_noun',
     chunks: [
-      { text: 'Boy', role: 'syllable', gloss: null },
+      { text: 'B', role: 'syllable', gloss: null },
+      { text: 'oy', role: 'syllable', gloss: 'oy vowel team' },
       { text: 'cott', role: 'tricky_syllable', gloss: 'double "t" (Captain Boycott)' },
     ],
     chunk_foils: [],
@@ -1157,8 +1182,9 @@ const RAW_CURATED_SPECS = [
     term: 'Homestead',
     word_class: 'morphological',
     chunks: [
-      { text: 'Home', role: 'root', gloss: 'home' },
-      { text: 'stead', role: 'root', gloss: 'place / farm (ea = /e/)' },
+      { text: 'Home', role: 'root', gloss: 'home (silent e)' },
+      { text: 'st', role: 'root', gloss: null },
+      { text: 'ead', role: 'root', gloss: 'place / farm (ea = /e/)' },
     ],
     chunk_foils: ['ship', 'hood'],
     tricky_sub: 'stead',
@@ -1264,8 +1290,10 @@ const RAW_CURATED_SPECS = [
     word_class: 'opaque_proper_noun',
     requires_capital: true,
     chunks: [
-      { text: 'Domes', role: 'tricky_syllable', gloss: 'Old English spelling of "doom"' },
-      { text: 'day', role: 'syllable', gloss: 'judgement day' },
+      { text: 'D', role: 'syllable', gloss: null },
+      { text: 'omes', role: 'tricky_syllable', gloss: 'Old English spelling of "doom"' },
+      { text: 'd', role: 'syllable', gloss: null },
+      { text: 'ay', role: 'syllable', gloss: 'judgement day' },
     ],
     chunk_foils: [],
     tricky_sub: 'omes',
@@ -1291,7 +1319,8 @@ const RAW_CURATED_SPECS = [
     word_class: 'opaque_proper_noun',
     requires_capital: true,
     chunks: [
-      { text: 'Bay', role: 'syllable', gloss: null },
+      { text: 'B', role: 'syllable', gloss: null },
+      { text: 'ay', role: 'syllable', gloss: null },
       { text: 'eux', role: 'tricky_syllable', gloss: 'French silent -x ending' },
     ],
     chunk_foils: [],
@@ -1304,7 +1333,8 @@ const RAW_CURATED_SPECS = [
     word_class: 'morphological',
     requires_capital: true,
     chunks: [
-      { text: 'Crus', role: 'root', gloss: 'cross (Latin crux)' },
+      { text: 'Cr', role: 'root', gloss: null },
+      { text: 'us', role: 'root', gloss: 'cross (Latin crux)' },
       { text: 'ade', role: 'suffix', gloss: 'expedition' },
     ],
     chunk_foils: ['tion', 'ment'],
@@ -1338,6 +1368,195 @@ const RAW_CURATED_SPECS = [
     tricky_sub: 'Chiv',
     tricky_cue: 'Starts with French "ch" (/sh/) and keeps "al" before -ry.',
     spellspeak_hint: 'CHIV-al-ry',
+  },
+  {
+    term: 'Succession',
+    word_class: 'morphological',
+    chunks: [
+      { text: 'Suc', role: 'prefix', gloss: 'next after' },
+      { text: 'ces', role: 'root', gloss: 'double "c"' },
+      { text: 'sion', role: 'suffix', gloss: 'order of inheriting (-ssion)' },
+    ],
+    chunk_foils: ['tion', 'ment'],
+    tricky_sub: 'ccess',
+    tricky_cue: 'Double "c" AND double "s": suc-ces-sion.',
+    spellspeak_hint: 'suhk-SESH-un',
+  },
+  {
+    term: 'Witan',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'W', role: 'syllable', gloss: null },
+      { text: 'i', role: 'syllable', gloss: 'short /i/' },
+      { text: 't', role: 'syllable', gloss: null },
+      { text: 'an', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'Wit',
+    tricky_cue: 'Anglo-Saxon council of wise men ("wit" = wisdom) + -an.',
+    spellspeak_hint: 'WIT-an',
+  },
+  {
+    term: 'Housecarl',
+    word_class: 'opaque_proper_noun',
+    chunks: [
+      { text: 'H', role: 'syllable', gloss: null },
+      { text: 'ou', role: 'tricky_syllable', gloss: 'ow sound spelled "ou"' },
+      { text: 'se', role: 'syllable', gloss: 'silent "e"' },
+      { text: 'carl', role: 'syllable', gloss: 'Norse "karl" (warrior)' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'ouse',
+    tricky_cue: 'Compound word: "house" (keep silent e) + "carl".',
+    spellspeak_hint: 'HOUSE-kahrl',
+  },
+  {
+    term: 'Fyrd',
+    word_class: 'opaque_proper_noun',
+    chunks: [
+      { text: 'F', role: 'syllable', gloss: null },
+      { text: 'yr', role: 'tricky_syllable', gloss: 'Old English "y" = /ur/ sound' },
+      { text: 'd', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'yr',
+    tricky_cue: 'Spelled with "y" (never "e" or "i"): F-y-r-d.',
+    spellspeak_hint: 'F-y-r-d (feard)',
+  },
+  {
+    term: 'Feigned',
+    word_class: 'opaque_proper_noun',
+    chunks: [
+      { text: 'F', role: 'syllable', gloss: null },
+      { text: 'ei', role: 'tricky_syllable', gloss: '"ei" makes long /ay/ sound' },
+      { text: 'gn', role: 'tricky_syllable', gloss: 'silent "g" (like reign)' },
+      { text: 'ed', role: 'syllable', gloss: 'past ending' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'eign',
+    tricky_cue: 'Like "reign" — "ei" + silent "g" before -ed: f-e-i-g-n-e-d.',
+    spellspeak_hint: 'FAYN-ed (silent g)',
+  },
+  {
+    term: 'Serfdom',
+    word_class: 'morphological',
+    chunks: [
+      { text: 'S', role: 'root', gloss: null },
+      { text: 'erf', role: 'root', gloss: 'unfree peasant (serf)' },
+      { text: 'dom', role: 'suffix', gloss: 'condition or state' },
+    ],
+    chunk_foils: ['ship', 'hood'],
+    tricky_sub: 'erf',
+    tricky_cue: 'Word "serf" (with "e", not "u") + -dom.',
+    spellspeak_hint: 'SERF-dom',
+  },
+  {
+    term: 'Scutage',
+    word_class: 'opaque_proper_noun',
+    chunks: [
+      { text: 'Sc', role: 'tricky_syllable', gloss: 'Latin scutum (shield)' },
+      { text: 'ut', role: 'syllable', gloss: null },
+      { text: 'age', role: 'syllable', gloss: 'tax/payment (-age)' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'Scu',
+    tricky_cue: 'Starts with "Sc" (not "Sk") + -ut-age.',
+    spellspeak_hint: 'SKYOO-tidge',
+  },
+  {
+    term: 'Interdict',
+    word_class: 'morphological',
+    chunks: [
+      { text: 'In', role: 'prefix', gloss: 'between / forbid' },
+      { text: 'ter', role: 'prefix', gloss: 'between' },
+      { text: 'dict', role: 'root', gloss: 'speak / decree (Latin dicere)' },
+    ],
+    chunk_foils: ['ment', 'tion'],
+    tricky_sub: 'dict',
+    tricky_cue: 'Prefix inter- + dict (like verdict / dictate).',
+    spellspeak_hint: 'IN-ter-dict',
+  },
+  {
+    term: 'Demography',
+    word_class: 'morphological',
+    chunks: [
+      { text: 'De', role: 'root', gloss: 'people' },
+      { text: 'mog', role: 'root', gloss: 'Greek demos' },
+      { text: 'ra', role: 'root', gloss: null },
+      { text: 'phy', role: 'suffix', gloss: 'study / writing (-ph- = /f/)' },
+    ],
+    chunk_foils: ['ism', 'ity'],
+    tricky_sub: 'phy',
+    tricky_cue: 'Ends in -graphy with "ph" (/f/), never "-fy".',
+    spellspeak_hint: 'de-MOG-ra-phy',
+  },
+  {
+    term: 'Harrying',
+    word_class: 'opaque_proper_noun',
+    chunks: [
+      { text: 'Har', role: 'syllable', gloss: null },
+      { text: 'ry', role: 'tricky_syllable', gloss: 'double "r" + keep "y"' },
+      { text: 'ing', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'rry',
+    tricky_cue: 'Double "r" and keep the "y" before -ing: har-ry-ing.',
+    spellspeak_hint: 'HAR-ry-ing',
+  },
+  {
+    term: 'Castellan',
+    word_class: 'opaque_proper_noun',
+    chunks: [
+      { text: 'Cas', role: 'syllable', gloss: null },
+      { text: 'tel', role: 'syllable', gloss: 'castle (with "e")' },
+      { text: 'lan', role: 'tricky_syllable', gloss: 'double "l" (-llan)' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'llan',
+    tricky_cue: 'One "t", double "l", ends in -an: cas-tel-lan.',
+    spellspeak_hint: 'CAS-tel-lan',
+  },
+  {
+    term: 'Criminous',
+    word_class: 'morphological',
+    chunks: [
+      { text: 'Crim', role: 'root', gloss: 'crime' },
+      { text: 'in', role: 'medial', gloss: null },
+      { text: 'ous', role: 'suffix', gloss: 'full of / guilty of (-ous)' },
+    ],
+    chunk_foils: ['al', 'ful'],
+    tricky_sub: 'inous',
+    tricky_cue: 'Root "crim-" + -in- + -ous (never "-us").',
+    spellspeak_hint: 'CRIM-in-ous',
+  },
+  {
+    term: 'Habeas',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Ha', role: 'syllable', gloss: null },
+      { text: 'be', role: 'syllable', gloss: null },
+      { text: 'as', role: 'tricky_syllable', gloss: 'Latin e-a vowel pair' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'beas',
+    tricky_cue: 'Latin for "you shall have": ha-be-as (e before a).',
+    spellspeak_hint: 'HAY-be-as',
+  },
+  {
+    term: 'Magna',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Mag', role: 'syllable', gloss: 'Latin "great"' },
+      { text: 'n', role: 'syllable', gloss: null },
+      { text: 'a', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'gn',
+    tricky_cue: 'Latin "great": M-a-g-n-a (g-n pronounced cleanly).',
+    spellspeak_hint: 'MAG-na',
   },
 ];
 
@@ -1378,26 +1597,105 @@ export function isEligibleSpellingTerm(rawTerm) {
   return true;
 }
 
-function splitWordIntoSyllables(word) {
-  if (!word || word.length <= 4) return [word];
-  if (word.includes(' ')) {
-    return word.split(/\s+/).reduce((acc, part, idx) => {
-      acc.push(idx === 0 ? `${part} ` : part);
-      return acc;
-    }, []);
-  }
+const GENERIC_PHRASE_WORDS = new Set([
+  'total', 'control', 'poll', 'tax', 'law', 'book', 'act', 'bill', 'war', 'peace',
+  'king', 'queen', 'rule', 'plan', 'new', 'old', 'great', 'first', 'second', 'third',
+  'dark', 'red', 'black', 'white', 'cold', 'hot', 'home', 'front', 'civil', 'world',
+  'iron', 'age', 'stone', 'bronze', 'power', 'right', 'rights', 'vote', 'land',
+  'trade', 'state', 'court', 'church', 'house', 'city', 'town', 'time', 'way', 'system',
+]);
+
+const PHONICS_GRAPHEMES = [
+  'ailles', 'eigh', 'ough', 'augh', 'tion', 'sion', 'cion', 'ious', 'eous',
+  'igh', 'tch', 'dge', 'eau', 'air', 'are', 'ear', 'eer', 'oor', 'our', 'ure',
+  'ph', 'ch', 'sh', 'th', 'wh', 'qu', 'ck', 'ng', 'kn', 'wr', 'gn', 'mb', 'sc',
+  'ou', 'ow', 'ea', 'ee', 'ai', 'ay', 'ei', 'ie', 'au', 'aw', 'oo', 'oi', 'oy',
+  'oa', 'oe', 'ue', 'ui', 'ar', 'er', 'ir', 'or', 'ur',
+  'll', 'ss', 'rr', 'tt', 'cc', 'mm', 'nn', 'pp', 'ff', 'dd', 'gg', 'bb', 'zz',
+];
+
+function splitIntoPhonicsChunks(word) {
+  if (!word) return [word];
   if (word.includes('-')) {
-    const parts = word.split('-');
-    return parts.map((p, idx) => (idx < parts.length - 1 ? `${p}-` : p)).filter(Boolean);
+    const parts = word.split('-').filter(Boolean);
+    const out = [];
+    parts.forEach((p, idx) => {
+      const sub = p.length >= 6 && parts.length < 3 ? splitIntoPhonicsChunks(p) : [p];
+      sub.forEach((s, sIdx) => {
+        const isEndOfPart = sIdx === sub.length - 1 && idx < parts.length - 1;
+        out.push(isEndOfPart ? `${s}-` : s);
+      });
+    });
+    if (out.join('') === word && out.length >= 3) return out;
   }
-  // Heuristic syllable segmentation preserving exact concatenation
-  const chunks = word.match(/[^aeiouy]*[aeiouy]+(?:[^aeiouy](?=[^aeiouy]))?/gi);
-  if (!chunks) return [word];
+
+  const tokens = [];
+  let i = 0;
+  const low = word.toLowerCase();
+  while (i < word.length) {
+    let matched = '';
+    for (const g of PHONICS_GRAPHEMES) {
+      if (low.startsWith(g, i)) {
+        matched = word.slice(i, i + g.length);
+        break;
+      }
+    }
+    if (matched) {
+      tokens.push(matched);
+      i += matched.length;
+    } else {
+      tokens.push(word[i]);
+      i += 1;
+    }
+  }
+
+  // If still > 5 tokens, merge shortest adjacent pair cleanly without exceeding 5 chunks
+  while (tokens.length > 5) {
+    let bestIdx = 0;
+    let bestLen = Infinity;
+    for (let k = 0; k < tokens.length - 1; k++) {
+      const combinedLen = tokens[k].length + tokens[k + 1].length;
+      if (combinedLen < bestLen) {
+        bestLen = combinedLen;
+        bestIdx = k;
+      }
+    }
+    tokens.splice(bestIdx, 2, tokens[bestIdx] + tokens[bestIdx + 1]);
+  }
+
+  // Guarantee >= 3 chunks for 4+ letter words (splitting longest token only if strictly needed)
+  while (tokens.length < 3 && tokens.some((t) => t.length >= 2)) {
+    let maxIdx = 0;
+    for (let k = 1; k < tokens.length; k++) {
+      if (tokens[k].length > tokens[maxIdx].length) maxIdx = k;
+    }
+    const target = tokens[maxIdx];
+    if (target.length < 2) break;
+    const splitAt = Math.ceil(target.length / 2);
+    tokens.splice(maxIdx, 1, target.slice(0, splitAt), target.slice(splitAt));
+  }
+
+  return tokens.join('') === word ? tokens : [word];
+}
+
+function splitWordIntoSyllables(word) {
+  if (!word || word.length <= 4) return splitIntoPhonicsChunks(word);
+  if (word.includes('-')) {
+    const parts = word.split('-').filter(Boolean);
+    if (parts.length >= 3) {
+      return parts.map((p, idx) => (idx < parts.length - 1 ? `${p}-` : p));
+    }
+    return splitIntoPhonicsChunks(word);
+  }
+  // Protect multi-letter consonant digraphs before heuristic vowel-syllable splitting
+  const protectedWord = word.replace(/(ph|ch|sh|th|wh|qu|ck|gn|kn|wr)/gi, (m) => `\u0001${m}\u0002`);
+  const rawMatch = protectedWord.match(/(?:\u0001[^\u0002]+\u0002|[^aeiouy\u0001\u0002])*[aeiouy]+(?:(?:\u0001[^\u0002]+\u0002|[^aeiouy\u0001\u0002])(?=[^aeiouy]))?/gi);
+  if (!rawMatch) return splitIntoPhonicsChunks(word);
+  const chunks = rawMatch.map((c) => c.replace(/[\u0001\u0002]/g, ''));
   const joined = chunks.join('');
   if (joined.length < word.length) {
     chunks[chunks.length - 1] += word.slice(joined.length);
   }
-  // Merge single-consonant tiny fragments into neighbour
   const merged = [];
   for (const ch of chunks) {
     if (merged.length > 0 && (ch.length === 1 || !/[aeiouy]/i.test(ch))) {
@@ -1408,13 +1706,44 @@ function splitWordIntoSyllables(word) {
       merged.push(ch);
     }
   }
-  if (merged.join('') !== word) return [word];
-  return merged.length >= 2 ? merged : [word];
+  if (merged.join('') !== word || merged.length < 3) {
+    return splitIntoPhonicsChunks(word);
+  }
+  return merged;
+}
+
+function resolveTargetTermFromPhrase(candidate) {
+  if (!candidate || !candidate.includes(' ')) {
+    return { target: candidate, phrasePattern: '' };
+  }
+  const words = candidate.split(/\s+/).filter(Boolean);
+  if (words.length !== 2) return { target: '', phrasePattern: '' };
+
+  const curatedHit = words.find((w) => CURATED_HISTORY_WORDS[w.toLowerCase()]);
+  if (curatedHit) {
+    return {
+      target: curatedHit,
+      phrasePattern: candidate.replace(new RegExp(`\\b${escapeRegExp(curatedHit)}\\b`, 'i'), '_____'),
+    };
+  }
+
+  const nonGeneric = words
+    .filter((w) => !GENERIC_PHRASE_WORDS.has(w.toLowerCase()) && w.length >= 6)
+    .sort((a, b) => b.length - a.length);
+
+  if (nonGeneric.length > 0) {
+    const picked = nonGeneric[0];
+    return {
+      target: picked,
+      phrasePattern: candidate.replace(new RegExp(`\\b${escapeRegExp(picked)}\\b`, 'i'), '_____'),
+    };
+  }
+  return { target: '', phrasePattern: '' };
 }
 
 function detectMorphologicalChunks(term, providedSyllables = '') {
-  if (/[\s\-]/.test(term)) {
-    const parts = splitWordIntoSyllables(term);
+  if (term.includes('-')) {
+    const parts = splitIntoPhonicsChunks(term);
     return {
       word_class: /^[A-Z]/.test(term) ? 'opaque_proper_noun' : 'morphological',
       chunks: parts.map((p) => ({ text: p, role: 'syllable', gloss: null })),
@@ -1423,6 +1752,25 @@ function detectMorphologicalChunks(term, providedSyllables = '') {
   }
 
   const low = term.toLowerCase();
+
+  // Respect curated/unit syllable splits FIRST if they have >= 3 clean segments
+  if (providedSyllables) {
+    const rawParts = providedSyllables.split(/[·•\-\/\s]+/).filter(Boolean);
+    if (rawParts.length >= 3 && rawParts.join('').toLowerCase() === low) {
+      let cursor = 0;
+      const aligned = rawParts.map((rp) => {
+        const seg = term.slice(cursor, cursor + rp.length);
+        cursor += rp.length;
+        return { text: seg, role: 'syllable', gloss: null };
+      });
+      return {
+        word_class: /^[A-Z]/.test(term) ? 'opaque_proper_noun' : 'morphological',
+        chunks: aligned,
+        chunk_foils: [],
+      };
+    }
+  }
+
   let prefix = '';
   let prefixGloss = null;
   let suffix = '';
@@ -1454,11 +1802,15 @@ function detectMorphologicalChunks(term, providedSyllables = '') {
     const chunks = [];
     if (prefix) chunks.push({ text: prefix, role: 'prefix', gloss: prefixGloss });
     if (root) {
-      if (root.length > 7) {
-        const subParts = splitWordIntoSyllables(root);
-        subParts.forEach((sp, i) =>
-          chunks.push({ text: sp, role: i === 0 ? 'root' : 'medial', gloss: null }),
-        );
+      if (root.length > 5 || (!prefix && suffix) || (prefix && !suffix)) {
+        const subParts = splitIntoPhonicsChunks(root);
+        if (subParts.length >= 2 && chunks.length + subParts.length + (suffix ? 1 : 0) <= 5) {
+          subParts.forEach((sp, i) =>
+            chunks.push({ text: sp, role: i === 0 ? 'root' : 'medial', gloss: null }),
+          );
+        } else {
+          chunks.push({ text: root, role: 'root', gloss: null });
+        }
       } else {
         chunks.push({ text: root, role: 'root', gloss: null });
       }
@@ -1470,29 +1822,11 @@ function detectMorphologicalChunks(term, providedSyllables = '') {
       (f) => SAFE_AFFIX_FOIL_SET.has(f) && !chunkTextSet.has(f.toLowerCase()),
     );
 
-    if (chunks.length >= 2 && chunks.map((c) => c.text).join('') === term) {
+    if (chunks.length >= 3 && chunks.map((c) => c.text).join('') === term) {
       return {
         word_class: 'morphological',
         chunks,
         chunk_foils: safeFoils.slice(0, 2),
-      };
-    }
-  }
-
-  // Fallback to provided syllable hint if exact concatenation matches
-  if (providedSyllables) {
-    const rawParts = providedSyllables.split(/[·•\-\/\s]+/).filter(Boolean);
-    if (rawParts.length >= 2 && rawParts.join('').toLowerCase() === low) {
-      let cursor = 0;
-      const aligned = rawParts.map((rp) => {
-        const seg = term.slice(cursor, cursor + rp.length);
-        cursor += rp.length;
-        return { text: seg, role: 'syllable', gloss: null };
-      });
-      return {
-        word_class: /^[A-Z]/.test(term) ? 'opaque_proper_noun' : 'morphological',
-        chunks: aligned,
-        chunk_foils: [],
       };
     }
   }
@@ -1521,7 +1855,7 @@ function detectTrickySpan(term) {
       const start = Math.max(0, m.index);
       const end = Math.min(term.length, start + Math.max(2, m[0].length));
       const slice = term.slice(start, end);
-      if (!/[\s\-]/.test(slice)) {
+      if (slice.length >= 2 && !/[\s\-]/.test(slice)) {
         return {
           start_index: start,
           end_index: end,
@@ -1532,16 +1866,29 @@ function detectTrickySpan(term) {
     }
   }
 
-  const midStart = Math.max(1, Math.floor(term.length / 2) - 1);
-  let midEnd = Math.min(term.length, midStart + Math.min(4, Math.max(2, Math.floor(term.length / 3))));
-  while (midEnd > midStart + 1 && /[\s\-]/.test(term.slice(midStart, midEnd))) {
-    midEnd -= 1;
+  // Fallback: pick contiguous >=2-letter alpha segment near center (zero spaces/hyphens)
+  const alphaRuns = [...term.matchAll(/[A-Za-z]{2,}/g)].sort((a, b) => b[0].length - a[0].length);
+  const bestRun = alphaRuns[0];
+  if (bestRun) {
+    const runStart = bestRun.index;
+    const runText = bestRun[0];
+    const offset = Math.max(0, Math.floor(runText.length / 2) - 1);
+    const len = Math.min(runText.length - offset, Math.min(4, Math.max(2, Math.floor(runText.length / 3))));
+    const start = runStart + offset;
+    const end = start + Math.max(2, len);
+    return {
+      start_index: start,
+      end_index: end,
+      text: term.slice(start, end),
+      cue: 'Focus on this middle letter pattern when recalling the word from sound.',
+    };
   }
+
   return {
-    start_index: midStart,
-    end_index: midEnd,
-    text: term.slice(midStart, midEnd),
-    cue: 'Focus on this middle letter pattern when recalling the word from sound.',
+    start_index: 0,
+    end_index: Math.min(term.length, 3),
+    text: term.slice(0, Math.min(term.length, 3)),
+    cue: 'Focus on this letter pattern when recalling the word from sound.',
   };
 }
 
@@ -1552,7 +1899,8 @@ function escapeRegExp(str) {
 function maskTermInText(text, term) {
   const clean = cleanText(text);
   if (!clean || !term) return '';
-  const re = new RegExp(`\\b${escapeRegExp(term)}\\b`, 'gi');
+  // Match target word or simple plural (e.g. housecarls -> Housecarl)
+  const re = new RegExp(`\\b${escapeRegExp(term)}(?:s|es)?\\b`, 'gi');
   let count = 0;
   const masked = clean.replace(re, () => {
     count += 1;
@@ -1561,9 +1909,9 @@ function maskTermInText(text, term) {
   return count > 0 ? masked : '';
 }
 
-function buildContextCloze(term, contextSentence, definition, defaultCloze) {
+function buildContextCloze(term, contextSentence, definition, defaultCloze, phrasePattern = '') {
   const fromNarrative = maskTermInText(contextSentence, term);
-  if (fromNarrative && fromNarrative.length >= 24 && fromNarrative.length <= 220) {
+  if (fromNarrative && fromNarrative.length >= 24 && fromNarrative.length <= 280) {
     return fromNarrative;
   }
   if (defaultCloze && (defaultCloze.match(/_____/g) || []).length === 1) {
@@ -1573,12 +1921,14 @@ function buildContextCloze(term, contextSentence, definition, defaultCloze) {
   if (cleanDef) {
     const defMasked = maskTermInText(cleanDef, term);
     if (defMasked) return defMasked;
-    // Strip any accidental occurrence of the term stem inside definition
     const stem = term.length >= 5 ? term.slice(0, term.length - 1) : term;
     const safeDef = cleanDef.replace(new RegExp(`\\b${escapeRegExp(stem)}[a-z]*\\b`, 'gi'), 'this concept');
-    return `In History, _____ means: ${safeDef}`;
+    if (phrasePattern && phrasePattern.includes('_____')) {
+      return `Key term (${phrasePattern}): ${safeDef}`;
+    }
+    return `Key term: _____ — ${safeDef}`;
   }
-  return `Complete the historical key term: _____.`;
+  return phrasePattern ? `Complete the key phrase: ${phrasePattern}.` : `Complete the historical key term: _____.`;
 }
 
 export function analyzeSpellingTerm({
@@ -1587,13 +1937,17 @@ export function analyzeSpellingTerm({
   coreTerm,
   definition = '',
   syllables = '',
+  phonetic = '',
   contextSentence = '',
   lessonTitle = '',
   lessonIdx = 0,
   audio = null,
 }) {
-  const candidate = cleanText(coreTerm || term);
-  if (!isEligibleSpellingTerm(candidate)) return null;
+  const rawCandidate = cleanText(coreTerm || term);
+  if (!isEligibleSpellingTerm(rawCandidate)) return null;
+
+  const { target: candidate, phrasePattern } = resolveTargetTermFromPhrase(rawCandidate);
+  if (!candidate || candidate.length < 4) return null;
 
   const curated = CURATED_HISTORY_WORDS[candidate.toLowerCase()];
   if (curated) {
@@ -1603,6 +1957,7 @@ export function analyzeSpellingTerm({
       contextSentence,
       definition || curated.default_def,
       curated.default_cloze,
+      phrasePattern,
     );
     return {
       id: id || `lf_${finalTerm.toLowerCase().replace(/[^a-z0-9]+/g, '_')}`,
@@ -1614,6 +1969,7 @@ export function analyzeSpellingTerm({
       chunk_foils: curated.chunk_foils,
       tricky_span: curated.tricky_span,
       spellspeak_hint: curated.spellspeak_hint,
+      phonetic: cleanText(phonetic || ''),
       context_cloze: contextCloze,
       definition: cleanText(definition || curated.default_def) || `Key historical term: ${finalTerm}.`,
       confusable_pair: curated.confusable_pair || null,
@@ -1625,7 +1981,7 @@ export function analyzeSpellingTerm({
 
   const { word_class, chunks, chunk_foils } = detectMorphologicalChunks(candidate, syllables);
   const trickySpan = detectTrickySpan(candidate);
-  const contextCloze = buildContextCloze(candidate, contextSentence, definition, '');
+  const contextCloze = buildContextCloze(candidate, contextSentence, definition, '', phrasePattern);
 
   return {
     id: id || `lf_${candidate.toLowerCase().replace(/[^a-z0-9]+/g, '_')}`,
@@ -1637,6 +1993,7 @@ export function analyzeSpellingTerm({
     chunk_foils: word_class === 'opaque_proper_noun' ? [] : chunk_foils,
     tricky_span: trickySpan,
     spellspeak_hint: chunks.map((c) => c.text).join('-'),
+    phonetic: cleanText(phonetic || ''),
     context_cloze: contextCloze,
     definition: cleanText(definition) || `Key historical term from ${cleanText(lessonTitle) || 'this unit'}.`,
     confusable_pair: null,
@@ -1647,9 +2004,9 @@ export function analyzeSpellingTerm({
 }
 
 /**
- * CI Guardrail Validator (§4 of Deep Research Blueprint)
- * Checks Rule 2 (zero plausible misspelling lures), exact chunk concatenation,
- * exact tricky_span substring bounds, and single _____ cloze integrity.
+ * CI Guardrail Validator (§4 of Deep Research Blueprint + Zero 2-Tile Flip Invariant)
+ * Checks Rule 2 (zero plausible misspelling lures), >= 3 chunks, exact chunk concatenation,
+ * exact non-whitespace tricky_span substring bounds (>= 2 chars), and single _____ cloze integrity.
  */
 export function validateSpellingWord(wordObj) {
   const errors = [];
@@ -1660,8 +2017,8 @@ export function validateSpellingWord(wordObj) {
   const { term, word_class, chunks, chunk_foils, tricky_span, context_cloze } = wordObj;
   if (!term || typeof term !== 'string') errors.push('Missing term string');
 
-  if (!Array.isArray(chunks) || chunks.length === 0) {
-    errors.push(`${term}: missing chunks array`);
+  if (!Array.isArray(chunks) || chunks.length < 3) {
+    errors.push(`${term}: expected >= 3 phonics/morpheme chunks (found ${chunks?.length || 0})`);
   } else {
     const joined = chunks.map((c) => c?.text || '').join('');
     if (joined.toLowerCase() !== String(term || '').toLowerCase()) {
@@ -1687,6 +2044,9 @@ export function validateSpellingWord(wordObj) {
     const slice = String(term || '').slice(tricky_span.start_index, tricky_span.end_index);
     if (!slice || slice !== tricky_span.text) {
       errors.push(`${term}: tricky_span slice "${slice}" !== "${tricky_span.text}"`);
+    }
+    if (/\s/.test(slice) || slice.length < 2) {
+      errors.push(`${term}: tricky_span "${slice}" must be >= 2 non-whitespace characters`);
     }
   }
 

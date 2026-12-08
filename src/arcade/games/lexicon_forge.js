@@ -3,8 +3,9 @@
  * (KS2 skin: "Word Builder")
  *
  * Implements the 4-Stage Guidance-Fading Ladder + Stage 5 Spaced Verification,
- * pixel-by-pixel Surgical Error Correction, BDA (2023) typography/spacing defaults,
- * dignified "Extra Support" toggle for struggling older readers, and zero timers/lures.
+ * immediate Stage 1 phonics-chunk -> tricky-spot typing transition, pixel-by-pixel
+ * Surgical Error Correction, BDA (2023) defaults, dignified "Extra Support" mode,
+ * and Chrome-safe British English Web Speech / Studio MP3 playback.
  */
 
 import './lexicon_forge.css';
@@ -34,7 +35,7 @@ function escHtml(str) {
 }
 
 const STAGE_META = {
-  1: { name: 'Step 1 · Map & Anchor', desc: 'Study the word chunks, hide the model, then snap them together.' },
+  1: { name: 'Step 1 · Map & Anchor', desc: 'Study the sound chunks, hide the model, then snap them together.' },
   2: { name: 'Step 2 · Structural Build', desc: 'Listen carefully and snap the chunks together from memory.' },
   3: { name: 'Step 3 · Tricky-Spot Cloze', desc: 'Type only the highlighted tricky part of the word.' },
   4: { name: 'Step 4 · Unassisted Dictation', desc: 'Listen to the word in context and spell it from memory.' },
@@ -62,26 +63,31 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   let destroyed = false;
   const activeTimers = new Set();
   let activeAudioEl = null;
+  let activeUtterance = null;
+  let speakingKind = null; // null | 'word' | 'sentence'
+  let audioUnlockedByGesture = false;
+  let displayMenuOpen = false;
+  let practiceMode = 'guided'; // 'guided' | 'dictation'
 
   // Session state
   let queue = [];
   let initialBurstCount = 0;
   let completedSet = new Set();
   let wordIndex = 0;
-  let currentCard = null; // { word, activeStage, isRequeued, retryCount, usedHint, firstTryClean }
+  let currentCard = null;
   let viewMode = 'play'; // 'play' | 'summary' | 'wall'
 
   // Stage-specific interaction state
   let stage1Phase = 'study'; // 'study' | 'build'
   let tileOptions = []; // [{ id, text, isFoil }]
   let selectedTileIds = [];
-  let repairState = null; // null | { active, wrongText, stage, coverUnlocked, isRetryFailed }
-  let successBanner = null; // null | { word, note, spotFixed }
+  let repairState = null;
+  let successBanner = null;
   let showDefinition = cohortCfg.showDefinitionByDefault;
   let showSyllableHint = false;
   let cleanStreak = 0;
   let bestCleanStreak = 0;
-  let sessionResults = []; // [{ word, status, trickyText, cleanFirstTry }]
+  let sessionResults = [];
   let liveAnnouncement = '';
 
   function addTimer(fn, ms) {
@@ -98,7 +104,27 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     activeTimers.clear();
   }
 
+  function syncAudioButtonsDom() {
+    const wordBtn = stageEl.querySelector('#lf-play-word-btn');
+    const sentBtn = stageEl.querySelector('#lf-play-sentence-btn');
+    if (wordBtn) {
+      wordBtn.classList.toggle('is-speaking', speakingKind === 'word');
+      wordBtn.setAttribute('aria-busy', speakingKind === 'word' ? 'true' : 'false');
+      wordBtn.innerHTML = `<i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'word' ? 'Speaking...' : 'Play Word'}`;
+    }
+    if (sentBtn) {
+      sentBtn.classList.toggle('is-speaking', speakingKind === 'sentence');
+      sentBtn.setAttribute('aria-busy', speakingKind === 'sentence' ? 'true' : 'false');
+      sentBtn.innerHTML = `<i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'Play in Sentence'}`;
+    }
+    const hintEl = stageEl.querySelector('#lf-audio-unlock-hint');
+    if (hintEl && audioUnlockedByGesture) {
+      hintEl.hidden = true;
+    }
+  }
+
   function stopSpeechAndAudio() {
+    let hadActiveSynth = false;
     if (activeAudioEl) {
       try {
         activeAudioEl.pause();
@@ -106,11 +132,18 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       } catch (_) {}
       activeAudioEl = null;
     }
+    activeUtterance = null;
+    speakingKind = null;
     if (typeof window !== 'undefined' && window.speechSynthesis) {
       try {
-        window.speechSynthesis.cancel();
+        hadActiveSynth = Boolean(window.speechSynthesis.speaking || window.speechSynthesis.pending);
+        if (hadActiveSynth) {
+          window.speechSynthesis.cancel();
+        }
       } catch (_) {}
     }
+    syncAudioButtonsDom();
+    return hadActiveSynth;
   }
 
   function pickBritishVoice() {
@@ -124,9 +157,21 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     );
   }
 
-  function speakText(text, { audioUrl = null, rate = null, onEnd = null } = {}) {
+  const onVoicesChanged = () => {
+    pickBritishVoice();
+  };
+  if (typeof window !== 'undefined' && window.speechSynthesis) {
+    try {
+      window.speechSynthesis.getVoices();
+      window.speechSynthesis.addEventListener?.('voiceschanged', onVoicesChanged);
+    } catch (_) {}
+  }
+
+  function speakText(text, { audioUrl = null, rate = null, kind = 'word', onEnd = null } = {}) {
     if (destroyed) return;
-    stopSpeechAndAudio();
+    const hadActiveSynth = stopSpeechAndAudio();
+    speakingKind = kind;
+    syncAudioButtonsDom();
 
     if (audioUrl && typeof Audio !== 'undefined') {
       try {
@@ -134,45 +179,80 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
         activeAudioEl = audio;
         audio.onended = () => {
           if (activeAudioEl === audio) activeAudioEl = null;
+          speakingKind = null;
+          syncAudioButtonsDom();
           if (!destroyed && typeof onEnd === 'function') onEnd();
         };
         audio.onerror = () => {
           if (activeAudioEl === audio) activeAudioEl = null;
-          speakViaSynthesis(text, rate, onEnd);
+          speakViaSynthesis(text, rate, kind, hadActiveSynth, onEnd);
         };
         const playPromise = audio.play();
         if (playPromise && typeof playPromise.catch === 'function') {
-          playPromise.catch(() => speakViaSynthesis(text, rate, onEnd));
+          playPromise.catch(() => speakViaSynthesis(text, rate, kind, hadActiveSynth, onEnd));
         }
         return;
       } catch (_) {
         // Fallback cleanly to SpeechSynthesis
       }
     }
-    speakViaSynthesis(text, rate, onEnd);
+    speakViaSynthesis(text, rate, kind, hadActiveSynth, onEnd);
   }
 
-  function speakViaSynthesis(text, rate = null, onEnd = null) {
+  function speakViaSynthesis(text, rate = null, kind = 'word', deferAfterCancel = false, onEnd = null) {
     if (destroyed || typeof window === 'undefined' || !window.speechSynthesis || !text) {
+      speakingKind = null;
+      syncAudioButtonsDom();
       if (typeof onEnd === 'function') onEnd();
       return;
     }
-    try {
-      const utter = new SpeechSynthesisUtterance(String(text));
-      const voice = pickBritishVoice();
-      if (voice) utter.voice = voice;
-      utter.lang = 'en-GB';
-      utter.rate = rate || (cohortCfg.isKs2 || cohortCfg.extraSupport ? 0.9 : 0.94);
-      utter.pitch = 1.0;
-      utter.onend = () => {
-        if (!destroyed && typeof onEnd === 'function') onEnd();
-      };
-      utter.onerror = () => {
-        if (!destroyed && typeof onEnd === 'function') onEnd();
-      };
-      window.speechSynthesis.speak(utter);
-    } catch (_) {
-      if (typeof onEnd === 'function') onEnd();
+
+    const startSpeak = () => {
+      if (destroyed) return;
+      try {
+        if (window.speechSynthesis.paused) {
+          window.speechSynthesis.resume();
+        }
+        const utter = new SpeechSynthesisUtterance(String(text));
+        activeUtterance = utter;
+        speakingKind = kind;
+        const voice = pickBritishVoice();
+        if (voice) utter.voice = voice;
+        utter.lang = 'en-GB';
+        utter.rate = rate || (cohortCfg.isKs2 || cohortCfg.extraSupport ? 0.9 : 0.94);
+        utter.pitch = 1.0;
+        const finishSpeak = () => {
+          if (activeUtterance === utter) activeUtterance = null;
+          if (speakingKind === kind) {
+            speakingKind = null;
+            syncAudioButtonsDom();
+          }
+          if (!destroyed && typeof onEnd === 'function') {
+            const cb = onEnd;
+            onEnd = null;
+            cb();
+          }
+        };
+        utter.onend = finishSpeak;
+        utter.onerror = finishSpeak;
+        // Safety timeout in case a headless/muted browser never dispatches utterance onend
+        addTimer(() => {
+          if (activeUtterance === utter) finishSpeak();
+        }, kind === 'sentence' ? 6500 : 2500);
+        syncAudioButtonsDom();
+        window.speechSynthesis.speak(utter);
+      } catch (_) {
+        speakingKind = null;
+        syncAudioButtonsDom();
+        if (typeof onEnd === 'function') onEnd();
+      }
+    };
+
+    // Defer 45ms if cancel() was just called so Chromium does not swallow the new utterance
+    if (deferAfterCancel) {
+      addTimer(startSpeak, 45);
+    } else {
+      startSpeak();
     }
   }
 
@@ -182,10 +262,11 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     const spokenSentence = w.context_cloze.replace(/_____/g, w.term);
     speakText(w.term, {
       audioUrl: w.audio?.word_url || null,
+      kind: 'word',
       onEnd: () => {
         if (includeSentenceAfter && !prefs.silentRoom && !destroyed) {
           addTimer(() => {
-            speakText(spokenSentence, { audioUrl: w.audio?.sentence_url || null });
+            speakText(spokenSentence, { audioUrl: w.audio?.sentence_url || null, kind: 'sentence' });
           }, 260);
         }
       },
@@ -196,7 +277,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     if (!currentCard?.word) return;
     const w = currentCard.word;
     const spokenSentence = w.context_cloze.replace(/_____/g, w.term);
-    speakText(spokenSentence, { audioUrl: w.audio?.sentence_url || null });
+    speakText(spokenSentence, { audioUrl: w.audio?.sentence_url || null, kind: 'sentence' });
   }
 
   function buildTileBankForCard(word, activeStage) {
@@ -207,9 +288,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     }));
 
     if (activeStage === 1) {
-      // Stage 1: exact ordered chunk set, zero foils (Rule 2 + §3.2)
       tileOptions = shuffleList(baseChunks);
-      // Avoid accidental pre-solved order when 2+ chunks
       if (tileOptions.length >= 2 && tileOptions.map((t) => t.id).join('|') === baseChunks.map((t) => t.id).join('|')) {
         tileOptions = [tileOptions[tileOptions.length - 1], ...tileOptions.slice(0, -1)];
       }
@@ -217,7 +296,6 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       return;
     }
 
-    // Stage 2: real English affix foils ONLY if morphological/confusable AND cohortCfg.allowFoils
     let foils = [];
     if (
       cohortCfg.allowFoils &&
@@ -241,11 +319,13 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     const chosen = assembleForgeBurst(pool, progressMap, unitId, cohortCfg);
     queue = chosen.map((w) => {
       const rec = progressMap[getWordProgressKey(unitId, w)];
-      let stage = getEffectiveWordStage(rec, cohortCfg);
+      let stage = practiceMode === 'dictation' ? 4 : getEffectiveWordStage(rec, cohortCfg);
       if (stage === 2 && (w.chunks?.length || 0) < 2) stage = 3;
       return {
         word: w,
         activeStage: stage,
+        inTrickyBeat: false,
+        trickyCheckDone: false,
         isRequeued: false,
         retryCount: 0,
         usedHint: false,
@@ -280,8 +360,8 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       currentCard.activeStage = 3;
     }
 
-    stage1Phase = currentCard.activeStage === 1 ? 'study' : 'build';
-    if (currentCard.activeStage === 1 || currentCard.activeStage === 2) {
+    stage1Phase = currentCard.activeStage === 1 && !currentCard.inTrickyBeat ? 'study' : 'build';
+    if ((currentCard.activeStage === 1 || currentCard.activeStage === 2) && !currentCard.inTrickyBeat) {
       buildTileBankForCard(currentCard.word, currentCard.activeStage);
     } else {
       tileOptions = [];
@@ -291,10 +371,10 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     liveAnnouncement = `Word ${Math.min(completedSet.size + 1, initialBurstCount)} of ${initialBurstCount}. ${STAGE_META[currentCard.activeStage].name}.`;
     render();
 
-    if (!prefs.silentRoom) {
+    if (!prefs.silentRoom && audioUnlockedByGesture) {
       addTimer(() => {
         playCurrentWord({ includeSentenceAfter: cohortCfg.autoReadSentence });
-      }, 150);
+      }, 140);
     }
     focusPrimaryControl();
   }
@@ -356,6 +436,20 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   function handleCleanSuccess(capNotice = '') {
     const w = currentCard.word;
     const key = getWordProgressKey(unitId, w);
+
+    // Immediate Stage 1b ("Lock the Tricky Bit") after snapping phonics chunks in Stage 1
+    if (currentCard.activeStage === 1 && !currentCard.inTrickyBeat && !currentCard.trickyCheckDone) {
+      currentCard.inTrickyBeat = true;
+      arcadeAudio.move();
+      liveAnnouncement = `Chunks snapped. Now type the tricky part of ${w.term}.`;
+      render();
+      if (!prefs.silentRoom && audioUnlockedByGesture) {
+        addTimer(() => playCurrentWord(), 80);
+      }
+      focusPrimaryControl();
+      return;
+    }
+
     const wasCleanFirstTry =
       currentCard.firstTryClean && !currentCard.usedHint && currentCard.retryCount === 0 && !currentCard.isRequeued;
 
@@ -373,7 +467,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
         {
           cleanFirstTry: wasCleanFirstTry,
           chunksLength: w.chunks?.length || 1,
-          skipStage2: (w.chunks?.length || 0) < 2,
+          skipStage2: (w.chunks?.length || 0) < 2 || currentCard.trickyCheckDone,
         },
         cohortCfg,
       );
@@ -408,12 +502,13 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       spotFixed,
     };
 
-    // Re-queue missed word 2–3 cards later inside the same burst for intra-session spaced check
     if (currentCard.retryCount > 0 && !currentCard.isRequeued) {
       const insertAt = Math.min(queue.length, wordIndex + 3);
       queue.splice(insertAt, 0, {
         word: w,
         activeStage: Math.max(2, currentCard.activeStage),
+        inTrickyBeat: false,
+        trickyCheckDone: false,
         isRequeued: true,
         retryCount: 0,
         usedHint: false,
@@ -454,11 +549,9 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       }, 250);
     }
 
-    // 450ms: reveal surgical alignment & tricky-spot spotlight card
     addTimer(() => {
-      // If pupil missed the immediate retry too, step down one scaffolding rung for supported success
       let nextRetryStage = currentCard.activeStage;
-      if (currentCard.retryCount >= 2 && nextRetryStage > 1) {
+      if (currentCard.retryCount >= 2 && nextRetryStage > 1 && !currentCard.inTrickyBeat) {
         nextRetryStage = nextRetryStage - 1;
         if (nextRetryStage === 2 && (w.chunks?.length || 0) < 2) nextRetryStage = 1;
         currentCard.activeStage = nextRetryStage;
@@ -472,14 +565,12 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       };
       render();
 
-      // 500ms: replay TTS word
-      if (!prefs.silentRoom) {
+      if (!prefs.silentRoom && audioUnlockedByGesture) {
         addTimer(() => {
           playCurrentWord();
         }, 50);
       }
 
-      // 1,200ms: unlock "Got it — Hide & Try Again" button
       addTimer(() => {
         if (repairState) {
           repairState.coverUnlocked = true;
@@ -512,13 +603,14 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   function submitTypedAnswer(rawVal) {
     if (!currentCard || repairState?.active || successBanner) return;
     const w = currentCard.word;
-    const stage = currentCard.activeStage;
+    const stage = currentCard.inTrickyBeat ? 3 : currentCard.activeStage;
 
     if (stage === 3) {
       const expectedSpan = w.tricky_span?.text || '';
       const cleanInput = String(rawVal || '').trim();
       if (!cleanInput) return;
       if (cleanInput.toLowerCase() === expectedSpan.toLowerCase()) {
+        currentCard.trickyCheckDone = true;
         handleCleanSuccess();
       } else {
         triggerSurgicalErrorCorrection(cleanInput);
@@ -526,7 +618,6 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       return;
     }
 
-    // Stage 4 or Stage 5 full word
     const cleanInput = String(rawVal || '').trim();
     if (!cleanInput) return;
     const check = checkCapitalAndSpelling(cleanInput, w.term, stage);
@@ -556,7 +647,6 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
         .join('');
     }
 
-    // Exact index-based tricky span highlight for opaque_proper_noun & confusable
     const span = word.tricky_span;
     if (span && span.start_index >= 0 && span.end_index <= word.term.length) {
       const before = word.term.slice(0, span.start_index);
@@ -618,17 +708,31 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
                 </button>`
               : ''
           }
-          <button type="button" id="lf-spacing-btn" class="lf-ctrl-btn" title="Adjust inter-letter spacing">
-            ${spacingLabel}
-          </button>
-          <button type="button" id="lf-silent-btn" class="lf-ctrl-btn" aria-pressed="${prefs.silentRoom ? 'true' : 'false'}" title="Mute automatic audio playback">
-            ${prefs.silentRoom ? 'Silent Room: On' : 'Auto-Voice: On'}
-          </button>
           <button type="button" id="lf-wall-btn" class="lf-ctrl-btn" aria-pressed="${viewMode === 'wall' ? 'true' : 'false'}">
             ${viewMode === 'wall' ? 'Back to Burst' : `Word Wall (${pool.length})`}
           </button>
+          <button type="button" id="lf-display-toggle-btn" class="lf-ctrl-btn" aria-expanded="${displayMenuOpen ? 'true' : 'false'}">
+            Display ${displayMenuOpen ? '▴' : '▾'}
+          </button>
         </div>
       </header>
+      ${
+        displayMenuOpen
+          ? `<div class="lf-display-drawer" role="region" aria-label="Display and audio options">
+              <button type="button" id="lf-spacing-btn" class="lf-ctrl-btn">${spacingLabel}</button>
+              <button type="button" id="lf-silent-btn" class="lf-ctrl-btn" aria-pressed="${prefs.silentRoom ? 'true' : 'false'}">
+                ${prefs.silentRoom ? 'Silent Room: On' : 'Auto-Voice: On'}
+              </button>
+              ${
+                !cohortCfg.isKs2 && !prefs.extraSupport
+                  ? `<button type="button" id="lf-mode-btn" class="lf-ctrl-btn" aria-pressed="${practiceMode === 'dictation' ? 'true' : 'false'}">
+                      Mode: ${practiceMode === 'dictation' ? 'Quick Dictation' : 'Guided Ladder'}
+                    </button>`
+                  : ''
+              }
+            </div>`
+          : ''
+      }
       <div class="lf-progress-wrap">
         <div class="lf-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${readiness.readinessPct}" aria-label="${escHtml(progressLabel)}">
           <div class="lf-progress-fill" style="width:${readiness.readinessPct}%;"></div>
@@ -752,9 +856,12 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
 
   function renderPlayCardHtml() {
     const w = currentCard.word;
-    const stage = currentCard.activeStage;
-    const meta = STAGE_META[stage];
+    const effectiveStage = currentCard.inTrickyBeat ? 3 : currentCard.activeStage;
+    const meta = currentCard.inTrickyBeat
+      ? { name: 'Step 1b · Lock the Tricky Bit', desc: 'Now type the highlighted tricky letters from memory.' }
+      : STAGE_META[effectiveStage];
     const isSolved = Boolean(successBanner);
+    const hasDuplicateDefCloze = w.context_cloze.startsWith('Key term: _____') || w.context_cloze.startsWith('In History, _____');
 
     let interactionHtml = '';
 
@@ -780,11 +887,12 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           </div>
         </div>
       `;
-    } else if (!isSolved && stage === 1 && stage1Phase === 'study') {
+    } else if (!isSolved && effectiveStage === 1 && stage1Phase === 'study') {
       interactionHtml = `
         <div class="lf-study-card">
           <div style="font-size:0.84rem;font-weight:800;color:var(--lf-muted);margin-bottom:8px;text-transform:uppercase;">
-            Study the word structure, then hide it to build from memory:
+            Study the sound &amp; structure, then hide to snap together:
+            ${w.phonetic ? `<span class="lf-phonetic-badge">Say: ${escHtml(w.phonetic)}</span>` : ''}
           </div>
           <div class="lf-word-segments">
             ${renderSegmentedModelHtml(w)}
@@ -795,13 +903,13 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           </button>
         </div>
       `;
-    } else if (!isSolved && (stage === 1 || stage === 2)) {
+    } else if (!isSolved && (effectiveStage === 1 || effectiveStage === 2)) {
       const assembledTiles = selectedTileIds.map((id) => tileOptions.find((t) => t.id === id)).filter(Boolean);
       interactionHtml = `
         <div class="lf-assembled-tray" aria-label="Assembled word chunks">
           ${
             assembledTiles.length === 0
-              ? `<span class="lf-assembled-placeholder">Tap the chunks below (or press keys 1–${tileOptions.length}) in order...</span>`
+              ? `<span class="lf-assembled-placeholder">Tap the ${tileOptions.length} sound chunks below (or press 1–${tileOptions.length}) in order...</span>`
               : assembledTiles
                   .map(
                     (t) =>
@@ -832,16 +940,17 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           }>Clear</button>
         </div>
       `;
-    } else if (!isSolved && stage === 3) {
+    } else if (!isSolved && effectiveStage === 3) {
       const span = w.tricky_span;
       const before = w.term.slice(0, span.start_index);
       const after = w.term.slice(span.end_index);
-      const slotHint = cohortCfg.showStage3CharSlots
-        ? `(${span.text.length} letters: ${'_ '.repeat(span.text.length).trim()})`
-        : 'Type missing letters';
+      const slotHint =
+        cohortCfg.showStage3CharSlots || currentCard.inTrickyBeat
+          ? `(${span.text.length} letters: ${'_ '.repeat(span.text.length).trim()})`
+          : 'Type missing letters';
       interactionHtml = `
         <form id="lf-type-form" class="lf-form" novalidate>
-          <label for="lf-answer-input" class="lf-label">Complete the tricky part of the word:</label>
+          <label for="lf-answer-input" class="lf-label">Now type the tricky letters from memory:</label>
           <div class="lf-tricky-frame">
             ${before ? `<span class="lf-frame-static">${escHtml(before)}</span>` : ''}
             <input
@@ -881,14 +990,14 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           />
           ${
             showSyllableHint
-              ? `<div class="lf-confusable-note">Syllable count: ${w.syllables.length} chunks (${w.syllables.map((s) => `${s.length}`).join('-')} letters)</div>`
+              ? `<div class="lf-confusable-note">Sound chunks: ${w.chunks.length} parts (${w.chunks.map((s) => `${s.text.length}`).join('-')} letters)</div>`
               : ''
           }
           <div class="lf-actions-row">
             <button type="submit" id="lf-submit-btn" class="lf-btn-primary">Check Spelling</button>
             ${
               cohortCfg.allowSyllableHint && !showSyllableHint
-                ? `<button type="button" id="lf-syllable-hint-btn" class="lf-btn-secondary">Syllable Count Hint</button>`
+                ? `<button type="button" id="lf-syllable-hint-btn" class="lf-btn-secondary">Sound Chunk Hint</button>`
                 : ''
             }
           </div>
@@ -904,12 +1013,17 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
         </div>
 
         <div class="lf-audio-bar">
-          <button type="button" id="lf-play-word-btn" class="lf-audio-btn">
-            <i class="fa-solid fa-volume-high" aria-hidden="true"></i> Play Word
+          <button type="button" id="lf-play-word-btn" class="lf-audio-btn ${speakingKind === 'word' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'word' ? 'true' : 'false'}">
+            <i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'word' ? 'Speaking...' : 'Play Word'}
           </button>
-          <button type="button" id="lf-play-sentence-btn" class="lf-audio-btn lf-audio-btn--secondary">
-            <i class="fa-solid fa-comment-dots" aria-hidden="true"></i> Play in Sentence
+          <button type="button" id="lf-play-sentence-btn" class="lf-audio-btn lf-audio-btn--secondary ${speakingKind === 'sentence' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'sentence' ? 'true' : 'false'}">
+            <i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'Play in Sentence'}
           </button>
+          ${
+            !audioUnlockedByGesture
+              ? `<p id="lf-audio-unlock-hint" class="lf-audio-hint">Tap Play Word to hear aloud (uses your browser’s British voice).</p>`
+              : ''
+          }
         </div>
 
         <div class="lf-context-box">
@@ -919,13 +1033,17 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
               ? `<p class="lf-confusable-note">${escHtml(w.confusable_pair.contrast_note)}</p>`
               : ''
           }
-          <div class="lf-def-toggle-wrap">
-            ${
-              !cohortCfg.showDefinitionByDefault && !showDefinition
-                ? `<button type="button" id="lf-show-def-btn" class="lf-def-btn">Show Definition</button>`
-                : `<p class="lf-definition-text"><strong>Meaning:</strong> ${escHtml(w.definition)}</p>`
-            }
-          </div>
+          ${
+            !hasDuplicateDefCloze
+              ? `<div class="lf-def-toggle-wrap">
+                  ${
+                    !cohortCfg.showDefinitionByDefault && !showDefinition
+                      ? `<button type="button" id="lf-show-def-btn" class="lf-def-btn">Show Definition</button>`
+                      : `<p class="lf-definition-text"><strong>Meaning:</strong> ${escHtml(w.definition)}</p>`
+                  }
+                </div>`
+              : ''
+          }
         </div>
 
         ${interactionHtml}
@@ -965,13 +1083,21 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     bindEvents();
   }
 
+  function markGestureUnlocked() {
+    audioUnlockedByGesture = true;
+  }
+
   function bindEvents() {
     stageEl.querySelector('#lf-extra-support-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       prefs.extraSupport = !prefs.extraSupport;
       saveForgePrefs(prefs);
       cohortCfg = getCohortConfig(unitId, prefs.extraSupport);
-      if (prefs.extraSupport && currentCard && currentCard.activeStage > 1 && currentCard.retryCount === 0) {
+      if (prefs.extraSupport && currentCard) {
+        practiceMode = 'guided';
         currentCard.activeStage = 1;
+        currentCard.inTrickyBeat = false;
+        currentCard.trickyCheckDone = false;
         stage1Phase = 'study';
         buildTileBankForCard(currentCard.word, 1);
       }
@@ -982,46 +1108,71 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       }
     });
 
+    stageEl.querySelector('#lf-display-toggle-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      displayMenuOpen = !displayMenuOpen;
+      render();
+    });
+
     stageEl.querySelector('#lf-spacing-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       prefs.spacing = prefs.spacing === 'default' ? 'wide' : prefs.spacing === 'wide' ? 'extra' : 'default';
       saveForgePrefs(prefs);
       render();
     });
 
     stageEl.querySelector('#lf-silent-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       prefs.silentRoom = !prefs.silentRoom;
       saveForgePrefs(prefs);
       if (prefs.silentRoom) stopSpeechAndAudio();
       render();
     });
 
+    stageEl.querySelector('#lf-mode-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      practiceMode = practiceMode === 'guided' ? 'dictation' : 'guided';
+      startBurst();
+    });
+
     stageEl.querySelector('#lf-wall-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       viewMode = viewMode === 'wall' ? 'play' : 'wall';
       render();
     });
 
     stageEl.querySelector('#lf-wall-resume-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       viewMode = wordIndex >= queue.length ? 'summary' : 'play';
       render();
     });
 
     stageEl.querySelectorAll('.lf-wall-speak').forEach((btn) => {
       btn.addEventListener('click', () => {
+        markGestureUnlocked();
         const term = btn.dataset.term || '';
         const found = pool.find((w) => w.term === term);
-        speakText(term, { audioUrl: found?.audio?.word_url || null });
+        speakText(term, { audioUrl: found?.audio?.word_url || null, kind: 'word' });
       });
     });
 
-    stageEl.querySelector('#lf-play-word-btn')?.addEventListener('click', () => playCurrentWord());
-    stageEl.querySelector('#lf-play-sentence-btn')?.addEventListener('click', () => playCurrentSentence());
+    stageEl.querySelector('#lf-play-word-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      playCurrentWord();
+    });
+    stageEl.querySelector('#lf-play-sentence-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      playCurrentSentence();
+    });
 
     stageEl.querySelector('#lf-show-def-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       showDefinition = true;
       render();
     });
 
     stageEl.querySelector('#lf-ready-build-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       stage1Phase = 'build';
       render();
       if (!prefs.silentRoom) playCurrentWord();
@@ -1029,6 +1180,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
 
     stageEl.querySelectorAll('.lf-tile-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
+        markGestureUnlocked();
         const id = btn.dataset.tileId;
         if (id && !selectedTileIds.includes(id)) {
           selectedTileIds.push(id);
@@ -1040,6 +1192,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
 
     stageEl.querySelectorAll('.lf-assembled-chunk').forEach((btn) => {
       btn.addEventListener('click', () => {
+        markGestureUnlocked();
         const id = btn.dataset.removeId;
         selectedTileIds = selectedTileIds.filter((x) => x !== id);
         render();
@@ -1047,11 +1200,15 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     });
 
     stageEl.querySelector('#lf-clear-tiles-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       selectedTileIds = [];
       render();
     });
 
-    stageEl.querySelector('#lf-submit-tiles-btn')?.addEventListener('click', submitTileAssembly);
+    stageEl.querySelector('#lf-submit-tiles-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      submitTileAssembly();
+    });
 
     const formEl = stageEl.querySelector('#lf-type-form');
     const inputEl = stageEl.querySelector('#lf-answer-input');
@@ -1065,11 +1222,13 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       });
       formEl.addEventListener('submit', (event) => {
         event.preventDefault();
+        markGestureUnlocked();
         submitTypedAnswer(inputEl.value);
       });
     }
 
     stageEl.querySelector('#lf-syllable-hint-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       if (currentCard) currentCard.usedHint = true;
       showSyllableHint = true;
       render();
@@ -1077,9 +1236,10 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     });
 
     stageEl.querySelector('#lf-cover-retry-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       if (!repairState?.coverUnlocked) return;
       repairState = null;
-      if (currentCard && (currentCard.activeStage === 1 || currentCard.activeStage === 2)) {
+      if (currentCard && !currentCard.inTrickyBeat && (currentCard.activeStage === 1 || currentCard.activeStage === 2)) {
         stage1Phase = 'build';
         buildTileBankForCard(currentCard.word, currentCard.activeStage);
       }
@@ -1091,12 +1251,17 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     });
 
     stageEl.querySelector('#lf-next-word-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       wordIndex += 1;
       loadCardAtCursor();
     });
 
-    stageEl.querySelector('#lf-play-another-btn')?.addEventListener('click', startBurst);
+    stageEl.querySelector('#lf-play-another-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      startBurst();
+    });
     stageEl.querySelector('#lf-summary-wall-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
       viewMode = 'wall';
       render();
     });
@@ -1109,7 +1274,14 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     const activeTag = document.activeElement?.tagName?.toLowerCase();
     const isTypingInInput = activeTag === 'input' || activeTag === 'textarea';
 
-    if (!isTypingInInput && (currentCard.activeStage === 1 || currentCard.activeStage === 2) && stage1Phase === 'build' && !repairState?.active && !successBanner) {
+    if (
+      !isTypingInInput &&
+      !currentCard.inTrickyBeat &&
+      (currentCard.activeStage === 1 || currentCard.activeStage === 2) &&
+      stage1Phase === 'build' &&
+      !repairState?.active &&
+      !successBanner
+    ) {
       const num = parseInt(event.key, 10);
       if (num >= 1 && num <= tileOptions.length) {
         event.preventDefault();
@@ -1151,6 +1323,11 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     destroyed = true;
     clearAllTimers();
     stopSpeechAndAudio();
+    if (typeof window !== 'undefined' && window.speechSynthesis) {
+      try {
+        window.speechSynthesis.removeEventListener?.('voiceschanged', onVoicesChanged);
+      } catch (_) {}
+    }
     if (typeof document !== 'undefined') {
       document.removeEventListener('keydown', onGlobalKeyDown);
     }
