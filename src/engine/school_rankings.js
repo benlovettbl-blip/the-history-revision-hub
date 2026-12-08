@@ -13,7 +13,13 @@
 import './school_rankings.css';
 import { MASTER_HISTORICAL_CALLSIGNS, getCallsignsForUnit } from '../data/historical_callsigns.js';
 import { getAssetUrl, resolveAudioUrl } from './assets.js';
-import { getScopedChessEndpoint, getStaffSyncAuthHeader } from './staff_auth.js';
+import {
+  getScopedChessEndpoint,
+  getStaffSyncAuthHeader,
+  hasVerifiedStaffSession,
+  verifyStaffPasskeyAsync,
+  clearStaffSyncAuthDigest,
+} from './staff_auth.js';
 import { SIEGE_HOUSES, checkSafeThreeInitials } from '../arcade/games/siege_leaderboard.js';
 
 const PASSPORT_STORAGE_KEY = 'hh_pupil_passport_v1';
@@ -631,7 +637,7 @@ export async function migratePupilPassportOnCloud({ oldCallsign = '', newCallsig
 async function runStaffModerationAction(action, payload = {}) {
   const authHeader = getStaffSyncAuthHeader();
   if (!authHeader) {
-    return { ok: false, error: 'Unlock Staff Mode passkey first to run moderation actions.' };
+    return { ok: false, error: 'Unlock Staff Tools with your teacher passkey first.' };
   }
   try {
     const res = await fetch(getScopedChessEndpoint('/api/chess_sync', `action=${action}`), {
@@ -642,6 +648,11 @@ async function runStaffModerationAction(action, payload = {}) {
       },
       body: JSON.stringify({ action, ...payload }),
     });
+    if (res.status === 401 || res.status === 403) {
+      clearStaffSyncAuthDigest();
+      rankingsState.staffToolsOpen = false;
+      return { ok: false, error: 'Teacher passkey rejected or expired. Please unlock Staff Tools again.' };
+    }
     const data = await res.json();
     if (!res.ok || !data?.ok) {
       return { ok: false, error: data?.error || 'Staff action failed.' };
@@ -796,7 +807,18 @@ let rankingsState = {
 };
 
 function isStaffActive() {
-  return typeof document !== 'undefined' && Boolean(document.body?.classList.contains('staff-mode-active'));
+  // Security: Rankings moderation, Stealth unmasking, and Half-Term Reset are STRICTLY
+  // locked behind a server-verified Teacher Passkey session in sessionStorage — NEVER
+  // unlocked automatically on desktop/Chromebook screens.
+  return hasVerifiedStaffSession();
+}
+
+function canShowStaffUnlockTrigger() {
+  return (
+    typeof window !== 'undefined' &&
+    window.innerWidth >= 933 &&
+    Boolean(document.body?.classList.contains('staff-mode-active'))
+  );
 }
 
 function isFullStaffBoardVisible(staffOn) {
@@ -1488,13 +1510,28 @@ function buildHeroHeaderHtml(board, passport, isKs2, staffOn, eligibleEntries) {
             <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffRefreshPodiumAudio();">
               Refresh Podium Audio
             </button>
-            <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffNewTermReset();">
+            <button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffNewTermReset();">
               Start New Half-Term Reset
+            </button>
+            <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrLockStaffControls();">
+              🔒 Lock Staff Tools
             </button>
           </div>
         </div>
       `;
     }
+  } else if (canShowStaffUnlockTrigger()) {
+    staffToggleBtnHtml = `
+      <button
+        type="button"
+        class="wsr-hero-staff-btn"
+        title="Teacher moderation &amp; half-term controls (Passkey required)"
+        onclick="window.wsrUnlockStaffControls();"
+      >
+        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+        <span>Staff</span>
+      </button>
+    `;
   }
 
   const totalAcademicPts = eligibleEntries.reduce((acc, e) => acc + getAcademicYearTotal(e), 0);
@@ -2457,8 +2494,11 @@ function buildStaffStripHtml(board, staffOn) {
           <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffRefreshPodiumAudio();">
             Refresh Podium Audio
           </button>
-          <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffNewTermReset();">
+          <button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffNewTermReset();">
             Start New Half-Term Reset
+          </button>
+          <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrLockStaffControls();">
+            🔒 Lock
           </button>
         </div>
       </div>
@@ -3469,12 +3509,45 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrToggleStaffPupilPreview = function () {
+    if (!isStaffActive()) return;
     rankingsState.staffPreviewPupilView = !rankingsState.staffPreviewPupilView;
     rerenderActiveRankingsSurface();
   };
 
   window.wsrToggleStaffTools = function () {
+    if (!isStaffActive()) return;
     rankingsState.staffToolsOpen = !rankingsState.staffToolsOpen;
+    rerenderActiveRankingsSurface();
+  };
+
+  window.wsrUnlockStaffControls = async function () {
+    const entered = prompt('Teacher Verification — Enter Staff Passkey to unlock Rankings moderation:');
+    if (!entered || !entered.trim()) return;
+    const res = await verifyStaffPasskeyAsync(entered, { persist: true });
+    if (res.ok) {
+      rankingsState.staffToolsOpen = true;
+      rankingsState.staffPreviewPupilView = false;
+      rankingsState.statusMsg = {
+        ok: true,
+        text: '🔓 Staff Tools unlocked for this browser tab session. Remember to tap "Lock Staff Tools" on shared classroom computers.',
+      };
+    } else {
+      rankingsState.statusMsg = {
+        ok: false,
+        text: `🔒 ${res.error || 'Staff passkey not recognised.'}`,
+      };
+    }
+    rerenderActiveRankingsSurface();
+  };
+
+  window.wsrLockStaffControls = function () {
+    clearStaffSyncAuthDigest();
+    rankingsState.staffToolsOpen = false;
+    rankingsState.staffPreviewPupilView = false;
+    rankingsState.statusMsg = {
+      ok: true,
+      text: '🔒 Staff Tools locked.',
+    };
     rerenderActiveRankingsSurface();
   };
 
@@ -4135,6 +4208,7 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrStaffToggleChessWindow = async function (minutes = 10) {
+    if (!isStaffActive()) return;
     const res = await runStaffModerationAction('school_chess_window', { minutes });
     rankingsState.statusMsg = res.ok
       ? {
@@ -4150,6 +4224,7 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrStaffResetPin = async function (entryId) {
+    if (!isStaffActive()) return;
     if (!confirm('Unlock this pupil PIN so the real owner can set a fresh 4-digit PIN on their next visit?')) return;
     const res = await runStaffModerationAction('school_reset_pin', { entryId });
     rankingsState.statusMsg = res.ok
@@ -4160,6 +4235,7 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrStaffRenameEntry = async function (entryId, oldCallsign) {
+    if (!isStaffActive()) return;
     const { free } = getSelectableCallsigns('', '', { mode: 'new' });
     const suggestion = free[0] || MASTER_HISTORICAL_CALLSIGNS[0] || '';
     const entered = prompt(
@@ -4181,6 +4257,7 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrStaffDeleteEntry = async function (entryId) {
+    if (!isStaffActive()) return;
     if (!confirm('Remove this entry from the Whole-School Rankings?')) return;
     const res = await runStaffModerationAction('school_delete_entry', { entryId });
     if (res.board) rankingsState.board = res.board;
@@ -4188,6 +4265,7 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrStaffRefreshPodiumAudio = async function () {
+    if (!isStaffActive()) return;
     const res = await runStaffModerationAction('school_refresh_podium_audio');
     rankingsState.statusMsg = res.ok
       ? { ok: true, text: 'Top-Three Historical Link refreshed from live podium.' }
@@ -4198,6 +4276,7 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrStaffNewTermReset = async function () {
+    if (!isStaffActive()) return;
     if (
       !confirm(
         'Start a fresh Half-Term Race?\n\n• Live half-term scores reset to 0 for a level playing field.\n• Every Callsign keeps its cumulative Year & Career points banked discreetly underneath.\n• Overall 1st & Year-Group leaders earn their Half-Term Trophy badges.\n• House Cup stays CUMULATIVE (+25 / +15 / +10 bonus awarded to the half-term podium).\n• All Callsigns, Year Groups & 4-digit PINs stay intact.',
@@ -4205,7 +4284,17 @@ if (typeof window !== 'undefined') {
     ) {
       return;
     }
-    const res = await runStaffModerationAction('school_new_half_term');
+    const typed = prompt(
+      'FINAL CONFIRMATION: Type RESET (in capitals) to bank current scores and reset live Half-Term Rankings to 0:',
+    );
+    if (String(typed || '').trim() !== 'RESET') {
+      rankingsState.statusMsg = { ok: false, text: 'Half-Term Reset cancelled.' };
+      rerenderActiveRankingsSurface();
+      return;
+    }
+    const res = await runStaffModerationAction('school_new_half_term', {
+      confirmReset: 'RESET_HALF_TERM',
+    });
     rankingsState.statusMsg = res.ok
       ? {
           ok: true,

@@ -4,9 +4,11 @@
  */
 
 const SALT_PREFIX = 'hrh_staff_v1:';
-const DIGEST_STORAGE_KEY = 'history_staff_auth_digest';
+const LEGACY_DIGEST_STORAGE_KEY = 'history_staff_auth_digest';
+const SESSION_PASSKEY_KEY = 'hh_staff_session_passkey';
 
-// Salted SHA-256 digests (overrideable via VITE_STAFF_PASSKEY_HASHES comma-separated env var)
+// Salted SHA-256 digests used ONLY for local/offline UI verification.
+// Server APIs strictly reject `digest:` tokens and require the real secret passkey over HTTPS.
 const DEFAULT_STAFF_DIGESTS = [
   'cea62bd46e50344eeec9cca02019041921107f17ed1d4f269c5d50cd247d93c8',
 ];
@@ -121,26 +123,82 @@ export function computeStaffDigest(rawInput) {
   return sha256HexSync(SALT_PREFIX + normalized);
 }
 
+export function setVerifiedStaffSessionPasskey(rawInput) {
+  const clean = String(rawInput || '').trim();
+  if (!clean || typeof window === 'undefined') return;
+  try {
+    sessionStorage.setItem(SESSION_PASSKEY_KEY, clean);
+    // Scrub any legacy persistent digest token so shared PCs never retain staff auth.
+    localStorage.removeItem(LEGACY_DIGEST_STORAGE_KEY);
+  } catch (e) {}
+}
+
+export function hasVerifiedStaffSession() {
+  if (typeof window === 'undefined') return false;
+  try {
+    return Boolean(String(sessionStorage.getItem(SESSION_PASSKEY_KEY) || '').trim());
+  } catch (e) {
+    return false;
+  }
+}
+
 export function verifyStaffPasskeySync(rawInput, { persist = true } = {}) {
-  const digest = computeStaffDigest(rawInput);
+  const clean = String(rawInput || '').trim();
+  const digest = computeStaffDigest(clean);
   if (!digest) return false;
   const ok = getAllowedDigests().includes(digest);
   if (ok && persist && typeof window !== 'undefined') {
-    try {
-      localStorage.setItem(DIGEST_STORAGE_KEY, digest);
-    } catch (e) {}
+    setVerifiedStaffSessionPasskey(clean);
   }
   return ok;
+}
+
+export async function verifyStaffPasskeyAsync(rawInput, { persist = true } = {}) {
+  const clean = String(rawInput || '').trim();
+  if (!clean) return { ok: false, error: 'Enter the staff passkey.' };
+
+  if (typeof window !== 'undefined' && typeof fetch === 'function') {
+    try {
+      const res = await fetch(getScopedChessEndpoint('/api/chess_sync', 'action=verify_staff_passkey'), {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-teacher-passkey': clean,
+        },
+        body: JSON.stringify({ action: 'verify_staff_passkey' }),
+      });
+      const contentType = (res.headers.get('content-type') || '').toLowerCase();
+      if (contentType.includes('application/json')) {
+        const data = await res.json();
+        if (res.ok && data?.ok) {
+          if (persist) setVerifiedStaffSessionPasskey(clean);
+          return { ok: true, source: 'server' };
+        }
+        if (res.status === 401 || res.status === 403) {
+          return { ok: false, error: data?.error || 'Staff passkey not recognised.' };
+        }
+      }
+    } catch (_) {
+      // Fall through to local-dev check only on localhost
+    }
+    const isLocal =
+      window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    if (isLocal && verifyStaffPasskeySync(clean, { persist })) {
+      return { ok: true, source: 'local' };
+    }
+  }
+  return { ok: false, error: 'Staff passkey not recognised.' };
 }
 
 export function getStaffSyncAuthHeader() {
   if (typeof window !== 'undefined') {
     try {
-      const digest = localStorage.getItem(DIGEST_STORAGE_KEY);
-      if (digest) return `digest:${digest}`;
-      if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-        return `digest:${DEFAULT_STAFF_DIGESTS[0]}`;
+      // Scrub legacy persistent digest key on sight
+      if (localStorage.getItem(LEGACY_DIGEST_STORAGE_KEY)) {
+        localStorage.removeItem(LEGACY_DIGEST_STORAGE_KEY);
       }
+      const passkey = String(sessionStorage.getItem(SESSION_PASSKEY_KEY) || '').trim();
+      if (passkey) return passkey;
     } catch (e) {}
   }
   return '';
@@ -149,7 +207,8 @@ export function getStaffSyncAuthHeader() {
 export function clearStaffSyncAuthDigest() {
   if (typeof window !== 'undefined') {
     try {
-      localStorage.removeItem(DIGEST_STORAGE_KEY);
+      sessionStorage.removeItem(SESSION_PASSKEY_KEY);
+      localStorage.removeItem(LEGACY_DIGEST_STORAGE_KEY);
     } catch (e) {}
   }
 }

@@ -296,11 +296,10 @@ function sanitizeSchoolName(raw) {
 async function resolveAuth(request, body, schoolRecord, env) {
   let digest = '';
   const authHeader = (request.headers.get('X-Staff-Auth') || '').trim();
-  if (authHeader.toLowerCase().startsWith('digest:')) {
-    const candidate = authHeader.slice(7).trim().toLowerCase();
-    if (/^[a-f0-9]{64}$/.test(candidate)) {
-      digest = candidate;
-    }
+  // Security: NEVER accept pre-computed `digest:` tokens directly because hashes can be
+  // inspected in public client bundles. Always hash the secret passkey server-side.
+  if (authHeader && !authHeader.toLowerCase().startsWith('digest:')) {
+    digest = await computeStaffDigest(authHeader);
   }
   if (!digest && body && typeof body.staffKey === 'string' && body.staffKey.trim()) {
     digest = await computeStaffDigest(body.staffKey);
@@ -541,7 +540,6 @@ export async function handleSchoolConfigRequest(request, env) {
       ok: true,
       role: auth.role,
       slug: targetSlug,
-      digest: auth.digest,
     });
   }
 

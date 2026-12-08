@@ -604,10 +604,11 @@ async function getAllowedDigestsFromEnv(env) {
 async function isAuthorizedHeader(rawHeader, env) {
   const trimmed = String(rawHeader || '').trim();
   if (!trimmed) return false;
+  // Security: NEVER accept pre-computed `digest:` tokens directly because hashes can be
+  // read from public client bundles. Always require the secret passkey preimage over HTTPS.
+  if (trimmed.toLowerCase().startsWith('digest:')) return false;
   const allowed = await getAllowedDigestsFromEnv(env);
-  const candidateDigest = trimmed.toLowerCase().startsWith('digest:')
-    ? trimmed.slice(7).trim().toLowerCase()
-    : await computeDigest(trimmed);
+  const candidateDigest = await computeDigest(trimmed);
   return allowed.includes(candidateDigest);
 }
 
@@ -5348,8 +5349,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     const passkeyHeader = request.headers.get('x-teacher-passkey');
     const authorized = await isAuthorizedHeader(passkeyHeader, env);
     if (!authorized) {
-      return new Response(JSON.stringify({ error: 'Unauthorized teacher passkey' }), {
+      return new Response(JSON.stringify({ ok: false, error: 'Unauthorized teacher passkey' }), {
         status: 401,
+        headers: secHeaders,
+      });
+    }
+
+    if (effectiveAction === 'verify_staff_passkey') {
+      return new Response(JSON.stringify({ ok: true, verified: true }), {
+        status: 200,
         headers: secHeaders,
       });
     }
@@ -5634,6 +5642,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     }
 
     if (effectiveAction === 'school_new_term' || effectiveAction === 'school_new_half_term') {
+      if (String(parsedPayload.confirmReset || '').trim() !== 'RESET_HALF_TERM') {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            error: 'Explicit reset confirmation required to start a new half-term.',
+          }),
+          { status: 400, headers: secHeaders },
+        );
+      }
       // Half-Term Reset:
       // 1. Banks every scholar's current half-term Academic points into `bankedYearPts` & `bankedCareerPts`.
       // 2. Stamps Overall 1st-place `halfTermWins` + Year-Group 1st-place `yearGroupWins`.
@@ -5758,6 +5775,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     }
 
     if (effectiveAction === 'school_promote_year') {
+      if (String(parsedPayload.confirmPromote || '').trim() !== 'PROMOTE_ACADEMIC_YEAR') {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            error: 'Explicit promotion confirmation required to advance academic year.',
+          }),
+          { status: 400, headers: secHeaders },
+        );
+      }
       const board = await readAndNormalizeSchoolBoard();
       const promoted = performYearUpPromotion(board, board.academicYear, computeCurrentMondayIso());
       await writeStoreAndMemory(kv, schoolBoardKey, promoted);

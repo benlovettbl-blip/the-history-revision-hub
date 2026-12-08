@@ -41,7 +41,7 @@ import {
   submitClubBountyClaimToCloud,
   submitClubStormSolveToCloud,
 } from './chess_realtime.js';
-import { verifyStaffPasskeySync } from './engine/staff_auth.js';
+import { verifyStaffPasskeySync, hasVerifiedStaffSession } from './engine/staff_auth.js';
 import QRCode from 'qrcode';
 import {
   createDefaultClubModesState,
@@ -560,16 +560,14 @@ function getInitialRole() {
     const validUrlAuth =
       (teacherParam && verifyStaffPasskeySync(teacherParam)) ||
       (passkeyParam && verifyStaffPasskeySync(passkeyParam));
-    if (params.get('role') === 'teacher' || validUrlAuth) {
-      localStorage.setItem('history_chess_teacher_auth', 'true');
+    if (validUrlAuth) {
       return 'teacher';
     }
-    if (localStorage.getItem('history_chess_teacher_auth') === 'true') {
+    if (hasVerifiedStaffSession()) {
       return 'teacher';
     }
     // Auto-authenticate teacher when developing locally
     if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-      localStorage.setItem('history_chess_teacher_auth', 'true');
       return 'teacher';
     }
   } catch (e) {}
@@ -6502,6 +6500,10 @@ window.sortLadderByPoints = function () {
 };
 
 window.resetClubDataToCleanSlate = function () {
+  if (chessState.userRole !== 'teacher' || !hasVerifiedStaffSession()) {
+    showChessToast('🔒 Unlock Teacher Mode with your Staff Passkey first.', 'warning');
+    return;
+  }
   const count = chessState.players.length;
   const matchCount = chessState.matches.length;
 

@@ -69,13 +69,27 @@ async function run() {
     assert.equal(data.slug, 'oakwood');
   }
 
-  // 4. Super-admin creates pilot school oakwood
+  // 3b. Security check: forged digest: header MUST be rejected (403)
   {
     const req = new Request('https://historyrevisionhub.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'X-Staff-Auth': `digest:${superDigest}`,
+      },
+      body: JSON.stringify({ action: 'list_schools' }),
+    });
+    const res = await handleSchoolConfigRequest(req, env);
+    assert.equal(res.status, 403, 'Forged digest: header must be rejected with 403');
+  }
+
+  // 4. Super-admin creates pilot school oakwood
+  {
+    const req = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Staff-Auth': superKey,
       },
       body: JSON.stringify({
         action: 'create_school',
@@ -106,7 +120,7 @@ async function run() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'X-Staff-Auth': `digest:${superDigest}`,
+        'X-Staff-Auth': superKey,
       },
       body: JSON.stringify({ action: 'list_schools' }),
     });
@@ -120,7 +134,7 @@ async function run() {
   }
 
   // 6. Pilot school staff key verifies for oakwood and can save oakwood config
-  let oakwoodDigest = '';
+  const oakwoodStaffKey = 'oakwood-staff-99';
   {
     const req = new Request('https://historyrevisionhub.co.uk/api/school_config', {
       method: 'POST',
@@ -128,7 +142,7 @@ async function run() {
       body: JSON.stringify({
         action: 'verify_staff',
         slug: 'oakwood',
-        staffKey: 'oakwood-staff-99',
+        staffKey: oakwoodStaffKey,
       }),
     });
     const res = await handleSchoolConfigRequest(req, env);
@@ -136,13 +150,13 @@ async function run() {
     const data = await res.json();
     assert.equal(data.ok, true);
     assert.equal(data.role, 'school_staff');
-    oakwoodDigest = data.digest;
+    assert.equal('digest' in data, false, 'verify_staff must not leak digest');
 
     const saveReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'X-Staff-Auth': `digest:${oakwoodDigest}`,
+        'X-Staff-Auth': oakwoodStaffKey,
       },
       body: JSON.stringify({
         action: 'save_config',
@@ -172,7 +186,7 @@ async function run() {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'X-Staff-Auth': `digest:${oakwoodDigest}`,
+          'X-Staff-Auth': oakwoodStaffKey,
         },
         body: JSON.stringify(payload),
       });
@@ -218,7 +232,7 @@ async function run() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'X-Staff-Auth': `digest:${superDigest}`,
+        'X-Staff-Auth': superKey,
       },
       body: JSON.stringify({ action: 'delete_school', slug: 'oakwood' }),
     });
@@ -229,7 +243,7 @@ async function run() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'X-Staff-Auth': `digest:${superDigest}`,
+        'X-Staff-Auth': superKey,
       },
       body: JSON.stringify({ action: 'delete_school', slug: 'default' }),
     });

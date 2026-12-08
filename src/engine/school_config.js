@@ -9,6 +9,7 @@ import {
   computeStaffDigest,
   verifyStaffPasskeySync,
   getStaffSyncAuthHeader,
+  setVerifiedStaffSessionPasskey,
 } from './staff_auth.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 
@@ -448,7 +449,7 @@ export function getSavedSchoolStaffSession() {
     const raw = sessionStorage.getItem(SCHOOL_STAFF_SESSION_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw);
-    if (parsed && parsed.digest && parsed.role) return parsed;
+    if (parsed && parsed.staffKey && parsed.role) return parsed;
   } catch (_) {}
   return null;
 }
@@ -464,18 +465,19 @@ function saveSchoolStaffSession(sessionObj) {
   if (typeof window === 'undefined' || !sessionObj) return;
   try {
     sessionStorage.setItem(SCHOOL_STAFF_SESSION_KEY, JSON.stringify(sessionObj));
-    if (sessionObj.digest) {
-      localStorage.setItem(STAFF_DIGEST_KEY, sessionObj.digest);
-      localStorage.setItem('history_hub_teacher_mode', 'true');
-      window.isTeacherMode = true;
+    if (sessionObj.staffKey && sessionObj.role === 'super_admin') {
+      setVerifiedStaffSessionPasskey(sessionObj.staffKey);
     }
+    try {
+      localStorage.removeItem(STAFF_DIGEST_KEY);
+    } catch (_) {}
   } catch (_) {}
 }
 
 function getAuthHeaders(slug) {
   const headers = { 'Content-Type': 'application/json' };
   const sess = getSavedSchoolStaffSession();
-  const auth = sess?.digest ? `digest:${sess.digest}` : getStaffSyncAuthHeader();
+  const auth = sess?.staffKey ? sess.staffKey : getStaffSyncAuthHeader();
   if (auth) headers['X-Staff-Auth'] = auth;
   if (slug) headers['X-School-Slug'] = slug;
   return headers;
@@ -507,9 +509,9 @@ export async function verifySchoolStaffKey(slug, rawKey) {
   );
   if (!res.networkUnavailable) {
     if (res.data?.ok) {
-      const sess = { role: res.data.role, slug: res.data.slug || targetSlug, digest: res.data.digest };
+      const sess = { role: res.data.role, slug: res.data.slug || targetSlug, staffKey: String(rawKey || '').trim() };
       saveSchoolStaffSession(sess);
-      return { ok: true, ...sess, source: 'kv' };
+      return { ok: true, role: sess.role, slug: sess.slug, source: 'kv' };
     }
     return { ok: false, error: res.data?.error || 'Staff key not recognised.' };
   }
@@ -517,16 +519,16 @@ export async function verifySchoolStaffKey(slug, rawKey) {
   if (isLocalHostEnv()) {
     const digest = computeStaffDigest(rawKey);
     if (verifyStaffPasskeySync(rawKey, { persist: true })) {
-      const sess = { role: 'super_admin', slug: targetSlug, digest };
+      const sess = { role: 'super_admin', slug: targetSlug, staffKey: String(rawKey || '').trim() };
       saveSchoolStaffSession(sess);
-      return { ok: true, ...sess, source: 'local' };
+      return { ok: true, role: sess.role, slug: sess.slug, source: 'local' };
     }
     const reg = readLocalRegistry();
     const rec = reg[targetSlug];
     if (rec && Array.isArray(rec.staffKeyDigests) && rec.staffKeyDigests.includes(digest)) {
-      const sess = { role: 'school_staff', slug: targetSlug, digest };
+      const sess = { role: 'school_staff', slug: targetSlug, staffKey: String(rawKey || '').trim() };
       saveSchoolStaffSession(sess);
-      return { ok: true, ...sess, source: 'local' };
+      return { ok: true, role: sess.role, slug: sess.slug, source: 'local' };
     }
   }
   return { ok: false, error: 'Staff key not recognised.' };
