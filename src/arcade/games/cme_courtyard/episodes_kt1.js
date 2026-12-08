@@ -34,9 +34,12 @@ export const KT1_EPISODES = [
       haddad: {
         tabLabel: '🌿 Jaffa Courtyard (Haddad, 1922–39)',
         placeCaption: 'Ibrahim Haddad’s Citrus Study, Jaffa (1922–1939)',
-        sceneImg: '/images/jerusalem_mandate_panorama_1920.jpg',
+        sceneImg: '/images/arcade/cme/ep0_jaffa_1922.webp',
+        archivalImg: '/images/jerusalem_mandate_panorama_1920.jpg',
+        archivalCaption: 'Mandate-era Jerusalem viewed from the Mount of Olives (c.1918–1920 · Library of Congress)',
         echoScene: {
-          img: '/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg',
+          img: '/images/arcade/cme/ep6_doorway_1967.webp',
+          archivalImg: '/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg',
           label: '1967 Memory Echo',
           caption:
             'Forty-five years later, Ibrahim’s grown son Karim will knock on that exact wooden courtyard door after the Six-Day War.',
@@ -124,7 +127,9 @@ export const KT1_EPISODES = [
       aloni: {
         tabLabel: '✡️ Haifa Port (Aloni, 1933–39)',
         placeCaption: 'Haifa Harbour Quayside & British Customs Table (1936–1939)',
-        sceneImg: '/units/cme_new/assets/jewish_immigrants_haifa_1949.jpg',
+        sceneImg: '/images/arcade/cme/ep0_aloni_haifa_1936.webp',
+        archivalImg: '/units/cme_new/assets/jewish_immigrants_haifa_1949.jpg',
+        archivalCaption: 'Jewish immigrants disembarking at Haifa Port (Feb 1949 · Israel Government Press Office)',
         introVoiceId: 'ep0_intro_aloni',
         introVoiceRole: 'dov',
         introSpeaker: 'Dov Aloni (Arriving at Haifa from Kraków with Sister Rivka, 1936)',
@@ -293,7 +298,9 @@ export const KT1_EPISODES = [
       haddad: {
         tabLabel: '🌿 Jaffa Veranda (Haddad, Nov 1947)',
         placeCaption: 'Ibrahim & Salma’s Twilight Veranda Overlooking Jaffa Port (29 Nov 1947)',
-        sceneImg: '/images/cme_new/kt1/cme_l1_b4_unscop_jerusalem_1947.jpg',
+        sceneImg: '/images/arcade/cme/ep1_haddad_jaffa_1947.webp',
+        archivalImg: '/images/cme_new/kt1/cme_l1_b4_unscop_jerusalem_1947.jpg',
+        archivalCaption: 'UNSCOP delegates investigating Palestine in Jerusalem (8 July 1947 · Israel GPO)',
         introVoiceId: 'ep1_intro_haddad',
         introVoiceRole: 'ibrahim',
         introSpeaker: 'Ibrahim Haddad (listening to the UN vote in Jaffa, 29 Nov 1947)',
@@ -362,7 +369,9 @@ export const KT1_EPISODES = [
       aloni: {
         tabLabel: '✡️ Haifa Port Room (Aloni, 1946–47)',
         placeCaption: 'Haifa Dockside Shelter Overlooking Refugee Ship (1946–Nov 1947)',
-        sceneImg: '/units/cme_new/assets/exodus_1947_haifa_gpo.jpg',
+        sceneImg: '/images/arcade/cme/ep1_haifa_1947.webp',
+        archivalImg: '/units/cme_new/assets/exodus_1947_haifa_gpo.jpg',
+        archivalCaption: 'The refugee ship SS Exodus 1947 at Haifa Harbour (July 1947 · Israel GPO)',
         introVoiceId: 'ep1_intro_aloni',
         introVoiceRole: 'miriam',
         introSpeaker: 'Miriam Aloni (reunited after surviving Holocaust DP camps)',
@@ -530,7 +539,9 @@ export const KT1_EPISODES = [
       haddad: {
         tabLabel: '🌿 Jericho Tent (Haddad, 1949)',
         placeCaption: 'Ibrahim, Salma & 7-Year-Old Karim in a Rain-Swept Jericho UNRWA Tent (1949)',
-        sceneImg: '/images/nakba_unrwa_khan_younis_1948.jpg',
+        sceneImg: '/images/arcade/cme/ep2_haddad_jericho_1949.webp',
+        archivalImg: '/images/nakba_unrwa_khan_younis_1948.jpg',
+        archivalCaption: 'Palestinian refugee tent camp following the 1948 war (1948–1949 · UNRWA Archives)',
         introVoiceId: 'ep2_intro_haddad',
         introVoiceRole: 'ibrahim',
         introSpeaker: 'Ibrahim Haddad (Jericho Refugee Camp, Winter 1949)',
@@ -598,9 +609,12 @@ export const KT1_EPISODES = [
       aloni: {
         tabLabel: '✡️ Jaffa Courtyard (Aloni, Late 1948)',
         placeCaption: 'Miriam & Newborn Baby Noa Inside the Vacated Jaffa Courtyard (Late 1948)',
-        sceneImg: '/images/cme_plate_beit_lid_maabara_1950.jpg',
+        sceneImg: '/images/arcade/cme/ep2_courtyard_1948.webp',
+        archivalImg: '/images/cme_plate_beit_lid_maabara_1950.jpg',
+        archivalCaption: 'Jewish immigrants in the Beit Lid ma’abara transit camp (1950 · Israel GPO)',
         echoScene: {
-          img: '/images/jerusalem_mandate_panorama_1920.jpg',
+          img: '/images/arcade/cme/ep0_jaffa_1922.webp',
+          archivalImg: '/images/jerusalem_mandate_panorama_1920.jpg',
           label: 'Pre-1948 Echo',
           caption:
             'Ghosting across the same flagstones: Ibrahim Haddad standing beside this very desk before April 1948 swept his family across the hills to Jericho.',
@@ -740,7 +754,9 @@ export const KT1_EPISODES = [
       haddad: {
         tabLabel: '🌿 Jericho Schoolroom (Karim, Oct 1956)',
         placeCaption: '14-Year-Old Karim Haddad’s Jericho UNRWA Schoolroom (Autumn 1956)',
-        sceneImg: '/images/cme_new/kt1/cme_l3_banner_suez_canal_transit.jpg',
+        sceneImg: '/images/arcade/cme/ep3_haddad_classroom_1956.webp',
+        archivalImg: '/images/cme_new/kt1/cme_l3_banner_suez_canal_transit.jpg',
+        archivalCaption: 'Shipping transit along the Suez Canal (ETH-Bibliothek Zürich Image Archive)',
         introVoiceId: 'ep3_intro_haddad',
         introVoiceRole: 'karim_teen',
         introSpeaker: 'Young Karim Haddad (age 14, listening through his Jericho classroom window)',
@@ -809,7 +825,9 @@ export const KT1_EPISODES = [
       aloni: {
         tabLabel: '✡️ Sinai Radio Hut (Dov & Noa, Nov 1956)',
         placeCaption: 'Dov Aloni’s Negev/Sinai Communications Post (November 1956)',
-        sceneImg: '/images/upgraded/gcse-cw-cme/cme_l3_sinai_campaign_trenches_1956.jpg',
+        sceneImg: '/images/arcade/cme/ep3_sinai_radio_1956.webp',
+        archivalImg: '/images/upgraded/gcse-cw-cme/cme_l3_sinai_campaign_trenches_1956.jpg',
+        archivalCaption: 'Sinai campaign frontline positions during the Suez Crisis (31 Oct 1956 · IDF Archives)',
         introVoiceId: 'ep3_intro_aloni',
         introVoiceRole: 'dov',
         introSpeaker: 'Dov Aloni (Signal Technician, Negev Border)',

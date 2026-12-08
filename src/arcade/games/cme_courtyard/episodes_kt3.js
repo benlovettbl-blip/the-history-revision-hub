@@ -35,7 +35,9 @@ export const KT3_EPISODES = [
       aloni: {
         tabLabel: '✡️ Jaffa Apartment (Avi & Noa, 6 Oct 1973)',
         placeCaption: 'Reservist Avi Mizrahi Called From Yom Kippur Fast at 14:00 (6 Oct 1973)',
-        sceneImg: '/images/upgraded/gcse-cw-cme/cme_l8_yom_kippur_suez_pontoon_bridge_1973.jpg',
+        sceneImg: '/images/arcade/cme/ep8_october_1973.webp',
+        archivalImg: '/images/upgraded/gcse-cw-cme/cme_l8_yom_kippur_suez_pontoon_bridge_1973.jpg',
+        archivalCaption: 'Pontoon bridge across the Suez Canal during the Yom Kippur War (25 Oct 1973 · Israel GPO)',
         introVoiceId: 'ep8_intro_aloni',
         introVoiceRole: 'avi',
         introSpeaker: 'Avi Mizrahi (age 27, Armoured Corps Reservist)',
@@ -100,7 +102,9 @@ export const KT3_EPISODES = [
       haddad: {
         tabLabel: '🌿 Amman Study (Karim & Baby Layla, 1973–74)',
         placeCaption: 'Karim’s Amman Study — Baby Layla’s Cradle & Jaffa Courtyard Painting (1973–74)',
-        sceneImg: '/images/cme_opec_oil_embargo_pump_1973.jpg',
+        sceneImg: '/images/arcade/cme/ep8_haddad_amman_1973.webp',
+        archivalImg: '/images/cme_opec_oil_embargo_pump_1973.jpg',
+        archivalCaption: 'Fuel rationing queues during the 1973 OAPEC oil embargo (Dec 1973 · US National Archives)',
         introVoiceId: 'ep8_intro_haddad',
         introVoiceRole: 'karim',
         introSpeaker: 'Karim Haddad (age 31, proud new father of baby Layla)',
@@ -304,7 +308,9 @@ export const KT3_EPISODES = [
       aloni: {
         tabLabel: '✡️ Jerusalem Study (Aloni–Mizrahi, 1977–79)',
         placeCaption: 'Watching Sadat & Begin’s Historic Handshake Over Jerusalem (1977–1979)',
-        sceneImg: '/images/cme_new/kt3/cme_l9_cameo_carter_sadat_begin_camp_david_1978.jpg',
+        sceneImg: '/images/arcade/cme/ep9_jerusalem_1977.webp',
+        archivalImg: '/images/cme_new/kt3/cme_l9_cameo_carter_sadat_begin_camp_david_1978.jpg',
+        archivalCaption: 'Sadat, Carter and Begin at the Camp David Summit (7 Sept 1978 · Carter Library / NARA)',
         introVoiceId: 'ep9_intro_aloni',
         introVoiceRole: 'avi',
         introSpeaker: 'Avi Mizrahi (age 31, Jerusalem)',
@@ -368,7 +374,9 @@ export const KT3_EPISODES = [
       haddad: {
         tabLabel: '🌿 West Bank Olive Hills (Karim & Layla, 1978)',
         placeCaption: 'Karim (36) & 5-Year-Old Layla Overlooking Hilltop Settlements Near Ramallah (1978)',
-        sceneImg: '/images/cme_plate_kfar_etzion_settlement_1967.jpg',
+        sceneImg: '/images/arcade/cme/ep9_haddad_westbank_1978.webp',
+        archivalImg: '/images/cme_plate_kfar_etzion_settlement_1967.jpg',
+        archivalCaption: 'Early West Bank settlement construction at Kfar Etzion (Late 1967 · National Library of Israel)',
         introVoiceId: 'ep9_intro_haddad',
         introVoiceRole: 'karim',
         introSpeaker: 'Karim Haddad (age 36, walking with young daughter Layla)',
@@ -505,7 +513,9 @@ export const KT3_EPISODES = [
       aloni: {
         tabLabel: '✡️ Tel Aviv Plaza (Noa, Avi & Yonatan, 1982–88)',
         placeCaption: 'Noa, Avi & Young Yonatan at Tel Aviv’s 400,000 Peace Demonstration',
-        sceneImg: '/images/cme_new/kt3/cme_l10_iconic_lebanon_sea_evacuation_1982.jpg',
+        sceneImg: '/images/arcade/cme/ep10_aloni_telaviv_1982.webp',
+        archivalImg: '/images/cme_new/kt3/cme_l10_iconic_lebanon_sea_evacuation_1982.jpg',
+        archivalCaption: 'PLO sea evacuation from Beirut during the 1982 Lebanon War (Aug 1982 · US National Archives)',
         introVoiceId: 'ep10_intro_aloni',
         introVoiceRole: 'noa',
         introSpeaker: 'Noa Aloni-Mizrahi (marching with Avi and young son Yonatan in Tel Aviv)',
@@ -570,7 +580,9 @@ export const KT3_EPISODES = [
       haddad: {
         tabLabel: '🌿 Ramallah Window (Layla, 1987–88)',
         placeCaption: 'Layla Haddad Studying Beside a Shuttered Intifada Street in Ramallah (1988)',
-        sceneImg: '/images/cme_new/kt3/cme_l10_b3_gaza_first_intifada_dec_1987.jpg',
+        sceneImg: '/images/arcade/cme/ep10_shuttered_street_1987.webp',
+        archivalImg: '/images/cme_new/kt3/cme_l10_b3_gaza_first_intifada_dec_1987.jpg',
+        archivalCaption: 'Street protest during the opening month of the First Intifada (21 Dec 1987 · National Library of Israel)',
         introVoiceId: 'ep10_intro_haddad',
         introVoiceRole: 'layla',
         introSpeaker: 'Layla Haddad (Ramallah Student, December 1988)',
@@ -735,10 +747,13 @@ export const KT3_EPISODES = [
       aloni: {
         tabLabel: '✡️ Yonatan & Savta Miriam (Jaffa Rain, 4 Nov 1995)',
         placeCaption: 'Jaffa Pomegranate Courtyard — Paramedic Yonatan (21) & Grandmother Miriam (76)',
-        sceneImg: '/images/cme_plate_rabin_memorial_candles_1995.jpg',
+        sceneImg: '/images/arcade/cme/ep11_courtyard_1995.webp',
+        archivalImg: '/images/cme_plate_rabin_memorial_candles_1995.jpg',
+        archivalCaption: 'Candlelight vigil following the assassination of PM Yitzhak Rabin (Nov 1995 · Israel GPO)',
         cameraClass: 'ct-cam-focus-right',
         echoScene: {
-          img: '/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg',
+          img: '/images/arcade/cme/ep6_doorway_1967.webp',
+          archivalImg: '/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg',
           label: '1967 Memory Echo',
           caption:
             'Twenty-eight years earlier at this exact table, Layla’s father Karim and Yonatan’s mother Noa shared mint tea across the 1967 divide.',
@@ -831,10 +846,13 @@ export const KT3_EPISODES = [
       haddad: {
         tabLabel: '🌿 Layla’s Focus (In Jaffa Courtyard, 4 Nov 1995)',
         placeCaption: 'Jaffa Courtyard — Medical Student Layla Haddad (22) Visiting From Ramallah',
-        sceneImg: '/images/cme_plate_rabin_memorial_candles_1995.jpg',
+        sceneImg: '/images/arcade/cme/ep11_courtyard_1995.webp',
+        archivalImg: '/images/cme_plate_rabin_memorial_candles_1995.jpg',
+        archivalCaption: 'Candlelight vigil following the assassination of PM Yitzhak Rabin (Nov 1995 · Israel GPO)',
         cameraClass: 'ct-cam-focus-center',
         echoScene: {
-          img: '/images/jerusalem_mandate_panorama_1920.jpg',
+          img: '/images/arcade/cme/ep0_jaffa_1922.webp',
+          archivalImg: '/images/jerusalem_mandate_panorama_1920.jpg',
           label: '1922 Memory Echo',
           caption:
             'Seventy-three years earlier beneath this exact pomegranate tree, Layla’s grandfather Ibrahim Haddad stood dreaming of peace in Jaffa.',

@@ -25,7 +25,7 @@ import {
   FAMILY_TREE_GENERATIONS,
   HEIRLOOM_LINEAGE,
   courtyardFoley,
-  resolveTreeNodePortrait,
+  resolveTreeNodePortrait as rawResolveTreeNodePortrait,
 } from './family_tree_data.js';
 import { courtyardMusic, courtyardVoice } from './courtyard_music.js';
 import { courtyardLivingFx } from './courtyard_living_fx.js';
@@ -35,7 +35,7 @@ import {
   bindLocatorMapEvents,
 } from './courtyard_map_radar.js';
 import {
-  resolvePortraitAvatar,
+  resolvePortraitAvatar as rawResolvePortraitAvatar,
   NON_SPOILER_OBJECTIVES,
   CHARACTER_DEBATES,
   DEDUCTION_CLOZES,
@@ -124,53 +124,6 @@ function findHotspotAcrossEpisode(ep, hid) {
   return null;
 }
 
-function resolveNonOverlappingPinCoords(hotspots = [], hasDialogue = false) {
-  const minX = 14;
-  const maxX = 86;
-  const minY = 15;
-  const maxY = hasDialogue ? 60 : 83;
-  const pts = hotspots.map((h) => {
-    let x = Math.max(minX, Math.min(maxX, Number(h.x) || 50));
-    let y = Math.max(minY, Math.min(maxY, hasDialogue ? Math.min(Number(h.y) || 50, 58) : Number(h.y) || 50));
-    // Clear top-left location stamp & top-right mini compass
-    if (x < 48 && y < 22) y = 22;
-    if (x > 82 && y < 24) y = 24;
-    return { x, y };
-  });
-
-  for (let pass = 0; pass < 22; pass++) {
-    for (let i = 0; i < pts.length; i++) {
-      for (let j = i + 1; j < pts.length; j++) {
-        const dx = pts[j].x - pts[i].x;
-        const dy = pts[j].y - pts[i].y;
-        const minDx = 26;
-        const minDy = 9.5;
-        if (Math.abs(dx) < minDx && Math.abs(dy) < minDy) {
-          const pushY = (minDy - Math.abs(dy)) * 0.55 + 0.4;
-          const signY = dy >= 0 ? 1 : -1;
-          pts[i].y -= signY * pushY;
-          pts[j].y += signY * pushY;
-          if (Math.abs(dx) < 12) {
-            const signX = dx === 0 ? (i % 2 === 0 ? -1 : 1) : dx > 0 ? 1 : -1;
-            pts[i].x -= signX * 2.4;
-            pts[j].x += signX * 2.4;
-          }
-        }
-      }
-    }
-    for (let k = 0; k < pts.length; k++) {
-      pts[k].x = Math.max(minX, Math.min(maxX, pts[k].x));
-      pts[k].y = Math.max(minY, Math.min(maxY, pts[k].y));
-      if (pts[k].x < 48 && pts[k].y < 22) pts[k].y = 22;
-      if (pts[k].x > 82 && pts[k].y < 24) pts[k].y = 24;
-    }
-  }
-  return pts.map((p) => ({
-    x: Number(p.x.toFixed(1)),
-    y: Number(p.y.toFixed(1)),
-  }));
-}
-
 export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   const saved = loadSavedState();
   saved.visited = saved.visited || {};
@@ -181,6 +134,39 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   saved.lessonUnlocked = saved.lessonUnlocked || {};
   saved.res242Verified = Boolean(saved.res242Verified);
   saved.osloVerified = Boolean(saved.osloVerified);
+  saved.visualMode = saved.visualMode === 'archival' ? 'archival' : 'illustrated';
+
+  const getVisualMode = () => (saved.visualMode === 'archival' ? 'archival' : 'illustrated');
+  const resolvePortraitAvatar = (role, speaker = '', year = 1948) =>
+    rawResolvePortraitAvatar(role, speaker, year, getVisualMode());
+  const resolveTreeNodePortrait = (person, year = 1995) =>
+    rawResolveTreeNodePortrait(person, year, getVisualMode());
+  const resolveActiveSceneImg = (sceneObj) =>
+    getVisualMode() === 'archival' ? sceneObj?.archivalImg || sceneObj?.sceneImg : sceneObj?.sceneImg;
+  const resolveActiveEchoImg = (echoObj) =>
+    getVisualMode() === 'archival' ? echoObj?.archivalImg || echoObj?.img : echoObj?.img;
+  const resolveActiveCoverImg = () =>
+    getVisualMode() === 'archival'
+      ? '/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg'
+      : '/images/arcade/cme/cover_two_keys_poster.webp';
+
+  function setVisualMode(nextMode) {
+    const normalized = nextMode === 'archival' ? 'archival' : 'illustrated';
+    if (saved.visualMode === normalized) return;
+    saved.visualMode = normalized;
+    persistState(saved);
+    if (activeDialogue) {
+      const ep = CME_COURTYARD_EPISODES[epIdx];
+      activeDialogue.portrait = resolvePortraitAvatar(
+        activeDialogue.voiceRole,
+        activeDialogue.speaker,
+        ep?.yearFocus || 1948,
+      );
+    }
+    courtyardFoley.pageTurn();
+    syncBackgroundMusic();
+    render();
+  }
 
   if (typeof document !== 'undefined') {
     document.body.classList.add('has-cme-courtyard-active');
@@ -327,7 +313,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     const ep = CME_COURTYARD_EPISODES[epIdx];
     const sc = ep.scenes[activeLens] || Object.values(ep.scenes)[0];
     const mode = showCoverScreen || echoActive ? 'duet' : activeLens === 'haddad' ? 'haddad' : 'aloni';
-    courtyardMusic.setAmbienceForScene(showCoverScreen ? 'cover_two_keys_poster.webp' : sc.sceneImg);
+    courtyardMusic.setAmbienceForScene(showCoverScreen ? resolveActiveCoverImg() : resolveActiveSceneImg(sc));
     courtyardMusic.setMode(mode);
     if (courtyardMusic.enabled && courtyardMusic.ctx && !courtyardMusic.isPlaying) {
       courtyardMusic.start(mode);
@@ -338,7 +324,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     const ep = CME_COURTYARD_EPISODES[epIdx];
     const sc = ep.scenes[activeLens] || Object.values(ep.scenes)[0];
     const mode = showCoverScreen || echoActive ? 'duet' : activeLens === 'haddad' ? 'haddad' : 'aloni';
-    courtyardMusic.setAmbienceForScene(showCoverScreen ? 'cover_two_keys_poster.webp' : sc.sceneImg);
+    courtyardMusic.setAmbienceForScene(showCoverScreen ? resolveActiveCoverImg() : resolveActiveSceneImg(sc));
     if (courtyardMusic.enabled && !courtyardMusic.isPlaying) {
       courtyardMusic.start(mode);
     }
@@ -425,7 +411,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     activeDialogue = {
       speaker: sc.introSpeaker,
       body: sc.introText,
-      fact: 'Click any pinned evidence badge on the archival scene to uncover clues, or press M for the Era Compass Map.',
+      fact:
+        getVisualMode() === 'archival'
+          ? 'Inspect the archival plate on the left and click any evidence card on the right to uncover clues, or press M for the Era Compass Map.'
+          : 'Hover and click people or objects in the illustrated scene to uncover clues, or press M for the Era Compass Map.',
       voiceRole: sc.introVoiceRole,
       voiceId: sc.introVoiceId,
       portrait: resolvePortraitAvatar(sc.introVoiceRole, sc.introSpeaker, ep.yearFocus),
@@ -1046,10 +1035,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             <button type="button" class="cme-ct-tool-btn" id="ct-close-modal-btn">✕ Step Back</button>
           </div>
 
-          <!-- Opponent Claim Bubble with Monogram Crest -->
+          <!-- Opponent Claim Bubble with Portrait or Monogram Crest -->
           <div style="display:flex;align-items:center;gap:14px;background:#261b17;border:1.5px solid #9a3412;border-radius:10px;padding:12px 14px;margin-bottom:12px;">
             ${
-              db.opponentPortrait
+              getVisualMode() === 'illustrated' && db.opponentPortrait
                 ? `<img src="${getAssetUrl(db.opponentPortrait)}" alt="${escapeHtml(db.opponentName)}" class="cme-ct-dlg-portrait" style="border-color:#f97316;" />`
                 : `<div class="cme-ct-dlg-crest" style="border-color:#f97316;color:#fdba74;font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:1rem;">${escapeHtml(db.opponentMonogram || '⚔')}</div>`
             }
@@ -1066,7 +1055,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
               ? `
               <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
                 ${
-                  db.heroPortrait
+                  getVisualMode() === 'illustrated' && db.heroPortrait
                     ? `<img src="${getAssetUrl(db.heroPortrait)}" alt="${escapeHtml(db.heroName)}" class="cme-ct-dlg-portrait" style="width:44px;height:44px;border-color:#6ee7b7;" />`
                     : `<div class="cme-ct-dlg-crest" style="width:44px;height:44px;border-color:#6ee7b7;color:#6ee7b7;font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:0.9rem;">${escapeHtml(db.heroMonogram || '★')}</div>`
                 }
@@ -1760,25 +1749,34 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   // 1995 Four-Era Courtyard Epilogue Gallery!
   function renderEpilogueModal() {
     if (activeModal !== 'epilogue') return '';
+    const isArchival = getVisualMode() === 'archival';
     const eras = [
       {
         year: '1922–1939 · Generation I',
-        img: '/images/jerusalem_mandate_panorama_1920.jpg',
+        img: isArchival
+          ? '/images/jerusalem_mandate_panorama_1920.jpg'
+          : '/images/arcade/cme/ep0_jaffa_1922.webp',
         caption: 'Ibrahim Haddad tends his Jaffa pomegranate courtyard while Dov & Miriam seek refuge at Haifa.',
       },
       {
         year: '1948–1951 · Al-Nakba & Refuge',
-        img: '/images/cme_plate_beit_lid_maabara_1950.jpg',
+        img: isArchival
+          ? '/images/cme_plate_beit_lid_maabara_1950.jpg'
+          : '/images/arcade/cme/ep2_courtyard_1948.webp',
         caption: 'Miriam hides toddler Karim’s photo behind the well stone as Ibrahim clutches his iron key in Jericho.',
       },
       {
         year: 'July 1967 · Generation II Meets',
-        img: '/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg',
+        img: isArchival
+          ? '/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg'
+          : '/images/arcade/cme/ep6_doorway_1967.webp',
         caption: 'Nineteen winters later, Noa opens the oak door and places Karim’s childhood portrait back into his hands.',
       },
       {
         year: '4 Nov 1995 · Generation III in Rain',
-        img: '/images/cme_plate_rabin_memorial_candles_1995.jpg',
+        img: isArchival
+          ? '/images/cme_plate_rabin_memorial_candles_1995.jpg'
+          : '/images/arcade/cme/ep11_courtyard_1995.webp',
         caption: 'After Rabin’s murder, Layla, Yonatan, and Savta Miriam unite both keys beside one candle.',
       },
     ];
@@ -1845,15 +1843,18 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     const nonSpoilerGoal = NON_SPOILER_OBJECTIVES[epIdx]?.goal || ep.goalBanner;
     const heldObj = equippedItemId ? saved.satchel[epIdx]?.[equippedItemId] : null;
+    const visualMode = getVisualMode();
+    const isArchivalMode = visualMode === 'archival';
+    const activeSceneImg = resolveActiveSceneImg(sc);
+    const activeCoverImg = resolveActiveCoverImg();
+
     const defaultActionText = heldObj
-      ? `✨ Holding ${heldObj.label} — click the matching pinned person or document on the scene to USE it (or click item again to put away)`
+      ? `✨ Holding ${heldObj.label} — click the matching person or object ${isArchivalMode ? 'in the Evidence Panel' : 'in the scene'} to USE it (or click item again to put away)`
       : isTaskSolved
         ? `✓ Room Task Solved! Click “🏵️ Seal Chapter ${ep.chapterNum} Stamp →” in the bottom-right corner to unlock Chapter ${Math.min(12, ep.chapterNum + 1)}.`
-        : '🔎 Click the 3 numbered Step chips above (or pinned scene badges across both family tabs) to solve this room and unlock the Chapter Stamp!';
-
-    const resolvedPinCoords = showCoverScreen
-      ? []
-      : resolveNonOverlappingPinCoords(sc.hotspots || [], Boolean(activeDialogue));
+        : isArchivalMode
+          ? '🏛️ Inspect the archival photograph on the left and click any Evidence & Voices card on the right (or a numbered Step chip above).'
+          : '🔎 Hover & click people or objects across the illustrated scene — or click a numbered Step chip above (✨ Hint shimmers targets).';
 
     const countVisitedInLens = (lensKey) => {
       const list = ep.scenes[lensKey]?.hotspots || [];
@@ -1863,15 +1864,49 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     const lensKeys = Object.keys(ep.scenes);
 
+    const buildHotspotMeta = (h) => {
+      const isVis = Boolean(visitedMap[h.id]);
+      const inSatchel = Boolean(h.keepsake?.id && saved.satchel[epIdx]?.[h.keepsake.id]);
+      const alreadyPlacedInWorld = Boolean(
+        h.verb === 'Take' &&
+          isVis &&
+          !inSatchel &&
+          (saved.puzzleSolved[epIdx] ||
+            saved.karimPhotoReturned ||
+            saved.keysPlacedAtCandle ||
+            saved.satchel[epIdx]?.twin_keys_1995),
+      );
+      const effectiveVerb =
+        (inSatchel || alreadyPlacedInWorld) && h.verb === 'Take' ? 'Examine' : h.verb || 'Examine';
+      const verbIcon =
+        effectiveVerb === 'Talk to'
+          ? '💬'
+          : effectiveVerb === 'Take'
+            ? '✋'
+            : effectiveVerb === 'Tune'
+              ? '📻'
+              : '🔎';
+      const verbLabel = heldObj
+        ? `✨ Use ${heldObj.label} with ${h.label}`
+        : inSatchel
+          ? `✓ Collected: ${h.keepsake.label} (In Satchel)`
+          : alreadyPlacedInWorld
+            ? `🔎 Examine ${h.label} ✓`
+            : `${verbIcon} ${effectiveVerb} ${h.label}${isVis ? ' ✓' : ''}`;
+      return { isVis, inSatchel, alreadyPlacedInWorld, effectiveVerb, verbIcon, verbLabel };
+    };
+
     stageEl.innerHTML = `
-      <div class="cme-ct-root ${showCoverScreen ? 'is-cover-screen' : ''} ${isFullscreen ? 'is-fullscreen cc-mobile-fullscreen' : ''}">
+      <div class="cme-ct-root ${showCoverScreen ? 'is-cover-screen' : ''} ${isArchivalMode ? 'is-archival-mode' : 'is-illustrated-mode'} ${isFullscreen ? 'is-fullscreen cc-mobile-fullscreen' : ''}">
         <div class="cme-ct-stage-frame">
           ${renderEscapeBrandBarHTML({
-            eraTag: 'GCSE • MIDDLE EAST ARCHIVAL ESCAPE ATLAS (1914–1995)',
+            eraTag: isArchivalMode
+              ? 'GCSE • MIDDLE EAST ARCHIVAL EVIDENCE DESK (1914–1995)'
+              : 'GCSE • MIDDLE EAST ILLUSTRATED STORY PROTOTYPE (1914–1995)',
             locksCracked: totalStamped,
             totalLocks: 12,
           })}
-          <!-- ZONE 1: Clean Two-Row Top Command HUD (Zero Horizontal Overflow + Prominent Full Screen!) -->
+          <!-- ZONE 1: Clean Two-Row Top Command HUD (Zero Horizontal Overflow + Mode Switcher + Full Screen!) -->
           <div class="cme-ct-topbar cc-hud">
             <button type="button" class="cme-ct-chapter-btn" id="ct-open-chapters-btn" title="Open 12-Chapter Story Campaign Map">
               <span>📖 ${escapeHtml(ep.pillLabel)}: ${escapeHtml(ep.shortTag)} ▾</span>
@@ -1879,9 +1914,30 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             </button>
 
             <div class="cme-ct-tools">
+              <div class="cme-ct-mode-toggle" role="group" aria-label="Switch visual style between Illustrated Graphic Novel and Authentic Archival Sources">
+                <button
+                  type="button"
+                  class="cme-ct-mode-btn ${!isArchivalMode ? 'is-active' : ''}"
+                  data-visual-mode="illustrated"
+                  aria-pressed="${!isArchivalMode ? 'true' : 'false'}"
+                  title="Illustrated Graphic Novel: animated scenes, ageing portraits & clean point-and-click props"
+                >
+                  🎨 Illustrated
+                </button>
+                <button
+                  type="button"
+                  class="cme-ct-mode-btn ${isArchivalMode ? 'is-active' : ''}"
+                  data-visual-mode="archival"
+                  aria-pressed="${isArchivalMode ? 'true' : 'false'}"
+                  title="Archival Sources: authentic historical photographs paired with a clean Evidence Panel"
+                >
+                  🏛️ Archival
+                </button>
+              </div>
+
               ${
                 !showCoverScreen
-                  ? `<button type="button" class="cme-ct-tool-btn" id="ct-home-cover-btn" title="Return to Illustrated Front Cover">🏠 Cover</button>`
+                  ? `<button type="button" class="cme-ct-tool-btn" id="ct-home-cover-btn" title="Return to Front Cover">🏠 Cover</button>`
                   : ''
               }
               <button
@@ -2002,94 +2058,146 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             `
           }
 
-          <!-- ZONE 2: Archival Documentary Plate Canvas + Subtle Camera Parallax -->
-          <div class="cme-ct-viewport ${showCoverScreen ? 'is-cover-viewport' : ''} ${intertitleData ? 'has-intertitle' : ''} ${heldObj ? 'has-equipped-item' : ''} ${isHinting ? 'is-hinting' : ''}" id="ct-viewport-box" style="${showCoverScreen ? 'border-radius:10px;' : ''}">
-            <div class="cme-ct-cam-rig ${escapeHtml(!showCoverScreen && sc.cameraClass ? sc.cameraClass : '')}" id="ct-cam-rig">
-              <img
-                src="${getAssetUrl(showCoverScreen ? '/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg' : sc.sceneImg)}"
-                alt="${escapeHtml(showCoverScreen ? 'Damascus Gate, Jerusalem — Courtyard of Two Keys Archival Cover' : sc.placeCaption)}"
-                class="cme-ct-scene-img"
-              />
+          <!-- ZONE 2: Dual-Mode Stage — Illustrated Graphic Novel OR Clean Archival Sources Desk -->
+          <div class="cme-ct-viewport ${showCoverScreen ? 'is-cover-viewport' : ''} ${!showCoverScreen && isArchivalMode ? 'is-archival-stage' : ''} ${intertitleData ? 'has-intertitle' : ''} ${heldObj ? 'has-equipped-item' : ''} ${isHinting ? 'is-hinting' : ''}" id="ct-viewport-box" style="${showCoverScreen ? 'border-radius:10px;' : ''}">
+            ${
+              !showCoverScreen && isArchivalMode
+                ? `
+                <!-- ARCHIVAL SOURCES MODE: Clean 2-Column Split (Zero Floating Buttons or Overlapping Stamps Over Photos!) -->
+                <div class="cme-ct-archival-desk">
+                  <div class="cme-ct-archival-plate-col">
+                    ${
+                      !intertitleData
+                        ? `
+                        <div class="cme-ct-archival-plate-head">
+                          <div class="cme-ct-archival-head-copy">
+                            <span class="ct-stamp-era">${escapeHtml(ep.eraHeader)}</span>
+                            <span class="ct-stamp-loc">${escapeHtml(sc.placeCaption)}</span>
+                          </div>
+                          ${renderMiniCompassHTML(epIdx, activeLens)}
+                        </div>
+                      `
+                        : ''
+                    }
+                    <div class="cme-ct-archival-plate-frame">
+                      <img
+                        src="${getAssetUrl(activeSceneImg)}"
+                        alt="${escapeHtml(sc.archivalCaption || sc.placeCaption)}"
+                        class="cme-ct-archival-img"
+                      />
+                      ${
+                        sc.echoScene
+                          ? `
+                          <div class="cme-ct-echo-layer ${echoActive ? 'is-visible' : ''}">
+                            <img src="${getAssetUrl(resolveActiveEchoImg(sc.echoScene))}" alt="Memory Echo" class="cme-ct-echo-img" />
+                            <div class="cme-ct-echo-caption">
+                              <strong>🕰️ ${escapeHtml(sc.echoScene.label)}:</strong> ${escapeHtml(sc.echoScene.caption)}
+                            </div>
+                          </div>
+                        `
+                          : ''
+                      }
+                    </div>
+                    <div class="cme-ct-archival-plate-bar">
+                      <span class="cme-ct-archival-badge">🏛️ ARCHIVAL PLATE</span>
+                      <span class="cme-ct-archival-credit">${escapeHtml(sc.archivalCaption || sc.placeCaption)}</span>
+                    </div>
+                  </div>
 
-              <canvas class="cme-ct-fx-canvas" id="ct-living-fx-canvas"></canvas>
+                  <aside class="cme-ct-archival-panel" aria-label="Scene Evidence and Voices">
+                    <div class="cme-ct-archival-panel-head">
+                      <span>📂 Evidence &amp; Voices</span>
+                      <span class="cme-ct-archival-count">${countVisitedInLens(activeLens)} inspected</span>
+                    </div>
+                    <div class="cme-ct-archival-list">
+                      ${(sc.hotspots || [])
+                        .map((h) => {
+                          const m = buildHotspotMeta(h);
+                          return `
+                            <button
+                              type="button"
+                              class="cme-ct-archival-item ${m.isVis ? 'is-visited' : ''} ${h.isPuzzleTarget ? 'is-puzzle-target' : ''}"
+                              data-hid="${escapeHtml(h.id)}"
+                              data-hreadout="${escapeHtml(m.verbLabel)}"
+                              aria-label="${escapeHtml(m.verbLabel)}"
+                            >
+                              <span class="cme-ct-archival-item-icon">${m.verbIcon}</span>
+                              <span class="cme-ct-archival-item-copy">
+                                <span class="cme-ct-archival-item-verb">
+                                  ${escapeHtml(heldObj ? `Use ${heldObj.label}` : m.effectiveVerb)}
+                                </span>
+                                <span class="cme-ct-archival-item-title">${escapeHtml(h.label)}</span>
+                              </span>
+                              <span class="cme-ct-archival-item-status">
+                                ${m.isVis ? '✓' : h.isPuzzleTarget ? '★' : '→'}
+                              </span>
+                            </button>
+                          `;
+                        })
+                        .join('')}
+                    </div>
+                    <div class="cme-ct-archival-panel-foot">
+                      Prefer animated storybook scenes? Switch to <strong>🎨 Illustrated</strong> in the top bar anytime.
+                    </div>
+                  </aside>
+                </div>
+              `
+                : `
+                <!-- ILLUSTRATED GRAPHIC-NOVEL MODE (or Cover Screen): 16:9 Art + Living Canvas FX + Clean Hover Hitboxes -->
+                <div class="cme-ct-cam-rig ${escapeHtml(!showCoverScreen && sc.cameraClass ? sc.cameraClass : '')}" id="ct-cam-rig">
+                  <img
+                    src="${getAssetUrl(showCoverScreen ? activeCoverImg : activeSceneImg)}"
+                    alt="${escapeHtml(showCoverScreen ? 'Courtyard of Two Keys Cover Artwork' : sc.placeCaption)}"
+                    class="cme-ct-scene-img ${showCoverScreen && isArchivalMode ? 'is-archival-cover' : ''}"
+                  />
 
-              ${!showCoverScreen ? renderWorldStateOverlays(epIdx, activeLens, sc, saved) : ''}
+                  <canvas class="cme-ct-fx-canvas" id="ct-living-fx-canvas"></canvas>
 
-              ${
-                showCoverScreen
-                  ? ''
-                  : (sc.hotspots || [])
-                      .map((h, hIdx) => {
-                        const isVis = Boolean(visitedMap[h.id]);
-                        const inSatchel = Boolean(h.keepsake?.id && saved.satchel[epIdx]?.[h.keepsake.id]);
-                        const alreadyPlacedInWorld = Boolean(
-                          h.verb === 'Take' &&
-                            isVis &&
-                            !inSatchel &&
-                            (saved.puzzleSolved[epIdx] ||
-                              saved.karimPhotoReturned ||
-                              saved.keysPlacedAtCandle ||
-                              saved.satchel[epIdx]?.twin_keys_1995),
-                        );
-                        const effectiveVerb =
-                          (inSatchel || alreadyPlacedInWorld) && h.verb === 'Take'
-                            ? 'Examine'
-                            : h.verb || 'Examine';
-                        const verbIcon =
-                          effectiveVerb === 'Talk to'
-                            ? '💬'
-                            : effectiveVerb === 'Take'
-                              ? '✋'
-                              : effectiveVerb === 'Tune'
-                                ? '📻'
-                                : '🔎';
-                        const verbLabel = heldObj
-                          ? `✨ Use ${heldObj.label} with ${h.label}`
-                          : inSatchel
-                            ? `✓ Collected: ${h.keepsake.label} (In Satchel)`
-                            : alreadyPlacedInWorld
-                              ? `🔎 Examine ${h.label} ✓`
-                              : `${verbIcon} ${effectiveVerb} ${h.label}${isVis ? ' ✓' : ''}`;
-                        const shortPinText =
-                          h.label.length > 26 ? `${h.label.slice(0, 24).trim()}…` : h.label;
-                        const pinPos = resolvedPinCoords[hIdx] || { x: h.x, y: h.y };
-                        return `
-                          <button
-                            type="button"
-                            class="cme-ct-hitbox ${isVis ? 'is-visited' : ''} ${h.isPuzzleTarget ? 'is-puzzle-target' : ''}"
-                            data-hid="${escapeHtml(h.id)}"
-                            data-verb="${escapeHtml(effectiveVerb)}"
-                            data-hreadout="${escapeHtml(verbLabel)}"
-                            data-hx="${pinPos.x}"
-                            data-hy="${pinPos.y}"
-                            data-hw="${h.w}"
-                            data-hh="${h.h}"
-                            aria-label="${escapeHtml(verbLabel)}"
-                            style="left:${pinPos.x}%;top:${pinPos.y}%;width:${h.w}%;height:${h.h}%;"
-                          >
-                            <span class="cme-ct-pin-pill">${verbIcon} <span>${escapeHtml(shortPinText)}</span>${isVis ? ' ✓' : ''}</span>
-                          </button>
-                        `;
-                      })
-                      .join('')
-              }
-            </div>
+                  ${!showCoverScreen ? renderWorldStateOverlays(epIdx, activeLens, sc, saved) : ''}
+
+                  ${
+                    showCoverScreen
+                      ? ''
+                      : (sc.hotspots || [])
+                          .map((h) => {
+                            const m = buildHotspotMeta(h);
+                            return `
+                              <button
+                                type="button"
+                                class="cme-ct-hitbox ${m.isVis ? 'is-visited' : ''} ${h.isPuzzleTarget ? 'is-puzzle-target' : ''}"
+                                data-hid="${escapeHtml(h.id)}"
+                                data-verb="${escapeHtml(m.effectiveVerb)}"
+                                data-hreadout="${escapeHtml(m.verbLabel)}"
+                                data-hx="${h.x}"
+                                data-hy="${h.y}"
+                                data-hw="${h.w}"
+                                data-hh="${h.h}"
+                                aria-label="${escapeHtml(m.verbLabel)}"
+                                style="left:${h.x}%;top:${h.y}%;width:${h.w}%;height:${h.h}%;"
+                              ></button>
+                            `;
+                          })
+                          .join('')
+                  }
+                </div>
+              `
+            }
 
             <div class="cme-ct-cursor-tag ${heldObj ? 'is-use-tag' : ''}" id="ct-cursor-tag"></div>
 
             ${
               showCoverScreen
                 ? `
-                <!-- Archival Documentary Cover Screen -->
+                <!-- Dual-Mode Research Lab Cover Screen -->
                 <div class="cme-ct-cover-overlay cc-cover">
                   ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • RESEARCH LAB PROTOTYPE (UNDER REVIEW)')}
                   <div class="cme-ct-cover-kicker">🗝️ Research Lab Prototype · Dual-Perspective Chronicle · 1914–1995</div>
                   <h2 class="cme-ct-cover-title">Courtyard of Two Keys:<br/>Two Families, One Land</h2>
                   <p class="cme-ct-cover-blurb">
-                    Eighty years, three generations, and two keys to the same Jaffa stone doorway. Explore 22 paired Palestinian &amp; Israeli archival scenes—gather keepsakes across shifting borders, tune shortwave wireless dials, and piece together history from both sides.
+                    Eighty years, three generations, and two keys to the same Jaffa stone doorway. Explore 22 paired Palestinian &amp; Israeli scenes—switch anytime between <strong>🎨 Illustrated Graphic Novel</strong> and <strong>🏛️ Authentic Archival Sources</strong>.
                   </p>
                   <p style="margin:0 0 12px 0;padding:8px 11px;border-radius:8px;background:rgba(15,23,42,0.72);border:1px solid rgba(217,160,91,0.42);color:#fef3c7;font-size:0.77rem;line-height:1.45;max-width:58ch;">
-                    <strong>Prototype under educator review:</strong> We are testing whether an interactive dual-perspective format handles this history with the seriousness and balance it deserves. Zero XP or points — use <em>Rate Prototype</em> in the top bar to share your verdict.
+                    <strong>Prototype under educator review:</strong> Compare the illustrated story mode against authentic archival plates using the top toggle. Zero XP or points — use <em>Rate Prototype</em> in the top bar to share your verdict.
                   </p>
                   <div class="cc-cover-actions" style="display:flex;gap:9px;flex-wrap:wrap;align-items:center;max-width:100%;">
                     ${
@@ -2150,10 +2258,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             }
 
             ${
-              !showCoverScreen && sc.echoScene
+              !showCoverScreen && !isArchivalMode && sc.echoScene
                 ? `
                 <div class="cme-ct-echo-layer ${echoActive ? 'is-visible' : ''}">
-                  <img src="${getAssetUrl(sc.echoScene.img)}" alt="Memory Echo" class="cme-ct-echo-img" />
+                  <img src="${getAssetUrl(resolveActiveEchoImg(sc.echoScene))}" alt="Memory Echo" class="cme-ct-echo-img" />
                   <div class="cme-ct-echo-caption">
                     <strong>🕰️ ${escapeHtml(sc.echoScene.label)}:</strong> ${escapeHtml(sc.echoScene.caption)}
                   </div>
@@ -2163,7 +2271,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             }
 
             ${
-              !showCoverScreen && !intertitleData
+              !showCoverScreen && !isArchivalMode && !intertitleData
                 ? `
                 <div class="cme-ct-place-stamp">
                   <span class="ct-stamp-era">${escapeHtml(ep.eraHeader)}</span>
@@ -2384,7 +2492,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                             `;
                           })
                           .join('')
-                      : `<span style="font-size:0.74rem;color:#9c8f7e;">Inspect pinned evidence on the archival scene to collect letters, keys &amp; dispatches...</span>`
+                      : `<span style="font-size:0.74rem;color:#9c8f7e;">${isArchivalMode ? 'Inspect evidence cards in the right-hand panel to collect letters, keys &amp; dispatches...' : 'Inspect people &amp; props in the illustrated scene to collect letters, keys &amp; dispatches...'}</span>`
                   }
                 </div>
 
@@ -2430,10 +2538,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     const fxCanvas = stageEl.querySelector('#ct-living-fx-canvas');
     const camRigEl = stageEl.querySelector('#ct-cam-rig');
     const viewportEl = stageEl.querySelector('#ct-viewport-box');
-    if (fxCanvas && !activeModal) {
+    if (fxCanvas && !activeModal && (showCoverScreen || !isArchivalMode)) {
       courtyardLivingFx.attach(
         fxCanvas,
-        showCoverScreen ? '/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg' : sc.sceneImg,
+        showCoverScreen ? activeCoverImg : activeSceneImg,
         camRigEl,
         viewportEl,
         !showCoverScreen && sc.cameraClass ? sc.cameraClass : '',
@@ -2478,6 +2586,14 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   }
 
   function bindEvents(ep, sc, defaultActionText, isHoldingItem = false) {
+    // Visual Mode Switcher (Illustrated Graphic Novel <-> Authentic Archival Sources)
+    stageEl.querySelectorAll('[data-visual-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        wakeAudio();
+        setVisualMode(btn.dataset.visualMode);
+      });
+    });
+
     // Cover Screen & Reset buttons
     stageEl.querySelector('#ct-home-cover-btn')?.addEventListener('click', () => {
       wakeAudio();
@@ -2561,12 +2677,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     stageEl.querySelectorAll('.cme-ct-hitbox').forEach((hb) => {
       const showHoverTag = (e) => {
         if (readoutEl) readoutEl.textContent = hb.dataset.hreadout;
-        if (cursorTagEl && isHoldingItem) {
+        if (cursorTagEl) {
           cursorTagEl.textContent = hb.dataset.hreadout;
           positionCursorTag(e, hb);
           cursorTagEl.classList.add('is-visible');
-        } else if (cursorTagEl) {
-          cursorTagEl.classList.remove('is-visible');
         }
         courtyardLivingFx.setHoverTarget({
           x: parseFloat(hb.dataset.hx),
@@ -2592,6 +2706,21 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       hb.addEventListener('click', () => {
         const rect = hb.getBoundingClientRect();
         const found = (sc.hotspots || []).find((x) => x.id === hb.dataset.hid);
+        if (found) handleHitboxClick(ep, found, rect);
+      });
+    });
+
+    // Archival Sources Mode: Clean right-hand Evidence & Voices list cards
+    stageEl.querySelectorAll('.cme-ct-archival-item').forEach((card) => {
+      card.addEventListener('mouseenter', () => {
+        if (readoutEl) readoutEl.textContent = card.dataset.hreadout || defaultActionText;
+      });
+      card.addEventListener('mouseleave', () => {
+        if (readoutEl) readoutEl.textContent = defaultActionText;
+      });
+      card.addEventListener('click', () => {
+        const rect = card.getBoundingClientRect();
+        const found = (sc.hotspots || []).find((x) => x.id === card.dataset.hid);
         if (found) handleHitboxClick(ep, found, rect);
       });
     });

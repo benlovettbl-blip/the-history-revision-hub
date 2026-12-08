@@ -269,7 +269,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     emoji: '🗝️',
     title: 'Courtyard of Two Keys: Two Families, One Land',
     shortTitle: 'Courtyard of Two Keys',
-    subtitle: '12-Chapter Voiced Dual-Perspective Archival Atlas',
+    subtitle: '12-Chapter Voiced Dual-Perspective Graphic Novel & Archival Atlas',
     era: '1914–1995',
     playtime: '20 mins',
     category: 'simulation',
@@ -284,7 +284,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     boardTags: ['Edexcel GCSE Conflict in the Middle East'],
     curriculumFocus:
       'Balfour & Mandate Palestine, 1948, 1967 Six-Day War, 1973 Yom Kippur, Camp David & 1993 Oslo Accords',
-    desc: 'Explore 22 authentic archival plates across Palestinian and Israeli perspectives (1914–1995): inspect primary documents, compare shifting borders, tune three-capital shortwave broadcasts, and hear full testimonies.',
+    desc: 'Explore 22 paired Palestinian and Israeli scenes (1914–1995) — switch anytime between animated graphic-novel artwork and authentic archival photographs paired with a clean evidence desk.',
     coverImage: '/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg',
     coverPosition: 'center 35%',
     coverAlt: 'Historic photograph of Damascus Gate in Jerusalem during the British Mandate period',

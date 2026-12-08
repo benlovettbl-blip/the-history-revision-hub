@@ -256,9 +256,41 @@ class CourtyardFoley {
 
 export const courtyardFoley = new CourtyardFoley();
 
-export function resolveTreeNodePortrait(_person, _year = 1995) {
-  // Composite archetype characters render crisp wax-seal monograms (AGENTS.md §6.2)
-  return null;
+export function resolveTreeNodePortrait(person, year = 1995, visualMode = 'illustrated') {
+  if (!person || visualMode === 'archival') return null;
+  switch (person.id) {
+    case 'ibrahim':
+      if (year <= 1940) return '/images/arcade/cme/portraits/ibrahim_1922.webp';
+      if (year <= 1947) return '/images/arcade/cme/portraits/ibrahim_1947.webp';
+      if (year <= 1955) return '/images/arcade/cme/portraits/ibrahim_1949.webp';
+      return '/images/arcade/cme/portraits/ibrahim_1970.webp';
+    case 'salma':
+      return '/images/arcade/cme/portraits/salma_1947.webp';
+    case 'karim':
+      if (year <= 1960) return '/images/arcade/cme/portraits/karim_1956.webp';
+      if (year <= 1972) return '/images/arcade/cme/portraits/karim_1967.webp';
+      return '/images/arcade/cme/portraits/karim_1978.webp';
+    case 'tariq':
+      return '/images/arcade/cme/portraits/tariq_1970.webp';
+    case 'layla':
+      return '/images/arcade/cme/portraits/layla_1988.webp';
+    case 'dov':
+      if (year <= 1948) return '/images/arcade/cme/portraits/dov_1936.webp';
+      return '/images/arcade/cme/portraits/dov_1956.webp';
+    case 'miriam':
+      if (year >= 1985) return '/images/arcade/cme/portraits/miriam_1995.webp';
+      return '/images/arcade/cme/portraits/miriam_1948.webp';
+    case 'eli':
+      return '/images/arcade/cme/portraits/eli_1947.webp';
+    case 'noa':
+      return '/images/arcade/cme/portraits/noa_1967.webp';
+    case 'avi':
+      return '/images/arcade/cme/portraits/avi_1964.webp';
+    case 'yonatan':
+      return '/images/arcade/cme/portraits/yonatan_1995.webp';
+    default:
+      return null;
+  }
 }
 
 export const FAMILY_TREE_GENERATIONS = [
