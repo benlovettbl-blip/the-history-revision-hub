@@ -152,7 +152,7 @@ export const LAB_CHANGELOG_NOTES = [
   {
     date: 'Dec 2026',
     tag: 'Research Labs & Evidence Audit',
-    note: 'Unified Escape Rooms and Story Prototypes into an Open R&D overview hub, simplified Evidence Audit Step 2 with Source A–E badges, removed XP from CME Courtyard, and added tone & balance feedback tags.',
+    note: 'Unified Escape Rooms and R&D Labs into an Open R&D overview hub, simplified Evidence Audit Step 2 with Source A–E badges, and added tone & balance feedback tags.',
   },
   {
     date: 'Dec 2026',

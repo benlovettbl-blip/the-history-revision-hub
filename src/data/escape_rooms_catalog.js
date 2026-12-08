@@ -14,7 +14,7 @@ export const ESCAPE_ROOMS_GALLERY_SEO = {
   seoTitle:
     'History Escape Rooms & Interactive Missions | GCSE, KS3 & KS2 | The History Revision Hub',
   metaDescription:
-    'Play free, zero-login UK History Escape Rooms & Archival Missions covering Edexcel & AQA GCSE Elizabethan England, American West, Conflict in the Middle East, 1086 Norman Domesday Audit, and WW2 Home Front.',
+    'Play free, zero-login UK History Escape Rooms & Archival Missions covering Edexcel & AQA GCSE Elizabethan England, American West, 1086 Norman Domesday Audit, and WW2 Home Front.',
   ogImage: '/images/eee/kt1/mary_escaping_lochleven_shirreff.jpg',
   priority: '0.92',
 };
@@ -263,7 +263,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
   },
   {
     id: 'cme_courtyard',
-    published: true,
+    published: false,
     slug: 'courtyard-of-two-keys-conflict-middle-east',
     aliases: ['courtyard-of-two-keys', 'middle-east-gcse-game', 'cme-archival-atlas'],
     emoji: '🗝️',
