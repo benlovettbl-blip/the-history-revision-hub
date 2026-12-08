@@ -118,7 +118,7 @@
         {
           "id": "b3",
           "label": "3. Challenging Empire",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 78,
           "originY": 41,
           "text": "Drawn aboard Endeavour without European clocks or compasses, Tupaia’s chart proves Pacific peoples possessed deep geographical science long before British arrival."
@@ -159,7 +159,7 @@
         {
           "id": "b3",
           "label": "3. Gadigal Country",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 64,
           "text": "Beyond those headlands lay sheltered coves cared for by the Gadigal people of the Eora Nation — whose homeland was about to become a prison colony."
@@ -432,7 +432,7 @@
         {
           "id": "b1",
           "label": "1. Ochre Hairlocks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 51,
           "originY": 24,
           "text": "Meet Woureddy, a senior Nuennonne warrior, master boatbuilder, and storyteller of Lutruwita, wearing traditional hairlocks dressed with red ochre."
@@ -440,7 +440,7 @@
         {
           "id": "b2",
           "label": "2. Kangaroo Cloak",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 50,
           "text": "Draped across his shoulder sits a kangaroo-skin cloak alongside coiled shell necklaces, symbols of living Palawa culture and kinship."
@@ -484,7 +484,7 @@
         {
           "id": "b2",
           "label": "2. Hanging for Murder",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 60,
           "text": "In the third strip, an Aboriginal man spears a white settler and is hanged from a tree under British military watch."
@@ -492,7 +492,7 @@
         {
           "id": "b3",
           "label": "3. A Hollow Promise",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 80,
           "text": "Below it, a white gunman is also hanged for shooting an Aboriginal man — yet in reality martial law shielded armed roving parties across Tasmania."
@@ -565,7 +565,7 @@
         {
           "id": "b2",
           "label": "2. The Hidden Sleeve",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 75,
           "text": "Look closely at how his right hand pulls a heavy brown cloak tightly across his chest, concealing his empty left side."
@@ -621,6 +621,96 @@
           "originX": 78,
           "originY": 52,
           "text": "Shut out of colonial democracy and facing forced child removals, First Nations leaders launched Australia’s modern campaign for equal citizenship and land justice."
+        }
+      ]
+    },
+    {
+      "id": "aus_cf_macarthur_estate_1824",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "australia_lesson_4_plate_3",
+        "aus_cf_macarthur_estate_1824"
+      ],
+      "matchImageSubstrings": [
+        "aus_l4_blk3_macarthur_estate_parramatta_lycett"
+      ],
+      "title": "Pastoral Illusion: John Macarthur’s Estate, Parramatta (c. 1824)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • JOSEPH LYCETT, c. 1824",
+      "image": "/images/upgraded/ks3-empire-gw/aus_l4_blk3_macarthur_estate_parramatta_lycett.jpg",
+      "credit": "A View of the Residence of John Macarthur Esq., near Parramatta, New South Wales by Joseph Lycett (c. 1824) • National Library of Australia, Public Domain",
+      "styleSuffix": "speaking with calm, forensic clarity as a historian unpacking colonial pastoral imagery",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Strolling Couple",
+          "scale": 2.2,
+          "originX": 38,
+          "originY": 88,
+          "text": "Begin down on the riverfront bank. A gentleman in a top hat and a lady in a light gown stroll beside the calm Parramatta River, styled like an English country estate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Colonnaded Homestead",
+          "scale": 2.1,
+          "originX": 26,
+          "originY": 50,
+          "text": "Follow the sweeping drive up left to Elizabeth Farm’s verandaed homestead. Joseph Lycett, an emancipated convict artist, painted elegance for London buyers while omitting convict labour."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fenced Cleared Pasture",
+          "scale": 2,
+          "originX": 70,
+          "originY": 48,
+          "text": "Now scan right along the timber post-and-rail fences cutting across the cleared hillside. Every fenced acre of Merino sheep pasture replaced Darug yam fields and hunting Country."
+        }
+      ]
+    },
+    {
+      "id": "aus_cf_conciliation_1840",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "australia_lesson_4_plate_1",
+        "aus_cf_conciliation_1840"
+      ],
+      "matchImageSubstrings": [
+        "aus_l4_b1_tasmania_black_war_conciliation_duterrau"
+      ],
+      "title": "Frontier Diplomacy & Broken Truce: The Conciliation (1840)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • BENJAMIN DUTERRAU, 1840",
+      "image": "/images/ks3_aus/aus_l4_b1_tasmania_black_war_conciliation_duterrau.jpg",
+      "credit": "The Conciliation by Benjamin Duterrau (1840) • Tasmanian Museum and Art Gallery (TMAG), Public Domain",
+      "styleSuffix": "speaking with quiet dignity and solemn historical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Robinson’s Handshake",
+          "scale": 2,
+          "originX": 43,
+          "originY": 46,
+          "text": "Focus at the centre on missionary George Augustus Robinson in white trousers and peaked cap. By staging a calm handshake, Duterrau framed war-torn Tasmania as a peaceful British agreement."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed Palawa Elders",
+          "scale": 1.9,
+          "originX": 76,
+          "originY": 32,
+          "text": "Look across the figures circling Robinson, especially the Palawa men holding long red spears and wearing shell necklaces. They negotiated as survivors after the 1828 martial law and Black Line."
+        },
+        {
+          "id": "b3",
+          "label": "3. Truganini & Broken Truce",
+          "scale": 2,
+          "originX": 68,
+          "originY": 66,
+          "text": "Look right to Nuenonne diplomat Truganini gesturing beside a seated elder, kangaroo, and hunting dogs. Officials soon broke this promised temporary truce, locking families in permanent exile at Wybalenna."
         }
       ]
     }

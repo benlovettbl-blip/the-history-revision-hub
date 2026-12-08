@@ -331,6 +331,20 @@ function renderHistoriographySpectrumPreview(r) {
         <div style="font-size: 0.84rem; font-weight: 800; color: #0f172a; margin-bottom: 6px;">
           ${esc(r.spectrumPrompt || 'Plot [R], [B], and your own judgement [X] on the 0–10 bar:')}
         </div>
+        ${
+          Array.isArray(r.evidenceSort) && r.evidenceSort.length
+            ? `<div class="ks3-tlab-2col" style="margin: 8px 0 10px 0;">
+                ${r.evidenceSort
+                  .map(
+                    (clue, cIdx) => `
+                  <div class="ks3-tlab-factor-card" style="padding: 7px 10px; font-size: 0.79rem; font-weight: 700; color: #0f172a;">
+                    <span style="color: #9a3412; font-weight: 900;">[${cIdx + 1}]</span> ${esc(clue)}
+                  </div>`,
+                  )
+                  .join('')}
+              </div>`
+            : ''
+        }
         <svg viewBox="0 0 520 42" style="width: 100%; max-width: 580px; height: auto; display: block; margin: 0 auto;">
           <line x1="25" y1="16" x2="495" y2="16" stroke="#0f284e" stroke-width="2.5"/>
           ${Array.from({ length: 11 })
