@@ -94,7 +94,7 @@ const USA_ENQUIRY_CONFIGS = {
       "specAnchor": "The development of the civil rights movement, 1954–60: progress in education and legal challenges; the Supreme Court ruling in Brown v. Board of Education (1954), white backlash, and the Little Rock Central High crisis (1957).",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Supreme Court decision in Brown v. Board of Education (1954) was a turning point in the struggle for civil rights. [12 marks]",
+      "examStem": "Explain why the Supreme Court ruling in the Brown v. Topeka case (1954) was a turning point in the struggle for civil rights. [12 marks]",
       "stimulus": [
         "The legal doctrine of 'separate but equal'",
         "The role of the NAACP and Thurgood Marshall"
@@ -248,7 +248,7 @@ const USA_ENQUIRY_CONFIGS = {
       "specAnchor": "The development of the civil rights movement, 1954–60: resistance to desegregation; the Dixiecrats, White Citizens' Councils, the Southern Manifesto, and violent intimidation by the Ku Klux Klan including the murder of Emmett Till (1955).",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why white segregationists mounted 'Massive Resistance' across the South between 1954 and 1960. [12 marks]",
+      "examStem": "Explain why opposition to desegregation in the South slowed progress between 1954 and 1960. [12 marks]",
       "stimulus": [
         "White Citizens' Councils and economic intimidation",
         "The 'Southern Manifesto' and state governors"
@@ -327,7 +327,7 @@ const USA_ENQUIRY_CONFIGS = {
       "specAnchor": "Protest, progress and radicalism, 1960–75: progress 1960–62; the Greensboro sit-ins and founding of SNCC, the Freedom Rides (1961), white supremacist violence, and the desegregation crisis at the University of Mississippi (James Meredith, 1962).",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why peaceful direct action (sit-ins and Freedom Rides) succeeded in desegregating public facilities between 1960 and 1961. [12 marks]",
+      "examStem": "Explain why the sit-in movement and the Freedom Riders succeeded in challenging segregation between 1960 and 1961. [12 marks]",
       "stimulus": [
         "The Greensboro sit-ins and the Student Nonviolent Coordinating Committee (SNCC)",
         "The Freedom Rides and the Interstate Commerce Commission (ICC)"
@@ -542,7 +542,7 @@ const USA_ENQUIRY_CONFIGS = {
       ],
       "bottomPractice": {
         "tariffLabel": "Question 1: Inference [4 marks]",
-        "stem": "Give two things you can infer from Source A about the Black Power salute at the 1968 Mexico City Olympic Games. [4 marks]",
+        "stem": "Give two things you can infer from Source A about Black Power at the 1968 Mexico Olympics. [4 marks]",
         "sourceLabel": "SOURCE A",
         "provenance": "Schomburg Center for Research in Black Culture, New York Public Library",
         "sourceExcerpt": "Contemporary archival extract."
@@ -637,7 +637,7 @@ const USA_ENQUIRY_CONFIGS = {
       "specAnchor": "US involvement in the Vietnam War, 1954–75: reasons for US involvement, 1954–63; the Domino Theory, the 1954 Geneva Accords, US financial and military support for Ngo Dinh Diem in South Vietnam, the growth of the Vietcong, and Kennedy's Strategic Hamlets and Green Berets.",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the United States became increasingly involved in Vietnam between 1954 and 1963. [12 marks]",
+      "examStem": "Explain why the USA became increasingly involved in Vietnam between 1954 and 1963. [12 marks]",
       "stimulus": [
         "The Domino Theory and the Cold War containment policy",
         "US support for Ngo Dinh Diem and the growth of the Vietcong"
@@ -698,7 +698,7 @@ const USA_ENQUIRY_CONFIGS = {
       ],
       "bottomPractice": {
         "tariffLabel": "Question 1: Inference [4 marks]",
-        "stem": "Give two things you can infer from Source A about American geopolitical fears regarding the spread of communism in Southeast Asia (1954). [4 marks]",
+        "stem": "Give two things you can infer from Source A about American fears regarding the spread of communism in Vietnam (1954). [4 marks]",
         "sourceLabel": "SOURCE A",
         "provenance": "President Dwight D. Eisenhower, The President's News Conference (7 April 1954), Public Papers of the Presidents",
         "sourceExcerpt": "You have, of course, both the specific and the general when you talk about such things. First of all, you have the specific value of a locality in its production of materials that the world needs, like rubber and ti..."
@@ -775,7 +775,7 @@ const USA_ENQUIRY_CONFIGS = {
       ],
       "bottomPractice": {
         "tariffLabel": "Question 1: Inference [4 marks]",
-        "stem": "Give two things you can infer from Source A about the deployment of US Marines to Vietnam in March 1965. [4 marks]",
+        "stem": "Give two things you can infer from Source A about the escalation of US involvement in Vietnam in 1965. [4 marks]",
         "sourceLabel": "SOURCE A",
         "provenance": "Commander, Task Group 72.1 (USS Maddox) to Commander Seventh Fleet, Flash Precedence Cable (4 August 1964)",
         "sourceExcerpt": "Review of action makes many reported contacts and torpedoes fired appear doubtful. Freak weather effects on radar and overeager sonarmen may have accounted for many reports. No actual visual sightings by Maddox. Sug..."
@@ -868,7 +868,7 @@ const USA_ENQUIRY_CONFIGS = {
       "specAnchor": "US involvement in the Vietnam War, 1954–75: the turning point; the 1968 Tet Offensive and its military versus political impact, the Cronkite broadcast, Nixon's election, the Nixon Doctrine, and the policy of Vietnamisation.",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Tet Offensive of January 1968 was a decisive turning point in the Vietnam War. [12 marks]",
+      "examStem": "Explain why the Tet Offensive (1968) was a decisive turning point in the Vietnam War. [12 marks]",
       "stimulus": [
         "The military outcome for the Vietcong and US forces",
         "The 'credibility gap' and Walter Cronkite's television report"
@@ -947,7 +947,7 @@ const USA_ENQUIRY_CONFIGS = {
       "specAnchor": "Reactions to, and the end of, US involvement in the Vietnam War, 1964–75: the anti-war movement; student protests, media and television coverage, exposure of the My Lai Massacre (1968) and Calley trial, and the Kent State shootings (1970).",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why public opposition to the Vietnam War intensified in the United States between 1968 and 1971. [12 marks]",
+      "examStem": "Explain why public opposition to the Vietnam War intensified in the USA between 1968 and 1971. [12 marks]",
       "stimulus": [
         "Revelations of the My Lai massacre (November 1969)",
         "The Kent State University shootings (May 1970)"
@@ -1024,7 +1024,7 @@ const USA_ENQUIRY_CONFIGS = {
       "specAnchor": "Reactions to, and the end of, US involvement in the Vietnam War, 1964–75: support for the war; Nixon's 'Silent Majority' speech, anti-communist sentiment, patriotism, and the 1970 New York 'Hard Hat' counter-demonstrations.",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why President Richard Nixon introduced the policy of 'Vietnamization' in 1969. [12 marks]",
+      "examStem": "Explain why President Nixon introduced the policy of ‘Vietnamisation’ in 1969. [12 marks]",
       "stimulus": [
         "Domestic anti-war protests and the 'Silent Majority'",
         "The aim of achieving 'peace with honour'"
@@ -1085,7 +1085,7 @@ const USA_ENQUIRY_CONFIGS = {
       ],
       "bottomPractice": {
         "tariffLabel": "Question 1: Inference [4 marks]",
-        "stem": "Give two things you can infer from Source A about President Nixon's televised 'Silent Majority' address (November 1969). [4 marks]",
+        "stem": "Give two things you can infer from Source A about President Nixon’s appeal to the ‘silent majority’ (1969). [4 marks]",
         "sourceLabel": "SOURCE A",
         "provenance": "President Richard Nixon, Address to the Nation on the War in Vietnam (3 November 1969)",
         "sourceExcerpt": "Let historians not record that when America was the most powerful nation in the world we passed on the other side of the road and allowed the last hopes for peace and freedom of millions of people to be suffocated b..."
@@ -1101,7 +1101,7 @@ const USA_ENQUIRY_CONFIGS = {
       "specAnchor": "Reactions to, and the end of, US involvement in the Vietnam War, 1964–75: peace negotiations and withdrawal; the widening of the war into Cambodia and Laos, Kissinger's secret diplomacy, the 1973 Paris Peace Accords, US military exit, and the Fall of Saigon (1975).",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Paris Peace Accords were signed in January 1973. [12 marks]",
+      "examStem": "Explain why the Paris Peace Agreement was signed in 1973. [12 marks]",
       "stimulus": [
         "The 'Christmas Bombings' (Operation Linebacker II, December 1972)",
         "The diplomatic rapprochement between the US, China, and the Soviet Union"
@@ -1162,7 +1162,7 @@ const USA_ENQUIRY_CONFIGS = {
       ],
       "bottomPractice": {
         "tariffLabel": "Question 1: Inference [4 marks]",
-        "stem": "Give two things you can infer from Source A about the signing of the Paris Peace Accords in January 1973. [4 marks]",
+        "stem": "Give two things you can infer from Source A about the signing of the Paris Peace Agreement (1973). [4 marks]",
         "sourceLabel": "SOURCE A",
         "provenance": "Associated Press Wirephoto / United States Department of State Archives",
         "sourceExcerpt": "Contemporary archival extract."

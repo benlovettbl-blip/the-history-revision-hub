@@ -8305,7 +8305,7 @@ window.UNIT_DATA = {
           "discussion_prompt": "Why did President Roosevelt avoid challenging Jim Crow exclusions even when photographers like Rothstein documented this poverty?",
           "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
           "image_alt": "Arthur Rothstein 1936 FSA photograph of an African American sharecropper mother and young children inside a bare timber cabin in Arkansas",
-          "caption": "An African American sharecropper mother and children in Arkansas (1936), among thousands left unprotected by AAA evictions and Social Security exclusions (FSA/LOC, Public Domain)."
+          "caption": "A destitute sharecropper mother and her three barefoot children in a wooden doorway (1936, FSA / Library of Congress, Public Domain) — among thousands of tenant farmers and sharecroppers (including disproportionate numbers of Black families) left unprotected by AAA evictions and Social Security exclusions."
         },
         {
           "id": "aqa_america_opportunity_l7_src_c",

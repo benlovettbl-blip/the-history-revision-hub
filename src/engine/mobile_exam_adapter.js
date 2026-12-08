@@ -184,6 +184,15 @@ export const GCSE_EXAM_COURSES = [
     examBoard: 'AQA_8145',
   },
   {
+    id: 'aqa_conflict_ww1',
+    pillLabel: 'WWI 1894–1918',
+    shortTitle: 'Conflict & Tension: First World War, 1894–1918',
+    fullTitle: 'Conflict and tension: The First World War, 1894–1918',
+    paperLabel: 'AQA 8145/1B/A · Paper 1 Sec B Wider World Depth',
+    optionCode: '44m (inc. 4 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
     id: 'aqa_conflict_interwar',
     pillLabel: 'Inter-War 1918–39',
     shortTitle: 'Conflict & Tension: Inter-War Years, 1918–39',
@@ -385,6 +394,11 @@ const CANONICAL_KT_TITLES = {
     KT1: 'Part 1: American People and the ‘Boom’, 1920–1929',
     KT2: 'Part 2: Bust — Americans’ Experiences of the Depression and New Deal, 1929–1945',
     KT3: 'Part 3: Post-War America, 1945–1973',
+  },
+  aqa_conflict_ww1: {
+    KT1: 'Part 1: The Causes of the First World War, 1894–1914',
+    KT2: 'Part 2: The First World War: Stalemate, 1914–1917',
+    KT3: 'Part 3: Ending the War, 1917–1918',
   },
   aqa_conflict_interwar: {
     KT1: 'Part 1: Peacemaking, 1918–1919',

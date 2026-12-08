@@ -5,7 +5,7 @@
 ## 📅 UPCOMING DATES & ACTIVE REMINDERS (Check First on Every New Chat)
 | Target Date | Task | Status / How to Trigger |
 | :--- | :--- | :--- |
-| **When AI Studio TTS Credit Resets** | **Gemini TTS API Backlog (`1` pending job)** | Check `.agents/tts_backlog.md` (currently `TTS-001`: 2 updated beats for `parallel_cme_1967_wall_and_bridge` + `npm run sync:audio:r2`) |
+| **When AI Studio TTS Credit Resets** | **Gemini TTS API Backlog (`2` pending jobs)** | Check `.agents/tts_backlog.md` (`TTS-001`: `parallel_cme_1967_wall_and_bridge`; `TTS-002`: full `aqa_conflict_ww1` Studio TTS, Source Tours, Cinema Quick Story audio & 60 Cross-Archive vectors + `npm run sync:audio:r2`) |
 | **13–14 Dec 2026** | **YouTube Next Round — `weimar_nazi_germany` Lessons 7–10** (current L3–L6 schedule runs daily at 16:00 UK through `13 Dec 2026`) | **Ready for 1-command hands-free run:** say *"Do Weimar Lessons 7–10 for YouTube"* (`render_youtube_pilot.mjs` v3 + `upload_youtube_api.mjs` OAuth already connected; see `exports/youtube/ROLLOUT_QUEUE.md`) |
 | **24 Dec 2026** | **Unfreeze & Rebuild `monarchy_religion_power` (5 → 7 Lessons)** | **Classroom Desk-Copy Freeze ends 24 Dec:** execute approved blueprint in `.agents/monarchy_religion_power_7_lesson_blueprint.md` |
 
@@ -25,6 +25,7 @@
   - `russia_soviet_union` (`1HI0/30`, 16L, `23` PDFs, `63` Source Tours, `16` Cinema Quick Stories)
   - `warfare_british_society` (`1HI0/12`, 22L, `30` PDFs, `45` Source Tours, `22` Cinema Quick Stories)
   - `aqa_america_opportunity` (`8145/1A/D`, 12L, `17` PDFs, `25` Source Tours, `12` Cinema Quick Stories)
+  - `aqa_conflict_ww1` (`8145/1B/A`, 12L, `17` unit PDFs + `12` per-lesson sliced workbook PDFs, `workbook_page_map.js`, `3` `d3-geo` Era Atlases, `60` Cross-Archive sources, `3` Catch the AI cases [`0` warnings], `137` cleared rights records, `11/11` gates PASS & `npm run build` clean; Studio TTS/Source Tours/Cinema audio + 60 `gemini-embedding-2` vectors queued as `TTS-002` in `.agents/tts_backlog.md`)
   - `gcse_cold_war` (`1HI0/P4`, 12L, full Textbooks/Workbooks/Markschemes/Retrieval Companion)
 - **Media & Visual Suites:**
   - `cme_new` 5-Station *Parallel Witness* Diptych Tours + `cold_war` v7 parallel source tours.

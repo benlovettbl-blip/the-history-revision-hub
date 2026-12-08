@@ -1,0 +1,152 @@
+{
+  "id": "aqa_8145_conflict_ww1",
+  "code": "8145/1B/A",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 1 Section B (Wider World Depth Study)",
+  "paperType": "AQA Wider World Depth Study",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 1B/A: Conflict and tension: the First World War, 1894–1918",
+  "shortTitle": "Conflict & Tension: First World War, 1894–1918 (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/1B/A",
+    "paper_name": "Paper 1 Section B: Wider World Depth Study (1894–1918)",
+    "total_marks": 44,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE (40m + 4 SPaG)",
+    "overview": "Q1 Source A supports/opposes statement — how do you know? (4m), Q2 How useful are Sources B and C? (12m), Q3 Write an account of how X led to international crisis or stalemate (8m), Q4 Statement evaluation essay (16m + 4 SPaG)."
+  },
+  "stats": {
+    "sectionsCount": 3,
+    "topicsCount": 12,
+    "pointsCount": 32
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: The causes of the First World War, 1894–1914",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The Alliance System: Europe divided into two armed camps",
+          "points": [
+            "The Alliance System: the Triple Alliance (Germany, Austria-Hungary, Italy) and the Franco-Russian Alliance (1894)",
+            "Relations between the ‘Entente’ powers: ending Splendid Isolation via the Entente Cordiale (1904) and Anglo-Russian Agreement (1907) to form the Triple Entente",
+            "Fear of encirclement, mutual suspicion, and the danger of a two-front war"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Anglo-German rivalry: Weltpolitik, colonies, and the naval race",
+          "points": [
+            "Challenges to Splendid Isolation and Kaiser Wilhelm II’s foreign policy (Weltpolitik)",
+            "Colonial tensions and European rearmament",
+            "The Anglo-German naval race: German Naval Laws, Admiral Tirpitz, and HMS Dreadnought (1906)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. International crises in Morocco and the Balkans, 1905–1913",
+          "points": [
+            "The Moroccan Crises (Tangier 1905, Algeciras 1906, Agadir 1911) and their impact on international relations",
+            "The Balkan Crises (Bosnian Crisis 1908–09, First and Second Balkan Wars 1912–13) and rising Slav nationalism"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Outbreak of war: Sarajevo, the July Crisis, and Belgium",
+          "points": [
+            "Slav nationalism and relations between Serbia and Austria-Hungary",
+            "The assassination of Archduke Franz Ferdinand in Sarajevo (28 June 1914) by Gavrilo Princip and the Black Hand",
+            "The July Crisis, German Blank Cheque, mobilisation, the Schlieffen Plan, and the invasion of neutral Belgium (1839 Treaty of London)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: The First World War: stalemate, 1914–1917",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The Schlieffen Plan, its failure, and the birth of trench stalemate",
+          "points": [
+            "The Schlieffen Plan: reasons for the plan and its assumptions about France and Russia",
+            "Reasons for its failure: Moltke’s alterations, Belgian resistance at Liège, the BEF at Mons, rapid Russian mobilisation, and the Battle of the Marne (September 1914)",
+            "The Race to the Sea and the establishment of trench stalemate across the Western Front"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The Western Front: trench warfare, military tactics, and technology",
+          "points": [
+            "Trench warfare and living conditions on the Western Front (front-line, support, reserve, dugouts, no man’s land)",
+            "The war of attrition and defensive advantages of barbed wire and machine guns",
+            "New military tactics and technology: heavy artillery, creeping barrage, poison gas, tanks, and aircraft reconnaissance"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Key battles on the Western Front: Verdun, the Somme, and Passchendaele",
+          "points": [
+            "The Battle of Verdun (1916): Falkenhayn’s attrition strategy and French defence under Pétain",
+            "The Battle of the Somme (1916): General Haig’s offensive, 1 July casualties, and tactical debates",
+            "The Battle of Passchendaele (Third Ypres, 1917): mud, human cost, and Haig’s strategic aims"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The wider war: Gallipoli, other fronts, and the War at Sea",
+          "points": [
+            "The Gallipoli Campaign (1915): aims, ANZAC landings, Turkish resistance under Mustafa Kemal, and withdrawal",
+            "The war on other fronts (Eastern Front, Middle East, Africa) and the global struggle for supplies",
+            "The War at Sea: the British naval blockade, Battle of Jutland (1916), German U-boat campaign, Lusitania (1915), unrestricted submarine warfare, and convoys"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: Ending the war, 1917–1918",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Changes in the Allied Forces: Russia’s exit and the entry of the USA",
+          "points": [
+            "Consequences of the Bolshevik Revolution (November 1917) and Russia’s withdrawal via the Treaty of Brest-Litovsk (March 1918)",
+            "Reasons for the entry of the USA (April 1917): unrestricted submarine warfare and the Zimmermann Telegram",
+            "Impact of US entry: Woodrow Wilson, fresh manpower, finance, industrial supplies, and Allied morale"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Military developments in 1918: Ludendorff’s German Spring Offensive",
+          "points": [
+            "Ludendorff’s Spring Offensive (Operation Michael, March–July 1918) using troops freed from the Eastern Front",
+            "Stormtrooper tactics, initial breakthroughs, overstretched supply lines, heavy German casualties, and defeat at the Second Battle of the Marne"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Military developments in 1918: the Allied Advance and Hundred Days",
+          "points": [
+            "Unified Allied command under Marshal Ferdinand Foch and British leadership under Sir Douglas Haig",
+            "Combined-arms technology and tactics (tanks, aircraft, creeping barrage, infantry) at the Battle of Amiens (August 1918)",
+            "The Hundred Days Offensive, breaking the Hindenburg Line, and the collapse of Germany’s allies"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Germany surrenders: blockade, revolution, and the November Armistice",
+          "points": [
+            "Impact of the British naval blockade on Germany: food shortages, Turnip Winter, and home-front collapse",
+            "The Kiel Mutiny, German Revolution, and abdication of Kaiser Wilhelm II (9 November 1918)",
+            "The signing of the Armistice (11 November 1918) and evaluating the main reasons why Germany lost the war"
+          ]
+        }
+      ]
+    }
+  ]
+}

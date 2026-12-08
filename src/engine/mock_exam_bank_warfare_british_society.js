@@ -271,7 +271,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "marks": 16,
         "spagMarks": 4,
         "targetMins": 25,
-        "questionText": "‘Free quarter was the worst hardship experienced by English civilians during the Civil Wars (1642–51).’ How far do you agree? Explain your answer.",
+        "questionText": "‘Requisitioning was the worst hardship experienced by English civilians during the Civil Wars (1642–51).’ How far do you agree? Explain your answer.",
         "stimulus": [
           "free quarter and army plunder",
           "monthly tax assessments and town sieges"
@@ -442,7 +442,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "marks": 16,
         "spagMarks": 4,
         "targetMins": 25,
-        "questionText": "‘The arrival of Blücher’s Prussian army was the most important reason for Allied victory at Waterloo (1815).’ How far do you agree? Explain your answer.",
+        "questionText": "‘The arrival of foreign reinforcements was the most important reason for victory at the Battle of Waterloo (1815).’ How far do you agree? Explain your answer.",
         "stimulus": [
           "Blücher’s flank attack",
           "Wellington’s reverse-slope tactics"
@@ -487,13 +487,13 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why the Charge of the Light Brigade took place at Balaclava in 1854.",
+        "questionText": "Explain why heavy cavalry losses occurred at the Battle of Balaclava in 1854.",
         "stimulus": [
           "Lord Raglan’s unclear written order",
           "rivalry between British commanders"
         ],
         "sourceExtract": "",
-        "modelAnswer": "<p>The tragic Charge of the Light Brigade on 25 October 1854 stemmed from poor terrain visibility, an ambiguous written command, and toxic aristocratic rivalry.</p><p>First, topography divided vision: sitting high on Sapoune Ridge, Lord Raglan spotted Russians removing captured naval guns from Causeway Heights, whereas Lord Lucan down in North Valley could see only the heavily defended Russian battery straight ahead.</p><p>Second, Raglan’s fourth hurried note omitted compass bearings or clear hill names, creating fatal ambiguity once delivered by Captain Louis Nolan.</p><p>Finally, bitter aristocratic feud crippled communication: Lucan and his brother-in-law Lord Cardigan loathed one another, so after Nolan snapped angrily toward the valley end, neither commander clarified the target before 670 horsemen rode into crossfire from three sides.</p>",
+        "modelAnswer": "<p>Heavy British cavalry losses at the Battle of Balaclava (during the tragic Charge of the Light Brigade on 25 October 1854) stemmed from poor terrain visibility, an ambiguous written command, and toxic aristocratic rivalry.</p><p>First, topography divided vision: sitting high on Sapoune Ridge, Lord Raglan spotted Russians removing captured naval guns from Causeway Heights, whereas Lord Lucan down in North Valley could see only the heavily defended Russian battery straight ahead.</p><p>Second, Raglan’s fourth hurried note omitted compass bearings or clear hill names, creating fatal ambiguity once delivered by Captain Louis Nolan.</p><p>Finally, bitter aristocratic feud crippled communication: Lucan and his brother-in-law Lord Cardigan loathed one another, so after Nolan snapped angrily toward the valley end, neither commander clarified the target before 670 horsemen rode into crossfire from three sides.</p>",
         "model_tiers": {
           "tier_3m": {
             "title": "3/12 Simple Assertions",

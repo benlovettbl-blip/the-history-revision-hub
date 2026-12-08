@@ -84,7 +84,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source A [4 marks]",
-        "stem": "Give two things you can infer from Source A about the condition of Germany in November 1918.",
+        "stem": "Give two things you can infer from Source A about the condition of Germany at the end of the War (1918).",
         "provenance": "From an account by a British journalist in Berlin, November 1918.",
         "sourceExcerpt": "\"The streets are thronged with silent, emaciated crowds in threadbare coats. Men returning from the trenches sit on curbs selling matches, their faces yellow from starvation. Red flags hang from government windows, yet there is neither bread in the bakeries nor coal in the cellars.\"",
         "hint": "State your first deduction clearly with supporting quote, then your second deduction with supporting quote.",
@@ -355,7 +355,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "specAnchor": "Early Nazi Development: DAP origins under Drexler; Hitler joins and transforms party; 25-Point Programme (1920); SA formation (Brownshirts); party reorganisation and the swastika emblem.",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Nazi Party (NSDAP) developed rapidly in the years 1920–1922. [12 marks]",
+      "examStem": "Explain why the Nazi Party developed rapidly in the years 1920–1922. [12 marks]",
       "stimulus": [
         "Hitler’s personal oratory and speeches",
         "The creation of the SA (Sturmabteilung)"
@@ -422,7 +422,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source A [4 marks]",
-        "stem": "Give two things you can infer from Source A about Adolf Hitler's speechmaking in Munich beer halls in 1921.",
+        "stem": "Give two things you can infer from Source A about Hitler’s speechmaking in Munich in 1921.",
         "provenance": "From the memoirs of a Munich resident who attended a Nazi rally in the Hofbräuhaus, November 1921.",
         "sourceExcerpt": "\"The hall was packed to suffocating point with workers, soldiers, and students. When Hitler stepped forward, dead silence fell. He began hoarsely, but within minutes his voice rose to a fanatical roar, gesticulating wildly. He named the guilty politicians who signed the Armistice, and the crowd jumped on chairs screaming approval.\"",
         "hint": "State your first deduction clearly with supporting quote, then your second deduction with supporting quote.",
@@ -439,7 +439,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "specAnchor": "Munich Putsch and Lean Years: Munich Putsch (1923); trial and Landsberg imprisonment; Mein Kampf; party reorganisation; Bamberg Conference (1926); electoral performance in 1928.",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Nazi Party changed its strategy during the 'Lean Years' (1924–1929). [12 marks]",
+      "examStem": "Explain why the Nazi Party changed its strategy in the years 1924–28. [12 marks]",
       "stimulus": [
         "The failure of the Munich Putsch (1923)",
         "The Bamberg Conference (1926)"
@@ -590,7 +590,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source C [4 marks]",
-        "stem": "Give two things you can infer from Source C about why ordinary Germans turned to the Nazi Party during the Great Depression.",
+        "stem": "Give two things you can infer from Source C about why support for the Nazi Party grew during the growth of unemployment (1929–32).",
         "provenance": "From a diary entry by a middle-class schoolteacher in Hamburg, May 1932.",
         "sourceExcerpt": "\"Our savings are completely gone, and my husband’s small pension has been cut in half by government decrees. Yesterday we stood in the soup queue behind former factory managers and clerks in frayed collars. The National Socialists held a rally in the square: their speakers did not offer vague compromises, but promised work, bread, and national pride. Desperate men clapped until their hands bled.\"",
         "hint": "State your first deduction clearly with supporting quote, then your second deduction with supporting quote.",
@@ -607,7 +607,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "specAnchor": "Hitler Becomes Chancellor: political developments in 1932; fall of Brüning and Schleicher; roles of Hindenburg and Franz von Papen; the 'backstairs intrigue'; appointment on 30 January 1933.",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why Adolf Hitler was appointed Chancellor of Germany in January 1933. [12 marks]",
+      "examStem": "Explain why Hitler became Chancellor of Germany in 1933. [12 marks]",
       "stimulus": [
         "The political intrigue of Franz von Papen",
         "The November 1932 election results"
@@ -674,7 +674,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source D [4 marks]",
-        "stem": "Give two things you can infer from Source D about Franz von Papen’s scheme to appoint Hitler as Chancellor.",
+        "stem": "Give two things you can infer from Source D about von Papen’s scheme to appoint Hitler as Chancellor.",
         "provenance": "From the memoirs of a German diplomat in Berlin, recalling events in January 1933.",
         "sourceExcerpt": "\"Papen was utterly convinced he had outsmarted everyone. He assured President Hindenburg that Hitler would merely be a decorative figurehead in the cabinet, surrounded by experienced conservative ministers who held all key portfolios. Papen laughed off our warnings, declaring with absolute self-assurance that within two months they would have pushed Hitler so far into a corner that he would squeal.\"",
         "hint": "State your first deduction clearly with supporting quote, then your second deduction with supporting quote.",
@@ -693,7 +693,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "specAnchor": "Creation of Dictatorship: Reichstag Fire; Emergency Decree; Enabling Act (1933); Gleichschaltung (trade unions, political parties); Night of the Long Knives; death of Hindenburg and army oath.",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Nazi regime was able to establish a one-party dictatorship by August 1934. [12 marks]",
+      "examStem": "Explain why the Nazi regime was able to establish a dictatorship in the years 1933–34. [12 marks]",
       "stimulus": [
         "The Reichstag Fire (February 1933)",
         "The Night of the Long Knives (June 1934)"
@@ -760,7 +760,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source A [4 marks]",
-        "stem": "Give two things you can infer from Source A about the effect of the Reichstag Fire Decree on German political life.",
+        "stem": "Give two things you can infer from Source A about the effect of the Reichstag Fire on German political life.",
         "provenance": "From the diary of an anti-Nazi German schoolteacher, Berlin, 1 March 1933.",
         "sourceExcerpt": "\"A terrible pall of fear has fallen over the city since the fire. Last night, plainclothes police and armed SA broke into my neighbour's flat and dragged his son away without explanation. The telephone lines are tapped; newspapers carrying the slightest criticism are shut down. We speak only in whispers.\"",
         "hint": "State your first deduction clearly with supporting quote, then your second deduction with supporting quote.",
@@ -1283,7 +1283,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "specAnchor": "Persecution of Minorities: racial hierarchy and Herrenvolk; persecution of disabled, Roma, and homosexuals; anti-Semitic measures (1933 boycott, 1935 Nuremberg Laws, 1938 Kristallnacht).",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the persecution of Jews and other minorities escalated in Nazi Germany in the years 1933–1939. [12 marks]",
+      "examStem": "Explain why the persecution of Jewish people and minority groups escalated in Nazi Germany in the years 1933–1939. [12 marks]",
       "stimulus": [
         "The Nuremberg Laws (1935)",
         "The events of Kristallnacht (1938)"
@@ -1350,7 +1350,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source D [4 marks]",
-        "stem": "Give two things you can infer from Source D about the destruction caused during Kristallnacht in November 1938.",
+        "stem": "Give two things you can infer from Source D about the destruction caused during ‘Kristallnacht’ (1938).",
         "provenance": "From an eyewitness account by a British consular official in Leipzig, 11 November 1938.",
         "sourceExcerpt": "\"The devastation in the city centre is appalling. Shattered glass from Jewish-owned shops covers the pavements like gravel, and ancient synagogues have been reduced to smoking ruins while fire brigades stood by merely protecting adjacent Aryan buildings. Crowds of terrified families huddled in side streets as stormtroopers marched past carrying looted goods and dragging shopkeepers toward waiting police vans.\"",
         "hint": "State your first deduction clearly with supporting quote, then your second deduction with supporting quote.",

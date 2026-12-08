@@ -71,12 +71,15 @@ const units = [
   'ks2_crime_and_punishment',
   'ks2_local_history_detective',
   'ks2_ww2',
+  'aqa_conflict_ww1',
   'aqa_conflict_interwar',
   'aqa_cold_war',
   'aqa_america_opportunity',
   'aqa_elizabethan_england',
   'aqa_norman_england',
 ];
+
+const AUDIO_PENDING_UNITS = new Set(['aqa_conflict_ww1']); // Deferred in .agents/tts_backlog.md (TTS-002)
 
 // Runtime matcher parity helper
 function getLessonInfographicsSyncLocal(unitId, lessonIdOrIndex) {
@@ -139,7 +142,7 @@ for (const unitId of units) {
         totalErrors++;
       }
       const numMatch = interactiveRel.match(/lesson_(\d+)_visual_story\.html$/);
-      if (numMatch) {
+      if (numMatch && !AUDIO_PENDING_UNITS.has(unitId)) {
         const lPrefix = `l${numMatch[1]}`;
         const cinemaMp3Path = path.join(ROOT_DIR, 'public', 'audio', 'visual_sheets', unitId, `${lPrefix}_cinema.mp3`);
         if (item.cinemaMode && fs.existsSync(cinemaMp3Path)) {

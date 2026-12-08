@@ -2376,7 +2376,7 @@ export default {
                 "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
                 "badge": "Edexcel Benchmark",
                 "text": "<p>One feature of religious divisions in 1558 was a regional split, with London and the south-east favouring Protestantism while the north remained strongly Catholic.</p>",
-                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Returning Marian exiles came back from Geneva demanding a far more radical Puritan Reformation.<br>• Most bishops in the House of Lords in 1558 were committed Marian Catholics who opposed Protestant change."
+                "verdict": "2/2 marks — One valid feature [1m] paired with one concise supporting detail [1m].<br><br><strong>Alternative 2/2 answers you could give instead:</strong><br>• Returning Protestant exiles came back from Geneva demanding a far more radical Puritan Reformation.<br>• Most bishops in the House of Lords in 1558 were Queen Mary I’s Catholic supporters who opposed Protestant change."
               }
             },
             "examiner_tip": "Q1(a)/(b) (2 marks each): Give 1 clear historical feature (1 mark) plus 1 specific supporting detail (1 mark). Keep it concise—2–3 sentences maximum."
@@ -2395,7 +2395,7 @@ export default {
               "Religious divisions in 1558",
               "The French threat"
             ],
-            "model": "<p>First, Elizabeth’s 1559 religious settlement took the form of a Protestant ‘middle way’ to heal deep domestic divisions without sparking civil war. While merchants in London and East Anglia and Marian exiles returning from Geneva wanted thorough Protestant reform, northern and western parishes—alongside twenty-six Marian bishops in the House of Lords—clung to traditional worship. Consequently, Elizabeth combined Protestant doctrine with familiar forms: taking the title ‘Supreme Governor’, blending Protestant and Catholic communion wording in the Book of Common Prayer, and setting Sunday recusancy fines at one shilling (12 pence). Therefore, balancing both traditions helped Elizabeth’s religious settlement take a moderate form that most English parishes accepted.</p><p>Second, dangerous foreign threats in 1558–59 forced the settlement to avoid extreme Protestantism that could unite Catholic powers against England. With Calais lost and French garrisons in Scotland backing Catholic Mary, Queen of Scots, Elizabeth relied on Philip II of Spain’s diplomatic support before the Treaty of Cateau-Cambrésis in April 1559. Keeping bishops, the white surplice, and church ornaments reassured Philip II that England had rejected Calvinist extremism. As a result, foreign diplomatic pressure directly shaped the moderate form of the 1559 settlement.</p><p>Finally, Elizabeth’s personal preferences and royal authority determined how the Church of England was structured. Disliking radical Puritan simplicity, Elizabeth valued dignified hymns, kneeling, and clerical hierarchy, while insisting on strict obedience to the Crown. Through the Oath of Supremacy and fifty-seven Royal Injunctions enforced by 125 commissioners during 1559 visitations, around 8,000 parish priests conformed while demanding outward loyalty rather than prosecuting private beliefs. Consequently, royal control and Elizabeth’s own religious tastes ensured the 1559 settlement took a tightly controlled, middle-way form.</p>",
+            "model": "<p>First, Elizabeth’s 1559 religious settlement took the form of a Protestant ‘middle way’ to heal deep domestic divisions without sparking civil war. While merchants in London and East Anglia and Protestant exiles returning from Geneva wanted thorough Protestant reform, northern and western parishes—alongside twenty-six Catholic bishops from Mary I’s reign in the House of Lords—clung to traditional worship. Consequently, Elizabeth combined Protestant doctrine with familiar forms: taking the title ‘Supreme Governor’, blending Protestant and Catholic communion wording in the Book of Common Prayer, and setting Sunday recusancy fines at one shilling (12 pence). Therefore, balancing both traditions helped Elizabeth’s religious settlement take a moderate form that most English parishes accepted.</p><p>Second, dangerous foreign threats in 1558–59 forced the settlement to avoid extreme Protestantism that could unite Catholic powers against England. With Calais lost and French garrisons in Scotland backing Catholic Mary, Queen of Scots, Elizabeth relied on Philip II of Spain’s diplomatic support before the Treaty of Cateau-Cambrésis in April 1559. Keeping bishops, the white surplice, and church ornaments reassured Philip II that England had rejected Calvinist extremism. As a result, foreign diplomatic pressure directly shaped the moderate form of the 1559 settlement.</p><p>Finally, Elizabeth’s personal preferences and royal authority determined how the Church of England was structured. Disliking radical Puritan simplicity, Elizabeth valued dignified hymns, kneeling, and clerical hierarchy, while insisting on strict obedience to the Crown. Through the Oath of Supremacy and fifty-seven Royal Injunctions enforced by 125 commissioners during 1559 visitations, around 8,000 parish priests conformed while demanding outward loyalty rather than prosecuting private beliefs. Consequently, royal control and Elizabeth’s own religious tastes ensured the 1559 settlement took a tightly controlled, middle-way form.</p>",
             "scaffolding": {
               "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
@@ -2440,7 +2440,7 @@ export default {
                 "title": "8/12 Level 3 Analytical",
                 "score": "8 / 12 Marks",
                 "level": "Level 3 (Developed Explanation, Missing Links)",
-                "text": "<p>First, Elizabeth wanted her 1559 religious settlement to heal deep religious divisions inside England. In 1558, London, East Anglia, and south-eastern ports welcomed Protestant reform, alongside Marian exiles returning from Calvinist Geneva. By contrast, northern and western shires remained loyal to the Latin Mass, and twenty-six conservative Marian bishops sat in the House of Lords ready to block radical bills. To win broad obedience, the May 1559 Act of Supremacy named Elizabeth ‘Supreme Governor’ rather than ‘Supreme Head’, while the Act of Uniformity issued a compromise Book of Common Prayer with one-shilling Sunday recusancy fines.</p><p>Second, foreign dangers strongly influenced the cautious shape of the settlement. Having lost Calais in 1558, England faced French troops stationed in Scotland backing Mary, Queen of Scots’ Catholic claim to the English throne. Meanwhile, Elizabeth needed King Philip II of Spain’s diplomatic backing during peace talks at Cateau-Cambrésis in early 1559. Keeping traditional church ornaments, bishops, and familiar communion wording reassured Philip II that England had avoided extreme Calvinism.</p>",
+                "text": "<p>First, Elizabeth wanted her 1559 religious settlement to heal deep religious divisions inside England. In 1558, London, East Anglia, and south-eastern ports welcomed Protestant reform, alongside Protestant exiles returning from Calvinist Geneva. By contrast, northern and western shires remained loyal to the Latin Mass, and twenty-six conservative Catholic bishops from Mary I’s reign sat in the House of Lords ready to block radical bills. To win broad obedience, the May 1559 Act of Supremacy named Elizabeth ‘Supreme Governor’ rather than ‘Supreme Head’, while the Act of Uniformity issued a compromise Book of Common Prayer with one-shilling Sunday recusancy fines.</p><p>Second, foreign dangers strongly influenced the cautious shape of the settlement. Having lost Calais in 1558, England faced French troops stationed in Scotland backing Mary, Queen of Scots’ Catholic claim to the English throne. Meanwhile, Elizabeth needed King Philip II of Spain’s diplomatic backing during peace talks at Cateau-Cambrésis in early 1559. Keeping traditional church ornaments, bishops, and familiar communion wording reassured Philip II that England had avoided extreme Calvinism.</p>",
                 "verdict": "Level 3 (8/12) — Strong specific historical detail and clear explanation across two points, but misses a third distinct aspect or explicit PEEL wrap-up links to the question."
               },
               "tier_12m": {
@@ -2448,7 +2448,7 @@ export default {
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>First, Elizabeth’s 1559 religious settlement took the form of a Protestant ‘middle way’ to heal deep domestic divisions without sparking civil war. While merchants in London and East Anglia and Marian exiles returning from Geneva wanted thorough Protestant reform, northern and western parishes—alongside twenty-six Marian bishops in the House of Lords—clung to traditional worship. Consequently, Elizabeth combined Protestant doctrine with familiar forms: taking the title ‘Supreme Governor’, blending Protestant and Catholic communion wording in the Book of Common Prayer, and setting Sunday recusancy fines at one shilling (12 pence). Therefore, balancing both traditions helped Elizabeth’s religious settlement take a moderate form that most English parishes accepted.</p><p>Second, dangerous foreign threats in 1558–59 forced the settlement to avoid extreme Protestantism that could unite Catholic powers against England. With Calais lost and French garrisons in Scotland backing Catholic Mary, Queen of Scots, Elizabeth relied on Philip II of Spain’s diplomatic support before the Treaty of Cateau-Cambrésis in April 1559. Keeping bishops, the white surplice, and church ornaments reassured Philip II that England had rejected Calvinist extremism. As a result, foreign diplomatic pressure directly shaped the moderate form of the 1559 settlement.</p><p>Finally, Elizabeth’s personal preferences and royal authority determined how the Church of England was structured. Disliking radical Puritan simplicity, Elizabeth valued dignified hymns, kneeling, and clerical hierarchy, while insisting on strict obedience to the Crown. Through the Oath of Supremacy and fifty-seven Royal Injunctions enforced by 125 commissioners during 1559 visitations, around 8,000 parish priests conformed while demanding outward loyalty rather than prosecuting private beliefs. Consequently, royal control and Elizabeth’s own religious tastes ensured the 1559 settlement took a tightly controlled, middle-way form.</p>",
+                "text": "<p>First, Elizabeth’s 1559 religious settlement took the form of a Protestant ‘middle way’ to heal deep domestic divisions without sparking civil war. While merchants in London and East Anglia and Protestant exiles returning from Geneva wanted thorough Protestant reform, northern and western parishes—alongside twenty-six Catholic bishops from Mary I’s reign in the House of Lords—clung to traditional worship. Consequently, Elizabeth combined Protestant doctrine with familiar forms: taking the title ‘Supreme Governor’, blending Protestant and Catholic communion wording in the Book of Common Prayer, and setting Sunday recusancy fines at one shilling (12 pence). Therefore, balancing both traditions helped Elizabeth’s religious settlement take a moderate form that most English parishes accepted.</p><p>Second, dangerous foreign threats in 1558–59 forced the settlement to avoid extreme Protestantism that could unite Catholic powers against England. With Calais lost and French garrisons in Scotland backing Catholic Mary, Queen of Scots, Elizabeth relied on Philip II of Spain’s diplomatic support before the Treaty of Cateau-Cambrésis in April 1559. Keeping bishops, the white surplice, and church ornaments reassured Philip II that England had rejected Calvinist extremism. As a result, foreign diplomatic pressure directly shaped the moderate form of the 1559 settlement.</p><p>Finally, Elizabeth’s personal preferences and royal authority determined how the Church of England was structured. Disliking radical Puritan simplicity, Elizabeth valued dignified hymns, kneeling, and clerical hierarchy, while insisting on strict obedience to the Crown. Through the Oath of Supremacy and fifty-seven Royal Injunctions enforced by 125 commissioners during 1559 visitations, around 8,000 parish priests conformed while demanding outward loyalty rather than prosecuting private beliefs. Consequently, royal control and Elizabeth’s own religious tastes ensured the 1559 settlement took a tightly controlled, middle-way form.</p>",
                 "verdict": "Level 4 (12/12) — Three cleanly separated PEEL reasons combining precise Tudor detail across three distinct aspects with explicit PEEL bookend links to the question."
               }
             },
@@ -3208,11 +3208,11 @@ export default {
         {
           "id": "eee_l2_source_b",
           "letter": "B",
-          "title": "Source B: Title Page of the 1559 Book of Common Prayer",
+          "title": "Source B: Title Page of the Elizabethan Book of Common Prayer (1559 Text, 1562 Printing)",
           "src": "/images/book_of_common_prayer_1559_authentic.png",
           "image": "/images/book_of_common_prayer_1559_authentic.png",
           "source": "/images/book_of_common_prayer_1559_authentic.png",
-          "caption": "Printed title page of the Elizabethan Book of Common Prayer (1559), combining the 1549 and 1552 communion words into a deliberately ambiguous compromise.",
+          "caption": "Printed title page of the Elizabethan Book of Common Prayer (1562 printing of the 1559 settlement text), combining the 1549 and 1552 communion words into a deliberately ambiguous compromise.",
           "desc": "Frontispiece of the Elizabethan Book of Common Prayer, printed by Richard Grafton in London, 1559.",
           "provenance": "British Library, London (C.25.m.7), 1559.",
           "citation": "British Library, London.",
@@ -10049,125 +10049,121 @@ export default {
         ]
       },
       "teacher_notes": {
-        "primer": "This lesson covers the escalation of the Anglo-Spanish conflict from privateering and proxy wars into the full-scale invasion attempt of the Spanish Armada. The pedagogical focus is on helping students weigh the different factors (tactics, Spanish mistakes, weather) that led to the Armada's defeat.",
+        "primer": "This lesson traces how political, religious, and commercial rivalry pushed England and Spain from uneasy peace in 1569 to the brink of open war by 1585. Students weigh Dutch Channel security and Protestant sympathies against New World privateering and Francis Drake’s global raids.",
         "objectives": [
           {
-            "objective": "Explain and evaluate Political and Religious Rivalry with Spain (1570–1577): Spanish Netherlands, William of Orange, Sea Beggars.",
-            "primer": "Direct students to paragraphs [1.1]–[1.2]. Focus on Spanish Netherlands, William of Orange, and Sea Beggars.",
+            "objective": "Explain Political and Religious Rivalry with Spain (1569–1572): Spanish Netherlands, Antwerp, Sea Beggars.",
+            "primer": "Direct students to paragraphs [1.1]–[1.2]. Focus on Antwerp cloth trade, security fears, and covert Dutch aid.",
             "question": "Why did Spanish rule in the Netherlands threaten English security?"
           },
           {
-            "objective": "Explain and evaluate Commercial Rivalry in the New World (1570–1579): privateers, Francis Drake, Spanish Fury.",
-            "primer": "Direct students to paragraphs [2.1]–[2.2]. Focus on privateers, Francis Drake, and Spanish Fury.",
-            "question": "How did English privateering challenge Spain’s New World monopoly?"
+            "objective": "Explain Commercial Rivalry in the New World (1569–1577): Spanish monopoly, privateering, activities of Drake.",
+            "primer": "Direct students to paragraphs [2.1]–[2.2]. Focus on Spain’s closed trade licences and Crown shares in privateering.",
+            "question": "How did English privateering challenge Spain’s New World trade?"
           },
           {
-            "objective": "Explain and evaluate Drake’s Circumnavigation (1577–1580): Golden Hind, Cacafuego, £400,000.",
-            "primer": "Direct students to paragraphs [3.1]–[3.2]. Focus on Golden Hind, Cacafuego, and £400,000.",
+            "objective": "Explain Drake’s Voyage in the Golden Hind (1577–1580): Pacific raids, £400,000 plunder, Crown debts.",
+            "primer": "Direct students to paragraphs [3.1]–[3.2]. Focus on unguarded Pacific wealth and financial gain.",
             "question": "How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?"
           },
           {
-            "objective": "Explain and evaluate The Deptford Knighting & Royal Defiance (APRIL 1581): Deptford, Drake’s knighthood, Duke of Alençon.",
-            "primer": "Direct students to paragraphs [4.1]–[4.2]. Focus on Deptford, Drake’s knighthood, and Duke of Alençon.",
-            "question": "Why did knighting Drake at Deptford infuriate King Philip II?"
+            "objective": "Explain Knighting Drake on the Golden Hind (1580–1581): Portugal, royal defiance, Dutch aid.",
+            "primer": "Direct students to paragraphs [4.1]–[4.2]. Focus on why knighting Drake in 1581 enraged Philip II.",
+            "question": "Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?"
           },
           {
-            "objective": "Explain and evaluate The Treaties of Joinville & Nonsuch (1584–AUG 1585): Duke of Parma, Treaty of Joinville, Treaty of Nonsuch.",
-            "primer": "Direct students to paragraphs [5.1]–[5.2]. Focus on Duke of Parma, Treaty of Joinville, and Treaty of Nonsuch.",
-            "question": "Why did William of Orange’s death and Joinville force Nonsuch (1585)?"
+            "objective": "Explain the Collapse of Indirect Diplomacy (1581–1585): Duke of Parma, William of Orange, Antwerp.",
+            "primer": "Direct students to paragraphs [5.1]–[5.2]. Focus on why indirect aid failed by 1585.",
+            "question": "Why had rivalry with Spain reached the brink of open war by 1585?"
           }
         ],
-        "source_context": "Portrait of Francis Drake following his 1577–1580 circumnavigation, wearing the golden Drake Jewel gifted by Elizabeth I after he returned with £140,000 of looted Spanish silver and gold. Hinge Question: How does Source A reflect Elizabeth’s defiance of Philip II by publicly honouring and knighting an English privateer who plundered Spanish treasure?",
+        "source_context": "Portrait of Sir Francis Drake wearing the golden Drake Jewel gifted by Elizabeth I after his 1577–80 circumnavigation brought back £400,000 in Spanish treasure. Class Discussion: How does Source B show Elizabeth openly challenging Philip II’s authority by honouring a privateer?",
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Dutch Revolt, New World Privateering & Circumnavigation (Stages 1–3) (50 mins)",
-            "focus": "Dutch Revolt, New World Privateering & Circumnavigation (Stages 1–3)",
+            "title": "Lesson 1: Netherlands Rivalry, Privateering & Pacific Raids (Stages 1–3) (50 mins)",
+            "focus": "Netherlands Rivalry, Privateering & Pacific Raids (Stages 1–3)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "activity": "Complete the spaced Do Now retrieving Northumberland and Westmorland (1569), Pope Pius V’s Regnans in Excelsis (1570), the 1583 Throckmorton Plot, and Walsingham’s 1586 Babington trap from KT 2.1.",
-                "instruction": "Complete the spaced Do Now retrieving Northumberland and Westmorland (1569), Pope Pius V’s Regnans in Excelsis (1570), the 1583 Throckmorton Plot, and Walsingham’s 1586 Babington trap from KT 2.1."
+                "activity": "Complete the spaced Do Now retrieving the 1569 Northern Earls revolt, 1570 Papal Bull, Throckmorton Plot, and Babington Plot from KT 2.1.",
+                "instruction": "Complete the spaced Do Now retrieving the 1569 Northern Earls revolt, 1570 Papal Bull, Throckmorton Plot, and Babington Plot from KT 2.1."
               },
               {
                 "phase": "Phase 2: Teacher Exposition & Context (15 mins)",
                 "time": "15m",
                 "label": "Teacher Exposition",
-                "activity": "Unpack the three intertwined strands of Anglo-Spanish rivalry between 1569 and 1585: strategic/religious alarm over Spanish armies in the Netherlands (1576 Spanish Fury and Pacification of Ghent), commercial clashes after San Juan de Ulúa (1568), and Francis Drake’s 1577–80 Pacific raids aboard the Golden Hind.",
-                "instruction": "Unpack the three intertwined strands of Anglo-Spanish rivalry between 1569 and 1585: strategic/religious alarm over Spanish armies in the Netherlands (1576 Spanish Fury and Pacification of Ghent), commercial clashes after San Juan de Ulúa (1568), and Francis Drake’s 1577–80 Pacific raids aboard the Golden Hind."
+                "activity": "Unpack the three strands of Anglo-Spanish rivalry (1569–85): political/religious fears over the Spanish Netherlands, New World commercial monopolies, and Drake’s 1577–80 circumnavigation.",
+                "instruction": "Unpack the three strands of Anglo-Spanish rivalry (1569–85): political/religious fears over the Spanish Netherlands, New World commercial monopolies, and Drake’s 1577–80 circumnavigation."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
                 "time": "17m",
                 "label": "Shared Reading & Spine",
-                "activity": "Read Stages 1–3 and complete Workbook Verso Spine boxes 1–3, tracking Elizabeth’s indirect financial aid (£100,000 / Casimir’s mercenaries) alongside Drake’s capture of the Cacafuego (£140,000+ silver haul, £400,000 total return).",
-                "instruction": "Read Stages 1–3 and complete Workbook Verso Spine boxes 1–3, tracking Elizabeth’s indirect financial aid (£100,000 / Casimir’s mercenaries) alongside Drake’s capture of the Cacafuego (£140,000+ silver haul, £400,000 total return)."
+                "activity": "Read Stages 1–3 and complete Workbook Verso Spine boxes 1–3, tracking Antwerp cloth security, privateering shares, and Drake’s £400,000 plunder.",
+                "instruction": "Read Stages 1–3 and complete Workbook Verso Spine boxes 1–3, tracking Antwerp cloth security, privateering shares, and Drake’s £400,000 plunder."
               },
               {
-                "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
+                "phase": "Phase 4: Guided Source Enquiry (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
-                "activity": "Compare Source B (Sir Francis Drake) and Source C (Sir John Hawkins and San Juan de Ulúa) with Source D (Hondius’s circumnavigation map) to test whether greed or strategic defence drove privateering.",
-                "instruction": "Compare Source B (Sir Francis Drake) and Source C (Sir John Hawkins and San Juan de Ulúa) with Source D (Hondius’s circumnavigation map) to test whether greed or strategic defence drove privateering."
+                "label": "Source Enquiry",
+                "activity": "Analyse Sources B, C, and D on privateering, the 1568 Spanish ambush, and global maritime rivalry.",
+                "instruction": "Analyse Sources B, C, and D on privateering, the 1568 Spanish ambush, and global maritime rivalry."
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Deptford Knighting, Joinville & Nonsuch (Stages 4–5 & Paper 2 B4 Essay) (50 mins)",
-            "focus": "Deptford Knighting, Joinville & Nonsuch (Stages 4–5 & Paper 2 B4 Essay)",
+            "title": "Lesson 2: Knighting Drake, Dutch Collapse & Exam Essay (Stages 4–5) (50 mins)",
+            "focus": "Knighting Drake, Dutch Collapse & Exam Essay (Stages 4–5)",
             "phases": [
               {
-                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "phase": "Phase 1: Recap Retrieval (8 mins)",
                 "time": "8m",
-                "label": "Spaced Retrieval Starter",
-                "activity": "Retrieve the 1576 Spanish Fury at Antwerp, the 1568 ambush at San Juan de Ulúa, and Drake’s capture of the Cacafuego during his 1577–80 circumnavigation.",
-                "instruction": "Retrieve the 1576 Spanish Fury at Antwerp, the 1568 ambush at San Juan de Ulúa, and Drake’s capture of the Cacafuego during his 1577–80 circumnavigation."
+                "label": "Quick 5 Recap",
+                "activity": "Complete Quick 5 retrieval on Antwerp, Sea Beggars, privateering, and the Golden Hind.",
+                "instruction": "Complete Quick 5 retrieval on Antwerp, Sea Beggars, privateering, and the Golden Hind."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Sources C–E (17 mins)",
+                "phase": "Phase 2: Stages 4–5 & Sources A & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 on Philip II’s 1580 annexation of Portugal, Elizabeth publicly knighting Drake on the Golden Hind at Deptford (April 1581), the Duke of Parma’s reconquest, William of Orange’s July 1584 assassination, the Catholic Treaty of Joinville (December 1584), and the Anglo-Dutch Treaty of Nonsuch (August 1585), examining Sources A and E.",
-                "instruction": "Read Stages 4–5 on Philip II’s 1580 annexation of Portugal, Elizabeth publicly knighting Drake on the Golden Hind at Deptford (April 1581), the Duke of Parma’s reconquest, William of Orange’s July 1584 assassination, the Catholic Treaty of Joinville (December 1584), and the Anglo-Dutch Treaty of Nonsuch (August 1585), examining Sources A and E."
+                "activity": "Read Stages 4–5 on Portugal (1580), knighting Drake (1581), Parma’s advances, William of Orange’s death (1584), and Antwerp’s fall (1585).",
+                "instruction": "Read Stages 4–5 on Portugal (1580), knighting Drake (1581), Parma’s advances, William of Orange’s death (1584), and Antwerp’s fall (1585)."
               },
               {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
                 "time": "20m",
                 "label": "Exam Writing",
-                "activity": "Timed Edexcel Paper 2 B4 practice: complete Q1(a)/(b) Describe features (Drake’s privateering; political and religious rivalry with Spain [4m]) and Q3 ‘Commercial rivalry was the main reason for rivalry between England and Spain in the years 1569–85.’ How far do you agree? [16m].",
-                "instruction": "Timed Edexcel Paper 2 B4 practice: complete Q1(a)/(b) Describe features (Drake’s privateering; political and religious rivalry with Spain [4m]) and Q3 ‘Commercial rivalry was the main reason for rivalry between England and Spain in the years 1569–85.’ How far do you agree? [16m]."
+                "activity": "Timed Edexcel Paper 2 B4 practice: Q1(a)/(b) Describe features (privateering and Drake; political and religious rivalry [4m]) and Q3 on commercial rivalry (16m).",
+                "instruction": "Timed Edexcel Paper 2 B4 practice: Q1(a)/(b) Describe features (privateering and Drake; political and religious rivalry [4m]) and Q3 on commercial rivalry (16m)."
               },
               {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
                 "time": "5m",
                 "label": "Consolidate & DIRT",
-                "activity": "Review Q3 judgements with green-pen DIRT, checking that essays weigh New World treasure/trade clashes against Dutch Channel security, Joinville encirclement, and religious Counter-Reformation hostility.",
-                "instruction": "Review Q3 judgements with green-pen DIRT, checking that essays weigh New World treasure/trade clashes against Dutch Channel security, Joinville encirclement, and religious Counter-Reformation hostility."
+                "activity": "Review Q3 judgements with green-pen DIRT, weighing commercial New World clashes against Dutch Channel security and religious hostility.",
+                "instruction": "Review Q3 judgements with green-pen DIRT, weighing commercial New World clashes against Dutch Channel security and religious hostility."
               }
             ]
           }
         },
-        "curriculum_link": "Key Topic 2.2: Relations with Spain, 1569–85 — political, religious, and commercial rivalry, the Dutch Revolt, New World privateering, Drake's circumnavigation (1577–80), and the Treaties of Joinville and Nonsuch (Edexcel Paper 2 Demand: 12m Explain why & 16m Judgement).",
-        "hinge_question": "Why was the December 1584 Franco-Spanish Treaty of Joinville—paired with William of Orange's assassination—the tipping point that forced Elizabeth into the 1585 Treaty of Nonsuch?",
-        "hinge_guidance": "Strong GCSE answers explain that throughout the 1570s Elizabeth preferred indirect, deniable pressure (hiring Casimir's mercenaries, backing the Duke of Alençon, and knighting Drake in 1581) to avoid open war with Spain. However, once William of Orange was assassinated (July 1584), Parma advanced on Antwerp, and the Catholic League in France allied with Philip II at Joinville (December 1584), England faced joint Franco-Spanish Catholic encirclement across the Channel, leaving direct intervention under Nonsuch (August 1585) as Elizabeth's only way to keep Dutch ports out of Parma's hands.",
+        "curriculum_link": "Key Topic 2.2: Relations with Spain, 1569–85 — political, religious, and commercial rivalry; privateering and the activities of Drake (Edexcel Paper 2 B4).",
+        "hinge_question": "Why was Elizabeth’s public knighting of Francis Drake in 1581 such a decisive turning point in relations with Spain?",
+        "hinge_guidance": "Strong GCSE answers explain that until 1581 Elizabeth could publicly deny responsibility for privateers while taking secret shares. Knighting Drake aboard the Golden Hind—just after Philip II seized Portugal’s Atlantic fleet—proved royal backing for raids on Spanish treasure and accelerated the slide toward open conflict.",
         "misconceptions": [
           {
-            "misconception": "Treating Anglo-Spanish hostility before 1585 as purely religious hatred between Protestantism and Catholicism.",
-            "correction": "Had religion been Philip II's sole motive, he would have invaded in 1559 or 1570; instead, strategic security in the Low Countries (Antwerp cloth trade and Channel invasion ports) and Atlantic commercial rivalry over New World silver drove both monarchs' calculations."
+            "misconception": "Treating Anglo-Spanish hostility before 1585 as purely religious hatred.",
+            "correction": "Strategic security in the Spanish Netherlands (Antwerp cloth exports and Channel ports) and commercial rivalry over New World silver were equally central."
           },
           {
-            "misconception": "Believing Elizabeth aimed to annex the Netherlands or overthrow Philip II's sovereignty there.",
-            "correction": "Elizabeth disliked aiding rebels against an anointed king and repeatedly rejected Dutch offers of sovereignty; her consistent goal was restoring the ancient self-governing liberties of the Spanish Netherlands under nominal Habsburg rule without a hostile Spanish army opposite the Thames."
-          },
-          {
-            "misconception": "Thinking England and Spain were formally at war during Drake's 1577–80 circumnavigation and the capture of the Cacafuego.",
-            "correction": "Drake raided Valparaíso and seized £140,000 from the Cacafuego during official peacetime under secret royal backing, which is why Elizabeth's public knighting of Drake aboard the Golden Hind at Deptford in April 1581 infuriated Philip II without yet triggering open war."
+            "misconception": "Believing England and Spain were formally at war during Drake’s 1577–80 voyage.",
+            "correction": "Drake raided Spanish ships during official peacetime under secret backing, which is why knighting him in 1581 was so provocative."
           }
         ],
-        "send_adaptation": "Use the Visual Story Sheet and Studio Audio to colour-code or group the five stages on the Workbook Verso Spine into three clear GCSE factors: Netherlands Strategy, New World Money/Privateering, and 1584–85 Diplomatic Crisis (Joinville to Nonsuch). This directly scaffolds three structured paragraphs for a 12-mark causation answer.",
-        "stretch_challenge": "Assess whether Elizabeth's public knighting of Francis Drake in April 1581 was reckless provocation against a newly strengthened Philip II (who had just annexed Portugal in 1580) or calculated deterrence."
+        "send_adaptation": "Use the Visual Story Sheet and Studio Audio to group the five stages into three GCSE factors: Netherlands security, New World privateering, and Dutch collapse by 1585.",
+        "stretch_challenge": "Assess whether Elizabeth’s 1581 knighting of Francis Drake was calculated deterrence or reckless provocation against a newly strengthened Spain."
       },
       "video": [
         {
@@ -10361,32 +10357,40 @@ export default {
       },
       "vocab": [
         {
+          "term": "Spanish Netherlands",
+          "definition": "Provinces in the Low Countries ruled by Catholic King Philip II of Spain, lying directly across the English Channel.",
+          "syllables": "Spa-nish Ne-ther-lands",
+          "phonetic": "SPAN-ish NETH-er-lundz",
+          "tier": "3",
+          "pronunciation": "SPAN-ish NETH-er-lundz"
+        },
+        {
+          "term": "Antwerp",
+          "definition": "Wealthy trading port in the Spanish Netherlands that handled most of England’s woollen cloth exports into Europe.",
+          "syllables": "Ant-werp",
+          "phonetic": "ANT-wurp",
+          "tier": "2",
+          "pronunciation": "ANT-wurp"
+        },
+        {
+          "term": "Sea Beggars",
+          "definition": "Dutch Protestant rebel privateers whom Elizabeth sheltered in English ports until expelling them in 1572.",
+          "syllables": "Sea Beg-gars",
+          "phonetic": "SEE BEG-erz",
+          "tier": "3",
+          "pronunciation": "SEE BEG-erz"
+        },
+        {
           "term": "Privateer",
-          "definition": "An armed private ship captain licensed by the Crown to raid rival Spanish shipping and treasure fleets while allowing royal deniability.",
+          "definition": "An armed private sea captain licensed by the Crown to attack rival Spanish ships and treasure convoys.",
           "syllables": "Pri-va-teer",
           "phonetic": "pry-vuh-TEER",
           "tier": "3",
           "pronunciation": "pry-vuh-TEER"
         },
         {
-          "term": "San Juan de Ulúa",
-          "definition": "Mexican port where Spanish warships ambushed John Hawkins and Francis Drake in 1568, sparking decades of English retaliatory raids.",
-          "syllables": "San Juan de U-lú-a",
-          "phonetic": "san HWAN day oo-LOO-uh",
-          "tier": "2",
-          "pronunciation": "san HWAN day oo-LOO-uh"
-        },
-        {
-          "term": "Spanish Fury",
-          "definition": "The brutal November 1576 mutiny in which unpaid Spanish soldiers sacked Antwerp, uniting all seventeen Dutch provinces under the Pacification of Ghent.",
-          "syllables": "Spa-nish Fu-ry",
-          "phonetic": "SPAN-ish FYOOR-ee",
-          "tier": "2",
-          "pronunciation": "SPAN-ish FYOOR-ee"
-        },
-        {
           "term": "Circumnavigation",
-          "definition": "Sir Francis Drake’s 1577–1580 global voyage aboard the Golden Hind, returning to Plymouth with £400,000 in plundered Spanish Pacific treasure.",
+          "definition": "Sir Francis Drake’s 1577–80 voyage all the way around the globe, bringing back £400,000 in Spanish treasure.",
           "syllables": "Cir-cum-nav-i-ga-tion",
           "phonetic": "sur-kum-nav-ih-GAY-shun",
           "tier": "3",
@@ -10394,42 +10398,38 @@ export default {
         },
         {
           "term": "Golden Hind",
-          "definition": "Francis Drake’s flagship during his 1577–80 circumnavigation, on which Elizabeth knighted him in 1581."
-        },
-        {
-          "term": "Treaty of Joinville",
-          "definition": "The December 1584 Catholic alliance between Philip II of Spain and the French Catholic League, isolating Protestant England and pushing Elizabeth toward war.",
-          "syllables": "Trea-ty of Join-ville",
-          "phonetic": "TREE-tee ov ZHWAN-veel",
+          "definition": "Francis Drake’s flagship during his 1577–80 voyage, aboard which Elizabeth publicly knighted him in 1581.",
+          "syllables": "Gol-den Hind",
+          "phonetic": "GOHL-dun HYND",
           "tier": "3",
-          "pronunciation": "TREE-tee ov ZHWAN-veel"
+          "pronunciation": "GOHL-dun HYND"
         }
       ],
-      "vocab_cloze_text": "Commercial hostility between England and Spain deepened after the Spanish ambush at [San Juan de Ulúa] in 1568, prompting Francis Drake to raid New World ports as a Crown-backed [Privateer]. In Europe, unpaid Habsburg troops sacked Antwerp during the 1576 [Spanish Fury], while Drake completed his 1577–80 [Circumnavigation] aboard his flagship the [Golden Hind]. After William of Orange was assassinated and Spain signed the 1584 [Treaty of Joinville] with France's Catholic League, Elizabeth abandoned indirect aid for open intervention.",
+      "vocab_cloze_text": "Across the 1570s, Elizabeth feared Spanish troops in the [Spanish Netherlands] threatening southern England and English cloth exports through [Antwerp]. After expelling Dutch [Sea Beggars] in 1572, she backed licensed sea raiders, each operating as a [Privateer] against Spanish trade. Francis Drake completed a daring global [Circumnavigation] aboard his flagship the [Golden Hind], returning in 1580 with £400,000 in treasure before Elizabeth publicly knighted him in 1581.",
       "flashcards": [
         {
-          "term": "Privateer",
-          "definition": "A sailor or ship officially authorised by a government to attack and steal from foreign ships (effectively a government-licensed pirate).",
-          "q": "What was the significance of Privateer?",
-          "a": "A sailor or ship officially authorised by a government to attack and steal from foreign ships (effectively a government-licensed pirate)."
+          "term": "Spanish Netherlands",
+          "definition": "Provinces across the Channel ruled by Philip II, whose control threatened English wool exports and coastal security.",
+          "q": "Why did Spanish rule in the Spanish Netherlands threaten England?",
+          "a": "Philip II controlled Antwerp’s cloth market and risked placing a permanent Catholic army opposite southern England."
         },
         {
-          "term": "Treaty of Nonsuch (1585)",
-          "definition": "A historic alliance where Elizabeth officially agreed to send money and troops to help the Dutch Protestant rebels fight against Spain.",
-          "q": "What was the significance of Treaty of Nonsuch (1585)?",
-          "a": "A historic alliance where Elizabeth officially agreed to send money and troops to help the Dutch Protestant rebels fight against Spain."
+          "term": "Sea Beggars",
+          "definition": "Dutch Protestant privateers sheltered in English ports until Elizabeth expelled them in 1572, sparking wider Dutch revolt.",
+          "q": "Who were the Sea Beggars and what happened in 1572?",
+          "a": "Dutch Protestant privateers; when Elizabeth expelled them from English ports in 1572, they sparked wider rebellion against Spain."
         },
         {
-          "term": "Galleon",
-          "definition": "A new, highly manoeuvrable, heavily armed English warship, specifically redesigned by John Hawkins to be faster and lower in the water.",
-          "q": "What was the significance of Galleon?",
-          "a": "A new, highly manoeuvrable, heavily armed English warship, specifically redesigned by John Hawkins to be faster and lower in the water."
+          "term": "Privateering",
+          "definition": "Crown-backed raiding of enemy ships and colonies by private captains like Francis Drake without a formal declaration of war.",
+          "q": "Why did Elizabeth back privateering in the 1570s?",
+          "a": "It enriched England with Spanish silver and weakened Philip II while letting Elizabeth avoid open war."
         },
         {
-          "term": "Fireships",
-          "definition": "Empty ships set on fire and deliberately steered into an enemy fleet to cause panic and break their defensive formation.",
-          "q": "What was the significance of Fireships?",
-          "a": "Empty ships set on fire and deliberately steered into an enemy fleet to cause panic and break their defensive formation."
+          "term": "Golden Hind",
+          "definition": "Drake’s flagship on his 1577–80 voyage around the world, returning with £400,000 in treasure.",
+          "q": "Why was Elizabeth knighting Drake aboard the Golden Hind in 1581 significant?",
+          "a": "It publicly honoured a man Philip II saw as a pirate, turning commercial rivalry into a direct royal insult."
         }
       ],
       "narrative_blocks": [
@@ -10438,8 +10438,8 @@ export default {
           "act": 1,
           "type": "narrative",
           "title": "Political and Religious Rivalry with Spain",
-          "theme_heading": "The Spanish Superpower: Philip II's Empire, the Dutch Revolt and English Sympathy (1570–1577)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the 1570s, relations with Spain worsened through interlocking political, religious, and commercial rivalry. At its heart lay the Spanish Netherlands opposite the Thames, where **Antwerp** handled most English woollen cloth exports. Elizabeth feared **King Philip II** would crush traditional Dutch self-government and station a permanent Catholic army facing southern England.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Dutch Protestants under William the Silent (William of Orange) rebelled against Alba’s taxes and Inquisition burnings, Elizabeth avoided open war. Instead, she sent quiet loans, let English volunteers fight, and expelled Dutch rebel privateers called **Sea Beggars** from English ports in April 1572. Seizing the Dutch port of Brill (Brielle), those Sea Beggars ignited a nationwide revolt against Spain.</p>",
+          "theme_heading": "Faith and Empire: Catholic Spain, Protestant England, and the Dutch Revolt (1569–1579)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the 1570s, relations with Spain worsened through **political, religious, and commercial rivalry**. Catholic **King Philip II** ruled Europe’s greatest empire, including the **Spanish Netherlands** directly across the Channel from southern England. His control of **Antwerp**, which handled most English woollen cloth exports, gave Spain dangerous economic leverage over England.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, Elizabeth feared Philip II would crush Dutch Protestant rebels and keep a permanent Catholic army facing the Thames. Avoiding open war, Elizabeth sent quiet financial loans to Dutch Protestants and allowed volunteers to aid their resistance. Expelling Dutch privateers called **Sea Beggars** from English ports in 1572 accidentally sparked wider Dutch rebellion, deepening Philip’s distrust of England.</p>",
           "level_4": "Religious and political rivalry grew between Protestant England and Catholic Spain over the Dutch Revolt. Elizabeth secretly funded Dutch rebels and sheltered Dutch Sea Beggar privateers in English ports.",
           "source": {
             "id": "eee_l6_source_a",
@@ -10491,20 +10491,21 @@ export default {
               "question": "What was Leicester's strategic motive in advocating direct English military involvement in the Dutch Revolt?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the 1570s, relations with Spain worsened through interlocking political, religious, and commercial rivalry. At its heart lay the Spanish Netherlands opposite the Thames, where **Antwerp** handled most English woollen cloth exports. Elizabeth feared **King Philip II** would crush traditional Dutch self-government and station a permanent Catholic army facing southern England.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Dutch Protestants under William the Silent (William of Orange) rebelled against Alba’s taxes and Inquisition burnings, Elizabeth avoided open war. Instead, she sent quiet loans, let English volunteers fight, and expelled Dutch rebel privateers called **Sea Beggars** from English ports in April 1572. Seizing the Dutch port of Brill (Brielle), those Sea Beggars ignited a nationwide revolt against Spain.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the 1570s, relations with Spain worsened through **political, religious, and commercial rivalry**. Catholic **King Philip II** ruled Europe’s greatest empire, including the **Spanish Netherlands** directly across the Channel from southern England. His control of **Antwerp**, which handled most English woollen cloth exports, gave Spain dangerous economic leverage over England.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, Elizabeth feared Philip II would crush Dutch Protestant rebels and keep a permanent Catholic army facing the Thames. Avoiding open war, Elizabeth sent quiet financial loans to Dutch Protestants and allowed volunteers to aid their resistance. Expelling Dutch privateers called **Sea Beggars** from English ports in 1572 accidentally sparked wider Dutch rebellion, deepening Philip’s distrust of England.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the 1570s, relations with Spain worsened through interlocking political, religious, and commercial rivalry. At its heart lay the Spanish Netherlands opposite the Thames, where **Antwerp** handled most English woollen cloth exports. Elizabeth feared **King Philip II** would crush traditional Dutch self-government and station a permanent Catholic army facing southern England.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Dutch Protestants under **William the Silent** (William of Orange) rebelled against Alba’s taxes and Inquisition burnings, Elizabeth avoided open war. Instead, she sent quiet loans, let English volunteers fight, and expelled Dutch rebel privateers called **Sea Beggars** from English ports in April 1572. Seizing the Dutch port of **Brill** (Brielle), those Sea Beggars ignited a nationwide revolt against Spain.</p>"
           ],
-          "act_title": "Stage 1: Political and Religious Rivalry with Spain — Why did Spanish rule in the Netherlands threaten English security?"
+          "act_title": "Stage 1: Political and Religious Rivalry with Spain — Why did Spanish rule in the Netherlands threaten English security?",
+          "heading": "POLITICAL AND RELIGIOUS RIVALRY IN THE NETHERLANDS"
         },
         {
           "stage": 2,
           "act": 2,
           "type": "narrative",
           "title": "Commercial Rivalry in the New World",
-          "theme_heading": "The Silver Route: John Hawkins, Caribbean Privateering and the Cacafuego Loot (1570–1579)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> At sea, commercial rivalry sharpened because Spain barred foreign merchants from its American colonies without a royal licence. After Spanish warships ambushed John Hawkins and **Francis Drake** at **San Juan de Ulúa** in September 1568, angry English privateers turned to **privateering** under royal letters. Drake soon raided Spanish silver trains in Panama, exposing Spain’s vulnerable New World wealth.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Publicly, Elizabeth apologised to Madrid while privately taking Crown shares from the activities of Drake. Meanwhile, unpaid Spanish troops in Flanders mutinied in November 1576 and sacked Antwerp during the **Spanish Fury**. United Dutch provinces demanded Spanish withdrawal under the Pacification of Ghent, and Elizabeth promised them **£100,000** in loans while hoping Philip would restore Dutch liberties.</p>",
+          "theme_heading": "Breaking Spain’s Monopoly: Privateering and the New World Trade (1569–1579)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> At sea, **commercial rivalry** sharpened because Spain barred foreign merchants from its American colonies without a royal licence. After Spanish warships ambushed English traders **John Hawkins** and **Francis Drake** in 1568, angry English captains turned to **privateering** with royal backing. Operating like state-licensed sea raiders, they struck vulnerable Spanish shipping across the Caribbean.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Francis Drake soon ambushed Spanish silver mule trains in Panama, exposing the fragility of Philip II’s New World wealth. Publicly, Elizabeth apologised to Madrid to keep peace in Europe. Privately, however, she invested in voyages and took Crown shares from **the activities of Drake**, enriching England while draining Spanish treasure needed to pay troops in Flanders.</p>",
           "level_4": "Spain held a strict trade monopoly in the New World, banning foreign merchants. English privateers like Hawkins and Drake challenged this through illegal trade and raiding Spanish treasure ships.",
           "sources": [
             {
@@ -10530,7 +10531,7 @@ export default {
               "question": "What can you infer from Source B regarding Queen Elizabeth's attitude towards English privateering in the 1570s and 1580s?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> At sea, commercial rivalry sharpened because Spain barred foreign merchants from its American colonies without a royal licence. After Spanish warships ambushed John Hawkins and **Francis Drake** at **San Juan de Ulúa** in September 1568, angry English privateers turned to **privateering** under royal letters. Drake soon raided Spanish silver trains in Panama, exposing Spain’s vulnerable New World wealth.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Publicly, Elizabeth apologised to Madrid while privately taking Crown shares from the activities of Drake. Meanwhile, unpaid Spanish troops in Flanders mutinied in November 1576 and sacked Antwerp during the **Spanish Fury**. United Dutch provinces demanded Spanish withdrawal under the Pacification of Ghent, and Elizabeth promised them **£100,000** in loans while hoping Philip would restore Dutch liberties.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> At sea, **commercial rivalry** sharpened because Spain barred foreign merchants from its American colonies without a royal licence. After Spanish warships ambushed English traders **John Hawkins** and **Francis Drake** in 1568, angry English captains turned to **privateering** with royal backing. Operating like state-licensed sea raiders, they struck vulnerable Spanish shipping across the Caribbean.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Francis Drake soon ambushed Spanish silver mule trains in Panama, exposing the fragility of Philip II’s New World wealth. Publicly, Elizabeth apologised to Madrid to keep peace in Europe. Privately, however, she invested in voyages and took Crown shares from **the activities of Drake**, enriching England while draining Spanish treasure needed to pay troops in Flanders.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> At sea, commercial rivalry sharpened because Spain barred foreign merchants from its American colonies without a royal licence. After Spanish warships ambushed John Hawkins and **Francis Drake** at **San Juan de Ulúa** in September 1568, angry English privateers turned to **privateering** under royal letters. Drake soon raided Spanish silver trains in Panama, exposing Spain’s vulnerable New World wealth.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Publicly, Elizabeth apologised to Madrid while privately taking Crown shares from the activities of Drake. Meanwhile, unpaid Spanish troops in Flanders mutinied in November 1576 and sacked Antwerp during the **Spanish Fury**. United Dutch provinces demanded Spanish withdrawal under the Pacification of Ghent, and Elizabeth promised them **£100,000** in loans while hoping Philip would restore Dutch liberties.</p>"
@@ -10538,15 +10539,16 @@ export default {
           "act_title": "Stage 2: Commercial Rivalry in the New World — How did English privateering challenge Spain’s New World monopoly?",
           "image": "/images/eee/kt2/seville_spanish_treasure_fleet_16c.jpg",
           "image_alt": "Sixteenth-century panoramic oil painting attributed to Alonso Sánchez Coello showing Spanish New World treasure galleons anchored on the Guadalquivir River at Seville",
-          "caption": "Seville and the New World Silver Monopoly (c. 1576–1600, Museo de América, Madrid): Spain’s Guadalquivir treasure port, whose closed imperial monopoly English privateers like Hawkins and Drake defied across the Spanish Main."
+          "caption": "Seville and the New World Silver Monopoly (c. 1576–1600, Museo de América, Madrid): Spain’s Guadalquivir treasure port, whose closed imperial monopoly English privateers like Hawkins and Drake defied across the Spanish Main.",
+          "heading": "COMMERCIAL RIVALRY AND PRIVATEERING IN THE NEW WORLD"
         },
         {
           "stage": 3,
           "act": 3,
           "type": "narrative",
-          "title": "Drake’s Circumnavigation",
-          "theme_heading": "The Golden Hind: Drake's Oceanic Voyage, Pacific Plunder and the Plymouth Return (1577–1580)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In December 1577, while Spanish rule faltered in Flanders, Elizabeth secretly backed **Francis Drake** on a daring voyage around the world. Sailing into Spain’s unguarded Pacific Ocean aboard his flagship **<em>Golden Hind</em>**, Drake raided Spanish treasure ships and coastal ports along South America. Spain never expected an English warship in the Pacific.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Capturing vast hoards of silver, gold, and jewels from Spanish galleons, Drake sailed west across the Pacific and Indian oceans. He returned to Plymouth in 1580 carrying **£400,000 in plunder**—far more than England’s annual royal income. By taking a huge Crown share, Elizabeth cleared debts and showed Europe England could strike Spain’s global empire.</p>",
+          "title": "Drake’s Voyage in the Golden Hind",
+          "theme_heading": "The Golden Hind: Drake’s Circumnavigation and Spanish Treasure (1577–1580)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In 1577, Elizabeth secretly backed **Francis Drake** on a daring voyage around the world. Sailing through treacherous southern straits into Spain’s unguarded Pacific Ocean aboard his flagship ***Golden Hind***, Drake surprised ports along South America. Spain had left its Pacific towns and treasure ships undefended because no English warship had ever reached those waters.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Capturing vast hoards of silver, gold, and jewels from Spanish galleons, Drake sailed west across the Pacific and Indian oceans. He returned to Plymouth in 1580 carrying **£400,000 in plunder**—exceeding England’s ordinary annual royal income. By taking a huge Crown share, Elizabeth cleared debts and showed Europe England could strike Spain’s global empire.</p>",
           "level_4": "Between 1577 and 1580, Drake circumnavigated the globe, plundering undefended Spanish ports and capturing the treasure galleon Cacafuego, bringing home £400,000 in treasure.",
           "source": {
             "id": "eee_l6_source_b",
@@ -10594,7 +10596,7 @@ export default {
               "question": "Why did the disaster at San Juan de Ulúa make peaceful commercial relations between England and Spain impossible?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In December 1577, while Spanish rule faltered in Flanders, Elizabeth secretly backed **Francis Drake** on a daring voyage around the world. Sailing into Spain’s unguarded Pacific Ocean aboard his flagship **<em>Golden Hind</em>**, Drake raided Spanish treasure ships and coastal ports along South America. Spain never expected an English warship in the Pacific.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Capturing vast hoards of silver, gold, and jewels from Spanish galleons, Drake sailed west across the Pacific and Indian oceans. He returned to Plymouth in 1580 carrying **£400,000 in plunder**—far more than England’s annual royal income. By taking a huge Crown share, Elizabeth cleared debts and showed Europe England could strike Spain’s global empire.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In 1577, Elizabeth secretly backed **Francis Drake** on a daring voyage around the world. Sailing through treacherous southern straits into Spain’s unguarded Pacific Ocean aboard his flagship ***Golden Hind***, Drake surprised ports along South America. Spain had left its Pacific towns and treasure ships undefended because no English warship had ever reached those waters.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Capturing vast hoards of silver, gold, and jewels from Spanish galleons, Drake sailed west across the Pacific and Indian oceans. He returned to Plymouth in 1580 carrying **£400,000 in plunder**—exceeding England’s ordinary annual royal income. By taking a huge Crown share, Elizabeth cleared debts and showed Europe England could strike Spain’s global empire.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In December 1577, while Spanish rule faltered in Flanders, Elizabeth secretly backed **Francis Drake**’s five-ship voyage from Plymouth. Officially bound for Egypt, Drake sailed through the Strait of Magellan into Spain’s unguarded Pacific Ocean aboard his flagship **<em>Golden Hind</em>**. Raiding surprised harbours along **Chile and Peru**, he seized silver chests and secret Spanish sea charts.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Off Ecuador in March 1579, Drake captured Spain’s treasure galleon, the **<em>Cacafuego</em>**, seizing twenty-six tonnes of silver and eighty pounds of gold without losing a sailor. Sailing west across the Pacific and Indian oceans, he anchored back at Plymouth in September 1580 with **£400,000 in plunder**. Elizabeth’s royal share alone could **clear England’s entire national debt**.</p>"
@@ -10602,15 +10604,16 @@ export default {
           "act_title": "Stage 3: Drake’s Circumnavigation — How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?",
           "image": "/images/eee/kt2/drake_golden_hind_cacafuego_1579.jpg",
           "image_alt": "Early seventeenth-century copperplate engraving by Levinus Hulsius inscribed 'Caca Fogo', showing Francis Drake's Golden Hind firing cannon broadsides into Spain's Pacific treasure galleon Cacafuego",
-          "caption": "Capture of the Cacafuego (March 1579, engraving by Levinus Hulsius): Francis Drake’s flagship Golden Hind seizing Spain’s rich Pacific treasure ship off Peru with over £140,000 in silver, gold, and jewels."
+          "caption": "Capture of the Cacafuego (March 1579, engraving by Levinus Hulsius): Francis Drake’s flagship Golden Hind seizing Spain’s rich Pacific treasure ship off Peru with over £140,000 in silver, gold, and jewels.",
+          "heading": "DRAKE’S CIRCUMNAVIGATION AND PACIFIC PLUNDER (1577–1580)"
         },
         {
           "stage": 4,
           "act": 4,
           "type": "narrative",
-          "title": "The Deptford Knighting & Royal Defiance",
-          "theme_heading": "The Deptford Knighting: Elizabeth's Defiance, Philip's Outrage and the £10,000 Reward (1580–1581)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, Philip II had seized **Portugal**, gaining Lisbon’s deep Atlantic port and powerful warships. Furious over Drake’s Pacific raids, Philip demanded that Elizabeth return the stolen silver and execute Drake as a pirate. Instead, in April 1581, Elizabeth boarded the **<em>Golden Hind</em>** in London to deliver a dramatic public answer.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Knighting Francis Drake** publicly on the deck of his flagship turned a wanted raider into an English hero. Elizabeth also sent money to help **Dutch Protestant rebels** and keep France hostile to Spain. To Philip II, honouring Drake proved Elizabeth actively backed attacks on Spanish trade and Catholic power.</p>",
+          "title": "Knighting Drake on the Golden Hind",
+          "theme_heading": "Royal Defiance at Deptford: Knighting Drake and Spanish Outrage (1581)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, **King Philip II** had seized **Portugal**, gaining Lisbon’s deep Atlantic port and powerful ocean warships. Furious over Drake’s Pacific raids, Philip demanded that Elizabeth return the stolen silver and execute Drake as a common pirate. Instead, in 1581, Elizabeth boarded the ***Golden Hind*** in London to deliver a dramatic public answer.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Knighting Francis Drake** publicly on his flagship’s deck turned a wanted raider into a national hero. Elizabeth also continued sending money to keep **Dutch Protestant rebels** fighting Spain. To Philip II, honouring Drake proved Elizabeth openly backed **privateering** and the activities of **Drake**, turning commercial rivalry into a direct royal insult.</p>",
           "level_4": "In 1581, Elizabeth knighted Drake on the Golden Hind, infuriating Philip II. Meanwhile, Spain annexed Portugal and advanced across the Netherlands under the Duke of Parma.",
           "image": "/images/eee/kt2/william_of_orange_key_rijksmuseum.jpg",
           "image_alt": "High-resolution 1579 panel portrait of William I, Prince of Orange ('William the Silent') in skullcap and white ruff by Adriaen Thomasz. Key",
@@ -10640,20 +10643,21 @@ export default {
               "question": "How useful is Source D for demonstrating the global scale of Anglo-Spanish commercial and maritime conflict?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, Philip II had seized **Portugal**, gaining Lisbon’s deep Atlantic port and powerful warships. Furious over Drake’s Pacific raids, Philip demanded that Elizabeth return the stolen silver and execute Drake as a pirate. Instead, in April 1581, Elizabeth boarded the **<em>Golden Hind</em>** in London to deliver a dramatic public answer.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Knighting Francis Drake** publicly on the deck of his flagship turned a wanted raider into an English hero. Elizabeth also sent money to help **Dutch Protestant rebels** and keep France hostile to Spain. To Philip II, honouring Drake proved Elizabeth actively backed attacks on Spanish trade and Catholic power.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, **King Philip II** had seized **Portugal**, gaining Lisbon’s deep Atlantic port and powerful ocean warships. Furious over Drake’s Pacific raids, Philip demanded that Elizabeth return the stolen silver and execute Drake as a common pirate. Instead, in 1581, Elizabeth boarded the ***Golden Hind*** in London to deliver a dramatic public answer.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Knighting Francis Drake** publicly on his flagship’s deck turned a wanted raider into a national hero. Elizabeth also continued sending money to keep **Dutch Protestant rebels** fighting Spain. To Philip II, honouring Drake proved Elizabeth openly backed **privateering** and the activities of **Drake**, turning commercial rivalry into a direct royal insult.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, Philip II had annexed **Portugal**, gaining Lisbon’s deep Atlantic harbour and oceangoing warships. Outraged by Drake’s Pacific raids, Philip demanded that Elizabeth return the silver and hang Drake as a pirate. Instead, in April 1581, Elizabeth boarded the **<em>Golden Hind</em>** at **Deptford** on the Thames to deliver a public answer.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Aboard the <em>Golden Hind</em> at Deptford**, the Queen knighted Sir Francis Drake, handing the gilded sword to a French envoy while courting France’s **Duke of Alençon**. By honouring ‘El Draque’ before Europe and funding Alençon’s expedition in Flanders, Elizabeth openly defied Madrid. To Philip II, knighting a Protestant sea-raider proved England backed war on Spain’s empire.</p>"
           ],
-          "act_title": "Stage 4: The Deptford Knighting & Royal Defiance — Why did knighting Drake at Deptford infuriate King Philip II?"
+          "act_title": "Stage 4: The Deptford Knighting & Royal Defiance — Why did knighting Drake at Deptford infuriate King Philip II?",
+          "heading": "KNIGHTING DRAKE ABOARD THE GOLDEN HIND (1581)"
         },
         {
           "stage": 5,
           "act": 5,
           "type": "narrative",
-          "title": "The Treaties of Joinville & Nonsuch",
-          "theme_heading": "The Alliance Hardens: The French Catholic League, Joinville and the Treaty of Nonsuch (1584–1585)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1584, Spain’s able governor, the **Duke of Parma**, steadily retook southern Dutch towns with reinforced Spanish troops. Alençon failed and died, and in July 1584 a Catholic gunman shot dead **William of Orange** in Delft. Worse came in December 1584 when Philip signed the **Treaty of Joinville** with France’s Catholic League against Protestantism.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With France paralysed by civil war and Antwerp falling to Parma in summer 1585, indirect English aid had collapsed. On 10 August 1585, Elizabeth signed the **Treaty of Nonsuch**, taking the Dutch Protestants under royal protection. Promising 7,400 English troops in exchange for holding Brill and Flushing, England entered open war with Spain.</p>",
+          "title": "Collapse of Indirect Diplomacy",
+          "theme_heading": "The Road to Confrontation: Assassination, Parma’s Advance, and the Brink of War (1581–1585)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1585, interlocking **political, religious, and commercial rivalry** pushed England and Spain toward open conflict. Spanish ambassadors plotted to replace Elizabeth with Catholic Mary, Queen of Scots, while Spain’s skilled commander, the **Duke of Parma**, steadily recaptured Dutch rebel towns. By 1584, the Dutch Protestant leader **William of Orange** had been assassinated.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Dutch resistance faltering and **Antwerp** falling to Parma in 1585, Elizabeth’s cautious policy of indirect aid had failed. If Philip II crushed the Dutch revolt, he would control every deep-water port opposite southern England. By mid-1585, Elizabeth faced a stark choice: abandon Dutch Protestants or intervene directly and risk war with Spain.</p>",
           "level_4": "The assassination of William of Orange and the Franco-Spanish Treaty of Joinville in 1584 forced Elizabeth to act. In August 1585, she signed the Treaty of Nonsuch, committing troops and going to war with Spain.",
           "sources": [
             {
@@ -10680,7 +10684,7 @@ export default {
               "studio_voice_label": "The Duke of Parma's Dispatch to…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1584, Spain’s able governor, the **Duke of Parma**, steadily retook southern Dutch towns with reinforced Spanish troops. Alençon failed and died, and in July 1584 a Catholic gunman shot dead **William of Orange** in Delft. Worse came in December 1584 when Philip signed the **Treaty of Joinville** with France’s Catholic League against Protestantism.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With France paralysed by civil war and Antwerp falling to Parma in summer 1585, indirect English aid had collapsed. On 10 August 1585, Elizabeth signed the **Treaty of Nonsuch**, taking the Dutch Protestants under royal protection. Promising 7,400 English troops in exchange for holding Brill and Flushing, England entered open war with Spain.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1585, interlocking **political, religious, and commercial rivalry** pushed England and Spain toward open conflict. Spanish ambassadors plotted to replace Elizabeth with Catholic Mary, Queen of Scots, while Spain’s skilled commander, the **Duke of Parma**, steadily recaptured Dutch rebel towns. By 1584, the Dutch Protestant leader **William of Orange** had been assassinated.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Dutch resistance faltering and **Antwerp** falling to Parma in 1585, Elizabeth’s cautious policy of indirect aid had failed. If Philip II crushed the Dutch revolt, he would control every deep-water port opposite southern England. By mid-1585, Elizabeth faced a stark choice: abandon Dutch Protestants or intervene directly and risk war with Spain.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1584, Spain’s able governor, the **Duke of Parma**, steadily retook southern Dutch towns with reinforced Spanish troops. Alençon failed and died, and in July 1584 a Catholic gunman shot dead **William of Orange** in Delft. Worse came in December 1584 when Philip signed the **Treaty of Joinville** with France’s Catholic League against Protestantism.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With France paralysed by civil war and Antwerp falling to Parma in summer 1585, indirect English aid had collapsed. On 10 August 1585, Elizabeth signed the **Treaty of Nonsuch**, taking the Dutch Protestants under royal protection. Promising 7,400 English troops in exchange for holding **Brill** and Flushing, England entered open war with Spain.</p>"
@@ -10688,289 +10692,290 @@ export default {
           "act_title": "Stage 5: The Treaties of Joinville & Nonsuch — Why did William of Orange’s death and Joinville force Nonsuch (1585)?",
           "image": "/images/eee/kt2/nonsuch_palace_hoefnagel_1568.jpg",
           "image_alt": "Hand-coloured sixteenth-century engraving by Joris Hoefnagel showing Queen Elizabeth I's royal carriage arriving before the twin octagonal towers of Nonsuch Palace in Surrey",
-          "caption": "Nonsuch Palace, Surrey (engraving after Joris Hoefnagel, 1582): Royal Tudor palace where Elizabeth I signed the Treaty of Nonsuch on 10 August 1585, pledging 7,400 English troops to defend the Dutch Protestants."
+          "caption": "Nonsuch Palace, Surrey (engraving after Joris Hoefnagel, 1582): Royal Tudor palace where Elizabeth I signed the Treaty of Nonsuch on 10 August 1585, pledging 7,400 English troops to defend the Dutch Protestants.",
+          "heading": "THE COLLAPSE OF INDIRECT DIPLOMACY (1581–1585)"
         }
       ],
       "quiz": [
         {
           "stage": 1,
-          "question": "Which devout Catholic monarch ruled the vast Spanish Empire and was formerly married to Queen Mary I?",
-          "q": "Which devout Catholic monarch ruled the vast Spanish Empire and was formerly married to Queen Mary I?",
+          "question": "Which devout Catholic monarch ruled the Spanish Empire and the Spanish Netherlands in the 1570s?",
+          "q": "Which devout Catholic monarch ruled the Spanish Empire and the Spanish Netherlands in the 1570s?",
           "options": [
-            "King Philip II",
             "King Charles V",
-            "King Ferdinand",
+            "King Philip II",
+            "King Henry III",
             "King Philip III"
           ],
           "answer": "King Philip II",
           "a": "King Philip II",
-          "explanation": "Philip II regarded the defence and expansion of Catholic Christendom as his sacred mission."
+          "explanation": "Philip II ruled Spain and the Netherlands, viewing himself as a champion of Catholic Europe."
         },
         {
           "stage": 1,
-          "question": "What name was given to Dutch Protestant privateers who operated against Spanish shipping from English ports until 1572?",
-          "q": "What name was given to Dutch Protestant privateers who operated against Spanish shipping from English ports until 1572?",
-          "options": [
-            "Corsairs",
-            "Buccaneers",
-            "Conquistadors",
-            "Sea Beggars"
-          ],
-          "answer": "Sea Beggars",
-          "a": "Sea Beggars",
-          "explanation": "Elizabeth sheltered Sea Beggars until 1572, when their expulsion triggered the Dutch capture of Brill."
-        },
-        {
-          "q": "Which Dutch Protestant leader led the revolt against Spain until his assassination in 1584?",
-          "options": [
-            "The Duke of Parma",
-            "William of Orange",
-            "The Duke of Medina Sidonia",
-            "Lord Howard of Effingham"
-          ],
-          "answer": "William of Orange",
-          "explanation": "William of Orange led Dutch resistance until his murder in July 1584 left the rebels desperate for English troops.",
-          "question": "Which Dutch Protestant leader led the revolt against Spain until his assassination in 1584?",
-          "a": "William of Orange",
-          "stage": 1
-        },
-        {
-          "stage": 1,
-          "question": "Which Low Countries commercial port dominated English woollen cloth exports in the 1570s?",
-          "q": "Which Low Countries commercial port dominated English woollen cloth exports in the 1570s?",
+          "question": "Which port in the Spanish Netherlands handled most of England’s woollen cloth exports?",
+          "q": "Which port in the Spanish Netherlands handled most of England’s woollen cloth exports?",
           "options": [
             "Lisbon",
-            "Antwerp",
             "Seville",
-            "Venice"
+            "Calais",
+            "Antwerp"
           ],
           "answer": "Antwerp",
           "a": "Antwerp",
-          "explanation": "English merchants relied heavily on the Flemish port of Antwerp to sell unfinished woollen cloth into European markets."
-        },
-        {
-          "stage": 2,
-          "question": "In which New World port in September 1568 did Spanish naval forces attack an English trading expedition led by Hawkins and Drake?",
-          "q": "In which New World port in September 1568 did Spanish naval forces attack an English trading expedition led by Hawkins and Drake?",
-          "options": [
-            "San Juan de Ulúa",
-            "Havana",
-            "Cartagena",
-            "Nombre de Dios"
-          ],
-          "answer": "San Juan de Ulúa",
-          "a": "San Juan de Ulúa",
-          "explanation": "The Spanish surprise attack destroyed several English ships, sparking a lifelong vendetta."
-        },
-        {
-          "stage": 3,
-          "question": "How much plunder did Francis Drake bring back to England aboard the Golden Hind in September 1580?",
-          "q": "How much plunder did Francis Drake bring back to England aboard the Golden Hind in September 1580?",
-          "options": [
-            "£1,000 in plunder",
-            "£50,000 in plunder",
-            "Zero plunder",
-            "£400,000 in plunder"
-          ],
-          "answer": "£400,000 in plunder",
-          "a": "£400,000 in plunder",
-          "explanation": "Drake's plunder exceeded the Crown's entire ordinary annual revenue, permanently enriching Elizabeth."
-        },
-        {
-          "stage": 2,
-          "question": "What name was given to the brutal November 1576 sack of Antwerp by mutinous unpaid Spanish soldiers?",
-          "q": "What name was given to the brutal November 1576 sack of Antwerp by mutinous unpaid Spanish soldiers?",
-          "options": [
-            "The St Bartholomew Massacre",
-            "The Siege of Leiden",
-            "The Spanish Fury",
-            "The Enterprise of Flanders"
-          ],
-          "answer": "The Spanish Fury",
-          "a": "The Spanish Fury",
-          "explanation": "In November 1576 unpaid Spanish troops rampaged through Antwerp in the Spanish Fury, uniting Dutch provinces against Madrid."
-        },
-        {
-          "stage": 2,
-          "question": "How much money did Elizabeth lend the Dutch Estates after the 1576 Pacification of Ghent?",
-          "q": "How much money did Elizabeth lend the Dutch Estates after the 1576 Pacification of Ghent?",
-          "options": [
-            "£10,000",
-            "£100,000",
-            "£500,000",
-            "£1 million"
-          ],
-          "answer": "£100,000",
-          "a": "£100,000",
-          "explanation": "Alarmed by the Spanish Fury, Elizabeth lent £100,000 to support the Dutch Estates under the Pacification of Ghent."
-        },
-        {
-          "q": "Which English sea captain sailed the Golden Hind into the Pacific Ocean in 1577–80 to raid Spanish treasure?",
-          "options": [
-            "Francis Drake",
-            "John Hawkins",
-            "Walter Raleigh",
-            "Robert Dudley"
-          ],
-          "answer": "Francis Drake",
-          "explanation": "Francis Drake sailed around the globe in 1577–80, raiding Spanish ports and returning £400,000 of treasure.",
-          "question": "Which English sea captain sailed the Golden Hind into the Pacific Ocean in 1577–80 to raid Spanish treasure?",
-          "a": "Francis Drake",
-          "stage": 3
-        },
-        {
-          "q": "Roughly how much Spanish treasure did Francis Drake bring back to England in 1580?",
-          "options": [
-            "£4,000",
-            "£40,000",
-            "£400,000",
-            "£4,000,000"
-          ],
-          "answer": "£400,000",
-          "explanation": "Drake returned in 1580 with roughly £400,000 in Spanish gold and silver—far exceeding annual Crown income.",
-          "question": "Roughly how much Spanish treasure did Francis Drake bring back to England in 1580?",
-          "a": "£400,000",
-          "stage": 3
-        },
-        {
-          "stage": 3,
-          "question": "Along the Pacific coasts of which two South American territories did Drake raid unfortified Spanish ports?",
-          "q": "Along the Pacific coasts of which two South American territories did Drake raid unfortified Spanish ports?",
-          "options": [
-            "Brazil and Argentina",
-            "Cuba and Hispaniola",
-            "Chile and Peru",
-            "Florida and Mexico"
-          ],
-          "answer": "Chile and Peru",
-          "a": "Chile and Peru",
-          "explanation": "After navigating the Strait of Magellan, Drake caught unfortified Spanish ports along Chile and Peru completely off guard."
-        },
-        {
-          "stage": 3,
-          "question": "What financial benefit did Elizabeth's royal share of Drake's 1580 treasure enable the English Crown to achieve?",
-          "q": "What financial benefit did Elizabeth's royal share of Drake's 1580 treasure enable the English Crown to achieve?",
-          "options": [
-            "Purchase Calais back from France",
-            "Clear England's entire national debt",
-            "Build twenty cathedrals across England",
-            "Abolish parliamentary taxation permanently"
-          ],
-          "answer": "Clear England's entire national debt",
-          "a": "Clear England's entire national debt",
-          "explanation": "Elizabeth’s share of Drake’s £400,000 haul exceeded a full year’s ordinary revenue and paid off England’s entire national debt."
-        },
-        {
-          "stage": 4,
-          "question": "What was the name of Francis Drake's flagship, renamed at the Straits of Magellan in honour of Sir Christopher Hatton?",
-          "q": "What was the name of Francis Drake's flagship, renamed at the Straits of Magellan in honour of Sir Christopher Hatton?",
-          "options": [
-            "The Golden Hind",
-            "The Pelican",
-            "The Revenge",
-            "The Ark Royal"
-          ],
-          "answer": "The Golden Hind",
-          "a": "The Golden Hind",
-          "explanation": "Drake renamed the Pelican the Golden Hind before sailing up the western coast of South America."
-        },
-        {
-          "q": "How did Elizabeth publicly defy Philip II aboard the Golden Hind in April 1581?",
-          "options": [
-            "She returned all stolen silver to Madrid",
-            "She publicly knighted Francis Drake",
-            "She surrendered Plymouth harbour to Spain",
-            "She imprisoned Drake in the Tower"
-          ],
-          "answer": "She publicly knighted Francis Drake",
-          "explanation": "Philip demanded Drake be executed as a pirate; knighting him on deck proved Elizabeth backed privateering.",
-          "question": "How did Elizabeth publicly defy Philip II aboard the Golden Hind in April 1581?",
-          "a": "She publicly knighted Francis Drake",
-          "stage": 4
-        },
-        {
-          "stage": 4,
-          "question": "Which Iberian kingdom and its Atlantic war fleet did King Philip II annex in 1580, strengthening Spanish sea power?",
-          "q": "Which Iberian kingdom and its Atlantic war fleet did King Philip II annex in 1580, strengthening Spanish sea power?",
-          "options": [
-            "Navarre",
-            "Aragon",
-            "Portugal",
-            "Naples"
-          ],
-          "answer": "Portugal",
-          "a": "Portugal",
-          "explanation": "Annexing Portugal in 1580 gave Philip II Lisbon’s deep-water harbour and oceanic galleons for a future Atlantic fleet."
-        },
-        {
-          "q": "What major advantage did Philip II gain in 1580 when he annexed Portugal?",
-          "options": [
-            "A peace alliance with Elizabeth",
-            "Extra Atlantic ports and powerful ocean warships",
-            "Control over England’s wool exports",
-            "A truce with William of Orange"
-          ],
-          "answer": "Extra Atlantic ports and powerful ocean warships",
-          "explanation": "Uniting Spain and Portugal gave Philip Lisbon’s deep harbour and a stronger fleet just as relations with England worsened.",
-          "question": "What major advantage did Philip II gain in 1580 when he annexed Portugal?",
-          "a": "Extra Atlantic ports and powerful ocean warships",
-          "stage": 4
+          "explanation": "English merchants relied on Antwerp to sell woollen cloth across European markets."
         },
         {
           "stage": 1,
-          "question": "Which Dutch port was seized by expelled Sea Beggars in April 1572, igniting a nationwide rebellion against Spanish rule?",
-          "q": "Which Dutch port was seized by expelled Sea Beggars in April 1572, igniting a nationwide rebellion against Spanish rule?",
+          "question": "Why did Elizabeth fear Spanish military rule in the Netherlands?",
+          "q": "Why did Elizabeth fear Spanish military rule in the Netherlands?",
           "options": [
-            "Brill",
-            "Amsterdam",
-            "Antwerp",
-            "Rotterdam"
+            "Spain planned to move its capital to Antwerp",
+            "Philip II might station a permanent Catholic army opposite southern England",
+            "Scotland promised to hand Calais to Spain",
+            "English wool could only be sold in Rome"
           ],
-          "answer": "Brill",
-          "a": "Brill",
-          "explanation": "The capture of Brill launched the wider Dutch Revolt across Holland and Zeeland."
+          "answer": "Philip II might station a permanent Catholic army opposite southern England",
+          "a": "Philip II might station a permanent Catholic army opposite southern England",
+          "explanation": "A permanent Spanish army across the narrow Channel posed a direct invasion threat to England."
+        },
+        {
+          "stage": 1,
+          "question": "What name was given to the Dutch Protestant privateers Elizabeth expelled from English ports in 1572?",
+          "q": "What name was given to the Dutch Protestant privateers Elizabeth expelled from English ports in 1572?",
+          "options": [
+            "Corsairs",
+            "Cavaliers",
+            "Sea Beggars",
+            "Armada"
+          ],
+          "answer": "Sea Beggars",
+          "a": "Sea Beggars",
+          "explanation": "Expelling the Sea Beggars in 1572 accidentally sparked a wider Dutch rebellion against Spain."
+        },
+        {
+          "stage": 2,
+          "question": "Why did commercial rivalry between England and Spain sharpen in the New World?",
+          "q": "Why did commercial rivalry between England and Spain sharpen in the New World?",
+          "options": [
+            "Spain barred foreign merchants from its American colonies without a royal licence",
+            "England closed London docks to Spanish ships",
+            "Spain banned all woollen cloth inside Europe",
+            "Drake refused to sail west of Ireland"
+          ],
+          "answer": "Spain barred foreign merchants from its American colonies without a royal licence",
+          "a": "Spain barred foreign merchants from its American colonies without a royal licence",
+          "explanation": "Spain protected its American trade monopoly strictly, locking out unlicensed English merchants."
+        },
+        {
+          "stage": 2,
+          "question": "Which two English captains were ambushed by Spanish warships in 1568, sparking privateering revenge?",
+          "q": "Which two English captains were ambushed by Spanish warships in 1568, sparking privateering revenge?",
+          "options": [
+            "Robert Dudley and William Cecil",
+            "Charles Howard and Walter Raleigh",
+            "John Hawkins and Francis Drake",
+            "Martin Frobisher and Humphrey Gilbert"
+          ],
+          "answer": "John Hawkins and Francis Drake",
+          "a": "John Hawkins and Francis Drake",
+          "explanation": "The 1568 Spanish ambush turned Hawkins and Drake into fierce enemies of Spain."
+        },
+        {
+          "stage": 2,
+          "question": "What is meant by privateering in Elizabethan England?",
+          "q": "What is meant by privateering in Elizabethan England?",
+          "options": [
+            "Building private royal palaces in London",
+            "Smuggling wool through Scottish ports",
+            "Teaching navigation in grammar schools",
+            "State-licensed sea raiding against rival foreign shipping"
+          ],
+          "answer": "State-licensed sea raiding against rival foreign shipping",
+          "a": "State-licensed sea raiding against rival foreign shipping",
+          "explanation": "Privateers sailed with royal backing or shares, letting Elizabeth profit without declaring open war."
+        },
+        {
+          "stage": 2,
+          "question": "Where did Francis Drake ambush Spanish silver mule trains during his early Caribbean raids?",
+          "q": "Where did Francis Drake ambush Spanish silver mule trains during his early Caribbean raids?",
+          "options": [
+            "Portugal",
+            "Panama",
+            "Flanders",
+            "Scotland"
+          ],
+          "answer": "Panama",
+          "a": "Panama",
+          "explanation": "Drake’s raids in Panama exposed how vulnerable Spain’s New World silver supply was."
+        },
+        {
+          "stage": 2,
+          "question": "How did Elizabeth respond publicly and privately to Drake’s 1570s raids on Spanish silver?",
+          "q": "How did Elizabeth respond publicly and privately to Drake’s 1570s raids on Spanish silver?",
+          "options": [
+            "She apologised publicly to Madrid while taking secret Crown shares",
+            "She arrested Drake and returned all treasure",
+            "She declared immediate open war on Spain",
+            "She handed Plymouth over to Philip II"
+          ],
+          "answer": "She apologised publicly to Madrid while taking secret Crown shares",
+          "a": "She apologised publicly to Madrid while taking secret Crown shares",
+          "explanation": "Secret shares enriched the Crown while public apologies delayed formal war with Spain."
+        },
+        {
+          "stage": 3,
+          "question": "In which year did Francis Drake depart on his secret voyage around the world?",
+          "q": "In which year did Francis Drake depart on his secret voyage around the world?",
+          "options": [
+            "1577",
+            "1569",
+            "1585",
+            "1588"
+          ],
+          "answer": "1577",
+          "a": "1577",
+          "explanation": "Drake left in 1577 on a secret expedition backed by Elizabeth and leading councillors."
+        },
+        {
+          "stage": 3,
+          "question": "What was the name of Francis Drake’s flagship during his 1577–80 global voyage?",
+          "q": "What was the name of Francis Drake’s flagship during his 1577–80 global voyage?",
+          "options": [
+            "Ark Royal",
+            "Mary Rose",
+            "Golden Hind",
+            "Tiger"
+          ],
+          "answer": "Golden Hind",
+          "a": "Golden Hind",
+          "explanation": "Drake sailed the Golden Hind into the Pacific and back to Plymouth in 1580."
+        },
+        {
+          "stage": 3,
+          "question": "Why were Spanish ports and treasure ships along South America’s Pacific coast so easy for Drake to raid?",
+          "q": "Why were Spanish ports and treasure ships along South America’s Pacific coast so easy for Drake to raid?",
+          "options": [
+            "Spain had given up sailing to America",
+            "Philip II had disbanded his navy in 1575",
+            "French galleons escorted Drake’s ships",
+            "No English warship had reached the Pacific, so they were left unguarded"
+          ],
+          "answer": "No English warship had reached the Pacific, so they were left unguarded",
+          "a": "No English warship had reached the Pacific, so they were left unguarded",
+          "explanation": "Spain never expected an English warship to enter the Pacific Ocean."
+        },
+        {
+          "stage": 3,
+          "question": "Roughly how much plunder did Francis Drake bring back to Plymouth in 1580?",
+          "q": "Roughly how much plunder did Francis Drake bring back to Plymouth in 1580?",
+          "options": [
+            "£4,000",
+            "£400,000",
+            "£40,000",
+            "£4,000,000"
+          ],
+          "answer": "£400,000",
+          "a": "£400,000",
+          "explanation": "Drake’s £400,000 haul exceeded England’s ordinary annual Crown income and helped clear debts."
+        },
+        {
+          "stage": 4,
+          "question": "Which Iberian kingdom and Atlantic war fleet did King Philip II seize in 1580?",
+          "q": "Which Iberian kingdom and Atlantic war fleet did King Philip II seize in 1580?",
+          "options": [
+            "France",
+            "Naples",
+            "Portugal",
+            "Denmark"
+          ],
+          "answer": "Portugal",
+          "a": "Portugal",
+          "explanation": "Seizing Portugal in 1580 gave Philip II Lisbon’s deep Atlantic harbour and powerful warships."
+        },
+        {
+          "stage": 4,
+          "question": "What did Philip II demand after Drake returned from the Pacific in 1580?",
+          "q": "What did Philip II demand after Drake returned from the Pacific in 1580?",
+          "options": [
+            "That Elizabeth return the stolen silver and execute Drake as a pirate",
+            "That Elizabeth marry the Duke of Parma",
+            "That England close all grammar schools",
+            "That Drake become governor of Flanders"
+          ],
+          "answer": "That Elizabeth return the stolen silver and execute Drake as a pirate",
+          "a": "That Elizabeth return the stolen silver and execute Drake as a pirate",
+          "explanation": "Philip II treated Drake as a common pirate and demanded his execution."
+        },
+        {
+          "stage": 4,
+          "question": "How did Elizabeth publicly answer Philip II’s demands aboard the Golden Hind in 1581?",
+          "q": "How did Elizabeth publicly answer Philip II’s demands aboard the Golden Hind in 1581?",
+          "options": [
+            "She sold the Golden Hind to Spain",
+            "She publicly knighted Francis Drake on his flagship’s deck",
+            "She banned all English sailors from the sea",
+            "She imprisoned Drake in the Tower"
+          ],
+          "answer": "She publicly knighted Francis Drake on his flagship’s deck",
+          "a": "She publicly knighted Francis Drake on his flagship’s deck",
+          "explanation": "Knighting Drake in 1581 turned him into a hero and openly insulted Philip II."
         },
         {
           "stage": 5,
-          "question": "Which brilliant general recaptured Antwerp in August 1585, pushing the Dutch Revolt to the verge of collapse?",
-          "q": "Which brilliant general recaptured Antwerp in August 1585, pushing the Dutch Revolt to the verge of collapse?",
+          "question": "Which skilled Spanish commander steadily recaptured Dutch rebel towns between 1581 and 1585?",
+          "q": "Which skilled Spanish commander steadily recaptured Dutch rebel towns between 1581 and 1585?",
           "options": [
-            "The Duke of Alba",
-            "Medina Sidonia",
-            "Don John of Austria",
-            "The Duke of Parma"
+            "The Duke of Medina Sidonia",
+            "The Duke of Parma",
+            "Lord Howard of Effingham",
+            "Sir Francis Walsingham"
           ],
           "answer": "The Duke of Parma",
           "a": "The Duke of Parma",
-          "explanation": "Spanish soldiers murdered over 7,000 civilians and burned Antwerp's commercial district."
+          "explanation": "Parma’s veteran Spanish army pushed Dutch Protestant forces back across the Low Countries."
         },
         {
           "stage": 5,
-          "question": "What secret alliance was signed between King Philip II of Spain and the French Catholic League in December 1584?",
-          "q": "What secret alliance was signed between King Philip II of Spain and the French Catholic League in December 1584?",
+          "question": "Which Dutch Protestant leader was assassinated in 1584, weakening rebel resistance?",
+          "q": "Which Dutch Protestant leader was assassinated in 1584, weakening rebel resistance?",
           "options": [
-            "The Treaty of Nonsuch",
-            "The Treaty of Cateau-Cambrésis",
-            "The Treaty of Joinville",
-            "The Pacification of Ghent"
+            "William of Orange",
+            "Robert Dudley",
+            "John Hawkins",
+            "Lord Burghley"
           ],
-          "answer": "The Treaty of Joinville",
-          "a": "The Treaty of Joinville",
-          "explanation": "The Treaty of Joinville united French and Spanish Catholic resources against Protestant England."
+          "answer": "William of Orange",
+          "a": "William of Orange",
+          "explanation": "William of Orange’s death in 1584 left the Dutch Protestant revolt faltering."
         },
         {
           "stage": 5,
-          "question": "What treaty did Queen Elizabeth sign in August 1585, formally intervening in the Netherlands and committing English troops?",
-          "q": "What treaty did Queen Elizabeth sign in August 1585, formally intervening in the Netherlands and committing English troops?",
+          "question": "Which key trading city fell to the Duke of Parma’s Spanish forces in 1585?",
+          "q": "Which key trading city fell to the Duke of Parma’s Spanish forces in 1585?",
           "options": [
-            "The Treaty of Joinville",
-            "The Treaty of Nonsuch",
-            "The Treaty of Edinburgh",
-            "The Treaty of Troyes"
+            "Cadiz",
+            "Plymouth",
+            "Calais",
+            "Antwerp"
           ],
-          "answer": "The Treaty of Nonsuch",
-          "a": "The Treaty of Nonsuch",
-          "explanation": "The Treaty of Nonsuch pledged 7,400 English troops and ended England's policy of covert proxy aid."
+          "answer": "Antwerp",
+          "a": "Antwerp",
+          "explanation": "Antwerp’s fall to Parma in 1585 showed indirect English aid had failed."
+        },
+        {
+          "stage": 5,
+          "question": "What stark choice did Elizabeth face by mid-1585 as Spain advanced in the Netherlands?",
+          "q": "What stark choice did Elizabeth face by mid-1585 as Spain advanced in the Netherlands?",
+          "options": [
+            "Crown Mary Queen of Scots in Scotland",
+            "Sell Ireland to King Philip II",
+            "Abolish the Church of England",
+            "Abandon Dutch Protestants or intervene directly and risk war with Spain"
+          ],
+          "answer": "Abandon Dutch Protestants or intervene directly and risk war with Spain",
+          "a": "Abandon Dutch Protestants or intervene directly and risk war with Spain",
+          "explanation": "With indirect aid failing, Elizabeth had to choose between abandoning the Dutch or direct intervention."
         }
       ],
       "sources": [
@@ -11060,7 +11065,8 @@ export default {
             "source_context": "Hondius's world map was printed across Europe to celebrate Drake's circumnavigation. Drake sailed through the treacherous Straits of Magellan into the Pacific Ocean, where no European rival had ever penetrated, capturing the Spanish treasure galleon Nuestra Señora de la Concepción (Cacafuego). **Hinge Question:** How does this commemorative chart demonstrate the psychological impact of English privateers penetrating the 'Spanish Lake' of the Pacific?",
             "hinge_question": "How does this commemorative chart demonstrate the psychological impact of English privateers penetrating the 'Spanish Lake' of the Pacific?"
           },
-          "question": "How useful is Source D for demonstrating the global scale of Anglo-Spanish commercial and maritime conflict?"
+          "question": "What does Source D reveal about the global scale of Anglo-Spanish commercial and maritime rivalry?",
+          "badge": "Historical Context"
         },
         {
           "id": "eee_l6_source_e",
@@ -11148,14 +11154,14 @@ export default {
       "workbook_stages": [
         {
           "stage": 1,
-          "dates": "1570–1577",
+          "dates": "1569–1572",
           "title": "Political and Religious Rivalry with Spain",
-          "spec_focus": "Political and religious rivalry; commercial rivalry in the New World; privateering; Sir Francis Drake; raid on Cadiz (1587).",
+          "spec_focus": "Political, religious and commercial rivalry; privateering and the activities of Drake.",
           "focus_clue": "Why did Spanish rule in the Netherlands threaten English security?",
           "para_ref": "[1.1–1.2]",
           "bullets": [
             "Spanish Netherlands",
-            "William of Orange",
+            "Antwerp",
             "Sea Beggars"
           ],
           "writing_frame": {
@@ -11164,100 +11170,100 @@ export default {
           "words": [
             {
               "term": "Spanish Netherlands",
-              "clue": "Antwerp Deep-Water Ports Threat"
+              "clue": "Spanish Troops Opposite the Thames"
             },
             {
-              "term": "William of Orange",
-              "clue": "William of Orange Protestant Rebellion"
+              "term": "Antwerp",
+              "clue": "English Woollen Cloth Export Port"
             },
             {
               "term": "Sea Beggars",
-              "clue": "Funding Sea Beggars Privateers"
+              "clue": "Dutch Protestant Rebel Privateers"
             }
           ],
-          "model_sentence": "Fearing Spanish troops in the <strong>Spanish Netherlands</strong>, Elizabeth covertly backed <strong>William of Orange</strong> and Dutch Protestant <strong>Sea Beggars</strong> without risking open war.",
+          "model_sentence": "Controlling the <strong>Spanish Netherlands</strong> and <strong>Antwerp</strong> threatened English cloth trade and security, while Elizabeth’s indirect aid and expulsion of <strong>Sea Beggars</strong> deepened Spanish distrust.",
           "heading": "Why did Spanish rule in the Netherlands threaten English security?",
           "step": 1,
-          "date": "1570–1577",
+          "date": "1569–1572",
           "question": "Why did Spanish rule in the Netherlands threaten English security?",
           "key_terms": [
             {
               "term": "Spanish Netherlands",
-              "clue": "Antwerp Deep-Water Ports Threat"
+              "clue": "Spanish Troops Opposite the Thames"
             },
             {
-              "term": "William of Orange",
-              "clue": "William of Orange Protestant Rebellion"
+              "term": "Antwerp",
+              "clue": "English Woollen Cloth Export Port"
             },
             {
               "term": "Sea Beggars",
-              "clue": "Funding Sea Beggars Privateers"
+              "clue": "Dutch Protestant Rebel Privateers"
             }
           ],
           "questionHeading": "Why did Spanish rule in the Netherlands threaten English security?",
-          "prose_hash": "90148a4b60"
+          "prose_hash": "66a2f52886"
         },
         {
           "stage": 2,
-          "dates": "1570–1579",
+          "dates": "1569–1577",
           "title": "Commercial Rivalry in the New World",
-          "spec_focus": "Political and religious rivalry; commercial rivalry in the New World; privateering; Sir Francis Drake; raid on Cadiz (1587).",
-          "focus_clue": "How did English privateering challenge Spain’s New World monopoly?",
+          "spec_focus": "Political, religious and commercial rivalry; privateering and the activities of Drake.",
+          "focus_clue": "How did English privateering challenge Spain’s New World trade?",
           "para_ref": "[2.1–2.2]",
           "bullets": [
-            "privateers",
-            "Francis Drake",
-            "Spanish Fury"
+            "commercial rivalry",
+            "privateering",
+            "Francis Drake"
           ],
           "writing_frame": {
             "connectives": "To a large extent, it can be argued that... &bull; A decisive factor supporting this view was... &bull; Specifically, this was important because... &bull; On the other hand, an alternative perspective is that... &bull; In particular, ... &bull; In conclusion, the decisive reason was... because..."
           },
           "words": [
             {
-              "term": "privateers",
-              "clue": "Spanish Monopoly on American Silver and Gold"
+              "term": "commercial rivalry",
+              "clue": "Spanish Royal Trade Licence Monopoly"
+            },
+            {
+              "term": "privateering",
+              "clue": "State-Licensed Sea Raids on Spain"
             },
             {
               "term": "Francis Drake",
-              "clue": "Nombre de Dios Mule Train Ambush"
-            },
-            {
-              "term": "Spanish Fury",
-              "clue": "Queen Licences Legal Piracy"
+              "clue": "Panama Silver Mule Train Raids"
             }
           ],
-          "model_sentence": "While English <strong>privateers</strong> led by <strong>Francis Drake</strong> raided Spanish Caribbean silver, the 1576 <strong>Spanish Fury</strong> at Antwerp deepened Elizabeth’s financial aid to Dutch rebels.",
-          "heading": "How did Francis Drake’s privateering challenge Philip II’s trade monopoly?",
+          "model_sentence": "Shut out by Spain’s New World monopoly, <strong>commercial rivalry</strong> pushed English captains into <strong>privateering</strong>, with <strong>Francis Drake</strong> raiding Spanish silver while Elizabeth secretly shared the profits.",
+          "heading": "How did English privateering challenge Spain’s New World trade?",
           "step": 2,
-          "date": "1570–1579",
-          "question": "How did Francis Drake’s privateering challenge Philip II’s trade monopoly?",
+          "date": "1569–1577",
+          "question": "How did English privateering challenge Spain’s New World trade?",
           "key_terms": [
             {
-              "term": "privateers",
-              "clue": "Spanish Monopoly on American Silver and Gold"
+              "term": "commercial rivalry",
+              "clue": "Spanish Royal Trade Licence Monopoly"
+            },
+            {
+              "term": "privateering",
+              "clue": "State-Licensed Sea Raids on Spain"
             },
             {
               "term": "Francis Drake",
-              "clue": "Nombre de Dios Mule Train Ambush"
-            },
-            {
-              "term": "Spanish Fury",
-              "clue": "Queen Licences Legal Piracy"
+              "clue": "Panama Silver Mule Train Raids"
             }
           ],
-          "questionHeading": "How did Francis Drake’s privateering challenge Philip II’s trade monopoly?",
-          "prose_hash": "47146818e3"
+          "questionHeading": "How did English privateering challenge Spain’s New World trade?",
+          "prose_hash": "39f392ce9d"
         },
         {
           "stage": 3,
           "dates": "1577–1580",
-          "title": "Drake’s Circumnavigation",
-          "spec_focus": "Political and religious rivalry; commercial rivalry in the New World; privateering; Sir Francis Drake; raid on Cadiz (1587).",
+          "title": "Drake’s Voyage in the Golden Hind",
+          "spec_focus": "Political, religious and commercial rivalry; privateering and the activities of Drake.",
           "focus_clue": "How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?",
           "para_ref": "[3.1–3.2]",
           "bullets": [
-            "Francis Drake",
             "Golden Hind",
+            "Pacific Ocean",
             "£400,000 in plunder"
           ],
           "writing_frame": {
@@ -11266,18 +11272,18 @@ export default {
           "words": [
             {
               "term": "Golden Hind",
-              "clue": "Five Ships Sail from Plymouth (1577)"
+              "clue": "Drake’s Global Expedition Flagship"
             },
             {
-              "term": "Cacafuego",
-              "clue": "Uncharted Pacific Raids on Peru"
+              "term": "Pacific Ocean",
+              "clue": "Unguarded Spanish Treasure Coast"
             },
             {
-              "term": "£400,000",
-              "clue": "Cacafuego Surrenders £140,000 Treasure"
+              "term": "£400,000 in plunder",
+              "clue": "1580 Haul Clearing Royal Debts"
             }
           ],
-          "model_sentence": "Sailing the <strong>Golden Hind</strong> into Spain’s unguarded Pacific, <strong>Francis Drake</strong> returned in 1580 with <strong>£400,000 in plunder</strong>, hitting Spanish wealth.",
+          "model_sentence": "Sailing the <strong>Golden Hind</strong> into Spain’s unguarded <strong>Pacific Ocean</strong>, Drake seized <strong>£400,000 in plunder</strong> by 1580, clearing Crown debts and striking Spain’s global wealth.",
           "heading": "How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?",
           "step": 3,
           "date": "1577–1580",
@@ -11285,82 +11291,82 @@ export default {
           "key_terms": [
             {
               "term": "Golden Hind",
-              "clue": "Five Ships Sail from Plymouth (1577)"
+              "clue": "Drake’s Global Expedition Flagship"
             },
             {
-              "term": "Cacafuego",
-              "clue": "Uncharted Pacific Raids on Peru"
+              "term": "Pacific Ocean",
+              "clue": "Unguarded Spanish Treasure Coast"
             },
             {
-              "term": "£400,000",
-              "clue": "Cacafuego Surrenders £140,000 Treasure"
+              "term": "£400,000 in plunder",
+              "clue": "1580 Haul Clearing Royal Debts"
             }
           ],
           "questionHeading": "How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?",
-          "prose_hash": "3b7f8ac003"
+          "prose_hash": "98218d9543"
         },
         {
           "stage": 4,
-          "dates": "APRIL 1581",
-          "title": "Drake’s Knighthood & Royal Defiance",
-          "spec_focus": "Political and religious rivalry; commercial rivalry in the New World; privateering; Sir Francis Drake; raid on Cadiz (1587).",
+          "dates": "1580–1581",
+          "title": "Knighting Drake on the Golden Hind",
+          "spec_focus": "Political, religious and commercial rivalry; privateering and the activities of Drake.",
           "focus_clue": "Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?",
           "para_ref": "[4.1–4.2]",
           "bullets": [
             "Portugal",
-            "Golden Hind",
-            "Knighting Francis Drake"
+            "Knighting Francis Drake",
+            "Dutch Protestant rebels"
           ],
           "writing_frame": {
             "connectives": "To a large extent, it can be argued that... &bull; A decisive factor supporting this view was... &bull; Specifically, this was important because... &bull; On the other hand, an alternative perspective is that... &bull; In particular, ... &bull; In conclusion, the decisive reason was... because..."
           },
           "words": [
             {
-              "term": "Deptford",
-              "clue": "Boarding Golden Hind at Deptford (1581)"
+              "term": "Portugal",
+              "clue": "1580 Annexation Boosted Spanish Fleet"
             },
             {
-              "term": "Drake’s knighthood",
-              "clue": "French Ambassador Confers Knighthood"
+              "term": "Knighting Francis Drake",
+              "clue": "1581 Public Honour on Flagship"
             },
             {
-              "term": "Duke of Alençon",
-              "clue": "£10,000 Royal Reward & Spanish Fury"
+              "term": "Dutch Protestant rebels",
+              "clue": "Continued Secret English Aid"
             }
           ],
-          "model_sentence": "After seizing <strong>Portugal</strong>, Philip demanded Drake’s death, but Elizabeth’s 1581 <strong>knighting of Francis Drake</strong> aboard the <strong>Golden Hind</strong> proved royal backing for raids.",
+          "model_sentence": "After seizing <strong>Portugal</strong> in 1580, Philip II demanded Drake’s execution—so Elizabeth’s 1581 decision <strong>knighting Francis Drake</strong> while funding <strong>Dutch Protestant rebels</strong> seemed a direct royal insult.",
           "heading": "Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?",
           "step": 4,
-          "date": "APRIL 1581",
+          "date": "1580–1581",
           "question": "Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?",
           "key_terms": [
             {
-              "term": "Deptford",
-              "clue": "Boarding Golden Hind at Deptford (1581)"
+              "term": "Portugal",
+              "clue": "1580 Annexation Boosted Spanish Fleet"
             },
             {
-              "term": "Drake’s knighthood",
-              "clue": "French Ambassador Confers Knighthood"
+              "term": "Knighting Francis Drake",
+              "clue": "1581 Public Honour on Flagship"
             },
             {
-              "term": "Duke of Alençon",
-              "clue": "£10,000 Royal Reward & Spanish Fury"
+              "term": "Dutch Protestant rebels",
+              "clue": "Continued Secret English Aid"
             }
           ],
           "questionHeading": "Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?",
-          "prose_hash": "92c9ad0500"
+          "prose_hash": "e2d181b805"
         },
         {
           "stage": 5,
-          "dates": "1584–AUG 1585",
-          "title": "The Treaties of Joinville & Nonsuch",
-          "spec_focus": "Political and religious rivalry; commercial rivalry in the New World; privateering; Sir Francis Drake; raid on Cadiz (1587).",
-          "focus_clue": "Why did William of Orange’s death and Joinville force Nonsuch (1585)?",
+          "dates": "1581–1585",
+          "title": "Collapse of Indirect Diplomacy",
+          "spec_focus": "Political, religious and commercial rivalry; privateering and the activities of Drake.",
+          "focus_clue": "Why had rivalry with Spain reached the brink of open war by 1585?",
           "para_ref": "[5.1–5.2]",
           "bullets": [
             "Duke of Parma",
-            "Treaty of Joinville",
-            "Treaty of Nonsuch"
+            "William of Orange",
+            "Antwerp"
           ],
           "writing_frame": {
             "connectives": "To a large extent, it can be argued that... &bull; A decisive factor supporting this view was... &bull; Specifically, this was important because... &bull; On the other hand, an alternative perspective is that... &bull; In particular, ... &bull; In conclusion, the decisive reason was... because..."
@@ -11368,38 +11374,38 @@ export default {
           "words": [
             {
               "term": "Duke of Parma",
-              "clue": "Assassination of William of Orange (1584)"
+              "clue": "Spanish Commander Retaking Dutch Towns"
             },
             {
-              "term": "Treaty of Joinville",
-              "clue": "Secret Treaty of Joinville (Dec 1584)"
+              "term": "William of Orange",
+              "clue": "Dutch Leader Assassinated in 1584"
             },
             {
-              "term": "Treaty of Nonsuch",
-              "clue": "7,400 English Troops under Dudley (1585)"
+              "term": "Antwerp",
+              "clue": "Major Port Falling to Spain in 1585"
             }
           ],
-          "model_sentence": "Alarmed by the <strong>Duke of Parma</strong>’s advances, Orange’s assassination, and the 1584 <strong>Treaty of Joinville</strong>, Elizabeth signed the August 1585 <strong>Treaty of Nonsuch</strong>.",
-          "heading": "Why did William of Orange’s death and Joinville force Nonsuch (1585)?",
+          "model_sentence": "With <strong>William of Orange</strong> assassinated in 1584 and the <strong>Duke of Parma</strong> capturing <strong>Antwerp</strong> in 1585, indirect English aid collapsed and left Elizabeth facing direct intervention.",
+          "heading": "Why had rivalry with Spain reached the brink of open war by 1585?",
           "step": 5,
-          "date": "1584–AUG 1585",
-          "question": "Why did William of Orange’s death and Joinville force Nonsuch (1585)?",
+          "date": "1581–1585",
+          "question": "Why had rivalry with Spain reached the brink of open war by 1585?",
           "key_terms": [
             {
               "term": "Duke of Parma",
-              "clue": "Assassination of William of Orange (1584)"
+              "clue": "Spanish Commander Retaking Dutch Towns"
             },
             {
-              "term": "Treaty of Joinville",
-              "clue": "Secret Treaty of Joinville (Dec 1584)"
+              "term": "William of Orange",
+              "clue": "Dutch Leader Assassinated in 1584"
             },
             {
-              "term": "Treaty of Nonsuch",
-              "clue": "7,400 English Troops under Dudley (1585)"
+              "term": "Antwerp",
+              "clue": "Major Port Falling to Spain in 1585"
             }
           ],
-          "questionHeading": "Why did William of Orange’s death and Joinville force Nonsuch (1585)?",
-          "prose_hash": "78e5cfcbe2"
+          "questionHeading": "Why had rivalry with Spain reached the brink of open war by 1585?",
+          "prose_hash": "a2eb825bb6"
         }
       ],
       "causal_domino_spine": {
@@ -11408,68 +11414,53 @@ export default {
         "stages": [
           {
             "step": 1,
-            "date": "1570–1577",
-            "para_ref": "[1.1–1.2]",
+            "dates": "1569–1572",
             "title": "Political and Religious Rivalry with Spain",
-            "actor": "King Philip II & William of Orange",
-            "tag": "🌍 SPANISH-DUTCH RELIGIOUS RIVALRY",
-            "trigger": "Antwerp Deep-Water Ports Threat, leading to william of orange protestant rebellion.",
-            "desc": "Spanish Netherlands • William of Orange • Sea Beggars",
-            "connective": "Protestant rebellion in the Netherlands threatened English wool trade and created a Spanish military base.",
             "question": "Why did Spanish rule in the Netherlands threaten English security?",
-            "prose_hash": "90148a4b60"
+            "cause": "Spanish Netherlands",
+            "event": "Antwerp",
+            "consequence": "Controlling the Spanish Netherlands and Antwerp threatened English cloth trade and security, while Elizabeth’s indirect aid and expulsion of Sea Beggars deepened Spanish distrust.",
+            "prose_hash": "66a2f52886"
           },
           {
             "step": 2,
-            "date": "1570–1579",
-            "para_ref": "[2.1–2.2]",
+            "dates": "1569–1577",
             "title": "Commercial Rivalry in the New World",
-            "actor": "Francis Drake & Spanish Treasure Ships",
-            "tag": "⚓ NEW WORLD PRIVATEERING",
-            "trigger": "Spanish Monopoly on American Silver and Gold, leading to nombre de dios mule train ambush.",
-            "desc": "privateers • Francis Drake • Spanish Fury",
-            "connective": "Drake ambushed Spanish mule trains at Nombre de Dios, plundering silver with Elizabeth’s covert backing.",
-            "question": "How did Francis Drake’s privateering challenge Philip II’s trade monopoly?",
-            "prose_hash": "47146818e3"
+            "question": "How did English privateering challenge Spain’s New World trade?",
+            "cause": "commercial rivalry",
+            "event": "privateering",
+            "consequence": "Shut out by Spain’s New World monopoly, commercial rivalry pushed English captains into privateering, with Francis Drake raiding Spanish silver while Elizabeth secretly shared the profits.",
+            "prose_hash": "39f392ce9d"
           },
           {
             "step": 3,
-            "date": "1577–1580",
-            "para_ref": "[3.1–3.2]",
-            "title": "Drake’s Circumnavigation",
-            "actor": "Sir Francis Drake & The Golden Hind",
-            "tag": "🧭 CIRCUMNAVIGATION (1577–1580)",
-            "trigger": "Cacafuego Surrenders £140,000 Treasure, leading to uncharted pacific raids on peru.",
-            "desc": "Francis Drake • Golden Hind • £400,000 Plunder",
-            "connective": "Drake’s 1577–80 voyage raided Spanish Pacific treasure and returned £400,000 to England.",
+            "dates": "1577–1580",
+            "title": "Drake’s Voyage in the Golden Hind",
             "question": "How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?",
-            "prose_hash": "3b7f8ac003"
+            "cause": "Golden Hind",
+            "event": "Pacific Ocean",
+            "consequence": "Sailing the Golden Hind into Spain’s unguarded Pacific Ocean, Drake seized £400,000 in plunder by 1580, clearing Crown debts and striking Spain’s global wealth.",
+            "prose_hash": "98218d9543"
           },
           {
             "step": 4,
-            "date": "APRIL 1581",
-            "para_ref": "[4.1–4.2]",
-            "title": "Drake’s Knighthood & Royal Defiance",
-            "actor": "Philip II & French Catholic League",
-            "tag": "⚡ ESCALATION & JOINVILLE PACT",
-            "trigger": "Elizabeth knights Drake aboard Golden Hind in 1581, publicly defying Philip II.",
-            "desc": "Drake Knighted • Golden Hind • 1581 Defiance",
-            "connective": "Instead of punishing Drake as a pirate, Elizabeth knighted him in 1581 and deeply insulted Philip II.",
+            "dates": "1580–1581",
+            "title": "Knighting Drake on the Golden Hind",
             "question": "Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?",
-            "prose_hash": "92c9ad0500"
+            "cause": "Portugal",
+            "event": "Knighting Francis Drake",
+            "consequence": "After seizing Portugal in 1580, Philip II demanded Drake’s execution—so Elizabeth’s 1581 decision knighting Francis Drake while funding Dutch Protestant rebels seemed a direct royal insult.",
+            "prose_hash": "e2d181b805"
           },
           {
             "step": 5,
-            "date": "1584–AUG 1585",
-            "para_ref": "[5.1–5.2]",
-            "title": "The Treaties of Joinville & Nonsuch",
-            "actor": "Queen Elizabeth I & Robert Dudley",
-            "tag": "⚔️ 1585 TREATY OF NONSUCH",
-            "trigger": "French-Spanish Secret Catholic Pact, leading to 7,400 english troops under dudley.",
-            "desc": "Duke of Parma • Treaty of Joinville • Treaty of Nonsuch",
-            "connective": "Elizabeth sent 7,400 troops under Dudley to the Netherlands, making direct war with Spain inevitable.",
-            "question": "Why did William of Orange’s death and Joinville force Nonsuch (1585)?",
-            "prose_hash": "78e5cfcbe2"
+            "dates": "1581–1585",
+            "title": "Collapse of Indirect Diplomacy",
+            "question": "Why had rivalry with Spain reached the brink of open war by 1585?",
+            "cause": "Duke of Parma",
+            "event": "William of Orange",
+            "consequence": "With William of Orange assassinated in 1584 and the Duke of Parma capturing Antwerp in 1585, indirect English aid collapsed and left Elizabeth facing direct intervention.",
+            "prose_hash": "a2eb825bb6"
           }
         ]
       },
@@ -11505,7 +11496,7 @@ export default {
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "By the 1570s, King Philip II of Spain ruled the wealthiest global empire on earth, fed by flotillas of galleons carrying hundreds of tons of silver from the mines of Potosi and Zacatecas. Shut out from legal trade in the Americas by Spanish monopolies, daring English privateers—the 'Sea Dogs'—ventured into the Caribbean and the Pacific, waging an undeclared guerrilla war on Spanish shipping. Why did religious ideology, stolen silver bars, and Francis Drake's audacious voyage around the globe push England and Spain onto a collision course for war?",
+      "prologue": "By the 1570s, Catholic King Philip II of Spain ruled Europe’s wealthiest empire, stretching from the Netherlands across the Atlantic to American silver mines. Shut out from legal New World trade by Spanish royal monopolies, English captains waged a fierce privateering campaign at sea while Elizabeth quietly aided Dutch Protestant rebels across the Channel. Why did political, religious, and commercial rivalry push England and Spain to the brink of open war by 1585?",
       "specification_anchor": "Challenges to Elizabeth at home and abroad, 1569–88: relations with Spain; political, religious and commercial rivalry, the Dutch Revolt, English privateering in the New World, and Drake's circumnavigation (1577–80).",
       "learning_objectives": {
         "overarching": "Relations with Spain, 1569–1585",
@@ -11515,7 +11506,7 @@ export default {
           "Evaluate why the assassination of William of Orange and the Treaty of Joinville brought England and Spain to open war."
         ]
       },
-      "hook_text": "By the 1570s, King Philip II of Spain ruled the wealthiest global empire on earth, fed by flotillas of galleons carrying hundreds of tons of silver from the mines of Potosi and Zacatecas. Shut out from legal trade in the Americas by Spanish monopolies, daring English privateers—the 'Sea Dogs'—ventured into the Caribbean and the Pacific, waging an undeclared guerrilla war on Spanish shipping. Why did religious ideology, stolen silver bars, and Francis Drake's audacious voyage around the globe push England and Spain onto a collision course for war?",
+      "hook_text": "By the 1570s, Catholic King Philip II of Spain ruled Europe’s wealthiest empire, stretching from the Netherlands across the Atlantic to American silver mines. Shut out from legal New World trade by Spanish royal monopolies, English captains waged a fierce privateering campaign at sea while Elizabeth quietly aided Dutch Protestant rebels across the Channel. Why did political, religious, and commercial rivalry push England and Spain to the brink of open war by 1585?",
       "guided_reading": [
         {
           "question": "According to paragraph [1.1], what two core sources of conflict brought England and Spain to the brink of war in the 1570s?",
@@ -11547,63 +11538,61 @@ export default {
         "ktBadge": "Key Topic 2.2 • Lesson 6",
         "datesBadge": "1569–1585",
         "topicLabel": "Key Topic 2: Challenges to Elizabeth at Home and Abroad, 1569–88",
-        "title": "How Did Sea Raids and Dutch Aid Push England into War?",
-        "spokenTitle": "How did sea raids and Dutch aid push England into war?",
+        "title": "Why Did Rivalry with Spain Slide Toward Open War?",
+        "spokenTitle": "Why did rivalry with Spain slide toward open war?",
         "thumbUrl": "/images/hondius_drake_circumnavigation_map_1595.jpg",
-        "provenanceNote": "British Library, National Portrait Gallery, Prado & Kunsthistorisches Museum (Zero AI Imagery)",
+        "provenanceNote": "British Library, National Portrait Gallery, Prado & National Maritime Museum (Zero AI Imagery)",
         "bridges": [
-          "Atlantic Raids",
+          "New World Raids",
           "£400k Plunder",
-          "Deptford Insult",
-          "Nonsuch Alliance",
-          "Open Conflict"
+          "Royal Knighthood",
+          "Dutch Collapse",
+          "Brink of War"
         ],
         "cards": [
           {
             "badge": "Stage 1",
             "heading": "Political & Religious Rivalry",
-            "date": "1570–1577",
+            "date": "1569–1572",
             "img": "/images/eee/kt2/drake_golden_hind_cacafuego_1579.jpg",
             "mode": "contain",
             "stat": "Antwerp Handled Most English Woollen Cloth Trade",
-            "html": "Driven by <strong>political</strong> and <strong>religious rivalry</strong> in Flanders, Elizabeth feared a Spanish army opposite the Thames and sent quiet loans to <strong>William of Orange</strong> while <strong>Sea Beggars</strong> seized Brielle.",
-            "spoken": "How did sea raids and Dutch aid push England into war? <short pause> Driven by political and religious rivalry in Flanders, Elizabeth feared a Spanish army opposite the Thames and sent quiet loans to William of Orange while Sea Beggars seized Brielle.",
-            "paired_prose_hash": "90148a4b60",
-            "connective": "How did sea raids and Dutch aid push England into war?"
+            "html": "Driven by <strong>political, religious, and commercial rivalry</strong>, Elizabeth feared Philip II’s army in the <strong>Spanish Netherlands</strong> and quietly aided Dutch rebels before expelling the <strong>Sea Beggars</strong> in 1572.",
+            "spoken": "Why did rivalry with Spain slide toward open war? <short pause> Driven by political, religious, and commercial rivalry, Elizabeth feared Philip the Second’s army in the Spanish Netherlands and quietly aided Dutch rebels before expelling the Sea Beggars in 1572.",
+            "connective": "Why did rivalry with Spain slide toward open war?"
           },
           {
             "badge": "Stage 2",
             "heading": "Commercial Rivalry & Privateers",
-            "date": "1570–1579",
+            "date": "1569–1577",
             "img": "/images/eee/kt2/seville_spanish_treasure_fleet_16c.jpg",
             "mode": "caviglioli_svg",
-            "stat": "£100,000 English Loan After 1576 Sack of Antwerp",
-            "html": "Fierce <strong>commercial rivalry</strong> saw English <strong>privateers</strong> like <strong>Francis Drake</strong> raid Panama silver. After mutinous Spanish troops sacked Antwerp in the <strong>1576 Spanish Fury</strong>, Elizabeth lent £100,000.",
-            "spoken": "Across the Atlantic, English sea captains attacked Spain’s closed empire. <short pause> Fierce commercial rivalry saw English privateers like Francis Drake raid Panama silver. After mutinous Spanish troops sacked Antwerp in the 1576 Spanish Fury, Elizabeth lent 100,000 pounds.",
-            "paired_prose_hash": "47146818e3",
+            "stat": "Crown Shares Taken While Publicly Apologising",
+            "html": "Spain barred foreign trade in its colonies, pushing Hawkins and <strong>Francis Drake</strong> into <strong>privateering</strong>. Drake raided Panama silver while Elizabeth secretly took shares from <strong>the activities of Drake</strong>.",
+            "spoken": "Across the Atlantic, English sea captains attacked Spain’s closed empire. <short pause> Spain barred foreign trade in its colonies, pushing Hawkins and Francis Drake into privateering. Drake raided Panama silver while Elizabeth secretly took shares from the activities of Drake.",
             "connective": "Across the Atlantic, English sea captains attacked Spain’s closed empire.",
             "svgConfig": {
               "type": "balance",
-              "leftHeader": "ATLANTIC RAIDS",
+              "leftHeader": "SPANISH MONOPOLY",
               "leftItems": [
                 {
-                  "title": "English Privateers",
-                  "sub": "Drake raided Panama"
+                  "title": "Closed Trade",
+                  "sub": "Licences needed in Americas"
                 },
                 {
-                  "title": "Trade Rivalry",
-                  "sub": "Challenged Spain’s rule"
+                  "title": "1568 Ambush",
+                  "sub": "Hawkins & Drake attacked"
                 }
               ],
-              "rightHeader": "FLANDERS CRISIS",
+              "rightHeader": "ENGLISH PRIVATEERING",
               "rightItems": [
                 {
-                  "title": "1576 Spanish Fury",
-                  "sub": "Mutineers sacked Antwerp"
+                  "title": "Panama Raids",
+                  "sub": "Drake hit silver mule trains"
                 },
                 {
-                  "title": "£100,000 Loan",
-                  "sub": "Sent by Elizabeth"
+                  "title": "Secret Shares",
+                  "sub": "Elizabeth took Crown profits"
                 }
               ]
             }
@@ -11615,10 +11604,9 @@ export default {
             "img": "/images/hondius_drake_circumnavigation_map_1595.jpg",
             "mode": "caviglioli_svg",
             "stat": "£400,000 Spanish Treasure Cleared Crown Debt",
-            "html": "Secretly backed by Elizabeth, <strong>Francis Drake</strong> sailed the <strong><em>Golden Hind</em></strong> into the Pacific and raided Spanish treasure ships. Returning in 1580 with <strong>£400,000</strong>, he cleared England’s debt.",
-            "spoken": "Drake then raided unguarded Spanish treasure ports right across the Pacific. <short pause> Secretly backed by Elizabeth, Francis Drake sailed the Golden Hind into the Pacific and raided Spanish treasure ships. Returning in 1580 with £400,000 , he cleared England’s debt.",
-            "paired_prose_hash": "3b7f8ac003",
-            "connective": "Drake then raided unguarded Spanish treasure ports right across the Pacific.",
+            "html": "Secretly backed by Elizabeth, <strong>Francis Drake</strong> sailed the <strong><em>Golden Hind</em></strong> into the unguarded Pacific and raided Spanish treasure ships, returning in 1580 with <strong>£400,000 in plunder</strong>.",
+            "spoken": "Drake then raided unguarded Spanish ports right across the Pacific. <short pause> Secretly backed by Elizabeth, Francis Drake sailed the Golden Hind into the unguarded Pacific and raided Spanish treasure ships, returning in 1580 with 400,000 pounds in plunder.",
+            "connective": "Drake then raided unguarded Spanish ports right across the Pacific.",
             "svgConfig": {
               "type": "gauge",
               "percent": 95,
@@ -11626,7 +11614,7 @@ export default {
               "gaugeLabel": "PLUNDER",
               "ringColor": "#d97706",
               "fromTitle": "PACIFIC RAID (1577–80)",
-              "fromSub": "Golden Hind seized Cacafuego",
+              "fromSub": "Golden Hind hit unguarded coast",
               "toTitle": "CROWN DEBT CLEARED",
               "toSub": "£400,000 Spanish treasure haul"
             }
@@ -11634,73 +11622,71 @@ export default {
           {
             "badge": "Stage 4",
             "heading": "Knighted Aboard Golden Hind",
-            "date": "April 1581",
+            "date": "1580–1581",
             "img": "/images/eee/kt2/vroom_dutch_revolt_spanish_galleys_banner.jpg",
             "mode": "contain",
-            "stat": "April 1581: Public Knighthood Defied Philip II",
-            "html": "Strengthened by annexing <strong>Portugal</strong>, Philip II demanded Drake’s execution as a pirate. Instead, Elizabeth publicly rewarded <strong>Drake’s</strong> knighthood aboard the <strong><em>Golden Hind</em></strong> in 1581.",
-            "spoken": "Rather than apologising to Madrid, Elizabeth publicly honoured her sea rover. <short pause> Strengthened by annexing Portugal , Philip II demanded Drake’s execution as a pirate. Instead, Elizabeth publicly rewarded Drake with a knighthood aboard the Golden Hind in 1581.",
-            "paired_prose_hash": "92c9ad0500",
-            "connective": "Rather than apologising to Madrid, Elizabeth publicly honoured her sea rover."
+            "stat": "1581: Public Knighthood Defied Philip II",
+            "html": "Strengthened by seizing <strong>Portugal</strong> in 1580, Philip II demanded Drake’s execution. Instead, Elizabeth honoured <strong>Drake</strong> with a public knighthood aboard the <strong><em>Golden Hind</em></strong> in 1581.",
+            "spoken": "Rather than punishing Drake, Elizabeth publicly honoured her sea captain. <short pause> Strengthened by seizing Portugal in 1580, Philip the Second demanded Drake’s execution. Instead, Elizabeth honoured Drake with a public knighthood aboard the Golden Hind in 1581.",
+            "connective": "Rather than punishing Drake, Elizabeth publicly honoured her sea captain."
           },
           {
             "badge": "Stage 5",
-            "heading": "Joinville & Nonsuch Treaties",
-            "date": "1584–Aug 1585",
+            "heading": "Indirect Aid Collapses",
+            "date": "1581–1585",
             "img": "/images/eee/kt2/el_escorial_monastery_spain_banner.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Aug 1585: 7,400 English Troops Pledged to Dutch",
-            "html": "In 1584 the <strong>Duke of Parma</strong> advanced, William of Orange was murdered, and Spain allied with Catholic France at <strong>Joinville</strong>. Elizabeth signed the <strong>1585 Treaty of Nonsuch</strong>, sending 7,400 soldiers.",
-            "spoken": "By 1584, indirect aid collapsed and forced direct military intervention. <short pause> In 1584 the Duke of Parma advanced, William of Orange was murdered, and Spain allied with Catholic France at Joinville . Elizabeth signed the 1585 Treaty of Nonsuch , sending 7,400 soldiers.",
-            "paired_prose_hash": "78e5cfcbe2",
-            "connective": "By 1584, indirect aid collapsed and forced direct military intervention.",
+            "stat": "1584–85: Orange Dead & Antwerp Lost to Parma",
+            "html": "As Spain backed plots against Elizabeth, the <strong>Duke of Parma</strong> retook Dutch towns, <strong>William of Orange</strong> was assassinated in 1584, and <strong>Antwerp</strong> fell in 1585—leaving indirect aid broken.",
+            "spoken": "By 1585, indirect English aid could no longer hold Spain back. <short pause> As Spain backed plots against Elizabeth, the Duke of Parma retook Dutch towns, William of Orange was assassinated in 1584, and Antwerp fell in 1585—leaving indirect aid broken.",
+            "connective": "By 1585, indirect English aid could no longer hold Spain back.",
             "svgConfig": {
               "type": "pact",
-              "leftTitle": "Elizabeth I",
-              "leftRole": "Treaty of Nonsuch",
-              "leftNeed": "Fears Joinville pact",
-              "leftGive": "Sends 7,400 troops",
-              "rightTitle": "Dutch Rebels",
-              "rightRole": "Dutch Protestants",
-              "rightNeed": "Orange slain (1584)",
-              "rightGive": "Fight Parma’s army",
+              "leftTitle": "Dutch Revolt",
+              "leftRole": "Faltering by 1585",
+              "leftNeed": "Orange killed (1584)",
+              "leftGive": "Antwerp falls (1585)",
+              "rightTitle": "Elizabeth I",
+              "rightRole": "Indirect Aid Failed",
+              "rightNeed": "Fears Parma on coast",
+              "rightGive": "Faces direct war choice",
               "centerLabel": "1585",
-              "bottomNote": "Aug 1585: Nonsuch pledged 7,400 English troops to Flanders"
+              "bottomNote": "1585: Indirect loans could no longer stop Spanish victory in Flanders"
             }
           },
           {
             "badge": "⚡ Outcome",
             "isOutcome": true,
-            "heading": "Undeclared Cold War Turns Hot",
-            "date": "Late 1585",
+            "heading": "Brink of Open War",
+            "date": "Mid-1585",
             "img": "/images/eee/kt2/siege_of_antwerp_1585_banner.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Philip II Ordered Plans for the Invasion Armada",
-            "html": "Garrisoning Dutch ports under <strong>Robert Dudley</strong> crossed Spain’s final red line. Treating the <strong>Treaty of Nonsuch</strong> as open war, <strong>Philip II</strong> began building a Catholic Armada to invade England.",
-            "spoken": "Sending an English army into Flanders meant open war with Spain. <short pause> Garrisoning Dutch ports under Robert Dudley crossed Spain’s final red line. Treating the Treaty of Nonsuch as open war, Philip II began building a Catholic Armada to invade England.",
-            "connective": "Sending an English army into Flanders meant open war with Spain.",
+            "stat": "Rivalry Pushed England & Spain to Direct War",
+            "html": "Fifteen years of <strong>political, religious, and commercial rivalry</strong> plus <strong>privateering</strong> and Dutch collapse forced Elizabeth in 1585 to choose between abandoning Flanders or open war.",
+            "spoken": "By mid-1585, indirect rivalry had reached breaking point. <short pause> Fifteen years of political, religious, and commercial rivalry plus privateering and Dutch collapse forced Elizabeth in 1585 to choose between abandoning Flanders or open war.",
+            "connective": "By mid-1585, indirect rivalry had reached breaking point.",
             "svgConfig": {
               "type": "flow",
-              "kicker": "LATE 1585 • COLD WAR TURNS TO OPEN WAR",
+              "kicker": "1569–1585 • RIVALRY REACHES BREAKING POINT",
               "steps": [
                 {
-                  "label": "Dutch Ports",
-                  "sub1": "Dudley garrisons",
-                  "sub2": "rebel towns",
-                  "fill": "#eff6ff",
-                  "stroke": "#1d4ed8"
-                },
-                {
-                  "label": "Final Red Line",
-                  "sub1": "Nonsuch seen as",
-                  "sub2": "act of war",
+                  "label": "Sea Raids",
+                  "sub1": "Drake seizes",
+                  "sub2": "£400k & knighthood",
                   "fill": "#fffbeb",
                   "stroke": "#d97706"
                 },
                 {
-                  "label": "Armada Ordered",
-                  "sub1": "Philip II plans",
-                  "sub2": "Catholic fleet",
+                  "label": "Flanders Falls",
+                  "sub1": "Parma retakes",
+                  "sub2": "Antwerp (1585)",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                },
+                {
+                  "label": "Open Choice",
+                  "sub1": "Indirect aid fails;",
+                  "sub2": "direct war looms",
                   "fill": "#fef2f2",
                   "stroke": "#dc2626"
                 }
@@ -11708,20 +11694,20 @@ export default {
             }
           }
         ],
-        "takeaway": "Years of Atlantic privateering, Drake’s £400,000 voyage, and Parma’s reconquest of Flanders forced Elizabeth into the 1585 Treaty of Nonsuch and war with Spain.",
-        "spokenTakeaway": "Here is the big story in one sentence. <short pause> Years of Atlantic privateering, Drake’s 400,000 pounds voyage, and Parma’s reconquest of Flanders forced Elizabeth into the 1585 Treaty of Nonsuch and war with Spain.",
+        "takeaway": "Political and religious rivalry in the Netherlands, New World privateering under Francis Drake, and Parma’s 1585 Dutch advances pushed England and Spain to the brink of war.",
+        "spokenTakeaway": "Here is the big story in one sentence. <short pause> Political and religious rivalry in the Netherlands, New World privateering under Francis Drake, and Parma’s 1585 Dutch advances pushed England and Spain to the brink of war.",
         "vocab": [
           [
-            "1. Privateer",
-            "Armed merchant captain backed by the Crown to raid enemy shipping."
+            "1. Spanish Netherlands",
+            "Provinces across the Channel ruled by Philip II of Spain."
           ],
           [
-            "2. Spanish Fury",
-            "Brutal 1576 sack of Antwerp by unpaid mutinous Spanish soldiers."
+            "2. Privateering",
+            "State-licensed raiding of enemy shipping without open war."
           ],
           [
-            "3. Treaty of Nonsuch",
-            "August 1585 pact pledging 7,400 English troops to aid Dutch rebels."
+            "3. Golden Hind",
+            "Drake’s flagship that brought back £400,000 in 1580."
           ]
         ]
       },
@@ -11747,186 +11733,182 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Which devout Catholic monarch ruled the vast Spanish Empire and was formerly married to Queen Mary I?",
+            "question": "Which devout Catholic monarch ruled the Spanish Empire and the Spanish Netherlands in the 1570s?",
             "answer": "King Philip II",
-            "explanation": "Philip II regarded the defence and expansion of Catholic Christendom as his sacred mission."
+            "explanation": "Philip II ruled Spain and the Netherlands, viewing himself as a champion of Catholic Europe."
           },
           {
             "stage": 2,
-            "question": "In which New World port in September 1568 did Spanish naval forces attack an English trading expedition led by Hawkins and Drake?",
-            "answer": "San Juan de Ulúa",
-            "explanation": "The Spanish surprise attack destroyed several English ships, sparking a lifelong vendetta."
+            "question": "Why did commercial rivalry between England and Spain sharpen in the New World?",
+            "answer": "Spain barred foreign merchants from its American colonies without a royal licence",
+            "explanation": "Spain protected its American trade monopoly strictly, locking out unlicensed English merchants."
           },
           {
             "stage": 3,
-            "question": "How much plunder did Francis Drake bring back to England aboard the Golden Hind in September 1580?",
-            "answer": "£400,000 in plunder",
-            "explanation": "Drake's plunder exceeded the Crown's entire ordinary annual revenue, permanently enriching Elizabeth."
+            "question": "In which year did Francis Drake depart on his secret voyage around the world?",
+            "answer": "1577",
+            "explanation": "Drake left in 1577 on a secret expedition backed by Elizabeth and leading councillors."
           },
           {
             "stage": 4,
-            "question": "What was the name of Francis Drake's flagship, renamed at the Straits of Magellan in honour of Sir Christopher Hatton?",
-            "answer": "The Golden Hind",
-            "explanation": "Drake renamed the Pelican the Golden Hind before sailing up the western coast of South America."
+            "question": "Which Iberian kingdom and Atlantic war fleet did King Philip II seize in 1580?",
+            "answer": "Portugal",
+            "explanation": "Seizing Portugal in 1580 gave Philip II Lisbon’s deep Atlantic harbour and powerful warships."
           },
           {
             "stage": 5,
-            "question": "Which brilliant general recaptured Antwerp in August 1585, pushing the Dutch Revolt to the verge of collapse?",
+            "question": "Which skilled Spanish commander steadily recaptured Dutch rebel towns between 1581 and 1585?",
             "answer": "The Duke of Parma",
-            "explanation": "Spanish soldiers murdered over 7,000 civilians and burned Antwerp's commercial district."
+            "explanation": "Parma’s veteran Spanish army pushed Dutch Protestant forces back across the Low Countries."
           },
           {
             "stage": 1,
-            "question": "What name was given to Dutch Protestant privateers who operated against Spanish shipping from English ports until 1572?",
-            "answer": "Sea Beggars",
-            "explanation": "Elizabeth sheltered Sea Beggars until 1572, when their expulsion triggered the Dutch capture of Brill."
+            "question": "Which port in the Spanish Netherlands handled most of England’s woollen cloth exports?",
+            "answer": "Antwerp",
+            "explanation": "English merchants relied on Antwerp to sell woollen cloth across European markets."
           },
           {
             "stage": 2,
-            "question": "What name was given to the brutal November 1576 sack of Antwerp by mutinous unpaid Spanish soldiers?",
-            "answer": "The Spanish Fury",
-            "explanation": "In November 1576 unpaid Spanish troops rampaged through Antwerp in the Spanish Fury, uniting Dutch provinces against Madrid."
+            "question": "Which two English captains were ambushed by Spanish warships in 1568, sparking privateering revenge?",
+            "answer": "John Hawkins and Francis Drake",
+            "explanation": "The 1568 Spanish ambush turned Hawkins and Drake into fierce enemies of Spain."
           },
           {
             "stage": 3,
-            "question": "Which English sea captain sailed the Golden Hind into the Pacific Ocean in 1577–80 to raid Spanish treasure?",
-            "answer": "Francis Drake",
-            "explanation": "Francis Drake sailed around the globe in 1577–80, raiding Spanish ports and returning £400,000 of treasure."
+            "question": "What was the name of Francis Drake’s flagship during his 1577–80 global voyage?",
+            "answer": "Golden Hind",
+            "explanation": "Drake sailed the Golden Hind into the Pacific and back to Plymouth in 1580."
           },
           {
             "stage": 4,
-            "question": "How did Elizabeth publicly defy Philip II aboard the Golden Hind in April 1581?",
-            "answer": "She publicly knighted Francis Drake",
-            "explanation": "Philip demanded Drake be executed as a pirate; knighting him on deck proved Elizabeth backed privateering."
+            "question": "What did Philip II demand after Drake returned from the Pacific in 1580?",
+            "answer": "That Elizabeth return the stolen silver and execute Drake as a pirate",
+            "explanation": "Philip II treated Drake as a common pirate and demanded his execution."
           },
           {
             "stage": 5,
-            "question": "What secret alliance was signed between King Philip II of Spain and the French Catholic League in December 1584?",
-            "answer": "The Treaty of Joinville",
-            "explanation": "The Treaty of Joinville united French and Spanish Catholic resources against Protestant England."
+            "question": "Which Dutch Protestant leader was assassinated in 1584, weakening rebel resistance?",
+            "answer": "William of Orange",
+            "explanation": "William of Orange’s death in 1584 left the Dutch Protestant revolt faltering."
           }
         ]
       },
       "teacher_notes": {
-        "primer": "This lesson details the transition from cold war to open conflict with Spain, focusing on the deterioration of relations and English direct involvement in the Netherlands via the Treaty of Nonsuch.",
+        "primer": "This lesson examines how English direct involvement in the Netherlands under Robert Dudley and Francis Drake’s 1587 raid on Cadiz turned indirect tension into open war with Spain by 1588.",
         "objectives": [
           {
-            "objective": "Explain and evaluate Dudley’s Campaign in the Netherlands (DEC 1585–1586): Robert Dudley, Governor-General, Duke of Parma.",
-            "primer": "Direct students to paragraphs [1.1]–[1.2]. Focus on Robert Dudley, Governor-General, and Duke of Parma.",
-            "question": "Why did Dudley’s title of Governor-General anger both Queen and Dutch?"
+            "objective": "Explain the Treaty of Nonsuch (1585): English direct involvement in the Netherlands, 7,400 soldiers, Robert Dudley.",
+            "primer": "Direct students to paragraphs [1.1]–[1.2]. Focus on how Nonsuch crossed the line into open confrontation.",
+            "question": "Why did Elizabeth send Robert Dudley to the Netherlands in 1585?"
           },
           {
-            "objective": "Explain and evaluate Treachery at Deventer and Zutphen (1586–JAN 1587): Zutphen, Rowland Yorke, Deventer.",
-            "primer": "Direct students to paragraphs [2.1]–[2.2]. Focus on Zutphen, Rowland Yorke, and Deventer.",
-            "question": "How did betrayals at Deventer and Zutphen undermine Dudley’s campaign?"
+            "objective": "Explain the actions of Robert Dudley (1586): Governor-General title, clashing goals, underfunding.",
+            "primer": "Direct students to paragraphs [2.1]–[2.2]. Focus on why Elizabeth and Dudley clashed over Dutch independence vs freedoms.",
+            "question": "Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?"
           },
           {
-            "objective": "Explain and evaluate Drake’s Raid on Cadiz (1587) (APRIL 1587): Cadiz, ‘Singeing the King of Spain’s Beard’, 30 Spanish ships.",
-            "primer": "Direct students to paragraphs [3.1]–[3.2]. Focus on Cadiz, ‘Singeing the King of Spain’s Beard’, and 30 Spanish ships.",
-            "question": "How did Drake’s raid on Cadiz disrupt Spain’s invasion preparations?"
+            "objective": "Evaluate limited success in the Netherlands (1586–1587): Duke of Parma, Anglo-Dutch disputes, holding Ostend.",
+            "primer": "Direct students to paragraphs [3.1]–[3.2]. Keep focus on why military gains were limited while Ostend mattered strategically.",
+            "question": "Why did English involvement in the Netherlands achieve limited military success?"
           },
           {
-            "objective": "Explain and evaluate Spanish Plans & Preparations for the Armada (1587–EARLY 1588): barrel staves, Duke of Medina Sidonia, seasickness.",
-            "primer": "Direct students to paragraphs [4.1]–[4.2]. Focus on barrel staves, Duke of Medina Sidonia, and seasickness.",
-            "question": "Why did burned barrel staves and Santa Cruz’s death weaken the fleet?"
+            "objective": "Explain Drake’s Raid on Cadiz (1587): ‘Singeing the King of Spain’s beard’, 30 ships, naval stores.",
+            "primer": "Direct students to paragraphs [4.1]–[4.2]. Focus on the audacity and physical destruction of the strike.",
+            "question": "How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?"
           },
           {
-            "objective": "Explain and evaluate The Armada Sets Sail (MAY–JULY 1588): 130 ships, Calais, Dutch flyboats.",
-            "primer": "Direct students to paragraphs [5.1]–[5.2]. Focus on 130 ships, Calais, and Dutch flyboats.",
-            "question": "What fatal flaw undermined Philip II’s plan to link Sidonia and Parma?"
+            "objective": "Evaluate the One-Year Delay & Outbreak of War (1587–1588): rebuilding Spain’s fleet, English naval readiness.",
+            "primer": "Direct students to paragraphs [5.1]–[5.2]. Connect Dutch intervention and Cadiz directly to 1588.",
+            "question": "Why was delaying the Armada by a year so important for England?"
           }
         ],
-        "source_context": "Contemporary engraving of Drake’s audacious preemptive strike on Cadiz harbour in April 1587, destroying thirty Spanish warships and burning thousands of tons of seasoned oak barrel staves. Hinge Question: How does Source A illustrate why Drake’s raid on Cadiz delayed the launch of the Spanish Armada by over twelve months?",
+        "source_context": "Contemporary illustration of English warships attacking Spanish shipping at Cadiz (1587). Class Discussion: Why did Drake’s pre-emptive attack inside a Spanish harbour boost English morale and delay the Armada?",
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Leicester in the Netherlands, Deventer & Raid on Cadiz (Stages 1–3) (50 mins)",
-            "focus": "Leicester in the Netherlands, Deventer & Raid on Cadiz (Stages 1–3)",
+            "title": "Lesson 1: Nonsuch & Robert Dudley in the Netherlands (Stages 1–3) (50 mins)",
+            "focus": "Nonsuch & Robert Dudley in the Netherlands (Stages 1–3)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "activity": "Complete the spaced Do Now retrieving Philip II’s rule, the 1568 clash at San Juan de Ulúa, Drake’s 1577–80 circumnavigation, the 1584 Treaty of Joinville, and the August 1585 Treaty of Nonsuch from KT 2.2.",
-                "instruction": "Complete the spaced Do Now retrieving Philip II’s rule, the 1568 clash at San Juan de Ulúa, Drake’s 1577–80 circumnavigation, the 1584 Treaty of Joinville, and the August 1585 Treaty of Nonsuch from KT 2.2."
+                "activity": "Complete the spaced Do Now retrieving Philip II, Antwerp, privateering, the Golden Hind, and Parma from Lesson 6.",
+                "instruction": "Complete the spaced Do Now retrieving Philip II, Antwerp, privateering, the Golden Hind, and Parma from Lesson 6."
               },
               {
-                "phase": "Phase 2: Teacher Exposition & Context (15 mins)",
+                "phase": "Phase 2: Teacher Exposition (15 mins)",
                 "time": "15m",
                 "label": "Teacher Exposition",
-                "activity": "Explain why English intervention in the Netherlands stumbled between 1585 and 1587 while Drake’s naval strike bought England crucial time: Robert Dudley accepting ‘Governor-General’ (January 1586), Sir William Stanley’s Catholic defection at Deventer and Rowland York’s betrayal of Zutphen Fort, and Drake’s April 1587 raid on Cadiz.",
-                "instruction": "Explain why English intervention in the Netherlands stumbled between 1585 and 1587 while Drake’s naval strike bought England crucial time: Robert Dudley accepting ‘Governor-General’ (January 1586), Sir William Stanley’s Catholic defection at Deventer and Rowland York’s betrayal of Zutphen Fort, and Drake’s April 1587 raid on Cadiz."
+                "activity": "Explain how the 1585 Treaty of Nonsuch moved England into direct military involvement and why Robert Dudley’s Dutch expedition struggled.",
+                "instruction": "Explain how the 1585 Treaty of Nonsuch moved England into direct military involvement and why Robert Dudley’s Dutch expedition struggled."
               },
               {
-                "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
+                "phase": "Phase 3: Shared Reading & Spine Stages 1–3 (17 mins)",
                 "time": "17m",
                 "label": "Shared Reading & Spine",
-                "activity": "Read Stages 1–3 and complete Workbook Verso Spine boxes 1–3, noting how burning ~30 warships at Cadiz (“Singeing the King of Spain’s Beard”) delayed Philip II’s Armada by a year.",
-                "instruction": "Read Stages 1–3 and complete Workbook Verso Spine boxes 1–3, noting how burning ~30 warships at Cadiz (“Singeing the King of Spain’s Beard”) delayed Philip II’s Armada by a year."
+                "activity": "Read Stages 1–3 and complete Workbook Verso Spine boxes 1–3, tracing Nonsuch, Governor-General, underfunding, and Ostend.",
+                "instruction": "Read Stages 1–3 and complete Workbook Verso Spine boxes 1–3, tracing Nonsuch, Governor-General, underfunding, and Ostend."
               },
               {
-                "phase": "Phase 4: Hinge Diagnostic & Source Scrutiny (10 mins)",
+                "phase": "Phase 4: Guided Source Enquiry (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
-                "activity": "Compare Source B (1585 Treaty of Nonsuch terms) with Source C (Elizabeth’s furious 10 February 1586 letter read before the Dutch Estates-General) to diagnose why limited war aims undermined Leicester.",
-                "instruction": "Compare Source B (1585 Treaty of Nonsuch terms) with Source C (Elizabeth’s furious 10 February 1586 letter read before the Dutch Estates-General) to diagnose why limited war aims undermined Leicester."
+                "label": "Source Enquiry",
+                "activity": "Examine Sources B and C on the Treaty of Nonsuch and Elizabeth’s rebuke to Dudley.",
+                "instruction": "Examine Sources B and C on the Treaty of Nonsuch and Elizabeth’s rebuke to Dudley."
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Burned Barrel Staves, Armada Flaws & Paper 2 B4 Essay (Stages 4–5) (50 mins)",
-            "focus": "Burned Barrel Staves, Armada Flaws & Paper 2 B4 Essay (Stages 4–5)",
+            "title": "Lesson 2: Drake’s Raid on Cadiz & Outbreak of War (Stages 4–5) (50 mins)",
+            "focus": "Drake’s Raid on Cadiz & Outbreak of War (Stages 4–5)",
             "phases": [
               {
-                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "phase": "Phase 1: Quick 5 Recap (8 mins)",
                 "time": "8m",
-                "label": "Spaced Retrieval Starter",
-                "activity": "Spaced recall check on Flushing and Brielle, why Dudley’s Governor-General title enraged Elizabeth, betrayals at Deventer and Zutphen, and the April 1587 Cadiz raid.",
-                "instruction": "Spaced recall check on Flushing and Brielle, why Dudley’s Governor-General title enraged Elizabeth, betrayals at Deventer and Zutphen, and the April 1587 Cadiz raid."
+                "label": "Quick 5 Recap",
+                "activity": "Retrieve Treaty of Nonsuch, 7,400 troops, Governor-General, and Ostend.",
+                "instruction": "Retrieve Treaty of Nonsuch, 7,400 troops, Governor-General, and Ostend."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Sources C–E (17 mins)",
+                "phase": "Phase 2: Stages 4–5 & Sources A, D, E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 on Drake burning seasoned oak barrel staves off Cape St Vincent (rotting 1588 provisions in green wood), Admiral Santa Cruz’s death and Medina Sidonia’s reluctant appointment, and the fatal rendezvous flaw requiring deep-draught galleons to meet Parma’s 27,000 troops without a deep-water Dutch port, interrogating Sources A, D, and E.",
-                "instruction": "Read Stages 4–5 on Drake burning seasoned oak barrel staves off Cape St Vincent (rotting 1588 provisions in green wood), Admiral Santa Cruz’s death and Medina Sidonia’s reluctant appointment, and the fatal rendezvous flaw requiring deep-draught galleons to meet Parma’s 27,000 troops without a deep-water Dutch port, interrogating Sources A, D, and E."
+                "activity": "Read Stages 4–5 on Drake’s 1587 raid on Cadiz and the crucial one-year delay before 1588.",
+                "instruction": "Read Stages 4–5 on Drake’s 1587 raid on Cadiz and the crucial one-year delay before 1588."
               },
               {
                 "phase": "Phase 3: Edexcel Exam Practice (20 mins)",
                 "time": "20m",
                 "label": "Exam Writing",
-                "activity": "Timed Edexcel Paper 2 B4 practice: complete Q1(a)/(b) Describe features (Drake’s 1587 raid on Cadiz; English direct involvement in the Netherlands [4m]) and Q3 ‘The actions of Robert Dudley were the main reason for deteriorating relations with Spain in the years 1585–88.’ How far do you agree? [16m].",
-                "instruction": "Timed Edexcel Paper 2 B4 practice: complete Q1(a)/(b) Describe features (Drake’s 1587 raid on Cadiz; English direct involvement in the Netherlands [4m]) and Q3 ‘The actions of Robert Dudley were the main reason for deteriorating relations with Spain in the years 1585–88.’ How far do you agree? [16m]."
+                "activity": "Timed Edexcel Paper 2 B4 practice: Q1(a)/(b) Describe features (Drake and the raid on Cadiz; English direct involvement in the Netherlands) and Q3 on Robert Dudley’s actions.",
+                "instruction": "Timed Edexcel Paper 2 B4 practice: Q1(a)/(b) Describe features (Drake and the raid on Cadiz; English direct involvement in the Netherlands) and Q3 on Robert Dudley’s actions."
               },
               {
-                "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
+                "phase": "Phase 4: Consolidate & DIRT (5 mins)",
                 "time": "5m",
                 "label": "Consolidate & DIRT",
-                "activity": "DIRT check on Q3: ensure pupils evaluate Dudley’s Dutch campaign alongside Nonsuch itself, Drake’s Cadiz offensive, Mary Stuart’s February 1587 execution, and Philip II’s religious mission.",
-                "instruction": "DIRT check on Q3: ensure pupils evaluate Dudley’s Dutch campaign alongside Nonsuch itself, Drake’s Cadiz offensive, Mary Stuart’s February 1587 execution, and Philip II’s religious mission."
+                "activity": "DIRT check on Q3: ensure essays weigh Dudley’s actions against Nonsuch itself, Drake’s Cadiz raid, and Mary Stuart’s execution.",
+                "instruction": "DIRT check on Q3: ensure essays weigh Dudley’s actions against Nonsuch itself, Drake’s Cadiz raid, and Mary Stuart’s execution."
               }
             ]
           }
         },
-        "curriculum_link": "Key Topic 2.3: Outbreak of war with Spain, 1585–88 — Leicester's campaign in the Netherlands, Zutphen and Deventer, Drake's April 1587 raid on Cadiz ('singeing the King of Spain's beard'), and Armada preparations (Edexcel Paper 2 Demand: 4m Features & 12m Explain why).",
-        "hinge_question": "Why did Drake's April 1587 raid on Cadiz and Cape St Vincent damage the Spanish Armada far beyond the twelve months' delay it caused?",
-        "hinge_guidance": "Look beyond the headline destruction of ~30 ships in Cadiz harbour: strong GCSE answers highlight that off Cape St Vincent Drake burned Spain's stockpiles of seasoned oak barrel staves and hoops. Forced to use damp, unseasoned green pine for casks, the 1588 Armada sailed with leaky barrels whose water soured and food rotted at sea, weakening Spanish crews before and during the Channel battles.",
+        "curriculum_link": "Key Topic 2.3: Outbreak of war with Spain, 1585–88 — English direct involvement in the Netherlands and the actions of Robert Dudley; Drake and the raid on Cadiz (Edexcel Paper 2 B4).",
+        "hinge_question": "Why was Drake’s 1587 raid on Cadiz so important even though it did not stop the Spanish Armada permanently?",
+        "hinge_guidance": "Strong GCSE answers explain that burning 30 warships and vital dockyard stores forced Philip II to pause invasion preparations and defend his coast, buying England twelve decisive months to build faster warships and prepare coastal defences.",
         "misconceptions": [
           {
-            "misconception": "Assuming Robert Dudley, Earl of Leicester, won decisive battlefield victories in the Netherlands between 1585 and 1587.",
-            "correction": "Leicester's expedition was chronically underfunded by Elizabeth, divided by his unauthorised acceptance of 'Governor-General' in January 1586, and damaged when Catholic officers Sir William Stanley and Rowland York betrayed Deventer and Zutphen fort to Parma in January 1587. Even so, Leicester kept Ostend and deep-water ports out of Parma's reach."
+            "misconception": "Assuming Robert Dudley won decisive land battles in the Netherlands.",
+            "correction": "Underfunded by Elizabeth and facing Parma’s stronger army, Dudley achieved limited military success, though holding Ostend denied Spain a deep-water port."
           },
           {
-            "misconception": "Thinking Drake's April 1587 raid on Cadiz was part of the August 1588 Channel battles against the Armada.",
-            "correction": "GCSE Exam Tip: Keep April 1587 ('singeing the King of Spain's beard' at Cadiz and Cape St Vincent) strictly separate from July–August 1588 (Plymouth, Calais fireships, and Gravelines). Cadiz was a pre-emptive strike in Spain that delayed the Armada from 1587 to 1588."
-          },
-          {
-            "misconception": "Believing the 130 ships of the Spanish Armada carried the main land army intended to conquer London on board from Lisbon.",
-            "correction": "Philip II's strategy required the Duke of Medina Sidonia's fleet to sail up the Channel and escort the Duke of Parma's 27,000 veteran troops across from Flanders in flat-bottomed barges—making a Channel rendezvous essential."
+            "misconception": "Confusing Drake’s 1587 Cadiz raid with the 1588 Channel battles.",
+            "correction": "Cadiz was a pre-emptive strike in Spain in spring 1587 that delayed the Armada until summer 1588."
           }
         ],
-        "send_adaptation": "Walk through the Visual Story Sheet with Studio Audio, emphasising the cause-and-effect link between Stage 3 (Cadiz harbour) and Stage 4 (burned oak barrel staves -> rotten food in 1588). Have learners complete the Workbook Verso 5-Stage Spine to secure the exact 1585 -> 1586 -> April 1587 -> July 1588 timeline.",
-        "stretch_challenge": "To what extent were the failures of Leicester's Dutch campaign (1585–87) the fault of Leicester's leadership rather than Elizabeth's refusal to fund a decisive war against Philip II?"
+        "send_adaptation": "Walk through the Visual Story Sheet with Studio Audio, linking Nonsuch (1585) -> Dudley’s limits (1586–87) -> Cadiz (1587) -> one-year breathing space.",
+        "stretch_challenge": "How far were the limited results of English involvement in the Netherlands caused by Elizabeth’s caution rather than Robert Dudley’s leadership?"
       },
       "video": [
         {
@@ -12132,27 +12114,27 @@ export default {
       "vocab": [
         {
           "term": "Treaty of Nonsuch",
-          "definition": "The August 1585 alliance pledging 7,400 English soldiers under Robert Dudley to aid Dutch Protestant rebels."
+          "definition": "August 1585 pact committing 7,400 English soldiers under Robert Dudley to aid Dutch Protestant rebels."
         },
         {
           "term": "Robert Dudley",
-          "definition": "Earl of Leicester appointed to command English forces in the Netherlands, who angered Elizabeth in 1586."
+          "definition": "Earl of Leicester appointed to command English forces in the Netherlands, who clashed with Elizabeth over war aims."
+        },
+        {
+          "term": "Governor-General",
+          "definition": "Supreme Dutch title Dudley accepted in 1586 without permission, infuriating Elizabeth."
         },
         {
           "term": "Ostend",
-          "definition": "Strategic deep-water Channel port held by Dudley’s forces against the Duke of Parma."
-        },
-        {
-          "term": "Duke of Parma",
-          "definition": "Philip II’s brilliant Spanish army commander in the Netherlands."
+          "definition": "Deep-water Channel port denied to the Duke of Parma by Dudley’s garrisons in 1586–87."
         },
         {
           "term": "Cadiz",
-          "definition": "Major Spanish naval port raided by Francis Drake in April 1587, destroying 30 ships."
+          "definition": "Fortified Spanish naval port raided by Francis Drake in April 1587, destroying 30 ships."
         },
         {
           "term": "Singeing the King’s Beard",
-          "definition": "Popular nickname for Drake’s bold 1587 raid on Cadiz that delayed the Armada by a year."
+          "definition": "Popular phrase for Drake’s 1587 raid on Cadiz that delayed the Spanish Armada by one year."
         }
       ],
       "narrative_blocks": [
@@ -12160,9 +12142,9 @@ export default {
           "stage": 1,
           "act": 1,
           "type": "narrative",
-          "title": "Treaty of Nonsuch & Direct Intervention (1585)",
-          "theme_heading": "The Treaty of Nonsuch: Leicester's Expedition and the Defence of Flushing (1585–1586)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tensions with Spain reached breaking point in August 1585 when England signed the **Treaty of Nonsuch** with Dutch Protestant rebels. For the first time, Elizabeth committed direct English involvement in the Netherlands rather than quiet loans. She promised to fund 7,400 English soldiers to fight Spanish rule alongside the Dutch.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To lead this expedition, Elizabeth sent her trusted favourite **Robert Dudley**, Earl of Leicester, in late 1585. Philip II treated the Treaty of Nonsuch as an open act of war and seized English merchant ships in Spanish ports. Years of indirect sea raiding had now turned into direct military confrontation.</p>",
+          "title": "The Treaty of Nonsuch",
+          "theme_heading": "Crossing the Line: The Treaty of Nonsuch and Direct Intervention (1585)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tensions with Spain reached breaking point in August 1585 when England signed the **Treaty of Nonsuch** with Dutch Protestant rebels. With Spanish armies advancing across the Low Countries, Elizabeth finally committed English **direct involvement** in the **Netherlands** rather than quiet loans. She agreed to pay for **7,400 English soldiers** to fight Spanish rule alongside the rebels.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To command this expedition, Elizabeth sent her trusted favourite **Robert Dudley**, Earl of Leicester, later in 1585. **King Philip II** treated the Treaty of Nonsuch as an open act of war and immediately seized English merchant ships in Spanish ports. Years of indirect sea raiding had now turned into direct military confrontation.</p>",
           "level_4": "In December 1585, the Earl of Leicester led 7,000 troops to the Netherlands. He angered Elizabeth by accepting the title of Governor-General, creating friction between England and the Dutch.",
           "sources": [
             {
@@ -12189,7 +12171,7 @@ export default {
               "question": "What can you infer from Source A regarding the strategic significance of Drake's pre-emptive raid on Cadiz in 1587?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tensions with Spain reached breaking point in August 1585 when England signed the **Treaty of Nonsuch** with Dutch Protestant rebels. For the first time, Elizabeth committed direct English involvement in the Netherlands rather than quiet loans. She promised to fund 7,400 English soldiers to fight Spanish rule alongside the Dutch.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To lead this expedition, Elizabeth sent her trusted favourite **Robert Dudley**, Earl of Leicester, in late 1585. Philip II treated the Treaty of Nonsuch as an open act of war and seized English merchant ships in Spanish ports. Years of indirect sea raiding had now turned into direct military confrontation.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tensions with Spain reached breaking point in August 1585 when England signed the **Treaty of Nonsuch** with Dutch Protestant rebels. With Spanish armies advancing across the Low Countries, Elizabeth finally committed English **direct involvement** in the **Netherlands** rather than quiet loans. She agreed to pay for **7,400 English soldiers** to fight Spanish rule alongside the rebels.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To command this expedition, Elizabeth sent her trusted favourite **Robert Dudley**, Earl of Leicester, later in 1585. **King Philip II** treated the Treaty of Nonsuch as an open act of war and immediately seized English merchant ships in Spanish ports. Years of indirect sea raiding had now turned into direct military confrontation.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tensions with Spain reached breaking point in December 1585 when direct English involvement in the Netherlands began. **Robert Dudley**, Earl of Leicester, landed with 7,000 troops after England garrisoned **Flushing and Brielle**. Within weeks, Dudley’s rash ambition infuriated Elizabeth when he accepted the title **Governor-General** without royal permission.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Furious at being committed so deeply while still hoping for diplomacy, Elizabeth publicly humiliated Dudley and kept his expeditionary force short of pay and supplies. Hungry English troops clashed with Dutch merchants over coastal trade bans. Even so, Dudley’s garrisons prevented the **Duke of Parma** from seizing deep-water Ostend—just as Dudley would later command England’s land camp at Tilbury in 1588.</p>"
@@ -12197,15 +12179,16 @@ export default {
           "act_title": "Stage 1: Dudley’s Campaign in the Netherlands — Why did Dudley’s title of Governor-General anger both Queen and Dutch?",
           "image": "/images/eee/kt2/robert_dudley_leicester_waddesdon.jpg",
           "image_alt": "Sixteenth-century oil portrait attributed to Steven van der Meulen of Robert Dudley, 1st Earl of Leicester, wearing a gold-striped white doublet and Order of the Garter insignia",
-          "caption": "Robert Dudley, 1st Earl of Leicester (c. 1564, Waddesdon Manor): Commander of England’s 1585 Dutch expeditionary force who infuriated Elizabeth by accepting the title Governor-General of the United Provinces."
+          "caption": "Robert Dudley, 1st Earl of Leicester (c. 1564, Waddesdon Manor): Commander of England’s 1585 Dutch expeditionary force who infuriated Elizabeth by accepting the title Governor-General of the United Provinces.",
+          "heading": "THE TREATY OF NONSUCH AND DIRECT INVOLVEMENT (1585)"
         },
         {
           "stage": 2,
           "act": 2,
           "type": "narrative",
-          "title": "Dudley’s Campaign & Clashing Aims (1585–86)",
-          "theme_heading": "Disaster in the Low Countries: Zutphen, Desertions and Leicester's Resignation (1586–1587)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From the outset, **the actions of Robert Dudley** in the Netherlands went badly wrong. In January 1586, Dudley accepted the supreme Dutch title of **Governor-General** without Elizabeth’s permission. Elizabeth was furious, believing the title implied she claimed rule over Spanish territory while she still hoped to negotiate peace with Philip II.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Even deeper **deteriorating relations** grew from their clashing aims in the Netherlands. Dudley wanted to end Spanish rule completely and make the provinces independent. Elizabeth only wanted Spain to restore Dutch freedoms while remaining under Spanish rule—so she starved Dudley of money and supplies, leaving his unpaid English troops demoralised.</p>",
+          "title": "Dudley and Clashing War Aims",
+          "theme_heading": "Divided Command: Robert Dudley’s Actions and Clashing Aims (1585–1586)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From the outset, **the actions of Robert Dudley** in the Netherlands damaged trust at home and caused **deteriorating relations** with Spain. In 1586, Dudley accepted the supreme Dutch title of **Governor-General** without Elizabeth’s permission. Elizabeth was furious because the title implied she was claiming rule over Spanish lands while still hoping to negotiate peace.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Deeper **deteriorating relations with Spain** and internal division grew from their clashing goals. Dudley wanted to expel Spain completely and make the Netherlands an independent Protestant state. Elizabeth only wanted Spain to restore traditional Dutch freedoms under Spanish rule, so she starved Dudley’s army of money and supplies, leaving his unpaid troops demoralised.</p>",
           "level_4": "The English campaign suffered from lack of funds and poor leadership. At Zutphen, Sir Philip Sidney was killed, and the betrayal of Deventer to Spain destroyed English credibility, forcing Leicester's recall.",
           "sources": [
             {
@@ -12233,7 +12216,7 @@ export default {
               "studio_voice_label": "Terms of the Anglo-Dutch Treaty…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From the outset, **the actions of Robert Dudley** in the Netherlands went badly wrong. In January 1586, Dudley accepted the supreme Dutch title of **Governor-General** without Elizabeth’s permission. Elizabeth was furious, believing the title implied she claimed rule over Spanish territory while she still hoped to negotiate peace with Philip II.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Even deeper **deteriorating relations** grew from their clashing aims in the Netherlands. Dudley wanted to end Spanish rule completely and make the provinces independent. Elizabeth only wanted Spain to restore Dutch freedoms while remaining under Spanish rule—so she starved Dudley of money and supplies, leaving his unpaid English troops demoralised.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From the outset, **the actions of Robert Dudley** in the Netherlands damaged trust at home and caused **deteriorating relations** with Spain. In 1586, Dudley accepted the supreme Dutch title of **Governor-General** without Elizabeth’s permission. Elizabeth was furious because the title implied she was claiming rule over Spanish lands while still hoping to negotiate peace.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Deeper **deteriorating relations with Spain** and internal division grew from their clashing goals. Dudley wanted to expel Spain completely and make the Netherlands an independent Protestant state. Elizabeth only wanted Spain to restore traditional Dutch freedoms under Spanish rule, so she starved Dudley’s army of money and supplies, leaving his unpaid troops demoralised.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Setbacks and treason soon wrecked Dudley’s authority as **Governor-General of the Low Countries**. In a skirmish outside **Zutphen** in September 1586, popular Protestant courtier **Sir Philip Sidney** was mortally wounded. Far worse followed in January 1587 when two Catholic officers trusted by Dudley—Sir William Stanley and Rowland Yorke—defected with their men to Spain.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Stanley handed over the key town of **Deventer**, while Yorke surrendered Zutphen fort straight to the Duke of Parma. Coming amid rumours that Elizabeth was holding secret peace talks with Madrid behind Dutch backs, these betrayals poisoned Anglo-Dutch trust. Outnumbered by Parma’s 30,000 veterans, a discredited Dudley was recalled to England for good in late 1587.</p>"
@@ -12241,15 +12224,16 @@ export default {
           "act_title": "Stage 2: Treachery at Deventer and Zutphen — How did betrayals at Deventer and Zutphen undermine Dudley’s campaign?",
           "image": "/images/eee/kt2/sir_philip_sidney_npg.jpg",
           "image_alt": "Sixteenth-century portrait after Antonis Mor of English Protestant courtier-soldier Sir Philip Sidney wearing a steel gorget and slashed doublet",
-          "caption": "Sir Philip Sidney (after Antonis Mor, c. 1576, NPG 2096): Celebrated Protestant courtier-poet mortally wounded fighting Spanish forces outside Zutphen in autumn 1586 before Stanley and Yorke betrayed Zutphen fort and Deventer."
+          "caption": "Sir Philip Sidney (after Antonis Mor, c. 1576, NPG 2096): Celebrated Protestant courtier-poet mortally wounded fighting Spanish forces outside Zutphen in autumn 1586 before Stanley and Yorke betrayed Zutphen fort and Deventer.",
+          "heading": "THE ACTIONS OF ROBERT DUDLEY AND CLASHING WAR AIMS (1586)"
         },
         {
           "stage": 3,
           "act": 3,
           "type": "narrative",
-          "title": "Setbacks, Defections & Holding Ostend (1586–87)",
-          "theme_heading": "Setbacks in the Netherlands: Dudley, Defections and Holding Ostend (1585–1587)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Underfunded and outnumbered by the Spanish **Duke of Parma**, Dudley’s army could only disrupt Spanish forces rather than defeat them. Worse still, two English commanders—William Stanley and Rowland Yorke—defected to Spain, handing over key Dutch positions. Those betrayals wrecked trust between English soldiers and Dutch rebel leaders.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Rumours that Elizabeth was holding secret peace talks with Spain angered Dutch allies even more, and Dudley returned home in late 1587. Even so, Dudley achieved one vital success: his garrisons stopped the Duke of Parma capturing the deep-water Channel port of **Ostend**, denying Spain a crucial future invasion base.</p>",
+          "title": "Setbacks in the Netherlands",
+          "theme_heading": "Stalemate in the Low Countries: Defections, Shortages, and Limited Gains (1586–1587)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Underfunded by Elizabeth and outnumbered by the Spanish **Duke of Parma**, Dudley’s expedition in the Netherlands achieved very little militarily between 1586 and 1587. Quarrels between English commanders and Dutch leaders weakened joint campaigns, and English soldiers lacked proper food, pay, and gunpowder. Unable to break Spanish armies in open battle, Dudley could only disrupt Parma’s advance.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Exhausted by political disputes and royal neglect, Dudley resigned his command and returned to England in 1587. Even so, his campaign still mattered strategically. English garrisons slowed Parma’s forces and stopped Spain capturing the deep-water Channel port of **Ostend**, denying Philip II a vital embarkation harbour for a future invasion of England.</p>",
           "level_4": "In April 1587, Drake attacked the fortified port of Cadiz in a daring pre-emptive strike. He destroyed 30 Spanish ships, famously boasting he had 'singed the King of Spain's beard'.",
           "image": "/images/drake_cadiz_1587.jpg",
           "image_alt": "Engraving depicting Sir Francis Drake's fleet attacking Spanish shipping in the Bay of Cadiz in April 1587",
@@ -12281,20 +12265,21 @@ export default {
               "studio_voice_label": "Queen Elizabeth I’s Furious Lett…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Underfunded and outnumbered by the Spanish **Duke of Parma**, Dudley’s army could only disrupt Spanish forces rather than defeat them. Worse still, two English commanders—William Stanley and Rowland Yorke—defected to Spain, handing over key Dutch positions. Those betrayals wrecked trust between English soldiers and Dutch rebel leaders.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Rumours that Elizabeth was holding secret peace talks with Spain angered Dutch allies even more, and Dudley returned home in late 1587. Even so, Dudley achieved one vital success: his garrisons stopped the Duke of Parma capturing the deep-water Channel port of **Ostend**, denying Spain a crucial future invasion base.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Underfunded by Elizabeth and outnumbered by the Spanish **Duke of Parma**, Dudley’s expedition in the Netherlands achieved very little militarily between 1586 and 1587. Quarrels between English commanders and Dutch leaders weakened joint campaigns, and English soldiers lacked proper food, pay, and gunpowder. Unable to break Spanish armies in open battle, Dudley could only disrupt Parma’s advance.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Exhausted by political disputes and royal neglect, Dudley resigned his command and returned to England in 1587. Even so, his campaign still mattered strategically. English garrisons slowed Parma’s forces and stopped Spain capturing the deep-water Channel port of **Ostend**, denying Philip II a vital embarkation harbour for a future invasion of England.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Since late 1585, Philip II had been assembling a vast invasion Armada across Iberian ports to overthrow Elizabeth. Determined to strike first, Elizabeth sent **Francis Drake** against Spain’s coast in spring 1587. On 19 April, the raid on **Cadiz** saw Drake lead twenty-four ships straight into fortified Cádiz harbour past stunned Spanish galleys.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Over three days of bombardment—famous as **‘Singeing the King of Spain’s beard’**—Drake burned or sank **30 Spanish ships** and wrecked dockyard stores. Sailing home past the Azores, he also captured the Portuguese treasure carrack **<em>San Felipe</em>**. Rebuilding lost ships forced Philip II to delay the Armada by roughly one full year—twelve months—until 1588.</p>"
           ],
-          "act_title": "Stage 3: Drake’s Raid on Cadiz (1587) — How did Drake’s raid on Cadiz disrupt Spain’s invasion preparations?"
+          "act_title": "Stage 3: Drake’s Raid on Cadiz (1587) — How did Drake’s raid on Cadiz disrupt Spain’s invasion preparations?",
+          "heading": "LIMITED SUCCESS IN THE NETHERLANDS (1586–1587)"
         },
         {
           "stage": 4,
           "act": 4,
           "type": "narrative",
-          "title": "Drake’s Raid on Cadiz (April 1587)",
-          "theme_heading": "Singeing the King of Spain’s Beard: Drake’s Raid on Cadiz Harbour (April 1587)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> While Dudley struggled in Flanders, Philip II spent 1586–87 assembling a huge invasion fleet—an Armada—across Spanish ports. Determined to strike first, Elizabeth ordered **Francis Drake** to attack Spain’s navy in spring 1587. Between 19 and 22 April, Drake sailed boldly straight into the fortified Spanish harbour of **Cadiz**.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over three days of daring fighting—famous as **‘Singeing the King of Spain’s beard’**—Drake destroyed **30 Spanish ships** and vast naval stores. After leaving Cadiz, Drake raided Spanish coastal ports and captured treasure ships returning from the Americas. His raid proved English seamanship could strike right inside Philip II’s own harbours.</p>",
+          "title": "Drake’s Raid on Cadiz",
+          "theme_heading": "Singeing the King of Spain’s Beard: Drake’s Raid on Cadiz (April 1587)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> While Dudley struggled in the Netherlands, **King Philip II** spent 1586–87 assembling a huge invasion fleet—an Armada—across Spanish ports. Determined to strike first, Elizabeth ordered **Francis Drake** to attack Spain’s navy in spring 1587. Sailing boldly straight into the fortified Spanish harbour of **Cadiz**, Drake caught Philip’s warships unprepared at anchor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over three days of daring fighting—famous as **‘Singeing the King of Spain’s beard’**—Drake destroyed **30 Spanish ships** and vast naval stores. After leaving Cadiz, Drake raided Spanish coastal ports and captured treasure ships returning from the Americas. His raid proved English seamanship could strike right inside Philip II’s own harbours.</p>",
           "level_4": "Drake's raid captured vast treasure and destroyed thousands of seasoned barrel staves, causing Spanish supplies to spoil. Crucially, the strike delayed the Armada by a full year, aiding English preparations.",
           "image": "/images/ark_royal.jpg",
           "image_alt": "Contemporary naval engraving of the English warship Ark Royal, flagship of Lord Howard of Effingham",
@@ -12326,20 +12311,21 @@ export default {
               "studio_voice_label": "Sir Francis Drake’s Dispatch to…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> While Dudley struggled in Flanders, Philip II spent 1586–87 assembling a huge invasion fleet—an Armada—across Spanish ports. Determined to strike first, Elizabeth ordered **Francis Drake** to attack Spain’s navy in spring 1587. Between 19 and 22 April, Drake sailed boldly straight into the fortified Spanish harbour of **Cadiz**.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over three days of daring fighting—famous as **‘Singeing the King of Spain’s beard’**—Drake destroyed **30 Spanish ships** and vast naval stores. After leaving Cadiz, Drake raided Spanish coastal ports and captured treasure ships returning from the Americas. His raid proved English seamanship could strike right inside Philip II’s own harbours.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> While Dudley struggled in the Netherlands, **King Philip II** spent 1586–87 assembling a huge invasion fleet—an Armada—across Spanish ports. Determined to strike first, Elizabeth ordered **Francis Drake** to attack Spain’s navy in spring 1587. Sailing boldly straight into the fortified Spanish harbour of **Cadiz**, Drake caught Philip’s warships unprepared at anchor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over three days of daring fighting—famous as **‘Singeing the King of Spain’s beard’**—Drake destroyed **30 Spanish ships** and vast naval stores. After leaving Cadiz, Drake raided Spanish coastal ports and captured treasure ships returning from the Americas. His raid proved English seamanship could strike right inside Philip II’s own harbours.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Sailing north from Cádiz toward Cape St Vincent, Drake inflicted hidden supply damage along Portugal’s coast. Landing parties burned huge stacks of **seasoned oak barrel staves** and **hoop iron for casks** meant to hold the Armada’s food and water. Forced to make hasty casks from damp green pine, Spanish crews later suffered leaky water barrels and rotting food.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Spanish leadership suffered another blow in February 1588 when veteran admiral Santa Cruz died suddenly in Lisbon. Still counting on meeting the **Duke of Parma** in Flanders, Philip appointed a loyal grand nobleman, the **Duke of Medina Sidonia**, to command. Though a capable organiser, Medina Sidonia suffered severe seasickness and lacked naval combat experience.</p>"
           ],
-          "act_title": "Stage 4: Spanish Plans & Preparations for the Armada — Why did burned barrel staves and Santa Cruz’s death weaken the fleet?"
+          "act_title": "Stage 4: Spanish Plans & Preparations for the Armada — Why did burned barrel staves and Santa Cruz’s death weaken the fleet?",
+          "heading": "DRAKE’S RAID ON CADIZ: SINGEING THE KING’S BEARD (1587)"
         },
         {
           "stage": 5,
           "act": 5,
           "type": "narrative",
-          "title": "A Vital Year’s Delay & Road to War (1587–88)",
-          "theme_heading": "The Enterprise of England: Medina Sidonia Assembles the Great Fleet at Lisbon (1588)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> **Drake and the raid on Cadiz** transformed the strategic balance in 1587. Because Drake destroyed warships, dockyard timber, and provisions, Spain had to halt building its invasion fleet to defend its own coastline. Rebuilding lost ships and replacing ruined supplies took enormous money, skilled shipwrights, and months of extra labour.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Drake’s raid did not stop Spain’s **outbreak of war**, yet it delayed the Spanish Armada by a year until 1588. That twelve-month breathing space gave Elizabeth vital time to build faster warships, train sailors, and prepare coastal defences. Combined with Dudley’s hold on Ostend, England entered 1588 far better prepared for invasion.</p>",
+          "title": "A Crucial One-Year Delay",
+          "theme_heading": "Buying Vital Time: How the Cadiz Raid Delayed the Armada (1587–1588)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> **Drake and the raid on Cadiz** transformed the balance of the **outbreak of war with Spain** in 1587. Because Drake burned warships, dockyard timber, and provisions, Spain had to halt building its invasion fleet to defend its own coastline. Replacing ruined ships and supplies demanded enormous treasure, skilled shipwrights, and months of extra labour.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Drake’s raid did not stop Spain’s **outbreak of war**, yet it delayed the **Spanish Armada** by one full year until 1588. That twelve-month breathing space gave Elizabeth vital time to build faster warships, train sailors, and fortify coastal defences. Combined with Dudley’s campaign in the Netherlands, England faced Spain’s 1588 invasion far better prepared.</p>",
           "level_4": "In May 1588, 130 Spanish ships sailed under Medina Sidonia to link with Parma's 27,000 troops in Flanders. The plan had severe flaws, lacking a deep-water port and reliable communications.",
           "source": {
             "id": "eee_l7_source_b",
@@ -12390,7 +12376,7 @@ export default {
               "question": "Why was the rendezvous with Parma's army the fatal weakness of Philip II's invasion plan?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> **Drake and the raid on Cadiz** transformed the strategic balance in 1587. Because Drake destroyed warships, dockyard timber, and provisions, Spain had to halt building its invasion fleet to defend its own coastline. Rebuilding lost ships and replacing ruined supplies took enormous money, skilled shipwrights, and months of extra labour.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Drake’s raid did not stop Spain’s **outbreak of war**, yet it delayed the Spanish Armada by a year until 1588. That twelve-month breathing space gave Elizabeth vital time to build faster warships, train sailors, and prepare coastal defences. Combined with Dudley’s hold on Ostend, England entered 1588 far better prepared for invasion.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> **Drake and the raid on Cadiz** transformed the balance of the **outbreak of war with Spain** in 1587. Because Drake burned warships, dockyard timber, and provisions, Spain had to halt building its invasion fleet to defend its own coastline. Replacing ruined ships and supplies demanded enormous treasure, skilled shipwrights, and months of extra labour.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Drake’s raid did not stop Spain’s **outbreak of war**, yet it delayed the **Spanish Armada** by one full year until 1588. That twelve-month breathing space gave Elizabeth vital time to build faster warships, train sailors, and fortify coastal defences. Combined with Dudley’s campaign in the Netherlands, England faced Spain’s 1588 invasion far better prepared.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> After spring storms forced repairs, Spain’s **130 ships** carrying 30,000 men entered the English Channel in late July 1588. Philip’s **Spanish invasion plans** ordered Medina Sidonia to sail right up the Channel to Flanders. There he was to guard Parma’s 27,000 troops as flat-bottomed barges ferried them across to **Kent** to march on London.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet Philip’s design carried one fatal flaw from the outset: **Parma controlled no deep-water port** anywhere along the Flemish coast. Parma’s unarmed troop barges needed two calm days to row out of shallow canals watched closely by nimble **Dutch flyboats**. Without fast ship-to-shore messages or a sheltered harbour, linking fleet and army proved unworkable.</p>"
@@ -12398,289 +12384,290 @@ export default {
           "act_title": "Stage 5: The Armada Sets Sail — What fatal flaw undermined Philip II’s plan to link Sidonia and Parma?",
           "image": "/images/eee/kt2/pine_armada_calais_strait_1588.jpg",
           "image_alt": "Copperplate engraving by John Pine after Hendrick Cornelisz Vroom's House of Lords Armada Tapestry (Plate X) showing the Spanish Armada off the fortified harbour of Calais opposite Dover",
-          "caption": "The Armada Bound for Calais and Flanders (John Pine after Hendrick Cornelisz Vroom, Plate X, Rijksmuseum RP-P-1987-34-16): Spain’s 130-ship fleet ordered to rendezvous off the shallow Flemish coast where Parma lacked any deep-water port."
+          "caption": "The Armada Bound for Calais and Flanders (John Pine after Hendrick Cornelisz Vroom, Plate X, Rijksmuseum RP-P-1987-34-16): Spain’s 130-ship fleet ordered to rendezvous off the shallow Flemish coast where Parma lacked any deep-water port.",
+          "heading": "A ONE-YEAR DELAY AND THE OUTBREAK OF WAR (1587–1588)"
         }
       ],
       "quiz": [
         {
-          "q": "How many English soldiers did Elizabeth commit under the August 1585 Treaty of Nonsuch?",
+          "stage": 1,
+          "question": "In which month and year did England sign the Treaty of Nonsuch with Dutch Protestant rebels?",
+          "q": "In which month and year did England sign the Treaty of Nonsuch with Dutch Protestant rebels?",
           "options": [
-            "740 soldiers",
-            "7,400 soldiers",
-            "27,000 soldiers",
-            "50,000 soldiers"
+            "April 1572",
+            "August 1585",
+            "July 1580",
+            "April 1587"
           ],
-          "answer": "7,400 soldiers",
-          "explanation": "Under the August 1585 Treaty of Nonsuch, Elizabeth promised to pay for an army of 7,400 English soldiers under Robert Dudley.",
-          "question": "How many English soldiers did Elizabeth commit under the August 1585 Treaty of Nonsuch?",
-          "a": "7,400 soldiers",
-          "stage": 1
-        },
-        {
-          "stage": 3,
-          "question": "By approximately how long did Drake's 1587 raid on Cádiz delay the sailing of the Spanish Armada?",
-          "q": "By approximately how long did Drake's 1587 raid on Cádiz delay the sailing of the Spanish Armada?",
-          "options": [
-            "By barely a single week of minor repairs",
-            "By nearly ten full years of reconstruction",
-            "By roughly one full year (twelve months)",
-            "It caused no delay to the Armada timetable"
-          ],
-          "answer": "By roughly one full year (twelve months)",
-          "a": "By roughly one full year (twelve months)",
-          "explanation": "The raid gave England twelve crucial months to fortify coastal defences and prepare the fleet."
+          "answer": "August 1585",
+          "a": "August 1585",
+          "explanation": "The August 1585 Treaty of Nonsuch committed England to direct military involvement in the Netherlands."
         },
         {
           "stage": 1,
-          "question": "Who commanded the English land army assembled at Tilbury to protect the Queen and capital in August 1588?",
-          "q": "Who commanded the English land army assembled at Tilbury to protect the Queen and capital in August 1588?",
+          "question": "How many English soldiers did Elizabeth pledge under the 1585 Treaty of Nonsuch?",
+          "q": "How many English soldiers did Elizabeth pledge under the 1585 Treaty of Nonsuch?",
           "options": [
-            "Thomas Howard, Duke of Norfolk",
+            "1,200 soldiers",
+            "7,400 soldiers",
+            "15,000 soldiers",
+            "30,000 soldiers"
+          ],
+          "answer": "7,400 soldiers",
+          "a": "7,400 soldiers",
+          "explanation": "Elizabeth agreed to pay for 7,400 English soldiers to fight alongside Dutch rebels."
+        },
+        {
+          "stage": 1,
+          "question": "Whom did Elizabeth appoint to command English forces in the Netherlands in 1585?",
+          "q": "Whom did Elizabeth appoint to command English forces in the Netherlands in 1585?",
+          "options": [
+            "Sir Francis Drake",
             "Robert Dudley, Earl of Leicester",
-            "Sir Walter Raleigh, Captain of the Guard",
-            "Sir Francis Walsingham, Principal Secretary"
+            "William Cecil",
+            "Sir Walter Raleigh"
           ],
           "answer": "Robert Dudley, Earl of Leicester",
           "a": "Robert Dudley, Earl of Leicester",
-          "explanation": "Leicester organised the land defences at Tilbury, dying shortly after the Armada's defeat in September 1588."
+          "explanation": "Elizabeth chose her trusted favourite Robert Dudley, Earl of Leicester."
         },
         {
-          "q": "How did Philip II respond immediately to England’s 1585 Treaty of Nonsuch?",
+          "stage": 1,
+          "question": "How did King Philip II immediately respond to England’s 1585 Treaty of Nonsuch?",
+          "q": "How did King Philip II immediately respond to England’s 1585 Treaty of Nonsuch?",
           "options": [
-            "He surrendered Antwerp to Dudley",
-            "He treated it as an act of war and seized English ships in Spanish ports",
-            "He named Elizabeth Queen of Portugal",
-            "He withdrew the Duke of Parma from Flanders"
+            "He treated it as war and seized English ships in Spanish ports",
+            "He invited Elizabeth to Madrid for peace talks",
+            "He withdrew all Spanish forces from Flanders",
+            "He gave Antwerp back to Dutch rebels"
           ],
-          "answer": "He treated it as an act of war and seized English ships in Spanish ports",
-          "explanation": "Philip II viewed sending 7,400 English troops to aid Dutch rebels as open war and began preparing an invasion fleet.",
-          "question": "How did Philip II respond immediately to England’s 1585 Treaty of Nonsuch?",
-          "a": "He treated it as an act of war and seized English ships in Spanish ports",
-          "stage": 1
+          "answer": "He treated it as war and seized English ships in Spanish ports",
+          "a": "He treated it as war and seized English ships in Spanish ports",
+          "explanation": "Philip II viewed Nonsuch as open war and seized English merchant ships."
         },
         {
-          "q": "Why did Robert Dudley accepting the title of Governor-General in 1586 infuriate Elizabeth?",
+          "stage": 2,
+          "question": "Which supreme Dutch title did Robert Dudley accept in 1586 without Elizabeth’s permission?",
+          "q": "Which supreme Dutch title did Robert Dudley accept in 1586 without Elizabeth’s permission?",
           "options": [
-            "It implied Elizabeth was claiming rule over Spanish lands while seeking peace",
-            "It placed Dutch troops under French command",
-            "It gave Parma control of London docks",
-            "It doubled English wool taxes"
+            "Governor-General",
+            "Lord High Admiral",
+            "King of Flanders",
+            "Supreme Head"
           ],
-          "answer": "It implied Elizabeth was claiming rule over Spanish lands while seeking peace",
-          "explanation": "Elizabeth still hoped to negotiate with Philip II and refused to look like she was seizing sovereignty in the Netherlands.",
-          "question": "Why did Robert Dudley accepting the title of Governor-General in 1586 infuriate Elizabeth?",
-          "a": "It implied Elizabeth was claiming rule over Spanish lands while seeking peace",
-          "stage": 2
+          "answer": "Governor-General",
+          "a": "Governor-General",
+          "explanation": "Accepting Governor-General infuriated Elizabeth because it implied claiming Spanish territory."
         },
         {
+          "stage": 2,
+          "question": "Why did Dudley accepting the title Governor-General anger Queen Elizabeth?",
+          "q": "Why did Dudley accepting the title Governor-General anger Queen Elizabeth?",
+          "options": [
+            "It implied she was claiming rule over Spanish lands while still hoping for peace",
+            "It cost the English treasury £400,000",
+            "It handed Cadiz over to France",
+            "It abolished the Church of England"
+          ],
+          "answer": "It implied she was claiming rule over Spanish lands while still hoping for peace",
+          "a": "It implied she was claiming rule over Spanish lands while still hoping for peace",
+          "explanation": "Elizabeth did not want to appear to depose a fellow monarch while peace talks remained possible."
+        },
+        {
+          "stage": 2,
+          "question": "How did Elizabeth’s aims in the Netherlands differ from Robert Dudley’s aims?",
           "q": "How did Elizabeth’s aims in the Netherlands differ from Robert Dudley’s aims?",
           "options": [
-            "Elizabeth wanted total Dutch independence while Dudley wanted Spanish rule",
-            "Elizabeth wanted 1548 freedoms under Spanish rule while Dudley wanted full Dutch independence",
-            "Both wanted England to annex France",
-            "Dudley wanted to surrender Ostend to Philip II"
+            "Elizabeth wanted to annex Antwerp while Dudley wanted peace",
+            "Dudley wanted Catholic rule while Elizabeth wanted war",
+            "They both sought to invade Portugal",
+            "Elizabeth wanted Dutch freedoms under Spanish rule while Dudley wanted full independence"
           ],
-          "answer": "Elizabeth wanted 1548 freedoms under Spanish rule while Dudley wanted full Dutch independence",
-          "explanation": "Dudley aimed to end Spanish rule completely, whereas Elizabeth wanted a negotiated settlement restoring Dutch liberties under Spain.",
-          "question": "How did Elizabeth’s aims in the Netherlands differ from Robert Dudley’s aims?",
-          "a": "Elizabeth wanted 1548 freedoms under Spanish rule while Dudley wanted full Dutch independence",
-          "stage": 2
+          "answer": "Elizabeth wanted Dutch freedoms under Spanish rule while Dudley wanted full independence",
+          "a": "Elizabeth wanted Dutch freedoms under Spanish rule while Dudley wanted full independence",
+          "explanation": "Their clashing political goals undermined English strategy throughout 1586."
         },
         {
-          "q": "What happened to Dutch trust when English commanders William Stanley and Rowland Yorke defected to Spain?",
+          "stage": 2,
+          "question": "How did Elizabeth’s reluctance over war aims affect Dudley’s soldiers in the Netherlands?",
+          "q": "How did Elizabeth’s reluctance over war aims affect Dudley’s soldiers in the Netherlands?",
           "options": [
-            "Dutch rebels praised Elizabeth’s diplomacy",
-            "It wrecked trust between English forces and Dutch rebel leaders",
-            "Parma surrendered Antwerp to England",
-            "Dudley captured Madrid"
+            "She sent 40,000 extra soldiers to Paris",
+            "She ordered Drake to sink Dudley’s supply ships",
+            "She recalled Parliament every month",
+            "She starved the expedition of money and supplies, leaving unpaid troops demoralised"
           ],
-          "answer": "It wrecked trust between English forces and Dutch rebel leaders",
-          "explanation": "Officer defections alongside rumours of secret English peace talks poisoned Anglo-Dutch relations.",
-          "question": "What happened to Dutch trust when English commanders William Stanley and Rowland Yorke defected to Spain?",
-          "a": "It wrecked trust between English forces and Dutch rebel leaders",
-          "stage": 2
-        },
-        {
-          "q": "What was Robert Dudley’s one major strategic success in the Netherlands despite his setbacks?",
-          "options": [
-            "Defeating Parma’s entire army in open battle",
-            "Stopping Parma from capturing the deep-water port of Ostend",
-            "Capturing Philip II’s treasure fleet at Antwerp",
-            "Forcing Spain out of Portugal"
-          ],
-          "answer": "Stopping Parma from capturing the deep-water port of Ostend",
-          "explanation": "Keeping deep-water Ostend out of Parma’s hands denied the Spanish Armada a vital invasion link-up port in 1588.",
-          "question": "What was Robert Dudley’s one major strategic success in the Netherlands despite his setbacks?",
-          "a": "Stopping Parma from capturing the deep-water port of Ostend",
-          "stage": 3
+          "answer": "She starved the expedition of money and supplies, leaving unpaid troops demoralised",
+          "a": "She starved the expedition of money and supplies, leaving unpaid troops demoralised",
+          "explanation": "Underfunding left English troops poorly supplied and unable to defeat Spain decisively."
         },
         {
           "stage": 3,
-          "question": "Which major Spanish naval port did Sir Francis Drake attack in a daring pre-emptive strike in April 1587?",
-          "q": "Which major Spanish naval port did Sir Francis Drake attack in a daring pre-emptive strike in April 1587?",
+          "question": "Which skilled Spanish general outnumbered Dudley’s army in the Netherlands in 1586–87?",
+          "q": "Which skilled Spanish general outnumbered Dudley’s army in the Netherlands in 1586–87?",
           "options": [
-            "Lisbon",
-            "Corunna",
-            "Santander",
-            "Cádiz"
-          ],
-          "answer": "Cádiz",
-          "a": "Cádiz",
-          "explanation": "Drake sailed directly into Cádiz harbour on 19 April 1587, catching Spanish shipping unprepared."
-        },
-        {
-          "stage": 3,
-          "question": "What famous phrase did Sir Francis Drake use to describe his destructive raid on Cádiz in 1587?",
-          "q": "What famous phrase did Sir Francis Drake use to describe his destructive raid on Cádiz in 1587?",
-          "options": [
-            "Plucking the Spanish eagle's feathers",
-            "Breaking the Catholic trident",
-            "Singeing the King of Spain's beard",
-            "Striking the Spanish serpent"
-          ],
-          "answer": "Singeing the King of Spain's beard",
-          "a": "Singeing the King of Spain's beard",
-          "explanation": "Drake proudly boasted that he had singed Philip's beard by burning his naval assets."
-        },
-        {
-          "q": "Between which dates in April 1587 did Francis Drake launch his raid on Cadiz harbour?",
-          "options": [
-            "19–22 April 1587",
-            "7–8 August 1588",
-            "10–12 May 1585",
-            "1–3 November 1586"
-          ],
-          "answer": "19–22 April 1587",
-          "explanation": "Between 19 and 22 April 1587, Drake sailed directly into Cadiz harbour and destroyed 30 Spanish ships and stores.",
-          "question": "Between which dates in April 1587 did Francis Drake launch his raid on Cadiz harbour?",
-          "a": "19–22 April 1587",
-          "stage": 3
-        },
-        {
-          "stage": 3,
-          "question": "How many Spanish ships did Francis Drake burn or sink during his three-day raid on Cadiz in April 1587?",
-          "q": "How many Spanish ships did Francis Drake burn or sink during his three-day raid on Cadiz in April 1587?",
-          "options": [
-            "30 Spanish ships",
-            "5 Spanish ships",
-            "130 Spanish ships",
-            "85 Spanish ships"
-          ],
-          "answer": "30 Spanish ships",
-          "a": "30 Spanish ships",
-          "explanation": "Over three days in Cadiz harbour in April 1587, Drake’s squadron destroyed 30 Spanish vessels and vital naval stores."
-        },
-        {
-          "stage": 4,
-          "question": "Which brilliant Spanish general commanded the Army of Flanders, recapturing Dutch towns like Antwerp in 1585?",
-          "q": "Which brilliant Spanish general commanded the Army of Flanders, recapturing Dutch towns like Antwerp in 1585?",
-          "options": [
-            "The Duke of Alba",
-            "Medina Sidonia",
-            "Don John",
-            "The Duke of Parma"
+            "The Duke of Medina Sidonia",
+            "The Duke of Parma",
+            "King Henry II",
+            "Pope Pius V"
           ],
           "answer": "The Duke of Parma",
           "a": "The Duke of Parma",
-          "explanation": "Parma was Spain's most formidable field commander in Europe."
+          "explanation": "Parma commanded Spain’s stronger army in the Low Countries."
         },
         {
-          "q": "What did Francis Drake destroy alongside 30 warships inside Cadiz harbour in April 1587?",
+          "stage": 3,
+          "question": "Besides underfunding, what weakened joint English and Dutch campaigns in 1586–87?",
+          "q": "Besides underfunding, what weakened joint English and Dutch campaigns in 1586–87?",
           "options": [
-            "English wool warehouses",
-            "Vast naval supplies and dockyard stores",
-            "French royal palaces",
-            "Dutch rebel troop barges"
+            "Quarrels between English commanders and Dutch leaders",
+            "A deadly flood that sank London docks",
+            "England signing an alliance with Rome",
+            "Parliament abolishing English taxes"
           ],
-          "answer": "Vast naval supplies and dockyard stores",
-          "explanation": "Drake burned large quantities of Spanish naval provisions and dockyard stores, crippling fleet construction.",
-          "question": "What did Francis Drake destroy alongside 30 warships inside Cadiz harbour in April 1587?",
-          "a": "Vast naval supplies and dockyard stores",
-          "stage": 4
+          "answer": "Quarrels between English commanders and Dutch leaders",
+          "a": "Quarrels between English commanders and Dutch leaders",
+          "explanation": "Political disputes damaged trust between English commanders and Dutch allies."
         },
         {
-          "q": "Where did Francis Drake continue raiding after attacking Cadiz harbour in 1587?",
+          "stage": 3,
+          "question": "In which year did Robert Dudley resign his Netherlands command and return to England?",
+          "q": "In which year did Robert Dudley resign his Netherlands command and return to England?",
           "options": [
-            "Spanish coastal ports and treasure ships",
-            "Scottish Highland castles",
-            "Baltic timber ports",
-            "Dutch rebel canals"
+            "1587",
+            "1581",
+            "1584",
+            "1589"
           ],
-          "answer": "Spanish coastal ports and treasure ships",
-          "explanation": "After leaving Cadiz, Drake raided Spanish coastal shipping and treasure vessels, forcing Spain onto the defensive.",
-          "question": "Where did Francis Drake continue raiding after attacking Cadiz harbour in 1587?",
-          "a": "Spanish coastal ports and treasure ships",
-          "stage": 4
+          "answer": "1587",
+          "a": "1587",
+          "explanation": "Exhausted by disputes and royal neglect, Dudley returned home in 1587."
         },
         {
-          "q": "Why did Spain have to halt Armada construction immediately after Drake’s 1587 raid on Cadiz?",
+          "stage": 3,
+          "question": "Which deep-water Channel port did Dudley’s garrisons stop Spain capturing in 1586–87?",
+          "q": "Which deep-water Channel port did Dudley’s garrisons stop Spain capturing in 1586–87?",
           "options": [
-            "To defend its coastline and replace lost ships and supplies",
-            "Because Elizabeth captured Lisbon",
-            "Because France invaded Madrid",
-            "Because Parma resigned his command"
+            "Ostend",
+            "Cadiz",
+            "Lisbon",
+            "Dunkirk"
           ],
-          "answer": "To defend its coastline and replace lost ships and supplies",
-          "explanation": "Spain paused building the Armada to guard its ports and rebuild the warships and stores Drake destroyed.",
-          "question": "Why did Spain have to halt Armada construction immediately after Drake’s 1587 raid on Cadiz?",
-          "a": "To defend its coastline and replace lost ships and supplies",
-          "stage": 5
+          "answer": "Ostend",
+          "a": "Ostend",
+          "explanation": "Holding Ostend denied Philip II a vital deep-water embarkation harbour on the Channel."
+        },
+        {
+          "stage": 4,
+          "question": "What was Philip II assembling across Spanish ports during 1586–87?",
+          "q": "What was Philip II assembling across Spanish ports during 1586–87?",
+          "options": [
+            "A new cathedral in Madrid",
+            "A fleet to conquer Scotland peacefully",
+            "A huge invasion fleet called an Armada",
+            "A merchant company for Virginia"
+          ],
+          "answer": "A huge invasion fleet called an Armada",
+          "a": "A huge invasion fleet called an Armada",
+          "explanation": "Philip II prepared a massive Armada to invade England."
+        },
+        {
+          "stage": 4,
+          "question": "Which fortified Spanish naval port did Francis Drake strike in spring 1587?",
+          "q": "Which fortified Spanish naval port did Francis Drake strike in spring 1587?",
+          "options": [
+            "Lisbon",
+            "Seville",
+            "Calais",
+            "Cadiz"
+          ],
+          "answer": "Cadiz",
+          "a": "Cadiz",
+          "explanation": "Elizabeth ordered Drake to strike Spain’s warships inside Cadiz harbour before they could sail."
+        },
+        {
+          "stage": 4,
+          "question": "What famous nickname described Drake’s three-day raid on Cadiz in 1587?",
+          "q": "What famous nickname described Drake’s three-day raid on Cadiz in 1587?",
+          "options": [
+            "Breaking the Crescent",
+            "The Protestant Wind",
+            "The Golden Hind Raid",
+            "Singeing the King of Spain’s beard"
+          ],
+          "answer": "Singeing the King of Spain’s beard",
+          "a": "Singeing the King of Spain’s beard",
+          "explanation": "Drake joked that his bold strike had singed King Philip II’s beard."
+        },
+        {
+          "stage": 4,
+          "question": "Roughly how many Spanish ships did Drake destroy inside Cadiz harbour in 1587?",
+          "q": "Roughly how many Spanish ships did Drake destroy inside Cadiz harbour in 1587?",
+          "options": [
+            "5 Spanish ships",
+            "130 Spanish ships",
+            "30 Spanish ships",
+            "300 Spanish ships"
+          ],
+          "answer": "30 Spanish ships",
+          "a": "30 Spanish ships",
+          "explanation": "Drake burned or sank 30 Spanish vessels along with vast naval stores."
+        },
+        {
+          "stage": 4,
+          "question": "What did Drake do after leaving Cadiz harbour in 1587?",
+          "q": "What did Drake do after leaving Cadiz harbour in 1587?",
+          "options": [
+            "He sailed directly back to Antwerp",
+            "He invaded Paris with 7,400 men",
+            "He raided Spanish coastal ports and captured returning treasure ships",
+            "He anchored off Scotland for winter"
+          ],
+          "answer": "He raided Spanish coastal ports and captured returning treasure ships",
+          "a": "He raided Spanish coastal ports and captured returning treasure ships",
+          "explanation": "Drake continued disrupting Spanish coastal shipping and treasure convoys."
         },
         {
           "stage": 5,
-          "question": "How many ships made up Spain's Great Armada when it entered the English Channel in July 1588?",
-          "q": "How many ships made up Spain's Great Armada when it entered the English Channel in July 1588?",
+          "question": "Why did Spain have to pause building its invasion fleet immediately after Drake’s Cadiz raid?",
+          "q": "Why did Spain have to pause building its invasion fleet immediately after Drake’s Cadiz raid?",
           "options": [
-            "45 ships",
-            "250 ships",
-            "30 ships",
-            "130 ships"
+            "Philip II signed a permanent peace treaty",
+            "Elizabeth returned £400,000 in gold",
+            "It had to defend its coastline and replace burned warships and supplies",
+            "The Duke of Parma invaded Portugal"
           ],
-          "answer": "130 ships",
-          "a": "130 ships",
-          "explanation": "Roughly 130 warships, armed merchantmen, and supply vessels carrying 30,000 men entered the Channel in late July 1588."
+          "answer": "It had to defend its coastline and replace burned warships and supplies",
+          "a": "It had to defend its coastline and replace burned warships and supplies",
+          "explanation": "Rebuilding ruined ships and dockyard stores took huge money and months of labour."
         },
         {
           "stage": 5,
-          "question": "To which English county did Philip II plan for Medina Sidonia to escort Parma's troop barges across the Channel?",
-          "q": "To which English county did Philip II plan for Medina Sidonia to escort Parma's troop barges across the Channel?",
+          "question": "By how long did Drake’s 1587 raid on Cadiz delay the launch of the Spanish Armada?",
+          "q": "By how long did Drake’s 1587 raid on Cadiz delay the launch of the Spanish Armada?",
           "options": [
-            "Yorkshire",
-            "Cornwall",
-            "Kent",
-            "Norfolk"
+            "By two weeks",
+            "By five years until 1592",
+            "It stopped the Armada permanently",
+            "By one full year until 1588"
           ],
-          "answer": "Kent",
-          "a": "Kent",
-          "explanation": "Philip II ordered Medina Sidonia to rendezvous with Parma off Flanders and escort 27,000 invasion soldiers across to Kent."
+          "answer": "By one full year until 1588",
+          "a": "By one full year until 1588",
+          "explanation": "The raid bought England twelve vital months until summer 1588."
         },
         {
           "stage": 5,
-          "question": "What fatal geographical flaw in Flanders prevented the Duke of Parma's troop barges from easily linking up with the Armada?",
-          "q": "What fatal geographical flaw in Flanders prevented the Duke of Parma's troop barges from easily linking up with the Armada?",
+          "question": "Why was the twelve-month delay won at Cadiz so important for England?",
+          "q": "Why was the twelve-month delay won at Cadiz so important for England?",
           "options": [
-            "Flanders lay over five hundred miles from the sea",
-            "Parma controlled no deep-water port",
-            "Frozen winter ice blocked every Flemish harbour in July",
-            "Mountain cliffs prevented soldiers reaching the coast"
+            "It convinced France to invade Madrid",
+            "It allowed Dudley to conquer all of Flanders",
+            "It gave Elizabeth time to build faster warships, train sailors, and fortify coasts",
+            "It ended religious divisions in Scotland"
           ],
-          "answer": "Parma controlled no deep-water port",
-          "a": "Parma controlled no deep-water port",
-          "explanation": "Without a deep-water port, Parma’s flat-bottomed barges could not safely emerge to meet Medina Sidonia’s deep-draught galleons."
-        },
-        {
-          "q": "Why was delaying the Spanish Armada by one year until 1588 so decisive for England?",
-          "options": [
-            "It allowed Elizabeth to retire from the throne",
-            "It bought England twelve vital months to build ships, train sailors, and fortify coasts",
-            "It convinced Philip II to become Protestant",
-            "It ended the French civil wars"
-          ],
-          "answer": "It bought England twelve vital months to build ships, train sailors, and fortify coasts",
-          "explanation": "The extra year bought by Cadiz gave England crucial preparation time before the Armada entered the Channel in 1588.",
-          "question": "Why was delaying the Spanish Armada by one year until 1588 so decisive for England?",
-          "a": "It bought England twelve vital months to build ships, train sailors, and fortify coasts",
-          "stage": 5
+          "answer": "It gave Elizabeth time to build faster warships, train sailors, and fortify coasts",
+          "a": "It gave Elizabeth time to build faster warships, train sailors, and fortify coasts",
+          "explanation": "England entered 1588 far better prepared to resist Spain’s invasion fleet."
         }
       ],
       "sources": [
@@ -12809,7 +12796,7 @@ export default {
         "pair": "Discuss your thoughts with your partner. Identify where your ideas agree and where they differ.",
         "share": "Share your pair's combined conclusion with the class."
       },
-      "vocab_cloze_text": "In August 1585 Elizabeth signed the [Treaty of Nonsuch], sending 7,400 troops under [Robert Dudley] to slow the advance of Spain's [Duke of Parma] in the Netherlands. Although Dudley's campaign struggled, his forces kept Spain out of deep-water [Ostend]. Learning Philip II was building an invasion fleet, Francis Drake raided [Cadiz] harbour in April 1587—famous as [Singeing the King’s Beard]—destroying 30 ships and delaying the Armada until 1588.",
+      "vocab_cloze_text": "In August 1585 Elizabeth signed the [Treaty of Nonsuch], sending 7,400 soldiers under [Robert Dudley] to the Netherlands. Accepting the Dutch title of [Governor-General] in 1586 infuriated Elizabeth, leaving his underfunded army able only to slow Spain and deny Parma the port of [Ostend]. In April 1587 Francis Drake struck [Cadiz] harbour—famous as [Singeing the King’s Beard]—destroying 30 ships and delaying the Armada until 1588.",
       "gcse_task": {
         "title": "Edexcel GCSE Paper 2 Section B Practice: Q1 & Q2",
         "tasks": [
@@ -12867,13 +12854,13 @@ export default {
         {
           "stage": 1,
           "dates": "AUG–DEC 1585",
-          "title": "Treaty of Nonsuch & Direct Intervention (1585)",
-          "spec_focus": "English involvement in the Netherlands (1585–88); role of Robert Dudley; Treaty of Nonsuch; singeing the King of Spain’s beard (Cadiz, 1587).",
+          "title": "The Treaty of Nonsuch",
+          "spec_focus": "Causes of deteriorating relations with Spain: English direct involvement in the Netherlands and the actions of Robert Dudley; Drake and the raid on Cadiz.",
           "focus_clue": "Why did Elizabeth send Robert Dudley to the Netherlands in 1585?",
           "para_ref": "[1.1–1.2]",
           "bullets": [
             "Treaty of Nonsuch",
-            "direct English involvement in the Netherlands",
+            "7,400 English soldiers",
             "Robert Dudley"
           ],
           "writing_frame": {
@@ -12882,50 +12869,50 @@ export default {
           "words": [
             {
               "term": "Treaty of Nonsuch",
-              "clue": "August 1585 pact pledging 7,400 English troops to aid Dutch Protestant rebels."
+              "clue": "August 1585 Anglo-Dutch Military Pact"
+            },
+            {
+              "term": "7,400 English soldiers",
+              "clue": "Direct Royal Army Commitment"
             },
             {
               "term": "Robert Dudley",
-              "clue": "Earl of Leicester sent by Elizabeth in late 1585 to command English forces in the Netherlands."
-            },
-            {
-              "term": "Philip II",
-              "clue": "King of Spain who treated England’s 1585 intervention as an open act of war."
+              "clue": "Earl of Leicester Commanding Troops"
             }
           ],
-          "model_sentence": "Signing the 1585 <strong>Treaty of Nonsuch</strong> committed Elizabeth to <strong>direct English involvement in the Netherlands</strong>, sending 7,400 troops under <strong>Robert Dudley</strong>.",
+          "model_sentence": "Signing the August 1585 <strong>Treaty of Nonsuch</strong> committed <strong>7,400 English soldiers</strong> under <strong>Robert Dudley</strong> to the Netherlands, prompting Philip II to treat it as open war.",
           "step": 1,
           "date": "AUG–DEC 1585",
           "question": "Why did Elizabeth send Robert Dudley to the Netherlands in 1585?",
           "key_terms": [
             {
               "term": "Treaty of Nonsuch",
-              "clue": "August 1585 pact pledging 7,400 English troops to aid Dutch Protestant rebels."
+              "clue": "August 1585 Anglo-Dutch Military Pact"
+            },
+            {
+              "term": "7,400 English soldiers",
+              "clue": "Direct Royal Army Commitment"
             },
             {
               "term": "Robert Dudley",
-              "clue": "Earl of Leicester sent by Elizabeth in late 1585 to command English forces in the Netherlands."
-            },
-            {
-              "term": "Philip II",
-              "clue": "King of Spain who treated England’s 1585 intervention as an open act of war."
+              "clue": "Earl of Leicester Commanding Troops"
             }
           ],
           "questionHeading": "Why did Elizabeth send Robert Dudley to the Netherlands in 1585?",
           "heading": "Why did Elizabeth send Robert Dudley to the Netherlands in 1585?",
-          "prose_hash": "ce74ab0141"
+          "prose_hash": "e54144e370"
         },
         {
           "stage": 2,
           "dates": "1586",
-          "title": "Dudley’s Campaign & Clashing Aims (1585–86)",
-          "spec_focus": "English involvement in the Netherlands (1585–88); role of Robert Dudley; Treaty of Nonsuch; singeing the King of Spain’s beard (Cadiz, 1587).",
+          "title": "Dudley and Clashing War Aims",
+          "spec_focus": "Causes of deteriorating relations with Spain: English direct involvement in the Netherlands and the actions of Robert Dudley; Drake and the raid on Cadiz.",
           "focus_clue": "Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?",
           "para_ref": "[2.1–2.2]",
           "bullets": [
-            "the actions of Robert Dudley",
             "Governor-General",
-            "deteriorating relations"
+            "clashing goals",
+            "unpaid troops"
           ],
           "writing_frame": {
             "connectives": "One main reason was that... &bull; For example, ... &bull; This was important because... &bull; Another key factor was... &bull; In particular, ... &bull; Overall, the most decisive reason was... because..."
@@ -12933,48 +12920,49 @@ export default {
           "words": [
             {
               "term": "Governor-General",
-              "clue": "Dutch title Dudley accepted in 1586 without Elizabeth’s consent, implying English sovereignty."
+              "clue": "Unauthorised Title Accepted in 1586"
             },
             {
-              "term": "Different aims",
-              "clue": "Elizabeth wanted 1548 freedoms under Spain while Dudley wanted full Dutch independence."
+              "term": "clashing goals",
+              "clue": "Full Independence vs Spanish Freedoms"
             },
             {
-              "term": "Underfunding",
-              "clue": "Elizabeth starved Dudley’s army of pay and supplies while still hoping to negotiate peace."
+              "term": "unpaid troops",
+              "clue": "Royal Underfunding Demoralised Army"
             }
           ],
-          "model_sentence": "<strong>The actions of Robert Dudley</strong> as <strong>Governor-General</strong> angered Elizabeth, whose differing aims starved his troops and drove <strong>deteriorating relations</strong>.",
+          "model_sentence": "Accepting the title <strong>Governor-General</strong> enraged Elizabeth because their <strong>clashing goals</strong> divided strategy, leaving Dudley’s <strong>unpaid troops</strong> short of supplies.",
           "step": 2,
           "date": "1586",
           "question": "Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?",
           "key_terms": [
             {
               "term": "Governor-General",
-              "clue": "Dutch title Dudley accepted in 1586 without Elizabeth’s consent, implying English sovereignty."
+              "clue": "Unauthorised Title Accepted in 1586"
             },
             {
-              "term": "Different aims",
-              "clue": "Elizabeth wanted 1548 freedoms under Spain while Dudley wanted full Dutch independence."
+              "term": "clashing goals",
+              "clue": "Full Independence vs Spanish Freedoms"
             },
             {
-              "term": "Underfunding",
-              "clue": "Elizabeth starved Dudley’s army of pay and supplies while still hoping to negotiate peace."
+              "term": "unpaid troops",
+              "clue": "Royal Underfunding Demoralised Army"
             }
           ],
           "questionHeading": "Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?",
           "heading": "Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?",
-          "prose_hash": "fbd9ddc09f"
+          "prose_hash": "9906da3ef6"
         },
         {
           "stage": 3,
           "dates": "1586–1587",
-          "title": "Setbacks, Defections & Holding Ostend (1586–87)",
-          "spec_focus": "English involvement in the Netherlands (1585–88); role of Robert Dudley; Treaty of Nonsuch; singeing the King of Spain’s beard (Cadiz, 1587).",
-          "focus_clue": "Why was holding the port of Ostend Dudley’s key success despite setbacks?",
+          "title": "Setbacks in the Netherlands",
+          "spec_focus": "Causes of deteriorating relations with Spain: English direct involvement in the Netherlands and the actions of Robert Dudley; Drake and the raid on Cadiz.",
+          "focus_clue": "Why did English involvement in the Netherlands achieve limited military success?",
           "para_ref": "[3.1–3.2]",
           "bullets": [
             "Duke of Parma",
+            "disputes",
             "Ostend"
           ],
           "writing_frame": {
@@ -12983,50 +12971,49 @@ export default {
           "words": [
             {
               "term": "Duke of Parma",
-              "clue": "Able Spanish commander in the Netherlands whose forces outnumbered Dudley’s troops."
+              "clue": "Stronger Spanish Army Commander"
             },
             {
-              "term": "Defections",
-              "clue": "English officers William Stanley and Rowland Yorke defected to Spain, damaging Dutch trust."
+              "term": "disputes",
+              "clue": "Quarrels Between English and Dutch Leaders"
             },
             {
               "term": "Ostend",
-              "clue": "Deep-water Channel port held by Dudley, denying Parma a harbour to meet the Armada."
+              "clue": "Deep-Water Port Denied to Spain"
             }
           ],
-          "model_sentence": "Though English defections wrecked Dutch trust, Dudley blocked the <strong>Duke of Parma</strong> from capturing deep-water <strong>Ostend</strong>.",
+          "model_sentence": "Underfunded against the <strong>Duke of Parma</strong> and weakened by Anglo-Dutch <strong>disputes</strong>, Dudley achieved little—yet stopped Spain seizing deep-water <strong>Ostend</strong>.",
           "step": 3,
           "date": "1586–1587",
-          "question": "Why was holding the port of Ostend Dudley’s key success despite setbacks?",
+          "question": "Why did English involvement in the Netherlands achieve limited military success?",
           "key_terms": [
             {
               "term": "Duke of Parma",
-              "clue": "Able Spanish commander in the Netherlands whose forces outnumbered Dudley’s troops."
+              "clue": "Stronger Spanish Army Commander"
             },
             {
-              "term": "Defections",
-              "clue": "English officers William Stanley and Rowland Yorke defected to Spain, damaging Dutch trust."
+              "term": "disputes",
+              "clue": "Quarrels Between English and Dutch Leaders"
             },
             {
               "term": "Ostend",
-              "clue": "Deep-water Channel port held by Dudley, denying Parma a harbour to meet the Armada."
+              "clue": "Deep-Water Port Denied to Spain"
             }
           ],
-          "questionHeading": "Why was holding the port of Ostend Dudley’s key success despite setbacks?",
-          "heading": "Why was holding the port of Ostend Dudley’s key success despite setbacks?",
-          "prose_hash": "a6151cd920"
+          "questionHeading": "Why did English involvement in the Netherlands achieve limited military success?",
+          "heading": "Why did English involvement in the Netherlands achieve limited military success?",
+          "prose_hash": "b7e6cf30e3"
         },
         {
           "stage": 4,
           "dates": "APRIL 1587",
-          "title": "Drake’s Raid on Cadiz (April 1587)",
-          "spec_focus": "English involvement in the Netherlands (1585–88); role of Robert Dudley; Treaty of Nonsuch; singeing the King of Spain’s beard (Cadiz, 1587).",
+          "title": "Drake’s Raid on Cadiz",
+          "spec_focus": "Causes of deteriorating relations with Spain: English direct involvement in the Netherlands and the actions of Robert Dudley; Drake and the raid on Cadiz.",
           "focus_clue": "How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?",
           "para_ref": "[4.1–4.2]",
           "bullets": [
-            "Francis Drake",
             "Cadiz",
-            "‘Singeing the King of Spain’s beard’",
+            "Singeing the King of Spain’s beard",
             "30 Spanish ships"
           ],
           "writing_frame": {
@@ -13035,89 +13022,89 @@ export default {
           "words": [
             {
               "term": "Cadiz",
-              "clue": "Major Spanish naval harbour attacked by Drake between 19 and 22 April 1587."
+              "clue": "Fortified Spanish Naval Port Struck First"
             },
             {
-              "term": "Singeing the beard",
-              "clue": "Nickname for Drake’s bold raid burning 30 ships and naval supplies inside Cadiz."
+              "term": "Singeing the King of Spain’s beard",
+              "clue": "Nickname for 1587 Pre-emptive Raid"
             },
             {
               "term": "30 Spanish ships",
-              "clue": "Vessels destroyed at Cadiz before Drake raided coastal ports and treasure shipping."
+              "clue": "Warships and Stores Destroyed in Harbour"
             }
           ],
-          "model_sentence": "<strong>Francis Drake</strong> raided <strong>Cadiz</strong> in April 1587—<strong>‘Singeing the King of Spain’s beard’</strong>—and destroyed <strong>30 Spanish ships</strong> and vital supplies.",
+          "model_sentence": "Striking fortified <strong>Cadiz</strong> harbour in April 1587—famous as <strong>‘Singeing the King of Spain’s beard’</strong>—Drake destroyed <strong>30 Spanish ships</strong> and vital naval stores.",
           "step": 4,
           "date": "APRIL 1587",
           "question": "How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?",
           "key_terms": [
             {
               "term": "Cadiz",
-              "clue": "Major Spanish naval harbour attacked by Drake between 19 and 22 April 1587."
+              "clue": "Fortified Spanish Naval Port Struck First"
             },
             {
-              "term": "Singeing the beard",
-              "clue": "Nickname for Drake’s bold raid burning 30 ships and naval supplies inside Cadiz."
+              "term": "Singeing the King of Spain’s beard",
+              "clue": "Nickname for 1587 Pre-emptive Raid"
             },
             {
               "term": "30 Spanish ships",
-              "clue": "Vessels destroyed at Cadiz before Drake raided coastal ports and treasure shipping."
+              "clue": "Warships and Stores Destroyed in Harbour"
             }
           ],
           "questionHeading": "How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?",
           "heading": "How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?",
-          "prose_hash": "6050843058"
+          "prose_hash": "a2a8ab67ad"
         },
         {
           "stage": 5,
           "dates": "1587–1588",
-          "title": "A Vital Year’s Delay & Road to War (1587–88)",
-          "spec_focus": "English involvement in the Netherlands (1585–88); role of Robert Dudley; Treaty of Nonsuch; singeing the King of Spain’s beard (Cadiz, 1587).",
+          "title": "A Crucial One-Year Delay",
+          "spec_focus": "Causes of deteriorating relations with Spain: English direct involvement in the Netherlands and the actions of Robert Dudley; Drake and the raid on Cadiz.",
           "focus_clue": "Why was delaying the Armada by a year so important for England?",
           "para_ref": "[5.1–5.2]",
           "bullets": [
-            "Drake and the raid on Cadiz",
             "outbreak of war",
-            "delayed the Spanish Armada by a year"
+            "Spanish Armada",
+            "twelve-month breathing space"
           ],
           "writing_frame": {
             "connectives": "One main reason was that... &bull; For example, ... &bull; This was important because... &bull; Another key factor was... &bull; In particular, ... &bull; Overall, the most decisive reason was... because..."
           },
           "words": [
             {
-              "term": "One-year delay",
-              "clue": "Extra twelve months Spain needed to rebuild ships and defend its coast after Cadiz."
+              "term": "outbreak of war",
+              "clue": "Spain Forced to Defend Its Coast"
             },
             {
-              "term": "Preparation time",
-              "clue": "Vital breathing space for England to build ships, train sailors, and fortify coasts."
+              "term": "Spanish Armada",
+              "clue": "Invasion Fleet Delayed Until 1588"
             },
             {
-              "term": "Outbreak of war",
-              "clue": "Direct conflict in Flanders and Cadiz locked England and Spain into full-scale invasion in 1588."
+              "term": "twelve-month breathing space",
+              "clue": "Time to Build Ships and Train Sailors"
             }
           ],
-          "model_sentence": "<strong>Drake and the raid on Cadiz</strong> paused Spanish shipbuilding and <strong>delayed the Spanish Armada by a year</strong>, buying England vital preparation time.",
+          "model_sentence": "Although Cadiz did not stop the <strong>outbreak of war</strong>, delaying the <strong>Spanish Armada</strong> gave England a <strong>twelve-month breathing space</strong> to prepare warships and coastal defences.",
           "step": 5,
           "date": "1587–1588",
           "question": "Why was delaying the Armada by a year so important for England?",
           "key_terms": [
             {
-              "term": "One-year delay",
-              "clue": "Extra twelve months Spain needed to rebuild ships and defend its coast after Cadiz."
+              "term": "outbreak of war",
+              "clue": "Spain Forced to Defend Its Coast"
             },
             {
-              "term": "Preparation time",
-              "clue": "Vital breathing space for England to build ships, train sailors, and fortify coasts."
+              "term": "Spanish Armada",
+              "clue": "Invasion Fleet Delayed Until 1588"
             },
             {
-              "term": "Outbreak of war",
-              "clue": "Direct conflict in Flanders and Cadiz locked England and Spain into full-scale invasion in 1588."
+              "term": "twelve-month breathing space",
+              "clue": "Time to Build Ships and Train Sailors"
             }
           ],
           "questionHeading": "Why was delaying the Armada by a year so important for England?",
           "heading": "Why was delaying the Armada by a year so important for England?",
-          "prose_hash": "012c1fe9fc"
+          "prose_hash": "b4b77e92b7"
         }
       ],
       "causal_domino_spine": {
@@ -13126,68 +13113,53 @@ export default {
         "stages": [
           {
             "step": 1,
-            "date": "AUG–DEC 1585",
-            "para_ref": "[1.1–1.2]",
-            "title": "Treaty of Nonsuch & Direct Intervention (1585)",
-            "actor": "Elizabeth I & Robert Dudley",
-            "tag": "📜 TREATY OF NONSUCH (1585)",
-            "trigger": "1585 Treaty of Nonsuch sends 7,400 troops under Robert Dudley to aid Dutch rebels.",
-            "desc": "Treaty of Nonsuch • 7,400 Troops • Robert Dudley",
-            "connective": "Signing the 1585 Treaty of Nonsuch placed Robert Dudley’s English army directly against Spain in the Netherlands.",
+            "dates": "AUG–DEC 1585",
+            "title": "The Treaty of Nonsuch",
             "question": "Why did Elizabeth send Robert Dudley to the Netherlands in 1585?",
-            "prose_hash": "ce74ab0141"
+            "cause": "Treaty of Nonsuch",
+            "event": "7,400 English soldiers",
+            "consequence": "Signing the August 1585 Treaty of Nonsuch committed 7,400 English soldiers under Robert Dudley to the Netherlands, prompting Philip II to treat it as open war.",
+            "prose_hash": "e54144e370"
           },
           {
             "step": 2,
-            "date": "1586",
-            "para_ref": "[2.1–2.2]",
-            "title": "Dudley’s Campaign & Clashing Aims (1585–86)",
-            "actor": "Elizabeth I & Robert Dudley",
-            "tag": "⚔️ CLASHING AIMS (1586)",
-            "trigger": "Dudley accepts Governor-General title; clashing aims leave English troops unpaid.",
-            "desc": "Governor-General • Clashing Aims • Underfunding",
-            "connective": "Dudley accepted Governor-General without permission and wanted Dutch independence, whereas Elizabeth starved his force of funds.",
+            "dates": "1586",
+            "title": "Dudley and Clashing War Aims",
             "question": "Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?",
-            "prose_hash": "fbd9ddc09f"
+            "cause": "Governor-General",
+            "event": "clashing goals",
+            "consequence": "Accepting the title Governor-General enraged Elizabeth because their clashing goals divided strategy, leaving Dudley’s unpaid troops short of supplies.",
+            "prose_hash": "9906da3ef6"
           },
           {
             "step": 3,
-            "date": "1586–1587",
-            "para_ref": "[3.1–3.2]",
-            "title": "Setbacks, Defections & Holding Ostend (1586–87)",
-            "actor": "Robert Dudley & Duke of Parma",
-            "tag": "⚓ HOLDING DEEP-WATER OSTEND",
-            "trigger": "Defections hurt Dutch trust, yet Dudley blocks Parma from capturing Ostend.",
-            "desc": "Duke of Parma • Defections • Ostend Held",
-            "connective": "Despite officer defections hurting Anglo-Dutch trust, Dudley denied Parma the deep-water port of Ostend.",
-            "question": "Why was holding the port of Ostend Dudley’s key success despite setbacks?",
-            "prose_hash": "a6151cd920"
+            "dates": "1586–1587",
+            "title": "Setbacks in the Netherlands",
+            "question": "Why did English involvement in the Netherlands achieve limited military success?",
+            "cause": "Duke of Parma",
+            "event": "disputes",
+            "consequence": "Underfunded against the Duke of Parma and weakened by Anglo-Dutch disputes, Dudley achieved little—yet stopped Spain seizing deep-water Ostend.",
+            "prose_hash": "b7e6cf30e3"
           },
           {
             "step": 4,
-            "date": "APRIL 1587",
-            "para_ref": "[4.1–4.2]",
-            "title": "Drake’s Raid on Cadiz (April 1587)",
-            "actor": "Sir Francis Drake",
-            "tag": "🔥 RAID ON CADIZ (APRIL 1587)",
-            "trigger": "Drake attacks Cadiz harbour, destroying 30 Spanish ships and fleet supplies.",
-            "desc": "Cadiz • 30 Ships • Singeing the Beard",
-            "connective": "Ordered to strike first, Drake raided Cadiz in April 1587 and destroyed 30 Spanish ships and stores.",
+            "dates": "APRIL 1587",
+            "title": "Drake’s Raid on Cadiz",
             "question": "How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?",
-            "prose_hash": "6050843058"
+            "cause": "Cadiz",
+            "event": "Singeing the King of Spain’s beard",
+            "consequence": "Striking fortified Cadiz harbour in April 1587—famous as ‘Singeing the King of Spain’s beard’—Drake destroyed 30 Spanish ships and vital naval stores.",
+            "prose_hash": "a2a8ab67ad"
           },
           {
             "step": 5,
-            "date": "1587–1588",
-            "para_ref": "[5.1–5.2]",
-            "title": "A Vital Year’s Delay & Road to War (1587–88)",
-            "actor": "Philip II & Elizabeth I",
-            "tag": "⏳ ONE-YEAR DELAY (1587–88)",
-            "trigger": "Cadiz delays the Spanish Armada by one year, buying England vital time to prepare.",
-            "desc": "1-Year Delay • Fleet Rebuilt • England Prepares",
-            "connective": "Rebuilding lost ships delayed the Armada by a year until 1588, giving England time to prepare.",
+            "dates": "1587–1588",
+            "title": "A Crucial One-Year Delay",
             "question": "Why was delaying the Armada by a year so important for England?",
-            "prose_hash": "012c1fe9fc"
+            "cause": "outbreak of war",
+            "event": "Spanish Armada",
+            "consequence": "Although Cadiz did not stop the outbreak of war, delaying the Spanish Armada gave England a twelve-month breathing space to prepare warships and coastal defences.",
+            "prose_hash": "b4b77e92b7"
           }
         ]
       },
@@ -13223,45 +13195,33 @@ export default {
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "prologue": "In July 1584, a Catholic assassin shot dead Prince William the Silent of the Netherlands inside his own home, leaving Dutch Protestants leaderless and facing annihilation by Spain's dreaded Army of Flanders. Convinced that the fall of Antwerp would leave England's southern coast defenceless, Elizabeth abandoned decades of cautious neutrality and dispatched an English army across the Channel. When war finally erupted, Sir Francis Drake struck a daring preemptive blow directly into the heart of Spain's naval empire: the legendary raid on Cadiz harbour. Why did English intervention in the Netherlands and Drake's raid on Cadiz make full-scale war with Philip II's Spain inevitable?",
+      "prologue": "By August 1585, indirect English aid could no longer save Dutch Protestants from Spanish armies. Signing the Treaty of Nonsuch, Queen Elizabeth sent Robert Dudley, Earl of Leicester, with English troops directly to the Netherlands—crossing Philip II’s final red line. Meanwhile, Francis Drake launched a daring pre-emptive raid on Spain’s fleet at Cadiz. How did English involvement in the Netherlands and the raid on Cadiz trigger open war and the Spanish Armada?",
       "specification_anchor": "Challenges to Elizabeth at home and abroad, 1569–88: outbreak of war with Spain, 1585–88; the Treaty of Nonsuch and Leicester's expedition to the Netherlands, Drake's raid on Cadiz ('singeing the King of Spain's beard') and preparations for war.",
-      "hook_text": "In July 1584, a Catholic assassin shot dead Prince William the Silent of the Netherlands inside his own home, leaving Dutch Protestants leaderless and facing annihilation by Spain's dreaded Army of Flanders. Convinced that the fall of Antwerp would leave England's southern coast defenceless, Elizabeth abandoned decades of cautious neutrality and dispatched an English army across the Channel. When war finally erupted, Sir Francis Drake struck a daring preemptive blow directly into the heart of Spain's naval empire: the legendary raid on Cadiz harbour. Why did English intervention in the Netherlands and Drake's raid on Cadiz make full-scale war with Philip II's Spain inevitable?",
+      "hook_text": "By August 1585, indirect English aid could no longer save Dutch Protestants from Spanish armies. Signing the Treaty of Nonsuch, Queen Elizabeth sent Robert Dudley, Earl of Leicester, with English troops directly to the Netherlands—crossing Philip II’s final red line. Meanwhile, Francis Drake launched a daring pre-emptive raid on Spain’s fleet at Cadiz. How did English involvement in the Netherlands and the raid on Cadiz trigger open war and the Spanish Armada?",
       "flashcards": [
         {
           "term": "Treaty of Nonsuch (1585)",
-          "definition": "The landmark military alliance in which Elizabeth officially pledged 7,400 English soldiers under the Earl of Leicester and £126,000 annually to aid Dutch Protestant rebels against Spain.",
+          "definition": "The August 1585 alliance pledging 7,400 English soldiers under Robert Dudley to aid Dutch Protestant rebels against Spain.",
           "q": "What was the Treaty of Nonsuch (1585)?",
-          "a": "The treaty where Elizabeth formally allied with the Dutch Protestant rebels, sending 7,400 soldiers and financial subsidies against Spanish rule."
+          "a": "The 1585 pact committing 7,400 English troops under Robert Dudley to fight Spain in the Netherlands."
         },
         {
           "term": "Robert Dudley (Earl of Leicester)",
-          "definition": "The royal favourite appointed by Elizabeth to command the English expeditionary army in the Low Countries, who provoked her fury by accepting the title 'Governor-General'.",
-          "q": "What role did Robert Dudley play in the Netherlands expedition?",
-          "a": "He commanded the English army in the Netherlands from 1585, but angered Elizabeth by accepting the post of Governor-General of the Low Countries."
+          "definition": "The royal favourite sent to lead English troops in the Netherlands, who angered Elizabeth by accepting the title Governor-General in 1586.",
+          "q": "Why did Robert Dudley and Elizabeth clash in the Netherlands?",
+          "a": "Dudley accepted Governor-General and wanted Dutch independence, while Elizabeth wanted Dutch freedoms under Spanish rule and starved him of funds."
         },
         {
           "term": "Ostend",
-          "definition": "The strategic deep-water port in Flanders held by Dudley’s garrisons against the Duke of Parma.",
-          "q": "Why was holding Ostend Dudley’s key achievement in the Netherlands?",
-          "a": "It stopped the Duke of Parma securing a deep-water Channel port to link up with the Spanish Armada in 1588."
-        },
-        {
-          "term": "Pacification of Ghent (1576)",
-          "definition": "The 1576 treaty uniting all seventeen Dutch provinces in demanding the withdrawal of Spanish troops, religious tolerance, and the restoration of Dutch autonomy.",
-          "q": "What was the Pacification of Ghent (1576)?",
-          "a": "An agreement uniting Dutch Catholics and Protestants to demand the expulsion of Spanish forces and religious toleration."
+          "definition": "Deep-water Channel port kept out of Spanish hands by Dudley’s garrisons despite his campaign’s wider setbacks.",
+          "q": "Why did holding Ostend matter despite Dudley’s setbacks?",
+          "a": "It denied Parma a deep-water port on the Channel coast for a future invasion of England."
         },
         {
           "term": "Raid on Cadiz (1587)",
-          "definition": "Francis Drake's preemptive naval strike on the Spanish harbour of Cadiz in April 1587, destroying over 30 warships and vital seasoned barrel staves ('Singeing the King of Spain's Beard').",
-          "q": "What was the Raid on Cadiz ('Singeing the King of Spain's Beard')?",
-          "a": "Drake's 1587 naval raid destroying over 30 Spanish ships and supplies, which delayed the launch of the Spanish Armada by over a year."
-        },
-        {
-          "term": "Duke of Parma (Alessandro Farnese)",
-          "definition": "Philip II's brilliant military commander in the Netherlands, whose 30,000 veteran infantry were intended to be transported across the Channel by the Armada.",
-          "q": "Who was the Duke of Parma?",
-          "a": "Philip II's supreme military commander in the Netherlands whose elite army was intended to link up with the Armada to invade England."
+          "definition": "Francis Drake’s spring 1587 strike on Cadiz harbour, destroying 30 Spanish ships and naval stores—known as “Singeing the King of Spain’s beard”.",
+          "q": "Why was Drake’s 1587 raid on Cadiz so important?",
+          "a": "Destroying 30 ships and vital stores forced Spain to pause Armada building and delayed the invasion by a full year."
         }
       ],
       "extra_videos": [],
@@ -13294,104 +13254,100 @@ export default {
         "num": "07",
         "slug": "eee_l07_visual_story_sheet",
         "ktBadge": "Key Topic 2.3 • Lesson 7",
-        "datesBadge": "1585–July 1588",
+        "datesBadge": "1585–1588",
         "topicLabel": "Key Topic 2: Challenges to Elizabeth at Home and Abroad, 1569–88",
-        "title": "Why Did War in Flanders and Cadiz Lead to the Armada?",
-        "spokenTitle": "Why did war in Flanders and Cadiz lead to the Armada?",
+        "title": "How Did War in the Netherlands and Cadiz Trigger the Armada?",
+        "spokenTitle": "How did war in the Netherlands and Cadiz trigger the Armada?",
         "thumbUrl": "/images/drake_cadiz_1587.jpg",
-        "provenanceNote": "The National Archives Kew, National Maritime Museum & Palacio Medina Sidonia (Zero AI Imagery)",
+        "provenanceNote": "The National Archives Kew, National Maritime Museum & Rijksmuseum (Zero AI Imagery)",
         "bridges": [
-          "Fort Betrayals",
+          "Direct Troops",
+          "Clashing Aims",
+          "Limited Gains",
           "Raid on Cadiz",
-          "Rotting Barrels",
-          "Missing Deep Port",
-          "Flawed Launch"
+          "1-Year Delay"
         ],
         "cards": [
           {
             "badge": "STAGE 1",
-            "heading": "Treaty of Nonsuch & Intervention",
-            "date": "Aug–Dec 1585",
+            "heading": "Treaty of Nonsuch (1585)",
+            "date": "AUG–DEC 1585",
             "img": "/images/drake_cadiz_1587.jpg",
             "mode": "contain",
-            "stat": "English Held Deep-Water Ostend Against Parma",
-            "html": "Under the August 1585 <strong>Treaty of Nonsuch</strong>, Elizabeth committed 7,400 troops to <strong>direct English involvement in the Netherlands</strong> under <strong>Robert Dudley</strong>, pushing Spain to seize English ships.",
-            "spoken": "Why did war in Flanders and Cadiz lead to the Armada? <short pause> Under the August 1585 Treaty of Nonsuch , Elizabeth committed 7,400 troops to direct English involvement in the Netherlands under Robert Dudley , pushing Spain to seize English ships.",
-            "paired_prose_hash": "5ed9c0b075",
-            "connective": "Why did war in Flanders and Cadiz lead to the Armada?"
+            "stat": "7,400 English Troops Pledged Under Robert Dudley",
+            "html": "Under the August 1585 <strong>Treaty of Nonsuch</strong>, Elizabeth committed 7,400 troops to <strong>English direct involvement in the Netherlands</strong> under <strong>Robert Dudley</strong>, pushing Spain to seize English ships.",
+            "spoken": "How did war in the Netherlands and Cadiz trigger the Armada? <short pause> Under the August 1585 Treaty of Nonsuch, Elizabeth committed 7,400 troops to English direct involvement in the Netherlands under Robert Dudley, pushing Spain to seize English ships.",
+            "connective": "How did war in the Netherlands and Cadiz trigger the Armada?"
           },
           {
             "badge": "STAGE 2",
-            "heading": "Dudley & Clashing Aims",
+            "heading": "Dudley & Clashing War Aims",
             "date": "1586",
             "img": "/images/eee/kt2/nonsuch_palace_hoefnagel_1568.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Jan 1587: Stanley & Yorke Defected to Spain",
-            "html": "<strong>Robert Dudley</strong> angered Elizabeth by accepting the title <strong>Governor-General</strong>. Because Elizabeth wanted 1548 freedoms under Spain while Dudley wanted full independence, she <strong>starved his troops of funds</strong>.",
-            "spoken": "Almost immediately, arguments over power and peace undermined the English army. <short pause> Robert Dudley angered Elizabeth by accepting the title Governor-General . Because Elizabeth wanted 1548 freedoms under Spain while Dudley wanted full independence, she starved his troops of funds .",
-            "paired_prose_hash": "fbd9ddc09f",
-            "connective": "Almost immediately, arguments over power and peace undermined the English army.",
+            "stat": "1586: Governor-General Title Angered Elizabeth",
+            "html": "<strong>The actions of Robert Dudley</strong>—accepting the title <strong>Governor-General</strong> in 1586—fanned <strong>deteriorating relations with Spain</strong>. Because their goals clashed, Elizabeth starved his troops of funds.",
+            "spoken": "Almost immediately, clashing political goals undermined the English expedition. <short pause> The actions of Robert Dudley—accepting the title Governor-General in 1586—fanned deteriorating relations with Spain. Because their goals clashed, Elizabeth starved his troops of funds.",
+            "connective": "Almost immediately, clashing political goals undermined the English expedition.",
             "svgConfig": {
-              "type": "flow",
-              "kicker": "JAN 1587 • TREACHERY IN FLANDERS",
-              "steps": [
+              "type": "balance",
+              "leftHeader": "ELIZABETH’S AIM",
+              "leftItems": [
                 {
-                  "label": "Forts Betrayed",
-                  "sub1": "Stanley & Yorke",
-                  "sub2": "defect to Spain",
-                  "fill": "#fef2f2",
-                  "stroke": "#dc2626"
+                  "title": "Dutch Freedoms",
+                  "sub": "Under Spanish rule"
                 },
                 {
-                  "label": "Trust Wrecked",
-                  "sub1": "Deventer fort &",
-                  "sub2": "Zutphen lost",
-                  "fill": "#fffbeb",
-                  "stroke": "#d97706"
+                  "title": "Cut Funding",
+                  "sub": "Hoped for peace talks"
+                }
+              ],
+              "rightHeader": "DUDLEY’S AIM",
+              "rightItems": [
+                {
+                  "title": "Governor-General",
+                  "sub": "Took title in 1586"
                 },
                 {
-                  "label": "Recalled Home",
-                  "sub1": "Dutch fury ends",
-                  "sub2": "Dudley’s post",
-                  "fill": "#eff6ff",
-                  "stroke": "#1d4ed8"
+                  "title": "Full Independence",
+                  "sub": "End Spanish rule"
                 }
               ]
             }
           },
           {
             "badge": "STAGE 3",
-            "heading": "Defections & Holding Ostend",
+            "heading": "Setbacks in the Netherlands",
             "date": "1586–1587",
             "img": "/images/eee/kt2/siege_of_zutphen_leicester_1586.jpg",
             "mode": "caviglioli_svg",
-            "stat": "30 Spanish Ships Burned; Armada Delayed 1 Year",
-            "html": "English officer defections damaged Dutch trust, and Dudley could not defeat the <strong>Duke of Parma</strong>. Crucially, however, his garrisons stopped Spain from seizing deep-water <strong>Ostend</strong>.",
-            "spoken": "Short of pay and outnumbered by Parma, Dudley’s campaign suffered bitter setbacks. <short pause> English officer defections damaged Dutch trust, and Dudley could not defeat the Duke of Parma . Crucially, however, his garrisons stopped Spain from seizing deep-water Ostend .",
-            "paired_prose_hash": "a6151cd920",
-            "connective": "Short of pay and outnumbered by Parma, Dudley’s campaign suffered bitter setbacks.",
+            "stat": "Underfunded Against Parma, Yet Ostend Held",
+            "html": "Underfunded and divided by Anglo-Dutch quarrels, Dudley could not defeat the <strong>Duke of Parma</strong> and returned home in 1587—yet garrisons stopped Spain capturing deep-water <strong>Ostend</strong>.",
+            "spoken": "Short of pay and outnumbered by Parma, Dudley’s army achieved limited military success. <short pause> Underfunded and divided by Anglo-Dutch quarrels, Dudley could not defeat the Duke of Parma and returned home in 1587—yet garrisons stopped Spain capturing deep-water Ostend.",
+            "connective": "Short of pay and outnumbered by Parma, Dudley’s army achieved limited military success.",
             "svgConfig": {
-              "type": "gauge",
-              "percent": 85,
-              "statText": "30",
-              "gaugeLabel": "BURNED",
-              "ringColor": "#dc2626",
-              "fromTitle": "19 APRIL 1587 CADIZ",
-              "fromSub": "Drake raided Spain’s home port",
-              "toTitle": "DELAYED BY 1 YEAR",
-              "toSub": "30 ships burned (“King’s Beard”)"
+              "type": "pact",
+              "leftTitle": "Dutch Campaign",
+              "leftRole": "Limited Success",
+              "leftNeed": "Unpaid troops",
+              "leftGive": "Anglo-Dutch quarrels",
+              "rightTitle": "Key Result",
+              "rightRole": "Parma Slowed",
+              "rightNeed": "Ostend stayed free",
+              "rightGive": "Channel port denied",
+              "centerLabel": "1587",
+              "bottomNote": "1586–87: Dudley failed militarily yet kept Parma out of deep-water Ostend"
             }
           },
           {
             "badge": "STAGE 4",
             "heading": "Drake’s 1587 Raid on Cadiz",
-            "date": "19–22 April 1587",
+            "date": "APRIL 1587",
             "img": "/images/eee/kt2/boazio_drake_west_indies_raid.jpg",
             "mode": "contain",
-            "stat": "Burned Oak Staves Forced Leaky Green Pine Casks",
-            "html": "Sailing straight into fortified <strong>Cadiz</strong> harbour in April 1587, <strong>Francis Drake</strong> destroyed <strong>30 Spanish ships</strong> and vital supplies—famous as <strong>‘Singeing the King of Spain’s beard’</strong>.",
-            "spoken": "While Flanders stalled, Elizabeth sent Francis Drake to strike Spain’s fleet first. <short pause> Sailing straight into fortified Cadiz harbour in April 1587, Francis Drake destroyed 30 Spanish ships and vital supplies—famous as ‘Singeing the King of Spain’s beard’ .",
-            "paired_prose_hash": "6050843058",
+            "stat": "30 Spanish Ships Burned in Fortified Harbour",
+            "html": "Sailing straight into fortified <strong>Cadiz</strong> harbour in April 1587, <strong>Francis Drake</strong> destroyed <strong>30 Spanish ships</strong> and vital naval stores—famous as <strong>‘Singeing the King of Spain’s beard’</strong>.",
+            "spoken": "While Flanders stalled, Elizabeth sent Francis Drake to strike Spain’s fleet first. <short pause> Sailing straight into fortified Cadiz harbour in April 1587, Francis Drake destroyed 30 Spanish ships and vital naval stores—famous as ‘Singeing the King of Spain’s beard’.",
             "connective": "While Flanders stalled, Elizabeth sent Francis Drake to strike Spain’s fleet first."
           },
           {
@@ -13400,77 +13356,76 @@ export default {
             "date": "1587–1588",
             "img": "/images/ark_royal.jpg",
             "mode": "caviglioli_svg",
-            "stat": "130 Ships & 30,000 Men; 0 Deep-Water Ports Held",
-            "html": "Forced to defend its coastline and rebuild lost ships, Spain <strong>delayed the Armada by one year</strong> until 1588. That breathing space gave England crucial time to prepare its <strong>navy and coastal defences</strong>.",
-            "spoken": "That devastating raid forced Spain to pause its invasion preparations. <short pause> Forced to defend its coastline and rebuild lost ships, Spain delayed the Armada by one year until 1588. That breathing space gave England crucial time to prepare its navy and coastal defences .",
-            "paired_prose_hash": "14da9432f0",
+            "stat": "Armada Delayed 12 Months Until 1588",
+            "html": "Forced to defend its coastline and rebuild lost ships, Spain delayed the <strong>Spanish Armada</strong> by one year until 1588, giving England a vital <strong>twelve-month breathing space</strong> to prepare.",
+            "spoken": "That devastating raid forced Spain to pause its invasion preparations. <short pause> Forced to defend its coastline and rebuild lost ships, Spain delayed the Spanish Armada by one year until 1588, giving England a vital twelve-month breathing space to prepare.",
             "connective": "That devastating raid forced Spain to pause its invasion preparations.",
             "svgConfig": {
-              "type": "balance",
-              "leftHeader": "SPANISH PLAN",
-              "leftItems": [
-                {
-                  "title": "130 Warships",
-                  "sub": "Sailed up the Channel"
-                },
-                {
-                  "title": "Parma’s Barges",
-                  "sub": "Escort army to Kent"
-                }
-              ],
-              "rightHeader": "✗ FATAL PORT FLAW",
-              "rightItems": [
-                {
-                  "title": "No Deep-Water Port",
-                  "sub": "Galleons could not dock"
-                },
-                {
-                  "title": "Dutch Flyboats",
-                  "sub": "Blockaded shallow canals"
-                }
-              ]
+              "type": "gauge",
+              "percent": 85,
+              "statText": "30",
+              "gaugeLabel": "BURNED",
+              "ringColor": "#dc2626",
+              "fromTitle": "APRIL 1587 CADIZ",
+              "fromSub": "30 Spanish ships & stores lost",
+              "toTitle": "1-YEAR BREATHING SPACE",
+              "toSub": "England built ships & trained crews"
             }
           },
           {
             "badge": "OUTCOME",
             "isOutcome": true,
-            "heading": "War Ready & Port Denied",
+            "heading": "Outbreak of War & Armada",
             "date": "By 1588",
             "img": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Slow Couriers Meant Fleets Could Not Coordinate",
-            "html": "Holding deep-water <strong>Ostend</strong> denied Parma an invasion port, while <strong>Drake’s raid on Cadiz</strong> bought England a vital extra year before Philip II launched the <strong>Spanish Armada</strong>.",
-            "spoken": "Together, Dudley’s stubborn defence and Drake’s bold raid shaped 1588. <short pause> Holding deep-water Ostend denied Parma an invasion port, while Drake’s raid on Cadiz bought England a vital extra year before Philip II launched the Spanish Armada .",
-            "connective": "Together, Dudley’s stubborn defence and Drake’s bold raid shaped 1588.",
+            "stat": "Direct Intervention + Cadiz Locked In 1588 Clash",
+            "html": "<strong>English direct involvement in the Netherlands</strong> and <strong>Drake’s raid on Cadiz</strong> sealed the <strong>outbreak of war with Spain</strong>, leaving England better prepared when the Armada sailed in 1588.",
+            "spoken": "Together, Dudley’s Dutch campaign and Drake’s bold raid shaped 1588. <short pause> English direct involvement in the Netherlands and Drake’s raid on Cadiz sealed the outbreak of war with Spain, leaving England better prepared when the Armada sailed in 1588.",
+            "connective": "Together, Dudley’s Dutch campaign and Drake’s bold raid shaped 1588.",
             "svgConfig": {
-              "type": "pact",
-              "leftTitle": "Spanish Armada",
-              "leftRole": "Delayed 1 Year",
-              "leftNeed": "Foul barrel stores",
-              "leftGive": "Slow sea couriers",
-              "rightTitle": "Parma’s Army",
-              "rightRole": "Trapped in Flanders",
-              "rightNeed": "No deep-water port",
-              "rightGive": "Cannot time link-up",
-              "centerLabel": "FAIL",
-              "bottomNote": "July 1588: Uncoordinated Spanish forces sailed into danger"
+              "type": "flow",
+              "kicker": "1585–1588 • FROM NONSUCH TO THE ARMADA",
+              "steps": [
+                {
+                  "label": "Nonsuch (1585)",
+                  "sub1": "7,400 troops sent",
+                  "sub2": "under Dudley",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                },
+                {
+                  "label": "Cadiz (1587)",
+                  "sub1": "30 ships burned;",
+                  "sub2": "1-year delay won",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "1588 Readiness",
+                  "sub1": "Ostend held;",
+                  "sub2": "navy prepared",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
             }
           }
         ],
-        "takeaway": "Dudley’s underfunded Netherlands campaign denied Spain deep-water Ostend, while Drake’s 1587 Cadiz raid destroyed 30 ships and delayed the Armada by a year.",
-        "spokenTakeaway": "Here is the big story in one sentence. <short pause> Dudley’s underfunded Netherlands campaign denied Spain deep-water Ostend, while Drake’s 1587 Cadiz raid destroyed 30 ships and delayed the Armada by a year.",
+        "takeaway": "The 1585 Treaty of Nonsuch and Robert Dudley’s Dutch expedition sealed open conflict with Spain, while Drake’s 1587 raid on Cadiz delayed the Armada by a crucial year.",
+        "spokenTakeaway": "Here is the big story in one sentence. <short pause> The 1585 Treaty of Nonsuch and Robert Dudley’s Dutch expedition sealed open conflict with Spain, while Drake’s 1587 raid on Cadiz delayed the Armada by a crucial year.",
         "vocab": [
           [
             "1. Treaty of Nonsuch (1585)",
             "Pact committing 7,400 English troops under Robert Dudley to aid Dutch rebels."
           ],
           [
-            "2. Raid on Cadiz (1587)",
-            "Drake’s attack destroying 30 Spanish ships and delaying the Armada by one year."
+            "2. Governor-General",
+            "Title Dudley accepted in 1586 without permission, angering Elizabeth."
           ],
           [
-            "3. Ostend",
-            "Deep-water Channel port held by Dudley, blocking Parma’s link with the Armada."
+            "3. Raid on Cadiz (1587)",
+            "Drake’s attack destroying 30 Spanish ships and delaying the Armada by one year."
           ]
         ]
       },
@@ -13504,63 +13459,63 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "How many English soldiers did Elizabeth commit under the August 1585 Treaty of Nonsuch?",
-            "answer": "7,400 soldiers",
-            "explanation": "Under the August 1585 Treaty of Nonsuch, Elizabeth promised to pay for an army of 7,400 English soldiers under Robert Dudley."
+            "question": "In which month and year did England sign the Treaty of Nonsuch with Dutch Protestant rebels?",
+            "answer": "August 1585",
+            "explanation": "The August 1585 Treaty of Nonsuch committed England to direct military involvement in the Netherlands."
           },
           {
             "stage": 2,
-            "question": "Why did Robert Dudley accepting the title of Governor-General in 1586 infuriate Elizabeth?",
-            "answer": "It implied Elizabeth was claiming rule over Spanish lands while seeking peace",
-            "explanation": "Elizabeth still hoped to negotiate with Philip II and refused to look like she was seizing sovereignty in the Netherlands."
+            "question": "Which supreme Dutch title did Robert Dudley accept in 1586 without Elizabeth’s permission?",
+            "answer": "Governor-General",
+            "explanation": "Accepting Governor-General infuriated Elizabeth because it implied claiming Spanish territory."
           },
           {
             "stage": 3,
-            "question": "By approximately how long did Drake's 1587 raid on Cádiz delay the sailing of the Spanish Armada?",
-            "answer": "By roughly one full year (twelve months)",
-            "explanation": "The raid gave England twelve crucial months to fortify coastal defences and prepare the fleet."
+            "question": "Which skilled Spanish general outnumbered Dudley’s army in the Netherlands in 1586–87?",
+            "answer": "The Duke of Parma",
+            "explanation": "Parma commanded Spain’s stronger army in the Low Countries."
           },
           {
             "stage": 4,
-            "question": "Which brilliant Spanish general commanded the Army of Flanders, recapturing Dutch towns like Antwerp in 1585?",
-            "answer": "The Duke of Parma",
-            "explanation": "Parma was Spain's most formidable field commander in Europe."
+            "question": "What was Philip II assembling across Spanish ports during 1586–87?",
+            "answer": "A huge invasion fleet called an Armada",
+            "explanation": "Philip II prepared a massive Armada to invade England."
           },
           {
             "stage": 5,
-            "question": "Why did Spain have to halt Armada construction immediately after Drake’s 1587 raid on Cadiz?",
-            "answer": "To defend its coastline and replace lost ships and supplies",
-            "explanation": "Spain paused building the Armada to guard its ports and rebuild the warships and stores Drake destroyed."
+            "question": "Why did Spain have to pause building its invasion fleet immediately after Drake’s Cadiz raid?",
+            "answer": "It had to defend its coastline and replace burned warships and supplies",
+            "explanation": "Rebuilding ruined ships and dockyard stores took huge money and months of labour."
           },
           {
             "stage": 1,
-            "question": "Who commanded the English land army assembled at Tilbury to protect the Queen and capital in August 1588?",
-            "answer": "Robert Dudley, Earl of Leicester",
-            "explanation": "Leicester organised the land defences at Tilbury, dying shortly after the Armada's defeat in September 1588."
+            "question": "How many English soldiers did Elizabeth pledge under the 1585 Treaty of Nonsuch?",
+            "answer": "7,400 soldiers",
+            "explanation": "Elizabeth agreed to pay for 7,400 English soldiers to fight alongside Dutch rebels."
           },
           {
             "stage": 2,
-            "question": "How did Elizabeth’s aims in the Netherlands differ from Robert Dudley’s aims?",
-            "answer": "Elizabeth wanted 1548 freedoms under Spanish rule while Dudley wanted full Dutch independence",
-            "explanation": "Dudley aimed to end Spanish rule completely, whereas Elizabeth wanted a negotiated settlement restoring Dutch liberties under Spain."
+            "question": "Why did Dudley accepting the title Governor-General anger Queen Elizabeth?",
+            "answer": "It implied she was claiming rule over Spanish lands while still hoping for peace",
+            "explanation": "Elizabeth did not want to appear to depose a fellow monarch while peace talks remained possible."
           },
           {
             "stage": 3,
-            "question": "What was Robert Dudley’s one major strategic success in the Netherlands despite his setbacks?",
-            "answer": "Stopping Parma from capturing the deep-water port of Ostend",
-            "explanation": "Keeping deep-water Ostend out of Parma’s hands denied the Spanish Armada a vital invasion link-up port in 1588."
+            "question": "Besides underfunding, what weakened joint English and Dutch campaigns in 1586–87?",
+            "answer": "Quarrels between English commanders and Dutch leaders",
+            "explanation": "Political disputes damaged trust between English commanders and Dutch allies."
           },
           {
             "stage": 4,
-            "question": "What did Francis Drake destroy alongside 30 warships inside Cadiz harbour in April 1587?",
-            "answer": "Vast naval supplies and dockyard stores",
-            "explanation": "Drake burned large quantities of Spanish naval provisions and dockyard stores, crippling fleet construction."
+            "question": "Which fortified Spanish naval port did Francis Drake strike in spring 1587?",
+            "answer": "Cadiz",
+            "explanation": "Elizabeth ordered Drake to strike Spain’s warships inside Cadiz harbour before they could sail."
           },
           {
             "stage": 5,
-            "question": "How many ships made up Spain's Great Armada when it entered the English Channel in July 1588?",
-            "answer": "130 ships",
-            "explanation": "Roughly 130 warships, armed merchantmen, and supply vessels carrying 30,000 men entered the Channel in late July 1588."
+            "question": "By how long did Drake’s 1587 raid on Cadiz delay the launch of the Spanish Armada?",
+            "answer": "By one full year until 1588",
+            "explanation": "The raid bought England twelve vital months until summer 1588."
           }
         ]
       },
@@ -16131,10 +16086,10 @@ export default {
                 "verdict": "Level 4 (16/16) — Thesis introduction, three cleanly separated PEEL body paragraphs with explicit wrap-up links, and a weighed conclusion carrying sustained judgement criteria."
               }
             },
-            "examiner_tip": "Strictly keep examples inside 1558–1588: cite The Theatre (1576), The Curtain (1577), and The Rose (1587)—NEVER cite the 1599 Globe or 1601 Poor Law. Note: Paper 2 awards 0 SPaG marks. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or your essay is capped at 11/16 (top of Level 3)."
+            "examiner_tip": "Strictly keep examples inside 1558–1588: cite The Theatre (1576), The Curtain (1577), and The Rose (1587)—NEVER cite the 1599 Globe. Note: Paper 2 awards 0 SPaG marks. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or your essay is capped at 11/16 (top of Level 3)."
           }
         ],
-        "examiner_tip": "Strictly keep examples inside 1558–1588: cite The Theatre (1576), The Curtain (1577), and The Rose (1587)—NEVER cite the 1599 Globe or 1601 Poor Law. Note: Paper 2 awards 0 SPaG marks."
+        "examiner_tip": "Strictly keep examples inside 1558–1588: cite The Theatre (1576), The Curtain (1577), and The Rose (1587)—NEVER cite the 1599 Globe. Note: Paper 2 awards 0 SPaG marks."
       },
       "vocab": [
         {
@@ -22738,15 +22693,15 @@ export default {
         {
           "q": "What happened after flagship The Tiger hit a sandbar in 1585 and seawater ruined its seed corn?",
           "options": [
-            "Colonists relied on local Native Americans for maize and food",
+            "Lane’s men depended on local Indigenous peoples for maize",
             "Grenville planted wheat before winter",
             "Spanish ships supplied Roanoke with grain",
             "Elizabeth sent 7,400 soldiers to Virginia"
           ],
-          "answer": "Colonists relied on local Native Americans for maize and food",
-          "explanation": "With their seed corn ruined and too few farmers, Lane’s colonists depended heavily on Native American maize supplies.",
+          "answer": "Lane’s men depended on local Indigenous peoples for maize",
+          "explanation": "With their seed corn ruined and too few farmers, Lane’s men depended heavily on local Indigenous peoples for maize.",
           "question": "What happened after flagship The Tiger hit a sandbar in 1585 and seawater ruined its seed corn?",
-          "a": "Colonists relied on local Native Americans for maize and food",
+          "a": "Lane’s men depended on local Indigenous peoples for maize",
           "stage": 3
         },
         {

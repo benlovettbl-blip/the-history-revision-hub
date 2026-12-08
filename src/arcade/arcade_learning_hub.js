@@ -35,6 +35,7 @@ export const ARCADE_COURSE_DIRECTORY = [
   // AQA GCSE Track
   { id: 'aqa_germany', title: 'AQA Paper 1A: Germany (1890–1945)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_america_opportunity', title: 'AQA Paper 1A: America (1920–1973)', group: 'GCSE', track: 'aqa_gcse' },
+  { id: 'aqa_conflict_ww1', title: 'AQA Paper 1B: First World War (1894–1918)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_conflict_interwar', title: 'AQA Paper 1B: Conflict & Tension (1918–1939)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_cold_war', title: 'AQA Paper 1B: Cold War East & West (1945–1972)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_health_people', title: 'AQA Paper 2A: Britain: Health & the People (c1000–Present)', group: 'GCSE', track: 'aqa_gcse' },

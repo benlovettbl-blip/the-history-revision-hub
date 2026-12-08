@@ -240,7 +240,7 @@ const NOTTING_HILL_4P_EXTRAS = {
     },
   },
   lesson_19: {
-    partC: 'Describe one feature of Oswald Mosley’s 1959 Kensington North general election campaign or anti-racist opposition to it. [2 marks]',
+    partC: 'Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]',
     partCName: 'Oswald Mosley’s 1959 Election Defeat',
     partCAnswer: 'One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%).',
     followUpC: {
@@ -273,9 +273,9 @@ const NOTTING_HILL_4P_EXTRAS = {
     },
   },
   lesson_20: {
-    partC: 'Describe one feature of Rhaune Laslett’s 1966 Notting Hill Fayre and Russell Henderson’s steelband street procession. [2 marks]',
+    partC: 'Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]',
     partCName: '1966 Outdoor Fayre & Steelband Parade',
-    partCAnswer: 'One feature of the September 1966 Notting Hill Fayre organised by community worker Rhaune Laslett was bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road.',
+    partCAnswer: 'One feature of the later development of the Notting Hill Carnival was Rhaune Laslett’s September 1966 street festival (the Notting Hill Fayre), bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road.',
     followUpC: {
       badge: 'SOURCE C',
       subtitle: 'Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31)',
@@ -420,8 +420,8 @@ const ERA_METADATA = {
         wagoll: 'One clear similarity was the pursuit of wealth, landownership, and political power through armed military conquest. From 865 onward, Viking armies invaded Anglo-Saxon kingdoms to carve out fertile arable estates and tribute across the Danelaw and Jorvik. Similarly, in 1066 Duke William led Norman, Breton, and Flemish soldiers across the Channel to seize the English Crown and redistribute over 90 per cent of English estates as feudal fiefs.',
       },
       drill2: {
-        question: 'Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of Lombard bankers in the fourteenth century. [4 marks]',
-        wagoll: 'One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian ‘royal chattels’ forced to wear yellow/white tabulae badges, barred from moneylending in 1275, and expelled permanently in 1290. By contrast, fourteenth-century Italian Lombard bankers shared England’s Catholic faith, received royal customs collector posts, and settled permanently around Lombard Street through Letters of Denization.',
+        question: 'Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of other European traders and financiers in the fourteenth century. [4 marks]',
+        wagoll: 'One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian ‘royal chattels’ forced to wear yellow/white tabulae badges, barred from moneylending in 1275, and expelled permanently in 1290. By contrast, other European merchants and bankers—such as fourteenth-century Italian Lombard financiers—shared England’s Catholic faith, received royal customs collector posts, and settled permanently around Lombard Street through Letters of Denization.',
       },
     },
     miniMock: {
@@ -432,7 +432,7 @@ const ERA_METADATA = {
       },
       q4: {
         tariff: 'Question 4 &bull; Explain Why [12 Marks]',
-        stem: 'Explain why York (Jorvik) grew into such an important centre of migration and trade under the Vikings (c866–954). [12 marks]',
+        stem: 'Explain why the city of York grew into such an important centre of migration and trade under the Vikings (c866–954). [12 marks]',
         stimulus: ['rivers Ouse and Foss and North Sea trade', 'craft workshops at Coppergate'],
         wagoll: 'First, York’s strategic river geography at the confluence of the Ouse and Foss turned Jorvik into the natural maritime crossroads of the Viking world. Captured by the Great Heathen Army in November 866, deep tidal access via the Humber allowed shallow-draught Scandinavian knarr cargo ships to link Jorvik directly with Dublin, Norway, Denmark, Rhineland wine ports, Baltic amber coasts, and even Silk Road silver networks.<br><br>Second, intensive specialist craft production reorganised along planned street tenements such as Coppergate attracted skilled migrant and local artisans alike. Excavations reveal tightly packed timber workshops turning out iron knives, padlocks, double-sided deer-antler combs, turned wooden bowls, leather shoes, glass beads, and high-purity silver pennies struck by royal moneyers—supporting a booming population of 10,000–15,000.<br><br>Finally, pragmatic Anglo-Scandinavian governance and religious accommodation fostered stability that encouraged merchants and families to settle permanently. Rather than destroying English institutions, Scandinavian kings partnered with the Archbishop of York, minted Christian ‘St Peter’ coins, intermarried with Northumbrian families, and farmed fertile Vale of York hinterlands to feed the growing city.',
       },
@@ -516,8 +516,8 @@ const ERA_METADATA = {
         wagoll: 'One clear similarity was active royal protection combined with freedom to worship in their own Protestant congregations. In 1561 Queen Elizabeth I issued Letters Patent granting Sandwich’s Flemish Strangers dedicated churches and rights to weave ‘new draperies’. Similarly, after 1685 Charles II, James II, and William III issued Royal Briefs raising over £40,000 and licensing dozens of French Huguenot churches across Spitalfields and Soho.',
       },
       drill2: {
-        question: 'Explain one way in which the status of Africans in Tudor England (c1500–1600) was different from the status of Gypsies in Tudor England. [4 marks]',
-        wagoll: 'One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Africans in Tudor England—such as royal trumpeter John Blanke, salvage witness Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms and burials. By contrast, Parliament singled out nomadic Gypsies under the Egyptians Acts (1530–62) for banishment or execution as vagrants.',
+        question: 'Explain one way in which the experience of migrants from Africa in sixteenth-century England was different from the experience of other minority migrant groups in sixteenth-century England. [4 marks]',
+        wagoll: 'One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Migrants from Africa in sixteenth-century England—such as royal trumpeter John Blanke, salvage witness Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms and burials. By contrast, Parliament singled out nomadic Gypsies under the Egyptians Acts (1530–62) for banishment or execution as vagrants.',
       },
     },
     miniMock: {
@@ -608,11 +608,11 @@ const ERA_METADATA = {
       ],
       titleRight: 'Paper 1 Section B Question 3 Comparison Drills (4 + 4 = 8 Marks)',
       drill1: {
-        question: 'Explain one way in which the experience of Irish migrants in Victorian Liverpool (c1845–1900) was similar to the experience of Jewish migrants in the East End of London (c1881–1905). [4 marks]',
+        question: 'Explain one way in which the experience of Irish migrants in nineteenth-century Liverpool (c1845–1900) was similar to the experience of Jewish migrants in the East End of London in the late nineteenth century. [4 marks]',
         wagoll: 'One clear similarity was severe urban overcrowding paired with scapegoating for housing and job pressures. In Liverpool after 1845, impoverished Irish families crowded damp Scotland Road cellar dwellings and competed for casual dock shifts amid hostile press stereotypes. Similarly, in Whitechapel and Spitalfields after 1881, Russian Jewish families packed subdivided rookeries and tailoring workshops while the British Brothers’ League blamed them for high ‘key-money’ rents.',
       },
       drill2: {
-        question: 'Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the Crown in c1550–1700. [4 marks]',
+        question: 'Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the monarchy in c1550–1700. [4 marks]',
         wagoll: 'One major difference lay between laissez-faire open borders without state direction versus targeted royal charters and religious regulation. Between 1550 and 1700, monarchs actively regulated newcomers through Letters Patent (Sandwich 1561), Royal Briefs for Huguenots, and restrictive Egyptians Acts. By contrast, between 1826 and 1900 Victorian governments enforced zero peacetime passport controls, neither funding refugees with state grants nor expelling a single person.',
       },
     },
@@ -704,11 +704,11 @@ const ERA_METADATA = {
       ],
       titleRight: 'Paper 1 Section B Question 3 Comparison Drills (4 + 4 = 8 Marks)',
       drill1: {
-        question: 'Explain one way in which the government’s response to Polish migrants after the Second World War (1947) was different from its response to Kenyan Asian citizens in 1968. [4 marks]',
+        question: 'Explain one way in which the government’s response to refugees from Europe after the Second World War (1947) was different from its response to Commonwealth citizens from Africa in 1968. [4 marks]',
         wagoll: 'One sharp difference lay between state-funded settlement legislation and emergency legislation restricting entry. Under the 1947 Polish Resettlement Act, Parliament funded hostels, language classes, and employment to help ~150,000 Polish soldiers and families settle permanently in Britain. By contrast, when Kenyan Asians holding UK passports fled Africanisation policies in 1968, Parliament rushed through the Commonwealth Immigrants Act 1968 within days to strip non-‘patrial’ citizens of automatic entry.',
       },
       drill2: {
-        question: 'Explain one way in which the impact of Flemish weavers on sixteenth-century Sandwich was similar to the impact of East African Asian migrants on Leicester after 1972. [4 marks]',
+        question: 'Explain one way in which the impact of Flemish weavers on sixteenth-century Sandwich was similar to the impact of Asian migrants on Leicester in the 1970s. [4 marks]',
         wagoll: 'One clear similarity was how skilled refugee families revitalised a struggling local urban economy through textile and commercial enterprise. After 1561, Flemish Protestant refugees revived Sandwich’s silted port economy by introducing lucrative ‘new draperies’ and market gardening. Similarly, after 1972 East African Asian families bought vacant hosiery and knitwear factories in Leicester and transformed run-down Belgrave Road into the thriving ‘Golden Mile’.',
       },
     },

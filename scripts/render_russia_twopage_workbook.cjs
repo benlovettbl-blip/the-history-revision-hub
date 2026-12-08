@@ -1502,13 +1502,16 @@ async function compileAll() {
 
       const pdfPath = path.join(ROOT, 'public', 'pdfs', `russia_soviet_union_pupil_workbook_${kt}.pdf`);
       fs.mkdirSync(path.dirname(pdfPath), { recursive: true });
-      await page.pdf({
-        path: pdfPath,
+      const pdfBuf = await page.pdf({
         format: 'A4',
         printBackground: true,
         preferCSSPageSize: true,
         timeout: 120000,
       });
+      const tmpPdf = pdfPath + '.tmp';
+      fs.writeFileSync(tmpPdf, pdfBuf);
+      try { fs.unlinkSync(pdfPath); } catch {}
+      fs.renameSync(tmpPdf, pdfPath);
       await page.close();
 
       const unitPdfMirror = path.join(ROOT, 'public', 'units', 'russia_soviet_union', `workbook_${kt}.pdf`);
@@ -1594,8 +1597,15 @@ ${combinedBodyChunks.join('\n')}
       }
       const masterPdfBytes = await mergedDoc.save({ useObjectStreams: true });
       const masterPdfPath = path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook_MASTER.pdf');
-      fs.writeFileSync(masterPdfPath, masterPdfBytes);
-      fs.copyFileSync(masterPdfPath, path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook.pdf'));
+      const tmpMaster = masterPdfPath + '.tmp';
+      fs.writeFileSync(tmpMaster, masterPdfBytes);
+      try { fs.unlinkSync(masterPdfPath); } catch {}
+      fs.renameSync(tmpMaster, masterPdfPath);
+      const canonicalPdf = path.join(ROOT, 'public', 'pdfs', 'russia_soviet_union_pupil_workbook.pdf');
+      const tmpCanon = canonicalPdf + '.tmp';
+      fs.copyFileSync(masterPdfPath, tmpCanon);
+      try { fs.unlinkSync(canonicalPdf); } catch {}
+      fs.renameSync(tmpCanon, canonicalPdf);
 
       const masterParsed = await pdfParse(fs.readFileSync(masterPdfPath));
       if (masterParsed.numpages !== 80) {

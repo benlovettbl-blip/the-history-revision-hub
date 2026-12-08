@@ -1,0 +1,2322 @@
+{
+  "unitId": "aqa_conflict_ww1",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "8145/1B/A",
+  "paperType": "AQA Paper 1B",
+  "paperLabel": "AQA Paper 1 · Section B (Wider World Depth Study)",
+  "courseTitle": "Conflict and Tension: The First World War, 1894–1918",
+  "examDateBoundary": "1894–1918",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/A). Independent educational resource — not endorsed by AQA.",
+  "contextBoundaryNote": "Covers international rivalries and warfare from the 1894 Franco-Russian Alliance through pre-war crises, trench stalemate (1914–1917), and the 11 November 1918 Armistice.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "First World War 1894–1918",
+    "subLabel": "AQA 8145/1B/A",
+    "dateChip": "1894–1918",
+    "gloss": "Twenty-four years from the rival European Alliance System, Naval Race, and Moroccan/Balkan Crises through Sarajevo and four years of industrial stalemate to 1917 shifts, 1918 combined-arms victories, and the Armistice.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "Part 1: Causes of WWI 1894–1914",
+        "dateChip": "1894–1914",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Alliance",
+        "gloss": "Part one: The causes of the First World War, 1894–1914 — The Alliance System: Europe divided into two armed camps: The Alliance System: the Triple Alliance Germany, Austria-Hungary, Italy and the Franco-Russian Alliance 1894; Relations between the ‘Entente’ powers: ending Splendid Isolation via the Entente Cordiale 1904 and Anglo-Russian Agreement 1907 to form the Triple Entente; Fear of encirclement, mutual suspicion, and the danger of a two-front war | Anglo-German rivalry: Weltpolitik, colonies, and the naval race: Challenges to Splendid Isolation and Kaiser Wilhelm II’s foreign policy Weltpolitik; Colonial tensions and European rearmament; The Anglo-German naval race: German Naval Laws, Admiral Tirpitz, and HMS Dreadnought 1906 | International crises in Morocco and the Balkans, 1905–1913: The Moroccan Crises Tangier 1905, Algeciras 1906, Agadir 1911 and their impact on international relations; The Balkan Crises Bosnian Crisis 1908–09, First and Second Balkan Wars 1912–13 and rising Slav nationalism | Outbreak of war: Sarajevo, the July Crisis, and Belgium: Slav nationalism and relations between Serbia and Austria-Hungary; The assassination of Archduke Franz Ferdinand in Sarajevo 28 June 1914 by Gavrilo Princip and the Black Hand; The July Crisis, German Blank Cheque, mobilisation, the Schlieffen Plan, and the invasion of neutral Belgium 1839 Treaty of London",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1 The Alliance System: Europe divided",
+            "dateChip": "1894–1914",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Alliance System",
+            "q2Chain": "The Triple Alliance & → Ending Splendid Isolatio → The Anglo-Russian Agreem",
+            "gloss": "The Alliance System: Europe divided into two armed camps: The Alliance System: the Triple Alliance Germany, Austria-Hungary, Italy and the Franco-Russian Alliance 1894; Relations between the ‘Entente’ powers: ending Splendid Isolation via the Entente Cordiale 1904 and Anglo-Russian Agreement 1907 to form the Triple Entente; Fear of encirclement, mutual suspicion, and the danger of a two-front war",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "The Triple Alliance & Franco-Russian",
+                "dateChip": "1882–1894",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Alliance System",
+                "gloss": "Germany, Austria-Hungary, and Italy formed the Triple Alliance in 1882 to isolate France, but France and Russia responded with the 1894 Franco-Russian Alliance, forcing Germany to fear a dangerous two-front war. After diplomatic loneliness during the Boer War and rising German naval building, Britain ended Splendid Isolation and signed the 1904 Entente Cordiale to settle colonial disputes with France.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Triple Alliance → Franco-Russian Alliance",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Alliance System",
+                    "gloss": "Franco-Russian Alliance, binding France and Russia against Germany. Replaced flexible nineteenth-century diplomacy with two suspicious military blocs.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Triple Alliance: Franco-Russian Alliance",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Alliance System",
+                        "gloss": "Triple Alliance: Franco-Russian Alliance"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Franco-Russian Alliance: Replaced flexible",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Triple Alliance",
+                        "gloss": "Franco-Russian Alliance: Replaced flexible"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Ending Splendid Isolation & the Entente",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Splendid Isolation",
+                    "gloss": "Entente Cordiale, ending centuries of Anglo-French colonial hostility. Drew Britain away from global neutrality toward close diplomatic partnership with France.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Splendid Isolation: Entente Cordiale",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Splendid Isolation",
+                        "gloss": "Splendid Isolation: Entente Cordiale"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Boer War: Drew Britain away from global",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "1904",
+                        "gloss": "Boer War: Drew Britain away from global"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "The Anglo-Russian Agreement & Triple",
+                "dateChip": "1907",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Alliance System",
+                "gloss": "Settling imperial rivalries over Persia and Afghanistan in the 1907 Anglo-Russian Agreement linked Britain, France, and Russia into the Triple Entente against German expansion. German leaders viewed the Triple Entente as deliberate encirclement by Britain, France, and Russia, deepening mutual suspicion and forcing generals to rely on rigid two-front war timetables. Because great powers feared losing prestige and abandoning vital allies, any local quarrel between Austria-Hungary and Russia risked pulling France, Germany, and Britain into general war.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Anglo-Russian Agreement → Triple Entente",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "1907",
+                    "gloss": "Anglo-Russian Agreement, completing the Triple Entente. Locked Britain, France, and Russia into a counter-bloc facing Germany and Austria-Hungary.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Anglo-Russian Agreement: Anglo-Russian",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "1907",
+                        "gloss": "Anglo-Russian Agreement: Anglo-Russian"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Triple Entente: Locked Britain",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Anglo-Russian Agreement",
+                        "gloss": "Triple Entente: Locked Britain"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Fear of Encirclement & Mutual Suspicion",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "fear of encirclement",
+                    "gloss": "German Encirclement Panic, viewing the Triple Entente as an offensive ring. Encouraged generals to prepare rapid mobilisation plans rather than flexible diplomacy.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "fear of encirclement: German Encirclement",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "fear of encirclement",
+                        "gloss": "fear of encirclement: German Encirclement"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "mutual suspicion: Encouraged generals to",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "mutual suspicion",
+                        "gloss": "mutual suspicion: Encouraged generals to"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "How Alliances Turned Local Crises Global",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "blank-cheque loyalty",
+                    "gloss": "Chain-Reaction Commitments, turning regional quarrels into continental standoffs. Meant no great power dared back down in a crisis without losing its allies.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "blank-cheque loyalty: Chain-Reaction",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "How Alliances Turned Local Crises Global",
+                        "gloss": "blank-cheque loyalty: Chain-Reaction"
+                      },
+                      {
+                        "id": "kt1_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "prestige: Meant no great power dared back",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "How Alliances Turned Local Crises Global",
+                        "gloss": "prestige: Meant no great power dared back"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "2 Anglo-German rivalry: Weltpolitik",
+            "dateChip": "1897–1912",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Weltpolitik",
+            "q2Chain": "Kaiser Wilhelm II & → Colonial Tensions & → Admiral Tirpitz & the",
+            "gloss": "Anglo-German rivalry: Weltpolitik, colonies, and the naval race: Challenges to Splendid Isolation and Kaiser Wilhelm II’s foreign policy Weltpolitik; Colonial tensions and European rearmament; The Anglo-German naval race: German Naval Laws, Admiral Tirpitz, and HMS Dreadnought 1906",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "Kaiser Wilhelm II & Weltpolitik &",
+                "dateChip": "1897–1904",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Weltpolitik",
+                "gloss": "Kaiser Wilhelm II launched Weltpolitik to win Germany colonies, overseas trade, and great-power status equal to Britain, ending Bismarck’s cautious diplomacy and alarming London. Arriving late to imperial expansion, Germany sought African and Pacific colonies and backed projects like the Berlin-Baghdad Railway, clashing directly with established British and French empires.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Kaiser Wilhelm II → Weltpolitik",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Kaiser Wilhelm II",
+                    "gloss": "Weltpolitik, demanding colonies and global prestige for Germany. Replaced Bismarck’s cautious continental diplomacy with unpredictable global ambition.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Kaiser Wilhelm II: Weltpolitik",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Kaiser Wilhelm II",
+                        "gloss": "Kaiser Wilhelm II: Weltpolitik"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Weltpolitik: Replaced Bismarck’s cautious",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Weltpolitik",
+                        "gloss": "Weltpolitik: Replaced Bismarck’s cautious"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Colonial Tensions & Imperial Competition",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "colonial tensions",
+                    "gloss": "Scramble for Remaining Colonies, sparking suspicion across Africa and the Pacific. Turned distant overseas frontiers into constant friction between European cabinets.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "colonial tensions: Scramble for Remaining",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "colonial tensions",
+                        "gloss": "colonial tensions: Scramble for Remaining"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "German latecomer empire: Turned distant",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "colonial tensions",
+                        "gloss": "German latecomer empire: Turned distant"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Admiral Tirpitz & the German Naval Laws",
+                "dateChip": "1898–1905",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Weltpolitik",
+                "gloss": "Admiral Tirpitz’s 1898 and 1900 Naval Laws built a huge High Seas Fleet stationed in the North Sea, threatening Britain’s island food supplies and forcing London into an arms race. Launching HMS Dreadnought in 1906 made older ships obsolete, allowing Germany to compete on equal footing and sparking a costly building race in which Britain built 29 dreadnoughts to Germany’s 17. Massive defence spending created huge conscript armies in France, Russia, and Germany, leaving German generals convinced they had to fight by 1914 before Russian rearmament made Germany unbeatable.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Admiral Tirpitz → German Naval Laws",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Admiral Tirpitz",
+                    "gloss": "German Naval Laws, ordering a massive North Sea battle fleet. Directly challenged Britain’s island survival and two-power naval standard.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Admiral Tirpitz: German Naval Laws",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Admiral Tirpitz",
+                        "gloss": "Admiral Tirpitz: German Naval Laws"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "German Naval Laws: Directly challenged",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "German Naval Laws",
+                        "gloss": "German Naval Laws: Directly challenged"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "HMS Dreadnought & the Anglo-German Naval Race",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "1906",
+                    "gloss": "Launch of HMS Dreadnought, wiping out every older battleship overnight. Turned battleship construction into a bitter public contest that soured British opinion.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "HMS Dreadnought: Launch of HMS Dreadnought",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "1906",
+                        "gloss": "HMS Dreadnought: Launch of HMS Dreadnought"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Anglo-German naval race: Turned battleship",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "HMS Dreadnought",
+                        "gloss": "Anglo-German naval race: Turned battleship"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "European Rearmament on Land & Sea",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "European rearmament",
+                    "gloss": "Continental Conscription & Defence Spending Surge. Left every major army expanded, armed, and eager to strike before rivals grew stronger.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "European rearmament: Continental",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "European rearmament",
+                        "gloss": "European rearmament: Continental"
+                      },
+                      {
+                        "id": "kt1_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Krupp artillery: Left every major army",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "European rearmament",
+                        "gloss": "Krupp artillery: Left every major army"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "3 International crises in Morocco and",
+            "dateChip": "1905–1913",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Moroccan Crises",
+            "q2Chain": "First Moroccan Crisis → Second Moroccan Crisis → The Bosnian Crisis",
+            "gloss": "International crises in Morocco and the Balkans, 1905–1913: The Moroccan Crises Tangier 1905, Algeciras 1906, Agadir 1911 and their impact on international relations; The Balkan Crises Bosnian Crisis 1908–09, First and Second Balkan Wars 1912–13 and rising Slav nationalism",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "First Moroccan Crisis: Tangier &",
+                "dateChip": "1905–1906",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Moroccan Crises",
+                "gloss": "When Kaiser Wilhelm II rode into Tangier in 1905 to challenge French control and split the Entente, the 1906 Algeciras Conference backed France with British and Russian support, isolating Germany. Germany sent the gunboat SMS Panther to Agadir in 1911 demanding French Congo territory, sparking David Lloyd George’s Mansion House war warning and leading directly to the 1912 Anglo-French naval pact.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Moroccan Crises → Tangier 1905",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Moroccan Crises",
+                    "gloss": "Kaiser’s Tangier Landing, testing the new Entente Cordiale. Left Germany diplomatically isolated and pushed Britain and France into secret military talks.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Moroccan Crises: Kaiser’s Tangier Landing",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Moroccan Crises",
+                        "gloss": "Moroccan Crises: Kaiser’s Tangier Landing"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Tangier 1905: Left Germany diplomatically",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Tangier",
+                        "gloss": "Tangier 1905: Left Germany diplomatically"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Second Moroccan Crisis: The Agadir Gunboat",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Agadir",
+                    "gloss": "Dispatch of SMS Panther to Agadir, triggering war scares in London. Convinced Britain that Germany sought Atlantic naval bases and hardened Anglo-French planning.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Agadir 1911: Dispatch of SMS Panther to",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Agadir",
+                        "gloss": "Agadir 1911: Dispatch of SMS Panther to"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "SMS Panther: Convinced Britain that Germany",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Agadir",
+                        "gloss": "SMS Panther: Convinced Britain that Germany"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "The Bosnian Crisis: Austria Annexes",
+                "dateChip": "1908–1909",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Moroccan Crises",
+                "gloss": "Austria-Hungary annexed Bosnia in 1908 with German backing, forcing an unprepared Russia to back down while blocking Serbia’s dream of uniting Slavs, creating vows never to retreat again. Serbia emerged from the First and Second Balkan Wars with twice its territory and battle-hardened confidence, convincing Austria-Hungary that Serbian nationalism had to be crushed soon. Repeated crises between 1905 and 1913 forged tighter Anglo-French defence ties, left Russia determined to defend Serbia, and convinced Austria-Hungary and Germany that a reckoning was near.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Bosnian Crisis → Slavic peoples",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Balkan Crises",
+                    "gloss": "Austrian Annexation of Bosnia-Herzegovina, humiliating Serbia and Russia. Left Russia determined never to back down again and pushed Serbian nationalists into terror plots.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Bosnian Crisis: Austrian Annexation of",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Balkan Crises",
+                        "gloss": "Bosnian Crisis: Austrian Annexation of"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Slavic peoples: Left Russia determined",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Serbia",
+                        "gloss": "Slavic peoples: Left Russia determined"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "First & Second Balkan Wars",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "First and Second Balkan Wars",
+                    "gloss": "Two Balkan Wars, doubling Serbia’s size and alarm in Vienna. Turned Serbia into an emboldened regional rival determined to challenge Austria-Hungary next.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "First and Second Balkan Wars: Two Balkan",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "First and Second Balkan Wars",
+                        "gloss": "First and Second Balkan Wars: Two Balkan"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Balkan League: Turned Serbia into an",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "First and Second Balkan Wars",
+                        "gloss": "Balkan League: Turned Serbia into an"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Impact on International Relations by 1914",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "impact on international relations",
+                    "gloss": "Moroccan gambles and Balkan wars cemented British-French planning while binding Berlin to Austria-Hungary. International relations hardened from 1905 to 1913, leaving Europe braced for the next spark.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "impact on international relations: Moroccan",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "impact on international relations",
+                        "gloss": "impact on international relations: Moroccan"
+                      },
+                      {
+                        "id": "kt1_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Russian rearmament: International relations",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "impact on international relations",
+                        "gloss": "Russian rearmament: International relations"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "4 Outbreak of war: Sarajevo, the July",
+            "dateChip": "June–Aug 1914",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Black Hand",
+            "q2Chain": "Sarajevo: Assassination → The German Blank Cheque → Mobilisation & Germany’s",
+            "gloss": "Outbreak of war: Sarajevo, the July Crisis, and Belgium: Slav nationalism and relations between Serbia and Austria-Hungary; The assassination of Archduke Franz Ferdinand in Sarajevo 28 June 1914 by Gavrilo Princip and the Black Hand; The July Crisis, German Blank Cheque, mobilisation, the Schlieffen Plan, and the invasion of neutral Belgium 1839 Treaty of London",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "Sarajevo: Assassination of Franz",
+                "dateChip": "28 Jun 1914",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Black Hand",
+                "gloss": "Driven by Slav nationalism against Austrian rule, Bosnian Serb Gavrilo Princip of the Black Hand shot Archduke Franz Ferdinand in Sarajevo on 28 June 1914 to stop Austrian reforms and unite Bosnia with Serbia. Germany’s 5 July Blank Cheque promised unconditional military support to Austria-Hungary, emboldening Vienna to send Serbia an impossible ultimatum and declare war on 28 July despite Serbia accepting nearly every demand.",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Slav nationalism → Archduke Franz Ferdinand",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Slav nationalism",
+                    "gloss": "Assassination on 28 June 1914, killing the Austrian heir in Bosnia’s capital. Gave Vienna the long-sought pretext to settle scores with Serbia by force.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Slav nationalism: Assassination on 28 June",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Slav nationalism",
+                        "gloss": "Slav nationalism: Assassination on 28 June"
+                      },
+                      {
+                        "id": "kt1_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Archduke Franz Ferdinand: Gave Vienna the",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Black Hand",
+                        "gloss": "Archduke Franz Ferdinand: Gave Vienna the"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The German Blank Cheque & Austrian Ultimatum",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Blank Cheque",
+                    "gloss": "German Blank Cheque and Vienna’s impossible July Ultimatum. Encouraged Vienna to reject diplomacy and launch a punitive war against Serbia.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "July Crisis: German Blank Cheque and",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Blank Cheque",
+                        "gloss": "July Crisis: German Blank Cheque and"
+                      },
+                      {
+                        "id": "kt1_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Blank Cheque: Encouraged Vienna to reject",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "July Crisis",
+                        "gloss": "Blank Cheque: Encouraged Vienna to reject"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "Mobilisation & Germany’s Two-Front",
+                "dateChip": "29 Jul–1 Aug 1914",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Black Hand",
+                "gloss": "When Russia ordered full mobilisation on 30 July to protect Serbia, German generals insisted mobilisation meant war, forcing Germany to activate the Schlieffen Plan and declare war on Russia and France. To swing rapidly around French border forts under the Schlieffen Plan, Germany invaded neutral Belgium on 4 August 1914, breaking the 1839 Treaty of London and forcing Britain to declare war. Some historians blame Germany’s Blank Cheque and Schlieffen timetable most, while others argue Austria-Hungary’s attack on Serbia, Russian mobilisation, and the Entente’s misjudgements mean all powers sleepwalked into war.",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Russian mobilisation → German declarations of",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "mobilisation",
+                    "gloss": "Russian General Mobilisation, activating Germany’s Schlieffen timetable. Put military railway schedules in charge of politics across Berlin, Paris, and St Petersburg.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Russian mobilisation: Russian General",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "mobilisation",
+                        "gloss": "Russian mobilisation: Russian General"
+                      },
+                      {
+                        "id": "kt1_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "German declarations of war: Put military",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "declarations of war",
+                        "gloss": "German declarations of war: Put military"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "The Schlieffen Plan & Neutral Belgium",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Schlieffen Plan",
+                    "gloss": "German Invasion of Neutral Belgium, violating the 1839 Treaty of London. United a divided British Cabinet behind entering a continental war.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "invasion of neutral Belgium: German",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Schlieffen Plan",
+                        "gloss": "invasion of neutral Belgium: German"
+                      },
+                      {
+                        "id": "kt1_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "1839 Treaty of London: United a divided",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "neutral Belgium",
+                        "gloss": "1839 Treaty of London: United a divided"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Who Was Most to Blame for the Outbreak?",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Fischer thesis vs Sleepwalkers",
+                    "gloss": "August Guns & Cheering Crowds, plunging Europe into four years of world war. Set the Central Powers against the Triple Entente across every continent by late August.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Fischer thesis vs Sleepwalkers: August Guns",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Who Was Most to Blame for the Outbreak?",
+                        "gloss": "Fischer thesis vs Sleepwalkers: August Guns"
+                      },
+                      {
+                        "id": "kt1_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Blank Cheque: Set the Central Powers",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Who Was Most to Blame for the Outbreak?",
+                        "gloss": "Blank Cheque: Set the Central Powers"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "Part 2: Stalemate 1914–1917",
+        "dateChip": "1914–1917",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Schlieffen",
+        "gloss": "Part two: The First World War: stalemate, 1914–1917 — The Schlieffen Plan, its failure, and the birth of trench stalemate: The Schlieffen Plan: reasons for the plan and its assumptions about France and Russia; Reasons for its failure: Moltke’s alterations, Belgian resistance at Liège, the BEF at Mons, rapid Russian mobilisation, and the Battle of the Marne September 1914; The Race to the Sea and the establishment of trench stalemate across the Western Front | The Western Front: trench warfare, military tactics, and technology: Trench warfare and living conditions on the Western Front front-line, support, reserve, dugouts, no man’s land; The war of attrition and defensive advantages of barbed wire and machine guns; New military tactics and technology: heavy artillery, creeping barrage, poison gas, tanks, and aircraft reconnaissance | Key battles on the Western Front: Verdun, the Somme, and Passchendaele: The Battle of Verdun 1916: Falkenhayn’s attrition strategy and French defence under Pétain; The Battle of the Somme 1916: General Haig’s offensive, 1 July casualties, and tactical debates; The Battle of Passchendaele Third Ypres, 1917: mud, human cost, and Haig’s strategic aims | The wider war: Gallipoli, other fronts, and the War at Sea: The Gallipoli Campaign 1915: aims, ANZAC landings, Turkish resistance under Mustafa Kemal, and withdrawal; The war on other fronts Eastern Front, Middle East, Africa and the global struggle for supplies; The War at Sea: the British naval blockade, Battle of Jutland 1916, German U-boat campaign, Lusitania 1915, unrestricted submarine warfare, and convoys",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "1 The Schlieffen Plan, its failure",
+            "dateChip": "Aug–Nov 1914",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Schlieffen Plan",
+            "q2Chain": "Why Germany Designed → Moltke’s Changes & Belgi → The BEF at Mons & Rapid",
+            "gloss": "The Schlieffen Plan, its failure, and the birth of trench stalemate: The Schlieffen Plan: reasons for the plan and its assumptions about France and Russia; Reasons for its failure: Moltke’s alterations, Belgian resistance at Liège, the BEF at Mons, rapid Russian mobilisation, and the Battle of the Marne September 1914; The Race to the Sea and the establishment of trench stalemate across the Western Front",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "Why Germany Designed the Schlieffen",
+                "dateChip": "1905–1914",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Schlieffen Plan",
+                "gloss": "To avoid fighting France and Russia simultaneously, Count Schlieffen planned to sweep through neutral Belgium and defeat France in six weeks while slow Russian railways were still mobilising. General Moltke weakened the decisive right wing by moving troops to Alsace and the East, while unexpected Belgian resistance at Liège and destroyed bridges wrecked Germany’s strict timetable.",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Schlieffen Plan → reasons for the plan",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Russia",
+                    "gloss": "Two-Front War Dilemma, prompting a six-week knock-out gamble against France. Gambled everything on unrealistic railway speed and weak resistance.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Schlieffen Plan: Two-Front War Dilemma",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Russia",
+                        "gloss": "Schlieffen Plan: Two-Front War Dilemma"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "reasons for the plan: Gambled everything on",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Schlieffen Plan",
+                        "gloss": "reasons for the plan: Gambled everything on"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Moltke’s Changes & Belgian Resistance at Liège",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Moltke",
+                    "gloss": "Fierce Belgian Resistance at Liège, wrecking German timetables from week one. Slowed Germany’s right wing and exhausted infantry before they even reached France.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Moltke’s alterations: Fierce Belgian",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Moltke",
+                        "gloss": "Moltke’s alterations: Fierce Belgian"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Belgian resistance at Liège: Slowed",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Belgian resistance",
+                        "gloss": "Belgian resistance at Liège: Slowed"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "The BEF at Mons & Rapid Russian",
+                "dateChip": "Aug 1914",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Schlieffen Plan",
+                "gloss": "The professional BEF slowed Germany with rapid rifle fire at Mons, while rapid Russian mobilisation in just ten days forced Moltke to pull two corps from France to defend East Prussia. When exhausted German forces swung short of Paris and opened a gap between their armies in September 1914, French and BEF forces counter-attacked at the Battle of the Marne, forcing a German retreat. As both sides tried to outflank each other northward toward the Channel ports, desperate clashes at Ypres halted all movement and locked trenches from Switzerland to the North Sea.",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "BEF at Mons → rapid rifle fire",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "BEF",
+                    "gloss": "BEF Delay at Mons & 10-Day Russian Advance into East Prussia. Forced Moltke to pull vital divisions west-to-east right before the decisive Paris battle.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "BEF at Mons: BEF Delay at Mons & 10-Day",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "BEF",
+                        "gloss": "BEF at Mons: BEF Delay at Mons & 10-Day"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "rapid rifle fire: Forced Moltke to pull",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Mons",
+                        "gloss": "rapid rifle fire: Forced Moltke to pull"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "The Battle of the Marne Halts Germany",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Battle of the Marne",
+                    "gloss": "Battle of the Marne, pushing German armies back to the Aisne. Ended all German hopes of a quick six-week victory in France.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Battle of the Marne: Battle of the Marne",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of the Marne",
+                        "gloss": "Battle of the Marne: Battle of the Marne"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Paris taxis: Ended all German hopes of a",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of the Marne",
+                        "gloss": "Paris taxis: Ended all German hopes of a"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Race to the Sea & Birth of Trench",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Race to the Sea",
+                    "gloss": "Race to the Sea & First Battle of Ypres, locking a continuous trench line. Ended mobile warfare and condemned Europe to nearly four years of trench deadlock.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Race to the Sea: Race to the Sea & First",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Race to the Sea",
+                        "gloss": "Race to the Sea: Race to the Sea & First"
+                      },
+                      {
+                        "id": "kt2_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "trench stalemate: Ended mobile warfare and",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "trench stalemate",
+                        "gloss": "trench stalemate: Ended mobile warfare and"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2 The Western Front: trench warfare",
+            "dateChip": "1914–1917",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "No man’s land",
+            "q2Chain": "Anatomy of a Trench → Living Conditions in → Why Defence Beat Attack",
+            "gloss": "The Western Front: trench warfare, military tactics, and technology: Trench warfare and living conditions on the Western Front front-line, support, reserve, dugouts, no man’s land; The war of attrition and defensive advantages of barbed wire and machine guns; New military tactics and technology: heavy artillery, creeping barrage, poison gas, tanks, and aircraft reconnaissance",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Anatomy of a Trench System & Living",
+                "dateChip": "1914–1917",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "No man’s land",
+                "gloss": "Armies built three connected rows—front-line, support, and reserve trenches—linked by communication trenches with deep dugouts for shelter, facing shell-pocked no man’s land. Soldiers endured freezing waterlogged mud causing trench foot, swarms of rats and body lice spreading trench fever, dull rations, and constant fear of random sniper and shell fire causing shell shock.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "trench warfare → front-line",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Trench warfare",
+                    "gloss": "Three-Line Defence-in-Depth, making any single breakthrough nearly impossible. Created deep layered fortresses separated by deadly strips of cratered ground.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "trench warfare: Three-Line Defence-in-Depth",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Trench warfare",
+                        "gloss": "trench warfare: Three-Line Defence-in-Depth"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "front-line: Created deep layered fortresses",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "no man’s land",
+                        "gloss": "front-line: Created deep layered fortresses"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Living Conditions in the Trenches",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "living conditions",
+                    "gloss": "Rainwater, trench foot, lice, rats, and shell shock turned Flanders trenches into an ordeal. Constant artillery shells, mud, and mental trauma wore down front-line soldiers.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "living conditions: Rainwater",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "living conditions",
+                        "gloss": "living conditions: Rainwater"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "trench foot: Constant artillery shells",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "trench foot",
+                        "gloss": "trench foot: Constant artillery shells"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "Why Defence Beat Attack: Barbed Wire &",
+                "dateChip": "1914–1916",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "No man’s land",
+                "gloss": "Tangled barbed wire slowed infantry in no man’s land so rapid-firing machine guns could mow waves down, forcing commanders into a grim war of attrition to wear enemy armies out. Heavy artillery caused over 60% of wounds and evolved into the creeping barrage to shield advancing infantry, while poison gas caused terror from 1915 before gas masks blunted its shock. Early tanks broke down often at the Somme (1916) before proving their wire-crushing power at Cambrai (1917), while aircraft reconnaissance spotted enemy guns and trench maps from above.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "war of attrition → barbed wire",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "barbed wire",
+                    "gloss": "Defensive Firepower Dominance, turning offensives into costly attrition. Convinced generals that victory meant grinding down enemy manpower rather than quick encirclement.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "war of attrition: Defensive Firepower",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "barbed wire",
+                        "gloss": "war of attrition: Defensive Firepower"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "barbed wire: Convinced generals that",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "machine guns",
+                        "gloss": "barbed wire: Convinced generals that"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Heavy Artillery, Creeping Barrages & Poison",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Heavy artillery",
+                    "gloss": "Industrial Bombardment & Chemical Warfare, starting at Second Ypres. Inflicted most battlefield casualties while forcing armies to invent smarter artillery timing.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "heavy artillery: Industrial Bombardment &",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Heavy artillery",
+                        "gloss": "heavy artillery: Industrial Bombardment &"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "creeping barrage: Inflicted most",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "creeping barrage",
+                        "gloss": "creeping barrage: Inflicted most"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Tanks & Aircraft Reconnaissance Transform",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "tanks",
+                    "gloss": "First Tank Deployment & Massed Cambrai/Air Recon. Laid the mechanical groundwork for combined-arms breakthroughs in 1918.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "tanks: First Tank Deployment & Massed",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "tanks",
+                        "gloss": "tanks: First Tank Deployment & Massed"
+                      },
+                      {
+                        "id": "kt2_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Flers & Cambrai: Laid the mechanical",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Aircraft reconnaissance",
+                        "gloss": "Flers & Cambrai: Laid the mechanical"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "3 Key battles on the Western Front",
+            "dateChip": "1916–1917",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Battle of Verdun",
+            "q2Chain": "Battle of Verdun: \"Bleed → Battle of the Somme → Debates Over Haig & the",
+            "gloss": "Key battles on the Western Front: Verdun, the Somme, and Passchendaele: The Battle of Verdun 1916: Falkenhayn’s attrition strategy and French defence under Pétain; The Battle of the Somme 1916: General Haig’s offensive, 1 July casualties, and tactical debates; The Battle of Passchendaele Third Ypres, 1917: mud, human cost, and Haig’s strategic aims",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "Battle of Verdun: \"Bleed France White\"",
+                "dateChip": "Feb–Dec 1916",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Verdun",
+                "gloss": "German commander Falkenhayn attacked historic Verdun to \"bleed France white\", yet General Pétain’s rotating supply line along the Sacred Way held out at a combined cost of over 700,000 casualties. General Haig’s week-long barrage failed to cut thick German wire or crush deep chalk dugouts, leaving heavily laden British volunteers easy targets for German machine guns on 1 July 1916.",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Battle of Verdun → Falkenhayn",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "1916",
+                    "gloss": "German Assault on Verdun, testing Falkenhayn’s attrition gamble. Drained both French and German armies equally and forced Britain to strike early at the Somme.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Battle of Verdun: German Assault on Verdun",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "1916",
+                        "gloss": "Battle of Verdun: German Assault on Verdun"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Falkenhayn: Drained both French and German",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Falkenhayn",
+                        "gloss": "Falkenhayn: Drained both French and German"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Battle of the Somme: First Day Disaster",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "General Haig",
+                    "gloss": "1 July 1916 Assault, suffering 57,470 British casualties in a single day. Exposed deadly flaws in British artillery planning and inexperienced volunteer tactics.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Battle of the Somme: 1 July 1916 Assault",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "General Haig",
+                        "gloss": "Battle of the Somme: 1 July 1916 Assault"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "General Haig: Exposed deadly flaws in",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Battle of the Somme",
+                        "gloss": "General Haig: Exposed deadly flaws in"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "Debates Over Haig & the Somme Campaign",
+                "dateChip": "Jul–Nov 1916",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Battle of Verdun",
+                "gloss": "Critics argue Haig wasted 420,000 British casualties for seven miles of mud using rigid tactics, while defenders argue the Somme saved Verdun, taught creeping-barrage tactics, and shattered Germany’s veteran army. Haig attacked at Third Ypres to capture Belgian U-boat ports and relieve a mutinous French army, yet heavy bombardment smashed drainage canals under record rain, turning Passchendaele into lethal mud. Canadian troops stormed Vimy Ridge and Passchendaele, ANZAC and South African divisions fought at the Somme, and British West Indies Regiment soldiers carried shells under fire.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "tactical debates → creeping barrage",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "tactical debates",
+                    "gloss": "Somme Attrition Debate, weighing 420,000 British losses against German exhaustion. Left historians bitterly divided over whether Haig was a callous butcher or a learning commander.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "tactical debates: Somme Attrition Debate",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "tactical debates",
+                        "gloss": "tactical debates: Somme Attrition Debate"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "creeping barrage: Left historians bitterly",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "tactical debates",
+                        "gloss": "creeping barrage: Left historians bitterly"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Passchendaele: Drowning in Mud",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "Battle of Passchendaele",
+                    "gloss": "Third Ypres Offensive, drowning battlefields in summer storms. Became the lasting symbol of trench misery while straining German reserves.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Battle of Passchendaele: Third Ypres",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of Passchendaele",
+                        "gloss": "Battle of Passchendaele: Third Ypres"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Third Ypres: Became the lasting symbol of",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Third Ypres, 1917",
+                        "gloss": "Third Ypres: Became the lasting symbol of"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Imperial & Global Contributions on the",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "British West Indies Regiment",
+                    "gloss": "Commonwealth & Colonial Mobilisation, sustaining British lines through attrition. Proved Britain fought not alone, but through millions across its worldwide empire.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "British West Indies Regiment: Commonwealth",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Imperial & Global Contributions on the Western Front",
+                        "gloss": "British West Indies Regiment: Commonwealth"
+                      },
+                      {
+                        "id": "kt2_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Canadians at Vimy & Passchendaele: Proved",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Imperial & Global Contributions on the Western Front",
+                        "gloss": "Canadians at Vimy & Passchendaele: Proved"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "4 The wider war: Gallipoli, other",
+            "dateChip": "1914–1917",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Gallipoli Campaign",
+            "q2Chain": "The Gallipoli Campaign → The Eastern Front, Middl → The British Naval Blocka",
+            "gloss": "The wider war: Gallipoli, other fronts, and the War at Sea: The Gallipoli Campaign 1915: aims, ANZAC landings, Turkish resistance under Mustafa Kemal, and withdrawal; The war on other fronts Eastern Front, Middle East, Africa and the global struggle for supplies; The War at Sea: the British naval blockade, Battle of Jutland 1916, German U-boat campaign, Lusitania 1915, unrestricted submarine warfare, and convoys",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "The Gallipoli Campaign: Aims, ANZACs &",
+                "dateChip": "1915",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Gallipoli Campaign",
+                "gloss": "Early naval mines alerted Ottoman forces to fortify Gallipoli’s cliffs, where Turkish resistance led by Mustafa Kemal pinned ANZAC, British, and French landings on narrow beaches until Allied withdrawal in January 1916. Mobile battles on the Eastern Front tied down huge German forces despite Russian defeats, while Middle East Arab revolts and African campaigns drained Central Power empires and colonial supplies.",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Gallipoli Campaign → ANZAC landings",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Gallipoli Campaign",
+                    "gloss": "Gallipoli Landings, attempting to knock out Ottoman Turkey. Ended in Allied withdrawal after 250,000 Allied casualties without aiding Russia.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Gallipoli Campaign: Gallipoli Landings",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Gallipoli Campaign",
+                        "gloss": "Gallipoli Campaign: Gallipoli Landings"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "ANZAC landings: Ended in Allied withdrawal",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "ANZAC",
+                        "gloss": "ANZAC landings: Ended in Allied withdrawal"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Eastern Front, Middle East & Africa",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Eastern Front",
+                    "gloss": "Global Multi-Front Struggle, draining Central Power troops far beyond France. Tied down millions of German and Austrian troops until Russia collapsed in 1917.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Eastern Front: Global Multi-Front Struggle",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Eastern Front",
+                        "gloss": "Eastern Front: Global Multi-Front Struggle"
+                      },
+                      {
+                        "id": "kt2_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Middle East: Tied down millions of German",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Middle East",
+                        "gloss": "Middle East: Tied down millions of German"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "The British Naval Blockade & Battle of",
+                "dateChip": "1914–1916",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Gallipoli Campaign",
+                "gloss": "Although Britain lost more ships at the 1916 Battle of Jutland, Germany’s High Seas Fleet retreated to port and never sailed again, leaving Britain’s naval blockade free to starve Germany. German U-boats torpedoed merchant ships including the Lusitania (1915), then resumed unrestricted submarine warfare in February 1917—nearly exhausting British food stocks while provoking the USA. Grouping merchant ships into armed convoys escorted by destroyers, aircraft, and depth charges cut U-boat sinkings dramatically and allowed US troops to cross the Atlantic safely.",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "War at Sea → British naval blockade",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "War at Sea",
+                    "gloss": "North Sea Blockade & Battle of Jutland. Left Britain in unbroken control of world oceans while slow starvation hit Germany.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "War at Sea: North Sea Blockade & Battle of",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "War at Sea",
+                        "gloss": "War at Sea: North Sea Blockade & Battle of"
+                      },
+                      {
+                        "id": "kt2_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "British naval blockade: Left Britain in",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "British naval blockade",
+                        "gloss": "British naval blockade: Left Britain in"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "German U-Boats, the Lusitania & Unrestricted",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "German U-boat campaign",
+                    "gloss": "Sinking of Lusitania & Unrestricted Submarine Warfare. Nearly starved Britain in spring 1917 while driving the USA toward war.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "German U-boat campaign: Sinking of",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "German U-boat campaign",
+                        "gloss": "German U-boat campaign: Sinking of"
+                      },
+                      {
+                        "id": "kt2_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Lusitania: Nearly starved Britain in spring",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Lusitania",
+                        "gloss": "Lusitania: Nearly starved Britain in spring"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "How the Convoy System Defeated U-Boats",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "convoys",
+                    "gloss": "Allied Convoy System, slashing Atlantic shipping losses. Saved Britain from starvation and carried American armies safely to France.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "convoys: Allied Convoy System",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "convoys",
+                        "gloss": "convoys: Allied Convoy System"
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "depth charges: Saved Britain from",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "convoys",
+                        "gloss": "depth charges: Saved Britain from"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#047857",
+        "label": "Part 3: Ending the War 1917–18",
+        "dateChip": "1917–1918",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Armistice",
+        "gloss": "Part three: Ending the war, 1917–1918 — Changes in the Allied Forces: Russia’s exit and the entry of the USA: Consequences of the Bolshevik Revolution November 1917 and Russia’s withdrawal via the Treaty of Brest-Litovsk March 1918; Reasons for the entry of the USA April 1917: unrestricted submarine warfare and the Zimmermann Telegram; Impact of US entry: Woodrow Wilson, fresh manpower, finance, industrial supplies, and Allied morale | Military developments in 1918: Ludendorff’s German Spring Offensive: Ludendorff’s Spring Offensive Operation Michael, March–July 1918 using troops freed from the Eastern Front; Stormtrooper tactics, initial breakthroughs, overstretched supply lines, heavy German casualties, and defeat at the Second Battle of the Marne | Military developments in 1918: the Allied Advance and Hundred Days: Unified Allied command under Marshal Ferdinand Foch and British leadership under Sir Douglas Haig; Combined-arms technology and tactics tanks, aircraft, creeping barrage, infantry at the Battle of Amiens August 1918; The Hundred Days Offensive, breaking the Hindenburg Line, and the collapse of Germany’s allies | Germany surrenders: blockade, revolution, and the November Armistice: Impact of the British naval blockade on Germany: food shortages, Turnip Winter, and home-front collapse; The Kiel Mutiny, German Revolution, and abdication of Kaiser Wilhelm II 9 November 1918; The signing of the Armistice 11 November 1918 and evaluating the main reasons why Germany lost the war",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "1 Changes in the Allied Forces",
+            "dateChip": "1917–Mar 1918",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Bolshevik Revolution",
+            "q2Chain": "Consequences of the → The Harsh Treaty of → Why the USA Entered the",
+            "gloss": "Changes in the Allied Forces: Russia’s exit and the entry of the USA: Consequences of the Bolshevik Revolution November 1917 and Russia’s withdrawal via the Treaty of Brest-Litovsk March 1918; Reasons for the entry of the USA April 1917: unrestricted submarine warfare and the Zimmermann Telegram; Impact of US entry: Woodrow Wilson, fresh manpower, finance, industrial supplies, and Allied morale",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "Consequences of the Bolshevik",
+                "dateChip": "Nov 1917",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Bolshevik Revolution",
+                "gloss": "When Vladimir Lenin’s Bolsheviks seized power in November 1917 promising peace, Russia stopped fighting on the Eastern Front, freeing hundreds of thousands of German soldiers to move west. Signed in March 1918, the Treaty of Brest-Litovsk forced Russia to surrender a third of its population and fertile farmland to Germany, freeing German divisions west while proving Germany sought total domination.",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Bolshevik Revolution → Lenin",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Bolshevik Revolution",
+                    "gloss": "Bolshevik Revolution, seizing power on a promise of peace. Ended Russian resistance in the east and handed Germany a brief window to attack France.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Bolshevik Revolution: Bolshevik Revolution",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Bolshevik Revolution",
+                        "gloss": "Bolshevik Revolution: Bolshevik Revolution"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Lenin: Ended Russian resistance in the east",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Bolshevik Revolution",
+                        "gloss": "Lenin: Ended Russian resistance in the east"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "The Harsh Treaty of Brest-Litovsk",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Treaty of Brest-Litovsk",
+                    "gloss": "Treaty of Brest-Litovsk, stripping Russia of vast western lands. Showed Britain and France how mercilessly Germany treated defeated nations.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Treaty of Brest-Litovsk: Treaty of",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Treaty of Brest-Litovsk",
+                        "gloss": "Treaty of Brest-Litovsk: Treaty of"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Ukraine & Baltic lost: Showed Britain and",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Treaty of Brest-Litovsk",
+                        "gloss": "Ukraine & Baltic lost: Showed Britain and"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "Why the USA Entered the War: U-Boats &",
+                "dateChip": "Jan–Apr 1917",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Bolshevik Revolution",
+                "gloss": "Germany provoked the USA in early 1917 by resuming unrestricted submarine warfare against American ships and sending the secret Zimmermann Telegram urging Mexico to attack Texas, New Mexico, and Arizona. Even before US troops fought in large numbers, American banks saved Britain from bankruptcy with vast loans, US destroyers joined convoys, and fresh manpower reached 10,000 soldiers a day by summer 1918. Russia’s exit gave Germany temporary troop superiority in spring 1918, yet German leaders knew two million fresh Americans arriving by summer would make defeat certain unless Germany won first.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "entry of the USA → unrestricted submarine",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Woodrow Wilson",
+                    "gloss": "Zimmermann Telegram & Unrestricted Submarine Warfare. Shattered American neutrality and pushed Congress to declare war on 6 April 1917.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "entry of the USA: Zimmermann Telegram &",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "Woodrow Wilson",
+                        "gloss": "entry of the USA: Zimmermann Telegram &"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "unrestricted submarine warfare: Shattered",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "unrestricted submarine warfare",
+                        "gloss": "unrestricted submarine warfare: Shattered"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Impact of US Entry: Finance, Supplies &",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "finance",
+                    "gloss": "US Industrial & Manpower Surge, rescuing cash-strapped Allied nations. Gave Britain and France endless credit, steel, destroyers, and fresh young divisions.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "manpower: US Industrial & Manpower Surge",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "finance",
+                        "gloss": "manpower: US Industrial & Manpower Surge"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "finance: Gave Britain and France endless",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "industrial supplies",
+                        "gloss": "finance: Gave Britain and France endless"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Strategic Race Between East and West",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "temporary German advantage",
+                    "gloss": "Temporary German Numerical Edge, creating a brief spring 1918 window. Forced General Ludendorff into one desperate all-or-nothing gamble in March 1918.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "temporary German advantage: Temporary",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "The Strategic Race Between East and West",
+                        "gloss": "temporary German advantage: Temporary"
+                      },
+                      {
+                        "id": "kt3_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "race against US arrival: Forced General",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "The Strategic Race Between East and West",
+                        "gloss": "race against US arrival: Forced General"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "2 Military developments in 1918",
+            "dateChip": "Mar–Jul 1918",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Ludendorff",
+            "q2Chain": "Ludendorff’s Gamble & → Stormtrooper Tactics & → Overstretched Supply",
+            "gloss": "Military developments in 1918: Ludendorff’s German Spring Offensive: Ludendorff’s Spring Offensive Operation Michael, March–July 1918 using troops freed from the Eastern Front; Stormtrooper tactics, initial breakthroughs, overstretched supply lines, heavy German casualties, and defeat at the Second Battle of the Marne",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "Ludendorff’s Gamble & Troops From the",
+                "dateChip": "Mar 1918",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Ludendorff",
+                "gloss": "Using over fifty divisions freed from the Eastern Front by Brest-Litovsk, General Ludendorff launched the March 1918 Spring Offensive to split British and French armies before two million US troops arrived. After a short five-hour hurricane barrage, lightly armed German stormtrooper squads used morning fog to bypass strongpoints and hit rear headquarters, advancing forty miles across Operation Michael’s Somme front.",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Ludendorff → Spring Offensive",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Ludendorff",
+                    "gloss": "Transfer of 50+ Eastern Front Divisions, creating Germany’s final offensive. Launched Germany’s all-or-nothing blow before summer American reinforcements arrived.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Ludendorff: Transfer of 50+ Eastern Front",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Ludendorff",
+                        "gloss": "Ludendorff: Transfer of 50+ Eastern Front"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Spring Offensive: Launched Germany’s",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Eastern Front",
+                        "gloss": "Spring Offensive: Launched Germany’s"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Stormtrooper Tactics & Operation Michael’s",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Operation Michael",
+                    "gloss": "Operation Michael, shattering three years of trench deadlock. Restored open warfare across northern France for the first time since 1914.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Operation Michael: Operation Michael",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Operation Michael",
+                        "gloss": "Operation Michael: Operation Michael"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "stormtrooper tactics: Restored open warfare",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "stormtrooper tactics",
+                        "gloss": "stormtrooper tactics: Restored open warfare"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "Overstretched Supply Lines & Temptation",
+                "dateChip": "Apr–Jun 1918",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Ludendorff",
+                "gloss": "Advancing stormtroopers outran heavy artillery and food carts across shell-cratered Somme wasteland, while starving German soldiers halted to raid well-stocked British depots—creating dangerous exposed bulges. Germany suffered roughly 800,000 casualties—losing its finest trained stormtroopers and leaving raw teenage recruits behind—while Allied panic forced Britain, France, and the USA to unite under Marshal Foch. When Ludendorff launched one last attack across the Marne in July 1918, French, American, and British troops halted the exhausted Germans and smashed their flank, permanently handing the initiative to the Allies.",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "overstretched supply lines → horse & shell",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "overstretched supply lines",
+                    "gloss": "Supply Chain Breakdown, trapping stormtroopers ahead of food and guns. Turned dazzling territorial gains into vulnerable, starving salients.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "overstretched supply lines: Supply Chain",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "overstretched supply lines",
+                        "gloss": "overstretched supply lines: Supply Chain"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "horse & shell shortages: Turned dazzling",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "overstretched supply lines",
+                        "gloss": "horse & shell shortages: Turned dazzling"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Heavy German Casualties & Allied Unity Under",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "heavy German casualties",
+                    "gloss": "Appointment of Marshal Ferdinand Foch, uniting Allied command. Turned Germany’s finest surviving assault troops into irreplaceable losses while Allies united.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "heavy German casualties: Appointment of",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "heavy German casualties",
+                        "gloss": "heavy German casualties: Appointment of"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "800,000 lost: Turned Germany’s finest",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "heavy German casualties",
+                        "gloss": "800,000 lost: Turned Germany’s finest"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Defeat at the Second Battle of the Marne",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Second Battle of the Marne",
+                    "gloss": "Second Battle of the Marne, breaking Germany’s last offensive. Handed permanent military initiative to Marshal Foch and the Allies for the rest of 1918.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Second Battle of the Marne: Second Battle",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Second Battle of the Marne",
+                        "gloss": "Second Battle of the Marne: Second Battle"
+                      },
+                      {
+                        "id": "kt3_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "July 1918: Handed permanent military",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Second Battle of the Marne",
+                        "gloss": "July 1918: Handed permanent military"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3 Military developments in 1918: the",
+            "dateChip": "Aug–Nov 1918",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Battle of Amiens",
+            "q2Chain": "Battle of Amiens: \"The → Combined-Arms Technology → The Hundred Days Offensi",
+            "gloss": "Military developments in 1918: the Allied Advance and Hundred Days: Unified Allied command under Marshal Ferdinand Foch and British leadership under Sir Douglas Haig; Combined-arms technology and tactics tanks, aircraft, creeping barrage, infantry at the Battle of Amiens August 1918; The Hundred Days Offensive, breaking the Hindenburg Line, and the collapse of Germany’s allies",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Battle of Amiens: \"The Black Day of the",
+                "dateChip": "Aug 1918",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Amiens",
+                "gloss": "At the Battle of Amiens on 8 August 1918, Haig’s British, Canadian, and Australian forces launched a surprise attack under Foch’s unified plan, advancing seven miles in one day while 16,000 Germans surrendered. Instead of using weapons separately, 1918 Allied commanders synchronised sound-ranging creeping barrages, Whippet and Mark V tanks, low-flying RAF aircraft, and well-armed infantry platoons.",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Battle of Amiens → Marshal Ferdinand Foch",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Marshal Ferdinand Foch",
+                    "gloss": "Battle of Amiens, shattering German morale in hours. Saw thousands of hungry German troops surrender instead of fighting to the death.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Battle of Amiens: Battle of Amiens",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Marshal Ferdinand Foch",
+                        "gloss": "Battle of Amiens: Battle of Amiens"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Marshal Ferdinand Foch: Saw thousands of",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Sir Douglas Haig",
+                        "gloss": "Marshal Ferdinand Foch: Saw thousands of"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Combined-Arms Technology & Tactics Win the",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "combined-arms",
+                    "gloss": "Mature Combined-Arms Doctrine, integrating tanks, planes, guns, and infantry. Solved the trench deadlock that had baffled commanders from 1914 to 1917.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "combined-arms: Mature Combined-Arms Doctrine",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "combined-arms",
+                        "gloss": "combined-arms: Mature Combined-Arms Doctrine"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "tanks: Solved the trench deadlock that had",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "creeping barrage",
+                        "gloss": "tanks: Solved the trench deadlock that had"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "The Hundred Days Offensive & Breaking",
+                "dateChip": "Aug–Nov 1918",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Battle of Amiens",
+                "gloss": "During the Hundred Days Offensive, Foch launched staggered attacks along the entire front so German reserves could not rest, culminating in September 1918 when British, Australian, and US troops breached the fortified Hindenburg Line. Backed by US factories, oil, and vast imperial labour including the Chinese Labour Corps, Allied engineers repaired railways and moved lorries steadily behind advancing troops, whereas Germany lacked fuel and shells. Between September and early November 1918, Allied victories forced Bulgaria, the Ottoman Empire, and Austria-Hungary to surrender, leaving Germany completely isolated with its southern border undefended.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "Hundred Days Offensive → breaking the",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Hundred Days Offensive",
+                    "gloss": "St Quentin Canal Crossing, breaching the Hindenburg Line. Shattered Germany’s strongest concrete defensive belt and triggered open retreat.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Hundred Days Offensive: St Quentin Canal",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Hundred Days Offensive",
+                        "gloss": "Hundred Days Offensive: St Quentin Canal"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "breaking the Hindenburg Line: Shattered",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "breaking the Hindenburg Line",
+                        "gloss": "breaking the Hindenburg Line: Shattered"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "Logistics, Imperial Labour & Industrial Muscle",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "lorries",
+                    "gloss": "Superior Allied Logistics, sustaining nonstop hundred-day movement. Kept guns, shells, and food rolling seamlessly behind advancing Allied divisions.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "lorries: Superior Allied Logistics",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "Logistics, Imperial Labour & Industrial Muscle",
+                        "gloss": "lorries: Superior Allied Logistics"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "railways: Kept guns",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "Logistics, Imperial Labour & Industrial Muscle",
+                        "gloss": "railways: Kept guns"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "The Collapse of Germany’s Allies",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "collapse of Germany’s allies",
+                    "gloss": "Surrender of Bulgaria, Ottomans & Austria-Hungary. Exposed Germany’s southern borders to invasion and forced Ludendorff to demand an armistice.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "collapse of Germany’s allies: Surrender of",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "collapse of Germany’s allies",
+                        "gloss": "collapse of Germany’s allies: Surrender of"
+                      },
+                      {
+                        "id": "kt3_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Bulgaria: Exposed Germany’s southern",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "collapse of Germany’s allies",
+                        "gloss": "Bulgaria: Exposed Germany’s southern"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "4 Germany surrenders: blockade",
+            "dateChip": "Oct–Nov 1918",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Turnip Winter",
+            "q2Chain": "Impact of the British → The Kiel Mutiny & German → Abdication of Kaiser",
+            "gloss": "Germany surrenders: blockade, revolution, and the November Armistice: Impact of the British naval blockade on Germany: food shortages, Turnip Winter, and home-front collapse; The Kiel Mutiny, German Revolution, and abdication of Kaiser Wilhelm II 9 November 1918; The signing of the Armistice 11 November 1918 and evaluating the main reasons why Germany lost the war",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "Impact of the British Naval Blockade on",
+                "dateChip": "1916–1918",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Turnip Winter",
+                "gloss": "Britain’s naval blockade cut off vital food, fertiliser, and fuel imports, causing severe food shortages from the 1916–17 Turnip Winter onward, killing hundreds of thousands via malnutrition and sparking strikes and home-front collapse. When admirals ordered Germany’s idle fleet out for a suicidal last battle in late October 1918, sailors refused at Wilhelmshaven and Kiel—seizing the port, freeing prisoners, and sparking workers’ councils nationwide.",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "British naval blockade → food shortages",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "British naval blockade",
+                    "gloss": "Four-Year North Sea Blockade, culminating in home-front starvation by 1918. Left working families starving, sick, and ready to revolt against the Kaiser’s war.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "British naval blockade: Four-Year North Sea",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "British naval blockade",
+                        "gloss": "British naval blockade: Four-Year North Sea"
+                      },
+                      {
+                        "id": "kt3_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "food shortages: Left working families",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "Turnip Winter",
+                        "gloss": "food shortages: Left working families"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Source",
+                    "label": "The Kiel Mutiny & German Revolution",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Kiel",
+                    "gloss": "Kiel Mutiny, sparking nationwide revolution. Spread red flags and revolution across German ports and industrial cities within days.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Kiel Mutiny: Kiel Mutiny",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Kiel",
+                        "gloss": "Kiel Mutiny: Kiel Mutiny"
+                      },
+                      {
+                        "id": "kt3_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "German Revolution: Spread red flags and",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Kiel Mutiny",
+                        "gloss": "German Revolution: Spread red flags and"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "Abdication of Kaiser Wilhelm II &",
+                "dateChip": "9 Nov 1918",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Turnip Winter",
+                "gloss": "With revolution sweeping Berlin, army commanders warning troops would no longer obey him, and President Wilson refusing peace with autocrats, Kaiser Wilhelm II abdicated on 9 November 1918 as politicians proclaimed a republic. Inside Marshal Foch’s railway carriage on 11 November 1918, German civilian delegates signed an Armistice surrendering occupied lands, warships, aircraft, and artillery as fighting stopped at 11:00 a.m. Germany lost through linked military, economic, and political pressures: Britain’s naval blockade starved Germany’s home front, US entry ended all hope of outlasting the Allies, and Foch’s combined-arms Hundred Days broke Germany’s army.",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Utility",
+                    "label": "abdication of Kaiser Wilhelm II → Scheidemann",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "9 November 1918",
+                    "gloss": "Abdication of Kaiser Wilhelm II, ending imperial monarchy. Handed power to socialist civilian politicians forced to sign Germany’s surrender.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "abdication of Kaiser Wilhelm II: Abdication",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "9 November 1918",
+                        "gloss": "abdication of Kaiser Wilhelm II: Abdication"
+                      },
+                      {
+                        "id": "kt3_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Scheidemann: Handed power to socialist",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Kaiser Wilhelm II",
+                        "gloss": "Scheidemann: Handed power to socialist"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Account",
+                    "label": "Signing of the Armistice in Compiègne Forest",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "Armistice",
+                    "gloss": "Signing of the Armistice, silencing guns at 11 a.m. Ended four years of world war while leaving fatal bitterness inside Germany.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "signing of the Armistice: Signing of the",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Armistice",
+                        "gloss": "signing of the Armistice: Signing of the"
+                      },
+                      {
+                        "id": "kt3_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Foch’s carriage: Ended four years of world",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Armistice",
+                        "gloss": "Foch’s carriage: Ended four years of world"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Essay",
+                    "label": "Weighing the Main Reasons Why Germany Lost",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "evaluating reasons",
+                    "gloss": "Combined Military, Naval & Economic Verdict, explaining Central Powers defeat. Shows how battlefield skill, sea blockade, and US entry reinforced one another to end the war.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "evaluating reasons: Combined Military",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Weighing the Main Reasons Why Germany Lost the War",
+                        "gloss": "evaluating reasons: Combined Military"
+                      },
+                      {
+                        "id": "kt3_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "British blockade: Shows how battlefield",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Weighing the Main Reasons Why Germany Lost the War",
+                        "gloss": "British blockade: Shows how battlefield"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

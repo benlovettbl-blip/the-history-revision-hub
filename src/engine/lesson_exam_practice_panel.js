@@ -63,6 +63,8 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'AQA Paper 1A (8145/1A/B)';
     case 'aqa_america_opportunity':
       return 'AQA Paper 1A (8145/1A/D)';
+    case 'aqa_conflict_ww1':
+      return 'AQA Paper 1B (8145/1B/A)';
     case 'aqa_conflict_interwar':
       return 'AQA Paper 1B (8145/1B/B)';
     case 'aqa_cold_war':
@@ -249,6 +251,11 @@ export function getNonDuplicateExtraMockQuestions(unitId, lesson, existingQuesti
 
   const canonicalStimBlob = collectLessonCanonicalStimulusBlob(lesson, existingQuestions);
 
+  const stripMarksSuffix = (str) =>
+    String(str || '')
+      .replace(/\[\s*\d+\s*marks?(?:\s*\+\s*\d+\s*spag)?\s*\]/gi, ' ')
+      .replace(/\(\s*\d+\s*marks?\s*\)/gi, ' ');
+
   const existingProfiles = existingQuestions.map((eq) => {
     const text = eq.question || eq.prompt || eq.questionText || '';
     const marks =
@@ -256,7 +263,7 @@ export function getNonDuplicateExtraMockQuestions(unitId, lesson, existingQuesti
       ((eq.tariff || '').match(/(\d+)/) ? parseInt(RegExp.$1, 10) : 0);
     return {
       isCanonical: true,
-      rawClean: normalizeForStimulusMatch(text),
+      rawClean: normalizeForStimulusMatch(stripMarksSuffix(text)),
       tokens: new Set(extractCoreQuestionTokens(text)),
       family: classifyQuestionFamily(text, eq.type || eq.tariff || '', marks),
       extractKey: '',
@@ -268,7 +275,7 @@ export function getNonDuplicateExtraMockQuestions(unitId, lesson, existingQuesti
 
   for (const mq of rawMocks) {
     const mqText = mq.questionText || mq.question || '';
-    const mqClean = normalizeForStimulusMatch(mqText);
+    const mqClean = normalizeForStimulusMatch(stripMarksSuffix(mqText));
     const mqTokens = extractCoreQuestionTokens(mqText);
     const mqFamily = classifyQuestionFamily(mqText, mq.type || '', mq.marks || 0);
     const hasExtract = Boolean(mq.sourceExtract && String(mq.sourceExtract).trim());
@@ -281,6 +288,7 @@ export function getNonDuplicateExtraMockQuestions(unitId, lesson, existingQuesti
       !canonicalStimBlob.includes(extractKey);
 
     const isDup = [...existingProfiles, ...seenMockProfiles].some((prof) => {
+      if (prof.rawClean === mqClean) return true;
       // Never drop an unseen-source/interpretation mock against a canonical question!
       if (prof.isCanonical && hasUnseenStimulus) return false;
       // Between two mock items with unseen extracts, only treat as dup if their extracts ALSO match
@@ -288,7 +296,6 @@ export function getNonDuplicateExtraMockQuestions(unitId, lesson, existingQuesti
         return false;
       }
 
-      if (prof.rawClean === mqClean) return true;
       if (prof.family !== mqFamily) return false;
       if (mqTokens.length === 0 && prof.tokens.size === 0) return true;
       if (mqTokens.length === 0 || prof.tokens.size === 0) return false;
@@ -599,7 +606,7 @@ export function initLessonExamPractice(unitId, lesson) {
     const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
     const isOcrUnit = String(unitId || '').startsWith('ocr_');
-    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId);
+    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId);
     const hasSpag =
       isSpagPaper &&
       (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(`${q.type || ''} ${q.marksDisplay || ''}`) ||

@@ -86,7 +86,7 @@ const MOCK_PAPERS = [
     subtitle: 'Cloth of Gold, Annulment Deadlock, Cromwell’s Government Reforms & Catholic Opposition',
     q4a: {
       tag: 'Key Topic 1.3: Wolsey’s Foreign Policy — Field of the Cloth of Gold (1520)',
-      stem: 'Describe two features of the Field of the Cloth of Gold in June 1520.',
+      stem: 'Describe two features of the Field of the Cloth of Gold (1520).',
       f1: 'One feature of the Field of the Cloth of Gold was lavish Renaissance chivalric display organised by Cardinal Wolsey outside Calais (between Guînes and Ardres). Costing roughly £15,000, temporary palaces of brick and painted canvas, silk tents sewn with gold thread, wine fountains, and eighteen days of jousts and banquets projected Tudor magnificence alongside King Francis I.',
       f2: 'A second feature was its limited diplomatic impact due to rival Habsburg talks. Despite vows of Anglo-French brotherhood—and an impromptu wrestling match where Francis threw Henry—Henry met Emperor Charles V privately at Dover beforehand and Gravelines immediately afterwards, allying with Charles against France by 1521.',
     },
@@ -120,7 +120,7 @@ const MOCK_PAPERS = [
     subtitle: 'Wolsey’s Justice Reforms, Causes of the 1536 Uprising, Wolsey’s Fall & Evangelical Change',
     q4a: {
       tag: 'Key Topic 1.2: Wolsey’s Domestic Policies — Justice',
-      stem: 'Describe two features of Cardinal Wolsey’s reforms to the justice system.',
+      stem: 'Describe two features of Wolsey’s reforms to the justice system.',
       f1: 'One feature was expanding the Court of Star Chamber at Westminster to deliver cheap, impartial equity justice against corrupt nobles and gentry. Under Lord Chancellor Wolsey, Star Chamber’s caseload rose tenfold from roughly 12 cases a year under Henry VII to 120 a year, punishing peers who bribed juries or intimidated neighbours.',
       f2: 'A second feature was championing poorer subjects through the Court of Requests (nicknamed the ‘Poor Men’s Court’), where widows and tenant farmers too poor to afford common-law fees could submit English petitions directly—though immense popularity eventually created severe case backlogs.',
     },
@@ -133,7 +133,7 @@ const MOCK_PAPERS = [
     },
     q4c1: {
       tag: 'Key Topic 1.4: Reasons for Cardinal Wolsey’s Fall from Power (1529)',
-      stem: '‘The failure of the Blackfriars legatine court in July 1529 was the main reason for Cardinal Wolsey’s fall from power.’ How far do you agree? Explain your answer.',
+      stem: '‘The failure of the divorce proceedings in London (1529) was the main reason for Wolsey’s fall from power.’ How far do you agree? Explain your answer.',
       stimulus: ['failure of the divorce proceedings in London (1529)', 'the influence of the Boleyns and noble enemies'],
       model:
         'The collapse of the Blackfriars legatine court on 30 July 1529 was the decisive trigger that cost Cardinal Wolsey Henry VIII’s royal protection, yet it only produced swift ruin because fifteen years of domestic grievances and the Boleyn–Norfolk court faction stood ready to destroy him the moment royal favour cracked.<br><br>Compelling evidence proves Blackfriars was the non-negotiable breaking point. Throughout his fifteen-year ministry as ‘alter rex’, Wolsey survived every setback purely because he delivered whatever Henry wanted; by 1527–29 Henry wanted one thing above all—annulment from Catherine of Aragon to marry Anne Boleyn and father a male heir. Once Catherine appealed to Rome, Campeggio adjourned Blackfriars for summer recess on 30 July, and Habsburg-dominated Pope Clement VII recalled the case permanently to Rome, Papal Legate Wolsey became a political liability.<br><br>Closely linked to Blackfriars, Wolsey’s foreign policy lay in complete ruins by August 1529. Having gambled on a French alliance after Pavia (1525) and the Sack of Rome (1527) to free Clement VII from Charles V, Wolsey was humiliated when Francis I and Charles V signed the Peace of Cambrai behind England’s back in August 1529, leaving England isolated with zero diplomatic leverage over Rome.<br><br>Nevertheless, failure abroad need not have meant Praemunire and treason arrest without the relentless court campaign of Anne Boleyn and Wolsey’s aristocratic enemies. Blaming Wolsey personally for stalling her crown, Anne joined her father Wiltshire and uncles/allies the Dukes of Norfolk and Suffolk during the autumn 1529 Grafton progress to block Wolsey seeing Henry and whisper that the Cardinal favoured the Pope—while gentry and peers gladly avenged Star Chamber humiliations, 1517 enclosure prosecutions, and the 1525 Amicable Grant. Overall, noble hatred and Boleyn intrigue sharpened the axe, yet Blackfriars was the main reason because while Henry trusted Wolsey to deliver his will, no faction could touch him.',

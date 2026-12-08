@@ -1437,13 +1437,16 @@ async function compileAll() {
 
       const pdfPath = path.join(ROOT, 'public', 'pdfs', `weimar_nazi_germany_pupil_workbook_${kt}.pdf`);
       fs.mkdirSync(path.dirname(pdfPath), { recursive: true });
-      await page.pdf({
-        path: pdfPath,
+      const pdfBuf = await page.pdf({
         format: 'A4',
         printBackground: true,
         preferCSSPageSize: true,
         timeout: 120000,
       });
+      const tmpPdf = pdfPath + '.tmp';
+      fs.writeFileSync(tmpPdf, pdfBuf);
+      try { fs.unlinkSync(pdfPath); } catch {}
+      fs.renameSync(tmpPdf, pdfPath);
       await page.close();
 
       const unitPdfMirror = path.join(ROOT, 'public', 'units', 'weimar_nazi_germany', `workbook_${kt}.pdf`);
@@ -1476,9 +1479,12 @@ async function compileAll() {
     const masterPdfPath = path.join(ROOT, 'public', 'pdfs', 'weimar_nazi_germany_pupil_workbook_MASTER.pdf');
     const masterLowerPath = path.join(ROOT, 'public', 'pdfs', 'weimar_nazi_germany_pupil_workbook_master.pdf');
     const canonicalPdfPath = path.join(ROOT, 'public', 'pdfs', 'weimar_nazi_germany_pupil_workbook.pdf');
-    fs.writeFileSync(masterPdfPath, masterBytes);
-    fs.writeFileSync(masterLowerPath, masterBytes);
-    fs.writeFileSync(canonicalPdfPath, masterBytes);
+    for (const destPath of [masterPdfPath, masterLowerPath, canonicalPdfPath]) {
+      const tmpDest = destPath + '.tmp';
+      fs.writeFileSync(tmpDest, masterBytes);
+      try { fs.unlinkSync(destPath); } catch {}
+      fs.renameSync(tmpDest, destPath);
+    }
 
     const masterMiB = masterBytes.length / (1024 * 1024);
     const masterParsed = await pdfParse(fs.readFileSync(masterPdfPath));

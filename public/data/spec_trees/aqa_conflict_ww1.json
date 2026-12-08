@@ -1,0 +1,954 @@
+{
+  "unitId": "aqa_conflict_ww1",
+  "optionCode": "8145/1B/A",
+  "paperLabel": "AQA Paper 1 · Section B (Wider World Depth Study)",
+  "courseTitle": "Conflict and Tension: The First World War, 1894–1918",
+  "examDateBoundary": "1894–1918",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/A). Independent educational resource — not endorsed by AQA.",
+  "nonExaminedContextNote": "German unification (1871) and Bismarck’s 1879/1882 treaties explain the background to the 1894 Alliance System; the 1919 Treaty of Versailles lies outside Option 1B/A.",
+  "rescueTop10": [
+    {
+      "year": "1882–1907",
+      "event": "The Alliance System: Triple Alliance & Triple Entente",
+      "significance": "Bismarck linked Germany, Austria-Hungary, and Italy in 1882; Britain ended Splendid Isolation via the 1904 Entente Cordiale and 1907 Triple Entente with France and Russia."
+    },
+    {
+      "year": "1898–1914",
+      "event": "Weltpolitik, Dreadnoughts & Rigid Mobilisation Plans",
+      "significance": "Kaiser Wilhelm II’s Navy Laws and HMS Dreadnought (1906) triggered a 29–17 naval race alongside colonial friction, the Schlieffen Plan, and Plan XVII."
+    },
+    {
+      "year": "1905–1913",
+      "event": "Moroccan Crises (1905, 1911), Bosnian Crisis & Balkan Wars",
+      "significance": "Tangier and Agadir deepened Anglo-French ties rather than breaking them, while Austria’s 1908 Bosnian annexation and 1912–13 Balkan Wars stoked Slav nationalism and Russian anger."
+    },
+    {
+      "year": "Jun–Aug 1914",
+      "event": "Sarajevo Assassination, July Crisis & Invasion of Belgium",
+      "significance": "Gavrilo Princip’s killing of Franz Ferdinand led to Germany’s Blank Cheque, Austria’s ultimatum, secret Russian mobilisation, and Britain declaring war on 4 August when Germany invaded Belgium."
+    },
+    {
+      "year": "Aug–Nov 1914",
+      "event": "Failure of the Schlieffen Plan, Marne & Race to the Sea",
+      "significance": "Moltke’s changes, Liège resistance, BEF rifle fire at Mons, rapid Russian mobilisation, the Battle of the Marne, and First Ypres locked 475 miles of trenches from Belgium to Switzerland."
+    },
+    {
+      "year": "1914–1917",
+      "event": "Trench Warfare, Attrition & New Weapons",
+      "significance": "Barbed wire and machine guns gave defenders dominance while soldiers endured mud, lice, and shell shock; armies tested heavy artillery, creeping barrages, poison gas, tanks, and aircraft."
+    },
+    {
+      "year": "1916–1917",
+      "event": "Verdun, the Somme (1916) & Passchendaele (1917)",
+      "significance": "Falkenhayn tried to bleed France white at Verdun; Haig lost 57,470 men on 1 July 1916 at the Somme, and Passchendaele sank into flooded craters after shattering drainage."
+    },
+    {
+      "year": "1915–1917",
+      "event": "Gallipoli, Wider Global Fronts, Jutland & Convoys",
+      "significance": "Mustafa Kemal halted ANZAC landings at Gallipoli (1915); Jutland (1916) kept Britain’s blockade intact while May 1917 convoys defeated Germany’s unrestricted U-boats."
+    },
+    {
+      "year": "1917–1918",
+      "event": "Bolshevik Revolution, Brest-Litovsk & Entry of the USA",
+      "significance": "Lenin exited via the harsh March 1918 Treaty of Brest-Litovsk freeing fifty German divisions, yet U-boats and the Zimmermann Telegram brought US loans, convoy escorts, and two million doughboys."
+    },
+    {
+      "year": "Mar–Nov 1918",
+      "event": "Spring Offensive, Amiens, Hundred Days, Revolution & Armistice",
+      "significance": "Ludendorff’s stormtroopers outran supplies and fell at the Second Marne; Foch and Haig’s combined-arms Amiens and Hundred Days smashed the Hindenburg Line while the blockade and Kiel Mutiny ended in the 11 November Armistice."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Part one: The causes of the First World War, 1894–1914",
+      "dateFence": "1894–4 Aug 1914",
+      "outsideFenceWarning": "Part 1 covers causes up to Britain declaring war on 4 August 1914—do not jump ahead into trench battles or 1919 treaties.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "The Alliance System: Europe divided into two armed camps",
+          "dateFence": "1894–1914",
+          "outsideFenceTrap": "Part 1 covers causes up to Britain declaring war on 4 August 1914—do not jump ahead into trench battles or 1919 treaties.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "The Triple Alliance & Franco-Russian Pact & Ending Splendid Isolation & the Entente Cordiale",
+              "dateTag": "1882–1894",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?",
+              "facts": [
+                "Germany, Austria-Hungary, and Italy formed the Triple Alliance in 1882 to isolate France, but France and Russia responded with the 1894 Franco-Russian Alliance, forcing Germany to fear a dangerous two-front war.",
+                "After diplomatic loneliness during the Boer War and rising German naval building, Britain ended Splendid Isolation and signed the 1904 Entente Cordiale to settle colonial disputes with France.",
+                "Specification focus: The Alliance System: the Triple Alliance Germany, Austria-Hungary, Italy and the Franco-Russian Alliance 1894; Relations between the ‘Entente’ powers: ending Splendid Isolation via the Entente Cordiale 1904 and Anglo-Russian Agreement 1907 to form the Triple Entente."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the triple alliance & franco-russian pact."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "alliance system"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "The Anglo-Russian Agreement & Triple Entente, Fear of Encirclement & Mutual Suspicion & How Alliances Turned Local Crises Global",
+              "dateTag": "1907–1914",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did German leaders fear encirclement by Britain, France, and Russia?",
+              "facts": [
+                "Settling imperial rivalries over Persia and Afghanistan in the 1907 Anglo-Russian Agreement linked Britain, France, and Russia into the Triple Entente against German expansion.",
+                "German leaders viewed the Triple Entente as deliberate encirclement by Britain, France, and Russia, deepening mutual suspicion and forcing generals to rely on rigid two-front war timetables.",
+                "Because great powers feared losing prestige and abandoning vital allies, any local quarrel between Austria-Hungary and Russia risked pulling France, Germany, and Britain into general war. — Fear of encirclement, mutual suspicion, and the danger of a two-front war."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1894–1914 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "franco-russian alliance"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Anglo-German rivalry: Weltpolitik, colonies, and the naval race",
+          "dateFence": "1897–1912",
+          "outsideFenceTrap": "Part 1 covers causes up to Britain declaring war on 4 August 1914—do not jump ahead into trench battles or 1919 treaties.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Kaiser Wilhelm II & Weltpolitik & Colonial Tensions & Imperial Competition",
+              "dateTag": "1897–1904",
+              "lessonIndex": 1,
+              "recallPrompt": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?",
+              "facts": [
+                "Kaiser Wilhelm II launched Weltpolitik to win Germany colonies, overseas trade, and great-power status equal to Britain, ending Bismarck’s cautious diplomacy and alarming London.",
+                "Arriving late to imperial expansion, Germany sought African and Pacific colonies and backed projects like the Berlin-Baghdad Railway, clashing directly with established British and French empires.",
+                "Specification focus: Challenges to Splendid Isolation and Kaiser Wilhelm II’s foreign policy Weltpolitik; Colonial tensions and European rearmament."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on kaiser wilhelm ii & weltpolitik."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "weltpolitik"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Admiral Tirpitz & the German Naval Laws, HMS Dreadnought & the Anglo-German Naval Race & European Rearmament on Land & Sea",
+              "dateTag": "1906–1912",
+              "lessonIndex": 1,
+              "recallPrompt": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?",
+              "facts": [
+                "Admiral Tirpitz’s 1898 and 1900 Naval Laws built a huge High Seas Fleet stationed in the North Sea, threatening Britain’s island food supplies and forcing London into an arms race.",
+                "Launching HMS Dreadnought in 1906 made older ships obsolete, allowing Germany to compete on equal footing and sparking a costly building race in which Britain built 29 dreadnoughts to Germany’s 17.",
+                "Massive defence spending created huge conscript armies in France, Russia, and Germany, leaving German generals convinced they had to fight by 1914 before Russian rearmament made Germany unbeatable. — The Anglo-German naval race: German Naval Laws, Admiral Tirpitz, and HMS Dreadnought 1906."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1897–1912 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "admiral tirpitz"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "International crises in Morocco and the Balkans, 1905–1913",
+          "dateFence": "1905–1913",
+          "outsideFenceTrap": "Part 1 covers causes up to Britain declaring war on 4 August 1914—do not jump ahead into trench battles or 1919 treaties.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "First Moroccan Crisis: Tangier & Algeciras & Second Moroccan Crisis: The Agadir Gunboat",
+              "dateTag": "1905–1906",
+              "lessonIndex": 2,
+              "recallPrompt": "Why did the First Moroccan Crisis (1905–06) backfire on Germany?",
+              "facts": [
+                "When Kaiser Wilhelm II rode into Tangier in 1905 to challenge French control and split the Entente, the 1906 Algeciras Conference backed France with British and Russian support, isolating Germany.",
+                "Germany sent the gunboat SMS Panther to Agadir in 1911 demanding French Congo territory, sparking David Lloyd George’s Mansion House war warning and leading directly to the 1912 Anglo-French naval pact.",
+                "Specification focus: The Moroccan Crises Tangier 1905, Algeciras 1906, Agadir 1911 and their impact on international relations."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on first moroccan crisis: tangier & algeciras."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "moroccan crises"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "The Bosnian Crisis: Austria Annexes Bosnia, First & Second Balkan Wars & Impact on International Relations by 1914",
+              "dateTag": "1912–1913",
+              "lessonIndex": 2,
+              "recallPrompt": "How did the Balkan Wars of 1912–13 alarm Austria-Hungary?",
+              "facts": [
+                "Austria-Hungary annexed Bosnia in 1908 with German backing, forcing an unprepared Russia to back down while blocking Serbia’s dream of uniting Slavs, creating vows never to retreat again.",
+                "Serbia emerged from the First and Second Balkan Wars with twice its territory and battle-hardened confidence, convincing Austria-Hungary that Serbian nationalism had to be crushed soon.",
+                "Repeated crises between 1905 and 1913 forged tighter Anglo-French defence ties, left Russia determined to defend Serbia, and convinced Austria-Hungary and Germany that a reckoning was near. — The Balkan Crises Bosnian Crisis 1908–09, First and Second Balkan Wars 1912–13 and rising Slav nationalism."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1905–1913 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "algeciras"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "Outbreak of war: Sarajevo, the July Crisis, and Belgium",
+          "dateFence": "June–Aug 1914",
+          "outsideFenceTrap": "Part 1 covers causes up to Britain declaring war on 4 August 1914—do not jump ahead into trench battles or 1919 treaties.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "Sarajevo: Assassination of Franz Ferdinand & The German Blank Cheque & Austrian Ultimatum",
+              "dateTag": "28 Jun 1914",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?",
+              "facts": [
+                "Driven by Slav nationalism against Austrian rule, Bosnian Serb Gavrilo Princip of the Black Hand shot Archduke Franz Ferdinand in Sarajevo on 28 June 1914 to stop Austrian reforms and unite Bosnia with Serbia.",
+                "Germany’s 5 July Blank Cheque promised unconditional military support to Austria-Hungary, emboldening Vienna to send Serbia an impossible ultimatum and declare war on 28 July despite Serbia accepting nearly every demand.",
+                "Specification focus: Slav nationalism and relations between Serbia and Austria-Hungary; The assassination of Archduke Franz Ferdinand in Sarajevo 28 June 1914 by Gavrilo Princip and the Black Hand."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on sarajevo: assassination of franz ferdinand."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "black hand"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "Mobilisation & Germany’s Two-Front Gamble, The Schlieffen Plan & Neutral Belgium & Who Was Most to Blame for the Outbreak?",
+              "dateTag": "4 Aug 1914",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
+              "facts": [
+                "When Russia ordered full mobilisation on 30 July to protect Serbia, German generals insisted mobilisation meant war, forcing Germany to activate the Schlieffen Plan and declare war on Russia and France.",
+                "To swing rapidly around French border forts under the Schlieffen Plan, Germany invaded neutral Belgium on 4 August 1914, breaking the 1839 Treaty of London and forcing Britain to declare war.",
+                "Some historians blame Germany’s Blank Cheque and Schlieffen timetable most, while others argue Austria-Hungary’s attack on Serbia, Russian mobilisation, and the Entente’s misjudgements mean all powers sleepwalked into war. — The July Crisis, German Blank Cheque, mobilisation, the Schlieffen Plan, and the invasion of neutral Belgium 1839 Treaty of London."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across June–Aug 1914 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "july crisis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Part two: The First World War: stalemate, 1914–1917",
+      "dateFence": "Aug 1914–1917",
+      "outsideFenceWarning": "Part 2 examines why stalemate gripped the Western Front (1914–17), key battles (Verdun, Somme, Passchendaele), Gallipoli, and the War at Sea.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "The Schlieffen Plan, its failure, and the birth of trench stalemate",
+          "dateFence": "Aug–Nov 1914",
+          "outsideFenceTrap": "Part 2 examines why stalemate gripped the Western Front (1914–17), key battles (Verdun, Somme, Passchendaele), Gallipoli, and the War at Sea.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Why Germany Designed the Schlieffen Plan & Moltke’s Changes & Belgian Resistance at Liège",
+              "dateTag": "1905–1914",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did Count Schlieffen design Germany’s risky two-front war plan?",
+              "facts": [
+                "To avoid fighting France and Russia simultaneously, Count Schlieffen planned to sweep through neutral Belgium and defeat France in six weeks while slow Russian railways were still mobilising.",
+                "General Moltke weakened the decisive right wing by moving troops to Alsace and the East, while unexpected Belgian resistance at Liège and destroyed bridges wrecked Germany’s strict timetable.",
+                "Specification focus: The Schlieffen Plan: reasons for the plan and its assumptions about France and Russia; Reasons for its failure: Moltke’s alterations, Belgian resistance at Liège, the BEF at Mons, rapid Russian mobilisation, and the Battle of the Marne September 1914."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on why germany designed the schlieffen plan."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "schlieffen plan"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "The BEF at Mons & Rapid Russian Mobilisation, The Battle of the Marne Halts Germany & The Race to the Sea & Birth of Trench Stalemate",
+              "dateTag": "5–12 Sep 1914",
+              "lessonIndex": 4,
+              "recallPrompt": "Why was the Battle of the Marne (September 1914) a decisive turning point?",
+              "facts": [
+                "The professional BEF slowed Germany with rapid rifle fire at Mons, while rapid Russian mobilisation in just ten days forced Moltke to pull two corps from France to defend East Prussia.",
+                "When exhausted German forces swung short of Paris and opened a gap between their armies in September 1914, French and BEF forces counter-attacked at the Battle of the Marne, forcing a German retreat.",
+                "As both sides tried to outflank each other northward toward the Channel ports, desperate clashes at Ypres halted all movement and locked trenches from Switzerland to the North Sea. — The Race to the Sea and the establishment of trench stalemate across the Western Front."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across Aug–Nov 1914 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "liège"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "The Western Front: trench warfare, military tactics, and technology",
+          "dateFence": "1914–1917",
+          "outsideFenceTrap": "Part 2 examines why stalemate gripped the Western Front (1914–17), key battles (Verdun, Somme, Passchendaele), Gallipoli, and the War at Sea.",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Anatomy of a Trench System & Living Conditions in the Trenches",
+              "dateTag": "1914–1917",
+              "lessonIndex": 5,
+              "recallPrompt": "How were trenches on the Western Front designed to stop enemy breakthroughs?",
+              "facts": [
+                "Armies built three connected rows—front-line, support, and reserve trenches—linked by communication trenches with deep dugouts for shelter, facing shell-pocked no man’s land.",
+                "Soldiers endured freezing waterlogged mud causing trench foot, swarms of rats and body lice spreading trench fever, dull rations, and constant fear of random sniper and shell fire causing shell shock.",
+                "Specification focus: Trench warfare and living conditions on the Western Front front-line, support, reserve, dugouts, no man’s land; The war of attrition and defensive advantages of barbed wire and machine guns."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on anatomy of a trench system."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "no man’s land"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "Why Defence Beat Attack: Barbed Wire & Machine Guns, Heavy Artillery, Creeping Barrages & Poison Gas & Tanks & Aircraft Reconnaissance Transform Warfare",
+              "dateTag": "1915–1917",
+              "lessonIndex": 5,
+              "recallPrompt": "How did heavy artillery and poison gas change trench fighting?",
+              "facts": [
+                "Tangled barbed wire slowed infantry in no man’s land so rapid-firing machine guns could mow waves down, forcing commanders into a grim war of attrition to wear enemy armies out.",
+                "Heavy artillery caused over 60% of wounds and evolved into the creeping barrage to shield advancing infantry, while poison gas caused terror from 1915 before gas masks blunted its shock.",
+                "Early tanks broke down often at the Somme (1916) before proving their wire-crushing power at Cambrai (1917), while aircraft reconnaissance spotted enemy guns and trench maps from above. — New military tactics and technology: heavy artillery, creeping barrage, poison gas, tanks, and aircraft reconnaissance."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1914–1917 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "trench foot"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "Key battles on the Western Front: Verdun, the Somme, and Passchendaele",
+          "dateFence": "1916–1917",
+          "outsideFenceTrap": "Part 2 examines why stalemate gripped the Western Front (1914–17), key battles (Verdun, Somme, Passchendaele), Gallipoli, and the War at Sea.",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Battle of Verdun: \"Bleed France White\" & Battle of the Somme: First Day Disaster",
+              "dateTag": "Feb–Dec 1916",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did Germany attack Verdun in February 1916, and how did France hold out?",
+              "facts": [
+                "German commander Falkenhayn attacked historic Verdun to \"bleed France white\", yet General Pétain’s rotating supply line along the Sacred Way held out at a combined cost of over 700,000 casualties.",
+                "General Haig’s week-long barrage failed to cut thick German wire or crush deep chalk dugouts, leaving heavily laden British volunteers easy targets for German machine guns on 1 July 1916.",
+                "Specification focus: The Battle of Verdun 1916: Falkenhayn’s attrition strategy and French defence under Pétain; The Battle of the Somme 1916: General Haig’s offensive, 1 July casualties, and tactical debates."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on battle of verdun: \"bleed france white\"."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "battle of verdun"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Debates Over Haig & the Somme Campaign, Passchendaele (Third Ypres): Drowning in Mud & Imperial & Global Contributions on the Western Front",
+              "dateTag": "Jul–Nov 1917",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did Passchendaele (1917) become notorious for its mud and human cost?",
+              "facts": [
+                "Critics argue Haig wasted 420,000 British casualties for seven miles of mud using rigid tactics, while defenders argue the Somme saved Verdun, taught creeping-barrage tactics, and shattered Germany’s veteran army.",
+                "Haig attacked at Third Ypres to capture Belgian U-boat ports and relieve a mutinous French army, yet heavy bombardment smashed drainage canals under record rain, turning Passchendaele into lethal mud.",
+                "Canadian troops stormed Vimy Ridge and Passchendaele, ANZAC and South African divisions fought at the Somme, and British West Indies Regiment soldiers carried shells under fire. — The Battle of Passchendaele Third Ypres, 1917: mud, human cost, and Haig’s strategic aims."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1916–1917 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "pétain"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "The wider war: Gallipoli, other fronts, and the War at Sea",
+          "dateFence": "1914–1917",
+          "outsideFenceTrap": "Part 2 examines why stalemate gripped the Western Front (1914–17), key battles (Verdun, Somme, Passchendaele), Gallipoli, and the War at Sea.",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "The Gallipoli Campaign: Aims, ANZACs & Mustafa Kemal & The Eastern Front, Middle East & Africa",
+              "dateTag": "1915",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did the 1915 Gallipoli Campaign fail to knock Turkey out of the war?",
+              "facts": [
+                "Early naval mines alerted Ottoman forces to fortify Gallipoli’s cliffs, where Turkish resistance led by Mustafa Kemal pinned ANZAC, British, and French landings on narrow beaches until Allied withdrawal in January 1916.",
+                "Mobile battles on the Eastern Front tied down huge German forces despite Russian defeats, while Middle East Arab revolts and African campaigns drained Central Power empires and colonial supplies.",
+                "Specification focus: The Gallipoli Campaign 1915: aims, ANZAC landings, Turkish resistance under Mustafa Kemal, and withdrawal; The war on other fronts Eastern Front, Middle East, Africa and the global struggle for supplies."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on the gallipoli campaign: aims, anzacs & mustafa kemal."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "gallipoli campaign"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "The British Naval Blockade & Battle of Jutland, German U-Boats, the Lusitania & Unrestricted Warfare & How the Convoy System Defeated U-Boats",
+              "dateTag": "1915–1917",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did Germany’s U-boat campaign both threaten Britain and risk American entry?",
+              "facts": [
+                "Although Britain lost more ships at the 1916 Battle of Jutland, Germany’s High Seas Fleet retreated to port and never sailed again, leaving Britain’s naval blockade free to starve Germany.",
+                "German U-boats torpedoed merchant ships including the Lusitania (1915), then resumed unrestricted submarine warfare in February 1917—nearly exhausting British food stocks while provoking the USA.",
+                "Grouping merchant ships into armed convoys escorted by destroyers, aircraft, and depth charges cut U-boat sinkings dramatically and allowed US troops to cross the Atlantic safely. — The War at Sea: the British naval blockade, Battle of Jutland 1916, German U-boat campaign, Lusitania 1915, unrestricted submarine warfare, and convoys."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1914–1917 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "mustafa kemal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Part three: Ending the war, 1917–1918",
+      "dateFence": "1917–11 Nov 1918",
+      "outsideFenceWarning": "Part 3 ends cleanly with the 11 November 1918 Compiègne Armistice—1919 Paris Peacemaking and Versailles sit outside Option 1B/A.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "Changes in the Allied Forces: Russia’s exit and the entry of the USA",
+          "dateFence": "1917–Mar 1918",
+          "outsideFenceTrap": "Part 3 ends cleanly with the 11 November 1918 Compiègne Armistice—1919 Paris Peacemaking and Versailles sit outside Option 1B/A.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Consequences of the Bolshevik Revolution & The Harsh Treaty of Brest-Litovsk",
+              "dateTag": "Nov 1917",
+              "lessonIndex": 8,
+              "recallPrompt": "What were the military consequences of the November 1917 Bolshevik Revolution?",
+              "facts": [
+                "When Vladimir Lenin’s Bolsheviks seized power in November 1917 promising peace, Russia stopped fighting on the Eastern Front, freeing hundreds of thousands of German soldiers to move west.",
+                "Signed in March 1918, the Treaty of Brest-Litovsk forced Russia to surrender a third of its population and fertile farmland to Germany, freeing German divisions west while proving Germany sought total domination.",
+                "Specification focus: Consequences of the Bolshevik Revolution November 1917 and Russia’s withdrawal via the Treaty of Brest-Litovsk March 1918; Reasons for the entry of the USA April 1917: unrestricted submarine warfare and the Zimmermann Telegram."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on consequences of the bolshevik revolution."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "bolshevik revolution"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Why the USA Entered the War: U-Boats & Zimmermann, Impact of US Entry: Finance, Supplies & Manpower & The Strategic Race Between East and West",
+              "dateTag": "1917–1918",
+              "lessonIndex": 8,
+              "recallPrompt": "How did American finance, supplies, and manpower boost the Allied war effort?",
+              "facts": [
+                "Germany provoked the USA in early 1917 by resuming unrestricted submarine warfare against American ships and sending the secret Zimmermann Telegram urging Mexico to attack Texas, New Mexico, and Arizona.",
+                "Even before US troops fought in large numbers, American banks saved Britain from bankruptcy with vast loans, US destroyers joined convoys, and fresh manpower reached 10,000 soldiers a day by summer 1918.",
+                "Russia’s exit gave Germany temporary troop superiority in spring 1918, yet German leaders knew two million fresh Americans arriving by summer would make defeat certain unless Germany won first. — Impact of US entry: Woodrow Wilson, fresh manpower, finance, industrial supplies, and Allied morale."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1917–Mar 1918 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "unrestricted submarine warfare"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "Military developments in 1918: Ludendorff’s German Spring Offensive",
+          "dateFence": "Mar–Jul 1918",
+          "outsideFenceTrap": "Part 3 ends cleanly with the 11 November 1918 Compiègne Armistice—1919 Paris Peacemaking and Versailles sit outside Option 1B/A.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Ludendorff’s Gamble & Troops From the East & Stormtrooper Tactics & Operation Michael’s Breakthrough",
+              "dateTag": "Mar 1918",
+              "lessonIndex": 9,
+              "recallPrompt": "Why did General Ludendorff launch the German Spring Offensive in March 1918?",
+              "facts": [
+                "Using over fifty divisions freed from the Eastern Front by Brest-Litovsk, General Ludendorff launched the March 1918 Spring Offensive to split British and French armies before two million US troops arrived.",
+                "After a short five-hour hurricane barrage, lightly armed German stormtrooper squads used morning fog to bypass strongpoints and hit rear headquarters, advancing forty miles across Operation Michael’s Somme front.",
+                "Specification focus: Ludendorff’s Spring Offensive Operation Michael, March–July 1918 using troops freed from the Eastern Front."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on ludendorff’s gamble & troops from the east."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "ludendorff"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Overstretched Supply Lines & Temptation of Allied Stores, Heavy German Casualties & Allied Unity Under Foch & Defeat at the Second Battle of the Marne",
+              "dateTag": "Mar–Jul 1918",
+              "lessonIndex": 9,
+              "recallPrompt": "How did 1918 casualties weaken Germany while uniting Allied command under Foch?",
+              "facts": [
+                "Advancing stormtroopers outran heavy artillery and food carts across shell-cratered Somme wasteland, while starving German soldiers halted to raid well-stocked British depots—creating dangerous exposed bulges.",
+                "Germany suffered roughly 800,000 casualties—losing its finest trained stormtroopers and leaving raw teenage recruits behind—while Allied panic forced Britain, France, and the USA to unite under Marshal Foch.",
+                "When Ludendorff launched one last attack across the Marne in July 1918, French, American, and British troops halted the exhausted Germans and smashed their flank, permanently handing the initiative to the Allies. — Stormtrooper tactics, initial breakthroughs, overstretched supply lines, heavy German casualties, and defeat at the Second Battle of the Marne."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across Mar–Jul 1918 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "operation michael"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Military developments in 1918: the Allied Advance and Hundred Days",
+          "dateFence": "Aug–Nov 1918",
+          "outsideFenceTrap": "Part 3 ends cleanly with the 11 November 1918 Compiègne Armistice—1919 Paris Peacemaking and Versailles sit outside Option 1B/A.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Battle of Amiens: \"The Black Day of the German Army\" & Combined-Arms Technology & Tactics Win the Field",
+              "dateTag": "Aug 1918",
+              "lessonIndex": 10,
+              "recallPrompt": "Why did Ludendorff call Amiens (1918) “the black day of the German army”?",
+              "facts": [
+                "At the Battle of Amiens on 8 August 1918, Haig’s British, Canadian, and Australian forces launched a surprise attack under Foch’s unified plan, advancing seven miles in one day while 16,000 Germans surrendered.",
+                "Instead of using weapons separately, 1918 Allied commanders synchronised sound-ranging creeping barrages, Whippet and Mark V tanks, low-flying RAF aircraft, and well-armed infantry platoons.",
+                "Specification focus: Unified Allied command under Marshal Ferdinand Foch and British leadership under Sir Douglas Haig; Combined-arms technology and tactics tanks, aircraft, creeping barrage, infantry at the Battle of Amiens August 1918."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on battle of amiens: \"the black day of the german army\"."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "battle of amiens"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "The Hundred Days Offensive & Breaking the Hindenburg Line, Logistics, Imperial Labour & Industrial Muscle & The Collapse of Germany’s Allies",
+              "dateTag": "1917–1918",
+              "lessonIndex": 10,
+              "recallPrompt": "Why could Allied logistics and labour outlast Germany’s war economy?",
+              "facts": [
+                "During the Hundred Days Offensive, Foch launched staggered attacks along the entire front so German reserves could not rest, culminating in September 1918 when British, Australian, and US troops breached the fortified Hindenburg Line.",
+                "Backed by US factories, oil, and vast imperial labour including the Chinese Labour Corps, Allied engineers repaired railways and moved lorries steadily behind advancing troops, whereas Germany lacked fuel and shells.",
+                "Between September and early November 1918, Allied victories forced Bulgaria, the Ottoman Empire, and Austria-Hungary to surrender, leaving Germany completely isolated with its southern border undefended. — The Hundred Days Offensive, breaking the Hindenburg Line, and the collapse of Germany’s allies."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across Aug–Nov 1918 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "hundred days offensive"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "Germany surrenders: blockade, revolution, and the November Armistice",
+          "dateFence": "Oct–Nov 1918",
+          "outsideFenceTrap": "Part 3 ends cleanly with the 11 November 1918 Compiègne Armistice—1919 Paris Peacemaking and Versailles sit outside Option 1B/A.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "Impact of the British Naval Blockade on Germany & The Kiel Mutiny & German Revolution",
+              "dateTag": "1916–1918",
+              "lessonIndex": 11,
+              "recallPrompt": "How did the British naval blockade weaken Germany’s home front by 1918?",
+              "facts": [
+                "Britain’s naval blockade cut off vital food, fertiliser, and fuel imports, causing severe food shortages from the 1916–17 Turnip Winter onward, killing hundreds of thousands via malnutrition and sparking strikes and home-front collapse.",
+                "When admirals ordered Germany’s idle fleet out for a suicidal last battle in late October 1918, sailors refused at Wilhelmshaven and Kiel—seizing the port, freeing prisoners, and sparking workers’ councils nationwide.",
+                "Specification focus: Impact of the British naval blockade on Germany: food shortages, Turnip Winter, and home-front collapse; The Kiel Mutiny, German Revolution, and abdication of Kaiser Wilhelm II 9 November 1918."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q1 Source Analysis (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on impact of the british naval blockade on germany."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance at exact date, and own knowledge on BOTH sources plus a balanced verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased tension or changed warfare."
+                  }
+                ]
+              },
+              "questionSearchTerm": "turnip winter"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "Abdication of Kaiser Wilhelm II & Weimar Republic, Signing of the Armistice in Compiègne Forest & Weighing the Main Reasons Why Germany Lost the War",
+              "dateTag": "11 Nov 1918",
+              "lessonIndex": 11,
+              "recallPrompt": "What did Germany agree to when signing the Armistice on 11 November 1918?",
+              "facts": [
+                "With revolution sweeping Berlin, army commanders warning troops would no longer obey him, and President Wilson refusing peace with autocrats, Kaiser Wilhelm II abdicated on 9 November 1918 as politicians proclaimed a republic.",
+                "Inside Marshal Foch’s railway carriage on 11 November 1918, German civilian delegates signed an Armistice surrendering occupied lands, warships, aircraft, and artillery as fighting stopped at 11:00 a.m.",
+                "Germany lost through linked military, economic, and political pressures: Britain’s naval blockade starved Germany’s home front, US entry ended all hope of outlasting the Allies, and Foch’s combined-arms Hundred Days broke Germany’s army. — The signing of the Armistice 11 November 1918 and evaluating the main reasons why Germany lost the war."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/A)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never judge a wartime source with unfair hindsight; explain wartime propaganda or eyewitness perspective fairly."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across Oct–Nov 1918 to wider crisis or victory."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "kiel mutiny"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

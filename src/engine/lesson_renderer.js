@@ -9797,7 +9797,7 @@ export function renderLesson(lesson) {
         }
         const cleanMarks = marks === 20 ? 16 : marks;
         const hasSpag =
-          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId) &&
+          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId) &&
           (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(combined) || marks === 16 || marks === 20);
         const isSplitThreePartFeatures =
           /\(a\)\s*describe\s+one\s+feature/i.test(qRaw) &&
@@ -9997,24 +9997,34 @@ export function renderLesson(lesson) {
             showSpoilerPromptInDrawer ||
             (sc.steps && sc.steps.length > 0)
           );
+          const startersArr = Array.isArray(sc.sentence_starters)
+            ? sc.sentence_starters
+            : typeof sc.sentence_starters === 'string' && sc.sentence_starters.trim()
+              ? [sc.sentence_starters.trim()]
+              : [];
           const startersHtml =
-            sc.sentence_starters && sc.sentence_starters.length > 0
+            startersArr.length > 0
               ? `
             <div style="margin-top: ${hasHeaderAboveStarters ? '10px' : '0'};">
               <strong style="font-size: 0.85rem; color: #475569; text-transform: uppercase; letter-spacing: 0.5px;"><i class="fa-solid fa-pen-fancy" style="color: #3b82f6;"></i> Sentence Starters:</strong>
               <ul style="margin: 6px 0 0 0; padding-left: 20px; font-size: 0.9rem; color: #334155; line-height: 1.5;">
-                ${sc.sentence_starters.map((st) => `<li><em>"${st}"</em></li>`).join('')}
+                ${startersArr.map((st) => `<li><em>"${st}"</em></li>`).join('')}
               </ul>
             </div>
           `
               : '';
 
+          const connectivesArr = Array.isArray(sc.connectives_bank)
+            ? sc.connectives_bank
+            : typeof sc.connectives_bank === 'string' && sc.connectives_bank.trim()
+              ? sc.connectives_bank.split(/\s*[•|]\s*/).filter(Boolean)
+              : [];
           const connectivesHtml =
-            sc.connectives_bank && sc.connectives_bank.length > 0
+            connectivesArr.length > 0
               ? `
             <div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
               <span style="font-size: 0.8rem; font-weight: bold; color: #64748b; text-transform: uppercase;">${sc.connectives_label || 'Causal Connective Bank'}:</span>
-              ${sc.connectives_bank.map((conn) => `<span class="wb-interactive-chip" data-action="toggle-wb-chip" role="button" tabindex="0" title="Tap to cross off once used" style="background: #e2e8f0; border: 1px solid #cbd5e1; color: #1e293b; font-size: 0.8rem; font-weight: 600; padding: 2px 8px; border-radius: 12px;">${conn}</span>`).join('')}
+              ${connectivesArr.map((conn) => `<span class="wb-interactive-chip" data-action="toggle-wb-chip" role="button" tabindex="0" title="Tap to cross off once used" style="background: #e2e8f0; border: 1px solid #cbd5e1; color: #1e293b; font-size: 0.8rem; font-weight: 600; padding: 2px 8px; border-radius: 12px;">${conn}</span>`).join('')}
             </div>
           `
               : '';
@@ -11396,14 +11406,19 @@ export function renderLesson(lesson) {
       }
 
       let startersHtml = '';
-      if (lesson.extended.sentence_starters && lesson.extended.sentence_starters.length > 0) {
+      const extStartersArr = Array.isArray(lesson.extended.sentence_starters)
+        ? lesson.extended.sentence_starters
+        : typeof lesson.extended.sentence_starters === 'string' && lesson.extended.sentence_starters.trim()
+          ? [lesson.extended.sentence_starters.trim()]
+          : [];
+      if (extStartersArr.length > 0) {
         startersHtml = `
           <div style="margin-top: 10px; padding: 10px 14px; background: #faf5ff; border: 1.5px solid #d8b4fe; border-radius: 6px;">
             <strong style="color: #6b21a8; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">
               Model Sentence Starters:
             </strong>
             <ul style="margin: 0; padding-left: 20px; font-size: 0.88rem; color: #581c87; line-height: 1.5;">
-              ${lesson.extended.sentence_starters.map((st) => `<li><em>"${st}"</em></li>`).join('')}
+              ${extStartersArr.map((st) => `<li><em>"${st}"</em></li>`).join('')}
             </ul>
           </div>
         `;

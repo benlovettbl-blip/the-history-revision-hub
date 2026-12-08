@@ -233,25 +233,25 @@ const KT_METADATA = {
       ],
       titleRight: 'Paper 2 Option B3 Feature Drills (KT1 Exam Readiness)',
       drill1: {
-        question: 'Describe two features of Cardinal Wolsey’s financial reforms (the Tudor subsidy). [4 marks]',
+        question: 'Describe two features of Wolsey’s financial reforms. [4 marks]',
         wagoll: 'One feature of the Tudor subsidy was replacing frozen medieval 1334 fixed tax quotas with direct income assessments. Royal commissioners valued each taxpayer’s current annual land income, goods, or wages on a progressive scale, raising over £322,000 across Wolsey’s ministry.\n\nA second feature was the 1522 national wealth survey used to extract forced loans. Initially presented as a military muster, the survey valued lay and Church fortunes accurately to collect £260,000 in loans—provoking bitter pushback from MPs in the 1523 Parliament.',
       },
       drill2: {
-        question: 'Describe two features of the Blackfriars legatine court (June–July 1529). [4 marks]',
-        wagoll: 'One feature of Blackfriars was Queen Catherine of Aragon’s dramatic courtroom appeal on 21 June 1529. Kneeling publicly before Henry VIII, Catherine swore before God that her brief teenage marriage to Prince Arthur was unconsummated, rejected Wolsey as biased, and appealed directly to Rome.\n\nA second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529. Acting on secret orders from Habsburg-pressured Pope Clement VII, Campeggio suspended the London court for Rome’s summer recess before Clement recalled the case permanently to Rome.',
+        question: 'Describe two features of the divorce proceedings in London (1529). [4 marks]',
+        wagoll: 'One feature of the divorce proceedings in London was Queen Catherine of Aragon’s dramatic courtroom appeal at Blackfriars on 21 June 1529. Kneeling publicly before Henry VIII, Catherine swore before God that her brief teenage marriage to Prince Arthur was unconsummated, rejected Wolsey as biased, and appealed directly to Rome.\n\nA second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529. Acting on secret orders from Habsburg-pressured Pope Clement VII, Campeggio suspended the London court for Rome’s summer recess before Clement recalled the case permanently to Rome.',
       },
     },
     miniMock: {
       title: 'Key Topic 1 Assessment: Henry VIII & Wolsey, 1509–29',
       q4a: {
-        stem: 'Describe two features of Cardinal Wolsey’s enclosure commissions of 1517. [4 marks]',
+        stem: 'Describe two features of Wolsey’s enclosure commissions (1517). [4 marks]',
         wagoll1: 'One feature of the 1517 enclosure commissions was sending royal investigators across thirty-five counties to identify landlords who had illegally fenced off village arable fields and common pasture since 1488 to graze profitable sheep flocks.',
         wagoll2: 'A second feature was prosecuting 264 wealthy landowners—including peers, bishops, and knights—in Chancery and Star Chamber and ordering illegal hedges pulled down, which won praise from poor villagers yet earned bitter gentry hostility.',
       },
       q4b: {
         tariff: 'Question 2 &bull; Explain Why [12 Marks]',
-        stem: 'Explain why Cardinal Wolsey fell from power in October 1529. [12 marks]',
-        stimulus: ['the failure of the divorce proceedings at Blackfriars (1529)', 'the influence of Anne Boleyn and court nobles'],
+        stem: 'Explain why Wolsey fell from power in 1529. [12 marks]',
+        stimulus: ['the failure of the divorce proceedings in London (1529)', 'the influence of Anne Boleyn and court nobles'],
         wagoll: 'First, the collapse of the Blackfriars legatine court in July 1529 shattered Wolsey’s sole remaining justification for holding supreme power. For two years Wolsey had assured Henry VIII that papal diplomacy would annul his marriage to Catherine of Aragon; once Catherine appealed to Rome, Campeggio adjourned Blackfriars on 30 July for summer recess, and Charles V-dominated Pope Clement VII recalled the suit to Rome, Henry realised Papal Legate Wolsey could never deliver the divorce.\n\nSecond, Anne Boleyn and her aristocratic allies—her father Viscount Rochford and uncles/allies the Dukes of Norfolk and Suffolk—exploited Henry’s fury to poison his trust in Wolsey. Keeping Wolsey away from Henry during the autumn 1529 progress at Grafton, the Boleyn faction whispered that Cardinal Wolsey secretly valued papal authority above his King’s marriage, while nobles eagerly revenged fifteen years of Star Chamber humiliations, enclosure prosecutions, and the 1526 Eltham purge.\n\nFinally, beyond the prompts, Wolsey’s humiliating foreign and domestic isolation—culminating in the August 1529 Treaty of Cambrai and memories of the 1525 Amicable Grant—left him without a single defender. When France and Charles V made peace behind England’s back at Cambrai in August 1529, Wolsey’s pro-French strategy lay in ruins alongside his domestic unpopularity, prompting Henry to indict him under Praemunire in October 1529.',
       },
     },
@@ -325,7 +325,7 @@ const KT_METADATA = {
       ],
       titleRight: 'Paper 2 Option B3 Feature Drills (KT2 Exam Readiness)',
       drill1: {
-        question: 'Describe two features of Cromwell’s reforms to the Privy Council and regional government. [4 marks]',
+        question: 'Describe two features of Cromwell’s reforms to central and regional government (1534–40). [4 marks]',
         wagoll: 'One feature was streamlining the sprawling 50-man Royal Council into a compact Privy Council of roughly twenty professional administrators equipped with a dedicated clerk and formal minute book.\n\nA second feature was unifying outlying jurisdictions under royal law via the 1536 Act Resuming Liberties, the 1536 Laws in Wales Act introducing shires and Welsh MPs, and reorganising York’s permanent Council of the North (1537).',
       },
       drill2: {
@@ -417,18 +417,18 @@ const KT_METADATA = {
       ],
       titleRight: 'Paper 2 Option B3 Feature Drills (KT3 Exam Readiness)',
       drill1: {
-        question: 'Describe two features of opposition to the Reformation from Elizabeth Barton and Bishop John Fisher. [4 marks]',
+        question: 'Describe two features of opposition to the Reformation from Elizabeth Barton and John Fisher. [4 marks]',
         wagoll: 'One feature was popular visionary prophecy led by former Kentish servant Elizabeth Barton (‘the Nun of Kent’), who warned Henry directly he would lose his throne within a month if he married Anne Boleyn before Cromwell hanged her via Attainder in April 1534.\n\nA second feature was principled episcopal defiance by Bishop John Fisher of Rochester—the sole bishop out of twenty-six to refuse the 1534 Oath—whom furious Henry beheaded in June 1535 after Pope Paul III named him a Cardinal.',
       },
       drill2: {
-        question: 'Describe two features of the Twenty-Four Pontefract Articles (December 1536). [4 marks]',
-        wagoll: 'One feature of the Pontefract Articles was defending traditional Catholic faith and dynastic legitimacy, demanding the restoration of dissolved monasteries, papal spiritual headship, destruction of Lutheran books, and restoring Lady Mary’s legitimacy.\n\nA second feature was combining elite political anger with northern peasant economic grievances—demanding the dismissal and punishment of ‘heretic’ Thomas Cromwell alongside pulling down sheep enclosures and curbing high tenant entry fines (gressums).',
+        question: 'Describe two features of the demands made by rebels in the Pilgrimage of Grace (1536). [4 marks]',
+        wagoll: 'One feature of the rebels’ demands in the Pilgrimage of Grace (expressed in the Twenty-Four Pontefract Articles) was defending traditional Catholic faith and dynastic legitimacy, demanding the restoration of dissolved monasteries, papal spiritual headship, destruction of Lutheran books, and restoring Lady Mary’s legitimacy.\n\nA second feature was combining elite political anger with northern peasant economic grievances—demanding the dismissal and punishment of ‘heretic’ Thomas Cromwell alongside pulling down sheep enclosures and curbing high tenant entry fines (gressums).',
       },
     },
     miniMock: {
       title: 'Key Topic 3 Assessment: The Reformation & its Impact, 1529–40',
       q4a: {
-        stem: 'Describe two features of the Act of Supremacy passed in November 1534. [4 marks]',
+        stem: 'Describe two features of the Act of Supremacy (1534). [4 marks]',
         wagoll1: 'One feature of the November 1534 Act of Supremacy was unconditionally recognising Henry VIII and his successors as ‘the only Supreme Head in earth of the Church of England’, dropping the clergy’s 1531 loophole ‘so far as Christ’s law allows’.',
         wagoll2: 'A second feature was transferring full papal powers of Church visitation, clerical discipline, doctrinal reform, and punishing heresy permanently from the downgraded ‘Bishop of Rome’ to the English Crown.',
       },

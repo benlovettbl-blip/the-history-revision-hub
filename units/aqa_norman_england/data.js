@@ -3192,11 +3192,11 @@ export default {
         },
         {
           "letter": "B",
-          "title": "Viking Iron Broadsword & Bearded Battle-Axe",
+          "title": "Source B: Eleventh-Century Decorated Viking Sword Hilt",
           "type": "image",
           "image": "/images/aqa_norman_england/l03_viking_sword_axe.jpg",
           "image_alt": "Preserved iron medieval broadsword and curved bearded battle-axe displayed side by side",
-          "caption": "Eleventh-century Scandinavian iron broadsword and bearded battle-axe, typical weaponry carried by Anglo-Danish rebels and Sweyn’s fleets in 1069–71 (CC BY-SA 3.0).",
+          "caption": "Eleventh-century Scandinavian iron sword hilt with ornate metal grip and pommel, typical prestige weaponry carried by Anglo-Danish rebels and Sweyn’s warriors in 1069–71 (CC BY-SA 3.0).",
           "provenance": "Surviving medieval Scandinavian steel weaponry from northern European collections.",
           "question_badge": "Material Evidence",
           "question": "Why did weaponry like Source B make the northern and Ely revolts so dangerous for Normans?",
@@ -6855,7 +6855,7 @@ export default {
         },
         {
           "letter": "D",
-          "title": "The Anglo-Saxon Chronicle Reacts Bitterness to Domesday (1085)",
+          "title": "Source D: The Anglo-Saxon Chronicle Reacts with Bitterness to Domesday (1085)",
           "type": "text",
           "quote": "Then at midwinter at Gloucester the King had deep speech with his council about this land, how it was peopled and with what sort of men. So very narrowly did he have it searched out that there was not a single hide nor yard of land, nor even—it is shame to tell, though it seemed no shame to him to do—one ox, nor one cow, nor one swine left out that was not set down in his writ.",
           "provenance": "Adapted from the Peterborough Chronicle (MS E) entry written by an English monk in 1085–86.",

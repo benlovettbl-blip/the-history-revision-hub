@@ -227,7 +227,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 4,
         targetMins: 5,
         questionText:
-          'Explain one way in which royal courts under King Henry II (from 1154) were different from courts in Anglo-Saxon England (c1000–1066).',
+          'Explain one way in which royal courts in later medieval England (1154–1500) were different from courts in Anglo-Saxon England (c1000–1066).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -486,7 +486,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marksDisplay: '16 Marks + 4 SPaG',
         targetMins: 25,
         questionText:
-          '‘Throughout the period c1500–c1700, retribution and deterrence remained the only important aims of punishment in England.’ How far do you agree? Explain your answer.',
+          '‘Retribution and deterrence remained the only important aims of punishment in England in the period c1500–c1700.’ How far do you agree? Explain your answer.',
         stimulus: [
           'the execution of the Gunpowder Plotters (1606) and start of the Bloody Code',
           'transportation to North America and Houses of Correction',
@@ -518,7 +518,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 4,
         targetMins: 5,
         questionText:
-          'Explain one way in which the punishment of convicted witches in early modern England (1542–1684) was different from the punishment of convicted heretics under Tudor monarchs.',
+          'Explain one way in which the punishment of witchcraft in early modern England (1542–1684) was different from the punishment of heresy in the sixteenth century.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -544,7 +544,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 12,
         targetMins: 18,
         questionText:
-          'Explain why Matthew Hopkins was able to secure so many witchcraft convictions across East Anglia in the years 1645–47.',
+          'Explain why Matthew Hopkins was able to secure so many witchcraft convictions during the witch-hunts of 1645–47.',
         stimulus: [
           'the breakdown of royal authority during the English Civil War',
           'Hopkins’s interrogation methods and searching for Devil’s marks',
@@ -634,7 +634,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 4,
         targetMins: 5,
         questionText:
-          'Explain one way in which official attitudes towards witchcraft in Britain after 1736 were different from official attitudes in early modern England under King James I (1603–25).',
+          'Explain one way in which attitudes towards witchcraft in Britain after 1736 were different from attitudes towards witchcraft in early modern England (c1603–25).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -694,7 +694,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 4,
         targetMins: 5,
         questionText:
-          'Explain one way in which Sir John Fielding’s newspaper The Hue and Cry (from the 1770s) was similar to the Police National Computer (1974) in modern Britain.',
+          'Explain one way in which crime-detection methods of the Fielding brothers (c1750–1780) were similar to policing in modern Britain (c1900–present).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -775,7 +775,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 12,
         targetMins: 18,
         questionText:
-          'Explain why Pentonville Prison was built around the Separate System in 1842 and why Victorian prison regimes became even harsher by 1865.',
+          'Explain why Pentonville Prison was built around the separate system in 1842 and why prison regimes became harsher by 1865.',
         stimulus: [
           'Christian reflection and preventing corruption in Pentonville (1842)',
           'mental illness and the 1865 Prisons Act (‘hard labour, hard fare, hard board’)',
@@ -810,7 +810,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 4,
         targetMins: 5,
         questionText:
-          'Explain one way in which online fraud and cybercrime since the late twentieth century is similar to confidence trickery and fraud in Victorian towns.',
+          'Explain one way in which modern forms of theft since the late twentieth century are similar to fraud and theft in nineteenth-century Britain.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -870,7 +870,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 4,
         targetMins: 5,
         questionText:
-          'Explain one way in which forensic crime-scene investigation in modern Britain (c1900–present) is different from detective investigation by the CID in late Victorian Britain (1878–1900).',
+          'Explain one way in which the use of science and technology in policing in modern Britain (c1900–present) is different from detective investigation by the CID in late nineteenth-century Britain (1878–1900).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -953,7 +953,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marksDisplay: '16 Marks + 4 SPaG',
         targetMins: 25,
         questionText:
-          '‘Since c1900, rehabilitation has completely replaced retribution and deterrence as the purpose of punishment in Britain.’ How far do you agree? Explain your answer.',
+          '‘Modern changes to punishment since c1900 have completely replaced retribution and deterrence as the purpose of punishment in Britain.’ How far do you agree? Explain your answer.',
         stimulus: [
           'open prisons and specialised treatment of young offenders',
           'non-custodial alternatives to prison',
@@ -985,7 +985,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 4,
         targetMins: 5,
         questionText:
-          'Explain one way in which the scope of the death penalty in Britain under the 1957 Homicide Act was different from its scope under the eighteenth-century Bloody Code.',
+          'Explain one way in which the use of the death penalty in mid-twentieth-century Britain (1957–65) was different from its use under the eighteenth-century Bloody Code.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:
@@ -1436,7 +1436,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
         marks: 4,
         targetMins: 5,
         questionText:
-          'Describe two features of the Whitechapel Vigilance Committee formed in September 1888.',
+          'Describe two features of the Whitechapel Vigilance Committee (1888).',
         stimulus: [],
         sourceExtract: '',
         modelAnswer:

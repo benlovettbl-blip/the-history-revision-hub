@@ -1159,7 +1159,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "Give two things you can infer from Source A about the condition of Germany in November 1918.",
+            "question": "Give two things you can infer from Source A about the condition of Germany at the end of the War (1918).",
             "model": "<p><strong>(i) What I can infer:</strong><br>Ordinary Berliners faced severe civilian deprivation, with basic food supplies and domestic heating fuel exhausted.<br><strong>Details in the source that tell me this:</strong><br>\"there is neither bread in the bakeries nor coal in the cellars.\"</p><p><strong>(ii) What I can infer:</strong><br>Demobilised German soldiers returned from the front to extreme poverty and social breakdown rather than stable employment.<br><strong>Details in the source that tell me this:</strong><br>\"Men returning from the trenches sit on curbs selling matches, their faces yellow from starvation.\"</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -1278,7 +1278,7 @@
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the collapse of the Kaiserreich and the proclamation of the German Republic in November 1918? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the abdication of the Kaiser and the new republic at the end of the War (1918)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "examiner_tip": "Compare why BOTH announcements were rushed out on 9 November 1918: Prince Max acted from above to preserve constitutional order before Wilhelm II had formally signed his abdication, whereas Scheidemann spoke from the Reichstag window to stop radical Spartacists declaring a Soviet republic. Never dismiss a source as \"biased = useless\" or a \"mere snapshot in time\"—explain what its specific Nature, Origin, and Purpose reveal for THIS exact enquiry, weighted with precise contextual knowledge.",
             "model": "<p>Source B is highly useful for showing how imperial ministers attempted to manage the collapse of the Kaiserreich from above. Printed on 9 November 1918, Prince Max von Baden's proclamation states that \"The Kaiser and King has decided to renounce the throne\" and proposes \"the appointment of Deputy Ebert to the Imperial Chancellorship\" alongside \"the immediate summoning of a German National Assembly.\" From my own knowledge, following the 3 November Kiel Mutiny of 40,000 sailors and general strikes in Berlin, Wilhelm II at Spa was still stalling on full abdication when Prince Max acted. Issued as an urgent Imperial Chancellery decree to calm armed crowds on Berlin's streets, its official purpose proves that moderate elites sacrificed the monarchy and turned to SPD leader Ebert to prevent a violent Bolshevik-style revolution.</p><p>Source C is equally useful because it reveals the urgent street pressure that drove the proclamation of the German Republic. Addressing \"Workers and soldiers!\" from a Reichstag window on 9 November, Philipp Scheidemann declares \"militarism is finished! The Hohenzollerns have abdicated!\" and promises that the \"new government will guarantee freedom and work. Long live the German Republic!\" Contextual knowledge confirms Scheidemann improvised this speech without Ebert's approval after hearing that communists were about to proclaim a Soviet republic, and Ebert struck the secret Ebert-Groener Pact next night to defend order. Delivered publicly to rally excited crowds outside parliament, its partisan purpose shows how competition for popular backing forced moderate socialists to proclaim democracy immediately.</p>",
             "scaffolding": {
@@ -1395,7 +1395,7 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "Give two things you can infer from Source A about the condition of Germany in November 1918.",
+            "text": "Give two things you can infer from Source A about the condition of Germany at the end of the War (1918).",
             "model": "<p><strong>(i) What I can infer:</strong><br>I can infer that German civilians and returning soldiers were suffering from extreme starvation and economic exhaustion in November 1918.<br><strong>Details in the source that tell me this:</strong><br>The British journalist describes 'silent, emaciated crowds' with faces 'yellow from starvation' and no bread in the bakeries.</p><p><strong>(ii) What I can infer:</strong><br>I can infer that imperial government authority had completely broken down into revolutionary unrest.<br><strong>Details in the source that tell me this:</strong><br>The source observes 'red flags hang from government windows' while soldiers sit begging on street curbs.</p>"
           },
           {
@@ -1995,7 +1995,7 @@
             "connective": "So the newborn Republic faced grave dangers."
           }
         ],
-        "takeaway": "Born out of war starvation and revolution in 1918, the Weimar Republic gave Germans equal votes—but Proportional Representation and Article 48 left dangerous constitutional flaws.",
+        "takeaway": "Born out of war starvation and the Kaiser’s abdication in 1918, the Weimar Republic gave Germans equal votes—but Proportional Representation and Article 48 left dangerous constitutional flaws.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Born out of war starvation and revolution in 1918, the Weimar Republic gave Germans equal votes, but Proportional Representation and Article 48 left dangerous constitutional flaws.",
         "vocab": [
           [
@@ -4039,14 +4039,14 @@
         {
           "id": "weimar_l2_source_a",
           "letter": "B",
-          "title": "Source B: The \"Stab in the Back\" (Dolchstoßlegende) Nationalist Postcard (1919)",
+          "title": "Source B: The \"Stab in the Back\" (Dolchstoßlegende) Nationalist Poster (1924)",
           "src": "/images/weimar_nazi_germany/kt1/wng_l02_s1_dolchstosslegende_poster_1924.jpg",
           "image": "/images/weimar_nazi_germany/kt1/wng_l02_s1_dolchstosslegende_poster_1924.jpg",
           "source": "/images/dolchstosslegende_postcard_1919.jpg",
           "caption": "Right-wing nationalist \"Stab in the Back\" (Dolchstoßlegende) propaganda illustration (Albrecht Georgi / DNVP, 1924, LWL-Landesmuseum für Klosterkultur), claiming undefeated German frontline soldiers were betrayed from behind by home-front socialists.",
-          "desc": "Right-wing nationalist propaganda postcard depicting a heroic soldier stabbed in the back by a civilian figure, Vienna/Berlin, 1919.",
-          "provenance": "Austrian National Library / Imperial War Museum (Art.IWM PST 3266), Vienna/Berlin, 1919.",
-          "citation": "Imperial War Museum / Austrian National Library.",
+          "desc": "Right-wing DNVP nationalist propaganda poster by Albrecht Georgi depicting a frontline German soldier stabbed from behind by a socialist revolutionary, 1924.",
+          "provenance": "Albrecht Georgi / DNVP Propaganda Poster, 1924 (LWL-Landesmuseum für Klosterkultur).",
+          "citation": "LWL-Landesmuseum für Klosterkultur / DNVP Poster Archive (Albrecht Georgi, 1924).",
           "source_context": "Right-wing propaganda postcard depicting the Dolchstoßlegende in 1919, scapegoating republican politicians as \"November Criminals\" who allegedly betrayed the undefeated imperial army.",
           "context": "Nationalist propaganda postcard depicting the \"Stab in the Back\" myth in 1919.",
           "question_badge": "Source Inference",
@@ -4066,11 +4066,11 @@
           "title": "Source C: Freikorps Soldiers of Marinebrigade Ehrhardt during the Kapp Putsch in Berlin (March 1920)",
           "src": "/images/weimar_nazi_germany/kt1/wng_l02_s2_kapp_putsch_machinegun_berlin_1920.jpg",
           "image": "/images/weimar_nazi_germany/kt1/wng_l02_s2_kapp_putsch_machinegun_berlin_1920.jpg",
-          "source": "/images/kapp_putsch_freikorps.jpg",
+          "source": "/images/weimar_nazi_germany/kt1/wng_l02_s2_kapp_putsch_machinegun_berlin_1920.jpg",
           "caption": "Steel-helmeted Freikorps troops manning wheeled heavy machine guns and stacked rifles in central Berlin during the right-wing Kapp Putsch (17 March 1920, Bibliothèque nationale de France / Agence Rol).",
-          "desc": "Official press photograph of Freikorps paramilitaries occupying the Wilhelmstraße during the Kapp Putsch, Berlin, March 1920.",
-          "provenance": "Bundesarchiv Bild 183-J0305-0600-001, Berlin, March 1920.",
-          "citation": "German Federal Archives (Bundesarchiv), Koblenz.",
+          "desc": "Press photograph of steel-helmeted Freikorps troops manning wheeled heavy machine guns and stacked rifles in central Berlin during the Kapp Putsch, 17 March 1920.",
+          "provenance": "Bibliothèque nationale de France (Gallica) / Agence Rol, Rol 58542 (ark:/12148/btv1b530365327), Berlin, 17 March 1920.",
+          "citation": "Bibliothèque nationale de France (Gallica) / Agence Rol, Paris.",
           "source_context": "In March 1920, when the government attempted to disband the Ehrhardt Naval Brigade under Versailles military limits, 5,000 armed Freikorps troops marched on Berlin to install Wolfgang Kapp as dictator.",
           "context": "Freikorps troops of Marinebrigade Ehrhardt occupying Berlin during the Kapp Putsch in March 1920.",
           "question_badge": "Source Utility",
@@ -4342,7 +4342,7 @@
             "connective": "The republic survived, yet deep scars remained."
           }
         ],
-        "takeaway": "Between 1919 and 1923, Weimar survived Spartacist and Freikorps uprisings, political murders, and the Ruhr invasion—but Versailles anger and hyperinflation wrecked middle-class trust.",
+        "takeaway": "Early unpopularity over Versailles, Spartacist and Freikorps uprisings, the Ruhr invasion, and 1923 hyperinflation rocked Weimar—wrecking middle-class trust.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Between 1919 and 1923, Weimar survived Spartacist and Freikorps uprisings, political murders, and the Ruhr invasion, but Versailles anger and hyperinflation wrecked middle-class trust.",
         "vocab": [
           [
@@ -6257,7 +6257,7 @@
             "connective": "Yet Stresemann saw danger beneath the surface."
           }
         ],
-        "takeaway": "Stresemann stabilised the currency with the Rentenmark and restored Germany’s world standing at Locarno and Geneva, but reliance on US loans left Weimar exposed to a Wall Street crash.",
+        "takeaway": "Stresemann stabilised the currency with the Rentenmark and restored Germany’s standing at Locarno and Geneva, but reliance on US loans and investment left Weimar exposed to a crash.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Stresemann stabilised the currency with the Rentenmark and restored Germany’s world standing at Locarno and Geneva, but reliance on US loans left Weimar exposed to a Wall Street crash.",
         "vocab": [
           [
@@ -8514,7 +8514,7 @@
             }
           }
         ],
-        "takeaway": "Between 1924 and 1929, rising wages, modern housing, female rights, and Bauhaus culture transformed German cities—but provoked a fierce conservative backlash in traditional Germany.",
+        "takeaway": "Between 1924 and 1929, rising wages, female rights in work and leisure, and Bauhaus cultural changes transformed German cities—provoking a conservative backlash.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Between 1924 and 1929, rising wages, modern housing, female rights, and Bauhaus culture transformed German cities, but provoked a fierce conservative backlash in traditional Germany.",
         "vocab": [
           [
@@ -9529,7 +9529,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "Give two things you can infer from Source A about Adolf Hitler's speechmaking in Munich beer halls in 1921.",
+            "question": "Give two things you can infer from Source A about Hitler’s speechmaking in Munich in 1921.",
             "model": "<p><strong>(i) What I can infer:</strong><br>Hitler deliberately built dramatic tension and used forceful physical gestures and vocal projection to dominate his audience.<br><strong>Details in the source that tell me this:</strong><br>\"within minutes his voice rose to a fanatical roar, gesticulating wildly.\"</p><p><strong>(ii) What I can infer:</strong><br>Hitler won fervent backing by channelling popular resentment against the politicians who accepted Germany's 1918 defeat.<br><strong>Details in the source that tell me this:</strong><br>\"He named the guilty politicians who signed the Armistice, and the crowd jumped on chairs screaming approval.\"</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -9573,7 +9573,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why the Nazi Party (NSDAP) developed rapidly in the years 1920–1922. [12 marks]",
+            "question": "Explain why the Nazi Party developed rapidly in the years 1920–1922. [12 marks]",
             "stimulus": [
               "Hitler’s personal oratory and speeches",
               "The creation of the SA (Sturmabteilung)"
@@ -9765,13 +9765,13 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "Give two things you can infer from Source A about Adolf Hitler's speechmaking in Munich beer halls in 1921.",
+            "text": "Give two things you can infer from Source A about Hitler’s speechmaking in Munich in 1921.",
             "model": "<p><strong>(i) What I can infer:</strong><br>I can infer that Adolf Hitler used theatrical, intense speaking techniques to electrify beer hall crowds.<br><strong>Details in the source that tell me this:</strong><br>Eyewitnesses describe Hitler starting with quiet, hoarse sentences before building into passionate, hypnotic shouting.</p><p><strong>(ii) What I can infer:</strong><br>I can infer that early Nazi meetings relied on armed intimidation to prevent political heckling.<br><strong>Details in the source that tell me this:</strong><br>Brownshirt stormtroopers guarded every doorway with heavy walking sticks, ready to eject anyone who disagreed.</p>"
           },
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "Explain why the Nazi Party (NSDAP) developed rapidly in the years 1920–1922. [12 marks]",
+            "text": "Explain why the Nazi Party developed rapidly in the years 1920–1922. [12 marks]",
             "stimulus": [
               "Hitler’s personal oratory and speeches",
               "The creation of the SA (Sturmabteilung)"
@@ -11781,7 +11781,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why the Nazi Party changed its strategy during the 'Lean Years' (1924–1929). [12 marks]",
+            "question": "Explain why the Nazi Party changed its strategy in the years 1924–28. [12 marks]",
             "stimulus": [
               "The failure of the Munich Putsch (1923)",
               "The Bamberg Conference (1926)"
@@ -11856,7 +11856,7 @@
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the Munich Putsch of November 1923 and its immediate consequences for Hitler and the Nazi Party? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the Munich Putsch (1923) and its consequences for Hitler and the Nazi Party? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "examiner_tip": "Contrast the failure of armed force in Source B with the propaganda victory in Source C: Hoffmann's Marienplatz photograph shows the improvised paramilitary coup defeated by Bavarian police, whereas Hitler's courtroom speech explains why he switched to the legal electoral strategy. Never dismiss a source as \"biased = useless\" or a \"mere snapshot in time\"—explain what its specific Nature, Origin, and Purpose reveal for THIS exact enquiry, weighted with precise contextual knowledge.",
             "model": "<p>Source B is highly useful for illustrating the armed street tactics that failed during the Munich Putsch of November 1923. The 9 November photograph shows armed SA stormtroopers and putschists occupying central Marienplatz outside Munich's New Town Hall during the morning march. Contextual knowledge confirms that after Hitler and 600 armed SA men burst into the Bürgerbräukeller the evening before and forced Bavarian commissioner Gustav von Kahr to back a march on Berlin alongside General Ludendorff, Kahr alerted authorities once freed; hours after this scene, armed Bavarian police blocked the column and killed sixteen stormtroopers. Photographed on the spot by Nazi chronicler Heinrich Hoffmann to display paramilitary strength, its visual evidence still exposes a local Bavarian gamble lacking regular army backing.</p><p>Source C is equally useful because it explains how Hitler turned military defeat into national fame at his 1924 trial. Addressing the Munich People's Court on 27 March 1924, Hitler declares \"I consider myself neither a traitor nor a criminal\", aligns himself with \"the Quartermaster-General of the old army [Ludendorff]\", and boasts that \"the eternal court of history... acquits us!\" From my own knowledge, sympathetic right-wing judges allowed Hitler twenty-four days to turn the courtroom into a propaganda stage carried onto national front pages, acquitted Ludendorff, and paroled Hitler after nine months in Landsberg Prison, where he dictated <em>Mein Kampf</em> and switched to legal elections. Recorded in the official court transcript for press reporting, Source C reveals how lenient Weimar justice rescued Hitler's political career.</p>",
             "scaffolding": {
@@ -11980,7 +11980,7 @@
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "Explain why the Nazi Party changed its strategy during the 'Lean Years' (1924–1929). [12 marks]",
+            "text": "Explain why the Nazi Party changed its strategy in the years 1924–28. [12 marks]",
             "stimulus": [
               "The failure of the Munich Putsch (1923)",
               "The Bamberg Conference (1926)"
@@ -13877,7 +13877,7 @@
                     "value": "Brüning Rules via Art. 48"
                   }
                 ],
-                "takeaway": "Austerity cuts and rising joblessness turned the Nazis into a protest magnet, jumping from 12 to 107 seats in September 1930."
+                "takeaway": "spending cuts cuts and rising joblessness turned the Nazis into a protest magnet, jumping from 12 to 107 seats in September 1930."
               },
               {
                 "short_label": "3. July 1932 (37.3%)",
@@ -13923,7 +13923,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "Give two things you can infer from Source C about why ordinary Germans turned to the Nazi Party during the Great Depression.",
+            "question": "Give two things you can infer from Source C about why support for the Nazi Party grew during the growth of unemployment (1929–32).",
             "model": "<p><strong>(i) What I can infer:</strong><br>Economic collapse and harsh government pension cuts ruined respectable middle-class households and destroyed their financial security.<br><strong>Details in the source that tell me this:</strong><br>\"Our savings are completely gone, and my husband’s small pension has been cut in half by government decrees.\"</p><p><strong>(ii) What I can infer:</strong><br>Nazi rallies won intense support because their clear, decisive pledges contrasted sharply with ineffective moderate politics.<br><strong>Details in the source that tell me this:</strong><br>\"their speakers did not offer vague compromises, but promised work, bread, and national pride.\"</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -14023,7 +14023,7 @@
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
                 "level": "Level 2 Ceiling (Descriptive Account)",
-                "text": "<p>One major reason Nazi support increased was the Wall Street Crash of October 1929 and resulting mass unemployment. When anxious American bankers recalled short-term Dawes Plan loans, major German banks failed, over 50,000 businesses went bankrupt, and factory output fell by forty per cent. Registered unemployment soared from 1.3 million in autumn 1929 to six million by winter 1932. After the Grand Coalition collapsed in March 1930, Chancellor Heinrich Brüning cut government wages, raised taxes, and slashed jobless benefits using Article 48 decrees, earning hatred as the 'Hunger Chancellor' and pushing desperate voters away from moderate parties.</p><p>Another major reason was modern Nazi propaganda directed by Joseph Goebbels. While Brüning offered grim austerity, Goebbels crafted tailored slogans for every social group: offering 'Work and Bread' to unemployed workers, food tariffs to struggling farmers, and curbs on giant department stores to anxious shopkeepers. Using loudspeaker vans, torchlit marches, and passenger aircraft in 1932 to fly Hitler to four or five cities in a single day, Goebbels lifted Nazi seats from 12 in 1928 to 107 in 1930 and 230 (37.3 per cent) in July 1932.</p>",
+                "text": "<p>One major reason Nazi support increased was the Wall Street Crash of October 1929 and resulting mass unemployment. When anxious American bankers recalled short-term Dawes Plan loans, major German banks failed, over 50,000 businesses went bankrupt, and factory output fell by forty per cent. Registered unemployment soared from 1.3 million in autumn 1929 to six million by winter 1932. After the Grand Coalition collapsed in March 1930, Chancellor Heinrich Brüning cut government wages, raised taxes, and slashed jobless benefits using Article 48 decrees, earning hatred as the 'Hunger Chancellor' and pushing desperate voters away from moderate parties.</p><p>Another major reason was modern Nazi propaganda directed by Joseph Goebbels. While Brüning offered grim spending cuts, Goebbels crafted tailored slogans for every social group: offering 'Work and Bread' to unemployed workers, food tariffs to struggling farmers, and curbs on giant department stores to anxious shopkeepers. Using loudspeaker vans, torchlit marches, and passenger aircraft in 1932 to fly Hitler to four or five cities in a single day, Goebbels lifted Nazi seats from 12 in 1928 to 107 in 1930 and 230 (37.3 per cent) in July 1932.</p>",
                 "verdict": "AO1/AO2 (6 marks). Detailed narrative of the Great Depression and election results, but lacking explicit causal link formulas."
               },
               "tier_12m": {
@@ -14112,7 +14112,7 @@
                 "Evaluated specific content from Source C, substantiated it with own knowledge, and analysed its provenance."
               ]
             },
-            "model": "<p>Source B is highly useful for explaining why millions of German voters abandoned moderate parties during the Great Depression. Issued on 8 December 1931 \"On the basis of Article 48 of the Reich Constitution\", Chancellor Heinrich Brüning's decree slashes \"civil service salaries, retirement pensions, and war disability allowances\" by \"nine percent\" and reduces \"unemployment insurance payments and crisis relief allowances\" by \"twelve percent\", restricting aid to \"complete personal indigence.\" From my own knowledge, following the October 1929 Wall Street Crash and recall of American loans, 50,000 businesses failed and unemployment soared toward six million by winter 1932; bypassing parliament with Article 48 cuts earned Brüning hatred as the 'Hunger Chancellor'. As an official statute in the <em>Reichsgesetzblatt</em>, its legal authority proves both democratic paralysis and harsh austerity, even though a decree cannot show voters' anger directly.</p><p>Source C is equally useful because it shows how the Nazis projected strength and order to win desperate voters in 1932. The Berlin-Spandau press photograph captures a disciplined column of uniformed SA stormtroopers marching behind a party banner past trams, police officers, and watching families. Contextual knowledge confirms that by 1932 Ernst Röhm's 400,000 SA men ran soup kitchens and battled Communist KPD squads—whose surge toward 100 seats terrified shopkeepers and farmers—while Goebbels flew Hitler to four or five cities daily promising 'Work and Bread', lifting Nazi support to 230 seats in July 1932. Taken as a contemporary press image of a public march, it captures the orderly image the Nazis sold, though it omits bloody street brawls.</p>",
+            "model": "<p>Source B is highly useful for explaining why millions of German voters abandoned moderate parties during the Great Depression. Issued on 8 December 1931 \"On the basis of Article 48 of the Reich Constitution\", Chancellor Heinrich Brüning's decree slashes \"civil service salaries, retirement pensions, and war disability allowances\" by \"nine percent\" and reduces \"unemployment insurance payments and crisis relief allowances\" by \"twelve percent\", restricting aid to \"complete personal indigence.\" From my own knowledge, following the October 1929 Wall Street Crash and recall of American loans, 50,000 businesses failed and unemployment soared toward six million by winter 1932; bypassing parliament with Article 48 cuts earned Brüning hatred as the 'Hunger Chancellor'. As an official statute in the <em>Reichsgesetzblatt</em>, its legal authority proves both democratic paralysis and harsh spending cuts, even though a decree cannot show voters' anger directly.</p><p>Source C is equally useful because it shows how the Nazis projected strength and order to win desperate voters in 1932. The Berlin-Spandau press photograph captures a disciplined column of uniformed SA stormtroopers marching behind a party banner past trams, police officers, and watching families. Contextual knowledge confirms that by 1932 Ernst Röhm's 400,000 SA men ran soup kitchens and battled Communist KPD squads—whose surge toward 100 seats terrified shopkeepers and farmers—while Goebbels flew Hitler to four or five cities daily promising 'Work and Bread', lifting Nazi support to 230 seats in July 1932. Taken as a contemporary press image of a public march, it captures the orderly image the Nazis sold, though it omits bloody street brawls.</p>",
             "model_tiers": {
               "tier_2m": {
                 "title": "2/8 Surface Reading",
@@ -14133,11 +14133,11 @@
                 "score": "8 / 8 Marks",
                 "level": "Level 3 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>Source B is highly useful for explaining why millions of German voters abandoned moderate parties during the Great Depression. Issued on 8 December 1931 \"On the basis of Article 48 of the Reich Constitution\", Chancellor Heinrich Brüning's decree slashes \"civil service salaries, retirement pensions, and war disability allowances\" by \"nine percent\" and reduces \"unemployment insurance payments and crisis relief allowances\" by \"twelve percent\", restricting aid to \"complete personal indigence.\" From my own knowledge, following the October 1929 Wall Street Crash and recall of American loans, 50,000 businesses failed and unemployment soared toward six million by winter 1932; bypassing parliament with Article 48 cuts earned Brüning hatred as the 'Hunger Chancellor'. As an official statute in the <em>Reichsgesetzblatt</em>, its legal authority proves both democratic paralysis and harsh austerity, even though a decree cannot show voters' anger directly.</p><p>Source C is equally useful because it shows how the Nazis projected strength and order to win desperate voters in 1932. The Berlin-Spandau press photograph captures a disciplined column of uniformed SA stormtroopers marching behind a party banner past trams, police officers, and watching families. Contextual knowledge confirms that by 1932 Ernst Röhm's 400,000 SA men ran soup kitchens and battled Communist KPD squads—whose surge toward 100 seats terrified shopkeepers and farmers—while Goebbels flew Hitler to four or five cities daily promising 'Work and Bread', lifting Nazi support to 230 seats in July 1932. Taken as a contemporary press image of a public march, it captures the orderly image the Nazis sold, though it omits bloody street brawls.</p>",
+                "text": "<p>Source B is highly useful for explaining why millions of German voters abandoned moderate parties during the Great Depression. Issued on 8 December 1931 \"On the basis of Article 48 of the Reich Constitution\", Chancellor Heinrich Brüning's decree slashes \"civil service salaries, retirement pensions, and war disability allowances\" by \"nine percent\" and reduces \"unemployment insurance payments and crisis relief allowances\" by \"twelve percent\", restricting aid to \"complete personal indigence.\" From my own knowledge, following the October 1929 Wall Street Crash and recall of American loans, 50,000 businesses failed and unemployment soared toward six million by winter 1932; bypassing parliament with Article 48 cuts earned Brüning hatred as the 'Hunger Chancellor'. As an official statute in the <em>Reichsgesetzblatt</em>, its legal authority proves both democratic paralysis and harsh spending cuts, even though a decree cannot show voters' anger directly.</p><p>Source C is equally useful because it shows how the Nazis projected strength and order to win desperate voters in 1932. The Berlin-Spandau press photograph captures a disciplined column of uniformed SA stormtroopers marching behind a party banner past trams, police officers, and watching families. Contextual knowledge confirms that by 1932 Ernst Röhm's 400,000 SA men ran soup kitchens and battled Communist KPD squads—whose surge toward 100 seats terrified shopkeepers and farmers—while Goebbels flew Hitler to four or five cities daily promising 'Work and Bread', lifting Nazi support to 230 seats in July 1932. Taken as a contemporary press image of a public march, it captures the orderly image the Nazis sold, though it omits bloody street brawls.</p>",
                 "verdict": "AO3 Level 3 (8 marks). Sustains dual-anchor evaluation of content, precise own knowledge, and provenance across both Sources B and C."
               }
             },
-            "provenance_clue": "Compare Brüning’s official December 1931 Article 48 Emergency Decree cutting salaries and unemployment relief (Source B) with a 1932 Berlin-Spandau press photograph of marching SA stormtroopers (Source C): distinguish push-factor austerity misery from pull-factor Nazi paramilitary spectacle."
+            "provenance_clue": "Compare Brüning’s official December 1931 Article 48 Emergency Decree cutting salaries and unemployment relief (Source B) with a 1932 Berlin-Spandau press photograph of marching SA stormtroopers (Source C): distinguish push-factor spending cuts misery from pull-factor Nazi paramilitary spectacle."
           },
           {
             "qCode": "3(b)",
@@ -14299,7 +14299,7 @@
                 "Explicitly linked Interpretation 2's emphasis to specific detail in Source C."
               ]
             },
-            "model": "<p>One reason Interpretations 1 and 2 give different views is that the historians have given weight to different types of primary sources—economic austerity decrees versus visual evidence of Nazi street campaigning. Interpretation 1 places weight on socio-economic records like Source B, Brüning's December 1931 Article 48 decree cutting civil service salaries by \"nine percent\" and unemployment payments by \"twelve percent\", which alienated struggling citizens. Conversely, Interpretation 2 places weight on campaign evidence like Source C, which shows uniformed SA stormtroopers marching in disciplined ranks through Berlin-Spandau in 1932 to attract anxious voters.</p>",
+            "model": "<p>One reason Interpretations 1 and 2 give different views is that the historians have given weight to different types of primary sources—economic spending cuts decrees versus visual evidence of Nazi street campaigning. Interpretation 1 places weight on socio-economic records like Source B, Brüning's December 1931 Article 48 decree cutting civil service salaries by \"nine percent\" and unemployment payments by \"twelve percent\", which alienated struggling citizens. Conversely, Interpretation 2 places weight on campaign evidence like Source C, which shows uniformed SA stormtroopers marching in disciplined ranks through Berlin-Spandau in 1932 to attract anxious voters.</p>",
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Vague Assertion",
@@ -14320,7 +14320,7 @@
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One reason Interpretations 1 and 2 give different views is that the historians have given weight to different types of primary sources—economic austerity decrees versus visual evidence of Nazi street campaigning. Interpretation 1 places weight on socio-economic records like Source B, Brüning's December 1931 Article 48 decree cutting civil service salaries by \"nine percent\" and unemployment payments by \"twelve percent\", which alienated struggling citizens. Conversely, Interpretation 2 places weight on campaign evidence like Source C, which shows uniformed SA stormtroopers marching in disciplined ranks through Berlin-Spandau in 1932 to attract anxious voters.</p>",
+                "text": "<p>One reason Interpretations 1 and 2 give different views is that the historians have given weight to different types of primary sources—economic spending cuts decrees versus visual evidence of Nazi street campaigning. Interpretation 1 places weight on socio-economic records like Source B, Brüning's December 1931 Article 48 decree cutting civil service salaries by \"nine percent\" and unemployment payments by \"twelve percent\", which alienated struggling citizens. Conversely, Interpretation 2 places weight on campaign evidence like Source C, which shows uniformed SA stormtroopers marching in disciplined ranks through Berlin-Spandau in 1932 to attract anxious voters.</p>",
                 "verdict": "AO4 Level 2 (4 marks). Explains differing source weighting clearly and explicitly links Interpretation 1 to Source B and Interpretation 2 to Source C."
               }
             }
@@ -14428,7 +14428,7 @@
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I partly agree with Interpretation 2 that modern propaganda, Hitler's personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p><p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. Richard J. Evans rightly observes that \"other nations suffered mass unemployment without turning to fascism\" and stresses \"brilliant modern electioneering and Hitler's magnetic personal appeal.\" From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—'Work and Bread' for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers (<em>Mittelstand</em>). In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. Evans conveys Nazi agency vividly through energetic, persuasive adjectives (\"brilliant\", \"magnetic\", \"dynamic\", \"intoxicating\") to spotlight how actively the NSDAP campaigned.</p><p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. William Carr argues Nazi growth happened \"primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.\" Contextual knowledge proves this decisively: during Weimar's Golden Twenties in May 1928, Hitler's speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 (1930) and 230 (37.3 per cent, July 1932). Furthermore, after the Grand Coalition collapsed in 1930, 'Hunger Chancellor' Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. Carr conveys this systemic collapse through stark structural terms (\"shattered\", \"economic paralysis\", \"despair\").</p><p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning's austerity, Goebbels's propaganda could never have broken out of the 1928 wilderness.</p>",
+            "model": "<p>I partly agree with Interpretation 2 that modern propaganda, Hitler's personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p><p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. Richard J. Evans rightly observes that \"other nations suffered mass unemployment without turning to fascism\" and stresses \"brilliant modern electioneering and Hitler's magnetic personal appeal.\" From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—'Work and Bread' for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers (<em>Mittelstand</em>). In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. Evans conveys Nazi agency vividly through energetic, persuasive adjectives (\"brilliant\", \"magnetic\", \"dynamic\", \"intoxicating\") to spotlight how actively the NSDAP campaigned.</p><p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. William Carr argues Nazi growth happened \"primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.\" Contextual knowledge proves this decisively: during Weimar's Golden Twenties in May 1928, Hitler's speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 (1930) and 230 (37.3 per cent, July 1932). Furthermore, after the Grand Coalition collapsed in 1930, 'Hunger Chancellor' Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. Carr conveys this systemic collapse through stark structural terms (\"shattered\", \"economic paralysis\", \"despair\").</p><p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning's spending cuts, Goebbels's propaganda could never have broken out of the 1928 wilderness.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -14449,7 +14449,7 @@
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I partly agree with Interpretation 2 that modern propaganda, Hitler's personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p><p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. Richard J. Evans rightly observes that \"other nations suffered mass unemployment without turning to fascism\" and stresses \"brilliant modern electioneering and Hitler's magnetic personal appeal.\" From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—'Work and Bread' for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers (<em>Mittelstand</em>). In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. Evans conveys Nazi agency vividly through energetic, persuasive adjectives (\"brilliant\", \"magnetic\", \"dynamic\", \"intoxicating\") to spotlight how actively the NSDAP campaigned.</p><p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. William Carr argues Nazi growth happened \"primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.\" Contextual knowledge proves this decisively: during Weimar's Golden Twenties in May 1928, Hitler's speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 (1930) and 230 (37.3 per cent, July 1932). Furthermore, after the Grand Coalition collapsed in 1930, 'Hunger Chancellor' Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. Carr conveys this systemic collapse through stark structural terms (\"shattered\", \"economic paralysis\", \"despair\").</p><p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning's austerity, Goebbels's propaganda could never have broken out of the 1928 wilderness.</p>",
+                "text": "<p>I partly agree with Interpretation 2 that modern propaganda, Hitler's personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p><p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. Richard J. Evans rightly observes that \"other nations suffered mass unemployment without turning to fascism\" and stresses \"brilliant modern electioneering and Hitler's magnetic personal appeal.\" From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—'Work and Bread' for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers (<em>Mittelstand</em>). In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. Evans conveys Nazi agency vividly through energetic, persuasive adjectives (\"brilliant\", \"magnetic\", \"dynamic\", \"intoxicating\") to spotlight how actively the NSDAP campaigned.</p><p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. William Carr argues Nazi growth happened \"primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.\" Contextual knowledge proves this decisively: during Weimar's Golden Twenties in May 1928, Hitler's speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 (1930) and 230 (37.3 per cent, July 1932). Furthermore, after the Grand Coalition collapsed in 1930, 'Hunger Chancellor' Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. Carr conveys this systemic collapse through stark structural terms (\"shattered\", \"economic paralysis\", \"despair\").</p><p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning's spending cuts, Goebbels's propaganda could never have broken out of the 1928 wilderness.</p>",
                 "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Evaluates both interpretations thoroughly using verbatim quotations, the 1928 Lean Years counterfactual, analysis of authorial language, and explicit precondition-versus-catalyst criteria."
               }
             },
@@ -14560,7 +14560,7 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "Give two things you can infer from Source C about why ordinary Germans turned to the Nazi Party during the Great Depression.",
+            "text": "Give two things you can infer from Source C about why support for the Nazi Party grew during the growth of unemployment (1929–32).",
             "model": "<p><strong>(i) What I can infer:</strong><br>I can infer that desperate unemployed workers turned to extremist parties because democratic politicians offered no solutions.<br><strong>Details in the source that tell me this:</strong><br>The extract describes queues of shivering men at soup kitchens listening to radical speakers after unemployment benefits were cut.</p><p><strong>(ii) What I can infer:</strong><br>I can infer that the Nazi Party promised immediate jobs and bread to suffering German families.<br><strong>Details in the source that tell me this:</strong><br>Posters throughout working-class suburbs prominently bore the slogan 'Work and Bread' alongside Hitler's portrait.</p>"
           },
           {
@@ -14571,7 +14571,7 @@
               "The Wall Street Crash and mass unemployment",
               "Nazi propaganda under Joseph Goebbels"
             ],
-            "model": "<p>One fundamental reason support for the Nazi Party surged was <strong>the Wall Street Crash of October 1929 and catastrophic mass unemployment</strong>. When American banks called in their short-term Dawes Plan loans, the German economy collapsed. Over 50,000 businesses went bankrupt, industrial production halved, and unemployment skyrocketed from 1.3 million in 1929 to over 6 million by early 1932 (one in three workers). Desperate families lost homes and savings. Weimar coalition governments under Chancellor Brüning slashed unemployment benefits and raised taxes ('the Hunger Chancellor'). In their misery, millions of desperate voters turned to the political extremes: the Communists (KPD) and the Nazis (NSDAP). Therefore, economic collapse and democratic austerity drove millions of desperate voters to increase their support for the Nazi Party between 1929 and 1932.</p><p>Furthermore, support was magnified by <strong>the sophisticated propaganda machine of Joseph Goebbels</strong>. Goebbels pioneered modern political marketing: flying Hitler across Germany in chartered airplanes ('Hitler over Germany') to speak to mass rallies, distributing millions of leaflets, utilising dynamic posters, and using radio and records. Crucially, the Nazis tailored their message to specific social groups: promising farmers guaranteed agricultural prices, promising small shopkeepers protection against Jewish-owned department stores, and promising the middle class that the SA would smash the communist threat. Consequently, Goebbels’s targeted modern propaganda directly widened Nazi support across farmers, shopkeepers, and middle-class Germans.</p><p>Finally, the Nazis gained decisive momentum by <strong>projecting strength, order, and anti-communist protection</strong>. As street battles raged between the Red Front Fighters' League and the SA, middle-class and wealthy Germans feared a Bolshevik revolution. The disciplined, uniformed stormtroopers marching in torchlight parades gave the impression of firm patriotic discipline amid chaotic Weimar democratic paralysis, driving Nazi electoral seats from 12 in 1928 to 230 in July 1932, making the NSDAP the largest party in the Reichstag. As a result, the SA’s disciplined anti-communist image persuaded anxious conservative voters to back the NSDAP as Germany’s strongest bulwark against revolution.</p>"
+            "model": "<p>One fundamental reason support for the Nazi Party surged was <strong>the Wall Street Crash of October 1929 and catastrophic mass unemployment</strong>. When American banks called in their short-term Dawes Plan loans, the German economy collapsed. Over 50,000 businesses went bankrupt, industrial production halved, and unemployment skyrocketed from 1.3 million in 1929 to over 6 million by early 1932 (one in three workers). Desperate families lost homes and savings. Weimar coalition governments under Chancellor Brüning slashed unemployment benefits and raised taxes ('the Hunger Chancellor'). In their misery, millions of desperate voters turned to the political extremes: the Communists (KPD) and the Nazis (NSDAP). Therefore, economic collapse and democratic spending cuts drove millions of desperate voters to increase their support for the Nazi Party between 1929 and 1932.</p><p>Furthermore, support was magnified by <strong>the sophisticated propaganda machine of Joseph Goebbels</strong>. Goebbels pioneered modern political marketing: flying Hitler across Germany in chartered airplanes ('Hitler over Germany') to speak to mass rallies, distributing millions of leaflets, utilising dynamic posters, and using radio and records. Crucially, the Nazis tailored their message to specific social groups: promising farmers guaranteed agricultural prices, promising small shopkeepers protection against Jewish-owned department stores, and promising the middle class that the SA would smash the communist threat. Consequently, Goebbels’s targeted modern propaganda directly widened Nazi support across farmers, shopkeepers, and middle-class Germans.</p><p>Finally, the Nazis gained decisive momentum by <strong>projecting strength, order, and anti-communist protection</strong>. As street battles raged between the Red Front Fighters' League and the SA, middle-class and wealthy Germans feared a Bolshevik revolution. The disciplined, uniformed stormtroopers marching in torchlight parades gave the impression of firm patriotic discipline amid chaotic Weimar democratic paralysis, driving Nazi electoral seats from 12 in 1928 to 230 in July 1932, making the NSDAP the largest party in the Reichstag. As a result, the SA’s disciplined anti-communist image persuaded anxious conservative voters to back the NSDAP as Germany’s strongest bulwark against revolution.</p>"
           }
         ]
       },
@@ -15247,7 +15247,7 @@
             }
           }
         ],
-        "takeaway": "Recalled US loans and 6 million unemployed wrecked Weimar’s moderate parties, allowing Goebbels’s “Work and Bread” propaganda and anti-communist fear to win the Nazis 230 seats—though Hindenburg still denied Hitler power.",
+        "takeaway": "Recalled US loans and 6 million unemployed wrecked moderate parties, letting Hitler’s appeal, Goebbels’s propaganda, and anti-communist fear win the Nazis 230 seats—though Hindenburg denied Hitler power.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Recalled US loans and 6 million unemployed wrecked Weimar’s moderate parties, allowing Goebbels’s Work and Bread propaganda and anti-communist fear to win the Nazis 230 seats, though Hindenburg still denied Hitler power.",
         "vocab": [
           [
@@ -16435,7 +16435,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "Give two things you can infer from Source D about Franz von Papen’s scheme to appoint Hitler as Chancellor.",
+            "question": "Give two things you can infer from Source D about von Papen’s scheme to appoint Hitler as Chancellor.",
             "model": "<p><strong>(i) What I can infer:</strong><br>Conservative leaders underestimated Hitler, assuming traditional ministers would keep him powerless inside government.<br><strong>Details in the source that tell me this:</strong><br>\"Hitler would merely be a decorative figurehead in the cabinet, surrounded by experienced conservative ministers\"</p><p><strong>(ii) What I can infer:</strong><br>Papen was recklessly overconfident that conservatives could quickly subdue Hitler once in office.<br><strong>Details in the source that tell me this:</strong><br>\"within two months they would have pushed Hitler so far into a corner that he would squeal.\"</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -16479,7 +16479,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why Adolf Hitler was appointed Chancellor of Germany in January 1933. [12 marks]",
+            "question": "Explain why Hitler became Chancellor of Germany in 1933. [12 marks]",
             "stimulus": [
               "The political intrigue of Franz von Papen",
               "The November 1932 election results"
@@ -16556,7 +16556,7 @@
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": false,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how Hitler became Chancellor in January 1933? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how Hitler became Chancellor in 1933? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
                 "letter": "B",
@@ -16649,7 +16649,7 @@
             "type": "interp_diff_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about how Hitler became Chancellor in January 1933. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about how Hitler became Chancellor in 1933. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -16723,7 +16723,7 @@
             "type": "interp_why_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about how Hitler became Chancellor in January 1933. You may use Sources B and C to help explain your answer. [4 marks]",
+            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about how Hitler became Chancellor in 1933. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -16829,7 +16829,7 @@
             "type": "verdict_16m",
             "marks": 16,
             "inWorkbook": false,
-            "question": "Question 3(d): How far do you agree with Interpretation 2 about how Hitler became Chancellor in January 1933? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "question": "Question 3(d): How far do you agree with Interpretation 2 about how Hitler became Chancellor in 1933? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -17040,13 +17040,13 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "Give two things you can infer from Source D about Franz von Papen’s scheme to appoint Hitler as Chancellor.",
+            "text": "Give two things you can infer from Source D about von Papen’s scheme to appoint Hitler as Chancellor.",
             "model": "<p><strong>(i) What I can infer:</strong><br>I can infer that Franz von Papen arrogantly believed he could manipulate and control Adolf Hitler in government.<br><strong>Details in the source that tell me this:</strong><br>Von Papen assured conservative colleagues that they had hired Hitler and boxed him in with a cabinet of non-Nazi ministers.</p><p><strong>(ii) What I can infer:</strong><br>I can infer that President Hindenburg was deeply reluctant to appoint Hitler and had to be heavily persuaded.<br><strong>Details in the source that tell me this:</strong><br>The president initially refused to appoint the 'Bohemian corporal', agreeing only when Papen convinced him no other coalition could govern.</p>"
           },
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "Explain why Adolf Hitler was appointed Chancellor of Germany in January 1933. [12 marks]",
+            "text": "Explain why Hitler became Chancellor of Germany in 1933. [12 marks]",
             "stimulus": [
               "The political intrigue of Franz von Papen",
               "The November 1932 election results"
@@ -17449,8 +17449,8 @@
           "source": "/images/weimar_hitler_cabinet_1933.jpg",
           "caption": "The First Hitler Cabinet in the Reich Chancellery on 30 January 1933 (BnF Gallica): Adolf Hitler sits conferring with Vice-Chancellor Franz von Papen while Hermann Göring (standing third from left), Wilhelm Frick, Alfred Hugenberg (standing far right), and conservative ministers look on—illustrating the 8-to-3 conservative majority meant to \"box Hitler in\".",
           "desc": "Official government group portrait of the newly formed Cabinet Hitler in the Reich Chancellery, Berlin, 30 January 1933.",
-          "provenance": "Bundesarchiv Bild 183-H28422, Berlin, 30 January 1933.",
-          "citation": "German Federal Archives (Bundesarchiv), Koblenz.",
+          "provenance": "Robert Sennecke / Agence Mondial, BnF ark:/12148/btv1b90345589 (Mondial 7132), Berlin, 30 January 1933.",
+          "citation": "Bibliothèque nationale de France (BnF Gallica), Agence Mondial 7132, Paris.",
           "source_context": "On 30 January 1933, the new coalition cabinet was photographed in the Reich Chancellery: out of twelve ministers, only three were National Socialists (Hitler, Frick, Göring), giving conservatives the illusion of control.",
           "context": "Official photograph of the first meeting of the Cabinet Hitler in the Reich Chancellery on 30 January 1933.",
           "question_badge": "How Useful (Paper 3 Q3a)",
@@ -17695,7 +17695,7 @@
             "connective": "Conservative schemers had made a catastrophic mistake."
           }
         ],
-        "takeaway": "Although Nazi votes fell in November 1932, Papen’s secret political deal persuaded Hindenburg to appoint Hitler Chancellor on 30 January 1933—fatally assuming conservatives could control him.",
+        "takeaway": "After the 1932 Presidential and Reichstag elections, Papen’s secret deal persuaded Hindenburg to appoint Hitler Chancellor on 30 January 1933—fatally assuming conservatives could control him.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Although Nazi votes fell in November 1932, Papen’s secret political deal persuaded Hindenburg to appoint Hitler Chancellor on the thirtieth of January 1933, fatally assuming conservatives could control him.",
         "vocab": [
           [
@@ -18869,7 +18869,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "Give two things you can infer from Source A about the effect of the Reichstag Fire Decree on German political life.",
+            "question": "Give two things you can infer from Source A about the effect of the Reichstag Fire on German political life.",
             "model": "<p><strong>(i) What I can infer:</strong><br>Police and Nazi stormtroopers gained unchecked power to raid private homes and detain suspects arbitrarily without charge.<br><strong>Details in the source that tell me this:</strong><br>\"plainclothes police and armed SA broke into my neighbour's flat and dragged his son away without explanation.\"</p><p><strong>(ii) What I can infer:</strong><br>Civil liberties collapsed as state surveillance and press closures silenced open political discussion.<br><strong>Details in the source that tell me this:</strong><br>\"The telephone lines are tapped; newspapers carrying the slightest criticism are shut down.\"</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -18913,7 +18913,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why the Nazi regime was able to establish a one-party dictatorship by August 1934. [12 marks]",
+            "question": "Explain why the Nazi regime was able to establish a dictatorship in the years 1933–34. [12 marks]",
             "stimulus": [
               "The Reichstag Fire (February 1933)",
               "The Night of the Long Knives (June 1934)"
@@ -19106,13 +19106,13 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "Give two things you can infer from Source A about the effect of the Reichstag Fire Decree on German political life.",
+            "text": "Give two things you can infer from Source A about the effect of the Reichstag Fire on German political life.",
             "model": "<p><strong>(i) What I can infer:</strong><br>I can infer that the Nazi regime used the Reichstag Fire Decree to destroy all civil and legal protections in Germany.<br><strong>Details in the source that tell me this:</strong><br>The decree suspended freedom of speech, assembly, and habeas corpus, allowing indefinite detention without trial.</p><p><strong>(ii) What I can infer:</strong><br>I can infer that the state police used the decree specifically to crush the Communist and Social Democratic opposition.<br><strong>Details in the source that tell me this:</strong><br>Within 24 hours, thousands of left-wing deputies were arrested and their printing presses permanently confiscated.</p>"
           },
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "Explain why the Nazi regime was able to establish a one-party dictatorship by August 1934. [12 marks]",
+            "text": "Explain why the Nazi regime was able to establish a dictatorship in the years 1933–34. [12 marks]",
             "stimulus": [
               "The Reichstag Fire (February 1933)",
               "The Night of the Long Knives (June 1934)"
@@ -19778,7 +19778,7 @@
             "connective": "Weimar democracy had now been completely dismantled."
           }
         ],
-        "takeaway": "Using the Reichstag Fire Decree, the 1933 Enabling Act, the Night of the Long Knives purge, and Hindenburg’s death in August 1934, Hitler replaced Weimar democracy with absolute one-party dictatorship in 18 months.",
+        "takeaway": "Using the Reichstag Fire Decree, the 1933 Enabling Act, crushing the threat from Röhm in the Night of the Long Knives, and Hindenburg’s death, Hitler forged a one-party dictatorship by 1934.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Using the Reichstag Fire Decree, the 1933 Enabling Act, the Night of the Long Knives purge, and Hindenburg’s death in August 1934, Hitler replaced Weimar democracy with absolute one-party dictatorship in 18 months.",
         "vocab": [
           [
@@ -24060,7 +24060,7 @@
             }
           }
         ],
-        "takeaway": "Goebbels combined strict censorship and book burnings with cheap radios, Speer’s Nuremberg rallies, and the 1936 Olympics—though Jesse Owens’s four golds undercut Nazi racial boasts.",
+        "takeaway": "Goebbels used censorship, burning banned literature, cheap radios, Speer’s architecture, Nuremberg rallies, and the 1936 Olympics—though Jesse Owens’s four golds undercut Nazi racial boasts.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Goebbels combined strict censorship and book burnings with cheap radios, Speer’s Nuremberg rallies, and the 1936 Olympics, though Jesse Owens’s four golds undercut Nazi racial boasts.",
         "vocab": [
           [
@@ -26107,7 +26107,7 @@
         {
           "id": "weimar_l12_source_d",
           "letter": "E",
-          "title": "Source E: Dietrich Bonhoeffer at the Underground Confessing Church Seminary (1936)",
+          "title": "Source E: Memorial Statue of Dietrich Bonhoeffer in Hamburg (Honouring the Underground Seminary, 1935–1937)",
           "src": "/images/weimar_nazi_germany/kt3/wng_l12_s4_bonhoeffer_monument_hamburg.jpg",
           "image": "/images/weimar_nazi_germany/kt3/wng_l12_s4_bonhoeffer_monument_hamburg.jpg",
           "source": "/images/weimar_individuals/dietrich_bonhoeffer.jpg",
@@ -28309,7 +28309,7 @@
             }
           }
         ],
-        "takeaway": "Marriage loans, Mother’s Cross medals, and career bans pushed Aryan women into domestic motherhood—yet Four-Year Plan rearmament forced the Nazis to pull millions back into work by 1939.",
+        "takeaway": "Marriage loans, Mother’s Cross medals, career bans, and rules on appearance pushed Aryan women into domestic motherhood—yet rearmament pulled millions back into work by 1939.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Marriage loans, Mother’s Cross medals, and career bans pushed Aryan women into domestic motherhood, yet Four-Year Plan rearmament forced the Nazis to pull millions back into work by 1939.",
         "vocab": [
           [
@@ -30130,7 +30130,7 @@
             }
           }
         ],
-        "takeaway": "By forcing teachers into the Nazi Teachers’ League, rewriting lessons around Eugenics, and making the Hitler Youth and BDM compulsory by 1939, the Nazis shaped millions—though some teenagers resented endless drill.",
+        "takeaway": "By controlling education through the Nazi Teachers’ League, rewriting the curriculum around Eugenics, and making the Hitler Youth and BDM compulsory by 1939, the Nazis shaped millions.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> By forcing teachers into the Nazi Teachers’ League, rewriting lessons around Eugenics, and making the Hitler Youth and BDM compulsory by 1939, the Nazis shaped millions, though some teenagers resented endless drill.",
         "vocab": [
           [
@@ -33470,7 +33470,7 @@
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
-            "question": "Give two things you can infer from Source D about the destruction caused during Kristallnacht in November 1938.",
+            "question": "Give two things you can infer from Source D about the destruction caused during ‘Kristallnacht’ (1938).",
             "model": "<p><strong>(i) What I can infer:</strong><br>Public emergency services colluded in the pogrom by allowing Jewish synagogues to burn while safeguarding neighbouring non-Jewish property.<br><strong>Details in the source that tell me this:</strong><br>\"ancient synagogues have been reduced to smoking ruins while fire brigades stood by merely protecting adjacent Aryan buildings.\"</p><p><strong>(ii) What I can infer:</strong><br>Jewish citizens suffered organised street looting and mass arrests carried out openly alongside the police.<br><strong>Details in the source that tell me this:</strong><br>\"stormtroopers marched past carrying looted goods and dragging shopkeepers toward waiting police vans.\"</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -33514,7 +33514,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why the persecution of Jews and other minorities escalated in Nazi Germany in the years 1933–1939. [12 marks]",
+            "question": "Explain why the persecution of Jewish people and minority groups escalated in Nazi Germany in the years 1933–1939. [12 marks]",
             "stimulus": [
               "The Nuremberg Laws (1935)",
               "The events of Kristallnacht (1938)"
@@ -33591,7 +33591,7 @@
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": false,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the events and nature of Kristallnacht in November 1938? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the events and nature of ‘Kristallnacht’ (1938)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
                 "letter": "B",
@@ -33684,7 +33684,7 @@
             "type": "interp_diff_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the events and nature of Kristallnacht in November 1938. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the events and nature of ‘Kristallnacht’ (1938). What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -33758,7 +33758,7 @@
             "type": "interp_why_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the events and nature of Kristallnacht in November 1938. You may use Sources B and C to help explain your answer. [4 marks]",
+            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the events and nature of ‘Kristallnacht’ (1938). You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -33864,7 +33864,7 @@
             "type": "verdict_16m",
             "marks": 16,
             "inWorkbook": false,
-            "question": "Question 3(d): How far do you agree with Interpretation 2 about the events and nature of Kristallnacht in November 1938? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "question": "Question 3(d): How far do you agree with Interpretation 2 about the events and nature of ‘Kristallnacht’ (1938)? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -34085,13 +34085,13 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "Give two things you can infer from Source D about the destruction caused during Kristallnacht in November 1938.",
+            "text": "Give two things you can infer from Source D about the destruction caused during ‘Kristallnacht’ (1938).",
             "model": "<p><strong>(i) What I can infer:</strong><br>I can infer that Kristallnacht involved catastrophic, systematic destruction of Jewish commercial and religious property.<br><strong>Details in the source that tell me this:</strong><br>The British consular report describes shattered shop glass covering pavements like gravel and ancient synagogues burning to ruins.</p><p><strong>(ii) What I can infer:</strong><br>I can infer that state emergency services and police actively colluded with the stormtroopers during the pogrom.<br><strong>Details in the source that tell me this:</strong><br>Fire brigades stood by merely protecting adjacent Aryan buildings while stormtroopers dragged Jewish shopkeepers away.</p>"
           },
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "Explain why the persecution of Jews and other minorities escalated in Nazi Germany in the years 1933–1939. [12 marks]",
+            "text": "Explain why the persecution of Jewish people and minority groups escalated in Nazi Germany in the years 1933–1939. [12 marks]",
             "stimulus": [
               "The Nuremberg Laws (1935)",
               "The events of Kristallnacht (1938)"
@@ -34761,7 +34761,7 @@
             }
           }
         ],
-        "takeaway": "Guided by Nazi racial beliefs, persecution escalated from the 1933 shop boycott, sterilisation law, and minority targeting to the 1935 Nuremberg Laws and 1938 Kristallnacht terror—forcing over half of German Jews to flee.",
+        "takeaway": "Guided by Nazi racial beliefs, persecution targeted Slavs, Roma, homosexuals, and people with disabilities alongside Jewish people—from the 1933 boycott and 1935 Nuremberg Laws to 1938 Kristallnacht.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Guided by Nazi racial beliefs, persecution escalated from the 1933 shop boycott, sterilisation law, and minority targeting to the 1935 Nuremberg Laws and 1938 Kristallnacht terror, forcing over half of German Jews to flee.",
         "vocab": [
           [

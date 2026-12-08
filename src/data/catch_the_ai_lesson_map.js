@@ -4,6 +4,11 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "anglo_saxon_norman",
   "aqa_america_opportunity",
   "aqa_cold_war",
+  "aqa_conflict_interwar",
+  "aqa_conflict_ww1",
+  "aqa_elizabethan_england",
+  "aqa_germany",
+  "aqa_health_people",
   "aqa_norman_england",
   "australia",
   "cme_new",
@@ -20,11 +25,17 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "medieval_england",
   "migrants_britain",
   "monarchy_religion_power",
+  "ocr_alexander",
+  "ocr_cleopatra",
+  "ocr_foundations_of_rome",
+  "ocr_persian_empire",
   "post_war_britain",
+  "richard_and_john",
   "russia_soviet_union",
   "second_british_empire",
   "the_shoah",
   "usa",
+  "warfare_british_society",
   "water_and_sanitation",
   "weimar_nazi_germany"
 ];
@@ -665,5 +676,477 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "russia_soviet_union::12": {
     "id": "rsu_collectivisation_famine_1932",
     "label": "Evidence Audit: Did Collectivisation Modernise Soviet Villages Smoothly Without Mass Suffering?"
+  },
+  "aqa_conflict_interwar::1": {
+    "id": "aqaci_versailles_1919",
+    "label": "Evidence Audit: Did the Treaty of Versailles Satisfy Any of the Peacemakers in 1919?"
+  },
+  "aqa_conflict_interwar::0": {
+    "id": "aqaci_versailles_1919",
+    "label": "Evidence Audit: Did the Treaty of Versailles Satisfy Any of the Peacemakers in 1919?"
+  },
+  "aqa_conflict_interwar::2": {
+    "id": "aqaci_versailles_1919",
+    "label": "Evidence Audit: Did the Treaty of Versailles Satisfy Any of the Peacemakers in 1919?"
+  },
+  "aqa_conflict_interwar::7": {
+    "id": "aqaci_league_nations_1920_36",
+    "label": "Evidence Audit: Why Did the League of Nations Fail to Stop Major Aggression?"
+  },
+  "aqa_conflict_interwar::4": {
+    "id": "aqaci_league_nations_1920_36",
+    "label": "Evidence Audit: Why Did the League of Nations Fail to Stop Major Aggression?"
+  },
+  "aqa_conflict_interwar::5": {
+    "id": "aqaci_league_nations_1920_36",
+    "label": "Evidence Audit: Why Did the League of Nations Fail to Stop Major Aggression?"
+  },
+  "aqa_conflict_interwar::10": {
+    "id": "aqaci_appeasement_road_to_war_1933_39",
+    "label": "Evidence Audit: Did Appeasement Make War Less Likely or Inevitable?"
+  },
+  "aqa_conflict_interwar::8": {
+    "id": "aqaci_appeasement_road_to_war_1933_39",
+    "label": "Evidence Audit: Did Appeasement Make War Less Likely or Inevitable?"
+  },
+  "aqa_conflict_interwar::9": {
+    "id": "aqaci_appeasement_road_to_war_1933_39",
+    "label": "Evidence Audit: Did Appeasement Make War Less Likely or Inevitable?"
+  },
+  "aqa_conflict_interwar::11": {
+    "id": "aqaci_appeasement_road_to_war_1933_39",
+    "label": "Evidence Audit: Did Appeasement Make War Less Likely or Inevitable?"
+  },
+  "aqa_conflict_ww1::3": {
+    "id": "aqacw1_origins_july_crisis_1914",
+    "label": "Evidence Audit: Did Alliances and the Naval Race Make War Unavoidable in 1914?"
+  },
+  "aqa_conflict_ww1::0": {
+    "id": "aqacw1_origins_july_crisis_1914",
+    "label": "Evidence Audit: Did Alliances and the Naval Race Make War Unavoidable in 1914?"
+  },
+  "aqa_conflict_ww1::1": {
+    "id": "aqacw1_origins_july_crisis_1914",
+    "label": "Evidence Audit: Did Alliances and the Naval Race Make War Unavoidable in 1914?"
+  },
+  "aqa_conflict_ww1::2": {
+    "id": "aqacw1_origins_july_crisis_1914",
+    "label": "Evidence Audit: Did Alliances and the Naval Race Make War Unavoidable in 1914?"
+  },
+  "aqa_conflict_ww1::6": {
+    "id": "aqacw1_stalemate_somme_gallipoli",
+    "label": "Evidence Audit: Why Did Attrition Dominate the Western Front and Gallipoli?"
+  },
+  "aqa_conflict_ww1::4": {
+    "id": "aqacw1_stalemate_somme_gallipoli",
+    "label": "Evidence Audit: Why Did Attrition Dominate the Western Front and Gallipoli?"
+  },
+  "aqa_conflict_ww1::5": {
+    "id": "aqacw1_stalemate_somme_gallipoli",
+    "label": "Evidence Audit: Why Did Attrition Dominate the Western Front and Gallipoli?"
+  },
+  "aqa_conflict_ww1::7": {
+    "id": "aqacw1_stalemate_somme_gallipoli",
+    "label": "Evidence Audit: Why Did Attrition Dominate the Western Front and Gallipoli?"
+  },
+  "aqa_conflict_ww1::11": {
+    "id": "aqacw1_1918_collapse_armistice",
+    "label": "Evidence Audit: Why Did Germany Collapse and Seek an Armistice in 1918?"
+  },
+  "aqa_conflict_ww1::8": {
+    "id": "aqacw1_1918_collapse_armistice",
+    "label": "Evidence Audit: Why Did Germany Collapse and Seek an Armistice in 1918?"
+  },
+  "aqa_conflict_ww1::10": {
+    "id": "aqacw1_1918_collapse_armistice",
+    "label": "Evidence Audit: Why Did Germany Collapse and Seek an Armistice in 1918?"
+  },
+  "aqa_elizabethan_england::1": {
+    "id": "aqaeliz_court_parliament_essex",
+    "label": "Evidence Audit: How Effectively Did Elizabeth I Control Court, Parliament, and Image?"
+  },
+  "aqa_elizabethan_england::0": {
+    "id": "aqaeliz_court_parliament_essex",
+    "label": "Evidence Audit: How Effectively Did Elizabeth I Control Court, Parliament, and Image?"
+  },
+  "aqa_elizabethan_england::2": {
+    "id": "aqaeliz_court_parliament_essex",
+    "label": "Evidence Audit: How Effectively Did Elizabeth I Control Court, Parliament, and Image?"
+  },
+  "aqa_elizabethan_england::3": {
+    "id": "aqaeliz_court_parliament_essex",
+    "label": "Evidence Audit: How Effectively Did Elizabeth I Control Court, Parliament, and Image?"
+  },
+  "aqa_elizabethan_england::6": {
+    "id": "aqaeliz_golden_age_poverty_voyages",
+    "label": "Evidence Audit: Was Elizabethan Society Truly a Golden Age for Everyone?"
+  },
+  "aqa_elizabethan_england::4": {
+    "id": "aqaeliz_golden_age_poverty_voyages",
+    "label": "Evidence Audit: Was Elizabethan Society Truly a Golden Age for Everyone?"
+  },
+  "aqa_elizabethan_england::5": {
+    "id": "aqaeliz_golden_age_poverty_voyages",
+    "label": "Evidence Audit: Was Elizabethan Society Truly a Golden Age for Everyone?"
+  },
+  "aqa_elizabethan_england::8": {
+    "id": "aqaeliz_religion_mary_armada",
+    "label": "Evidence Audit: How Secure Was Elizabeth’s Church Settlement Against Religious and Spanish Threats?"
+  },
+  "aqa_elizabethan_england::9": {
+    "id": "aqaeliz_religion_mary_armada",
+    "label": "Evidence Audit: How Secure Was Elizabeth’s Church Settlement Against Religious and Spanish Threats?"
+  },
+  "aqa_elizabethan_england::10": {
+    "id": "aqaeliz_religion_mary_armada",
+    "label": "Evidence Audit: How Secure Was Elizabeth’s Church Settlement Against Religious and Spanish Threats?"
+  },
+  "aqa_elizabethan_england::11": {
+    "id": "aqaeliz_religion_mary_armada",
+    "label": "Evidence Audit: How Secure Was Elizabeth’s Church Settlement Against Religious and Spanish Threats?"
+  },
+  "aqa_germany::2": {
+    "id": "aqager_kaiser_weimar_1890_1929",
+    "label": "Evidence Audit: How Stable Was Germany from the Kaiser’s Rule to Weimar’s Golden Twenties?"
+  },
+  "aqa_germany::0": {
+    "id": "aqager_kaiser_weimar_1890_1929",
+    "label": "Evidence Audit: How Stable Was Germany from the Kaiser’s Rule to Weimar’s Golden Twenties?"
+  },
+  "aqa_germany::1": {
+    "id": "aqager_kaiser_weimar_1890_1929",
+    "label": "Evidence Audit: How Stable Was Germany from the Kaiser’s Rule to Weimar’s Golden Twenties?"
+  },
+  "aqa_germany::3": {
+    "id": "aqager_kaiser_weimar_1890_1929",
+    "label": "Evidence Audit: How Stable Was Germany from the Kaiser’s Rule to Weimar’s Golden Twenties?"
+  },
+  "aqa_germany::6": {
+    "id": "aqager_depression_hitler_dictatorship_1929_34",
+    "label": "Evidence Audit: How Did Hitler Turn Election Deadlock into Total Dictatorship?"
+  },
+  "aqa_germany::4": {
+    "id": "aqager_depression_hitler_dictatorship_1929_34",
+    "label": "Evidence Audit: How Did Hitler Turn Election Deadlock into Total Dictatorship?"
+  },
+  "aqa_germany::7": {
+    "id": "aqager_depression_hitler_dictatorship_1929_34",
+    "label": "Evidence Audit: How Did Hitler Turn Election Deadlock into Total Dictatorship?"
+  },
+  "aqa_germany::10": {
+    "id": "aqager_life_persecution_opposition_1933_45",
+    "label": "Evidence Audit: How Did Ordinary People Experience Nazi Control, Persecution, and Resistance?"
+  },
+  "aqa_germany::8": {
+    "id": "aqager_life_persecution_opposition_1933_45",
+    "label": "Evidence Audit: How Did Ordinary People Experience Nazi Control, Persecution, and Resistance?"
+  },
+  "aqa_germany::9": {
+    "id": "aqager_life_persecution_opposition_1933_45",
+    "label": "Evidence Audit: How Did Ordinary People Experience Nazi Control, Persecution, and Resistance?"
+  },
+  "aqa_germany::11": {
+    "id": "aqager_life_persecution_opposition_1933_45",
+    "label": "Evidence Audit: How Did Ordinary People Experience Nazi Control, Persecution, and Resistance?"
+  },
+  "aqa_health_people::3": {
+    "id": "aqahp_medieval_black_death",
+    "label": "Evidence Audit: Did Medieval Medicine Rely Only on Superstition During the Black Death?"
+  },
+  "aqa_health_people::0": {
+    "id": "aqahp_medieval_black_death",
+    "label": "Evidence Audit: Did Medieval Medicine Rely Only on Superstition During the Black Death?"
+  },
+  "aqa_health_people::1": {
+    "id": "aqahp_medieval_black_death",
+    "label": "Evidence Audit: Did Medieval Medicine Rely Only on Superstition During the Black Death?"
+  },
+  "aqa_health_people::2": {
+    "id": "aqahp_medieval_black_death",
+    "label": "Evidence Audit: Did Medieval Medicine Rely Only on Superstition During the Black Death?"
+  },
+  "aqa_health_people::7": {
+    "id": "aqahp_renaissance_plague_jenner",
+    "label": "Evidence Audit: How Far Did Medical Experimentation Transform Care Between 1536 and 1885?"
+  },
+  "aqa_health_people::4": {
+    "id": "aqahp_renaissance_plague_jenner",
+    "label": "Evidence Audit: How Far Did Medical Experimentation Transform Care Between 1536 and 1885?"
+  },
+  "aqa_health_people::5": {
+    "id": "aqahp_renaissance_plague_jenner",
+    "label": "Evidence Audit: How Far Did Medical Experimentation Transform Care Between 1536 and 1885?"
+  },
+  "aqa_health_people::6": {
+    "id": "aqahp_renaissance_plague_jenner",
+    "label": "Evidence Audit: How Far Did Medical Experimentation Transform Care Between 1536 and 1885?"
+  },
+  "aqa_health_people::11": {
+    "id": "aqahp_germ_theory_cholera_1875",
+    "label": "Evidence Audit: Why Did Germ Theory and Public Health Reform Face Such Fierce Resistance?"
+  },
+  "aqa_health_people::8": {
+    "id": "aqahp_germ_theory_cholera_1875",
+    "label": "Evidence Audit: Why Did Germ Theory and Public Health Reform Face Such Fierce Resistance?"
+  },
+  "aqa_health_people::9": {
+    "id": "aqahp_germ_theory_cholera_1875",
+    "label": "Evidence Audit: Why Did Germ Theory and Public Health Reform Face Such Fierce Resistance?"
+  },
+  "aqa_health_people::10": {
+    "id": "aqahp_germ_theory_cholera_1875",
+    "label": "Evidence Audit: Why Did Germ Theory and Public Health Reform Face Such Fierce Resistance?"
+  },
+  "aqa_health_people::15": {
+    "id": "aqahp_penicillin_welfare_nhs",
+    "label": "Evidence Audit: What Factors Turned Medical Breakthroughs into Universal Healthcare by 1948?"
+  },
+  "aqa_health_people::12": {
+    "id": "aqahp_penicillin_welfare_nhs",
+    "label": "Evidence Audit: What Factors Turned Medical Breakthroughs into Universal Healthcare by 1948?"
+  },
+  "aqa_health_people::14": {
+    "id": "aqahp_penicillin_welfare_nhs",
+    "label": "Evidence Audit: What Factors Turned Medical Breakthroughs into Universal Healthcare by 1948?"
+  },
+  "ocr_alexander::4": {
+    "id": "ocralex_accession_granicus_issus",
+    "label": "Evidence Audit: Do Royal Monuments Tell the Whole Story of Alexander’s Rise?"
+  },
+  "ocr_alexander::0": {
+    "id": "ocralex_accession_granicus_issus",
+    "label": "Evidence Audit: Do Royal Monuments Tell the Whole Story of Alexander’s Rise?"
+  },
+  "ocr_alexander::1": {
+    "id": "ocralex_accession_granicus_issus",
+    "label": "Evidence Audit: Do Royal Monuments Tell the Whole Story of Alexander’s Rise?"
+  },
+  "ocr_alexander::5": {
+    "id": "ocralex_gaugamela_persianisation_cleitus",
+    "label": "Evidence Audit: Did Ancient Writers Agree on Gaugamela, Persepolis, and Cleitus?"
+  },
+  "ocr_alexander::6": {
+    "id": "ocralex_gaugamela_persianisation_cleitus",
+    "label": "Evidence Audit: Did Ancient Writers Agree on Gaugamela, Persepolis, and Cleitus?"
+  },
+  "ocr_alexander::7": {
+    "id": "ocralex_gaugamela_persianisation_cleitus",
+    "label": "Evidence Audit: Did Ancient Writers Agree on Gaugamela, Persepolis, and Cleitus?"
+  },
+  "ocr_alexander::11": {
+    "id": "ocralex_india_susa_babylon_death",
+    "label": "Evidence Audit: How Reliable Are Successor Coins and Roman Biographies on Alexander’s Final Years?"
+  },
+  "ocr_alexander::8": {
+    "id": "ocralex_india_susa_babylon_death",
+    "label": "Evidence Audit: How Reliable Are Successor Coins and Roman Biographies on Alexander’s Final Years?"
+  },
+  "ocr_alexander::9": {
+    "id": "ocralex_india_susa_babylon_death",
+    "label": "Evidence Audit: How Reliable Are Successor Coins and Roman Biographies on Alexander’s Final Years?"
+  },
+  "ocr_alexander::10": {
+    "id": "ocralex_india_susa_babylon_death",
+    "label": "Evidence Audit: How Reliable Are Successor Coins and Roman Biographies on Alexander’s Final Years?"
+  },
+  "ocr_cleopatra::0": {
+    "id": "ocrcleo_civil_war_caesar_48_47",
+    "label": "Evidence Audit: Do Royal Portraits and Roman Biographies Agree on Cleopatra’s Rise?"
+  },
+  "ocr_cleopatra::1": {
+    "id": "ocrcleo_civil_war_caesar_48_47",
+    "label": "Evidence Audit: Do Royal Portraits and Roman Biographies Agree on Cleopatra’s Rise?"
+  },
+  "ocr_cleopatra::2": {
+    "id": "ocrcleo_civil_war_caesar_48_47",
+    "label": "Evidence Audit: Do Royal Portraits and Roman Biographies Agree on Cleopatra’s Rise?"
+  },
+  "ocr_cleopatra::3": {
+    "id": "ocrcleo_isis_domestic_rule_rome",
+    "label": "Evidence Audit: Was Cleopatra’s Public Image Identical in Egypt and Rome?"
+  },
+  "ocr_cleopatra::4": {
+    "id": "ocrcleo_isis_domestic_rule_rome",
+    "label": "Evidence Audit: Was Cleopatra’s Public Image Identical in Egypt and Rome?"
+  },
+  "ocr_cleopatra::5": {
+    "id": "ocrcleo_isis_domestic_rule_rome",
+    "label": "Evidence Audit: Was Cleopatra’s Public Image Identical in Egypt and Rome?"
+  },
+  "ocr_cleopatra::10": {
+    "id": "ocrcleo_antony_donations_actium",
+    "label": "Evidence Audit: Did Augustan Poets and Military Coins Tell One Simple Truth About Actium?"
+  },
+  "ocr_cleopatra::8": {
+    "id": "ocrcleo_antony_donations_actium",
+    "label": "Evidence Audit: Did Augustan Poets and Military Coins Tell One Simple Truth About Actium?"
+  },
+  "ocr_cleopatra::9": {
+    "id": "ocrcleo_antony_donations_actium",
+    "label": "Evidence Audit: Did Augustan Poets and Military Coins Tell One Simple Truth About Actium?"
+  },
+  "ocr_cleopatra::11": {
+    "id": "ocrcleo_antony_donations_actium",
+    "label": "Evidence Audit: Did Augustan Poets and Military Coins Tell One Simple Truth About Actium?"
+  },
+  "ocr_foundations_of_rome::0": {
+    "id": "ocrrome_origins_kings_etruscans",
+    "label": "Evidence Audit: What Can Archaeology Actually Prove About Rome’s Earliest Centuries?"
+  },
+  "ocr_foundations_of_rome::3": {
+    "id": "ocrrome_origins_kings_etruscans",
+    "label": "Evidence Audit: What Can Archaeology Actually Prove About Rome’s Earliest Centuries?"
+  },
+  "ocr_foundations_of_rome::4": {
+    "id": "ocrrome_origins_kings_etruscans",
+    "label": "Evidence Audit: What Can Archaeology Actually Prove About Rome’s Earliest Centuries?"
+  },
+  "ocr_foundations_of_rome::5": {
+    "id": "ocrrome_origins_kings_etruscans",
+    "label": "Evidence Audit: What Can Archaeology Actually Prove About Rome’s Earliest Centuries?"
+  },
+  "ocr_foundations_of_rome::7": {
+    "id": "ocrrome_republic_509_porsena_tensions",
+    "label": "Evidence Audit: How Secure Is Our Evidence for the First Decades of the Roman Republic?"
+  },
+  "ocr_foundations_of_rome::6": {
+    "id": "ocrrome_republic_509_porsena_tensions",
+    "label": "Evidence Audit: How Secure Is Our Evidence for the First Decades of the Roman Republic?"
+  },
+  "ocr_foundations_of_rome::8": {
+    "id": "ocrrome_republic_509_porsena_tensions",
+    "label": "Evidence Audit: How Secure Is Our Evidence for the First Decades of the Roman Republic?"
+  },
+  "ocr_foundations_of_rome::11": {
+    "id": "ocrrome_secessions_twelve_tables_440s",
+    "label": "Evidence Audit: Were the Twelve Tables and Early Secessions Preserved Without Bias or Loss?"
+  },
+  "ocr_foundations_of_rome::9": {
+    "id": "ocrrome_secessions_twelve_tables_440s",
+    "label": "Evidence Audit: Were the Twelve Tables and Early Secessions Preserved Without Bias or Loss?"
+  },
+  "ocr_foundations_of_rome::10": {
+    "id": "ocrrome_secessions_twelve_tables_440s",
+    "label": "Evidence Audit: Were the Twelve Tables and Early Secessions Preserved Without Bias or Loss?"
+  },
+  "ocr_persian_empire::1": {
+    "id": "ocrpers_cyrus_babylon_toleration",
+    "label": "Evidence Audit: Do Royal Deposits and Greek Stories Agree on Cyrus the Great?"
+  },
+  "ocr_persian_empire::0": {
+    "id": "ocrpers_cyrus_babylon_toleration",
+    "label": "Evidence Audit: Do Royal Deposits and Greek Stories Agree on Cyrus the Great?"
+  },
+  "ocr_persian_empire::2": {
+    "id": "ocrpers_cyrus_babylon_toleration",
+    "label": "Evidence Audit: Do Royal Deposits and Greek Stories Agree on Cyrus the Great?"
+  },
+  "ocr_persian_empire::4": {
+    "id": "ocrpers_cambyses_egypt_darius_522",
+    "label": "Evidence Audit: Did Herodotus and Contemporary Monuments Agree on Cambyses and Darius?"
+  },
+  "ocr_persian_empire::5": {
+    "id": "ocrpers_cambyses_egypt_darius_522",
+    "label": "Evidence Audit: Did Herodotus and Contemporary Monuments Agree on Cambyses and Darius?"
+  },
+  "ocr_persian_empire::11": {
+    "id": "ocrpers_darius_xerxes_greece_persepolis",
+    "label": "Evidence Audit: What Do Persepolis Reliefs and Greek Battlefield Finds Reveal Together?"
+  },
+  "ocr_persian_empire::6": {
+    "id": "ocrpers_darius_xerxes_greece_persepolis",
+    "label": "Evidence Audit: What Do Persepolis Reliefs and Greek Battlefield Finds Reveal Together?"
+  },
+  "ocr_persian_empire::10": {
+    "id": "ocrpers_darius_xerxes_greece_persepolis",
+    "label": "Evidence Audit: What Do Persepolis Reliefs and Greek Battlefield Finds Reveal Together?"
+  },
+  "richard_and_john::0": {
+    "id": "rj_feudal_government_jews_1189_1216",
+    "label": "Evidence Audit: Did Royal Law Protect Every Subject Equally Under Richard I and John?"
+  },
+  "richard_and_john::2": {
+    "id": "rj_feudal_government_jews_1189_1216",
+    "label": "Evidence Audit: Did Royal Law Protect Every Subject Equally Under Richard I and John?"
+  },
+  "richard_and_john::3": {
+    "id": "rj_feudal_government_jews_1189_1216",
+    "label": "Evidence Audit: Did Royal Law Protect Every Subject Equally Under Richard I and John?"
+  },
+  "richard_and_john::4": {
+    "id": "rj_third_crusade_ransom_normandy",
+    "label": "Evidence Audit: Why Did England Pay Such a High Price for Crusade, Ransom, and Normandy?"
+  },
+  "richard_and_john::5": {
+    "id": "rj_third_crusade_ransom_normandy",
+    "label": "Evidence Audit: Why Did England Pay Such a High Price for Crusade, Ransom, and Normandy?"
+  },
+  "richard_and_john::6": {
+    "id": "rj_third_crusade_ransom_normandy",
+    "label": "Evidence Audit: Why Did England Pay Such a High Price for Crusade, Ransom, and Normandy?"
+  },
+  "richard_and_john::7": {
+    "id": "rj_third_crusade_ransom_normandy",
+    "label": "Evidence Audit: Why Did England Pay Such a High Price for Crusade, Ransom, and Normandy?"
+  },
+  "richard_and_john::8": {
+    "id": "rj_interdict_magna_carta_1215_16",
+    "label": "Evidence Audit: Did Magna Carta End the Crisis Between King John and His Realm?"
+  },
+  "richard_and_john::9": {
+    "id": "rj_interdict_magna_carta_1215_16",
+    "label": "Evidence Audit: Did Magna Carta End the Crisis Between King John and His Realm?"
+  },
+  "richard_and_john::10": {
+    "id": "rj_interdict_magna_carta_1215_16",
+    "label": "Evidence Audit: Did Magna Carta End the Crisis Between King John and His Realm?"
+  },
+  "richard_and_john::11": {
+    "id": "rj_interdict_magna_carta_1215_16",
+    "label": "Evidence Audit: Did Magna Carta End the Crisis Between King John and His Realm?"
+  },
+  "warfare_british_society::0": {
+    "id": "wbs_medieval_early_modern_warfare",
+    "label": "Evidence Audit: Did Gunpowder Instantly Transform English Warfare and Spare Civilians?"
+  },
+  "warfare_british_society::1": {
+    "id": "wbs_medieval_early_modern_warfare",
+    "label": "Evidence Audit: Did Gunpowder Instantly Transform English Warfare and Spare Civilians?"
+  },
+  "warfare_british_society::4": {
+    "id": "wbs_medieval_early_modern_warfare",
+    "label": "Evidence Audit: Did Gunpowder Instantly Transform English Warfare and Spare Civilians?"
+  },
+  "warfare_british_society::6": {
+    "id": "wbs_medieval_early_modern_warfare",
+    "label": "Evidence Audit: Did Gunpowder Instantly Transform English Warfare and Spare Civilians?"
+  },
+  "warfare_british_society::9": {
+    "id": "wbs_industrial_modern_warfare",
+    "label": "Evidence Audit: Did Industrial Warfare and State Control Guarantee Swift Victory, 1854–1918?"
+  },
+  "warfare_british_society::13": {
+    "id": "wbs_industrial_modern_warfare",
+    "label": "Evidence Audit: Did Industrial Warfare and State Control Guarantee Swift Victory, 1854–1918?"
+  },
+  "warfare_british_society::14": {
+    "id": "wbs_industrial_modern_warfare",
+    "label": "Evidence Audit: Did Industrial Warfare and State Control Guarantee Swift Victory, 1854–1918?"
+  },
+  "warfare_british_society::16": {
+    "id": "wbs_london_blitz_1939_45",
+    "label": "Evidence Audit: Did the Blitz Unite Every Londoner Equally Behind Effective Shelters and Uncensored News?"
+  },
+  "warfare_british_society::17": {
+    "id": "wbs_london_blitz_1939_45",
+    "label": "Evidence Audit: Did the Blitz Unite Every Londoner Equally Behind Effective Shelters and Uncensored News?"
+  },
+  "warfare_british_society::19": {
+    "id": "wbs_london_blitz_1939_45",
+    "label": "Evidence Audit: Did the Blitz Unite Every Londoner Equally Behind Effective Shelters and Uncensored News?"
+  },
+  "warfare_british_society::21": {
+    "id": "wbs_london_blitz_1939_45",
+    "label": "Evidence Audit: Did the Blitz Unite Every Londoner Equally Behind Effective Shelters and Uncensored News?"
   }
 };

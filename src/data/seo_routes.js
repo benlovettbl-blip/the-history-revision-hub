@@ -95,6 +95,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_conflict_ww1',
+    slug: 'aqa-gcse-conflict-first-world-war-1894-1918',
+    aliases: ['aqa-conflict-and-tension-1894-1918', 'aqa-8145-conflict-ww1'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 1 Sec B • 8145/1B/A)',
+    heading: 'Conflict and Tension: The First World War, 1894–1918',
+    seoTitle:
+      'AQA GCSE Conflict & Tension (1894–1918): The First World War | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 1 Section B (8145/1B/A) revision and classroom lessons for Conflict and Tension: The First World War, 1894–1918: Alliance System, Weltpolitik & Dreadnoughts, Moroccan & Balkan Crises, Sarajevo & July Crisis, Schlieffen Plan, Trench Warfare, Verdun, Somme, Passchendaele, Gallipoli, War at Sea, Bolshevik Exit, US Entry, Spring Offensive, Hundred Days & the Armistice.',
+    priority: '0.9',
+  },
+  {
     unitId: 'aqa_conflict_interwar',
     slug: 'aqa-gcse-conflict-interwar-1918-1939',
     aliases: ['aqa-conflict-and-tension-1918-1939', 'aqa-8145-conflict-interwar'],

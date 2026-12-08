@@ -103,7 +103,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
       "specAnchor": "KT1.2 • Immediate reasons for the February Revolution: events in Petrograd in February 1917 (including strikes and the mutiny in the army); the Tsar’s absence and abdication.",
       "tariff": "Question 2: Explain Why [12 marks • 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why Tsar Nicholas II abdicated in March 1917. [12 marks]",
+      "examStem": "Explain why Tsar Nicholas II abdicated in February 1917. [12 marks]",
       "stimulus": [
         "The mutiny in the Petrograd Garrison",
         "The Tsar’s absence from Petrograd"
@@ -189,7 +189,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
       "specAnchor": "KT1.3 • Establishment of the Provisional Government and the problems it faced (including Dual Control and Soviet Order Number 1); Kerensky; weaknesses and failures; significance of the Kornilov Revolt.",
       "tariff": "Question 2: Explain Why [12 marks • 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Provisional Government lost control between March and September 1917. [12 marks]",
+      "examStem": "Explain why the Provisional Government lost control between February and October 1917. [12 marks]",
       "stimulus": [
         "Dual Control and Soviet Order Number 1",
         "The Kornilov Revolt"
@@ -363,7 +363,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
       "specAnchor": "Early Bolshevik rule: decrees, the closing of the Constituent Assembly; Treaty of Brest-Litovsk: reasons for, terms, significance and reactions.",
       "tariff": "Question 2: Explain Why [12 marks • 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918. [12 marks]",
+      "examStem": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in 1918. [12 marks]",
       "stimulus": [
         "Collapse of the Russian army",
         "Bolshevik promises of peace"
@@ -607,7 +607,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source D [4 marks]",
-        "stem": "Give two things you can infer from Source D about the aims of the Kronstadt sailors in March 1921. [4 marks]",
+        "stem": "Give two things you can infer from Source D about the aims of the Kronstadt sailors in 1921. [4 marks]",
         "provenance": "Adopted by 16,000 sailors and dockyard workers on Anchor Square, Kronstadt naval base, 1 March 1921.",
         "sourceExcerpt": "“Because the present Soviets do not express the will of the workers and peasants, immediately hold new elections by secret ballot. Grant freedom of speech and press to workers, peasants and Left socialist parties. Give peasants full freedom over their own land.”",
         "sourceImage": null,
@@ -719,7 +719,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
       "specAnchor": "The struggle for power following the death of Lenin, including the strengths and weaknesses of Stalin and his rivals (Trotsky, Kamenev, Zinoviev, Bukharin). The emergence of Stalin as leader of the USSR.",
       "tariff": "Question 2: Explain Why [12 marks • 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why Joseph Stalin emerged as leader of the USSR by 1929. [12 marks]",
+      "examStem": "Explain why Stalin emerged as leader of the USSR by 1929. [12 marks]",
       "stimulus": [
         "Stalin’s position as General Secretary",
         "Weaknesses of his rivals"
@@ -788,7 +788,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source C [4 marks]",
-        "stem": "Give two things you can infer from Source C about Vladimir Lenin’s view of Stalin by 1923. [4 marks]",
+        "stem": "Give two things you can infer from Source C about Lenin’s view of Stalin by 1923. [4 marks]",
         "provenance": "Dictated privately by Lenin for the Party Congress, December 1922–January 1923; suppressed from open publication until 1956.",
         "sourceExcerpt": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
         "sourceImage": null,
@@ -1059,7 +1059,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source D [4 marks]",
-        "stem": "Give two things you can infer from Source D about life for school pupils in Moscow during the mid-1930s. [4 marks]",
+        "stem": "Give two things you can infer from Source D about life for school pupils under the Cult of Stalin during the 1930s. [4 marks]",
         "provenance": "Adapted from secret teenage diary pages hidden by Moscow schoolgirl Nina Lugovskaya (discovered by NKVD searchers in 1937, sending her to Kolyma).",
         "sourceExcerpt": "“Everywhere at school they shout praises of Stalin while queuing outside for bread gets longer and teachers whisper who vanished last night. If the NKVD ever found this notebook under my mattress, my whole family would be destroyed.”",
         "sourceImage": null,
@@ -1243,7 +1243,7 @@ const RUSSIA_ENQUIRY_CONFIGS = {
       "fourMark": {
         "type": "Inference",
         "tariffLabel": "Question 1: Inference from Source D [4 marks]",
-        "stem": "Give two things you can infer from Source D about working conditions at Magnitogorsk during the First Five-Year Plan. [4 marks]",
+        "stem": "Give two things you can infer from Source D about working conditions in towns during the First Five-Year Plan. [4 marks]",
         "provenance": "Adapted from Behind the Urals by American welder John Scott, who worked at Magnitogorsk from 1932 to 1937.",
         "sourceExcerpt": "“Thousands of illiterate peasants in bark shoes poured wet concrete in forty degrees below zero without proper gloves or safety harnesses. Men slipped off high steel girders to their deaths while loudspeakers blasted triumphant music—yet somehow by 1933 four giant blast furnaces roared out iron!”",
         "sourceImage": null,

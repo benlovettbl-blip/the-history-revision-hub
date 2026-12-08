@@ -140,7 +140,7 @@ const MOCK_SUITE = [
         '<p>In conclusion, while the Fieldings supplied the eighteenth-century prototype and Victorian urbanisation plus the 1856 Act drove national rollout, Sir Robert Peel’s political craftsmanship in 1829 remains the single most important turning point because his non-military Metropolitan model won the public legitimacy without which state policing could not endure.</p>',
     },
     q6: {
-      stem: '"Advances in science and technology were the main reason why law enforcement changed in the period c1900–present." How far do you agree? Explain your answer.',
+      stem: '"Changes in science and technology were the main reason why law enforcement changed in the period c1900–present." How far do you agree? Explain your answer.',
       stimulus: ['DNA profiling and fingerprinting', 'Neighbourhood Watch and PCSOs'],
       model:
         '<p>Advances in forensic science and communications technology transformed crime detection and patrol speed beyond recognition from c1900 to the present, shifting policing from eyewitness guesswork to microscopic and digital precision. Yet technology alone did not drive every change: government and community shifts toward proactive crime prevention, alongside specialist recruitment and units within the police service, played vital complementary roles.</p>' +
@@ -227,7 +227,7 @@ const MOCK_SUITE = [
         '<p>In conclusion, I agree only partially: while 1066 revolutionised royal authority crimes, Forest Laws, and fine revenue at the summit of government, everyday village policing, trial by ordeal, and petty theft definitions continued along Anglo-Saxon lines.</p>',
     },
     q6: {
-      stem: '"Rehabilitation was the main aim of changes to prisons and punishments in Britain in the period c1900–present." How far do you agree? Explain your answer.',
+      stem: '"Modern changes to prisons and punishments in Britain in the period c1900–present have mainly aimed to reform rather than punish offenders." How far do you agree? Explain your answer.',
       stimulus: ['Borstals and open prisons', 'non-custodial alternatives to prison'],
       model:
         '<p>Throughout the period c1900–present, the dominant philosophy of British penal policy shifted decisively away from harsh Victorian Silent-System retribution and gallows terror toward rehabilitating offenders into law-abiding citizens. Nevertheless, rehabilitation was never the sole driver: government concerns over rising prison overcrowding and costs, public demands for deterrence and public protection, and moral horror at irreversible miscarriages of justice all interacted to reshape modern punishment.</p>' +
@@ -248,7 +248,7 @@ const MOCK_SUITE = [
     seriesLabel: 'Predicted Mock Paper C',
     subtitle: '1888 Investigation & Media + Medieval Church, Gunpowder Plot & Tolpuddle',
     q1a: {
-      stem: 'Describe one feature of the Whitechapel Vigilance Committee set up in September 1888.',
+      stem: 'Describe one feature of the Whitechapel Vigilance Committee (1888).',
       model:
         '<p><strong>Feature:</strong> Founded on 10 September 1888 by local Whitechapel businessmen chaired by builder George Lusk, the Vigilance Committee offered its own private financial reward after Home Secretary Henry Matthews refused a government reward.</p><p><strong>Supporting Detail:</strong> It hired unemployed men in galoshes with whistles and torches to patrol streets at night and petitioned Queen Victoria, though noisy amateur patrols and hoax leads (including Lusk’s "From Hell" box) disrupted CID work.</p>',
     },
@@ -297,7 +297,7 @@ const MOCK_SUITE = [
         '<p>Similarly, in January 1606 (c1500–c1700), Guy Fawkes and his surviving Catholic co-conspirators were dragged to Westminster, hanged, drawn, and quartered, and their heads mounted on spikes at Parliament to deter further plots against King James I.</p>',
     },
     q4: {
-      stem: 'Explain why the Christian Church had such a strong influence on justice and punishment in early thirteenth-century England.',
+      stem: 'Explain why the Church had such a strong influence on crime and punishment in early thirteenth-century England.',
       stimulus: ['Church Sanctuary and Benefit of Clergy', 'Pope Innocent III and trial by ordeal (1215)'],
       model:
         '<p>First, the Church operated its own rival network of Church courts and Benefit of Clergy that shielded literate men from royal gallows and prioritised spiritual reform over execution. Claiming exclusive right to try priests and Church clerks for felonies, bishops allowed any man who could recite (or memorise) Psalm 51:1—nicknamed the "neck verse"—to transfer out of royal hanging courts into Church courts that imposed penance, pilgrimages, or fines instead, demonstrating both moral mercy and stark literacy/gender inequality since women could not be priests.</p>' +
@@ -392,7 +392,7 @@ const MOCK_SUITE = [
         '<p>Finally, sensationalist cheap print culture amplified public moral panic, pushing Parliament to pass harsh statutory vagrancy codes. Mechanical printing presses circulated lurid pamphlets such as Thomas Harman’s 1567 <em>Caveat for Common Cursetors</em>, claiming organised criminal guilds of fake beggars ("Counterfeit Cranks" chewing soap to fake fits) preyed on honest ratepayers; consequently, MPs enacted punitive deterrence—from the extreme 1547 Vagrancy Act (branding with a "V") to the 1597 and 1601 Elizabethan Poor Laws whipping "undeserving" vagabonds or locking them in Bridewell Houses of Correction.</p>',
     },
     q5: {
-      stem: '"Controversial miscarriages of justice such as the Derek Bentley case (1953) were the main reason why the death penalty for murder was abolished in 1965." How far do you agree? Explain your answer.',
+      stem: '"Cases such as the Derek Bentley case (1953) were the main reason why the death penalty for murder was abolished in 1965." How far do you agree? Explain your answer.',
       stimulus: ['Derek Bentley (1953), Timothy Evans, and Ruth Ellis', 'Sydney Silverman MP and the 1957 Homicide Act'],
       model:
         '<p>High-profile 1950s executions—above all the hanging of nineteen-year-old Derek Bentley in January 1953 alongside Timothy Evans (1950) and Ruth Ellis (1955)—were crucial moral shocks that exposed the cruelty and irreversibility of state hanging. Nevertheless, controversial cases alone did not abolish capital punishment—indeed, opinion polls in 1965 still showed most voters supported hanging: abolition ultimately depended on sustained parliamentary leadership by MPs like Sydney Silverman, the unworkable 1957 Homicide Act compromise, and fifty years of shifting liberal attitudes toward human rights and reform.</p>' +

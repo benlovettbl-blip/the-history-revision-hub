@@ -11968,7 +11968,7 @@ export default {
           "image": "/images/cme_1967_occupied_territories_cia_map.png",
           "source": "/images/cme_1967_occupied_territories_cia_map.png",
           "image_alt": "Map showing Israel and the areas it captured in June 1967: the Sinai Peninsula, Gaza Strip, West Bank including East Jerusalem, and the Golan Heights.",
-          "caption": "A US intelligence map of the ceasefire lines after June 1967, showing the Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem and Golan Heights under Israeli control.",
+          "caption": "US Central Intelligence Agency reference map of the West Bank, Gaza Strip, and Golan Heights (reflecting later post-1974/1978 UNDOF/UNIFIL disengagement lines, after Sinai’s return to Egypt was arranged—compare Source B for the June 1967 capture of all five territories including Sinai).",
           "desc": "US Central Intelligence Agency map of the territories captured by Israel in the Six-Day War.",
           "provenance": "US Central Intelligence Agency map, 1967 (public domain US government work).",
           "citation": "US Central Intelligence Agency / US National Archives.",

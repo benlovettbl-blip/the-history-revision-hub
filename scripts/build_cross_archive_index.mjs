@@ -211,6 +211,7 @@ const UNIT_TIMESCALE_META = {
   anglo_saxon_norman: { study_type: 'depth', start: 1060, end: 1088, span: 28 },
   aqa_america_opportunity: { study_type: 'period', start: 1920, end: 1973, span: 53 },
   aqa_cold_war: { study_type: 'depth', start: 1945, end: 1972, span: 27 },
+  aqa_conflict_ww1: { study_type: 'depth', start: 1894, end: 1918, span: 24 },
   aqa_conflict_interwar: { study_type: 'depth', start: 1918, end: 1939, span: 21 },
   aqa_elizabethan_england: { study_type: 'depth', start: 1568, end: 1603, span: 35 },
   aqa_germany: { study_type: 'period', start: 1890, end: 1945, span: 55 },
@@ -601,6 +602,11 @@ async function embedMultimodal(apiKey, textPayload, imageBase64) {
       }
 
       const errText = await res.text();
+      if (res.status === 429 && /monthly spending cap|exceeded its.*cap/i.test(errText)) {
+        const capErr = new Error(`Billing cap reached (HTTP 429): ${errText.slice(0, 200)}`);
+        capErr.isBillingCap = true;
+        throw capErr;
+      }
       if (res.status === 429 || res.status >= 500) {
         const waitMs = Math.min(20000, 1200 * Math.pow(2, attempt - 1));
         await new Promise((r) => setTimeout(r, waitMs));
@@ -608,7 +614,7 @@ async function embedMultimodal(apiKey, textPayload, imageBase64) {
       }
       throw new Error(`HTTP ${res.status}: ${errText.slice(0, 300)}`);
     } catch (err) {
-      if (attempt >= 6) throw err;
+      if (err.isBillingCap || attempt >= 6) throw err;
       const waitMs = Math.min(15000, 1000 * attempt);
       await new Promise((r) => setTimeout(r, waitMs));
     }
@@ -846,8 +852,9 @@ async function main() {
     const startTs = Date.now();
 
     let cursor = 0;
+    let billingCapHit = false;
     async function worker() {
-      while (cursor < todo.length) {
+      while (cursor < todo.length && !billingCapHit) {
         const idx = cursor++;
         const rec = todo[idx];
         try {
@@ -866,6 +873,13 @@ async function main() {
           }
         } catch (err) {
           failed++;
+          if (err.isBillingCap) {
+            if (!billingCapHit) {
+              billingCapHit = true;
+              console.warn(`\n   [warn] ${err.message} — aborting remaining embeddings and reusing cached vectors.`);
+            }
+            break;
+          }
           console.warn(`\n   [error] ${rec.uid}: ${err.message}`);
         }
       }

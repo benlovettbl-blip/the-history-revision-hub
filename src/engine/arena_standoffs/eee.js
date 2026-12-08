@@ -95,38 +95,38 @@ export const EEE_STANDOFFS = {
   },
   lesson_2_2: {
     title: "Sir Francis Drake & English Privateers vs. King Philip II & Spanish Envoys",
-    subtitle: "Relations with Spain: Commercial Rivalry, New World Plunder & The Netherlands (1569–1585)",
+    subtitle: "Relations with Spain: Political, Religious & Commercial Rivalry (1569–1585)",
     roleA: {
       name: "Sir Francis Drake & English Merchant Adventurers",
       title: "Challenging Spain's Monopoly & Defending Dutch Protestants",
-      objective: "Defend seizing the 1568 Genoese loan, raiding Spanish silver ships like the Cacafuego (£140,000), and backing the Pacification of Ghent to stop Spanish armies dominating Channel ports.",
-      starter: "&ldquo;Spain blocks peaceful English trade in the Americas and stations Alba's and Parma's armies opposite Kent; raiding Spanish silver weakens a dangerous rival because...&rdquo;",
-      keyTerms: ["Genoese Loan (1568)", "Capture of the Cacafuego (1579)", "Pacification of Ghent (1576)", "Knighting on the Golden Hind"]
+      objective: "Defend English privateering against Spain’s closed New World monopoly, Drake’s £400,000 circumnavigation, and covert aid to Dutch Protestants facing Philip II’s army across the Channel.",
+      starter: "&ldquo;Spain blocks peaceful English trade in the Americas and stations Catholic armies in the Netherlands opposite southern England; raiding Spanish silver weakens a dangerous rival because...&rdquo;",
+      keyTerms: ["Antwerp Cloth Trade", "£400,000 Plunder", "Sea Beggars (1572)", "Knighting on the Golden Hind"]
     },
     roleB: {
       name: "King Philip II of Spain & Ambassador Mendoza",
       title: "Condemning State-Backed Piracy & Interference in the Netherlands",
       objective: "Argue that Elizabeth secretly financed piracy against lawful Spanish treasure fleets in peacetime while funding Protestant rebels against Philip II's rightful rule in the Spanish Netherlands.",
-      starter: "&ldquo;Knighting Francis Drake after he looted £140,000 of Spanish royal silver and bankrolling rebels in our Dutch provinces constitute undeclared war because...&rdquo;",
-      keyTerms: ["Spanish Main Monopoly", "Spanish Fury (1576)", "Treaty of Joinville (1584)", "State-Sanctioned Privateering"]
+      starter: "&ldquo;Knighting Francis Drake after he looted £400,000 of Spanish treasure and bankrolling rebels in our Dutch provinces constitute undeclared war because...&rdquo;",
+      keyTerms: ["Spanish Trade Monopoly", "Spanish Netherlands", "Portugal Annexed (1580)", "State-Sanctioned Privateering"]
     }
   },
   lesson_2_3: {
     title: "Robert Dudley & Sir Francis Drake vs. King Philip II & The Duke of Parma",
-    subtitle: "The Outbreak of War with Spain: Nonsuch, Flushing & The Raid on Cadiz (1585–1588)",
+    subtitle: "The Outbreak of War with Spain: Nonsuch, Dudley & The Raid on Cadiz (1585–1588)",
     roleA: {
       name: "Sir Francis Drake & English War Planners",
       title: "Treaty of Nonsuch (1585) & Pre-emptive Strike at Cadiz (1587)",
-      objective: "Argue that holding Dutch cautionary ports like Flushing under the Treaty of Nonsuch and burning 30 ships plus seasoned barrel staves at Cadiz disrupted Parma and delayed the Armada by a crucial year.",
-      starter: "&ldquo;Holding deep-water Flushing denied Parma an embarkation port, while burning ships and oak barrel staves at Cadiz 'singed the King of Spain's beard' because...&rdquo;",
-      keyTerms: ["Treaty of Nonsuch (1585)", "Cautionary Port of Flushing", "Raid on Cadiz (April 1587)", "Burning Seasoned Barrel Staves"]
+      objective: "Argue that Dudley’s Dutch expedition denied Parma deep-water Ostend, while burning 30 ships and naval stores at Cadiz delayed the Armada by a crucial year.",
+      starter: "&ldquo;Holding deep-water Ostend denied Parma a Channel harbour, while burning 30 ships at Cadiz 'singed the King of Spain's beard' because...&rdquo;",
+      keyTerms: ["Treaty of Nonsuch (1585)", "Deep-Water Ostend", "Raid on Cadiz (1587)", "Twelve-Month Delay"]
     },
     roleB: {
       name: "King Philip II & Alexander Farnese, Duke of Parma",
       title: "The Enterprise of England: Uniting Fleet & Army of Flanders",
-      objective: "Argue that Leicester's underfunded Dutch campaign—crippled by defections at Deventer and Zutphen—failed to defeat Parma's 27,000 veterans, justifying the launch of the 130-ship Armada.",
-      starter: "&ldquo;Dudley's divided command and betrayals at Deventer proved England could not defeat our Army of Flanders on land, so launching the 130-ship Armada to escort Parma across the Channel...&rdquo;",
-      keyTerms: ["Earl of Leicester's Campaign", "Defections at Deventer & Zutphen", "27,000 Army of Flanders", "Duke of Medina Sidonia"]
+      objective: "Argue that Elizabeth’s underfunding and Dudley’s unauthorised Governor-General title divided Anglo-Dutch forces and failed to defeat Parma’s stronger army before the Armada sailed.",
+      starter: "&ldquo;Dudley's clashing war aims and chronic underfunding proved England could not defeat our army on land, so launching the Armada to escort Parma across the Channel...&rdquo;",
+      keyTerms: ["Actions of Robert Dudley", "Governor-General (1586)", "Duke of Parma", "Outbreak of War"]
     }
   },
   lesson_2_4: {

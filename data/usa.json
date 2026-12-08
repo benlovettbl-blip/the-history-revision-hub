@@ -3612,7 +3612,7 @@
             "tariff": "12 marks",
             "type": "causation_12m",
             "marks": 12,
-            "question": "2. Explain why the Supreme Court decision in Brown v. Board of Education (1954) was a turning point in the struggle for civil rights. [12 marks]",
+            "question": "2. Explain why the Supreme Court ruling in the Brown v. Topeka case (1954) was a turning point in the struggle for civil rights. [12 marks]",
             "stimulus": [
               "The legal doctrine of 'separate but equal'",
               "The role of the NAACP and Thurgood Marshall"
@@ -3765,7 +3765,7 @@
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "2. Explain why the Supreme Court decision in Brown v. Board of Education (1954) was a turning point in the struggle for civil rights. [12 marks]",
+            "text": "2. Explain why the Supreme Court ruling in the Brown v. Topeka case (1954) was a turning point in the struggle for civil rights. [12 marks]",
             "stimulus": [
               "The legal doctrine of 'separate but equal'",
               "The role of the NAACP and Thurgood Marshall"
@@ -6359,7 +6359,7 @@
           },
           "source_context": "United States District Court for the Middle District of Alabama, 142 F. Supp. 707. Federal Judges Richard Rives and Frank Johnson Jr. for The City of Montgomery, the State of Alabama, and the federal judiciary with the objective: To apply the constitutional precedent of Brown v. Board to municipal public transportation systems..",
           "source": "/units/usa/assets/sources/rosa-parks-bus-1956.jpg",
-          "caption": "Rosa Parks seated near the front of a Montgomery city bus on 21 December 1956, the morning the Supreme Court mandate in Browder v. Gayle took effect, ending 381 days of boycott.",
+          "caption": "Federal District Court opinion in Browder v. Gayle (5 June 1956), striking down Alabama state and Montgomery city bus segregation laws under the Fourteenth Amendment and ending the 381-day boycott once upheld by the US Supreme Court.",
           "text": "We hold that the statutes and ordinances requiring segregation of the white and colored races on the motor buses of a common carrier of passengers in the City of Montgomery and the State of Alabama violate the due process and equal protection clauses of the Fourteenth Amendment to the Constitution of the United States. In the light of Brown v. Board of Education, the separate but equal doctrine can no longer be safely followed as a correct statement of the law. There is no rational basis for the segregation of races in public transportation.",
           "studio_audio": "/audio/sources/usa/lesson_1_3_sE.mp3",
           "studio_voice_label": "From the Federal District Court…"
@@ -7735,7 +7735,7 @@
             "tariff": "12 marks",
             "type": "causation_12m",
             "marks": 12,
-            "question": "2. Explain why white segregationists mounted 'Massive Resistance' across the South between 1954 and 1960. [12 marks]",
+            "question": "2. Explain why opposition to desegregation in the South slowed progress between 1954 and 1960. [12 marks]",
             "stimulus": [
               "White Citizens' Councils and economic intimidation",
               "The 'Dixiecrats' and the Southern Manifesto"
@@ -7810,7 +7810,7 @@
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": false,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why opposition to civil rights slowed progress in the South in the years 1954–59? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
             "examiner_tip": "Contrast extrajudicial vigilante terror in Source B (The Chicago Defender on Emmett Till's 1955 Mississippi lynching) with institutional congressional compromise in Source C (the watered-down 1957 Civil Rights Act), testing both against Southern jury impunity and low voter registration. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
@@ -7971,7 +7971,7 @@
             "type": "interp_diff_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons why opposition to civil rights slowed progress in the South in the years 1954–59. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
             "examiner_tip": "Contrast Interpretation 1's focus on violent extrajudicial terror and courtroom impunity (KKK, Emmett Till, all-white juries) with Interpretation 2's focus on respectable institutional obstruction and weak federal law (White Citizens' Councils, Southern Manifesto, diluted 1957 Civil Rights Act), quoting verbatim from both. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
@@ -8121,7 +8121,7 @@
             "type": "interp_why_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59. You may use Sources B and C to help explain your answer. [4 marks]",
+            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons why opposition to civil rights slowed progress in the South in the years 1954–59. You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
             "examiner_tip": "Explain why the historians reached different conclusions by linking Interpretation 1 to primary evidence of violent racial terror like Source B (The Chicago Defender on Emmett Till) and linking Interpretation 2 to legislative/institutional records like Source C (the watered-down 1957 Civil Rights Act). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
@@ -8270,7 +8270,7 @@
             "type": "verdict_16m",
             "marks": 16,
             "inWorkbook": false,
-            "question": "Question 3(d): How far do you agree with Interpretation 2 about the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "question": "Question 3(d): How far do you agree with Interpretation 2 about the reasons why opposition to civil rights slowed progress in the South in the years 1954–59? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "stimulus": [
               {
                 "interpNum": "1",
@@ -8537,7 +8537,7 @@
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "2. Explain why white segregationists mounted 'Massive Resistance' across the South between 1954 and 1960. [12 marks]",
+            "text": "2. Explain why opposition to desegregation in the South slowed progress between 1954 and 1960. [12 marks]",
             "stimulus": [
               "White Citizens' Councils and economic intimidation",
               "The 'Southern Manifesto' and state governors"
@@ -10228,7 +10228,7 @@
             "tariff": "12 marks",
             "type": "causation_12m",
             "marks": 12,
-            "question": "2. Explain why peaceful direct action (sit-ins and Freedom Rides) succeeded in desegregating public facilities between 1960 and 1961. [12 marks]",
+            "question": "2. Explain why the sit-in movement and the Freedom Riders succeeded in challenging segregation between 1960 and 1961. [12 marks]",
             "stimulus": [
               "The Greensboro sit-ins and the Student Nonviolent Coordinating Committee (SNCC)",
               "The Freedom Rides and the Interstate Commerce Commission (ICC)"
@@ -10381,7 +10381,7 @@
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "2. Explain why peaceful direct action (sit-ins and Freedom Rides) succeeded in desegregating public facilities between 1960 and 1961. [12 marks]",
+            "text": "2. Explain why the sit-in movement and the Freedom Riders succeeded in challenging segregation between 1960 and 1961. [12 marks]",
             "stimulus": [
               "The Greensboro sit-ins and the Student Nonviolent Coordinating Committee (SNCC)",
               "The Freedom Rides and the Interstate Commerce Commission (ICC)"
@@ -13719,7 +13719,7 @@
             "tariff": "4 marks",
             "type": "inference_4m",
             "marks": 4,
-            "question": "1. Give two things you can infer from Source A about the Black Power salute at the 1968 Mexico City Olympic Games. [4 marks]",
+            "question": "1. Give two things you can infer from Source A about Black Power at the 1968 Mexico Olympics. [4 marks]",
             "prompt": "Give two distinct, valid inferences from Source A, supporting each inference with an exact quotation from the source.",
             "model": "<p><strong>(i) What I can infer:</strong> Smith and Carlos designed their podium protest to highlight poverty and racist murders before a world audience.<br><strong>Details in the source that tell me this:</strong> \"black socks without shoes to represent Black poverty... Carlos wore beads... to mourn Black victims lynched\".</p><p><strong>(ii) What I can infer:</strong> Olympic officials saw Black Power gestures as unacceptable and moved swiftly to punish the athletes.<br><strong>Details in the source that tell me this:</strong> \"Within forty-eight hours, Olympic officials stripped both athletes of their team credentials\".</p>",
             "scaffolding": {
@@ -13916,7 +13916,7 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "1. Give two things you can infer from Source A about the Black Power salute at the 1968 Mexico City Olympic Games. [4 marks]",
+            "text": "1. Give two things you can infer from Source A about Black Power at the 1968 Mexico Olympics. [4 marks]",
             "model": "<p><strong>(i) What I can infer:</strong> The podium protest was a carefully choreographed symbolic statement designed to highlight economic deprivation and racial lynchings suffered by Black Americans.<br><strong>Details in the source that tell me this:</strong> \"they stood on the podium in black socks without shoes to represent Black poverty in racist America, while Carlos wore beads around his neck to mourn Black victims lynched without prayer.\"</p><p><strong>(ii) What I can infer:</strong> Sporting authorities treated the public expression of Black Power on the world stage as an unacceptable political provocation and punished the athletes severely.<br><strong>Details in the source that tell me this:</strong> \"Within forty-eight hours, Olympic officials stripped both athletes of their team credentials and ordered them expelled from the Olympic Village.\"</p>"
           },
           {
@@ -14087,7 +14087,7 @@
           },
           "source_context": "Malcolm X Memorial Foundation / Library of Congress Sound Recording Collection. Malcolm X (el-Hajj Malik el-Shabazz) for 3,000 community members at Cory Methodist Church and national broadcast audiences with the objective: To warn the federal government that African Americans would no longer tolerate non-violent passivity if their political rights were obstructed..",
           "source": "/units/usa/assets/sources/portraits/malcolm_x.jpg",
-          "caption": "Malcolm X speaking at a press conference in 1964, articulating the philosophy of Black nationalism, self-defence, and political accountability.",
+          "caption": "Excerpt from Malcolm X’s 3 April 1964 Cleveland address \"The Ballot or the Bullet,\" articulating Black nationalism, economic self-reliance, and armed self-defence.",
           "text": "It's got to be the ballot or the bullet. The ballot or the bullet. If you're afraid to use an expression like that, you should get on out of the country, you should get back in the cotton patch... In 1964, it's the ballot or the bullet. Don't be throwing out any ballots. A ballot is like a bullet. You don't throw your ballots until you see a target, and if that target is not within your reach, keep your ballot in your pocket... It's time for us to see that every time we look at our community, we see our people suffering from exploitation, poverty, and brutality. If the government is unwilling or unable to defend the lives and properties of Negroes, it's time for Negroes to defend themselves.",
           "studio_audio": "/audio/sources/usa/lesson_2_3_sB.mp3",
           "studio_voice_label": "From Malcolm X's Landmark Addres…"
@@ -14155,7 +14155,7 @@
           },
           "source_context": "BPP National Headquarters, Oakland, California / Stanford University Special Collections. Huey P. Newton and Bobby Seale, co-founders of the Black Panther Party for Urban Black youth, working-class communities, and radical activist groups with the objective: To set forth the core ideological objectives and practical socialist demands of the revolutionary Black Panther Party..",
           "source": "/units/usa/assets/sources/portraits/huey_newton.jpg",
-          "caption": "Black Panther Party members drilling and standing in uniform with black leather jackets and berets in Oakland, California.",
+          "caption": "Excerpt from the Black Panther Party for Self-Defense Ten-Point Platform and Programme (15 October 1966, Oakland, California), demanding freedom, full employment, decent housing, and an end to police brutality.",
           "text": "1. We want freedom. We want power to determine the destiny of our Black Community.<br>2. We want full employment for our people.<br>3. We want an end to the robbery by the white man of our Black Community.<br>4. We want decent housing, fit for the shelter of human beings.<br>7. We want an immediate end to POLICE BRUTALITY and MURDER of Black people.<br>8. We want freedom for all Black men held in federal, state, county and city prisons and jails.<br>10. We want land, bread, housing, education, clothing, justice and peace.",
           "studio_audio": "/audio/sources/usa/lesson_2_3_sE.mp3",
           "studio_voice_label": "Excerpt from the Black Panther P…"
@@ -17961,7 +17961,7 @@
             "tariff": "4 marks",
             "type": "inference_4m",
             "marks": 4,
-            "question": "1. Give two things you can infer from Source A about American geopolitical fears regarding the spread of communism in Southeast Asia (1954). [4 marks]",
+            "question": "1. Give two things you can infer from Source A about American fears regarding the spread of communism in Vietnam (1954). [4 marks]",
             "prompt": "Give two distinct, valid inferences from Source A, supporting each inference with an exact quotation from the source.",
             "model": "<p><strong>(i) What I can infer:</strong> US planners feared losing Indochina would cut off key raw materials needed by Western economies.<br><strong>Details in the source that tell me this:</strong> \"materials that the world needs, like rubber, tungsten, and tin.\"</p><p><strong>(ii) What I can infer:</strong> Washington believed that if South Vietnam fell, neighbouring countries would topple rapidly in sequence.<br><strong>Details in the source that tell me this:</strong> \"knock over the first one, and what will happen to the last one is the certainty\".</p>",
             "scaffolding": {
@@ -18011,7 +18011,7 @@
             "tariff": "12 marks",
             "type": "causation_12m",
             "marks": 12,
-            "question": "2. Explain why the United States became increasingly involved in Vietnam between 1954 and 1963. [12 marks]",
+            "question": "2. Explain why the USA became increasingly involved in Vietnam between 1954 and 1963. [12 marks]",
             "stimulus": [
               "The Domino Theory and the Cold War containment policy",
               "US support for Ngo Dinh Diem and the growth of the Vietcong"
@@ -18085,7 +18085,7 @@
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": false,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into why the United States struggled to stabilise South Vietnam under Ngo Dinh Diem in the years 1954–63? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into why the USA struggled to support South Vietnam under Diem in the years 1954–63? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
             "examiner_tip": "Link the external military geography shown in Source B's MACV map (infiltration bypassing the 17th Parallel DMZ via Laos and Cambodia) with Diem's internal political and religious alienation of South Vietnam's Buddhist majority in Source C (Thich Quang Duc's self-immolation). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
@@ -18158,13 +18158,13 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "1. Give two things you can infer from Source A about American geopolitical fears regarding the spread of communism in Southeast Asia (1954). [4 marks]",
+            "text": "1. Give two things you can infer from Source A about American fears regarding the spread of communism in Vietnam (1954). [4 marks]",
             "model": "<p><strong>(i) What I can infer:</strong> American economic and strategic planners feared that communist victory in Indochina would deprive Western industries of essential raw materials.<br><strong>Details in the source that tell me this:</strong> \"First of all, you have the specific value of a locality in its production of materials that the world needs, like rubber, tungsten, and tin.\"</p><p><strong>(ii) What I can infer:</strong> Washington believed that if Vietnam fell to communism, neighbouring Southeast Asian nations would inevitably collapse one after another in a rapid chain reaction.<br><strong>Details in the source that tell me this:</strong> \"You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly.\"</p>"
           },
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "2. Explain why the United States became increasingly involved in Vietnam between 1954 and 1963. [12 marks]",
+            "text": "2. Explain why the USA became increasingly involved in Vietnam between 1954 and 1963. [12 marks]",
             "stimulus": [
               "The Domino Theory and the Cold War containment policy",
               "US support for Ngo Dinh Diem and the growth of the Vietcong"
@@ -18839,7 +18839,7 @@
             }
           }
         ],
-        "takeaway": "Fearing the Domino Theory, the US backed Ngo Dinh Diem's unpopular rule, whose repression sparked the Vietcong and a 1963 coup that trapped America in Saigon's chaos.",
+        "takeaway": "Fearing the Domino Theory, Eisenhower expanded US involvement under Diem’s unpopular rule, whose repression sparked the Vietcong and a 1963 coup that trapped America in Saigon’s chaos.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Fearing the Domino Theory, the US backed Ngo Dinh Diem's unpopular rule, whose repression sparked the Vietcong and a 1963 coup that trapped America in Saigon's chaos.",
         "vocab": [
           [
@@ -19808,7 +19808,7 @@
             "tariff": "4 marks",
             "type": "inference_4m",
             "marks": 4,
-            "question": "1. Give two things you can infer from Source A about the deployment of US Marines to Vietnam in March 1965. [4 marks]",
+            "question": "1. Give two things you can infer from Source A about the escalation of US involvement in Vietnam in 1965. [4 marks]",
             "prompt": "Give two distinct, valid inferences from Source A, supporting each inference with an exact quotation from the source.",
             "model": "<p><strong>(i) What I can infer:</strong> Washington publicly presented the deployment as simple base protection to avoid appearing to start a full ground war.<br><strong>Details in the source that tell me this:</strong> \"orders were limited to guarding the perimeter of Da Nang Air Base\".</p><p><strong>(ii) What I can infer:</strong> Senior officers knew landing armed combat units changed America's role from advice to direct fighting.<br><strong>Details in the source that tell me this:</strong> \"crossed the threshold from military advisers to direct combatants.\"</p>",
             "scaffolding": {
@@ -19932,7 +19932,7 @@
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": false,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the Gulf of Tonkin incident led to the escalation of US involvement in Vietnam in August 1964? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the Gulf of Tonkin incident led to the escalation of US involvement in Vietnam in 1964? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
             "examiner_tip": "Contrast North Vietnam's accusation of a fabricated second attack in Source B (Radio Hanoi, 6 August 1964) with Congress's sweeping war authorisation in Source C (Gulf of Tonkin Resolution, 7 August 1964), testing both against Captain Herrick's declassified doubts and DESOTO/OPLAN 34A raids. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
@@ -20005,7 +20005,7 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "1. Give two things you can infer from Source A about the deployment of US Marines to Vietnam in March 1965. [4 marks]",
+            "text": "1. Give two things you can infer from Source A about the escalation of US involvement in Vietnam in 1965. [4 marks]",
             "model": "<p><strong>(i) What I can infer:</strong> The Johnson administration publicly downplayed the landing as a purely defensive base-security mission in order to avoid alarming domestic opinion.<br><strong>Details in the source that tell me this:</strong> \"Pentagon officials insisted that the battalion's strict orders were limited to guarding the perimeter of Da Nang Air Base against Vietcong mortar raids rather than engaging in offensive jungle patrols.\"</p><p><strong>(ii) What I can infer:</strong> Military commanders recognised immediately that deploying heavily armed combat units fundamentally transformed America's role from advisory support to direct ground war.<br><strong>Details in the source that tell me this:</strong> \"senior commanders in Saigon privately acknowledged that American ground forces had now crossed the threshold from military advisers to direct combatants.\"</p>"
           },
           {
@@ -20721,7 +20721,7 @@
             }
           }
         ],
-        "takeaway": "When Saigon neared collapse, the disputed 1964 Gulf of Tonkin incident gave Johnson a congressional 'blank cheque' to bomb North Vietnam and send US combat troops.",
+        "takeaway": "When Saigon neared collapse, the disputed 1964 Gulf of Tonkin incident gave Johnson a congressional ‘blank cheque’ to escalate the conflict by bombing North Vietnam and sending US combat troops.",
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> When Saigon neared collapse, the disputed 1964 Gulf of Tonkin incident gave Johnson a congressional 'blank cheque' to bomb North Vietnam and send US combat troops.",
         "vocab": [
           [
@@ -24125,7 +24125,7 @@
             "tariff": "12 marks",
             "type": "causation_12m",
             "marks": 12,
-            "question": "2. Explain why the Tet Offensive of January 1968 was a decisive turning point in the Vietnam War. [12 marks]",
+            "question": "2. Explain why the Tet Offensive (1968) was a decisive turning point in the Vietnam War. [12 marks]",
             "stimulus": [
               "The military outcome for the Vietcong and US forces",
               "The 'credibility gap' and Walter Cronkite's television report"
@@ -24917,7 +24917,7 @@
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "2. Explain why the Tet Offensive of January 1968 was a decisive turning point in the Vietnam War. [12 marks]",
+            "text": "2. Explain why the Tet Offensive (1968) was a decisive turning point in the Vietnam War. [12 marks]",
             "stimulus": [
               "The military outcome for the Vietcong and US forces",
               "The 'credibility gap' and Walter Cronkite's television report"
@@ -26571,7 +26571,7 @@
             "tariff": "12 marks",
             "type": "causation_12m",
             "marks": 12,
-            "question": "2. Explain why public opposition to the Vietnam War intensified in the United States between 1968 and 1971. [12 marks]",
+            "question": "2. Explain why public opposition to the Vietnam War intensified in the USA between 1968 and 1971. [12 marks]",
             "stimulus": [
               "Revelations of the My Lai massacre (November 1969)",
               "The Kent State University shootings (May 1970)"
@@ -27309,7 +27309,7 @@
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "2. Explain why public opposition to the Vietnam War intensified in the United States between 1968 and 1971. [12 marks]",
+            "text": "2. Explain why public opposition to the Vietnam War intensified in the USA between 1968 and 1971. [12 marks]",
             "stimulus": [
               "Revelations of the My Lai massacre (November 1969)",
               "The Kent State University shootings (May 1970)"
@@ -28875,7 +28875,7 @@
             "tariff": "4 marks",
             "type": "inference_4m",
             "marks": 4,
-            "question": "1. Give two things you can infer from Source A about President Nixon's televised 'Silent Majority' address (November 1969). [4 marks]",
+            "question": "1. Give two things you can infer from Source A about President Nixon’s appeal to the ‘silent majority’ (1969). [4 marks]",
             "prompt": "Give two distinct, valid inferences from Source A, supporting each inference with an exact quotation from the source.",
             "model": "<p><strong>(i) What I can infer:</strong> Nixon sought to discredit street protesters as undemocratic while rallying quieter voters behind his policy.<br><strong>Details in the source that tell me this:</strong> \"If a vocal minority... prevails over reason and the will of the majority, this nation has no future\".</p><p><strong>(ii) What I can infer:</strong> Nixon blamed domestic critics rather than battlefield failure for any risk of American defeat.<br><strong>Details in the source that tell me this:</strong> \"North Vietnam cannot defeat or humiliate the United States. Only Americans can do that.\"</p>",
             "scaffolding": {
@@ -28925,7 +28925,7 @@
             "tariff": "12 marks",
             "type": "causation_12m",
             "marks": 12,
-            "question": "2. Explain why President Richard Nixon introduced the policy of 'Vietnamisation' in 1969. [12 marks]",
+            "question": "2. Explain why President Nixon introduced the policy of ‘Vietnamisation’ in 1969. [12 marks]",
             "stimulus": [
               "Domestic anti-war protests and the 'Silent Majority'",
               "The aim of achieving 'peace with honour'"
@@ -29072,13 +29072,13 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "1. Give two things you can infer from Source A about President Nixon's televised 'Silent Majority' address (November 1969). [4 marks]",
+            "text": "1. Give two things you can infer from Source A about President Nixon’s appeal to the ‘silent majority’ (1969). [4 marks]",
             "model": "<p><strong>(i) What I can infer:</strong> Nixon deliberately sought to discredit street anti-war demonstrators as an undemocratic fringe while mobilising quieter conservative voters behind his war policy.<br><strong>Details in the source that tell me this:</strong> \"If a vocal minority, however fervent its cause, prevails over reason and the will of the majority, this nation has no future as a free society.\"</p><p><strong>(ii) What I can infer:</strong> Nixon shifted blame for any potential American failure away from military setbacks in Vietnam and onto domestic critics whom he accused of undermining national resolve.<br><strong>Details in the source that tell me this:</strong> \"North Vietnam cannot defeat or humiliate the United States. Only Americans can do that.\"</p>"
           },
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "2. Explain why President Richard Nixon introduced the policy of 'Vietnamisation' in 1969. [12 marks]",
+            "text": "2. Explain why President Nixon introduced the policy of ‘Vietnamisation’ in 1969. [12 marks]",
             "stimulus": [
               "Domestic anti-war protests and the 'Silent Majority'",
               "The aim of achieving 'peace with honour'"
@@ -30620,7 +30620,7 @@
             "tariff": "4 marks",
             "type": "inference_4m",
             "marks": 4,
-            "question": "1. Give two things you can infer from Source A about the signing of the Paris Peace Accords in January 1973. [4 marks]",
+            "question": "1. Give two things you can infer from Source A about the signing of the Paris Peace Agreement (1973). [4 marks]",
             "prompt": "Give two distinct, valid inferences from Source A, supporting each inference with an exact quotation from the source.",
             "model": "<p><strong>(i) What I can infer:</strong> Washington's main priority was pulling out US troops and recovering captured servicemen.<br><strong>Details in the source that tell me this:</strong> \"combat troops will withdraw... within sixty days in exchange for the release of 591 American prisoners\".</p><p><strong>(ii) What I can infer:</strong> The treaty threatened Saigon's security and had to be forced onto an unwilling South Vietnamese president.<br><strong>Details in the source that tell me this:</strong> \"Thieu only signed after intense private threats... accord permitted over 145,000 North Vietnamese\".</p>",
             "scaffolding": {
@@ -30670,7 +30670,7 @@
             "tariff": "12 marks",
             "type": "causation_12m",
             "marks": 12,
-            "question": "2. Explain why the Paris Peace Accords were signed in January 1973. [12 marks]",
+            "question": "2. Explain why the Paris Peace Agreement was signed in 1973. [12 marks]",
             "stimulus": [
               "The 'Christmas Bombings' (Operation Linebacker II, December 1972)",
               "The diplomatic rapprochement between the US, China, and the Soviet Union"
@@ -30744,7 +30744,7 @@
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": false,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the United States withdrew from Vietnam under the Paris Peace Accords in 1973? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the USA withdrew from Vietnam under the Paris Peace Agreement (1973)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
             "examiner_tip": "Compare the legal ceasefire, troop withdrawal, and POW exchange terms in Source B (Articles 2–8 of the 27 January 1973 Paris Peace Accords) with the triumphant domestic symbolism of Operation Homecoming in Source C (12 February 1973), using contextual knowledge to point out the fatal omission in Source B—North Vietnamese troops remaining inside South Vietnam. Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
@@ -30817,13 +30817,13 @@
           {
             "type": "written",
             "tariff": "Q1: Source Inference [4 marks]",
-            "text": "1. Give two things you can infer from Source A about the signing of the Paris Peace Accords in January 1973. [4 marks]",
+            "text": "1. Give two things you can infer from Source A about the signing of the Paris Peace Agreement (1973). [4 marks]",
             "model": "<p><strong>(i) What I can infer:</strong> Washington's overriding priority in signing the 1973 settlement was extricating US combat forces and bringing home American prisoners of war.<br><strong>Details in the source that tell me this:</strong> \"all remaining American combat troops will withdraw from South Vietnam within sixty days in exchange for the release of 591 American prisoners of war held in Hanoi.\"</p><p><strong>(ii) What I can infer:</strong> The agreement compromised South Vietnam's long-term survival and had to be forced upon an unwilling Saigon government by American pressure.<br><strong>Details in the source that tell me this:</strong> \"South Vietnamese President Nguyen Van Thieu only signed after intense private threats from Washington, protesting bitterly that the accord permitted over 145,000 North Vietnamese regulars to remain in position inside South Vietnam.\"</p>"
           },
           {
             "type": "written",
             "tariff": "Q2: Causal Explanation [12 marks]",
-            "text": "2. Explain why the Paris Peace Accords were signed in January 1973. [12 marks]",
+            "text": "2. Explain why the Paris Peace Agreement was signed in 1973. [12 marks]",
             "stimulus": [
               "The 'Christmas Bombings' (Operation Linebacker II, December 1972)",
               "The diplomatic rapprochement between the US, China, and the Soviet Union"
@@ -32601,7 +32601,7 @@
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": false,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the main reasons why the United States failed to win the war in Vietnam? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the main reasons why the USA failed to win the war in Vietnam? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "prompt": "Evaluate the utility of BOTH Sources B and C by analysing what their content reveals, testing it against your own contextual knowledge, and explaining how their provenance (nature, origin, purpose) affects their value for this enquiry.",
             "examiner_tip": "Synthesise logistical and nationalist resilience in Vietnam from Source B (the Ho Chi Minh Trail pack-bicycle supply column) with the collapse of domestic political authority and congressional war-weariness in Washington in Source C (the November 1973 War Powers Resolution). Avoid rote NOP clichés (\"biased because it is a newspaper\") and weave Content, Provenance, and Own Knowledge together rather than in disconnected blocks.",
             "scaffolding": {
@@ -32754,7 +32754,7 @@
             "type": "interp_diff_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the main reasons why the United States failed to win the war in Vietnam. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the main reasons why the USA failed to win the war in Vietnam. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "prompt": "Identify one clear, overarching difference between the historical views in Interpretations 1 and 2, supporting your contrast with direct quotations from both interpretations.",
             "examiner_tip": "Contrast Interpretation 1's battlefield/logistical explanation (communist nationalist resolve, guerrilla tunnels, and Ho Chi Minh Trail resupply) against Interpretation 2's domestic/political explanation (collapse of US home-front consensus, $168bn cost, 1973 War Powers Resolution, and Saigon corruption), quoting verbatim from both. Identify the overarching difference in argument (not minor factual quirks) and NEVER evaluate provenance or reliability in Q3(b).",
             "scaffolding": {
@@ -32896,7 +32896,7 @@
             "type": "interp_why_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the main reasons why the United States failed to win the war in Vietnam. You may use Sources B and C to help explain your answer. [4 marks]",
+            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the main reasons why the USA failed to win the war in Vietnam. You may use Sources B and C to help explain your answer. [4 marks]",
             "prompt": "Explain ONE substantiated reason why the two historians reached different views by showing how they gave weight to different primary evidence (linking Interpretation 1 to Source B and Interpretation 2 to Source C).",
             "examiner_tip": "Explain why the two historians differ by showing how they gave weight to contrasting primary evidence: Interpretation 1 aligns with Vietnamese logistical evidence like Source B (Ho Chi Minh Trail bicycle column), whereas Interpretation 2 aligns with US legislative evidence like Source C (the 1973 War Powers Resolution). Do NOT merely repeat what the views say differently—explain WHY they differ by linking each interpretation to different source focuses.",
             "scaffolding": {
@@ -33037,7 +33037,7 @@
             "type": "verdict_16m",
             "marks": 16,
             "inWorkbook": false,
-            "question": "Question 3(d): How far do you agree with Interpretation 2 about the main reasons why the United States failed to win the war in Vietnam? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "question": "Question 3(d): How far do you agree with Interpretation 2 about the main reasons why the USA failed to win the war in Vietnam? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "stimulus": [
               {
                 "interpNum": "1",

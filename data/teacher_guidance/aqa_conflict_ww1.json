@@ -1,0 +1,310 @@
+{
+  "unit_id": "aqa_conflict_ww1",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 1 Section B Option BA: Conflict and Tension: The First World War, 1894–1918 (8145/1B/A).",
+    "disciplinary_threads": "Strict AQA Paper 1B Tariffs (40 marks + 4 SPaG = 44 marks, 60 mins): Q1 Source A supports/opposes — How do you know? (4m), Q2 How useful are Sources B and C? (12m), Q3 Write an account of how X caused crisis/stalemate/defeat (8m), Q4 Statement evaluation essay (16m + 4 SPaG).",
+    "non_specialist_summary": "AQA Option 1B/A traces the origins, fighting, and resolution of the First World War: Part 1 Causes (Triple Alliance vs Triple Entente, Weltpolitik & Dreadnoughts, Morocco & Balkans, Sarajevo & July Crisis), Part 2 Stalemate (Schlieffen Plan, Marne, trench weapons/technology, Verdun, Somme, Passchendaele, Gallipoli & War at Sea), and Part 3 Ending the War (Bolshevik exit & US entry, 1918 Spring Offensive, Amiens & Hundred Days, Blockade, Kiel Mutiny & Armistice)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 The Alliance System: the Triple Alliance (Germany, Austria-Hungary, Italy) and the Franco-Russian Alliance (1894); Relations between the Entente powers: ending Splendid Isolation via the Entente Cordiale (1904) and Anglo-Russian Agreement (1907) to form the Triple Entente; Fear of encirclement, mutual suspicion, and the danger of a two-front war. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did the Alliance System divide Europe into two armed camps between 1894 and 1914?",
+      "discussion_guidance": "Because great powers feared losing prestige and abandoning vital allies, any local quarrel between Austria-Hungary and Russia risked pulling France, Germany, and Britain into general war.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across 1894–1914 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did the Alliance System divide Europe into two armed camps between 1894 and 1914?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies. Class Discussion: Why was a secret military promise to deploy \"all available forces\" more dangerous than an open diplomatic friendship?",
+        "Source B": "Written eight months before the Anglo-Russian Agreement, Eyre Crowe’s memorandum shaped British Foreign Office thinking under Sir Edward Grey. Class Discussion: Why might a confidential government memorandum give a sharper view of British motives than a public speech?",
+        "Source C": "After losing Alsace-Lorraine to the new German Empire in 1871, French schoolchildren were taught never to forget the lost eastern provinces. Class Discussion: How does looking at a classroom painting add something different from reading a diplomatic treaty?",
+        "Source D": "Wilhelm II’s impulsive margin notes often exaggerated personal slights, yet German ministers and generals shared his anxiety over encirclement. Class Discussion: Does Source D suggest Germany was planning war out of ambition or reacting out of fear—or both?",
+        "Source E": "Grey’s 1912 naval arrangement left the Royal Navy guarding the English Channel while the French fleet moved to the Mediterranean. Class Discussion: Were secret naval talks just as binding in practice as a signed military alliance?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 Anglo-German Rivalry: Challenges to Splendid Isolation and Kaiser Wilhelm II’s foreign policy (Weltpolitik); Colonial tensions and European rearmament; The Anglo-German naval race: German Naval Laws, Admiral Tirpitz, and HMS Dreadnought (1906). (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Kaiser Wilhelm II’s Weltpolitik and the naval race turn Britain into Germany’s rival?",
+      "discussion_guidance": "Massive defence spending created huge conscript armies in France, Russia, and Germany, leaving German generals convinced they had to fight by 1914 before Russian rearmament made Germany unbeatable.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across 1897–1912 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Kaiser Wilhelm II’s Weltpolitik and the naval race turn Britain into Germany’s rival?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Delivered a year after the 1900 German Naval Law, speeches like this convinced British politicians that Germany wanted to rival Britain’s global empire. Class Discussion: Why did a speech claiming \"a place in the sun\" sound reasonable to Germans yet threatening to British readers?",
+        "Source B": "Colonial disputes rarely caused war between European powers directly, yet they created recurring diplomatic friction between London, Paris, and Berlin. Class Discussion: Who is completely missing from the negotiating table in Source B, and what does that reveal about European attitudes in the Scramble for Africa?",
+        "Source C": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control. Class Discussion: Why is an American cartoon from 1909 especially useful for judging how outside observers viewed European rearmament?",
+        "Source D": "Britain abandoned its costly Two-Power Standard in favour of maintaining at least a 60% dreadnought lead over Germany. Class Discussion: How might Admiral Tirpitz have replied to the question asked in Source D?",
+        "Source E": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes. Class Discussion: Even if Tirpitz truly meant his fleet to be defensive, why did his strategy produce the exact opposite result?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 International Crises: The Moroccan Crises (Tangier 1905, Algeciras 1906, Agadir 1911) and their impact on international relations; The Balkan Crises (Bosnian Crisis 1908–09, First and Second Balkan Wars 1912–13) and rising Slav nationalism. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?",
+      "discussion_guidance": "Repeated crises between 1905 and 1913 forged tighter Anglo-French defence ties, left Russia determined to defend Serbia, and convinced Austria-Hungary and Germany that a reckoning was near.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across 1905–1913 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Germany received only Austria-Hungary’s and Morocco’s support in key Algeciras votes, deepening Berlin’s fear of encirclement. Class Discussion: Why did Italy’s vote at Algeciras worry German military planners so much?",
+        "Source B": "Published days before Serbia, Greece, Bulgaria, and Montenegro attacked the Ottoman Empire in October 1912, Britain feared Balkan wars would drag Russia and Austria into conflict. Class Discussion: Notice how the great powers are shown working together to hold the lid down in 1912—why had that cooperation vanished by July 1914?",
+        "Source C": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land. Class Discussion: Why did a tough warning from a known pacifist-leaning politician carry extra weight in Berlin?",
+        "Source D": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud. Class Discussion: How does Source D help explain why Austrian generals feared Serbia so deeply by 1914?",
+        "Source E": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all. Class Discussion: When both Serbia (Source D) and Austria-Hungary (Source E) believed conflict was unavoidable, how much room remained for diplomacy?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 Outbreak of war: Slav nationalism and relations between Serbia and Austria-Hungary; The assassination of Archduke Franz Ferdinand in Sarajevo (28 June 1914) by Gavrilo Princip and the Black Hand; The July Crisis, German Blank Cheque, mobilisation, the Schlieffen Plan, and the invasion of neutral Belgium (1839 Treaty of London) and declarations of war. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?",
+      "discussion_guidance": "Some historians blame Germany’s Blank Cheque and Schlieffen timetable most, while others argue Austria-Hungary’s attack on Serbia, Russian mobilisation, and the Entente’s misjudgements mean all powers sleepwalked into war.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across June–Aug 1914 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Headed by Serbian military intelligence chief Dragutin Dimitrijević (\"Apis\"), the Black Hand armed young Bosnian Serbs for the 28 June 1914 Sarajevo plot. Class Discussion: Why did Source A’s goal of uniting \"all Serbs\" make peaceful compromise with Austria-Hungary almost impossible?",
+        "Source B": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor. Class Discussion: How does Source B use emotion and age difference to persuade British readers that entering the war was a moral duty?",
+        "Source C": "Even Kaiser Wilhelm II remarked on reading Serbia’s reply that \"every reason for war drops away\", yet Austria declared war three days later. Class Discussion: If even Kaiser Wilhelm thought Serbia’s reply removed the reason for war, why did Germany not stop Austria on 28 July?",
+        "Source D": "Bethmann-Hollweg’s \"scrap of paper\" phrase became Britain’s most famous wartime recruiting slogan. Class Discussion: Why did Germany genuinely gamble that Britain would stay neutral despite the 1839 Treaty of London?",
+        "Source E": "Similar cheering crowds gathered outside Buckingham Palace and in Paris—governments on every side convinced citizens they were fighting a defensive war. Class Discussion: How did the universal belief in a short \"home by Christmas\" war make leaders less afraid of mobilisation in July 1914?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 The Schlieffen Plan: reasons for the plan and its failure; Moltke’s alterations, Belgian resistance at Liège, the BEF at Mons, rapid Russian mobilisation, and the Battle of the Marne (September 1914); The Race to the Sea and the establishment of trench stalemate across the Western Front. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?",
+      "discussion_guidance": "As both sides tried to outflank each other northward toward the Channel ports, desperate clashes at Ypres halted all movement and locked trenches from Switzerland to the North Sea.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across Aug–Nov 1914 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat. Class Discussion: How does a soldier’s account of bleeding feet and missing food carts challenge the neat arrows drawn on Count Schlieffen’s 1905 staff map?",
+        "Source B": "Infuriated by Belgian delays at Liège and suspected civilian snipers, German troops executed civilians and burned Louvain’s famous medieval library. Class Discussion: Why did atrocities in Belgium damage Germany’s global reputation far more than German generals expected?",
+        "Source C": "Moltke suffered a nervous breakdown after the Marne and was secretly replaced by Erich von Falkenhayn on 14 September 1914. Class Discussion: Was Moltke right in September 1914 to claim Germany had already \"lost the war\", or could Germany still win a long conflict?",
+        "Source D": "Unlike Germany and France, Britain began 1914 with only a small professional BEF, relying on over two million volunteers before conscription arrived in 1916. Class Discussion: Why was Britain’s need to train millions of civilian volunteers a major reason stalemate lasted through 1915?",
+        "Source E": "Over 130,000 Indian Expeditionary Force troops reached France in autumn 1914, plugging desperate gaps in the British line while Kitchener’s volunteers trained. Class Discussion: Why is it important for historians of the Western Front to include Indian and colonial testimonies alongside British and German sources?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 The Western Front — Tactics & Technology: Trench warfare and living conditions on the Western Front (front-line, support, reserve, dugouts, no man’s land); The war of attrition and defensive advantages of barbed wire and machine guns; New military tactics and technology: heavy artillery, creeping barrage, poison gas, tanks, and aircraft reconnaissance. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?",
+      "discussion_guidance": "Early tanks broke down often at the Somme (1916) before proving their wire-crushing power at Cambrai (1917), while aircraft reconnaissance spotted enemy guns and trench maps from above.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across 1914–1917 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?",
+      "safeguarding_impartiality": "Present trench conditions, shell shock, poison gas, and catastrophic casualties at Verdun, the Somme, and Passchendaele with calm historical respect and zero sensational gore.",
+      "source_context": {
+        "Source A": "Infantry rotated through front, support, and reserve positions, spending far more days fighting wet mud, lice, and fatigue than charging across no man’s land. Class Discussion: Why do eyewitness trench diaries like Source A capture hardships that official army maps leave out?",
+        "Source B": "Within days Allied soldiers improvised urine-soaked pads before receiving proper respirators, preventing gas from breaking trench stalemate. Class Discussion: Why did poison gas become one of the most feared weapons of the war despite causing far fewer deaths than artillery?",
+        "Source C": "Issued to counter chlorine and phosgene gas, chemically treated cloth helmets saved thousands of lives before the Small Box Respirator arrived. Class Discussion: Look closely at the crew’s visors and surroundings in Source C—why might an official 1916 photographer pose this crew safely away from live German fire?",
+        "Source D": "By 1917, both sides fought fierce air battles because whoever controlled the sky denied the enemy artillery spotting and trench photography. Class Discussion: Why were slow two-seater observation planes arguably more valuable to generals than glamorous fighter aces?",
+        "Source E": "Out of 49 Mark I tanks sent forward on 15 September 1916, only a handful reached German trenches—yet they proved armoured warfare’s future. Class Discussion: Why did British commanders keep investing in tanks despite so many breaking down at Flers in 1916?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.3 Key Battles on the Western Front: The Battle of Verdun (1916): Falkenhayn’s attrition strategy and French defence under Pétain; The Battle of the Somme (1916): General Haig’s offensive, 1 July casualties, and tactical debates; The Battle of Passchendaele (Third Ypres, 1917): mud, human cost, and Haig’s strategic aims. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Were the battles of Verdun, the Somme, and Passchendaele futile slaughter or vital attrition?",
+      "discussion_guidance": "Canadian troops stormed Vimy Ridge and Passchendaele, ANZAC and South African divisions fought at the Somme, and British West Indies Regiment soldiers carried shells under fire.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across 1916–1917 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Were the battles of Verdun, the Somme, and Passchendaele futile slaughter or vital attrition?",
+      "safeguarding_impartiality": "Present trench conditions, shell shock, poison gas, and catastrophic casualties at Verdun, the Somme, and Passchendaele with calm historical respect and zero sensational gore.",
+      "source_context": {
+        "Source A": "Falkenhayn’s gamble nearly worked early on, yet French defence under General Pétain inflicted almost equal German losses—ending Falkenhayn’s career in August 1916. Class Discussion: Why did a strategy meant to \"bleed France white\" end up bleeding Germany nearly as badly?",
+        "Source B": "Taken during October 1917—nearly three months into Passchendaele—heavy shellfire and relentless rain had destroyed Flanders’ drainage system completely. Class Discussion: Seeing Source B from October 1917, why do critics accuse Haig of continuing Third Ypres too long into the autumn mud?",
+        "Source C": "Over 19,240 British soldiers were killed on 1 July 1916, though units that crept close behind a moving barrage in the south made better progress. Class Discussion: Did all British sectors fail equally on 1 July 1916, or did artillery and creeping tactics make a difference in the south?",
+        "Source D": "Because artillery shells obliterated bodies across churned chalk fields, tens of thousands of families never had an individual grave to visit. Class Discussion: Why did memorials like Thiepval shape how later generations judged General Haig far more harshly than wartime newspapers did?",
+        "Source E": "Modern historians agree French morale was fragile after the failed Nivelle Offensive of April 1917, even while questioning Haig’s refusal to halt Passchendaele once October mud set in. Class Discussion: Compare Source B (the mud photograph) with Source E (Haig’s defence): which carries more weight when judging Third Ypres?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.4 The Wider War: The Gallipoli Campaign (1915): aims, ANZAC landings, Turkish resistance under Mustafa Kemal, and withdrawal; The war on other fronts (Eastern Front, Middle East, Africa) and the global struggle for supplies; The War at Sea: the British naval blockade, Battle of Jutland (1916), German U-boat campaign, Lusitania (1915), unrestricted submarine warfare, and convoys. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Britain fail at Gallipoli in 1915, and why did the War at Sea prove decisive?",
+      "discussion_guidance": "Grouping merchant ships into armed convoys escorted by destroyers, aircraft, and depth charges cut U-boat sinkings dramatically and allowed US troops to cross the Atlantic safely.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across 1914–1917 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Britain fail at Gallipoli in 1915, and why did the War at Sea prove decisive?",
+      "safeguarding_impartiality": "Highlight global participation across Gallipoli (ANZAC, Indian, Turkish) and Africa (over one million African porters) without romanticising imperial warfare.",
+      "source_context": {
+        "Source A": "Alerted by failed British naval minesweeping in March 1915, Ottoman commanders led by Mustafa Kemal rushed reinforcements to hold the high ground above ANZAC Cove. Class Discussion: Why did launching naval attacks in March 1915 before landing soldiers in April doom the Gallipoli campaign?",
+        "Source B": "Empire soldiers fought not only on the Somme and at Gallipoli, but bore the main burden of campaigns in Mesopotamia (Iraq), Palestine, and East Africa. Class Discussion: Why do historians studying the \"wider war\" look at both other geographical fronts and global imperial troops?",
+        "Source C": "British planners underestimated Ottoman soldiers and leadership, assuming Turkey would collapse quickly once Allied troops landed. Class Discussion: What does Source C reveal about Ottoman motivation at Gallipoli—fighting on their own soil near Constantinople—compared with Allied invaders?",
+        "Source D": "Unable to defeat the Royal Navy at Jutland in 1916, Germany relied on submarines to cut off Britain’s imported grain and munitions. Class Discussion: Why was a submarine commander’s difficulty spotting ships in a vast ocean made even harder once Britain adopted convoys in May 1917?",
+        "Source E": "Although Britain’s Lusitania carried hidden ammunition alongside passengers, Germany’s return to unrestricted submarine warfare in February 1917 fulfilled the exact warning in Source E. Class Discussion: If German leaders knew unrestricted U-boat warfare might bring America into the war, why did they still gamble on it in February 1917?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 Changes in the Allied Forces: Consequences of the Bolshevik Revolution (November 1917) and Russia’s withdrawal via the Treaty of Brest-Litovsk (March 1918); Reasons for the entry of the USA (April 1917): unrestricted submarine warfare and the Zimmermann Telegram; Impact of US entry: Woodrow Wilson, fresh manpower, finance, industrial supplies, and Allied morale. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?",
+      "discussion_guidance": "Russia’s exit gave Germany temporary troop superiority in spring 1918, yet German leaders knew two million fresh Americans arriving by summer would make defeat certain unless Germany won first.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across 1917–Mar 1918 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Exhausted Russian peasants and mutinous soldiers backed the Bolsheviks largely because Lenin promised an instant exit from a devastating war. Class Discussion: Compare Lenin’s demand in Source A (\"without annexations\") with what Germany actually forced Russia to sign at Brest-Litovsk in March 1918.",
+        "Source B": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war. Class Discussion: Why did British codebreakers share Source B with President Wilson at that exact moment in February 1917?",
+        "Source C": "In this speech Wilson framed US entry as a crusade for democracy—boosting weary British and French morale immediately. Class Discussion: Why did Wilson frame US entry as making \"the world safe for democracy\" rather than simply defending US merchant shipping?",
+        "Source D": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit. Class Discussion: Why is financial support often overlooked when people think of America’s role in 1917–18, even though Source D calls it a lifeline at \"the twelfth hour\"?",
+        "Source E": "Even before all US divisions were battle-hardened, their visible arrival—10,000 fresh men per day—proved Germany could never outlast the Allies. Class Discussion: What are the limitations of relying on an upbeat young American soldier’s letter like Source E to judge Allied fighting effectiveness in 1918?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.2 Military developments in 1918 — The Spring Offensive: Ludendorff’s Spring Offensive (Operation Michael, March–July 1918) using troops freed from the Eastern Front; Stormtrooper tactics, initial breakthroughs, overstretched supply lines, heavy German casualties, and defeat at the Second Battle of the Marne. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Ludendorff’s 1918 Spring Offensive win dramatic early gains before collapsing in July?",
+      "discussion_guidance": "When Ludendorff launched one last attack across the Marne in July 1918, French, American, and British troops halted the exhausted Germans and smashed their flank, permanently handing the initiative to the Allies.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across Mar–Jul 1918 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Ludendorff’s 1918 Spring Offensive win dramatic early gains before collapsing in July?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived. Class Discussion: Why was it unusual for a British commander like Haig to issue such an emotional \"backs to the wall\" appeal to ordinary soldiers?",
+        "Source B": "Britain’s May 1917 convoy victory had kept British forces well fed even while Britain’s North Sea blockade starved Germany’s home front. Class Discussion: Why did discovering tinned meat and white bread in British trenches damage German soldiers’ will to fight harder than enemy bullets?",
+        "Source C": "Trained specially for rapid infiltration behind brief five-hour barrages, stormtrooper tactics stunned Allied defences—yet those elite units suffered unsustainable casualties in open ground. Class Discussion: Compare stormtrooper infiltration in Source C with British infantry tactics on 1 July 1916—what made the 1918 German method so much more effective?",
+        "Source D": "Even before Britain struck at Amiens in August 1918, the Second Battle of the Marne ended Germany’s last capacity to attack on the Western Front. Class Discussion: If German generals already suspected victory had vanished in late July 1918, why did fighting continue for nearly four more bloody months until November?",
+        "Source E": "Under Marshal Foch’s coordination, nine US divisions fought alongside French and British corps at the Second Battle of the Marne, proving America’s decisive combat weight. Class Discussion: Why did Marshal Foch’s appointment as Supreme Commander matter so much when coordinating French, British, and newly arrived US divisions?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.3 Military developments in 1918 — The Allied Advance: Unified command under Marshal Ferdinand Foch and British leadership under Sir Douglas Haig; Combined-arms technology and tactics (tanks, aircraft, creeping barrage, infantry) at the Battle of Amiens (August 1918); The Hundred Days Offensive, breaking the Hindenburg Line, and the collapse of Germany’s allies. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Foch, Haig, and combined-arms warfare break the Hindenburg Line in the Hundred Days Offensive?",
+      "discussion_guidance": "Between September and early November 1918, Allied victories forced Bulgaria, the Ottoman Empire, and Austria-Hungary to surrender, leaving Germany completely isolated with its southern border undefended.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across Aug–Nov 1918 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did Foch, Haig, and combined-arms warfare break the Hindenburg Line in the Hundred Days Offensive?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "After Amiens, Ludendorff quietly informed Kaiser Wilhelm II that Germany could no longer win and must seek an armistice before total military collapse. Class Discussion: Why did hearing soldiers shout \"You’re prolonging the war!\" frighten Ludendorff even more than losing seven miles of territory?",
+        "Source B": "By 1918, Allied air superiority allowed RAF squadrons to strafe German columns, map the Hindenburg Line, and support Italian allies ahead of Vittorio Veneto. Class Discussion: Why did combining air support, creeping artillery, and tanks work so much better in 1918 than sending planes or tanks separately earlier in the war?",
+        "Source C": "Monash’s Battle of Hamel (July 1918) became the blueprint for Amiens and the Hundred Days Offensive under Haig and Foch. Class Discussion: Compare Monash’s \"orchestral composition\" in Source C with General Haig’s Somme planning on 1 July 1916—how much had changed in two years?",
+        "Source D": "Breaching the Hindenburg Line on 29 September convinced Ludendorff immediately that Germany’s Western Front could no longer hold. Class Discussion: Notice how Bulgaria surrendered on the exact same day (29 September 1918)—why did both events together break Berlin’s nerve?",
+        "Source E": "Before March 1918, British and French generals often fought separate battles months apart; Foch’s unified pressure turned 1918 into one nonstop advance. Class Discussion: Why did having one Supreme Allied Commander (Foch) make Britain’s and America’s armies far deadlier together than fighting separately?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.4 Germany Surrenders: Impact of the British naval blockade on Germany: food shortages, Turnip Winter, and home-front collapse; The Kiel Mutiny, German Revolution, and abdication of Kaiser Wilhelm II (9 November 1918); The signing of the Armistice (11 November 1918) and evaluating the main reasons why Germany lost the war. (AQA Paper 1 Sec B 8145/1B/A: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Germany surrender in November 1918, and which factor proved decisive?",
+      "discussion_guidance": "Germany lost through linked military, economic, and political pressures: Britain’s naval blockade starved Germany’s home front, US entry ended all hope of outlasting the Allies, and Foch’s combined-arms Hundred Days broke Germany’s army.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a 1894–1918 primary source on AQA Q2 (12m) for not knowing events that happened *after* its date, or dismissing cartoons as \"just funny\".",
+          "correction": "Evaluate every source strictly at its exact historical date and treat Punch/Puck political cartoons as serious evidence of public attitudes."
+        },
+        {
+          "misconception": "Turning AQA Q3 \"Write an account\" (8m) into a simple story without explaining how events increased international crisis, stalemate, or German defeat.",
+          "correction": "Anchor every phase across Oct–Nov 1918 to explicit cause-and-effect links showing why the conflict escalated or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Germany surrender in November 1918, and which factor proved decisive?",
+      "safeguarding_impartiality": "Handle German civilian malnutrition during the Turnip Winter and Allied blockade responsibly, distinguishing genuine military surrender from post-war political myths.",
+      "source_context": {
+        "Source A": "From the 1916–17 Turnip Winter onward, blockaded food and fuel shortages killed over 750,000 German civilians and sparked waves of factory strikes in 1918. Class Discussion: Why was it morally controversial—yet strategically devastating—for Britain’s Royal Navy to maintain its food blockade even after the Armistice until Versailles?",
+        "Source B": "Issued while armed mutineers from Kiel and striking workers filled Berlin streets, the decree aimed to prevent a Russian-style Bolshevik revolution. Class Discussion: Why did Max of Baden rush Source B into print before Kaiser Wilhelm II had even signed formal abdication papers?",
+        "Source C": "Britain introduced compulsory food rationing in early 1918—far later and far more generously supplied than Germany’s severe rationing. Class Discussion: Comparing Source A (Berlin) and Source C (London), why did Britain’s home front survive 1918 food pressures when Germany’s broke?",
+        "Source D": "Mutinous sailors quickly carried revolutionary councils across railways to Munich, Frankfurt, and Berlin, toppling German princes within days. Class Discussion: Would the Kiel Mutiny have succeeded without four years of blockade hunger and Ludendorff’s battlefield defeats behind it?",
+        "Source E": "Generals Hindenburg and Ludendorff deliberately let democratic civilians sign the 11 November Armistice, later blaming those politicians as \"November Criminals\". Class Discussion: Why is a confidential letter written by Hindenburg in October 1918 such powerful evidence against post-war Nazi propaganda?"
+      }
+    }
+  }
+}

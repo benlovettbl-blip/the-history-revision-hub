@@ -1,7 +1,13 @@
 const fs = require('fs');
 const path = require('path');
+const { execSync } = require('child_process');
 const QRCode = require('qrcode');
 const { renderStandardBackCover, renderVersoLessonQr } = require('./components/render_standard_cover.cjs');
+const {
+  renderGcseEditorialBackCover,
+  getGcseBackCoverCss,
+  getGcseBackCoverCustomizerScript,
+} = require('./components/render_gcse_editorial_back_cover.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -139,8 +145,8 @@ const wfConfigs = [
         hint: 'Identify one specific feature of communication trenches and add a factual detail about its design or purpose.',
       },
       b: {
-        q: 'Describe one feature of the underground hospital at Arras (Thompson’s Cave).',
-        hint: 'Identify one physical feature of Thompson’s Cave and explain its medical purpose.',
+        q: 'Describe one feature of the underground hospital at Arras.',
+        hint: 'Identify one physical feature of the underground hospital at Arras and explain its medical purpose.',
       },
     },
     tariff: 'Question 2(a): Dual-Source Utility [8 marks &bull; 12 mins]',
@@ -391,8 +397,8 @@ const wfConfigs = [
         hint: 'Identify one specific type of gas and describe its physical effect on the human body.',
       },
       b: {
-        q: 'Describe one feature of the design of the British Brodie steel helmet.',
-        hint: 'Identify one physical feature of the Brodie helmet and explain how it protected the soldier.',
+        q: 'Describe one feature of the measures used to reduce head injuries on the Western Front.',
+        hint: 'Identify one physical feature of protective head equipment and explain how it protected the soldier.',
       },
     },
     tariff: 'Question 2(a): Dual-Source Utility [8 marks &bull; 12 mins]',
@@ -499,12 +505,12 @@ const wfConfigs = [
     sourceDate: 'August 1917',
     q1Features: {
       a: {
-        q: 'Describe one feature of the triage system used at Casualty Clearing Stations on the Western Front.',
-        hint: 'Identify one category of casualty at the CCS and explain how medical staff prioritised treatment.',
+        q: 'Describe one feature of a casualty clearing station on the Western Front.',
+        hint: 'Identify one category of casualty or facility at the CCS and explain how medical staff prioritised treatment.',
       },
       b: {
-        q: 'Describe one feature of the work of nurses (such as QAIMNS or VADs) on the Western Front.',
-        hint: 'Identify one role carried out by QAIMNS or VAD nurses at Casualty Clearing Stations or Base Hospitals.',
+        q: 'Describe one feature of the work of the RAMC and nurses on the Western Front.',
+        hint: 'Identify one role carried out by RAMC staff or nurses at Casualty Clearing Stations or Base Hospitals.',
       },
     },
     tariff: 'Question 2(b): 2&times; Follow-Up Enquiries [2&times;4 = 8 marks &bull; 10 mins]',
@@ -518,7 +524,7 @@ const wfConfigs = [
         '“In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”',
       provenance:
         'Wartime nursing journal of a QAIMNS Sister at No. 10 Casualty Clearing Station, Remy Siding, Third Ypres (August 1917).',
-      stem: 'Study Source B. How could you follow up Source B to find out more about how triage and surgical treatment operated at Casualty Clearing Stations? [4 marks]',
+      stem: 'Study Source B. How could you follow up Source B to find out more about how treatment operated at a casualty clearing station? [4 marks]',
     },
     q2bData: {
       sourceLetter: 'A',
@@ -632,12 +638,12 @@ const wfConfigs = [
     },
     q1Features: {
       a: {
-        q: 'Describe one feature of the Thomas Splint used on the Western Front.',
+        q: 'Describe one feature of the Thomas splint used on the Western Front.',
         hint: "Identify one part of the splint's design and explain how it supported the injured leg.",
       },
       b: {
-        q: 'Describe one feature of the Carrel-Dakin method of treating infected wounds.',
-        hint: 'Identify one feature of how the chemical solution was delivered into deep wounds.',
+        q: 'Describe one feature of new techniques in the treatment of wounds and infection on the Western Front.',
+        hint: 'Identify one feature of how new surgical or antiseptic irrigation methods treated deep wounds.',
       },
     },
     tariff: 'Question 2(a): Dual-Source Utility [8 marks &bull; 12 mins]',
@@ -753,12 +759,12 @@ const wfConfigs = [
     },
     q1Features: {
       a: {
-        q: 'Describe one feature of Harvey Cushing’s surgical techniques in operating on head wounds on the Western Front.',
-        hint: 'Identify one surgical technique used by Cushing and explain how it improved patient survival.',
+        q: 'Describe one feature of new surgical techniques in treating head injuries on the Western Front.',
+        hint: 'Identify one surgical technique used for brain injuries and explain how it improved patient survival.',
       },
       b: {
-        q: 'Describe one feature of the surgical methods used by Harold Gillies at Queen’s Hospital, Sidcup.',
-        hint: 'Identify one method used by Gillies and explain how it helped reconstruct facial injuries.',
+        q: 'Describe one feature of experiments in surgery and medicine for facial injuries on the Western Front.',
+        hint: 'Identify one new surgical method and explain how it helped reconstruct facial injuries.',
       },
     },
     tariff: 'Question 2(b): 2&times; Follow-Up Enquiries [2&times;4 = 8 marks &bull; 10 mins]',
@@ -889,7 +895,7 @@ const WF_LESSON_EXAM_EXTRAS = {
     },
   },
   2: {
-    q1c: 'Describe one feature of the symptoms or treatment of shell shock (NYDN) on the Western Front.',
+    q1c: 'Describe one feature of the ill health arising from the trench environment (including shell shock) on the Western Front.',
     q2aSecondarySource: {
       badge: 'SOURCE B',
       subtitle: '2nd Battalion Routine Standing Orders • Trench Foot',
@@ -943,11 +949,11 @@ const WF_LESSON_EXAM_EXTRAS = {
       extract:
         '“Prior to the general issue of the protective steel helmet in the spring of 1916, low-velocity shrapnel balls and jagged shell splinters striking the soft cloth service cap almost invariably fractured the skull and drove infected cloth and bone fragments into the brain. Since every frontline battalion was equipped with the Brodie steel helmet, fatal head wounds have fallen dramatically.”',
       provenance: 'Report of RAMC Consulting Surgeons to the War Office Medical Department (1916).',
-      stem: 'Study Source D. How could you follow up Source D to find out more about the impact of the Brodie helmet on reducing head injuries? [4 marks]',
+      stem: 'Study Source D. How could you follow up Source D to find out more about attempts to reduce head injuries on the Western Front? [4 marks]',
     },
   },
   4: {
-    q1c: 'Describe one feature of the role played by FANY women ambulance drivers on the Western Front.',
+    q1c: 'Describe one feature of transport in the chain of evacuation (including motor ambulances) on the Western Front.',
     q2aSecondarySource: {
       badge: 'SOURCE B',
       subtitle: 'Diary of Captain J. C. Dunn • Battalion Medical Officer (RAP)',
@@ -957,7 +963,7 @@ const WF_LESSON_EXAM_EXTRAS = {
       provenance: 'Captain J. C. Dunn, Medical Officer, 2nd Bn Royal Welch Fusiliers (1916), The War the Infantry Knew.',
     },
     q2aStem:
-      'Study Sources A and B. How useful are Sources A and B for an enquiry into the work of stretcher bearers and Regimental Aid Posts in the chain of evacuation? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
+      'Study Sources A and B. How useful are Sources A and B for an enquiry into the work of stretcher bearers and aid posts in the chain of evacuation? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]',
     q2aProvenanceClue:
       'Compare an official war photograph of stretcher bearers in Passchendaele mud (Source A, Aug 1917) with a Battalion Medical Officer’s personal diary from an RAP (Source B, 1916): what does each reveal about the first two stages of evacuation, and what later stages (ADS, CCS, Base Hospitals) do they omit?',
     followUpC: {
@@ -968,7 +974,7 @@ const WF_LESSON_EXAM_EXTRAS = {
       extract:
         '“In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and operating theatres; and moribund cases made comfortable with morphia.”',
       provenance: 'Wartime nursing journal of a Surgical Sister at No. 10 Casualty Clearing Station, Third Ypres (August 1917).',
-      stem: 'Study Source C. How could you follow up Source C to find out more about how triage and surgery operated at Casualty Clearing Stations? [4 marks]',
+      stem: 'Study Source C. How could you follow up Source C to find out more about how treatment operated at a casualty clearing station? [4 marks]',
     },
     followUpD: {
       badge: 'SOURCE D',
@@ -978,11 +984,11 @@ const WF_LESSON_EXAM_EXTRAS = {
       extract:
         '“In the winter of 1916, our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais. The British military authorities had initially refused to allow women drivers near the front, claiming the work was too harrowing and dangerous for females. We drive heavy motor ambulances through blizzards and pitch-black nights without headlights.”',
       provenance: 'Memoir of an Ambulance Driver in the First Aid Nursing Yeomanry (FANY), Calais Sector (1917), IWM Documents.',
-      stem: 'Study Source D. How could you follow up Source D to find out more about the contribution of FANY women volunteers to medical transport and care? [4 marks]',
+      stem: 'Study Source D. How could you follow up Source D to find out more about the work of nurses and women ambulance volunteers in medical transport and care? [4 marks]',
     },
   },
   5: {
-    q1c: 'Describe one feature of the mobile X-ray units used on the Western Front.',
+    q1c: 'Describe one feature of the mobile x-ray units used on the Western Front.',
     followUpC: {
       badge: 'SOURCE C',
       type: 'visual',
@@ -1002,11 +1008,11 @@ const WF_LESSON_EXAM_EXTRAS = {
       extract:
         '“Traditional antiseptic treatment failed completely in war wounds because chemical agents like carbolic acid killed healthy white blood cells without reaching bacteria sheltered in deep muscle crevices. Our method involves two vital steps: first, complete surgical debridement of all dead muscle; second, continuous irrigation with sterilised sodium hypochlorite solution through rubber tubes.”',
       provenance: 'Dr Alexis Carrel & Dr Henry Dakin, Paper on Wound Treatment (1916), The Lancet / British Medical Journal.',
-      stem: 'Study Source D. How could you follow up Source D to find out more about how effectively the Carrel-Dakin method reduced fatal wound infections? [4 marks]',
+      stem: 'Study Source D. How could you follow up Source D to find out more about how effectively new techniques in the treatment of wounds and infection reduced fatal wound infections? [4 marks]',
     },
   },
   6: {
-    q1c: 'Describe one feature of blood storage and the blood bank at the Battle of Cambrai (1917).',
+    q1c: 'Describe one feature of the creation of a blood bank for the Battle of Cambrai (1917).',
     q2aSecondarySource: {
       badge: 'SOURCE B',
       subtitle: 'Report by Capt. Oswald Robertson • Stored Blood at Cambrai',
@@ -1037,7 +1043,7 @@ const WF_LESSON_EXAM_EXTRAS = {
       extract:
         '“The men who came to us from the front had faces shattered by bullet and shell fragments: noses blown away, jaws pulverised, eyelids burned off by chemical gas. At Queen’s Hospital in Sidcup, opened in 1917, we established an institution designed entirely for their rehabilitation, developing the ‘tubed pedicle’ skin graft to rebuild damaged features without tissue dying.”',
       provenance: 'Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press, 1920).',
-      stem: 'Study Source D. How could you follow up Source D to find out more about the work of Queen’s Hospital, Sidcup in facial reconstruction? [4 marks]',
+      stem: 'Study Source D. How could you follow up Source D to find out more about the significance of the Western Front for experiments in surgery and medicine? [4 marks]',
     },
   },
 };
@@ -1846,7 +1852,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
   <title>Key Topic 5: The British Sector of the Western Front Workbook</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
   <style>
     *, *:before, *:after { box-sizing: border-box; }
     /* Single-Layer Mirrored Narrow Margins (6mm Outer / 9mm Spine Gutter / 7mm Top-Bottom) */
@@ -2020,6 +2026,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
     .ruled-line:last-child {
       border-bottom: none;
     }
+    ${getGcseBackCoverCss()}
   </style>
 </head>
 <body>
@@ -2521,201 +2528,46 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
   }));
 
   // ====================================================================
-  // PAGE 28: EDITORIAL BACK COVER (Progress, DIRT Review & Home Hub)
+  // PAGE 28: SHARED COMMERCIAL GCSE EDITORIAL BACK COVER (v2)
   // ====================================================================
-  const wfUnitHubQr = generateQrSvg('https://historyrevisionhub.co.uk/?view=lessons&unit=edexcel_medicine');
   const wfAnchorDates = [
-    { date: 'Oct 1914', event: 'First Battle of Ypres; trench stalemate begins &amp; RAMC evacuation chain forms' },
-    { date: 'Apr 1915', event: 'Second Battle of Ypres: first German chlorine gas attack &amp; Brodie helmet issued' },
-    { date: 'Late 1915', event: 'Thomas Splint adopted (femur survival jumps from 20% to 80%); mobile X-rays' },
-    { date: 'July 1916', event: 'Battle of the Somme (57,000 first-day casualties); Carrel-Dakin &amp; blood trials' },
-    { date: 'Apr 1917', event: 'Battle of Arras: Thompson&rsquo;s Cave underground hospital (700 beds, electric power)' },
-    { date: 'Nov 1917', event: 'Battle of Cambrai: Oswald Robertson&rsquo;s first refrigerated Blood Bank deployed' },
+    { date: 'Oct 1914', event: 'First Ypres; trench stalemate & RAMC evacuation' },
+    { date: 'Apr 1915', event: 'Second Ypres: chlorine gas & Brodie helmet' },
+    { date: 'Late 1915', event: 'Thomas Splint cuts femur mortality to 20%' },
+    { date: 'July 1916', event: 'Somme; Carrel-Dakin & blood trials begin' },
+    { date: 'Apr 1917', event: 'Arras: Thompson’s Cave 700-bed underground hospital' },
+    { date: 'Nov 1917', event: 'Cambrai: Robertson’s refrigerated Blood Bank' },
   ];
 
   const shortBackCoverTitles = {
-    1: 'The Theatre of War: British Sector, Trench Geography &amp; Battles',
-    2: 'The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses',
-    3: 'Battlefield Trauma: Shrapnel, Poison Gas &amp; Infection',
-    4: 'The Chain of Evacuation: Stretcher Bearers, RAP, ADS &amp; CCS',
-    5: 'Surgical Breakthroughs: Thomas Splint, Debridement &amp; X-Rays',
-    6: 'Lifesaving Innovations: Blood Bank, Brain &amp; Plastic Surgery',
+    1: 'The Theatre of War: British Sector, Trench Geography & Battles',
+    2: 'The Trench Environment: Mud, Vermin & Non-Combat Illnesses',
+    3: 'Battlefield Trauma: Shrapnel, Poison Gas & Infection',
+    4: 'The Chain of Evacuation: Stretcher Bearers, RAP, ADS & CCS',
+    5: 'Surgical Breakthroughs: Thomas Splint, Debridement & X-Rays',
+    6: 'Lifesaving Innovations: Blood Bank, Brain & Plastic Surgery',
   };
 
-  const wfLessonCardsHtml = wfConfigs
-    .map((cfg) => {
-      const startPage = 4 + (cfg.lessonNum - 1) * 4;
-      const endPage = startPage + 3;
-      const cleanTitle =
-        shortBackCoverTitles[cfg.lessonNum] || cfg.title.replace(/^KT5\.\d+:\s*/, '');
-      const isQ2a = [1, 3, 5].includes(cfg.lessonNum);
-      const q2Label = isQ2a ? 'Q2(a) Utility' : '2&times;Q2(b) Follow-Up';
-      const q2Max = 8;
-      const qrSvg = generateQrSvg(
-        `https://historyrevisionhub.co.uk/?unit=edexcel_medicine&lesson=${cfg.id}&quiz=true&count=10`,
-      );
-
-      return `
-      <div style="display: flex; align-items: center; gap: 9px; border: 1.2px solid #cbd5e1; border-left: 3.5px solid #0f284e; border-radius: 3.5px; padding: 4.5px 8px; background: #ffffff;">
-        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2.5px;">
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px;">
-            <div style="display: flex; align-items: center; gap: 5px; min-width: 0;">
-              <span style="background: #0f284e; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; padding: 1px 6px; border-radius: 2px; flex-shrink: 0;">KT5.${cfg.lessonNum}</span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 8.7pt; font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${cleanTitle}</span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 700; color: #475569; background: #f1f5f9; padding: 1px 5px; border-radius: 2px; flex-shrink: 0;">pp. ${startPage}&ndash;${endPage}</span>
-            </div>
-            <div style="display: flex; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 700; color: #334155; flex-shrink: 0;">
-              <span>Set: <span style="display: inline-block; width: 12mm; border-bottom: 0.9px solid #64748b; height: 8px;"></span></span>
-              <span>Due: <span style="display: inline-block; width: 12mm; border-bottom: 0.9px solid #64748b; height: 8px;"></span></span>
-            </div>
-          </div>
-          <div style="display: flex; align-items: center; justify-content: space-between; background: #f8fafc; border-top: 0.9px solid #cbd5e1; border-bottom: 0.9px solid #cbd5e1; padding: 3.5px 7px; font-family: 'Inter', sans-serif;">
-            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.3pt;">Do Now</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 10</span></div>
-            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.3pt;">Q1</span><span style="font-weight: 800; color: #0f172a; min-width: 7mm; text-align: right;">/ 6</span></div>
-            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.3pt;">Q2(a)</span><span style="font-weight: 800; color: #0f172a; min-width: 7mm; text-align: right;">/ 8</span></div>
-            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #0f284e; font-size: 6.3pt;">2&times;Q2(b)</span><span style="font-weight: 800; color: #0f172a; min-width: 7mm; text-align: right;">/ 8</span></div>
-            <div style="width: 1px; height: 10px; background: #cbd5e1;"></div>
-            <div style="display: flex; align-items: baseline; gap: 3px; font-size: 6.9pt;"><span style="font-weight: 800; text-transform: uppercase; color: #b91c1c; font-size: 6.3pt;">10-Q Quiz</span><span style="font-weight: 800; color: #0f172a; min-width: 8mm; text-align: right;">/ 10</span></div>
-          </div>
-        </div>
-        <div style="width: 15.5mm; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border-left: 1px dashed #cbd5e1; padding-left: 6px;">
-          <div style="width: 12.5mm; height: 12.5mm; padding: 1px; border: 1px solid #0f284e; background: #ffffff;">${qrSvg}</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 5.2pt; font-weight: 900; letter-spacing: 0.3px; color: #0f284e; margin-top: 1.5px; text-align: center;">10-Q QUIZ</div>
-        </div>
-      </div>`;
-    })
-    .join('\n');
-
-  const wfAnchorDatesHtml = wfAnchorDates
-    .map(
-      (d) => `
-      <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.24;">
-        <span style="background: #f1f5f9; border: 0.9px solid #0f284e; color: #0f284e; font-weight: 900; font-size: 6.7pt; padding: 0.5px 5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">${d.date}</span>
-        <span style="color: #1e293b; font-weight: 600;">${d.event}</span>
-      </div>`,
-    )
-    .join('\n');
-
-  const wfOpenLines = (n) =>
-    Array.from({ length: n })
-      .map(() => `<div style="height: 7.4mm; border-bottom: 0.85px solid #475569;"></div>`)
-      .join('');
-
-  html += `
-  <div class="page page-container verso-page" id="page-28" data-department-name="The History Department">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; font-family: 'Inter', sans-serif; color: #0f172a;">
-      <div>
-        <!-- Editorial Header Masthead -->
-        <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid #0f284e; padding-bottom: 4px; margin-bottom: 6px;">
-          <div>
-            <div style="font-size: 7.5pt; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; color: #b91c1c; margin-bottom: 1.5px;">
-              Key Topic 5 &bull; Progress, Homework &amp; Home Revision
-            </div>
-            <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 15.5pt; font-weight: 900; color: #0f284e; margin: 0; line-height: 1.06;">
-              The Western Front, 1914&ndash;18
-            </h1>
-          </div>
-          <div style="text-align: right;">
-            <div style="font-size: 9.8pt; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; color: #0f284e;">
-              <span class="school-brand-target">The History Department</span>
-            </div>
-            <div style="font-size: 7.5pt; font-weight: 600; color: #475569;">
-              The History Revision Hub &bull; Edexcel GCSE (1HI0/11)
-            </div>
-          </div>
-        </div>
-
-        <!-- Pupil Identity Strip (Clean Open Layout — Zero Outer Box) -->
-        <div style="display: grid; grid-template-columns: 2.2fr 1fr 0.9fr 0.9fr; gap: 12px; padding: 4px 0 6px 0; margin-bottom: 5px;">
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Name:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Class:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>Target:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
-          <div style="display: flex; align-items: baseline; gap: 6px; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;"><span>CWA:</span><span style="flex: 1; border-bottom: 1px solid #64748b; height: 11px;"></span></div>
-        </div>
-
-        <!-- Section 1: 6 Lesson Progress Cards -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px;">
-          <h2 style="font-size: 8.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.55px; color: #0f284e; margin: 0;">
-            Lesson Progress &amp; Home Quiz Tracker
-          </h2>
-          <span style="font-size: 7.5pt; font-weight: 600; color: #475569;">
-            Scan any QR on a phone for a 2-minute 10-question quiz &amp; audio summary
-          </span>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 5px; margin-bottom: 7px;">
-          ${wfLessonCardsHtml}
-        </div>
-      </div>
-
-      <!-- Section 2: Whole-Topic Teacher Feedback & Green-Pen Action (DIRT) -->
-      <div style="border: 1.3px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 7px; flex: 1; min-height: 0; display: flex; flex-direction: column;">
-        <div style="background: #0f284e; color: #ffffff; padding: 4.5px 10px; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
-          <span style="font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase;">
-            Whole-Topic Teacher Feedback &amp; Green-Pen Action (DIRT)
-          </span>
-          <div style="display: flex; gap: 14px; font-size: 7.5pt; font-weight: 800;">
-            <span>Section A Mock: <span style="display: inline-block; width: 10mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span> / 16</span>
-            <span>Topic Grade: <span style="display: inline-block; width: 12mm; border-bottom: 1px solid rgba(255,255,255,0.85); margin-left: 3px;"></span></span>
-          </div>
-        </div>
-        <div style="padding: 6px 10px; display: flex; flex-direction: column; justify-content: flex-start; gap: 7px; flex: 1; min-height: 0;">
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
-            <div>
-              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">What Went Well (WWW)</div>
-              ${wfOpenLines(2)}
-            </div>
-            <div>
-              <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #b91c1c; margin-bottom: 1px;">Priority Next Step (EBI)</div>
-              ${wfOpenLines(2)}
-            </div>
-          </div>
-          <div>
-            <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1px;">Pupil Green-Pen Response (What I will improve in my next exam answer)</div>
-            ${wfOpenLines(4)}
-          </div>
-          <div style="display: grid; grid-template-columns: 1.2fr 1.2fr 0.7fr; gap: 12px; margin-top: auto; padding-top: 5px; border-top: 1px dashed #cbd5e1; font-size: 7.2pt; font-weight: 800; color: #334155; text-transform: uppercase;">
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Teacher:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Parent / Carer Sign:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-            <div style="display: flex; align-items: baseline; gap: 5px;"><span>Date:</span><span style="flex: 1; border-bottom: 1px solid #475569; height: 10px;"></span></div>
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <!-- Section 3: Six Anchor Dates to Know Cold (Clean Top Rule — Zero Outer Box) -->
-        <div style="border-top: 1.8px solid #0f284e; padding: 5px 0 4px 0; margin-bottom: 6px;">
-          <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e; margin-bottom: 4.5px; display: flex; justify-content: space-between; align-items: baseline;">
-            <span>Western Front &bull; Six Anchor Dates to Know Cold</span>
-            <span style="font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b; font-size: 7.5pt;">Cover the events and test yourself from the dates</span>
-          </div>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px;">
-            ${wfAnchorDatesHtml}
-          </div>
-        </div>
-
-        <!-- Section 4: Calm Parent & Home Revision Banner -->
-        <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #f8fafc; border: 1.2px solid #0f284e; border-left: 4px solid #b91c1c; border-radius: 3.5px; padding: 5.5px 10px; margin-bottom: 4px;">
-          <div style="flex: 1;">
-            <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e; margin-bottom: 1.5px;">How Parents &amp; Carers Can Help in 5 Minutes a Week</div>
-            <p style="font-size: 7.5pt; line-height: 1.28; color: #334155; margin: 0;">Point any phone camera at a lesson QR above to open a <strong>10-question retrieval quiz</strong>, <strong>audio narration</strong>, and <strong>key-term flashcards</strong> &mdash; no login needed. Ask your child to talk through the living timeline (pp. 2&ndash;3) before assessments.</p>
-          </div>
-          <div style="display: flex; align-items: center; gap: 7px; flex-shrink: 0; padding-left: 10px; border-left: 1px solid #cbd5e1;">
-            <div style="text-align: right; font-size: 6.6pt; line-height: 1.24; color: #0f284e;">
-              <strong style="display: block; font-size: 7.2pt; text-transform: uppercase;">Full KT5 Hub</strong>
-              Audio &bull; Sources &bull; Quizzes<br/>
-              historyrevisionhub.co.uk
-            </div>
-            <div style="width: 14.5mm; height: 14.5mm; border: 1px solid #0f284e; padding: 1.5px; background: #ffffff;">${wfUnitHubQr}</div>
-          </div>
-        </div>
-
-        ${renderFooterStrip(28, 'Western Front Spec Complete: 16 marks in the bag, zero gangrene, and not a single complaint to the War Office.', 28)}
-      </div>
-    </div>
-  </div>`;
+  html += renderGcseEditorialBackCover({
+    unitId: 'edexcel_medicine',
+    examCode: 'Edexcel GCSE (1HI0/11)',
+    keyTopicNum: 5,
+    title: 'The Western Front, 1914–18',
+    examGuideKey: 'edexcel_p1_secA',
+    lessons: wfConfigs.map((cfg) => ({
+      ...cfg,
+      title: shortBackCoverTitles[cfg.lessonNum] || cfg.title,
+      startPage: 4 + (cfg.lessonNum - 1) * 4,
+      endPage: 7 + (cfg.lessonNum - 1) * 4,
+    })),
+    anchorDates: wfAnchorDates,
+    totalPages: 28,
+    footerHtml: renderFooterStrip(
+      28,
+      'Western Front Spec Complete: 16 marks in the bag, zero gangrene, and not a single complaint to the War Office.',
+      28,
+    ),
+  });
 
   html += `
   <script>
@@ -2726,6 +2578,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
         var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
         var lineHPx = lineHMm * (96 / 25.4);
         var count = Math.max(2, Math.floor(availablePx / lineHPx));
+        var lineColor = el.dataset.lineColor || '';
         var workedCue = el.dataset.workedCue || '';
         var workedNote = el.dataset.workedNote || '';
         var rows = [];
@@ -2740,6 +2593,14 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
                 workedNote +
                 '</span></div>',
             );
+          } else if (lineColor) {
+            rows.push(
+              '<div class="task-line" style="height: ' +
+                lineHMm +
+                'mm; flex: none; border-bottom: 0.9px solid ' +
+                lineColor +
+                '; box-sizing: border-box;"></div>',
+            );
           } else {
             rows.push(
               '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div>',
@@ -2749,7 +2610,11 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
         el.innerHTML = rows.join('');
       });
     }
+    ${getGcseBackCoverCustomizerScript()}
     window.addEventListener('DOMContentLoaded', autoFillWritingLines);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(autoFillWritingLines);
+    }
     if (document.readyState !== 'loading') autoFillWritingLines();
   </script>
 </body>
@@ -2809,6 +2674,9 @@ async function main() {
   await page.evaluate(() => {
     if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
   });
+
+  const checkOverflowsScript = path.resolve(__dirname, 'check_overflows.cjs');
+  execSync(`node "${checkOverflowsScript}" "${pubHtmlPath}" --strict`, { stdio: 'inherit' });
 
   await page.pdf({
     path: outPdfPath,

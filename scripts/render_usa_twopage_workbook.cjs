@@ -1419,15 +1419,21 @@ async function compilePdf(htmlPath, pdfPath, extraPaths = []) {
   const audit = await auditPageBudget(page);
   printSpaceAuditReport(audit, path.basename(htmlPath));
 
-  await page.pdf({
-    path: pdfPath,
+  const pdfBuf = await page.pdf({
     format: 'A4',
     printBackground: true,
     margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
   });
+  const tmpPdf = pdfPath + '.tmp';
+  fs.writeFileSync(tmpPdf, pdfBuf);
+  try { fs.unlinkSync(pdfPath); } catch {}
+  fs.renameSync(tmpPdf, pdfPath);
 
   for (const extra of extraPaths) {
-    fs.copyFileSync(pdfPath, extra);
+    const tmpExtra = extra + '.tmp';
+    fs.copyFileSync(pdfPath, tmpExtra);
+    try { fs.unlinkSync(extra); } catch {}
+    fs.renameSync(tmpExtra, extra);
   }
 
   // Strict physical page count verification

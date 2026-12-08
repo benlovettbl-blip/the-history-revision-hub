@@ -76,7 +76,7 @@ function findSourceInUnitData(unitData, lessonIndex, letter) {
   let match = sources.find(
     (s) =>
       (s.letter && String(s.letter).toUpperCase() === upper) ||
-      (s.title && new RegExp(`^Source\\s+${upper}\\b`, 'i').test(s.title)),
+      (s.title && new RegExp(`^(?:Set\\s+)?Source\\s+${upper}\\b`, 'i').test(s.title)),
   );
   if (!match) {
     const idx = letters.indexOf(upper);
@@ -119,7 +119,7 @@ async function resolveCaseSources(caseObj) {
     const src = findSourceInUnitData(unitMap.get(uId), li, ltr);
     const dossierNum = idx + 1;
     const rawTitle = src?.title || `Source ${ltr}`;
-    const cleanTitle = rawTitle.replace(/^Source\s+[A-G]\s*[:\-–—]?\s*/i, '').trim() || rawTitle;
+    const cleanTitle = rawTitle.replace(/^(?:Set\s+)?Source\s+[A-G]\s*[:\-–—]?\s*/i, '').trim() || rawTitle;
     const shortCue = buildShortCue(cleanTitle, `Source ${ltr}`);
     const originRef = spansMultipleLessons ? `Lesson ${li + 1} · Source ${ltr}` : `Source ${ltr}`;
     const shortTag = `Evidence ${dossierNum}`;
@@ -135,11 +135,11 @@ async function resolveCaseSources(caseObj) {
       pillLabel,
       originRef,
       title: cleanTitle,
-      text: src?.text || src?.content || src?.quote || '',
+      text: src?.text || src?.content || src?.quote || src?.extract || '',
       perspectivePair: src?.perspective_pair || null,
       image: src?.image || src?.image_url || '',
       caption: src?.caption || src?.image_caption || src?.context || '',
-      citation: src?.citation || '',
+      citation: src?.citation || src?.provenance || '',
       lessonTitle: src?._lessonTitle || '',
     };
   });

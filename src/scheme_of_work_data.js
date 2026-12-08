@@ -3116,6 +3116,186 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "aqa_conflict_ww1": {
+    "unitId": "aqa_conflict_ww1",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Conflict and Tension: The First World War, 1894–1918",
+    "specCode": "AQA Paper 1 Sec B (8145/1B/A)",
+    "overarchingEnquiry": "Why did great-power rivalries erupt into the First World War in 1914, lock into four years of attrition, and end in Germany’s defeat in 1918?",
+    "textbookPdf": "/pdfs/aqa_conflict_ww1_textbook.pdf",
+    "workbookPdf": "/pdfs/aqa_conflict_ww1_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The Alliance System: Triple Alliance, Franco-Russian Alliance & Triple Entente (1894–1914)",
+        "enquiryQuestion": "How did the Alliance System divide Europe into two armed camps between 1894 and 1914?",
+        "keyTopic": "Part 1 (KT1): The Causes of the First World War, 1894–1914",
+        "stages": [
+          "The Triple Alliance & Franco-Russian Pact",
+          "Ending Splendid Isolation & the Entente Cordiale",
+          "The Anglo-Russian Agreement & Triple Entente",
+          "Fear of Encirclement & Mutual Suspicion",
+          "How Alliances Turned Local Crises Global"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Anglo-German Rivalry: Weltpolitik, Colonial Tensions & the Naval Race (1897–1912)",
+        "enquiryQuestion": "Why did Kaiser Wilhelm II’s Weltpolitik and the naval race turn Britain into Germany’s rival?",
+        "keyTopic": "Part 1 (KT1): The Causes of the First World War, 1894–1914",
+        "stages": [
+          "Kaiser Wilhelm II & Weltpolitik",
+          "Colonial Tensions & Imperial Competition",
+          "Admiral Tirpitz & the German Naval Laws",
+          "HMS Dreadnought & the Anglo-German Naval Race",
+          "European Rearmament on Land & Sea"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q2: Utility of Two Sources (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: International Crises: Morocco (1905 & 1911) & the Balkans (1908–1913)",
+        "enquiryQuestion": "How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?",
+        "keyTopic": "Part 1 (KT1): The Causes of the First World War, 1894–1914",
+        "stages": [
+          "First Moroccan Crisis: Tangier & Algeciras",
+          "Second Moroccan Crisis: The Agadir Gunboat",
+          "The Bosnian Crisis: Austria Annexes Bosnia",
+          "First & Second Balkan Wars",
+          "Impact on International Relations by 1914"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Outbreak of War: Sarajevo, the July Crisis, Schlieffen Plan & Belgium (1914)",
+        "enquiryQuestion": "How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?",
+        "keyTopic": "Part 1 (KT1): The Causes of the First World War, 1894–1914",
+        "stages": [
+          "Sarajevo: Assassination of Franz Ferdinand",
+          "The German Blank Cheque & Austrian Ultimatum",
+          "Mobilisation & Germany’s Two-Front Gamble",
+          "The Schlieffen Plan & Neutral Belgium",
+          "Who Was Most to Blame for the Outbreak?"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q2: Utility of Two Sources (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: The Schlieffen Plan: Reasons for Failure, Marne & Race to the Sea (1914)",
+        "enquiryQuestion": "Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?",
+        "keyTopic": "Part 2 (KT2): The First World War: Stalemate, 1914–1917",
+        "stages": [
+          "Why Germany Designed the Schlieffen Plan",
+          "Moltke’s Changes & Belgian Resistance at Liège",
+          "The BEF at Mons & Rapid Russian Mobilisation",
+          "The Battle of the Marne Halts Germany",
+          "The Race to the Sea & Birth of Trench Stalemate"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: The Western Front: Trench Warfare, War of Attrition & New Technology (1914–1917)",
+        "enquiryQuestion": "Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?",
+        "keyTopic": "Part 2 (KT2): The First World War: Stalemate, 1914–1917",
+        "stages": [
+          "Anatomy of a Trench System",
+          "Living Conditions in the Trenches",
+          "Why Defence Beat Attack: Barbed Wire & Machine Guns",
+          "Heavy Artillery, Creeping Barrages & Poison Gas",
+          "Tanks & Aircraft Reconnaissance Transform Warfare"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q2: Utility of Two Sources (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Key Battles on the Western Front: Verdun, the Somme & Passchendaele (1916–1917)",
+        "enquiryQuestion": "Were the battles of Verdun, the Somme, and Passchendaele futile slaughter or vital attrition?",
+        "keyTopic": "Part 2 (KT2): The First World War: Stalemate, 1914–1917",
+        "stages": [
+          "Battle of Verdun: \"Bleed France White\"",
+          "Battle of the Somme: First Day Disaster",
+          "Debates Over Haig & the Somme Campaign",
+          "Passchendaele (Third Ypres): Drowning in Mud",
+          "Imperial & Global Contributions on the Western Front"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The Wider War: Gallipoli (1915), Other Fronts & the War at Sea (1914–1917)",
+        "enquiryQuestion": "Why did Britain fail at Gallipoli in 1915, and why did the War at Sea prove decisive?",
+        "keyTopic": "Part 2 (KT2): The First World War: Stalemate, 1914–1917",
+        "stages": [
+          "The Gallipoli Campaign: Aims, ANZACs & Mustafa Kemal",
+          "The Eastern Front, Middle East & Africa",
+          "The British Naval Blockade & Battle of Jutland",
+          "German U-Boats, the Lusitania & Unrestricted Warfare",
+          "How the Convoy System Defeated U-Boats"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q2: Utility of Two Sources (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Changes in the Allied Forces: Bolshevik Revolution, Brest-Litovsk & US Entry (1917–1918)",
+        "enquiryQuestion": "How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?",
+        "keyTopic": "Part 3 (KT3): Ending the War, 1917–1918",
+        "stages": [
+          "Consequences of the Bolshevik Revolution",
+          "The Harsh Treaty of Brest-Litovsk",
+          "Why the USA Entered the War: U-Boats & Zimmermann",
+          "Impact of US Entry: Finance, Supplies & Manpower",
+          "The Strategic Race Between East and West"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Military Developments in 1918: Ludendorff’s Spring Offensive (March–July 1918)",
+        "enquiryQuestion": "Why did Ludendorff’s 1918 Spring Offensive win dramatic early gains before collapsing in July?",
+        "keyTopic": "Part 3 (KT3): Ending the War, 1917–1918",
+        "stages": [
+          "Ludendorff’s Gamble & Troops From the East",
+          "Stormtrooper Tactics & Operation Michael’s Breakthrough",
+          "Overstretched Supply Lines & Temptation of Allied Stores",
+          "Heavy German Casualties & Allied Unity Under Foch",
+          "Defeat at the Second Battle of the Marne"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q2: Utility of Two Sources (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Military Developments in 1918: Battle of Amiens, Combined Arms & Hundred Days",
+        "enquiryQuestion": "How did Foch, Haig, and combined-arms warfare break the Hindenburg Line in the Hundred Days Offensive?",
+        "keyTopic": "Part 3 (KT3): Ending the War, 1917–1918",
+        "stages": [
+          "Battle of Amiens: \"The Black Day of the German Army\"",
+          "Combined-Arms Technology & Tactics Win the Field",
+          "The Hundred Days Offensive & Breaking the Hindenburg Line",
+          "Logistics, Imperial Labour & Industrial Muscle",
+          "The Collapse of Germany’s Allies"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q3: Write an Account — Analytical Narrative (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Germany Surrenders: Naval Blockade, Kiel Mutiny, Abdication & Armistice (1918)",
+        "enquiryQuestion": "Why did Germany surrender in November 1918, and which factor proved decisive?",
+        "keyTopic": "Part 3 (KT3): Ending the War, 1917–1918",
+        "stages": [
+          "Impact of the British Naval Blockade on Germany",
+          "The Kiel Mutiny & German Revolution",
+          "Abdication of Kaiser Wilhelm II & Weimar Republic",
+          "Signing of the Armistice in Compiègne Forest",
+          "Weighing the Main Reasons Why Germany Lost the War"
+        ],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis — Support / Oppose (4m) • AQA Paper 1B Q2: Utility of Two Sources (12m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      }
+    ]
+  },
   "aqa_conflict_interwar": {
     "unitId": "aqa_conflict_interwar",
     "yearGroup": "GCSE (9–1)",

@@ -2103,8 +2103,8 @@
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Dutch Revolt & Spanish Rivalry",
-                "dateChip": "1569–79",
+                "label": "Political & Religious Rivalry",
+                "dateChip": "1569–85",
                 "lessonIndex": 5,
                 "stageIndex": 0,
                 "searchTerm": "Spanish Netherlands",
@@ -2114,29 +2114,29 @@
                     "id": "kt2_2_s1_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Sea Beggars & £100,000 Dutch Loan",
+                    "label": "Sea Beggars & Indirect Aid",
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Sea Beggars",
-                    "gloss": "Supported Dutch rebels quietly; Lent £100,000 after 1576 Spanish Fury.",
+                    "gloss": "Quiet loans to Dutch Protestants; Expelled Sea Beggars in 1572.",
                     "children": [
                       {
                         "id": "kt2_2_s1_f1_t1",
                         "tier": 5,
-                        "label": "Expelled Sea Beggars ignited revolt",
+                        "label": "Quiet loans aided Dutch rebels",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Sea Beggars",
-                        "gloss": "Expelled Sea Beggars ignited revolt"
+                        "gloss": "Quiet loans aided Dutch rebels"
                       },
                       {
                         "id": "kt2_2_s1_f1_t2",
                         "tier": 5,
-                        "label": "Lent £100,000 after 1576 Spanish Fury",
+                        "label": "Expelled Sea Beggars 1572",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Sea Beggars",
-                        "gloss": "Lent £100,000 after 1576 Spanish Fury"
+                        "gloss": "Expelled Sea Beggars 1572"
                       }
                     ]
                   },
@@ -2147,8 +2147,8 @@
                     "label": "Channel Security & Antwerp Cloth",
                     "lessonIndex": 5,
                     "stageIndex": 0,
-                    "searchTerm": "Spanish Netherlands",
-                    "gloss": "Antwerp handled vital English wool; Feared hostile Spanish Channel ports.",
+                    "searchTerm": "Antwerp",
+                    "gloss": "Antwerp handled vital English wool; Feared Spanish army opposite Thames.",
                     "children": [
                       {
                         "id": "kt2_2_s1_w1_t1",
@@ -2156,17 +2156,17 @@
                         "label": "Antwerp handled vital English wool",
                         "lessonIndex": 5,
                         "stageIndex": 0,
-                        "searchTerm": "Spanish Netherlands",
+                        "searchTerm": "Antwerp",
                         "gloss": "Antwerp handled vital English wool"
                       },
                       {
                         "id": "kt2_2_s1_w1_t2",
                         "tier": 5,
-                        "label": "Feared hostile Spanish Channel ports",
+                        "label": "Feared Spanish army opposite Thames",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Spanish Netherlands",
-                        "gloss": "Feared hostile Spanish Channel ports"
+                        "gloss": "Feared Spanish army opposite Thames"
                       }
                     ]
                   },
@@ -2174,59 +2174,29 @@
                     "id": "kt2_2_s1_a1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Core Strategic Cause of Friction",
+                    "label": "Duke of Parma & 1585 Crisis",
                     "lessonIndex": 5,
-                    "stageIndex": 0,
-                    "searchTerm": "William of Orange",
-                    "gloss": "English volunteers backed William Orange; Philip blamed England prolonging revolt.",
+                    "stageIndex": 4,
+                    "searchTerm": "Duke of Parma",
+                    "gloss": "William of Orange killed 1584; Antwerp fell to Parma 1585.",
                     "children": [
                       {
                         "id": "kt2_2_s1_a1_t1",
                         "tier": 5,
-                        "label": "English volunteers backed William Orange",
+                        "label": "William of Orange killed 1584",
                         "lessonIndex": 5,
-                        "stageIndex": 0,
+                        "stageIndex": 4,
                         "searchTerm": "William of Orange",
-                        "gloss": "English volunteers backed William Orange"
+                        "gloss": "William of Orange killed 1584"
                       },
                       {
                         "id": "kt2_2_s1_a1_t2",
                         "tier": 5,
-                        "label": "Philip blamed England prolonging revolt",
+                        "label": "Antwerp fell to Parma 1585",
                         "lessonIndex": 5,
-                        "stageIndex": 0,
-                        "searchTerm": "William of Orange",
-                        "gloss": "Philip blamed England prolonging revolt"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_2_s1_c1",
-                    "tier": 4,
-                    "tag": "Counter",
-                    "label": "Elizabeth Refused Dutch Sovereignty",
-                    "lessonIndex": 5,
-                    "stageIndex": 1,
-                    "searchTerm": "Spanish Fury",
-                    "gloss": "Avoided formal war throughout 1570s; Urged Philip restore Dutch liberties.",
-                    "children": [
-                      {
-                        "id": "kt2_2_s1_c1_t1",
-                        "tier": 5,
-                        "label": "Avoided formal war throughout 1570s",
-                        "lessonIndex": 5,
-                        "stageIndex": 1,
-                        "searchTerm": "Spanish Fury",
-                        "gloss": "Avoided formal war throughout 1570s"
-                      },
-                      {
-                        "id": "kt2_2_s1_c1_t2",
-                        "tier": 5,
-                        "label": "Urged Philip restore Dutch liberties",
-                        "lessonIndex": 5,
-                        "stageIndex": 1,
-                        "searchTerm": "Spanish Fury",
-                        "gloss": "Urged Philip restore Dutch liberties"
+                        "stageIndex": 4,
+                        "searchTerm": "Duke of Parma",
+                        "gloss": "Antwerp fell to Parma 1585"
                       }
                     ]
                   }
@@ -2235,40 +2205,40 @@
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "Privateering & Drake's Raids",
-                "dateChip": "1572–80",
+                "label": "Privateering & Activities of Drake",
+                "dateChip": "1569–81",
                 "lessonIndex": 5,
-                "stageIndex": 2,
+                "stageIndex": 1,
                 "searchTerm": "privateering",
-                "gloss": "Commercial rivalry heightened the significance of privateering and the activities of Francis Drake across Spain’s New World empire.",
+                "gloss": "Commercial rivalry in the New World: privateering, Drake’s 1577–80 voyage (£400,000), and his 1581 knighthood.",
                 "children": [
                   {
                     "id": "kt2_2_s2_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Spanish Silver & Pacific Plunder",
+                    "label": "New World Trade & Privateering",
                     "lessonIndex": 5,
-                    "stageIndex": 2,
-                    "searchTerm": "Golden Hind",
-                    "gloss": "Raided Spanish New World ports; Captured Pacific silver 1577–80.",
+                    "stageIndex": 1,
+                    "searchTerm": "privateering",
+                    "gloss": "Spain barred unlicensed trade; Drake raided Panama silver.",
                     "children": [
                       {
                         "id": "kt2_2_s2_f1_t1",
                         "tier": 5,
-                        "label": "Raided Spanish silver ports 1572–80",
+                        "label": "Spain barred unlicensed trade",
                         "lessonIndex": 5,
-                        "stageIndex": 2,
-                        "searchTerm": "Golden Hind",
-                        "gloss": "Raided Spanish silver ports 1572–80"
+                        "stageIndex": 1,
+                        "searchTerm": "commercial rivalry",
+                        "gloss": "Spain barred unlicensed trade"
                       },
                       {
                         "id": "kt2_2_s2_f1_t2",
                         "tier": 5,
-                        "label": "Returned £400,000 plunder in 1580",
+                        "label": "Drake raided Panama silver",
                         "lessonIndex": 5,
-                        "stageIndex": 2,
-                        "searchTerm": "Golden Hind",
-                        "gloss": "Returned £400,000 plunder in 1580"
+                        "stageIndex": 1,
+                        "searchTerm": "Francis Drake",
+                        "gloss": "Drake raided Panama silver"
                       }
                     ]
                   },
@@ -2276,29 +2246,29 @@
                     "id": "kt2_2_s2_w1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Spanish Monopoly & Crown Profit",
+                    "label": "Golden Hind & £400,000 Plunder",
                     "lessonIndex": 5,
-                    "stageIndex": 1,
-                    "searchTerm": "privateering",
-                    "gloss": "Spain barred New World trade access; Secret royal share returned £400,000.",
+                    "stageIndex": 2,
+                    "searchTerm": "Golden Hind",
+                    "gloss": "1577–80 Pacific raids; £400,000 haul cleared royal debt.",
                     "children": [
                       {
                         "id": "kt2_2_s2_w1_t1",
                         "tier": 5,
-                        "label": "Spain barred New World trade access",
+                        "label": "1577–80 Pacific raids",
                         "lessonIndex": 5,
-                        "stageIndex": 1,
-                        "searchTerm": "privateering",
-                        "gloss": "Spain barred New World trade access"
+                        "stageIndex": 2,
+                        "searchTerm": "Golden Hind",
+                        "gloss": "1577–80 Pacific raids"
                       },
                       {
                         "id": "kt2_2_s2_w1_t2",
                         "tier": 5,
-                        "label": "Secret royal share returned £400,000",
+                        "label": "£400,000 haul cleared royal debt",
                         "lessonIndex": 5,
-                        "stageIndex": 1,
-                        "searchTerm": "privateering",
-                        "gloss": "Secret royal share returned £400,000"
+                        "stageIndex": 2,
+                        "searchTerm": "Golden Hind",
+                        "gloss": "£400,000 haul cleared royal debt"
                       }
                     ]
                   },
@@ -2306,191 +2276,29 @@
                     "id": "kt2_2_s2_a1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "→ £400k Plunder & 1581 Royal Defiance",
+                    "label": "Portugal (1580) & Knighthood (1581)",
                     "lessonIndex": 5,
-                    "stageIndex": 2,
-                    "searchTerm": "400,000",
-                    "gloss": "Wiped Crown debt & exposed Pacific; Publicly enraged King Philip II.",
+                    "stageIndex": 3,
+                    "searchTerm": "Portugal",
+                    "gloss": "Philip II seized Portugal 1580; Elizabeth knighted Drake 1581.",
                     "children": [
                       {
                         "id": "kt2_2_s2_a1_t1",
                         "tier": 5,
-                        "label": "Wiped Crown debt & exposed Pacific",
+                        "label": "Philip II seized Portugal 1580",
                         "lessonIndex": 5,
-                        "stageIndex": 2,
-                        "searchTerm": "400,000",
-                        "gloss": "Wiped Crown debt & exposed Pacific"
+                        "stageIndex": 3,
+                        "searchTerm": "Portugal",
+                        "gloss": "Philip II seized Portugal 1580"
                       },
                       {
                         "id": "kt2_2_s2_a1_t2",
                         "tier": 5,
-                        "label": "Publicly enraged King Philip II",
-                        "lessonIndex": 5,
-                        "stageIndex": 2,
-                        "searchTerm": "400,000",
-                        "gloss": "Publicly enraged King Philip II"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_2_s2_c1",
-                    "tier": 4,
-                    "tag": "Counter",
-                    "label": "Did Not Trigger Open War in 1580",
-                    "lessonIndex": 5,
-                    "stageIndex": 3,
-                    "searchTerm": "Portugal",
-                    "gloss": "Philip annexed Portugal during 1580; War waited until 1585 Dutch troops.",
-                    "children": [
-                      {
-                        "id": "kt2_2_s2_c1_t1",
-                        "tier": 5,
-                        "label": "Philip annexed Portugal during 1580",
+                        "label": "Elizabeth knighted Drake 1581",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "Portugal",
-                        "gloss": "Philip annexed Portugal during 1580"
-                      },
-                      {
-                        "id": "kt2_2_s2_c1_t2",
-                        "tier": 5,
-                        "label": "War waited until 1585 Dutch troops",
-                        "lessonIndex": 5,
-                        "stageIndex": 3,
-                        "searchTerm": "Portugal",
-                        "gloss": "War waited until 1585 Dutch troops"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "id": "kt2_2_s3",
-                "tier": 3,
-                "label": "1581 Knighthood & Joinville",
-                "dateChip": "1581–85",
-                "lessonIndex": 5,
-                "stageIndex": 4,
-                "searchTerm": "Treaty of Joinville",
-                "gloss": "Drake’s 1581 knighthood, Parma’s Dutch reconquests, and the 1584 Treaty of Joinville destroyed indirect diplomacy with Madrid.",
-                "children": [
-                  {
-                    "id": "kt2_2_s3_f1",
-                    "tier": 4,
-                    "tag": "Feature",
-                    "label": "1581 Golden Hind Sword & Aid",
-                    "lessonIndex": 5,
-                    "stageIndex": 3,
-                    "searchTerm": "Golden Hind",
-                    "gloss": "Knighted Drake aboard Golden Hind 1581; Backed Dutch Protestant rebels.",
-                    "children": [
-                      {
-                        "id": "kt2_2_s3_f1_t1",
-                        "tier": 5,
-                        "label": "Knighted Drake aboard Golden Hind 1581",
-                        "lessonIndex": 5,
-                        "stageIndex": 3,
-                        "searchTerm": "Golden Hind",
-                        "gloss": "Knighted Drake aboard Golden Hind 1581"
-                      },
-                      {
-                        "id": "kt2_2_s3_f1_t2",
-                        "tier": 5,
-                        "label": "Funded Dutch rebels & anti-Spanish allies",
-                        "lessonIndex": 5,
-                        "stageIndex": 3,
-                        "searchTerm": "Golden Hind",
-                        "gloss": "Funded Dutch rebels & anti-Spanish allies"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_2_s3_w1",
-                    "tier": 4,
-                    "tag": "Why",
-                    "label": "Orange Killed & Joinville Signed",
-                    "lessonIndex": 5,
-                    "stageIndex": 4,
-                    "searchTerm": "Treaty of Joinville",
-                    "gloss": "William of Orange assassinated July 1584; Dec 1584 Franco-Spanish Catholic pact.",
-                    "children": [
-                      {
-                        "id": "kt2_2_s3_w1_t1",
-                        "tier": 5,
-                        "label": "William of Orange assassinated July 1584",
-                        "lessonIndex": 5,
-                        "stageIndex": 4,
-                        "searchTerm": "Treaty of Joinville",
-                        "gloss": "William of Orange assassinated July 1584"
-                      },
-                      {
-                        "id": "kt2_2_s3_w1_t2",
-                        "tier": 5,
-                        "label": "Dec 1584 Franco-Spanish Catholic pact",
-                        "lessonIndex": 5,
-                        "stageIndex": 4,
-                        "searchTerm": "Treaty of Joinville",
-                        "gloss": "Dec 1584 Franco-Spanish Catholic pact"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_2_s3_a1",
-                    "tier": 4,
-                    "tag": "Agree",
-                    "label": "→ Parma’s Siege Forced 1585 Nonsuch Pact",
-                    "lessonIndex": 5,
-                    "stageIndex": 4,
-                    "searchTerm": "Duke of Parma",
-                    "gloss": "Duke of Parma besieged Antwerp; Forced direct English Dutch intervention.",
-                    "children": [
-                      {
-                        "id": "kt2_2_s3_a1_t1",
-                        "tier": 5,
-                        "label": "Duke of Parma besieged Antwerp",
-                        "lessonIndex": 5,
-                        "stageIndex": 4,
-                        "searchTerm": "Duke of Parma",
-                        "gloss": "Duke of Parma besieged Antwerp"
-                      },
-                      {
-                        "id": "kt2_2_s3_a1_t2",
-                        "tier": 5,
-                        "label": "Forced direct English Dutch intervention",
-                        "lessonIndex": 5,
-                        "stageIndex": 4,
-                        "searchTerm": "Duke of Parma",
-                        "gloss": "Forced direct English Dutch intervention"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_2_s3_c1",
-                    "tier": 4,
-                    "tag": "Counter",
-                    "label": "Indirect Diplomacy Collapsed 1584",
-                    "lessonIndex": 5,
-                    "stageIndex": 3,
-                    "searchTerm": "William of Orange",
-                    "gloss": "William of Orange killed 1584; Left military troops as last resort.",
-                    "children": [
-                      {
-                        "id": "kt2_2_s3_c1_t1",
-                        "tier": 5,
-                        "label": "William of Orange killed July 1584",
-                        "lessonIndex": 5,
-                        "stageIndex": 3,
-                        "searchTerm": "William of Orange",
-                        "gloss": "William of Orange killed July 1584"
-                      },
-                      {
-                        "id": "kt2_2_s3_c1_t2",
-                        "tier": 5,
-                        "label": "Left military troops as last resort",
-                        "lessonIndex": 5,
-                        "stageIndex": 3,
-                        "searchTerm": "William of Orange",
-                        "gloss": "Left military troops as last resort"
+                        "searchTerm": "Francis Drake",
+                        "gloss": "Elizabeth knighted Drake 1581"
                       }
                     ]
                   }
@@ -2506,46 +2314,46 @@
             "dateChip": "1585–88",
             "lessonIndex": 6,
             "stageIndex": 0,
-            "searchTerm": "Cadiz",
-            "gloss": "16m Essay Lens: Treaty of Nonsuch & Robert Dudley’s Dutch intervention vs Francis Drake’s 1587 Cadiz raid in shaping war with Spain.",
+            "searchTerm": "outbreak of war",
+            "gloss": "Causes of deteriorating relations with Spain: English direct involvement in the Netherlands, the actions of Robert Dudley, and Drake’s raid on Cadiz.",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "Treaty of Nonsuch & Netherlands",
-                "dateChip": "Aug 1585",
+                "label": "Direct Involvement in Netherlands",
+                "dateChip": "1585–87",
                 "lessonIndex": 6,
                 "stageIndex": 0,
-                "searchTerm": "Treaty of Nonsuch",
-                "gloss": "Causes of deteriorating relations with Spain peaked through English direct involvement in the Netherlands under the 1585 Treaty of Nonsuch.",
+                "searchTerm": "English direct involvement in the Netherlands",
+                "gloss": "August 1585 Treaty of Nonsuch pledged 7,400 soldiers under Robert Dudley; clashing aims and limited gains yet Ostend held.",
                 "children": [
                   {
                     "id": "kt2_3_s1_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "7,400 Soldiers Under Robert Dudley",
-                    "lessonIndex": 5,
-                    "stageIndex": 4,
+                    "label": "Treaty of Nonsuch (Aug 1585)",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
                     "searchTerm": "Treaty of Nonsuch",
-                    "gloss": "Promised 7,400 soldiers Aug 1585; Philip seized English merchant ships.",
+                    "gloss": "Sent 7,400 troops under Dudley; Philip II seized English ships.",
                     "children": [
                       {
                         "id": "kt2_3_s1_f1_t1",
                         "tier": 5,
-                        "label": "Promised 7,400 soldiers Aug 1585",
-                        "lessonIndex": 5,
-                        "stageIndex": 4,
+                        "label": "Sent 7,400 troops under Dudley",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
                         "searchTerm": "Treaty of Nonsuch",
-                        "gloss": "Promised 7,400 soldiers Aug 1585"
+                        "gloss": "Sent 7,400 troops under Dudley"
                       },
                       {
                         "id": "kt2_3_s1_f1_t2",
                         "tier": 5,
-                        "label": "Philip seized English merchant ships",
-                        "lessonIndex": 5,
-                        "stageIndex": 4,
+                        "label": "Philip II seized English ships",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
                         "searchTerm": "Treaty of Nonsuch",
-                        "gloss": "Philip seized English merchant ships"
+                        "gloss": "Philip II seized English ships"
                       }
                     ]
                   },
@@ -2553,59 +2361,29 @@
                     "id": "kt2_3_s1_w1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Prevent Total Dutch Defeat by Parma",
+                    "label": "Actions of Robert Dudley",
                     "lessonIndex": 6,
-                    "stageIndex": 0,
-                    "searchTerm": "Treaty of Nonsuch",
-                    "gloss": "Antwerp fell to Parma Aug 1585; Joinville left Protestant England isolated.",
+                    "stageIndex": 1,
+                    "searchTerm": "Robert Dudley",
+                    "gloss": "Accepted Governor-General 1586; Clashing aims starved troops of pay.",
                     "children": [
                       {
                         "id": "kt2_3_s1_w1_t1",
                         "tier": 5,
-                        "label": "Antwerp fell to Parma Aug 1585",
+                        "label": "Accepted Governor-General 1586",
                         "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Treaty of Nonsuch",
-                        "gloss": "Antwerp fell to Parma Aug 1585"
+                        "stageIndex": 1,
+                        "searchTerm": "Governor-General",
+                        "gloss": "Accepted Governor-General 1586"
                       },
                       {
                         "id": "kt2_3_s1_w1_t2",
                         "tier": 5,
-                        "label": "Joinville left Protestant England isolated",
+                        "label": "Clashing aims starved troops",
                         "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Treaty of Nonsuch",
-                        "gloss": "Joinville left Protestant England isolated"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_3_s1_a1",
-                    "tier": 4,
-                    "tag": "Agree",
-                    "label": "→ Nonsuch Triggered Open War With Spain",
-                    "lessonIndex": 6,
-                    "stageIndex": 0,
-                    "searchTerm": "Duke of Parma",
-                    "gloss": "Philip II seized English ships Oct; Madrid began building invasion Armada.",
-                    "children": [
-                      {
-                        "id": "kt2_3_s1_a1_t1",
-                        "tier": 5,
-                        "label": "Philip II seized English ships Oct",
-                        "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Duke of Parma",
-                        "gloss": "Philip II seized English ships Oct"
-                      },
-                      {
-                        "id": "kt2_3_s1_a1_t2",
-                        "tier": 5,
-                        "label": "Madrid began building invasion Armada",
-                        "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Duke of Parma",
-                        "gloss": "Madrid began building invasion Armada"
+                        "stageIndex": 1,
+                        "searchTerm": "Robert Dudley",
+                        "gloss": "Clashing aims starved troops"
                       }
                     ]
                   },
@@ -2613,159 +2391,27 @@
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Half-Hearted Defensive War Aims",
+                    "label": "Limited Gains Yet Ostend Held",
                     "lessonIndex": 6,
-                    "stageIndex": 0,
+                    "stageIndex": 2,
                     "searchTerm": "Ostend",
-                    "gloss": "Still hoped for Spanish compromise; Underfunded siege guns & soldier pay.",
+                    "gloss": "Outnumbered by Parma; Garrisons kept Ostend out of Spanish hands.",
                     "children": [
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Still hoped for Spanish compromise",
+                        "label": "Outnumbered by Duke of Parma",
                         "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Ostend",
-                        "gloss": "Still hoped for Spanish compromise"
+                        "stageIndex": 2,
+                        "searchTerm": "Duke of Parma",
+                        "gloss": "Outnumbered by Duke of Parma"
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Underfunded siege guns & soldier pay",
-                        "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Ostend",
-                        "gloss": "Underfunded siege guns & soldier pay"
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "id": "kt2_3_s2",
-                "tier": 3,
-                "label": "Robert Dudley's Dutch Campaign",
-                "dateChip": "1585–87",
-                "lessonIndex": 6,
-                "stageIndex": 1,
-                "searchTerm": "Robert Dudley",
-                "gloss": "The actions of Robert Dudley, Earl of Leicester, in the Netherlands strained Anglo-Dutch trust yet denied Parma deep-water ports.",
-                "children": [
-                  {
-                    "id": "kt2_3_s2_f1",
-                    "tier": 4,
-                    "tag": "Feature",
-                    "label": "Governor-General & Clashing Aims",
-                    "lessonIndex": 6,
-                    "stageIndex": 1,
-                    "searchTerm": "Governor-General",
-                    "gloss": "Dudley took Governor-General 1586; Elizabeth starved troops of funds.",
-                    "children": [
-                      {
-                        "id": "kt2_3_s2_f1_t1",
-                        "tier": 5,
-                        "label": "Dudley took Governor-General Jan 1586",
-                        "lessonIndex": 6,
-                        "stageIndex": 1,
-                        "searchTerm": "Governor-General",
-                        "gloss": "Dudley took Governor-General Jan 1586"
-                      },
-                      {
-                        "id": "kt2_3_s2_f1_t2",
-                        "tier": 5,
-                        "label": "Clashing aims starved troops of pay",
-                        "lessonIndex": 6,
-                        "stageIndex": 1,
-                        "searchTerm": "Governor-General",
-                        "gloss": "Clashing aims starved troops of pay"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_3_s2_w1",
-                    "tier": 4,
-                    "tag": "Why",
-                    "label": "Starved of Crown Pay & Supplies",
-                    "lessonIndex": 6,
-                    "stageIndex": 0,
-                    "searchTerm": "Governor-General",
-                    "gloss": "Furious title implied deposing Philip; Withheld pay from hungry garrisons.",
-                    "children": [
-                      {
-                        "id": "kt2_3_s2_w1_t1",
-                        "tier": 5,
-                        "label": "Furious title implied deposing Philip",
-                        "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Governor-General",
-                        "gloss": "Furious title implied deposing Philip"
-                      },
-                      {
-                        "id": "kt2_3_s2_w1_t2",
-                        "tier": 5,
-                        "label": "Withheld pay from hungry garrisons",
-                        "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Governor-General",
-                        "gloss": "Withheld pay from hungry garrisons"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_3_s2_a1",
-                    "tier": 4,
-                    "tag": "Agree",
-                    "label": "Held Deep-Water Port of Ostend",
-                    "lessonIndex": 6,
-                    "stageIndex": 0,
-                    "searchTerm": "Ostend",
-                    "gloss": "Slowed Parma’s coastal conquest; Denied Spain deep-water Ostend harbour.",
-                    "children": [
-                      {
-                        "id": "kt2_3_s2_a1_t1",
-                        "tier": 5,
-                        "label": "Slowed Parma’s coastal conquest",
-                        "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Ostend",
-                        "gloss": "Slowed Parma’s coastal conquest"
-                      },
-                      {
-                        "id": "kt2_3_s2_a1_t2",
-                        "tier": 5,
-                        "label": "Denied Spain deep-water Ostend harbour",
-                        "lessonIndex": 6,
-                        "stageIndex": 0,
-                        "searchTerm": "Ostend",
-                        "gloss": "Denied Spain deep-water Ostend harbour"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_3_s2_c1",
-                    "tier": 4,
-                    "tag": "Counter",
-                    "label": "Defections Hurt Trust, Ostend Held",
-                    "lessonIndex": 6,
-                    "stageIndex": 1,
-                    "searchTerm": "Ostend",
-                    "gloss": "Officer defections shocked Dutch; Yet Dudley denied Parma deep-water Ostend.",
-                    "children": [
-                      {
-                        "id": "kt2_3_s2_c1_t1",
-                        "tier": 5,
-                        "label": "Officer defections shocked Dutch allies",
-                        "lessonIndex": 6,
-                        "stageIndex": 1,
-                        "searchTerm": "Ostend",
-                        "gloss": "Officer defections shocked Dutch allies"
-                      },
-                      {
-                        "id": "kt2_3_s2_c1_t2",
-                        "tier": 5,
                         "label": "Garrisons held deep-water Ostend",
                         "lessonIndex": 6,
-                        "stageIndex": 1,
+                        "stageIndex": 2,
                         "searchTerm": "Ostend",
                         "gloss": "Garrisons held deep-water Ostend"
                       }
@@ -2774,132 +2420,72 @@
                 ]
               },
               {
-                "id": "kt2_3_s3",
+                "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "Drake's Raid on Cadiz, April 1587",
-                "dateChip": "Apr 1587",
+                "label": "Drake & the Raid on Cadiz",
+                "dateChip": "1587–88",
                 "lessonIndex": 6,
-                "stageIndex": 2,
+                "stageIndex": 3,
                 "searchTerm": "Cadiz",
-                "gloss": "Francis Drake led the raid on Cadiz — 'Singeing the King of Spain's beard' — destroying 30 ships and naval stores.",
+                "gloss": "Drake’s April 1587 raid on Cadiz — “Singeing the King of Spain’s beard” — destroyed 30 ships and delayed the Armada by one year.",
                 "children": [
                   {
-                    "id": "kt2_3_s3_f1",
+                    "id": "kt2_3_s2_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "30 Ships & Naval Stores Destroyed",
+                    "label": "30 Ships & Stores Destroyed",
                     "lessonIndex": 6,
-                    "stageIndex": 2,
+                    "stageIndex": 3,
                     "searchTerm": "Cadiz",
-                    "gloss": "Destroyed 30 vessels inside Cadiz; Raided Spanish coastal shipping.",
+                    "gloss": "Struck Cadiz April 1587; Raided coastal ports and treasure ships.",
                     "children": [
                       {
-                        "id": "kt2_3_s3_f1_t1",
+                        "id": "kt2_3_s2_f1_t1",
                         "tier": 5,
-                        "label": "Burned 30 vessels inside Cadiz",
+                        "label": "Burned 30 ships in Cadiz",
                         "lessonIndex": 6,
-                        "stageIndex": 2,
+                        "stageIndex": 3,
                         "searchTerm": "Cadiz",
-                        "gloss": "Burned 30 vessels inside Cadiz"
+                        "gloss": "Burned 30 ships in Cadiz"
                       },
                       {
-                        "id": "kt2_3_s3_f1_t2",
+                        "id": "kt2_3_s2_f1_t2",
                         "tier": 5,
-                        "label": "Destroyed seasoned staves at Sagres",
+                        "label": "Destroyed vital naval stores",
                         "lessonIndex": 6,
-                        "stageIndex": 2,
-                        "searchTerm": "Cadiz",
-                        "gloss": "Destroyed seasoned staves at Sagres"
+                        "stageIndex": 3,
+                        "searchTerm": "Singeing the King",
+                        "gloss": "Destroyed vital naval stores"
                       }
                     ]
                   },
                   {
-                    "id": "kt2_3_s3_w1",
-                    "tier": 4,
-                    "tag": "Why",
-                    "label": "Disrupt Invasion Fleet Assembly",
-                    "lessonIndex": 6,
-                    "stageIndex": 2,
-                    "searchTerm": "Singeing the King",
-                    "gloss": "Walsingham spies tracked Spanish fleet; Struck warships before fleet united.",
-                    "children": [
-                      {
-                        "id": "kt2_3_s3_w1_t1",
-                        "tier": 5,
-                        "label": "Walsingham spies tracked Spanish fleet",
-                        "lessonIndex": 6,
-                        "stageIndex": 2,
-                        "searchTerm": "Singeing the King",
-                        "gloss": "Walsingham spies tracked Spanish fleet"
-                      },
-                      {
-                        "id": "kt2_3_s3_w1_t2",
-                        "tier": 5,
-                        "label": "Struck warships before fleet united",
-                        "lessonIndex": 6,
-                        "stageIndex": 2,
-                        "searchTerm": "Singeing the King",
-                        "gloss": "Struck warships before fleet united"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_3_s3_a1",
+                    "id": "kt2_3_s2_a1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "→ Delayed Armada to 1588",
+                    "label": "Delayed Armada to 1588",
                     "lessonIndex": 6,
-                    "stageIndex": 3,
-                    "searchTerm": "Cadiz",
-                    "gloss": "Bought England twelve months preparation; Forced Spain to defend its coast.",
+                    "stageIndex": 4,
+                    "searchTerm": "Spanish Armada",
+                    "gloss": "Spain paused fleet building; England gained twelve months to prepare.",
                     "children": [
                       {
-                        "id": "kt2_3_s3_a1_t1",
+                        "id": "kt2_3_s2_a1_t1",
                         "tier": 5,
-                        "label": "Bought England twelve months defence",
+                        "label": "Spain paused Armada building",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
-                        "searchTerm": "Cadiz",
-                        "gloss": "Bought England twelve months defence"
+                        "stageIndex": 4,
+                        "searchTerm": "outbreak of war",
+                        "gloss": "Spain paused Armada building"
                       },
                       {
-                        "id": "kt2_3_s3_a1_t2",
+                        "id": "kt2_3_s2_a1_t2",
                         "tier": 5,
-                        "label": "Spain paused fleet to defend coast",
+                        "label": "England gained twelve months",
                         "lessonIndex": 6,
-                        "stageIndex": 3,
-                        "searchTerm": "Cadiz",
-                        "gloss": "Spain paused fleet to defend coast"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_3_s3_c1",
-                    "tier": 4,
-                    "tag": "Counter",
-                    "label": "Slowed Rather Than Stopped Spain",
-                    "lessonIndex": 6,
-                    "stageIndex": 3,
-                    "searchTerm": "Medina Sidonia",
-                    "gloss": "Funded by silver & Sixtus V; 130 ships still sailed May 1588.",
-                    "children": [
-                      {
-                        "id": "kt2_3_s3_c1_t1",
-                        "tier": 5,
-                        "label": "Funded by silver & Sixtus V",
-                        "lessonIndex": 6,
-                        "stageIndex": 3,
-                        "searchTerm": "Medina Sidonia",
-                        "gloss": "Funded by silver & Sixtus V"
-                      },
-                      {
-                        "id": "kt2_3_s3_c1_t2",
-                        "tier": 5,
-                        "label": "130 ships still sailed May 1588",
-                        "lessonIndex": 6,
-                        "stageIndex": 3,
-                        "searchTerm": "Medina Sidonia",
-                        "gloss": "130 ships still sailed May 1588"
+                        "stageIndex": 4,
+                        "searchTerm": "Spanish Armada",
+                        "gloss": "England gained twelve months"
                       }
                     ]
                   }

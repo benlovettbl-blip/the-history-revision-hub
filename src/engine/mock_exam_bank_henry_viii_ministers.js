@@ -144,16 +144,16 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
         "type": "4-Mark Two Features",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of the legatine court held at Blackfriars in summer 1529.",
+        "questionText": "Describe two features of Pope Clement VII’s opposition to Henry VIII’s request for an annulment (1527–29).",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "One feature of the Blackfriars legatine court was Queen Catherine of Aragon’s dramatic public appeal on 21 June 1529. Kneeling directly before Henry VIII, Catherine swore she had come to their marriage an untouched virgin, rejected Wolsey as an impartial judge, appealed her case to Rome, and walked out.<br><br>A second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529. Following secret orders from Habsburg-dominated Pope Clement VII, Campeggio suspended Blackfriars to match Rome’s summer holiday recess, enabling Clement to revoke Henry’s case permanently to Rome.",
+        "modelAnswer": "One feature of Pope Clement VII’s opposition was his deliberate diplomatic stalling over the 1529 legatine court in London. Bound by imperial pressure after Charles V’s troops sacked Rome in 1527, Clement sent aged Cardinal Campeggio with secret instructions to delay judgment rather than rule in Henry VIII’s favour.<br><br>A second feature was Clement’s decision to suspend the English proceedings and revoke the case permanently to Rome in July 1529. Following Queen Catherine’s formal appeal and the June 1529 Treaty of Barcelona between Pope and Emperor, Campeggio adjourned the court for summer recess so Clement could keep final papal authority.",
         "model_tiers": {
           "tier_2m": {
             "title": "2/4 Unsupported Features",
             "score": "2 / 4 Marks",
             "level": "AO1 (1 Mark Per Unsupported Feature)",
-            "text": "One feature of the Blackfriars legatine court was Queen Catherine of Aragon’s dramatic public appeal on 21 June 1529.<br><br>A second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529.",
+            "text": "One feature of Pope Clement VII’s opposition was deliberately stalling the 1529 annulment proceedings in London.<br><br>A second feature was revoking Henry VIII’s annulment case permanently back to papal jurisdiction in Rome.",
             "verdict": "2/4 marks — Names two valid features clearly; add one specific supporting fact to each feature for 4/4."
           },
           "tier_4m": {
@@ -161,7 +161,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "score": "4 / 4 Marks",
             "level": "AO1 Full Marks (2 Supported Features)",
             "badge": "Edexcel Benchmark",
-            "text": "One feature of the Blackfriars legatine court was Queen Catherine of Aragon’s dramatic public appeal on 21 June 1529. Kneeling directly before Henry VIII, Catherine swore she had come to their marriage an untouched virgin, rejected Wolsey as an impartial judge, appealed her case to Rome, and walked out.<br><br>A second feature was Cardinal Campeggio’s deliberate stalling and sudden adjournment on 30 July 1529. Following secret orders from Habsburg-dominated Pope Clement VII, Campeggio suspended Blackfriars to match Rome’s summer holiday recess, enabling Clement to revoke Henry’s case permanently to Rome.",
+            "text": "One feature of Pope Clement VII’s opposition was his deliberate diplomatic stalling over the 1529 legatine court in London. Bound by imperial pressure after Charles V’s troops sacked Rome in 1527, Clement sent aged Cardinal Campeggio with secret instructions to delay judgment rather than rule in Henry VIII’s favour.<br><br>A second feature was Clement’s decision to suspend the English proceedings and revoke the case permanently to Rome in July 1529. Following Queen Catherine’s formal appeal and the June 1529 Treaty of Barcelona between Pope and Emperor, Campeggio adjourned the court for summer recess so Clement could keep final papal authority.",
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 historical detail."
           }
         },
@@ -179,16 +179,16 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
         "type": "4-Mark Two Features",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of the Act in Restraint of Appeals (March 1533).",
+        "questionText": "Describe two features of Cromwell’s handling of the king’s annulment (1529–34).",
         "stimulus": [],
         "sourceExtract": "",
-        "modelAnswer": "One feature of the Act in Restraint of Appeals was its famous constitutional preamble declaring ‘this realm of England is an empire’. Drafted by Thomas Cromwell, it asserted from ancient chronicles that Henry VIII wore an imperial crown and answered to no foreign earthly authority beneath God.<br><br>A second feature was outlawing all legal appeals to the Pope in Rome over marriage, wills, and tithes. Giving English Church courts final jurisdiction allowed newly appointed Archbishop Thomas Cranmer to annul Henry’s marriage to Catherine at Dunstable in May 1533.",
+        "modelAnswer": "One feature of Cromwell’s handling of the king’s annulment was using Parliament’s 1533 Act in Restraint of Appeals, which famously declared ‘this realm of England is an empire’. Drafted by Cromwell, it asserted from ancient chronicles that Henry VIII answered to no foreign earthly authority beneath God.<br><br>A second feature was outlawing all legal appeals to the Pope in Rome over marriage, wills, and tithes. Giving English Church courts final jurisdiction allowed newly appointed Archbishop Thomas Cranmer to annul Henry’s marriage to Catherine at Dunstable in May 1533.",
         "model_tiers": {
           "tier_2m": {
             "title": "2/4 Unsupported Features",
             "score": "2 / 4 Marks",
             "level": "AO1 (1 Mark Per Unsupported Feature)",
-            "text": "One feature of the Act in Restraint of Appeals was its famous constitutional preamble declaring ‘this realm of England is an empire’.<br><br>A second feature was outlawing all legal appeals to the Pope in Rome over marriage, wills, and tithes.",
+            "text": "One feature of Cromwell’s handling of the annulment was drafting parliamentary law declaring England to be an independent empire.<br><br>A second feature was outlawing all legal appeals to the Pope in Rome over marriage, wills, and tithes.",
             "verdict": "2/4 marks — Names two valid features clearly; add one specific supporting fact to each feature for 4/4."
           },
           "tier_4m": {
@@ -196,7 +196,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "score": "4 / 4 Marks",
             "level": "AO1 Full Marks (2 Supported Features)",
             "badge": "Edexcel Benchmark",
-            "text": "One feature of the Act in Restraint of Appeals was its famous constitutional preamble declaring ‘this realm of England is an empire’. Drafted by Thomas Cromwell, it asserted from ancient chronicles that Henry VIII wore an imperial crown and answered to no foreign earthly authority beneath God.<br><br>A second feature was outlawing all legal appeals to the Pope in Rome over marriage, wills, and tithes. Giving English Church courts final jurisdiction allowed newly appointed Archbishop Thomas Cranmer to annul Henry’s marriage to Catherine at Dunstable in May 1533.",
+            "text": "One feature of Cromwell’s handling of the king’s annulment was using Parliament’s 1533 Act in Restraint of Appeals, which famously declared ‘this realm of England is an empire’. Drafted by Cromwell, it asserted from ancient chronicles that Henry VIII answered to no foreign earthly authority beneath God.<br><br>A second feature was outlawing all legal appeals to the Pope in Rome over marriage, wills, and tithes. Giving English Church courts final jurisdiction allowed newly appointed Archbishop Thomas Cranmer to annul Henry’s marriage to Catherine at Dunstable in May 1533.",
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 historical detail."
           }
         },
@@ -214,7 +214,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why Henry VIII’s marriage to Jane Seymour (1536–37) strengthened the Tudor monarchy.",
+        "questionText": "Explain why Henry VIII’s marriage to Jane Seymour (1536–37) strengthened the monarchy.",
         "stimulus": [
           "The birth of Prince Edward (October 1537)",
           "Court harmony and Lady Mary"
@@ -304,7 +304,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why Henry VIII agreed to marry Anne of Cleves in October 1539.",
+        "questionText": "Explain why Henry VIII agreed to marry Anne of Cleves in 1539.",
         "stimulus": [
           "The Truce of Nice (1538) and invasion fears",
           "Cromwell’s persuasion and Hans Holbein’s portrait"
@@ -349,7 +349,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
         "type": "4-Mark Two Features",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of the Act of Supremacy passed in November 1534.",
+        "questionText": "Describe two features of the Act of Supremacy (1534).",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature of the November 1534 Act of Supremacy was its unconditional recognition of Henry VIII as ‘the only Supreme Head in earth of the Church of England’. Dropping the 1531 clerical qualification ‘so far as the law of Christ allows’, it permanently severed papal jurisdiction.<br><br>A second feature was transferring full spiritual visitation and disciplinary powers from the Pope to the English Crown. Henry and his successors gained statutory authority to inspect clergy and monasteries, reform abuses, and define and root out heresy.",
@@ -384,7 +384,7 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
         "type": "12-Mark Explain Why",
         "marks": 12,
         "targetMins": 18,
-        "questionText": "Explain why opposition inside England to the Break with Rome was relatively limited before October 1536.",
+        "questionText": "Explain why opposition inside England to the Break with Rome was relatively limited before 1536.",
         "stimulus": [
           "Oaths, the Treason Act (1534), and high-profile executions",
           "Continuity in everyday parish church services"

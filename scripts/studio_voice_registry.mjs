@@ -262,6 +262,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   richard_and_john: 'female_historian',
   aqa_germany: 'female_historian',
   aqa_america_opportunity: 'female_historian',
+  aqa_conflict_ww1: 'female_historian',
   aqa_conflict_interwar: 'male_historian',
   aqa_cold_war: 'male_historian',
   aqa_health_people: 'female_historian',

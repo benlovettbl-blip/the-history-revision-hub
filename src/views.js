@@ -260,6 +260,10 @@ export function renderDashboard() {
       paperBadge: 'Paper 1A • Period Study',
       stageLabel: 'AQA Paper 1 (Sec A)',
     },
+    aqa_conflict_ww1: {
+      paper: '8145/1B/A',
+      stageLabel: 'AQA Paper 1 (Sec B)',
+    },
     aqa_conflict_interwar: {
       paper: '8145/1B/B',
       stage: 'aqa-gcse',
@@ -3356,6 +3360,11 @@ const AQA_PORTAL_UNITS = {
     paperName: 'Paper 1 Section A (AD): America, 1920–1973: Opportunity and inequality',
     searchHint: 'Select GCSE History (8145) → Paper 1 Section A (AD: America, 1920–1973) for Question Papers, Interpretations Booklets, and Mark Schemes.',
   },
+  aqa_conflict_ww1: {
+    paperCode: '8145/1B/A',
+    paperName: 'Paper 1 Section B (BA): Conflict and tension: The First World War, 1894–1918',
+    searchHint: 'Select GCSE History (8145) → Paper 1 Section B (BA: First World War, 1894–1918) for Question Papers, Sources Booklets, and Mark Schemes.',
+  },
   aqa_conflict_interwar: {
     paperCode: '8145/1B/B',
     paperName: 'Paper 1 Section B (BB): Conflict and tension: The inter-war years, 1918–1939',
@@ -3637,11 +3646,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '40 Marks (0 SPaG)';
     pacingSummary =
       'Section A Duration: 60 mins &bull; Q1–Q3 Interpretations A &amp; B (16m) &bull; Q4 Describe (4m) &bull; Q5 In What Ways (8m) &bull; Q6 Two-Bullet Essay (12m, 0 SPaG)';
-  } else if (unitId === 'aqa_conflict_interwar' || unitId === 'aqa_cold_war') {
+  } else if (unitId === 'aqa_conflict_ww1' || unitId === 'aqa_conflict_interwar' || unitId === 'aqa_cold_war') {
     specTitle = unitId === 'aqa_cold_war'
       ? 'AQA Paper 1 Sec B (BC): Conflict and tension between East and West, 1945–1972'
-      : 'AQA Paper 1 Sec B (BB): Conflict and tension: The inter-war years, 1918–1939';
-    specPaperRef = unitId === 'aqa_cold_war' ? '8145/1B/C' : '8145/1B/B';
+      : unitId === 'aqa_conflict_ww1'
+        ? 'AQA Paper 1 Sec B (BA): Conflict and tension: The First World War, 1894–1918'
+        : 'AQA Paper 1 Sec B (BB): Conflict and tension: The inter-war years, 1918–1939';
+    specPaperRef = unitId === 'aqa_cold_war' ? '8145/1B/C' : unitId === 'aqa_conflict_ww1' ? '8145/1B/A' : '8145/1B/B';
     defaultTime = '60 Minutes';
     defaultMarks = '40 Marks + 4 SPaG';
     pacingSummary =

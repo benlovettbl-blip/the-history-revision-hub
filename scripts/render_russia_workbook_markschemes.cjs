@@ -565,8 +565,7 @@ async function compileAll() {
       await page.evaluateHandle('document.fonts.ready');
 
       const pdfPath = path.join(PDFS_DIR, `russia_soviet_union_workbook_markscheme_${ktId}.pdf`);
-      await page.pdf({
-        path: pdfPath,
+      const pdfBuf = await page.pdf({
         format: 'A4',
         printBackground: true,
         margin: { top: '12mm', bottom: '12mm', left: '12mm', right: '12mm' },
@@ -578,6 +577,10 @@ async function compileAll() {
           '<span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span>' +
           '</div>',
       });
+      const tmpPdf = pdfPath + '.tmp';
+      fs.writeFileSync(tmpPdf, pdfBuf);
+      try { fs.unlinkSync(pdfPath); } catch {}
+      fs.renameSync(tmpPdf, pdfPath);
       await page.close();
 
       const parsed = await pdfParse(fs.readFileSync(pdfPath));
@@ -605,7 +608,10 @@ async function compileAll() {
       }
       const masterPdfBytes = await merged.save({ useObjectStreams: true });
       const masterPdfPath = path.join(PDFS_DIR, 'russia_soviet_union_workbook_markscheme_MASTER.pdf');
-      fs.writeFileSync(masterPdfPath, masterPdfBytes);
+      const tmpMaster = masterPdfPath + '.tmp';
+      fs.writeFileSync(tmpMaster, masterPdfBytes);
+      try { fs.unlinkSync(masterPdfPath); } catch {}
+      fs.renameSync(tmpMaster, masterPdfPath);
       const parsedMaster = await pdfParse(fs.readFileSync(masterPdfPath));
       const mb = (fs.statSync(masterPdfPath).size / (1024 * 1024)).toFixed(2);
       console.log(`✅ Compiled MASTER Mark Scheme: ${parsedMaster.numpages} pages (${mb} MiB)`);

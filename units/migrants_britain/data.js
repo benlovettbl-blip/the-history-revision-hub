@@ -2762,7 +2762,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (Medieval Booklet)",
-            "question": "3. Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed Lombard and Hanseatic merchants (c1270–1500). [4 marks]",
+            "question": "3. Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed other European traders and craftsmen (c1270–1500). [4 marks]",
             "prompt": "Identify ONE clear similarity and support it with specific historical evidence from BOTH periods.",
             "examiner_tip": "Never list multiple vague points: 1 valid similarity + specific factual detail from Period 1 + specific factual detail from Period 2 = full 4/4 marks.",
             "model": "<p>One clear similarity was the monarchy’s urgent need for royal finance and customs income. Around 1070, King William I invited Jewish financiers from Rouen because Christian usury bans prevented English subjects from lending cash at interest to fund castles and cathedrals. Similarly, between the 1270s and 1474 Kings Edward I, Edward III, and Edward IV granted charters to Italian Lombard bankers and German Hanseatic Steelyard merchants so the Crown could borrow large war loans and collect higher wool and cloth customs duties.</p>",
@@ -4195,7 +4195,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (Medieval Booklet)",
-            "question": "3. Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of Hanseatic merchants in the fifteenth century. [4 marks]",
+            "question": "3. Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of other European traders and craftsmen in the fourteenth and fifteenth centuries. [4 marks]",
             "prompt": "Identify ONE clear difference and support it with specific historical evidence from BOTH periods.",
             "examiner_tip": "Never list multiple vague points: 1 valid difference + specific factual detail from Period 1 + specific factual detail from Period 2 = full 4/4 marks.",
             "model": "<p>One sharp difference was their legal security and long-term treatment by the Crown. Thirteenth-century Jewish communities were classed as direct royal property, taxed into poverty through tallages, barred from lending by the 1275 Statute of Jewry, and expelled completely by Edward I in 1290. By contrast, fifteenth-century German Hanseatic merchants enjoyed diplomatic protection from powerful Baltic trading cities, winning permanent ownership of the London Steelyard and preferential low tariffs under Edward IV’s 1474 Treaty of Utrecht.</p>",
@@ -5702,7 +5702,7 @@ export default {
             "spag_marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (Medieval Booklet)",
-            "question": "5. ‘Economic opportunity was the main reason why Viking migrants settled in York and made Jorvik a success between 866 and 1066.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+            "question": "5. ‘Economic opportunity was the main reason why Viking migrants settled in the city of York between 866 and 1066.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
             "stimulus": [
               "rivers, farmland, and Coppergate trade",
               "Northumbrian civil war and religious cooperation"
@@ -5824,8 +5824,8 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Revision Lab (p. 38)",
             "workbook_source": "capstone",
-            "question": "Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of Lombard bankers in the fourteenth century. [4 marks]",
-            "model": "<p>One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian royal possessions forced to wear yellow badges, barred from moneylending under the 1275 Statute of Jewry, and expelled completely by Edward I in 1290. By contrast, fourteenth-century Italian Lombard bankers shared England’s Catholic faith, received royal posts collecting wool customs duties, and settled permanently around Lombard Street through Letters of Denization.</p>",
+            "question": "Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of other European traders and financiers in the fourteenth century. [4 marks]",
+            "model": "<p>One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian royal possessions forced to wear yellow badges, barred from moneylending under the 1275 Statute of Jewry, and expelled completely by Edward I in 1290. By contrast, other European merchants and bankers—such as fourteenth-century Italian Lombard financiers— shared England’s Catholic faith, received royal posts collecting wool customs duties, and settled permanently around Lombard Street through Letters of Denization.</p>",
             "scaffolding": {
               "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
               "button_label": "Sentence Starters",
@@ -5857,7 +5857,7 @@ export default {
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Direct Comparison Across Both Periods)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian royal possessions forced to wear yellow badges, barred from moneylending under the 1275 Statute of Jewry, and expelled completely by Edward I in 1290. By contrast, fourteenth-century Italian Lombard bankers shared England’s Catholic faith, received royal posts collecting wool customs duties, and settled permanently around Lombard Street through Letters of Denization.</p>",
+                "text": "<p>One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian royal possessions forced to wear yellow badges, barred from moneylending under the 1275 Statute of Jewry, and expelled completely by Edward I in 1290. By contrast, other European merchants and bankers—such as fourteenth-century Italian Lombard financiers— shared England’s Catholic faith, received royal posts collecting wool customs duties, and settled permanently around Lombard Street through Letters of Denization.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
             }
@@ -5871,7 +5871,7 @@ export default {
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 41)",
             "workbook_source": "capstone",
             "question": "Explain one way in which the impact of Viking settlers on medieval England (c800–1066) was different from the impact of Flemish weavers in the fourteenth century. [4 marks]",
-            "model": "<p>One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen broadcloth.</p>",
+            "model": "<p>One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen cloth.</p>",
             "scaffolding": {
               "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
               "button_label": "Sentence Starters",
@@ -5903,7 +5903,7 @@ export default {
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Direct Comparison Across Both Periods)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen broadcloth.</p>",
+                "text": "<p>One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen cloth.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
             }
@@ -5916,7 +5916,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (pp. 42–44)",
             "workbook_source": "capstone",
-            "question": "Explain why York (Jorvik) grew into such an important centre of migration and trade under the Vikings (c866–954). [12 marks]",
+            "question": "Explain why the city of York grew into such an important centre of migration and trade under the Vikings (c866–954). [12 marks]",
             "stimulus": [
               "rivers Ouse and Foss and North Sea trade",
               "craft workshops at Coppergate"
@@ -11638,7 +11638,7 @@ export default {
             "spag_marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (Early Modern Booklet)",
-            "question": "5. ‘Shared Protestant religion was the main reason why Huguenot migrants were welcomed so positively in seventeenth-century England.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+            "question": "5. ‘Protestant sympathy was the main reason why Huguenot migrants were welcomed so positively in seventeenth-century England.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
             "stimulus": [
               "sympathy after the 1685 Revocation and the Royal Bounty",
               "silk weaving and luxury craft skills"
@@ -11760,8 +11760,8 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Revision Lab (p. 38)",
             "workbook_source": "capstone",
-            "question": "Explain one way in which the status of Africans in Tudor England (c1500–1600) was different from the status of Gypsies in Tudor England. [4 marks]",
-            "model": "<p>One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Over 300 Africans in Tudor England—such as royal trumpeter John Blanke, Mary Rose salvage diver Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms. By contrast, Parliament singled out nomadic Romani Gypsies under the Egyptians Acts of 1530 and 1554 for banishment or execution.</p>",
+            "question": "Explain one way in which the experience of migrants from Africa in sixteenth-century England was different from the experience of other minority migrant groups in sixteenth-century England. [4 marks]",
+            "model": "<p>One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Migrants from Africa in sixteenth-century England—such as royal trumpeter John Blanke, Mary Rose salvage diver Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms. By contrast, Parliament singled out nomadic Romani Gypsies under the Egyptians Acts of 1530 and 1554 for banishment or execution.</p>",
             "scaffolding": {
               "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
               "button_label": "Sentence Starters",
@@ -11793,7 +11793,7 @@ export default {
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Direct Comparison Across Both Periods)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Over 300 Africans in Tudor England—such as royal trumpeter John Blanke, Mary Rose salvage diver Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms. By contrast, Parliament singled out nomadic Romani Gypsies under the Egyptians Acts of 1530 and 1554 for banishment or execution.</p>",
+                "text": "<p>One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Migrants from Africa in sixteenth-century England—such as royal trumpeter John Blanke, Mary Rose salvage diver Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms. By contrast, Parliament singled out nomadic Romani Gypsies under the Egyptians Acts of 1530 and 1554 for banishment or execution.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
             }
@@ -16268,7 +16268,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (Industrial & Empire Booklet)",
-            "question": "3. Explain one way in which the experience of migrants in nineteenth-century Liverpool was different from the experience of Viking migrants in medieval York (Jorvik). [4 marks]",
+            "question": "3. Explain one way in which the experience of migrants in nineteenth-century Liverpool was different from the experience of Viking migrants in the city of York (c866–c1066). [4 marks]",
             "prompt": "Identify ONE clear difference and support it with specific historical evidence from BOTH periods.",
             "examiner_tip": "Never list multiple vague points: 1 valid difference + specific factual detail from Period 1 + specific factual detail from Period 2 = full 4/4 marks.",
             "model": "<p>One sharp difference was migrants’ position in local power and housing. In medieval York after 866, Scandinavian Vikings arrived as military conquerors and rulers who governed the city directly, struck royal silver pennies, and lived as prosperous craft masters along streets like Coppergate. By contrast, most migrants arriving in nineteenth-century Liverpool—especially the 300,000 Irish Famine arrivals of 1847 and Kru or lascar seamen—arrived destitute at the bottom of the labour market, crowding into Vauxhall cellars, competing at casual dock stands, and facing 15,000 Poor Law removals.</p>",
@@ -17906,7 +17906,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
             "workbook_source": "capstone",
-            "question": "Explain one way in which the experience of Irish migrants in Victorian Liverpool (c1845–1900) was similar to the experience of Jewish migrants in the East End of London (c1881–1905). [4 marks]",
+            "question": "Explain one way in which the experience of Irish migrants in nineteenth-century Liverpool (c1845–1900) was similar to the experience of Jewish migrants in the East End of London in the late nineteenth century. [4 marks]",
             "model": "<p>One clear similarity was severe urban overcrowding paired with scapegoating for housing and job pressures. In Liverpool after 1845, impoverished Irish families crowded damp Scotland Road cellar dwellings and competed for casual dock shifts amid hostile press stereotypes. Similarly, in Whitechapel and Spitalfields after 1881, Russian Jewish families packed subdivided rookeries and tailoring workshops while the British Brothers’ League blamed them for high ‘key-money’ rents.</p>",
             "scaffolding": {
               "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
@@ -17952,7 +17952,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Revision Lab (p. 38)",
             "workbook_source": "capstone",
-            "question": "Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the Crown in c1550–1700. [4 marks]",
+            "question": "Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the monarchy in c1550–1700. [4 marks]",
             "model": "<p>One major difference lay between active royal regulation versus laissez-faire open borders. Between 1550 and 1700, English monarchs directly intervened through Sandwich’s 1561 Letters Patent, Royal Bounty collections for Huguenots, and the Egyptians Acts targeting Gypsies. By contrast, between 1826 and 1900 Victorian governments enforced zero peacetime passport checks or entry permits, neither granting state refugee subsidies nor deporting political exiles such as Karl Marx or Giuseppe Mazzini.</p>",
             "scaffolding": {
               "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
@@ -22423,7 +22423,7 @@ export default {
             "marks": 12,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (Modern Booklet)",
-            "question": "4. Explain why the Bristol Bus Boycott of 1963 succeeded in ending the colour bar. [12 marks]",
+            "question": "4. Explain why the equal rights campaign in Bristol in the mid-twentieth century (1963) succeeded in ending the colour bar. [12 marks]",
             "stimulus": [
               "Paul Stephenson, Guy Bailey and the West Indian Development Council",
               "support from students, politicians and the media"
@@ -23861,7 +23861,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (Modern Booklet)",
-            "question": "3. Explain one way in which the experience of Ugandan Asian migrants in 1970s Leicester was similar to the experience of Huguenot migrants in late-seventeenth-century Spitalfields. [4 marks]",
+            "question": "3. Explain one way in which the experience of Asian migrants in Leicester from 1945 was similar to the experience of Huguenot migrants in seventeenth-century England. [4 marks]",
             "prompt": "Identify ONE clear similarity and support it with specific historical evidence from BOTH periods.",
             "examiner_tip": "Never list multiple vague points: 1 valid similarity + specific factual detail from Period 1 + specific factual detail from Period 2 = full 4/4 marks.",
             "model": "<p>One striking similarity was how persecuted refugees arriving with few possessions used commercial and craft expertise to regenerate a run-down urban district. After 1685, French Huguenots fleeing Louis XIV turned semi-rural Spitalfields into Europe’s premier silk-weaving district, multiplying English silk exports twentyfold. Similarly, after Idi Amin confiscated their property in 1972, Ugandan Asian families pooled savings and Kampala business skills to rescue Belgrave Road from planned slum demolition—creating Leicester’s prosperous ‘Golden Mile’ of gold, sari, and knitwear firms.</p>",
@@ -23999,7 +23999,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT4 Revision Lab (p. 38)",
             "workbook_source": "capstone",
-            "question": "Explain one way in which the government’s response to Polish migrants after the Second World War (1947) was different from its response to Kenyan Asian citizens in 1968. [4 marks]",
+            "question": "Explain one way in which the government’s response to refugees from Europe after the Second World War (1947) was different from its response to Commonwealth citizens from Africa in 1968. [4 marks]",
             "model": "<p>One sharp difference lay between state-funded settlement legislation and emergency legislation restricting entry. Under the 1947 Polish Resettlement Act, Parliament actively helped around 160,000 Polish veterans and families settle permanently in Britain when Soviet rule took over Poland. By contrast, when Kenyan Asians holding UK passports fled Africanisation policies in 1968, Parliament rushed through the Commonwealth Immigrants Act 1968 to strip citizens without a UK-born grandparent of automatic entry.</p>",
             "scaffolding": {
               "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
@@ -24045,7 +24045,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT4 Revision Lab (p. 38)",
             "workbook_source": "capstone",
-            "question": "Explain one way in which the impact of Flemish weavers on sixteenth-century Sandwich was similar to the impact of East African Asian migrants on Leicester after 1972. [4 marks]",
+            "question": "Explain one way in which the impact of Flemish weavers on sixteenth-century Sandwich was similar to the impact of Asian migrants on Leicester in the 1970s. [4 marks]",
             "model": "<p>One clear similarity was how skilled refugee families revitalised a struggling local urban economy through textile and commercial enterprise. After 1561, Flemish Protestant refugees rescued Sandwich’s silted port economy by introducing lucrative ‘new draperies’ like bays and says alongside commercial market gardening. Similarly, after 1972 East African Asian families bought declining knitwear factories in Leicester, renovated run-down terraces, and turned Belgrave Road into the thriving ‘Golden Mile’.</p>",
             "scaffolding": {
               "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
@@ -25556,7 +25556,7 @@ export default {
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 6",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust (NHHT). [2 marks] (c) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]",
+            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust. [2 marks] (c) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]",
             "features": [
               {
                 "name": "Houses in Multiple Occupation (HMOs) in Notting Hill",
@@ -28907,7 +28907,7 @@ export default {
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 14",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (August–September 1958). [2 marks] (b) Describe one feature of the community reaction to the murder of Kelso Cochrane (May–June 1959). [2 marks] (c) Describe one feature of Oswald Mosley’s 1959 Kensington North general election campaign or anti-racist opposition to it. [2 marks]",
+            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (1958). [2 marks] (b) Describe one feature of the murder of Kelso Cochrane and the reaction of the local community (1959). [2 marks] (c) Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]",
             "features": [
               {
                 "name": "the Notting Hill Riots (August–September 1958)",
@@ -30093,7 +30093,7 @@ export default {
           "image": "/images/migrants_britain/l20_src_b_mangrove_nine_tna_flyer.jpg",
           "src": "/images/migrants_britain/l20_src_b_mangrove_nine_tna_flyer.jpg",
           "image_alt": "Original printed 1970 Black Panther Movement campaign leaflet calling supporters to rally in defence of the Mangrove Nine against police harassment",
-          "caption": "Original 1970 Black Panther Movement campaign leaflet rallying public solidarity for the Mangrove Nine during their 55-day Old Bailey trial (The National Archives, OGL v3.0)."
+          "caption": "Original Autumn 1971 Black Panther Movement campaign leaflet rallying public solidarity for the Mangrove Nine during their 55-day Old Bailey trial (The National Archives, OGL v3.0)."
         },
         {
           "id": "mb_l20_source_c",
@@ -30586,7 +30586,7 @@ export default {
             "marks": 6,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 18",
-            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks] (c) Describe one feature of Rhaune Laslett’s 1966 Notting Hill Fayre and Russell Henderson’s steelband street procession. [2 marks]",
+            "question": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks] (c) Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]",
             "features": [
               {
                 "name": "Claudia Jones and the 1959 Caribbean Carnival",
@@ -30601,7 +30601,7 @@ export default {
                 "answer": "One feature of the September 1966 Notting Hill Fayre organised by community worker Rhaune Laslett was bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was staging it indoors at St Pancras Town Hall on 30 January 1959, partly broadcast on BBC TV. Featuring steelbands and calypso star Mighty Sparrow, it rebuilt community morale after the 1958 riots and helped pay arrested youths’ fines.</p><p><strong>1(b) [2/2]:</strong> One feature of the 1971 Mangrove Nine trial was Darcus Howe and Altheia Jones-LeCointe defending themselves across 55 days at the Old Bailey. Exposing twelve fruitless police raids on the Mangrove Restaurant, all nine were acquitted of incitement to riot and Judge Clarke admitted racial hatred existed.</p><p><strong>1(c) [2/2]:</strong> One feature of Rhaune Laslett’s September 1966 Notting Hill Fayre was Russ Henderson’s steelband trio leading a thousand dancing neighbours down Portobello Road.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was staging it indoors at St Pancras Town Hall on 30 January 1959, partly broadcast on BBC TV. Featuring steelbands and calypso star Mighty Sparrow, it rebuilt community morale after the 1958 riots and helped pay arrested youths’ fines.</p><p><strong>1(b) [2/2]:</strong> One feature of the 1971 Mangrove Nine trial was Darcus Howe and Altheia Jones-LeCointe defending themselves across 55 days at the Old Bailey. Exposing twelve fruitless police raids on the Mangrove Restaurant, all nine were acquitted of incitement to riot and Judge Clarke admitted racial hatred existed.</p><p><strong>1(c) [2/2]:</strong> One feature of the later development of the Notting Hill Carnival was Rhaune Laslett’s 1966 Notting Hill Fayre, where Russ Henderson’s steelband trio led a thousand revellers down Portobello Road.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -30641,7 +30641,7 @@ export default {
                 "score": "6 / 6 Marks",
                 "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was staging it indoors at St Pancras Town Hall on 30 January 1959, partly broadcast on BBC TV. Featuring steelbands and calypso star Mighty Sparrow, it rebuilt community morale after the 1958 riots and helped pay arrested youths’ fines.</p><p><strong>1(b) [2/2]:</strong> One feature of the 1971 Mangrove Nine trial was Darcus Howe and Altheia Jones-LeCointe defending themselves across 55 days at the Old Bailey. Exposing twelve fruitless police raids on the Mangrove Restaurant, all nine were acquitted of incitement to riot and Judge Clarke admitted racial hatred existed.</p><p><strong>1(c) [2/2]:</strong> One feature of Rhaune Laslett’s September 1966 Notting Hill Fayre was Russ Henderson’s steelband trio leading a thousand dancing neighbours down Portobello Road.</p>",
+                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was staging it indoors at St Pancras Town Hall on 30 January 1959, partly broadcast on BBC TV. Featuring steelbands and calypso star Mighty Sparrow, it rebuilt community morale after the 1958 riots and helped pay arrested youths’ fines.</p><p><strong>1(b) [2/2]:</strong> One feature of the 1971 Mangrove Nine trial was Darcus Howe and Altheia Jones-LeCointe defending themselves across 55 days at the Old Bailey. Exposing twelve fruitless police raids on the Mangrove Restaurant, all nine were acquitted of incitement to riot and Judge Clarke admitted racial hatred existed.</p><p><strong>1(c) [2/2]:</strong> One feature of the later development of the Notting Hill Carnival was Rhaune Laslett’s 1966 Notting Hill Fayre, where Russ Henderson’s steelband trio led a thousand revellers down Portobello Road.</p>",
                 "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
               }
             },

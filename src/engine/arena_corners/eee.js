@@ -174,30 +174,30 @@ export const EEE_CORNERS = {
       {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "NEW WORLD PRIVATEERING",
-        title: "Drake's Circumnavigation & Plunder of the Cacafuego",
-        detail: "Francis Drake seized £140,000 in Spanish silver during his 1577–80 voyage, and Elizabeth publicly knighted him aboard the Golden Hind at Deptford in 1581.",
+        title: "Drake's Circumnavigation & £400,000 Plunder",
+        detail: "Francis Drake seized £400,000 in Spanish treasure during his 1577–80 voyage, and Elizabeth publicly knighted him aboard the Golden Hind in 1581.",
         starter: "&ldquo;Our corner was decisive because state-backed privateering robbed Philip II's treasure fleets and publicly humiliated Spanish royal honour...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
-        label: "THE DUTCH REVOLT",
-        title: "Spanish Fury, Pacification of Ghent & Channel Security",
-        detail: "Spanish armies crushing Protestant Dutch rebels threatened English cloth trade through Antwerp and placed hostile Habsburg troops directly opposite Kent.",
+        label: "POLITICAL & RELIGIOUS RIVALRY",
+        title: "Spanish Netherlands & Channel Security",
+        detail: "Spanish armies crushing Protestant Dutch rebels threatened English wool exports through Antwerp and placed hostile Catholic troops directly opposite southern England.",
         starter: "&ldquo;Our corner was decisive because England could never allow hostile Spanish armies to dominate the Dutch ports facing the Thames...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "COMMERCIAL RIVALRY",
-        title: "Antwerp Cloth Embargoes & Seizure of Genoese Loan (1568)",
-        detail: "Trade embargoes on English woollens and Elizabeth seizing Spanish treasure ships sheltering from pirates in English ports poisoned diplomatic trust from 1568.",
-        starter: "&ldquo;Our corner was decisive because seizing Alba's pay ships in 1568 shattered the historic Tudor–Habsburg commercial alliance...&rdquo;"
+        title: "Closed Spanish Empire & 1568 Ambush",
+        detail: "Spain barred unlicensed foreign trade in the Americas and ambushed Hawkins and Drake in 1568, pushing English captains into licensed privateering.",
+        starter: "&ldquo;Our corner was decisive because Spain’s closed New World monopoly forced English captains into commercial war at sea...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
-        label: "CATHOLIC ALLIANCE (1584)",
-        title: "Assassination of William of Orange & Treaty of Joinville",
-        detail: "In 1584 a Catholic assassin killed Dutch leader William of Orange and Spain allied with the French Catholic League at Joinville, leaving Protestant England isolated.",
-        starter: "&ldquo;Our corner was decisive because the events of 1584 threatened imminent Dutch collapse and forced Elizabeth into direct military intervention...&rdquo;"
+        label: "DUTCH COLLAPSE (1584–85)",
+        title: "Death of William of Orange & Fall of Antwerp",
+        detail: "After William of Orange was assassinated in 1584 and Parma captured Antwerp in 1585, indirect English aid collapsed and left war looming.",
+        starter: "&ldquo;Our corner was decisive because the events of 1584–85 threatened imminent Dutch collapse and forced Elizabeth to consider direct intervention...&rdquo;"
       }
     ]
   },
@@ -208,29 +208,29 @@ export const EEE_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "TREATY OF NONSUCH (1585)",
         title: "Sending 7,400 English Soldiers to the Netherlands",
-        detail: "Signing the Anglo-Dutch alliance and garrisoning Flushing and Brielle crossed the diplomatic point of no return, prompting Philip II to order the Enterprise of England.",
+        detail: "Signing the August 1585 alliance committed 7,400 English troops directly against Philip II’s forces, prompting Spain to seize English merchant ships.",
         starter: "&ldquo;Our corner was decisive because signing the Treaty of Nonsuch put royal English troops into open combat against Philip II's army...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
-        label: "DUDLEY IN THE NETHERLANDS",
-        title: "Governor-Generalship, Underfunding & Betrayal at Deventer",
-        detail: "Leicester angered Elizabeth by accepting Governor-General, suffered defections by Stanley and Yorke, yet held deep-water Ostend and Flushing out of Parma's hands.",
-        starter: "&ldquo;Our corner was decisive because holding deep-water Channel ports like Flushing denied Parma a safe harbour to embark his invasion barges...&rdquo;"
+        label: "ACTIONS OF ROBERT DUDLEY",
+        title: "Governor-Generalship, Clashing Aims & Holding Ostend",
+        detail: "Dudley angered Elizabeth by accepting Governor-General in 1586 and achieved little due to underfunding, yet kept Parma out of deep-water Ostend.",
+        starter: "&ldquo;Our corner was decisive because Dudley’s actions deepened Spanish hostility while denying Parma a safe deep-water Channel port...&rdquo;"
       },
       {
         corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
         label: "RAID ON CADIZ (APRIL 1587)",
-        title: "'Singeing the King of Spain's Beard' & Burning Barrel Staves",
-        detail: "Drake destroyed 30 ships at Cadiz and burned seasoned oak barrel staves off Cape St Vincent, delaying the Armada by a year and rotting Spain's 1588 provisions.",
-        starter: "&ldquo;Our corner was decisive because Drake's Cadiz raid bought England twelve vital months to prepare and ruined Spain's food and water casks...&rdquo;"
+        title: "'Singeing the King of Spain's Beard' & 30 Ships Burned",
+        detail: "Drake destroyed 30 warships and vital naval stores at Cadiz in spring 1587, forcing Spain to halt Armada construction and delaying invasion by a full year.",
+        starter: "&ldquo;Our corner was decisive because Drake's Cadiz raid bought England twelve vital months to build ships and prepare coastal defences...&rdquo;"
       },
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
-        label: "FLAWED SPANISH PLAN",
-        title: "Medina Sidonia's Appointment & No Deep-Water Port",
-        detail: "After Admiral Santa Cruz died in 1588, reluctant Medina Sidonia was ordered to link 130 ships with Parma's 27,000 troops despite Dutch flyboats blocking shallow canals.",
-        starter: "&ldquo;Our corner was decisive because Philip II's rigid rendezvous plan could not work without a deep-water port on the Flemish coast...&rdquo;"
+        label: "SPANISH INVASION PLANS",
+        title: "Philip II’s Armada & Rendezvous with Parma",
+        detail: "Treating Nonsuch as war, Philip II built an Armada to sail up the Channel and escort Parma’s veteran army in the Netherlands across to England.",
+        starter: "&ldquo;Our corner was decisive because Philip II's invasion strategy depended on uniting his Spanish fleet with Parma's troops in Flanders...&rdquo;"
       }
     ]
   },

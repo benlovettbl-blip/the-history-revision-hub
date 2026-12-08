@@ -169,6 +169,66 @@ export function resolveLessonCardImage(lesson, unitIdOverride = '') {
   return null;
 }
 
+function renderLessonCardMediaHTML(lesson, unitId, overlayBadge, fallbackBorder = '#1e3a8a') {
+  const candidateImg = resolveLessonCardImage(lesson, unitId);
+  if (!candidateImg) {
+    return `
+      <div style="position: relative; width: 100%; height: 42px; background: linear-gradient(135deg, ${fallbackBorder} 0%, #3b82f6 100%); display: flex; align-items: center; padding: 0 12px; flex-shrink: 0;">
+        <span style="background: rgba(255,255,255,0.22); color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 2.5px 9px; border-radius: 12px; text-transform: uppercase; letter-spacing: 0.04em;">
+          ${overlayBadge}
+        </span>
+      </div>
+    `;
+  }
+
+  const imgUrl = getAssetUrl(candidateImg);
+  const iconic = getIconicLessonVisuals(unitId, lesson);
+  const isIconicCard = Boolean(iconic && iconic.cardImage && iconic.cardImage === candidateImg);
+
+  let cardPos;
+  if (isIconicCard) {
+    cardPos = iconic.cardPosition || 'center 35%';
+  } else {
+    cardPos =
+      lesson.card_position ||
+      lesson.card_image_position ||
+      (typeof lesson.card_image === 'object' && lesson.card_image?.position) ||
+      (typeof lesson.banner === 'object' && lesson.banner
+        ? lesson.banner.card_position || lesson.banner.position
+        : null) ||
+      lesson.banner_position ||
+      'center 22%';
+  }
+
+  if (imgUrl.includes('edward_jenner')) {
+    cardPos = 'center 15%';
+  } else if (
+    imgUrl.includes('oslo_handshake') ||
+    (unitId === 'cme_new' && (lesson.id === 'lesson_11' || lesson.id === 'lesson_13'))
+  ) {
+    cardPos = 'center 20%';
+  }
+  cardPos = String(cardPos || 'center 22%').replace(/\bcentre\b/gi, 'center');
+  const hasExplicitCardPos = Boolean(
+    (isIconicCard && iconic.cardPosition) || lesson.card_position || lesson.card_image_position,
+  );
+  const isContain = isIconicCard && iconic.cardFit === 'contain';
+  const backdropHtml = isContain
+    ? `<div aria-hidden="true" style="position: absolute; inset: -12px; z-index: 1; background-image: url('${imgUrl}'); background-size: cover; background-position: center; filter: blur(10px) brightness(0.45); transform: scale(1.1);"></div>`
+    : '';
+  const fitRule = isContain ? 'object-fit: contain; object-position: center;' : `object-fit: cover; object-position: ${cardPos}${hasExplicitCardPos ? ' !important' : ''};`;
+
+  return `
+    <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: ${isContain ? '#0f172a' : '#e2e8f0'}; flex-shrink: 0;">
+      ${backdropHtml}
+      <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" style="position: relative; z-index: 2; width: 100%; height: 100%; ${fitRule} display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
+      <span style="position: absolute; top: 8px; left: 8px; z-index: 3; background: rgba(15, 23, 42, 0.84); color: #ffffff; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 7px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(4px);">
+        ${overlayBadge}
+      </span>
+    </div>
+  `;
+}
+
 export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitData) {
   if (!currentUnitId && unitData?.id) {
     currentUnitId = unitData.id;
@@ -242,6 +302,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'gcse_cold_war' ||
     currentUnitId === 'aqa_germany' ||
     currentUnitId === 'aqa_america_opportunity' ||
+    currentUnitId === 'aqa_conflict_ww1' ||
     currentUnitId === 'aqa_conflict_interwar' ||
     currentUnitId === 'aqa_cold_war' ||
     currentUnitId === 'aqa_health_people' ||
@@ -1089,6 +1150,39 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           enquiry: 'How did consumer affluence, McCarthyism, Civil Rights, Black Power, the Great Society, and feminism transform America?',
         },
       ];
+    } else if (currentUnitId === 'aqa_conflict_ww1') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: Causes of WWI, 1894–1914',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did rival alliances, naval race, and Balkan crises turn Sarajevo into European war in August 1914?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: Stalemate, 1914–1917',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#ef4444',
+          image: '/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Why did the Schlieffen Plan fail into trench attrition at Verdun, Somme, Passchendaele, and Gallipoli?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: Ending the War, 1917–1918',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #065f46, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did US entry, 1918 combined arms, the blockade, and revolution force the November Armistice?',
+        },
+      ];
     } else if (currentUnitId === 'aqa_conflict_interwar') {
       periods = [
         {
@@ -1371,47 +1465,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
             overlayBadge = `INTRO`;
           }
 
-          let candidateImg = resolveLessonCardImage(lesson, currentUnitId);
-          let topMediaHTML = '';
-          if (candidateImg) {
-            let imgUrl = getAssetUrl(candidateImg);
-            let cardPos =
-              lesson.card_position ||
-              lesson.card_image_position ||
-              (typeof lesson.card_image === 'object' && lesson.card_image?.position) ||
-              (typeof lesson.banner === 'object' && lesson.banner
-                ? lesson.banner.card_position || lesson.banner.position
-                : null) ||
-              lesson.banner_position ||
-              'center 22%';
-
-            if (imgUrl.includes('edward_jenner')) {
-              cardPos = 'center 15%';
-            } else if (
-              imgUrl.includes('oslo_handshake') ||
-              (currentUnitId === 'cme_new' && (lesson.id === 'lesson_11' || lesson.id === 'lesson_13'))
-            ) {
-              cardPos = 'center 20%';
-            }
-            cardPos = String(cardPos || 'center 22%').replace(/\bcentre\b/gi, 'center');
-
-            topMediaHTML = `
-              <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: #e2e8f0; flex-shrink: 0;">
-                <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; object-position: ${cardPos}; display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
-                <span style="position: absolute; top: 8px; left: 8px; z-index: 3; background: rgba(15, 23, 42, 0.84); color: #ffffff; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 7px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(4px);">
-                  ${overlayBadge}
-                </span>
-              </div>
-            `;
-          } else {
-            topMediaHTML = `
-              <div style="position: relative; width: 100%; height: 42px; background: linear-gradient(135deg, ${p.border || '#1e3a8a'} 0%, #3b82f6 100%); display: flex; align-items: center; padding: 0 12px; flex-shrink: 0;">
-                <span style="background: rgba(255,255,255,0.22); color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 2.5px 9px; border-radius: 12px; text-transform: uppercase; letter-spacing: 0.04em;">
-                  ${overlayBadge}
-                </span>
-              </div>
-            `;
-          }
+          const topMediaHTML = renderLessonCardMediaHTML(lesson, currentUnitId, overlayBadge, p.border || '#1e3a8a');
 
           const displayEnquiry = getLessonEnquiryQuestion(lesson);
 
@@ -1482,50 +1536,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         const cardBadge = `Lesson ${index + 1}`;
         const overlayBadge = `LESSON ${index + 1}`;
 
-        let candidateImg = resolveLessonCardImage(lesson, currentUnitId || unitData?.id || '');
-
-        let topMediaHTML = '';
-        if (candidateImg) {
-          let imgUrl = getAssetUrl(candidateImg);
-          let cardPos =
-            lesson.card_position ||
-            lesson.card_image_position ||
-            (typeof lesson.card_image === 'object' && lesson.card_image?.position) ||
-            (typeof lesson.banner === 'object' && lesson.banner
-              ? lesson.banner.card_position || lesson.banner.position
-              : null) ||
-            lesson.banner_position;
-
-          if (imgUrl.includes('edward_jenner')) {
-            cardPos = 'center 15%';
-          } else if (
-            imgUrl.includes('oslo_handshake') ||
-            (currentUnitId === 'cme_new' && (lesson.id === 'lesson_11' || lesson.id === 'lesson_13'))
-          ) {
-            cardPos = 'center 20%';
-          }
-
-          if (!cardPos) cardPos = 'center 22%';
-          cardPos = String(cardPos).replace(/\bcentre\b/gi, 'center');
-          const hasExplicitCardPos = Boolean(lesson.card_position || lesson.card_image_position);
-
-          topMediaHTML = `
-            <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: #e2e8f0; flex-shrink: 0;">
-              <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; object-position: ${cardPos}${hasExplicitCardPos ? ' !important' : ''}; display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
-              <span style="position: absolute; top: 8px; left: 8px; z-index: 3; background: rgba(15, 23, 42, 0.84); color: #ffffff; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 7px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(4px);">
-                ${overlayBadge}
-              </span>
-            </div>
-          `;
-        } else {
-          topMediaHTML = `
-            <div style="position: relative; width: 100%; height: 42px; background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); display: flex; align-items: center; padding: 0 12px; flex-shrink: 0;">
-              <span style="background: rgba(255,255,255,0.22); color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 2.5px 9px; border-radius: 12px; text-transform: uppercase; letter-spacing: 0.04em;">
-                ${overlayBadge}
-              </span>
-            </div>
-          `;
-        }
+        const topMediaHTML = renderLessonCardMediaHTML(lesson, currentUnitId || unitData?.id || '', overlayBadge, '#1e3a8a');
 
         const displayTitle = (lesson.title || '')
           .replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '')

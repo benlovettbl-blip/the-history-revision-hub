@@ -8461,7 +8461,7 @@
             "type": "4-mark",
             "marks": 4,
             "inWorkbook": true,
-            "question": "Q3. Explain one way in which the treatment of vagabondage in sixteenth-century England was similar to the treatment of poor offenders in nineteenth-century Victorian prisons. [4 marks]",
+            "question": "Q3. Explain one way in which the treatment of vagabondage in sixteenth-century England was similar to the treatment of poor offenders in nineteenth-century prisons. [4 marks]",
             "prompt": "Identify ONE clear similarity (using strict custodial hard labour to deter idleness and reform work discipline) -> 16th-century detail (1553/1601 Bridewell Houses of Correction forcing sturdy beggars to beat hemp/spin wool) -> 19th-century detail (Pentonville / post-1865 Victorian prisons using oakum-picking, treadwheel, and crank hard labour).",
             "examiner_tip": "Focus on the shared institutional mechanism—compulsory custodial hard labour—linking Tudor Bridewells cleanly to Victorian prisons.",
             "model": "One clear similarity was the use of compulsory hard labour inside custodial institutions to deter idleness and instil strict work discipline. Under the late sixteenth-century Tudor Poor Laws (1597–1601), able-bodied \"sturdy beggars\" convicted of vagabondage were locked in Bridewell Houses of Correction and forced to beat tough hemp or spin wool. Similarly, in nineteenth-century Victorian prisons, inmates under the Separate and Silent Systems were forced to perform exhausting daily hard labour such as picking tarred oakum rope, turning the crank, or climbing the treadwheel.",
@@ -13885,7 +13885,7 @@
             "type": "4-mark",
             "marks": 4,
             "inWorkbook": true,
-            "question": "Q3. Explain one way in which government attitudes towards the Tolpuddle Martyrs in 1834 were similar to government attitudes towards workers under the Statute of Labourers in 1351. [4 marks]",
+            "question": "Q3. Explain one way in which government attitudes towards the Tolpuddle Martyrs in 1834 were similar to authorities’ attitudes towards workers in later medieval England (c1350–c1400). [4 marks]",
             "prompt": "Identify ONE clear similarity (using royal/parliamentary courts to stop rural labourers organising for higher wages and protect landowner profits) -> 1351 detail (post-Black Death Statute of Labourers criminalising peasants asking for higher pay, enforced by gentry JPs) -> 1834 detail (Dorset JP Frampton & Melbourne misusing the 1797 Unlawful Oaths Act to transport Tolpuddle farmworkers protesting 7s wages).",
             "examiner_tip": "Comparing 1351 (KT1) and 1834 (KT3) shows top-band synoptic mastery across five centuries of labour law!",
             "model": "One striking similarity was that in both cases wealthy landowning authorities used the criminal law to stop agricultural labourers pushing for higher wages and to protect landlords’ profits. In later medieval England after the Black Death, landowner MPs passed the 1351 Statute of Labourers making it a crime enforced by JPs for peasants to demand wages above pre-plague rates. Similarly, in 1834 Dorset landowner-magistrate James Frampton and Home Secretary Lord Melbourne misused the 1797 Unlawful Oaths Act to sentence six Tolpuddle farmworkers to seven years’ transportation for uniting against wage cuts to seven shillings.",
@@ -16620,10 +16620,10 @@
             "type": "4-mark",
             "marks": 4,
             "inWorkbook": true,
-            "question": "Q3. Explain one way in which transportation to Australia (1787–1868) differed from transportation to North America (c1615–1776). [4 marks]",
+            "question": "Q3. Explain one way in which convict transportation in the late eighteenth and nineteenth centuries (1787–1868) differed from transportation in early modern England (c1615–1776). [4 marks]",
             "prompt": "Identify ONE clear difference (destination & state-run penal colonies/hulks vs private tobacco-merchant indentured sales, OR reasons why each ended) -> North America detail (c1615–1776, 50,000–80,000 sold privately to Virginia/Maryland tobacco planters; ended by 1776 US War of Independence) -> Australia detail (1787–1868, 160,000+ sent via Thames hulks to state-founded penal colonies in NSW/Tasmania; ended by settler protests, 1851 gold rush & new UK prisons like Pentonville).",
             "examiner_tip": "Contrasting WHY each ended (1776 American rebellion vs 1850s settler protests/gold rush/Pentonville) or HOW each operated wins full 4/4 marks cleanly!",
-            "model": "One major difference was how convicts were managed on arrival and why each system ended. In early modern transportation to North America (c1615–1776), roughly 50,000 to 80,000 convicts were sold by private captains as indentured labourers on Virginia and Maryland tobacco plantations until the 1776 War of American Independence closed those colonies. In contrast, transportation to Australia (1787–1868) shipped over 160,000 convicts from river hulks to state-built penal settlements like New South Wales, ending in 1868 after settler protests, the 1851 gold rush, and new prisons like Pentonville.",
+            "model": "One major difference was how convicts were managed on arrival and why each system ended. In early modern transportation (c1615–1776) to North America (c1615–1776), roughly 50,000 to 80,000 convicts were sold by private captains as indentured labourers on Virginia and Maryland tobacco plantations until the 1776 War of American Independence closed those colonies. In contrast, transportation to Australia (1787–1868) shipped over 160,000 convicts from river hulks to state-built penal settlements like New South Wales, ending in 1868 after settler protests, the 1851 gold rush, and new prisons like Pentonville.",
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Simple Contrast",
@@ -16656,7 +16656,7 @@
             "spag_marks": 4,
             "inWorkbook": true,
             "workbook_badge": "Printed Workbook Recto Essay",
-            "question": "Q6. \"Humanitarian reformers such as John Howard and Elizabeth Fry were the main reason why prisons became the main form of punishment in nineteenth-century Britain.\"\nHow far do you agree? Explain your answer.\nYou may use the following in your answer:\n• Elizabeth Fry and Newgate Prison\n• the ending of transportation and the Bloody Code\nYou must also use information of your own. [16 marks + 4 SPaG]",
+            "question": "Q6. \"Prison reformers such as John Howard and Elizabeth Fry were the main reason why prisons became the main form of punishment in nineteenth-century Britain.\"\nHow far do you agree? Explain your answer.\nYou may use the following in your answer:\n• Elizabeth Fry and Newgate Prison\n• the ending of transportation and the Bloody Code\nYou must also use information of your own. [16 marks + 4 SPaG]",
             "bullet_points": [
               "Elizabeth Fry and Newgate Prison",
               "the ending of transportation and the Bloody Code"
@@ -25017,7 +25017,7 @@
             "type": "features_4m",
             "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of Irish migration or Fenian and anarchist tensions in Whitechapel, c1870–c1900. [2 marks]",
+            "question": "Q1. Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]",
             "features": [
               {
                 "name": "Common Lodging Houses (\"Doss-Houses\")",
@@ -25168,7 +25168,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11",
             "workbook_source": "4p_extra",
-            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about working hours and living conditions among Jewish migrants near Brick Lane? [4 marks]",
+            "question": "2(b)(i) Study Source C. How could you follow up Source C to find out more about working hours and living conditions among Jewish migrants in Whitechapel? [4 marks]",
             "sourceBadge": "SOURCE C",
             "sourceSubtitle": "Abraham Mund, House of Lords Sweating Committee",
             "followUpParts": [
@@ -25238,7 +25238,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11",
             "workbook_source": "4p_extra",
-            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about anti-Jewish tension and “Leather Apron” scapegoating in Whitechapel during September 1888? [4 marks]",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about anti-Jewish tensions and attacks in Whitechapel in 1888? [4 marks]",
             "sourceBadge": "SOURCE D",
             "sourceSubtitle": "East London Observer Report on Anti-Jewish Disturbances",
             "followUpParts": [
@@ -26566,7 +26566,7 @@
             "type": "features_4m",
             "marks": 6,
             "inWorkbook": true,
-            "question": "Q1. Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs (such as the Bessarabian Tigers) stretched H Division policing. [2 marks]",
+            "question": "Q1. Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs made Whitechapel difficult to police, c1870–c1900. [2 marks]",
             "features": [
               {
                 "name": "Work of an H Division ‘Beat Constable’",
@@ -26787,7 +26787,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 15",
             "workbook_source": "4p_extra",
-            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about street crowding and everyday theft on Wentworth Street in the 1870s–80s? [4 marks]",
+            "question": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about street crowding and crime in Whitechapel’s alleys and courts in the 1870s–80s? [4 marks]",
             "sourceBadge": "SOURCE D",
             "sourceSubtitle": "Gustave Doré, Crowded Wentworth Street, Whitechapel",
             "followUpParts": [

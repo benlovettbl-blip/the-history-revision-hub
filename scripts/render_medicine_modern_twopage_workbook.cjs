@@ -1,7 +1,9 @@
 const fs = require('fs');
 const path = require('path');
-const QRCode = require('qrcode');
-const { renderStandardFrontCover, renderStandardBackCover, renderVersoLessonQr } = require('./components/render_standard_cover.cjs');
+const {
+  buildMedicineThematicWorkbook,
+  compileMedicineThematicWorkbook,
+} = require('./components/render_medicine_thematic_gold.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -218,7 +220,7 @@ const modernConfigs = [
       'Lifestyle factors and diagnosis: shift from infectious to chronic disease; non-invasive diagnosis: Röntgen (X-rays), CT scanners (Hounsfield 1971), MRI; endoscopes, blood and ultrasound testing; lifestyle campaigns.',
     tariff: 'Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]',
     examStem:
-      '‘Technological innovations in medical diagnosis were more important than public health lifestyle campaigns in improving health in Britain c1900–present.’ How far do you agree? [16+4 marks]',
+      '‘Advances in science and technology in diagnosis were more important than government lifestyle campaigns in improving health in Britain c1900–present.’ How far do you agree? [16+4 marks]',
     stimulus: ['Wilhelm Röntgen’s X-rays (1895)', 'The 2007 smoking ban in public places'],
     connectives:
       'On the one hand, high-tech diagnosis was vital because... &bull; For example, ... &bull; This was significant because... &bull; On the other hand, lifestyle campaigns mattered because... &bull; In particular, ... &bull; Overall, the most decisive factor was... because...',
@@ -317,7 +319,7 @@ const modernConfigs = [
       'Magic bullets and healthcare: Ehrlich (Salvarsan 606), Domagk (Prontosil); high-tech treatments: dialysis, hip replacements; Beveridge Report (1942); Bevan and the foundation of the NHS (1948); universal healthcare.',
     tariff: 'Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]',
     examStem:
-      '‘The establishment of the National Health Service in 1948 was the most significant turning point in medical care in the period c1900–present.’ How far do you agree? [16+4 marks]',
+      '‘The establishment of the NHS in 1948 was the most significant turning point in medical care in the period c1900–present.’ How far do you agree? [16+4 marks]',
     stimulus: ['The National Health Service (1948)', 'The discovery of Salvarsan 606 (1909)'],
     connectives:
       'On the one hand, the NHS was transformative because... &bull; For example, ... &bull; This was significant because... &bull; On the other hand, magic bullets were crucial because... &bull; In particular, ... &bull; Overall, the most decisive factor was... because...',
@@ -427,7 +429,7 @@ const modernConfigs = [
     fourMark: {
       type: 'Similarity',
       question:
-        'Explain one way in which Alexander Fleming’s discovery of penicillin in 1928 was similar to Edward Jenner’s discovery of the smallpox vaccine in 1796. [4 marks]',
+        'Explain one way in which Fleming’s discovery of penicillin in 1928 was similar to Jenner’s development of vaccination in 1796. [4 marks]',
       hint: 'Focus on both breakthroughs relying on accidental observations of natural organisms protecting against disease.',
       stems:
         'One way both discoveries were similar was... &bull; In 1796, Jenner... &bull; Similarly, in 1928, Fleming...',
@@ -611,626 +613,128 @@ require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('e
 const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
 applyCanonicalStageOverrides('edexcel_medicine', modernConfigs);
 
-function renderSpinePage(cfg) {
-  const { pageNum, lessonNum, keyTopicBadge, enquiryQuestion, specAnchor, stages, leftPageQuip, totalPages = 16, spineMode } =
-    cfg;
-  const isThematic = spineMode === 'thematic';
-
-  const stagesHtml = stages
-    .map((st, sIdx) => {
-      const questionText = st.questionHeading || st.focusClue || st.title;
-      const stageDate = isThematic
-        ? st.theme || st.dates || st.date || ''
-        : st.dates || st.date || '';
-      const badgeHtml = stageDate
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
-        : '';
-
-      return `
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          
-          <!-- Full-Width Banner with Key Question Across Page (Strict Single-Line Fit & Photocopier-Proof High Contrast) -->
-          <div class="stage-banner" style="background: #ffffff; color: #000000; padding: 1.8px 6px; display: flex; align-items: center; border-bottom: 1.4px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                ${st.step || sIdx + 1}
-              </span>
-              ${badgeHtml}
-              <span class="stage-question-text" style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
-              </span>
-            </div>
-          </div>
-
-          <!-- Full-Width Ruled Note-Taking Lines (Trigger-Free Golden Standard) -->
-          <div style="display: flex; flex: 1; min-height: 0; align-items: stretch;">
-            <div class="stage-writing-col">
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-            </div>
-          </div>
-        </div>`;
-    })
-    .join('');
-
-  return `
-  <!-- ------------------------------------------------------------------ -->
-  <!-- LESSON ENQUIRY NOTEBOOK WITH CHRONOLOGICAL SPINE (PAGE ${pageNum})         -->
-  <!-- ------------------------------------------------------------------ -->
-  <div class="page page-container verso-page" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title -->
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; border: 1.2px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ${keyTopicBadge} &bull; ${isThematic ? `${stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              EDEXCEL GCSE (9–1) HISTORY &bull; PAPER 1 (1HI0/11)
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 12.2pt; color: #000000; margin: 1px 0 1px 0; font-weight: 900; line-height: 1.2;">
-            ${enquiryQuestion}
-          </h2>
-        </div>
-        ${renderVersoLessonQr({ unitId: 'edexcel_medicine', lessonId: cfg.id })}
-      </div>
-
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 2px;">
-        <!-- 5 Chronological Stages with Spine on Left and Ruled Lines on Right -->
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, leftPageQuip, totalPages)}
-    </div>
-  </div>`;
-}
-
-// ============================================================================
-// HTML WORKBOOK GENERATOR FUNCTION (100% Black & White / Master Template)
-// ============================================================================
-function buildModernTwoPageWorkbook(unitData, period) {
-  const coverImgBase64 =
-    getBase64Image('public/images/bevan_first_day_nhs_1948.jpg') ||
-    getBase64Image('/images/bevan_first_day_nhs_1948.jpg') ||
-    getBase64Image('public/images/nhs_established.jpg') ||
-    '';
-
-  let html = `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Key Topic 4: Medicine in Modern Britain Workbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
-  <style>
-    *, *:before, *:after {
-      box-sizing: border-box;
-      -webkit-print-color-adjust: exact !important;
-      print-color-adjust: exact !important;
-    }
-    @page {
-      size: A4 portrait;
-      margin: 10mm 10mm 12mm 10mm;
-    }
-    body {
-      font-family: 'Georgia', 'Garamond', serif;
-      font-size: 8.5pt;
-      line-height: 1.32;
-      color: #000000;
-      margin: 0;
-      padding: 0;
-      background: #ffffff;
-    }
-    h1, h2, h3, h4, h5, h6, strong, th, .sans {
-      font-family: 'Inter', -apple-system, sans-serif;
-    }
-    .page, .page-container {
-      width: 100%;
-      height: 272mm;
-      max-height: 272mm;
-      overflow: hidden;
-      box-sizing: border-box;
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 3mm 4mm;
-      background: #ffffff;
-    }
-    .page:last-child, .page-container:last-child {
-      page-break-after: auto;
-    }
-    .page-body-full {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .task-section {
-      margin-bottom: 5px;
-      padding-bottom: 0;
-    }
-    .task-section-divider {
-      border-bottom: 1.2px solid #000000;
-      padding-bottom: 4px;
-      margin-bottom: 5px;
-    }
-    .task-line {
-      border-bottom: 1.2px solid #000000;
-      height: 7.8mm;
-      min-height: 7.8mm;
-      max-height: 7.8mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-      flex-shrink: 0;
-    }
-    .task-line-flex {
-      border-bottom: 1.2px solid #000000;
-      flex: 1;
-      min-height: 0;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .task-line-dotted {
-      border-bottom: 1.2px dotted #000000;
-      height: 7.4mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .stage-writing-col {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
-      box-sizing: border-box;
-    }
-    .ruled-line {
-      height: 8.2mm;
-      border-bottom: 0.8px solid #000000;
-      box-sizing: border-box;
-    }
-    .ruled-line:last-child {
-      border-bottom: none;
-    }
-    .page-footer-strip {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 0.5px solid #d0d0d0;
-      padding-top: 1.5px;
-      margin-top: 2px;
-      font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
-      line-height: 1.15;
-      color: #666666;
-    }
-    .footer-quip {
-      font-style: italic;
-      color: #666666;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .footer-page-num {
-      font-family: 'Inter', sans-serif;
-      font-weight: 700;
-      white-space: nowrap;
-      color: #000000;
-      font-size: 6.8pt;
-    }
-  </style>
-</head>
-<body>
-`;
-
-  // ====================================================================
-  // PAGE 1: FRONT COVER (Unified 3-Tier Master Architectural Cover)
-  // ====================================================================
-  html += renderStandardFrontCover({
-    unitId: 'edexcel_medicine',
-    paperTitle: 'EDEXCEL GCSE (9–1) HISTORY • PAPER 1: MEDICINE IN BRITAIN, C1250–PRESENT',
-    specCode: 'SPECIFICATION 1HI0/11',
+function buildBookletConfig() {
+  return {
+    eraKey: 'modern',
     keyTopicNum: 4,
     dateRange: 'c1900–present',
     title: 'Medicine in Modern Britain, c1900–present',
-    subtitle: 'c1900–present: Ideas on Causes, Diagnostic Technology, The NHS, Penicillin &amp; Lung Cancer',
-    heroImage: {
-      src: coverImgBase64,
-      alt: 'Health Minister Aneurin Bevan visiting Sylvia Beckingham, Park Hospital, 5 July 1948',
-      objectPosition: 'center 38%',
-      shelfmark: 'COI-INF-12-88',
-      date: '5 July 1948',
+    subtitle: 'c1900–present: Ideas on Causes, Diagnostic Technology, The NHS, Penicillin & Lung Cancer',
+    totalPages: 20,
+    runningFooterLeft: 'Key Topic 4: Medicine in Modern Britain (c1900–present) • Edexcel GCSE (1HI0/11)',
+    runningFooterRight: 'The History Department • The History Revision Hub • Retain for GCSE Revision',
+    cover: {
+      imgRel: 'public/images/bevan_first_day_nhs_1948.jpg',
+      isLandscape: true,
+      alt: 'Health Minister Aneurin Bevan visiting first NHS patient Sylvia Beckingham at Park Hospital, 5 July 1948',
       title: 'Aneurin Bevan with First NHS Patient Sylvia Beckingham, Park Hospital',
-      caption: 'Central Office of Information • Minister of Health Aneurin Bevan launching the NHS at Park Hospital, Davyhulme (5 July 1948).',
-      sourceTag: 'Primary Visual Evidence',
-      archiveTag: 'The National Archives • INF 12/88',
-      heightMm: 88,
+      creator: 'Central Office of Information',
+      date: '5 July 1948',
+      repository: 'The National Archives (INF 2/145)',
+      heading: 'Magic Bullets, The NHS & High-Tech Science',
+      para1:
+        'From Ehrlich’s Salvarsan 606 and Fleming, Florey, and Chain’s penicillin to Franklin, Watson, and Crick’s 1953 DNA double helix and the Human Genome Project, laboratory science uncovered molecular and genetic causes of disease.',
+      para2:
+        'The launch of the National Health Service in July 1948 guaranteed universal free care, while CT and MRI scans, keyhole surgery, immunotherapy, and strict smoking laws reshaped twenty-first-century public health.',
+      discussionPrompt:
+        'Why has government action been just as important as high-tech science in improving British health since 1900?',
     },
-    footerQuip: 'Notes: Key Topic 4 Specification Framework &bull; Retain for revision.',
-    totalPageCount: 16,
-    renderFooterStrip,
-  });
-
-  // ====================================================================
-  // PAGES 2–3: CHRONOLOGY REVISION ANCHOR & CENTER-SPINE MIND-MAP CANVAS
-  // (Pure Specification Headings, Zero Giveaways, Edge-to-Edge Open Space)
-  // ====================================================================
-  const modernSpineLeft = [
-    {
-      date: '1909–32',
-      title: 'Magic Bullets: Salvarsan &amp; Prontosil',
-      kt: 'KT 4.3',
-      leftCue: '◂ Ehrlich 606 &amp; Domagk Dyes',
-      rightCue: 'Targeted Chemical Cure Era ▸',
+    spinePart1: {
+      badge: 'CHRONOLOGY SPREAD • PART 1',
+      periodTag: 'MODERN BRITAIN • SPECIFICATION ANCHORS (1909–1948)',
+      heading: 'Magic Bullets, Mass Antibiotics & Universal Healthcare',
+      instruction:
+        'At the end of each lesson, review your lesson notes and key terms to branch out your mind-map across the open page (Scientific & Wartime Drivers to the left • Clinical & State Impact to the right).',
+      nodes: [
+        {
+          date: '1909–32',
+          title: 'Magic Bullets: Salvarsan &amp; Prontosil',
+          kt: 'KT 4.3',
+          leftCue: '◂ Ehrlich 606 &amp; Domagk Dyes',
+          rightCue: 'Targeted Chemical Cure Era ▸',
+        },
+        {
+          date: '1928',
+          title: 'Alexander Fleming Finds Penicillin',
+          kt: 'KT 4.4',
+          leftCue: '◂ Petri Dish Mould Discovery',
+          rightCue: 'Purification &amp; Funding Limits ▸',
+        },
+        {
+          date: '1940–44',
+          title: 'Florey, Chain &amp; US Mass Production',
+          kt: 'KT 4.4',
+          leftCue: '◂ Oxford Trials &amp; US Deep Vats',
+          rightCue: 'D-Day Supply &amp; Superbug Risk ▸',
+        },
+        {
+          date: '1948',
+          title: 'Aneurin Bevan &amp; Birth of the NHS',
+          kt: 'KT 4.3',
+          leftCue: '◂ Beveridge Report &amp; BMA Deal',
+          rightCue: 'Free Universal Healthcare ▸',
+        },
+      ],
     },
-    {
-      date: '1928',
-      title: 'Alexander Fleming Finds Penicillin',
-      kt: 'KT 4.4',
-      leftCue: '◂ Petri Dish Mould Discovery',
-      rightCue: 'Purification &amp; Funding Limits ▸',
+    spinePart2: {
+      badge: 'CHRONOLOGY SPREAD • PART 2',
+      periodTag: 'MODERN BRITAIN • SPECIFICATION ANCHORS (1953–PRESENT)',
+      heading: 'DNA Genetics, High-Tech Scanners & The Fight Against Lung Cancer',
+      instruction:
+        'At the end of each lesson, review your lesson notes and key terms to branch out your mind-map across the open page (Genetics & Scanners to the left • Treatments & Prevention Laws to the right).',
+      nodes: [
+        {
+          date: '1953',
+          title: 'Franklin, Watson &amp; Crick: DNA Helix',
+          kt: 'KT 4.1',
+          leftCue: '◂ X-Ray Photo 51 &amp; Base Pairs',
+          rightCue: 'Hereditary Disease Explained ▸',
+        },
+        {
+          date: '1971–90',
+          title: 'CT, MRI Scanners &amp; Endoscopy',
+          kt: 'KT 4.2',
+          leftCue: '◂ Hounsfield CT &amp; Fiber-Optics',
+          rightCue: 'Non-Invasive Soft-Tissue Scans ▸',
+        },
+        {
+          date: '2003',
+          title: 'The Human Genome Project Mapped',
+          kt: 'KT 4.1',
+          leftCue: '◂ 3 Billion Base Pairs Mapped',
+          rightCue: 'Gene Screening vs Therapy Lag ▸',
+        },
+        {
+          date: '2007–24',
+          title: 'Lung Cancer: Oncology &amp; State Bans',
+          kt: 'KT 4.5 &bull; 4.2',
+          leftCue: '◂ PET-CT, VATS &amp; Immunotherapy',
+          rightCue: '2007 Smoking Ban &amp; Plain Packs ▸',
+        },
+      ],
     },
-    {
-      date: '1940–44',
-      title: 'Florey, Chain &amp; US Mass Production',
-      kt: 'KT 4.4',
-      leftCue: '◂ Oxford Trials &amp; US Deep Vats',
-      rightCue: 'D-Day Supply &amp; Superbug Risk ▸',
-    },
-    {
-      date: '1948',
-      title: 'Aneurin Bevan &amp; Birth of the NHS',
-      kt: 'KT 4.3',
-      leftCue: '◂ Beveridge Report &amp; BMA Deal',
-      rightCue: 'Free Universal Healthcare ▸',
-    },
-  ];
+    anchorDates: [
+      { date: '1909', event: 'Paul Ehrlich develops Salvarsan 606' },
+      { date: '1928', event: 'Alexander Fleming finds penicillin mould' },
+      { date: '1941', event: 'Florey & Chain run first human trials' },
+      { date: '1948', event: 'National Health Service launches (5 July)' },
+      { date: '1953', event: 'Franklin, Watson & Crick solve DNA helix' },
+      { date: '2007', event: 'Smoking banned in enclosed public spaces' },
+    ],
+    lessons: modernConfigs,
+  };
+}
 
-  const modernSpineRight = [
-    {
-      date: '1953',
-      title: 'Franklin, Watson &amp; Crick: DNA Helix',
-      kt: 'KT 4.1',
-      leftCue: '◂ X-Ray Photo 51 &amp; Base Pairs',
-      rightCue: 'Hereditary Disease Explained ▸',
-    },
-    {
-      date: '1971–90',
-      title: 'CT, MRI Scanners &amp; Endoscopy',
-      kt: 'KT 4.2',
-      leftCue: '◂ Hounsfield CT &amp; Fiber-Optics',
-      rightCue: 'Non-Invasive Soft-Tissue Scans ▸',
-    },
-    {
-      date: '2003',
-      title: 'The Human Genome Project Mapped',
-      kt: 'KT 4.1',
-      leftCue: '◂ 3 Billion Base Pairs Mapped',
-      rightCue: 'Gene Screening vs Therapy Lag ▸',
-    },
-    {
-      date: '2007–24',
-      title: 'Lung Cancer: Oncology &amp; State Bans',
-      kt: 'KT 4.5 &bull; 4.2',
-      leftCue: '◂ PET-CT, VATS &amp; Immunotherapy',
-      rightCue: '2007 Smoking Ban &amp; Plain Packs ▸',
-    },
-  ];
-
-  const renderSpineNodes = (nodes) =>
-    nodes
-      .map(
-        (n) => `
-        <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; padding: 6px 0;">
-          <div style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;">
-            <div style="flex: 1; text-align: right; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.25px; white-space: nowrap;">
-              ${n.leftCue}
-            </div>
-            <div style="background: #000000; color: #ffffff; padding: 4.5px 14px; border-radius: 20px; font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 0 0 6px #ffffff; border: 1.5px solid #000000;">
-              <span style="background: #ffffff; color: #000000; padding: 1.5px 6.5px; border-radius: 10px; font-size: 7.1pt; font-weight: 900;">${n.date}</span>
-              <span>${n.title}</span>
-              <span style="font-size: 6.8pt; font-weight: 700; color: #ffffff;">(${n.kt})</span>
-            </div>
-            <div style="flex: 1; text-align: left; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.25px; white-space: nowrap;">
-              ${n.rightCue}
-            </div>
-          </div>
-        </div>`,
-      )
-      .join('');
-
-  html += `
-  <!-- PAGE 2: CHRONOLOGY REVISION ANCHOR PART 1 -->
-  <div class="page page-container verso-page" id="page-2" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="position: relative;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-            CHRONOLOGY SPREAD &bull; PART 1
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            MODERN BRITAIN &bull; SPECIFICATION ANCHORS (1909–1948)
-          </span>
-        </div>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-          Magic Bullets, Mass Antibiotics &amp; Universal Healthcare
-        </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Scientific &amp; Wartime Drivers to the left &bull; Clinical &amp; State Impact to the right).
-        </div>
-      </div>
-
-      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
-        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
-        ${renderSpineNodes(modernSpineLeft)}
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Specification Spine Continues to DNA, Scanners &amp; Lung Cancer (Page 3) ➔
-        </span>
-      </div>
-
-      ${renderFooterStrip(2, 'The 20th century transformed pharmacology from toxic general poisons into targeted magic bullets.', 16)}
-    </div>
-  </div>
-
-  <!-- PAGE 3: CHRONOLOGY REVISION ANCHOR PART 2 -->
-  <div class="page page-container recto-page" id="page-3" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="position: relative;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-            CHRONOLOGY SPREAD &bull; PART 2
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            MODERN BRITAIN &bull; SPECIFICATION ANCHORS (1953–PRESENT)
-          </span>
-        </div>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-          DNA Genetics, High-Tech Scanners &amp; The Fight Against Lung Cancer
-        </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Genetics &amp; Scanners to the left &bull; Treatments &amp; Prevention Laws to the right).
-        </div>
-      </div>
-
-      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
-        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
-        ${renderSpineNodes(modernSpineRight)}
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Key Topic 4 Specification Spine Complete ➔
-        </span>
-      </div>
-
-      ${renderFooterStrip(3, 'From the birth of the NHS to the sequencing of the human genome, state action and high-tech science transformed health.', 16)}
-    </div>
-  </div>
-`;
-
-  // ====================================================================
-  // ====================================================================
-  // PAGES 4–13: 5 DEDICATED TWO-PAGE DOUBLE-PAGE SPREADS (10 PAGES TOTAL)
-  // Page 1 (Verso, Left): Chronological Inquiry Spine & Exposition Notes (pp. 4, 6, 8, 10, 12)
-  // Page 2 (Recto, Right): Extended Writing & Scaffolding (pp. 5, 7, 9, 11, 13)
-  // ====================================================================
-  modernConfigs.forEach((cfg, idx) => {
-    const spinePageNum = 4 + idx * 2; // 4, 6, 8, 10, 12 (Verso / Left)
-    const questionPageNum = spinePageNum + 1; // 5, 7, 9, 11, 13 (Recto / Right)
-
-    // PAGE 1 OF ENQUIRY: CHRONOLOGICAL INQUIRY SPINE (VERSO)
-    html += renderSpinePage({ ...cfg, pageNum: spinePageNum, totalPages: 16 });
-
-    // PAGE 2 OF ENQUIRY: EXAM QUESTION (RECTO - 26 FLEX TASK LINES, TIMELINE MISSION, PROMINENT TYPOGRAPHY)
-    const part1TaskLines = Array.from(
-      { length: 26 },
-      () => '<div class="task-line-flex"></div>',
-    ).join('');
-
-    html += `
-  <div class="page page-container recto-page" id="page-${questionPageNum}">
-    <div class="page-body-full">
-      <div>
-        <!-- Exam Header -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 11pt; color: #000000; margin: 0; font-weight: 800;">
-            ${cfg.tariff}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
-            Extended Writing Assessment
-          </span>
-        </div>
-
-        <!-- Question Stem & Stimulus Box -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 5px 8px; background: #ffffff; margin-bottom: 5px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 9.2pt; font-weight: 800; color: #000000; margin-bottom: 4px; line-height: 1.28;">
-            ${cfg.examStem}
-          </div>
-          <div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #000000;">
-            <strong>Stimulus:</strong>
-            <span style="border: 1px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 700;">${cfg.stimulus[0]}</span>
-            <span style="border: 1px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 700;">${cfg.stimulus[1]}</span>
-            <span style="font-style: italic; color: #333333;">(You must also use information of your own)</span>
-          </div>
-        </div>
-
-        <!-- Analytical Connectives & Key Vocabulary Bank -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 2.5px 6px; background: #ffffff; margin-bottom: 3px;">
-          <div style="margin-bottom: 2px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; text-transform: uppercase; display: inline-block; margin-right: 4px; color: #000000;">Analytical Connectives:</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-style: italic; color: #222222; line-height: 1.2;">${cfg.connectives}</span>
-          </div>
-          <div>
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; text-transform: uppercase; display: inline-block; margin-right: 4px; color: #000000;">Key Vocabulary Bank:</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #111111; line-height: 1.2;">${cfg.wordBank}</span>
-          </div>
-        </div>
-
-        <!-- Ruled Task Lines Prompt -->
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #222222; margin: 2px 0 2px 0; display: flex; justify-content: space-between;">
-          <span><strong>Write your response in the space provided below:</strong></span>
-        </div>
-      </div>
-
-      <!-- 26 Ruled Task Lines for Extended Writing (Full Height to Timeline Mission) -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 1px 0 3px 0;">
-${part1TaskLines}
-      </div>
-
-      <!-- Timeline Mission -->
-      <div style="border: 1.5px solid #000000; border-radius: 4px; padding: 4px 8px; background: #ffffff; display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; background: #000000; color: #ffffff; padding: 2px 6px; border-radius: 2px; text-transform: uppercase; white-space: nowrap;">
-            Mind-Map Mission
-          </span>
-          <span style="font-family: 'Georgia', serif; font-size: 7.4pt; line-height: 1.25; color: #000000;">
-            ${cfg.timelineMission}
-          </span>
-        </div>
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; white-space: nowrap;">
-          [ &nbsp;&nbsp; ] Done
-        </div>
-      </div>
-
-      ${renderFooterStrip(questionPageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>
-`;
-  });
-
-  // ====================================================================
-  // PAGES 14–15: DEDICATED BRITISH EXERCISE NOTES SPREAD (2 PAGES)
-  // ====================================================================
-  html += renderNotesPage(
-    14,
-    'Notes: Record key causal links, essay plans, and teacher feedback for this unit.',
-    16,
-  );
-  html += renderNotesPage(
-    15,
-    'Key Topic 4: Modern Britain • The History Department • Retain in exercise folder for final revision.',
-    16,
-  );
-
-  // ====================================================================
-  // PAGE 16: MASTER BACK COVER (Student Assessment Record & Digital Quizzing Hub)
-  // ====================================================================
-  const modernEnquiries = modernConfigs.map((cfg, idx) => ({
-    num: cfg.lessonNum,
-    code: `KT4.${cfg.lessonNum}`,
-    title: cfg.title.replace(/^KT\d+\.\d+:\s*/, ''),
-    enquiryQuestion: cfg.enquiryQuestion,
-    doNowMarks: 10,
-    q3Marks: 4,
-    extType: idx === 4 ? 'Q5/6 Essay' : 'Q4 Explain',
-    extMarks: idx === 4 ? 20 : 12,
-    totalMarks: idx === 4 ? 34 : 26,
-  }));
-
-  const modernQrLessons = modernConfigs.map((cfg) => ({
-    label: `KT 4.${cfg.lessonNum}`,
-    url: `https://historyrevisionhub.co.uk/?unit=edexcel_medicine&lesson=${cfg.id}&quiz=true`,
-  }));
-
-  html += renderStandardBackCover({
-    unitId: 'edexcel_medicine',
-    paperTitle: 'EDEXCEL GCSE (9–1) HISTORY • PAPER 1: MEDICINE IN BRITAIN, C1250–PRESENT',
-    keyTopicNum: 4,
-    trackerTitle: 'Student Assessment Record &bull; Key Topic 4 Tracker',
-    trackerSubtitle: 'Paper 1: Medicine in Britain, c1250–present &bull; Modern Britain (c1900–present)',
-    enquiries: modernEnquiries,
-    qrLessons: modernQrLessons,
-    footerQuip: 'Retain this student assessment record for parent consultations and GCSE revision monitoring.',
-    totalPageCount: 16,
-    renderFooterStrip,
-  });
-
-  html += `
-</body>
-</html>
-`;
-
-  return html;
+function buildModernTwoPageWorkbook() {
+  const booklet = buildBookletConfig();
+  const imgBuf = fs.readFileSync(path.join(ROOT_DIR, booklet.cover.imgRel));
+  const coverB64 = `data:image/jpeg;base64,${imgBuf.toString('base64')}`;
+  return buildMedicineThematicWorkbook(booklet, coverB64);
 }
 
 async function main() {
-  console.log(
-    'Rendering 16-Page A4 Pupil Workbook (Dual QR & Assessment Portfolio): Key Topic 4: Modern Britain (c1900–present)...',
-  );
-  const puppeteer = require('puppeteer');
-  const customHtml = buildModernTwoPageWorkbook({}, {});
-
-  const unitDir = path.resolve(__dirname, '../units/edexcel_medicine');
-  const publicUnitDir = path.resolve(__dirname, '../public/units/edexcel_medicine');
-  const pdfsDir = path.resolve(__dirname, '../public/pdfs');
-
-  const unitHtmlPath = path.join(unitDir, 'pupil_workbook_modern.html');
-  const pubHtmlPath = path.join(publicUnitDir, 'pupil_workbook_modern.html');
-  const outPdfPath = path.join(pdfsDir, 'edexcel_medicine_pupil_workbook_modern.pdf');
-  const pubPdfCopy = path.join(publicUnitDir, 'pupil_workbook_modern.pdf');
-
-  fs.writeFileSync(unitHtmlPath, customHtml, 'utf8');
-  fs.writeFileSync(pubHtmlPath, customHtml, 'utf8');
-  console.log(`[OK] HTML written to: ${pubHtmlPath}`);
-
-  console.log('Launching Puppeteer to generate high-resolution print PDF...');
-  const chromePath =
-    process.env.PUPPETEER_EXECUTABLE_PATH ||
-    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
-      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
-      : undefined);
-
-  const browser = await puppeteer.launch({
-    headless: 'new',
-    executablePath: chromePath,
-    args: ['--allow-file-access-from-files', '--disable-web-security', '--no-sandbox'],
-  });
-
-  const page = await browser.newPage();
-  await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
-  await page.setContent(customHtml, { waitUntil: 'networkidle0', timeout: 60000 });
-
-  await page.pdf({
-    path: outPdfPath,
-    format: 'A4',
-    printBackground: true,
-    margin: {
-      top: '0mm',
-      bottom: '0mm',
-      left: '0mm',
-      right: '0mm',
-    },
-  });
-
-  await browser.close();
-  console.log(`[OK] PDF successfully compiled: ${outPdfPath}`);
-
-  fs.copyFileSync(outPdfPath, pubPdfCopy);
-  console.log(`[OK] PDF copy written: ${pubPdfCopy}`);
-
-  const outPdfStandardPath = path.join(pdfsDir, 'edexcel_medicine_pupil_workbook_modern.pdf');
-  fs.copyFileSync(outPdfPath, outPdfStandardPath);
-  console.log(`[OK] PDF standard copy written: ${outPdfStandardPath}`);
+  const booklet = buildBookletConfig();
+  await compileMedicineThematicWorkbook(booklet);
 }
 
 if (require.main === module) {
@@ -1241,6 +745,7 @@ if (require.main === module) {
 }
 
 module.exports = {
+  buildBookletConfig,
   buildModernTwoPageWorkbook,
   modernConfigs,
 };

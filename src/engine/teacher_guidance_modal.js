@@ -27,6 +27,7 @@ const GCSE_UNIT_IDS = new Set([
   'warfare_british_society',
   'aqa_germany',
   'aqa_america_opportunity',
+  'aqa_conflict_ww1',
   'aqa_conflict_interwar',
   'aqa_cold_war',
   'aqa_health_people',

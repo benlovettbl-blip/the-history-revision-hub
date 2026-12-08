@@ -553,6 +553,40 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_conflict_ww1: {
+    unitTitle: 'Conflict and Tension: The First World War, 1894–1918',
+    shortTitle: 'AQA First World War (1894–1918)',
+    unitCode: 'AQA Paper 1 Sec B (8145/1B/A)',
+    badgeColor: '#7f1d1d',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: The Causes of the First World War (1894–1914)',
+        shortTitle: 'Part 1: 1894–1914 (12p)',
+        period: '1894–1914',
+        htmlUrl: '/units/aqa_conflict_ww1/textbook_KT1.html',
+        pdfUrl: '/pdfs/aqa_conflict_ww1_textbook_KT1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: The First World War: Stalemate (1914–1917)',
+        shortTitle: 'Part 2: 1914–1917 (12p)',
+        period: '1914–1917',
+        htmlUrl: '/units/aqa_conflict_ww1/textbook_KT2.html',
+        pdfUrl: '/pdfs/aqa_conflict_ww1_textbook_KT2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: Ending the War (1917–1918)',
+        shortTitle: 'Part 3: 1917–1918 (12p)',
+        period: '1917–1918',
+        htmlUrl: '/units/aqa_conflict_ww1/textbook_KT3.html',
+        pdfUrl: '/pdfs/aqa_conflict_ww1_textbook_KT3.pdf',
+      },
+    },
+  },
+
   aqa_conflict_interwar: {
     unitTitle: 'Conflict and Tension: The Inter-War Years, 1918–1939',
     shortTitle: 'AQA Inter-War Conflict (1918–1939)',

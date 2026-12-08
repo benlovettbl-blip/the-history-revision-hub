@@ -597,42 +597,42 @@ const EEE_BOOKLETS = {
           'Why did rivalry with Spain slide toward open war between 1569 and 1585?',
         qrUrl: 'https://historyrevisionhub.co.uk/?view=lessons&unit=eee&lesson=kt2.2-relations-with-spain',
         vocabBank: [
-          'knighthood',
-          'Treaty of Nonsuch',
+          'Spanish Netherlands',
+          'Antwerp',
           'Sea Beggars',
           'Golden Hind',
           'Philip II',
-          'Spanish Fury',
-          'Treaty of Joinville',
+          'Portugal',
+          'knighthood',
           'William of Orange',
           '£400,000',
           'privateering',
         ],
         stages: [
           {
-            date: '1570–1577',
+            date: '1569–1572',
             questionHeading: 'Why did Spanish rule in the Netherlands threaten English security?',
           },
           {
-            date: '1570–1579',
-            questionHeading: 'How did English privateering challenge Spain’s New World monopoly?',
+            date: '1569–1577',
+            questionHeading: 'How did English privateering challenge Spain’s New World trade?',
           },
           {
             date: '1577–1580',
             questionHeading: 'How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?',
           },
           {
-            date: 'APRIL 1581',
+            date: '1580–1581',
             questionHeading: 'Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?',
           },
           {
-            date: '1584–AUG 1585',
-            questionHeading: 'Why did William of Orange’s death and Joinville force Nonsuch (1585)?',
+            date: '1581–1585',
+            questionHeading: 'Why had rivalry with Spain reached the brink of open war by 1585?',
           },
         ],
         q1: {
           stem: 'Describe one feature of privateering and the activities of Drake.',
-          clue: 'Feature (1m) + specific factual detail such as royal backing, San Juan de Ulúa, or the £400,000 haul in 1580 (1m).',
+          clue: 'Feature (1m) + specific factual detail such as royal backing, Panama silver raids, or the £400,000 haul in 1580 (1m).',
           wagoll:
             'One feature of Drake’s privateering was Crown-backed raiding against Spanish treasure ships and ports in the Americas. During his 1577–80 circumnavigation aboard the Golden Hind, Drake raided Spanish Pacific shipping and returned with £400,000 of silver and gold, before Elizabeth publicly knighted him in 1581.',
         },
@@ -645,7 +645,7 @@ const EEE_BOOKLETS = {
           stem: '‘Commercial rivalry was the main reason for rivalry between England and Spain in the years 1569–85.’ How far do you agree? Explain your answer.',
           stimulus: ['Privateering and the activities of Drake', 'Political and religious rivalry'],
           wagoll:
-            'While commercial rivalry and Francis Drake’s audacious privateering provoked bitter Spanish anger throughout the 1570s, political and strategic rivalry over the Spanish Netherlands—intensified by religious hostility—was ultimately the decisive reason Anglo-Spanish relations collapsed into war by 1585.\n\nCommercial rivalry certainly poisoned relations between 1569 and 1581. Following Alba’s trade embargo on Antwerp after the 1568 Genoese Loan seizure, English merchants led by John Hawkins and Francis Drake sought to break Philip II’s strict trade monopoly over the New World. Backed secretly by Elizabeth and court investors, Drake raided Spanish silver shipments and sailed into the Pacific during his 1577–80 circumnavigation, returning roughly £400,000 in bullion to Plymouth. When Elizabeth publicly defied Spanish protests by boarding the Golden Hind to knight Drake in April 1581, Philip II viewed Elizabeth as a state sponsor of piracy.\n\nHowever, religious rivalry steadily transformed commercial friction into an ideological conflict. Devoutly Catholic Philip II saw himself as the champion of the Counter-Reformation, especially after Pope Pius V excommunicated Elizabeth in 1570. Spain backed Catholic conspiracies to put Mary, Queen of Scots on the English throne—promising troops in the 1571 Ridolfi Plot and money in the 1583 Throckmorton Plot—while Elizabeth sheltered Protestant Dutch ‘Sea Beggars’.\n\nAbove all, geopolitical security in the Netherlands proved the decisive trigger that turned cold war into open conflict. England could never tolerate a hostile Spanish army controlling deep-water Channel ports just miles from London. While Elizabeth preferred covert subsidies to Dutch Protestant leader William of Orange during the 1570s, two events in 1584 shattered the balance of power: William of Orange was assassinated in July 1584, and Philip II signed the Catholic Treaty of Joinville with France’s Catholic League in December 1584. Faced with total Dutch collapse, Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 English soldiers to fight Spain directly.\n\nOverall, I disagree that commercial rivalry was the main reason. Privateering for silver inflamed pride on both sides, yet Philip II tolerated Drake’s raids for over a decade without invading; it was the strategic and religious crisis in the Netherlands in 1584–85 that compelled England and Spain to go to war.',
+            'While commercial rivalry and Francis Drake’s audacious privateering provoked bitter Spanish anger throughout the 1570s, political and strategic rivalry over the Spanish Netherlands—intensified by religious hostility—was ultimately the decisive reason Anglo-Spanish relations collapsed toward war by 1585.\n\nCommercial rivalry certainly poisoned relations between 1569 and 1581. Following the 1568 Spanish ambush of John Hawkins and Francis Drake, English merchants sought to break Philip II’s strict trade monopoly over the New World. Backed secretly by Elizabeth and court investors, Drake raided Spanish silver trains in Panama and sailed into the unguarded Pacific during his 1577–80 voyage, returning roughly £400,000 in bullion to Plymouth. When Elizabeth publicly defied Spanish protests by boarding the Golden Hind to knight Drake in 1581, Philip II viewed Elizabeth as a state sponsor of piracy.\n\nHowever, religious rivalry steadily transformed commercial friction into an ideological conflict. Devoutly Catholic Philip II saw himself as the champion of the Counter-Reformation, especially after Pope Pius V excommunicated Elizabeth in 1570. Spain backed Catholic conspiracies to put Mary, Queen of Scots on the English throne—promising troops in the 1571 Ridolfi Plot and money in the 1583 Throckmorton Plot—while Elizabeth sheltered Dutch Protestant ‘Sea Beggars’ and sent quiet loans to Dutch rebels.\n\nAbove all, geopolitical security in the Netherlands proved decisive in pushing both countries to the brink of open war. England could never tolerate a hostile Spanish army controlling deep-water Channel ports and the Antwerp cloth market just across from southern England. By 1584–85, Dutch resistance faltered after William of Orange was assassinated and Spain’s skilled commander, the Duke of Parma, captured Antwerp—leaving indirect English aid broken and forcing Elizabeth to choose direct intervention under the 1585 Treaty of Nonsuch.\n\nOverall, I disagree that commercial rivalry was the main reason. Privateering for silver inflamed pride on both sides, yet Philip II tolerated Drake’s raids for over a decade without invading; it was the strategic and religious crisis in the Netherlands by 1585 that compelled England and Spain toward open war.',
         },
       },
       {
@@ -683,7 +683,7 @@ const EEE_BOOKLETS = {
           },
           {
             date: '1586–1587',
-            questionHeading: 'Why was holding the port of Ostend Dudley’s key success despite setbacks?',
+            questionHeading: 'Why did English involvement in the Netherlands achieve limited military success?',
           },
           {
             date: 'APRIL 1587',
@@ -709,7 +709,7 @@ const EEE_BOOKLETS = {
           stem: '‘The actions of Robert Dudley were the main reason for deteriorating relations with Spain in the years 1585–88.’ How far do you agree? Explain your answer.',
           stimulus: ['English direct involvement in the Netherlands', 'Drake and the raid on Cadiz'],
           wagoll:
-            'Robert Dudley’s provocative actions in the Netherlands certainly deepened Philip II’s determination to defeat England, yet they were part of a wider strategic escalation in which Elizabeth’s Treaty of Nonsuch (1585), Mary Stuart’s execution (1587), and Francis Drake’s raid on Cadiz (1587) played equally decisive roles in turning tension into full-scale invasion by 1588.\n\nOn the one hand, Dudley’s actions in 1585–87 directly challenged Philip II’s sovereignty over the Spanish Netherlands. In January 1586, without Elizabeth’s permission, Dudley accepted the supreme title of ‘Governor-General’, implying England intended to replace Spanish rule permanently rather than broker a compromise peace. Although Dudley’s campaign suffered from underfunding, clashing aims with Elizabeth, and officer defections that damaged Dutch trust, his garrisons stopped the Duke of Parma from capturing deep-water Ostend—convincing Philip II that he could never crush the Dutch rebels until England itself was neutralised.\n\nOn the other hand, Elizabeth’s foundational decision to sign the Treaty of Nonsuch in August 1585 had already crossed the diplomatic point of no return. Financing 7,400 English soldiers to fight Philip’s commander, the Duke of Parma, amounted to an open act of war, prompting Philip II immediately to seize English shipping in Spanish ports and begin planning the Armada in late 1585.\n\nFurthermore, events in 1587 escalated hostilities to irreversible naval warfare. In February 1587, Elizabeth executed Catholic Mary, Queen of Scots, prompting papal backing for a crusade against England. Two months later, in April 1587, Elizabeth sent Francis Drake to raid Cadiz harbour, where he humiliated Spain by destroying 30 ships and vital naval supplies—nicknamed ‘singeing the King of Spain’s beard’—delaying the Armada to 1588 while locking Spain onto invasion.\n\nIn conclusion, I only partly agree. Dudley’s acceptance of the Governor-Generalship and his defence of Ostend angered Spain, but they were a consequence of Elizabeth’s Treaty of Nonsuch—and it was Mary’s execution alongside Drake’s raid on Cadiz in 1587 that drove Anglo-Spanish relations to all-out invasion in 1588.',
+            'Robert Dudley’s provocative actions in the Netherlands certainly deepened Philip II’s determination to defeat England, yet they were part of a wider strategic escalation in which Elizabeth’s Treaty of Nonsuch (1585), Mary Stuart’s execution (1587), and Francis Drake’s raid on Cadiz (1587) played equally decisive roles in turning tension into full-scale invasion by 1588.\n\nOn the one hand, Dudley’s actions in 1585–87 directly challenged Philip II’s sovereignty over the Spanish Netherlands. In 1586, without Elizabeth’s permission, Dudley accepted the supreme title of ‘Governor-General’, implying England intended to replace Spanish rule permanently rather than broker a compromise peace. Although Dudley’s campaign suffered from underfunding, clashing aims with Elizabeth, and quarrels with Dutch leaders, his garrisons stopped the Duke of Parma from capturing deep-water Ostend—convincing Philip II that he could never crush the Dutch rebels until England itself was neutralised.\n\nOn the other hand, Elizabeth’s foundational decision to sign the Treaty of Nonsuch in August 1585 had already crossed the diplomatic point of no return. Financing 7,400 English soldiers to fight Philip’s commander, the Duke of Parma, amounted to an open act of war, prompting Philip II immediately to seize English shipping in Spanish ports and begin planning the Armada.\n\nFurthermore, events in 1587 escalated hostilities to irreversible naval warfare. In February 1587, Elizabeth executed Catholic Mary, Queen of Scots, prompting papal backing for a crusade against England. Soon after, in spring 1587, Elizabeth sent Francis Drake to raid Cadiz harbour, where he humiliated Spain by destroying 30 ships and vital naval supplies—nicknamed ‘singeing the King of Spain’s beard’—delaying the Armada to 1588 while locking Spain onto invasion.\n\nIn conclusion, I only partly agree. Dudley’s acceptance of the Governor-Generalship and his defence of Ostend angered Spain, but they were a consequence of Elizabeth’s Treaty of Nonsuch—and it was Mary’s execution alongside Drake’s raid on Cadiz in 1587 that drove Anglo-Spanish relations to all-out invasion in 1588.',
         },
       },
       {

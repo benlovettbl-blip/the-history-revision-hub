@@ -505,7 +505,7 @@ const WHITECHAPEL_4P_EXTRAS = {
     },
   },
   lesson_5_2: {
-    partC: 'Describe one feature of Irish migration or Fenian and anarchist tensions in Whitechapel, c1870–c1900. [2 marks]',
+    partC: 'Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]',
     partCAnswer: 'One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End.',
     partCName: 'Irish Migration & Political Tension',
     followUpC: {
@@ -514,7 +514,7 @@ const WHITECHAPEL_4P_EXTRAS = {
       date: '1888',
       type: 'written',
       extract: '“When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats from six in the morning till ten at night in suffocating gas fumes for bare bread.”',
-      stem: 'How could you follow up Source C to find out more about working hours and living conditions among Jewish migrants near Brick Lane?',
+      stem: 'How could you follow up Source C to find out more about working hours and living conditions among Jewish migrants in Whitechapel?',
       followupTable: {
         detail: '"Ten of us pressed and stitched coats from six in the morning till ten at night in suffocating gas fumes for bare bread."',
         question: 'How typical were sixteen-hour days and crowded garret tailoring workshops across Spitalfields and Brick Lane in 1888?',
@@ -528,7 +528,7 @@ const WHITECHAPEL_4P_EXTRAS = {
       date: 'September 1888',
       type: 'written',
       extract: '“Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed ‘Leather Apron’ had committed the Buck’s Row and Hanbury Street murders. Several shops kept their shutters bolted while extra constables patrolled the pavement.”',
-      stem: 'How could you follow up Source D to find out more about anti-Jewish tension and “Leather Apron” scapegoating in Whitechapel during September 1888?',
+      stem: 'How could you follow up Source D to find out more about anti-Jewish tensions and attacks in Whitechapel in 1888?',
       followupTable: {
         detail: '"Threatening crowds gathered along Whitechapel Road... repeating wild tales that a foreign Jewish shoemaker nicknamed ‘Leather Apron’ had committed the murders."',
         question: 'How many extra H Division constables were deployed to prevent anti-Jewish riots—and what arrests followed—in Whitechapel during September 1888?',
@@ -538,7 +538,7 @@ const WHITECHAPEL_4P_EXTRAS = {
     },
   },
   lesson_5_3: {
-    partC: 'Describe one feature of how alcohol, pubs, or criminal gangs (such as the Bessarabian Tigers) stretched H Division policing. [2 marks]',
+    partC: 'Describe one feature of how alcohol, pubs, or criminal gangs made Whitechapel difficult to police, c1870–c1900. [2 marks]',
     partCAnswer: 'One feature was that Whitechapel held dozens of pubs and gin palaces whose closing-time brawls tied up scarce beat constables, while gangs like the Bessarabian Tigers extorted "protection" money from Yiddish-speaking shopkeepers too frightened to testify.',
     partCName: 'Pubs, Alcohol & Gang Extortion',
     followUpC: {
@@ -562,7 +562,7 @@ const WHITECHAPEL_4P_EXTRAS = {
       type: 'visual',
       src: '/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg',
       caption: 'Gustave Doré’s engraving of Wentworth Street, Whitechapel (1872), showing packed pavements, street traders, and upper-floor lookouts.',
-      stem: 'How could you follow up Source D to find out more about street crowding and everyday theft on Wentworth Street in the 1870s–80s?',
+      stem: 'How could you follow up Source D to find out more about street crowding and crime in Whitechapel’s alleys and courts in the 1870s–80s?',
       followupTable: {
         detail: 'Packed crowds of street traders, families, and open tenement doorways lining narrow Wentworth Street.',
         question: 'What types of street thefts and assaults were tried from Wentworth Street and Spitalfields market in the 1870s and 1880s?',

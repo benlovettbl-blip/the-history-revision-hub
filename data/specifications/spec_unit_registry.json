@@ -177,6 +177,12 @@
       "specFile": "aqa_8145_conflict_interwar.json",
       "skipLesson0": false
     },
+    "aqa_conflict_ww1": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/1B/A",
+      "specFile": "aqa_8145_conflict_ww1.json",
+      "skipLesson0": false
+    },
     "aqa_cold_war": {
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/1B/C",

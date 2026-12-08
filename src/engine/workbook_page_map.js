@@ -550,6 +550,116 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonPdf": "/pdfs/aqa_conflict_interwar/aqa_conflict_interwar_lesson_12_workbook.pdf"
     }
   },
+  "aqa_conflict_ww1": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Conflict & Tension: First World War Workbook (32p)",
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_12_workbook.pdf"
+    }
+  },
   "aqa_elizabethan_england": {
     "lesson_1": {
       "page": 2,
@@ -1595,44 +1705,44 @@ export const WORKBOOK_PAGE_MAP = {
     },
     "lesson_4_1": {
       "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
+      "endPage": 6,
+      "spread": "pp. 4–6",
       "booklet": "Modern Booklet",
       "unitId": "edexcel_medicine",
       "lessonIndex": 15,
       "lessonPdf": "/pdfs/edexcel_medicine/edexcel_medicine_lesson_16_workbook.pdf"
     },
     "lesson_4_2": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
+      "page": 7,
+      "endPage": 9,
+      "spread": "pp. 7–9",
       "booklet": "Modern Booklet",
       "unitId": "edexcel_medicine",
       "lessonIndex": 16,
       "lessonPdf": "/pdfs/edexcel_medicine/edexcel_medicine_lesson_17_workbook.pdf"
     },
     "lesson_4_3": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
+      "page": 10,
+      "endPage": 12,
+      "spread": "pp. 10–12",
       "booklet": "Modern Booklet",
       "unitId": "edexcel_medicine",
       "lessonIndex": 17,
       "lessonPdf": "/pdfs/edexcel_medicine/edexcel_medicine_lesson_18_workbook.pdf"
     },
     "lesson_4_4": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
+      "page": 13,
+      "endPage": 15,
+      "spread": "pp. 13–15",
       "booklet": "Modern Booklet",
       "unitId": "edexcel_medicine",
       "lessonIndex": 18,
       "lessonPdf": "/pdfs/edexcel_medicine/edexcel_medicine_lesson_19_workbook.pdf"
     },
     "lesson_4_5": {
-      "page": 12,
-      "endPage": 13,
-      "spread": "pp. 12–13",
+      "page": 16,
+      "endPage": 18,
+      "spread": "pp. 16–18",
       "booklet": "Modern Booklet",
       "unitId": "edexcel_medicine",
       "lessonIndex": 19,

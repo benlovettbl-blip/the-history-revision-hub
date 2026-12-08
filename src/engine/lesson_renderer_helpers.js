@@ -89,6 +89,7 @@ export const OCR_GCSE_CANONICAL_UNITS = [
 export const AQA_GCSE_CANONICAL_UNITS = [
   'aqa_germany',
   'aqa_america_opportunity',
+  'aqa_conflict_ww1',
   'aqa_conflict_interwar',
   'aqa_cold_war',
   'aqa_health_people',

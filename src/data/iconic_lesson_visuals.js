@@ -17,62 +17,74 @@ export const ICONIC_LESSON_VISUALS = {
   // =========================================================================
   eee: {
     lesson_1_1: {
-      cardImage: '/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg',
+      cardImage: '/images/eee/kt1/banner_l1_whitehall_palace_hollar.jpg',
+      cardPosition: 'center 55%',
       heroCameo: '/images/eee/kt1/cameo_l1_elizabeth_darnley_portrait_npg2082.jpg',
       cameoAlt: 'The Darnley Portrait of Queen Elizabeth I (c. 1575, National Portrait Gallery, London, NPG 2082)',
     },
     lesson_1_2: {
-      cardImage: '/images/elizabeth_i_in_parliament_1559.jpg',
+      cardImage: '/images/eee/kt1/banner_l2_coronation_procession_1559.jpg',
+      cardPosition: 'center 68%',
       heroCameo: '/images/eee/kt1/cameo_l2_elizabeth_pelican_portrait_1575.jpg',
       cameoAlt: 'The Pelican Portrait of Queen Elizabeth I (c. 1575, attributed to Nicholas Hilliard, Walker Art Gallery)',
     },
     lesson_1_3: {
-      cardImage: '/images/eee/kt1/duke_of_alba_antonis_mor_1549.jpg',
+      cardImage: '/images/eee/kt1/banner_l3_hogenberg_reformation_1566.jpg',
+      cardPosition: 'center 42%',
       heroCameo: '/images/eee/kt1/cameo_l3_pope_pius_iv_pulzone.jpg',
       cameoAlt: 'Portrait of Pope Pius IV (1559–65, Circle of Scipione Pulzone)',
     },
     lesson_1_4: {
-      cardImage: '/images/upgraded/gcse-med-eee/eee_mary_queen_of_scots_hilliard.jpg',
+      cardImage: '/images/eee/kt1/banner_l4_lochleven_castle_panorama.jpg',
+      cardPosition: 'center 42%',
       heroCameo: '/images/eee/kt1/cameo_l4_mary_stuart_clouet_miniature.jpg',
       cameoAlt: 'Portrait miniature of Mary, Queen of Scots in crimson Renaissance court dress (François Clouet, c. 1558–60, Royal Collection)',
     },
     lesson_2_1: {
       cardImage: '/images/mary_queen_of_scots_execution_fotheringhay_1587.jpg',
+      cardPosition: 'center 32%',
       heroCameo: '/images/eee/kt2/pope_pius_v_passarotti_walters.jpg',
       cameoAlt: 'Pope Pius V (c. 1566, by Bartolomeo Passarotti, Walters Art Museum 37.453), author of the 1570 papal bull Regnans in Excelsis',
     },
     lesson_2_2: {
-      cardImage: '/images/upgraded/gcse-med-eee/eee_sir_francis_drake_npg4037.jpg',
+      cardImage: '/images/eee/kt2/boazio_drake_west_indies_raid.jpg',
+      cardPosition: 'center 52%',
       heroCameo: '/images/eee/kt2/elizabeth_i_sieve_portrait_1583.jpg',
       cameoAlt: 'Queen Elizabeth I, The Sieve Portrait (1583, by Quentin Metsys the Younger, Pinacoteca Nazionale di Siena)',
     },
     lesson_2_3: {
-      cardImage: '/images/eee/kt2/robert_dudley_leicester_waddesdon.jpg',
+      cardImage: '/images/eee/kt2/siege_of_antwerp_1585_banner.jpg',
+      cardPosition: 'center 48%',
       heroCameo: '/images/eee/kt2/charles_howard_nottingham_admiral.jpg',
       cameoAlt: 'Charles Howard, 1st Earl of Nottingham and 2nd Baron Howard of Effingham, Lord High Admiral of England in 1588',
     },
     lesson_2_4: {
-      cardImage: '/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg',
+      cardImage: '/images/eee/kt2/wieringen_spanish_armada_banner.jpg',
+      cardPosition: 'center 48%',
       heroCameo: '/images/eee/kt2/sir_martin_frobisher_ketel_1577.jpg',
       cameoAlt: 'Sir Martin Frobisher (1577, by Cornelis Ketel, Bodleian Libraries LP 50), English squadron commander knighted after Gravelines in 1588',
     },
     lesson_3_1: {
-      cardImage: '/images/eee/kt3/eee_l9_b4_shakespeare_chandos_npg1.jpg',
+      cardImage: '/images/eee/kt3/l9_banner_visscher_southwark.jpg',
+      cardPosition: 'center 35%',
       heroCameo: '/images/eee/kt3/eee_l9_cameo_bess_of_hardwick_npg203.jpg',
       cameoAlt: 'Elizabeth Talbot (“Bess of Hardwick”), Countess of Shrewsbury (c. 1590, National Portrait Gallery NPG 203)',
     },
     lesson_3_2: {
-      cardImage: '/images/eee/kt3/l10_s3_harman_caveat_vagabonds_1567.jpg',
+      cardImage: '/images/eee/kt3/l10_banner_saxton_england_1579.jpg',
+      cardPosition: 'center 40%',
       heroCameo: '/images/eee/kt3/eee_l10_cameo_elizabeth_i_silver_shilling.jpg',
       cameoAlt: 'Hammered silver shilling of Queen Elizabeth I showing crowned royal bust and quartered Tudor shield (1583–1603)',
     },
     lesson_3_3: {
-      cardImage: '/images/upgraded/gcse-med-eee/eee_drake_1591_rmg_bhc2662.jpg',
+      cardImage: '/images/eee/kt3/l11_banner_ortelius_world_map_1570.jpg',
+      cardPosition: 'center 45%',
       heroCameo: '/images/upgraded/gcse-med-eee/eee_drake_1591_rmg_bhc2662.jpg',
       cameoAlt: 'Sir Francis Drake with his hand resting on the terrestrial globe (Marcus Gheeraerts the Younger, 1591, RMG BHC2662)',
     },
     lesson_3_4: {
-      cardImage: '/images/eee/kt3/eee_l12_s0_sir_walter_raleigh_1588_npg7.jpg',
+      cardImage: '/images/eee/kt3/l12_banner_debry_virginia_coast_1590.jpg',
+      cardPosition: 'center 45%',
       heroCameo: '/images/eee/kt3/eee_l12_cameo_raleigh_hilliard_miniature_1585.jpg',
       cameoAlt: 'Portrait miniature of Sir Walter Raleigh in a fine lace ruff by Nicholas Hilliard (c. 1585, National Portrait Gallery NPG 4106)',
     },
@@ -832,17 +844,20 @@ export const ICONIC_LESSON_VISUALS = {
   // =========================================================================
   edexcel_medicine: {
     lesson_1_1: {
-      cardImage: "/images/medieval_church_interior.jpg",
+      cardImage: "/images/med_banner_kt1_1_supernatural_belief.jpg",
+      cardPosition: "center 32%",
       heroCameo: "/images/edexcel_medicine/kt12/med_l1_1_cameo_roger_bacon_wellcome.jpg",
       cameoAlt: "Franciscan friar and Oxford scholar Roger Bacon (c.1219–c.1292), imprisoned after urging direct experimental observation over blind obedience to ancient authority (Wellcome Collection M0004257)",
     },
     lesson_1_2: {
-      cardImage: "/images/edexcel_medicine/kt12/med_l1_2_b0_hippocrates_portrait_wellcome.jpg",
+      cardImage: "/images/edexcel_medicine/kt12/med_l1_2_banner_galen_illuminated_wellcome.jpg",
+      cardPosition: "center 28%",
       heroCameo: "/images/edexcel_medicine/kt12/med_l1_2_cameo_avicenna_wellcome.jpg",
       cameoAlt: "Persian polymath Avicenna (Ibn Sina, 980–1037), author of The Canon of Medicine, whose systematic synthesis of Hippocratic and Galenic humoralism anchored medieval European university curricula (Wellcome Collection M0000768)",
     },
     lesson_1_3: {
-      cardImage: "/images/upgraded/gcse-med-eee/med_l1_3_preparation_of_theriac_wellcome.jpg",
+      cardImage: "/images/med_banner_kt1_3_bloodletting.jpg",
+      cardPosition: "center 25%",
       heroCameo: "/images/edexcel_medicine/kt12/med_l1_3_cameo_dioscorides_mandrake_wellcome.jpg",
       cameoAlt: "Greek physician-botanist Pedanius Dioscorides compiling De Materia Medica while an assistant holds a mandrake root (Oil painting by Ernest Board, Wellcome Collection L0068371)",
     },
@@ -852,7 +867,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Geoffrey Chaucer’s university-trained \"Doctour of Phisik\" in scarlet robes holding up a glass uroscopy matula flask on horseback (Ellesmere Chaucer Manuscript, c.1400–1410, Huntington Library EL 26 C 9, f. 133r)",
     },
     lesson_1_5: {
-      cardImage: "/images/edexcel_medicine/kt12/med_l1_5_b4_tournai_plague_coffin_burial_1349.jpg",
+      cardImage: "/images/upgraded/gcse-med-eee/med_banner_kt1_5_florence_plague_1348.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/edexcel_medicine/kt12/med_l1_5_cameo_king_edward_iii_npg.jpg",
       cameoAlt: "King Edward III of England (r. 1327–1377), who issued the April 1349 London street-cleansing writ against corrupt miasma and the 1349 Ordinance of Labourers (National Portrait Gallery NPG 4980)",
     },
@@ -862,12 +878,14 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Experimental chemist Robert Boyle (1627–1691), founding Fellow of the Royal Society of London chartered in 1662 under the empirical motto Nullius in verba (Shannon Portrait by Johann Kerseboom, 1689)",
     },
     lesson_2_2: {
-      cardImage: "/images/edexcel_medicine/kt12/med_l2_2_b0_thomas_sydenham_mary_beale.jpg",
+      cardImage: "/images/med_banner_kt2_2_apothecary_hall.jpg",
+      cardPosition: "center 40%",
       heroCameo: "/images/edexcel_medicine/kt12/med_l2_2_cameo_john_locke_kneller.jpg",
       cameoAlt: "Physician and empiricist philosopher John Locke (1632–1704), close clinical collaborator who accompanied Dr Thomas Sydenham on London bedside rounds during smallpox and fever epidemics (Portrait by Sir Godfrey Kneller, NPG 3912)",
     },
     lesson_2_3: {
-      cardImage: "/images/edexcel_medicine/kt12/med_l2_3_b1_vesalius_third_muscle_man_wellcome.jpg",
+      cardImage: "/images/upgraded/gcse-med-eee/med_banner_kt2_3_vesalius_dissection.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/edexcel_medicine/kt12/med_l2_3_cameo_emperor_charles_v_titian.jpg",
       cameoAlt: "Holy Roman Emperor Charles V (1500–1558), to whom Andreas Vesalius dedicated De Humani Corporis Fabrica in 1543 before serving as his Imperial Physician from 1544 (Portrait by Titian, Museo di Capodimonte)",
     },
@@ -877,7 +895,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Professor Girolamo Fabricius of Acquapendente (1533–1619), Paduan anatomist who taught William Harvey and published the discovery of one-way venous valves in 1603 (Wellcome Collection V0001828)",
     },
     lesson_2_5: {
-      cardImage: "/images/plague_in_london_1665_wellcome.jpg",
+      cardImage: "/images/edexcel_medicine/kt12/med_l2_5_banner_plague_street_1665_wellcome_v0010608.jpg",
+      cardPosition: "center 52%",
       heroCameo: "/images/edexcel_medicine/kt12/med_l2_5_cameo_samuel_pepys_hayls_1666.jpg",
       cameoAlt: "Naval administrator and eyewitness diarist Samuel Pepys (1633–1703), whose 1665 diary vividly recorded red-crossed houses, deserted streets, and soaring weekly plague mortality in London (Oil portrait by John Hayls, 1666, NPG 211)",
     },
@@ -907,12 +926,14 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Seated studio portrait photograph of Soho physician and epidemiologist Dr John Snow (1813–1858) taken in 1856, two years after he traced the Broad Street cholera outbreak to contaminated pump water",
     },
     lesson_4_1: {
-      cardImage: "/images/edexcel_medicine/kt4/med_kt4_1_cameo_francis_crick_wellcome.jpg",
+      cardImage: "/images/edexcel_medicine/kt4/med_kt4_1_banner_dna_sequencing_nci.jpg",
+      cardPosition: "center 30%",
       heroCameo: "/images/edexcel_medicine/kt4/med_kt4_1_cameo_francis_crick_wellcome.jpg",
       cameoAlt: "Molecular biologist Francis Crick (1916–2004) lecturing at a podium at the University of Cambridge, where he and James Watson deduced the double-helix structure of DNA in 1953 using Rosalind Franklin’s X-ray diffraction data (Wellcome Collection L0042633)",
     },
     lesson_4_2: {
-      cardImage: "/images/edexcel_medicine/kt4/med_kt4_2_cameo_wilhelm_roentgen.jpg",
+      cardImage: "/images/med_banner_kt4_2_ct_diagnostic_suite.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/edexcel_medicine/kt4/med_kt4_2_cameo_wilhelm_roentgen.jpg",
       cameoAlt: "Studio portrait of German physicist Wilhelm Conrad Röntgen (1845–1923), whose November 1895 discovery of X-rays launched non-invasive internal medical diagnosis (Erwin Hanfstaengl, Frankfurt)",
     },
@@ -922,7 +943,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Economist Sir William Beveridge (1879–1963) in his study at University College, Oxford in 1943 in front of David Low’s cartoon celebrating the November 1942 Beveridge Report (Imperial War Museums D 17134)",
     },
     lesson_4_4: {
-      cardImage: "/images/edexcel_medicine/kt4/med_kt4_4_cameo_howard_florey_1960.jpg",
+      cardImage: "/images/med_banner_kt4_4_penicillin_mass_prod.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/edexcel_medicine/kt4/med_kt4_4_cameo_howard_florey_1960.jpg",
       cameoAlt: "Australian pathologist Professor Sir Howard Florey (1898–1968), who led the Oxford team with Ernst Chain and Norman Heatley that purified penicillin and secured US wartime mass production (National Library of Australia)",
     },
@@ -975,7 +997,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Linda Brown (later Linda Brown Smith), whose exclusion from Topeka’s Sumner Elementary School anchored the landmark Brown v. Board of Education class-action lawsuit (Library of Congress)",
     },
     lesson_1_3: {
-      cardImage: "/images/usa/kt1/usa_l03_cameo_rosa_parks_1956_loc.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l03_b2_montgomery_bus_2857_exterior.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/usa/kt1/usa_l03_cameo_rosa_parks_1956_loc.jpg",
       cameoAlt: "Rosa Parks (1913–2005), Montgomery NAACP branch secretary whose refusal to surrender her bus seat on 1 December 1955 sparked the 381-day Montgomery Bus Boycott (November 1956, Library of Congress)",
     },
@@ -985,7 +1008,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Senator Strom Thurmond of South Carolina, co-drafter of the 1956 Southern Manifesto who staged a 24-hour-18-minute Senate filibuster against the Civil Rights Act of 1957 (Library of Congress)",
     },
     lesson_2_1: {
-      cardImage: "/images/usa/kt2/usa_l2_1_cameo_john_lewis_1964.jpg",
+      cardImage: "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+      cardPosition: "center 25%",
       heroCameo: "/images/usa/kt2/usa_l2_1_cameo_john_lewis_1964.jpg",
       cameoAlt: "SNCC Chairman and original May 1961 Freedom Rider John Lewis speaking at a press conference (16 April 1964, Library of Congress)",
     },
@@ -1000,47 +1024,56 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Bobby Seale, co-founder and Chairman of the Black Panther Party for Self-Defense, photographed in California",
     },
     lesson_2_4: {
-      cardImage: "/images/usa/kt2/usa_l2_4_cameo_mlk_1968_portrait.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l08_banner_washington_riots_troops_apr1968.jpg",
+      cardPosition: "center 38%",
       heroCameo: "/images/usa/kt2/usa_l2_4_cameo_mlk_1968_portrait.jpg",
       cameoAlt: "Dr Martin Luther King Jr. speaking with right hand raised during his northern open-housing and economic justice campaigns (Library of Congress)",
     },
     lesson_3_1: {
-      cardImage: "/images/usa/kt3/usa_l09_cameo_ngo_dinh_diem_1957.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l09_banner_ngo_dinh_diem_us_congress_1957.jpg",
+      cardPosition: "center 40%",
       heroCameo: "/images/usa/kt3/usa_l09_cameo_ngo_dinh_diem_1957.jpg",
       cameoAlt: "South Vietnamese President Ngo Dinh Diem (1901–1963) during his official arrival in Washington, D.C. (8 May 1957, U.S. Air Force / NARA ARC 542189)",
     },
     lesson_3_2: {
-      cardImage: "/images/usa/kt3/usa_l10_cameo_lbj_tonkin_midnight_address_1964.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l10_banner_uss_maddox_herrick_aug1964.jpg",
+      cardPosition: "center 28%",
       heroCameo: "/images/usa/kt3/usa_l10_cameo_lbj_tonkin_midnight_address_1964.jpg",
       cameoAlt: "President Lyndon B. Johnson at the White House podium delivering his televised late-night address to the nation on the Gulf of Tonkin incident (4 August 1964, LBJ Presidential Library)",
     },
     lesson_3_3: {
-      cardImage: "/images/usa/kt3/usa_l11_cameo_westmoreland_1st_cav_vietnam.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l11_banner_uh1d_helicopters_air_assault_1966.jpg",
+      cardPosition: "center 50%",
       heroCameo: "/images/usa/kt3/usa_l11_cameo_westmoreland_1st_cav_vietnam.jpg",
       cameoAlt: "General William C. Westmoreland, Commander of U.S. Military Assistance Command, Vietnam (MACV), standing atop a jeep to address troopers of the 1st Cavalry Division (Airmobile) at LZ Hammond (6 December 1966)",
     },
     lesson_3_4: {
-      cardImage: "/images/usa/kt3/usa_l12_cameo_richard_nixon_portrait_1969.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l12_banner_nixon_cambodia_incursion_map_1970.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/usa/kt3/usa_l12_cameo_richard_nixon_portrait_1969.jpg",
       cameoAlt: "Official White House close-up portrait of President Richard M. Nixon (1969, White House Photo Office / National Archives)",
     },
     lesson_4_1: {
-      cardImage: "/images/usa/kt4/usa_kt4_l13_cameo_muhammad_ali_1967.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l13_banner_antiwar_protest_washington_loc.jpg",
+      cardPosition: "center 40%",
       heroCameo: "/images/usa/kt4/usa_kt4_l13_cameo_muhammad_ali_1967.jpg",
       cameoAlt: "World heavyweight boxing champion Muhammad Ali in 1967, the year he refused Selective Service induction into the U.S. Army on religious and moral grounds",
     },
     lesson_4_2: {
-      cardImage: "/images/usa/kt4/usa_kt4_l14_cameo_richard_nixon_1971.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l14_banner_nixon_rally_silent_majority_1972.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/usa/kt4/usa_kt4_l14_cameo_richard_nixon_1971.jpg",
       cameoAlt: "Official White House portrait of President Richard M. Nixon (July 1971), architect of Vietnamization and the \"Silent Majority\" electoral coalition",
     },
     lesson_4_3: {
-      cardImage: "/images/usa/kt4/usa_kt4_l15_cameo_henry_kissinger_1973.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l15_banner_frequent_wind_uh1_overboard_1975.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/usa/kt4/usa_kt4_l15_cameo_henry_kissinger_1973.jpg",
       cameoAlt: "Official portrait of Dr Henry A. Kissinger (1973), National Security Advisor and Secretary of State who negotiated the January 1973 Paris Peace Accords with Le Duc Tho",
     },
     lesson_4_4: {
-      cardImage: "/images/usa/kt4/usa_kt4_l16_cameo_creighton_abrams.jpg",
+      cardImage: "/images/upgraded/gcse-p3/usa_l16_banner_1st_cavalry_patrol_vietnam_1966.jpg",
+      cardPosition: "center 42%",
       heroCameo: "/images/usa/kt4/usa_kt4_l16_cameo_creighton_abrams.jpg",
       cameoAlt: "General Creighton W. Abrams (Commander, U.S. Military Assistance Command, Vietnam, 1968–1972), who oversaw the drawdown of U.S. ground forces and ARVN handover",
     },
@@ -1068,22 +1101,26 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Architect Walter Gropius (1883–1969), founder of the modernist Bauhaus school of functionalist art and architecture in Weimar and Dessau",
     },
     lesson_2_1: {
-      cardImage: "/images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l05_banner_munich_1919_uprising.jpg",
+      cardPosition: "center 50%",
       heroCameo: "/images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg",
       cameoAlt: "Early Munich studio portrait of Adolf Hitler in civilian suit and collar pin as Chairman of the NSDAP (c. 1921–1923)",
     },
     lesson_2_2: {
-      cardImage: "/images/weimar_nazi_germany/kt2/wng_l2_2_cameo_erich_ludendorff.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l06_banner_munich_nsdap_march_nov1923.jpg",
+      cardPosition: "center 48%",
       heroCameo: "/images/weimar_nazi_germany/kt2/wng_l2_2_cameo_erich_ludendorff.jpg",
       cameoAlt: "General Erich Ludendorff wearing the Pour le Mérite, First World War commander and co-leader of the November 1923 Munich Putsch",
     },
     lesson_2_3: {
-      cardImage: "/images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l07_banner_potsdam_hitler_rally_1932.jpg",
+      cardPosition: "center 25%",
       heroCameo: "/images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg",
       cameoAlt: "Centre Party Chancellor Heinrich Brüning (\"The Hunger Chancellor\", 1930–1932) reading press dispatches in 1931",
     },
     lesson_2_4: {
-      cardImage: "/images/weimar_nazi_germany/kt2/wng_l2_4_cameo_paul_von_hindenburg.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l08_banner_papen_schleicher_cabinet_1932.jpg",
+      cardPosition: "center 30%",
       heroCameo: "/images/weimar_nazi_germany/kt2/wng_l2_4_cameo_paul_von_hindenburg.jpg",
       cameoAlt: "Reich President Paul von Hindenburg, photographed in civilian statesman’s attire during his Weimar presidency (1927)",
     },
@@ -1093,37 +1130,44 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Chancellor Adolf Hitler bowing respectfully to Reich President Field Marshal Paul von Hindenburg on the Day of Potsdam (21 March 1933, Bundesarchiv Bild 183-S38324)",
     },
     lesson_3_2: {
-      cardImage: "/images/weimar_nazi_germany/kt3/wng_l10_iconic_himmler_heydrich_1938.jpg",
+      cardImage: "/images/weimar_nazi_germany/kt3/wng_l10_b1_gestapo_hq_berlin_1933.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/weimar_nazi_germany/kt3/wng_l10_iconic_himmler_heydrich_1938.jpg",
       cameoAlt: "Reichsführer-SS Heinrich Himmler (left) alongside SD and Gestapo Chief Reinhard Heydrich (right) in SS greatcoats (March 1938)",
     },
     lesson_3_3: {
-      cardImage: "/images/weimar_nazi_germany/kt3/wng_l11_b0_hitler_goebbels_1934.jpg",
+      cardImage: "/images/weimar_nazi_germany/kt3/wng_l11_banner_nuremberg_rally_1934.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/weimar_nazi_germany/kt3/wng_l11_cameo_book_burning_opernplatz_1933.jpg",
       cameoAlt: "SA stormtroopers and nationalist university students marching past towering pyres of banned books on Berlin’s Opernplatz (10 May 1933)",
     },
     lesson_3_4: {
-      cardImage: "/images/weimar_nazi_germany/kt3/wng_l12_b4_galen_monument_muenster.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l12_banner_august_landmesser_1936.jpg",
+      cardPosition: "center 48%",
       heroCameo: "/images/weimar_nazi_germany/kt3/wng_l12_cameo_confessing_church_red_card_1934.jpg",
       cameoAlt: "Confessing Church (Bekennende Kirche) Berlin-Dahlem membership declaration card signed by Pastor Martin Niemöller (19 July 1934)",
     },
     lesson_4_1: {
-      cardImage: "/images/weimar_nazi_germany/kt4/wng_kt4_l13_cameo_mutter_und_kind_1934.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l13_banner_ns_frauenschaft_assembly.jpg",
+      cardPosition: "center 42%",
       heroCameo: "/images/weimar_nazi_germany/kt4/wng_kt4_l13_cameo_mutter_und_kind_1934.jpg",
       cameoAlt: "1934 NSV welfare poster by Werner Beucke ('Deutschland muß stärker werden — Spendet für Mutter und Kind') depicting an Aryan mother and young boy waving a swastika pennant",
     },
     lesson_4_2: {
-      cardImage: "/images/weimar_nazi_germany/kt4/wng_kt4_l14_cameo_baldur_von_schirach_1937.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l14_banner_hitler_youth_nuremberg_1935.jpg",
+      cardPosition: "center 32%",
       heroCameo: "/images/weimar_nazi_germany/kt4/wng_kt4_l14_cameo_baldur_von_schirach_1937.jpg",
       cameoAlt: "Reich Youth Leader Baldur von Schirach seated beside Count Yoshinori Futara reviewing a Hitlerjugend rally in Bremen (1937)",
     },
     lesson_4_3: {
-      cardImage: "/images/weimar_nazi_germany/kt4/wng_kt4_l15_cameo_robert_ley_1930s.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l15_banner_kdf_ship_passengers_1934.jpg",
+      cardPosition: "center 52%",
       heroCameo: "/images/weimar_nazi_germany/kt4/wng_kt4_l15_cameo_robert_ley_1930s.jpg",
       cameoAlt: "Dr Robert Ley, Reichsorganisationsleiter and head of the German Labour Front (Deutsche Arbeitsfront, DAF), in party uniform (1930s)",
     },
     lesson_4_4: {
-      cardImage: "/images/weimar_nazi_germany/kt4/wng_kt4_l16_cameo_kindertransport_harwich_1938.jpg",
+      cardImage: "/images/upgraded/gcse-p3/weimar_l16_banner_aachen_synagogue_kristallnacht_1938.jpg",
+      cardPosition: "center 50%",
       heroCameo: "/images/weimar_nazi_germany/kt4/wng_kt4_l16_cameo_kindertransport_harwich_1938.jpg",
       cameoAlt: "Jewish refugee children from Germany arriving at Harwich docks in England aboard the first Kindertransport rescue ship (December 1938)",
     },
@@ -1829,6 +1873,71 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
   // =========================================================================
+  // aqa_conflict_ww1 (AQA 8145/1B/A)
+  // =========================================================================
+  aqa_conflict_ww1: {
+    lesson_1: {
+      cardImage: "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      cameoAlt: "Kaiser Wilhelm II — Emperor of Germany (1888–1918)",
+    },
+    lesson_2: {
+      cardImage: "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
+      cameoAlt: "Admiral Sir John \"Jackie\" Fisher — British First Sea Lord (1904–1910 & 1914–1915)",
+    },
+    lesson_3: {
+      cardImage: "/images/aqa_conflict_ww1/l03_banner_algeciras_1906.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_alfred_von_tirpitz.jpg",
+      cameoAlt: "Grand Admiral Alfred von Tirpitz — Secretary of the German Imperial Navy (1897–1916)",
+    },
+    lesson_4: {
+      cardImage: "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_gavrilo_princip.jpg",
+      cameoAlt: "Gavrilo Princip — Bosnian Serb Nationalist & Black Hand Assassin",
+    },
+    lesson_5: {
+      cardImage: "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_khudadad_khan.jpg",
+      cameoAlt: "Sepoy Khudadad Khan VC — Machine-Gunner, 129th Baluchis (Indian Expeditionary Force)",
+    },
+    lesson_6: {
+      cardImage: "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_elsie_inglis.jpg",
+      cameoAlt: "Dr Elsie Inglis — Scottish Surgeon & Founder of the Scottish Women’s Hospitals",
+    },
+    lesson_7: {
+      cardImage: "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_walter_tull.jpg",
+      cameoAlt: "Second Lieutenant Walter Tull — Footballer & First Black Infantry Officer in the Regular British Army",
+    },
+    lesson_8: {
+      cardImage: "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_mustafa_kemal.jpg",
+      cameoAlt: "Mustafa Kemal — Ottoman Divisional Commander at Gallipoli (Later Atatürk)",
+    },
+    lesson_9: {
+      cardImage: "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_woodrow_wilson.jpg",
+      cameoAlt: "President Woodrow Wilson — President of the United States (1913–1921)",
+    },
+    lesson_10: {
+      cardImage: "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_erich_ludendorff.jpg",
+      cameoAlt: "General Erich Ludendorff — First Quartermaster-General of Germany (1916–1918)",
+    },
+    lesson_11: {
+      cardImage: "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_ferdinand_foch.jpg",
+      cameoAlt: "Marshal Ferdinand Foch — Supreme Allied Commander (March–November 1918)",
+    },
+    lesson_12: {
+      cardImage: "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
+      heroCameo: "/images/aqa_conflict_ww1/ki_rosa_luxemburg.jpg",
+      cameoAlt: "Rosa Luxemburg — German Socialist Anti-War Dissenter & Spartacist Co-Founder",
+    },
+  },
+  // =========================================================================
   // Queue #09: aqa_conflict_interwar
   // =========================================================================
   aqa_conflict_interwar: {
@@ -1973,7 +2082,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Twin-arched Norman stone facade of Moyse’s Hall in Bury St Edmunds (c. 1180), associated with twelfth-century Anglo-Jewish merchant settlement",
     },
     lesson_3: {
-      cardImage: "/images/migrants_britain/l03_banner_durham_cathedral_nave.jpg",
+      cardImage: "/images/migrants_britain/l03_b1_steep_hill_lincoln_stone.jpg",
+      cardPosition: "center 42%",
       heroCameo: "/images/migrants_britain/q09_edward_i_great_seal.jpg",
       cameoAlt: "Wax impression of the Great Seal of King Edward I enthroned with orb and dove-tipped sceptre, under whose royal authority the 1290 Edict of Expulsion was issued",
     },
@@ -1993,7 +2103,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "1600 Whitehall oil portrait of Abd el-Ouahed ben Messaoud, Moroccan Ambassador to the court of Queen Elizabeth I",
     },
     lesson_7: {
-      cardImage: "/images/migrants_britain/l07_banner_fisher_gate_sandwich.jpg",
+      cardImage: "/images/migrants_britain/l07_b1_old_dutch_house_sandwich.jpg",
+      cardPosition: "center 45%",
       heroCameo: "/images/migrants_britain/q09_canterbury_walloon_undercroft.jpg",
       cameoAlt: "Norman vaulted Western Crypt undercroft of Canterbury Cathedral granted by Elizabeth I in 1575 to Walloon and Huguenot silk weavers",
     },
@@ -2133,7 +2244,8 @@ export const ICONIC_LESSON_VISUALS = {
   // =========================================================================
   henry_viii_ministers: {
     lesson_1: {
-      cardImage: "/images/henry_viii_ministers/l01_banner_henry_vii_chapel_westminster.jpg",
+      cardImage: "/images/henry_viii_ministers/l01_src_a_coronation_henry_catherine_1509.jpg",
+      cardPosition: "center 38%",
       heroCameo: "/images/henry_viii_ministers/q09_henry_vii_torrigiano_bust.jpg",
       cameoAlt: "Pietro Torrigiano’s painted and gilded terracotta portrait bust of King Henry VII (1509–11, Victoria and Albert Museum)",
     },
@@ -2158,7 +2270,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Renaissance portrait of Papal Legate Cardinal Lorenzo Campeggio, sent by Clement VII to preside with Wolsey over the 1529 Blackfriars legatine court",
     },
     lesson_6: {
-      cardImage: "/images/henry_viii_ministers/l06_banner_tower_of_london_white_tower.jpg",
+      cardImage: "/images/henry_viii_ministers/l06_b1_anne_boleyn_gateway_hampton_court.jpg",
+      cardPosition: "center 58%",
       heroCameo: "/images/henry_viii_ministers/ki_thomas_cranmer_flicke.jpg",
       cameoAlt: "Gerlach Flicke’s 1545 oil portrait of Archbishop of Canterbury Thomas Cranmer holding Saint Paul’s Epistles (National Portrait Gallery)",
     },
@@ -2178,7 +2291,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Hans Holbein’s 1539 portrait of conservative rival Thomas Howard, 3rd Duke of Norfolk holding the gold batons of Earl Marshal and Lord Treasurer",
     },
     lesson_10: {
-      cardImage: "/images/henry_viii_ministers/l10_banner_canterbury_cathedral_nave.jpg",
+      cardImage: "/images/henry_viii_ministers/l10_b2_thomas_more_family_lockey_holbein.jpg",
+      cardPosition: "center 32%",
       heroCameo: "/images/henry_viii_ministers/ki_sir_thomas_more_holbein_1527.jpg",
       cameoAlt: "Hans Holbein the Younger’s 1527 oil portrait of Lord Chancellor Sir Thomas More wearing the gold Tudor Rose and Lancastrian SS collar (Frick Collection)",
     },
@@ -2333,12 +2447,14 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Eleventh-century Bayeux Tapestry embroidery showing Duke William seated beneath an arch flanked by Bishop Odo and Robert",
     },
     lesson_1_2: {
-      cardImage: "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
+      cardImage: "/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/crime_punishment/kt1_domesday_book_page.jpg",
       cameoAlt: "1086 Great Domesday Book parchment folio recording Devonshire landholdings in red and black Latin script",
     },
     lesson_1_3: {
-      cardImage: "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
+      cardImage: "/images/crime_punishment/cinema/cp_westminster_hall_interior.jpg",
+      cardPosition: "center 62%",
       heroCameo: "/images/crime_punishment/q09_cp_henry_ii_effigy_fontevraud.jpg",
       cameoAlt: "Polychrome thirteenth-century stone tomb effigies of King Henry II (founder of the Assize of Clarendon and royal common law courts) and Eleanor of Aquitaine at Fontevraud Abbey",
     },
@@ -2363,7 +2479,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Claes Jansz Visscher engraving of the January 1606 public execution of the Gunpowder Plotters in London",
     },
     lesson_2_4: {
-      cardImage: "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
+      cardImage: "/images/crime_punishment/cinema/cp_discovery_of_witches_1647.jpg",
+      cardPosition: "center 42%",
       heroCameo: "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
       cameoAlt: "1647 woodcut frontispiece showing Matthew Hopkins Witch Finder Generall standing above two seated accused women naming imp familiars",
     },
@@ -2393,7 +2510,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "Row of silver Metropolitan Police patrol vehicles parked in London",
     },
     lesson_4_2: {
-      cardImage: "/images/crime_punishment/kt4_galton_fingerprints.jpg",
+      cardImage: "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
+      cardPosition: "center 48%",
       heroCameo: "/images/crime_punishment/kt4_galton_fingerprints.jpg",
       cameoAlt: "1892 plate from Sir Francis Galton’s Finger Prints illustrating eight rolled fingerprint ridge patterns",
     },
@@ -2413,17 +2531,20 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "1889 Charles Booth colour-coded street poverty map of Whitechapel showing black-shaded rookeries off Commercial Street",
     },
     lesson_5_2: {
-      cardImage: "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
+      cardImage: "/images/crime_punishment/cinema/kt5_herkomer_lodging_house_1872.jpg",
+      cardPosition: "center 35%",
       heroCameo: "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
       cameoAlt: "1902 archival street photograph of Dorset Street in Spitalfields published in Jack London’s The People of the Abyss",
     },
     lesson_5_3: {
-      cardImage: "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
+      cardImage: "/images/crime_punishment/cinema/kt5_bloody_sunday_iln_1887.jpg",
+      cardPosition: "center 32%",
       heroCameo: "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
       cameoAlt: "Victorian wooden police alarm rattle and painted royal cipher truncheons carried on night beat patrol before police whistles replaced rattles",
     },
     lesson_5_4: {
-      cardImage: "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
+      cardImage: "/images/crime_punishment/kt5_illustrated_police_news_1888_whitechapel.jpg",
+      cardPosition: "center 22%",
       heroCameo: "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
       cameoAlt: "John Tenniel’s 22 September 1888 Punch cartoon “Blind-Man’s Buff (As played by the Police)” mocking blindfolded Whitechapel detectives",
     },
@@ -2497,6 +2618,48 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
       heroCameo: "/images/aqa_norman_england/he_2027_battle_abbey_gatehouse.jpg",
       cameoAlt: "Fortified stone gatehouse of Battle Abbey on Senlac Hill, East Sussex, beside the 1066 Hastings battlefield",
+    },
+  },
+
+  // =========================================================================
+  // Edexcel 1HI0/12: Warfare and British Society, c1250–present
+  // =========================================================================
+  warfare_british_society: {
+    lesson_1: {
+      cardImage: "/images/warfare_british_society/l01_b1_mounted_knight_luttrell.jpg",
+      cardPosition: "center 38%",
+      heroCameo: null,
+      cameoAlt: null,
+    },
+    lesson_2: {
+      cardImage: "/images/warfare_british_society/l02_b1_archery_butts_luttrell.jpg",
+      cardPosition: "center 48%",
+      heroCameo: null,
+      cameoAlt: null,
+    },
+    lesson_3: {
+      cardImage: "/images/warfare_british_society/l03_b1_stirling_bridge.jpg",
+      cardPosition: "center 42%",
+      heroCameo: null,
+      cameoAlt: null,
+    },
+    lesson_5: {
+      cardImage: "/images/warfare_british_society/l05_src_d_dragoon_soldier.jpg",
+      cardPosition: "center 32%",
+      heroCameo: null,
+      cameoAlt: null,
+    },
+    lesson_8: {
+      cardImage: "/images/warfare_british_society/l08_b4_naseby_field.jpg",
+      cardPosition: "center 48%",
+      heroCameo: null,
+      cameoAlt: null,
+    },
+    lesson_10: {
+      cardImage: "/images/warfare_british_society/l10_b3_fenton_valley_shadow_death.jpg",
+      cardPosition: "center 55%",
+      heroCameo: null,
+      cameoAlt: null,
     },
   },
 };

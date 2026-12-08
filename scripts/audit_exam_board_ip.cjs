@@ -223,6 +223,7 @@ async function main() {
     'generate_anglo_saxon_norman_mastery_pack.cjs',
     'generate_aqa_america_opportunity_mastery_pack.cjs',
     'generate_aqa_cold_war_mastery_pack.cjs',
+    'generate_aqa_conflict_ww1_mastery_pack.cjs',
     'generate_aqa_conflict_interwar_mastery_pack.cjs',
     'generate_aqa_elizabethan_england_mastery_pack.cjs',
     'generate_aqa_germany_mastery_pack.cjs',

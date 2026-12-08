@@ -38,6 +38,7 @@ export const CANONICAL_COURSES = [
   { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'gcse', badge: 'Edexcel Paper 3' },
   { id: 'aqa_germany', title: 'Germany: Democracy & Dictatorship (1890–1945)', group: 'gcse', badge: 'AQA Paper 1A' },
   { id: 'aqa_america_opportunity', title: 'America: Opportunity & Inequality (1920–1973)', group: 'gcse', badge: 'AQA Paper 1A' },
+  { id: 'aqa_conflict_ww1', title: 'Conflict & Tension: First World War (1894–1918)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_conflict_interwar', title: 'Conflict & Tension: Inter-War Years (1918–1939)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_cold_war', title: 'Conflict & Tension: East & West (1945–1972)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_health_people', title: 'Britain: Health & the People (c1000–Present)', group: 'gcse', badge: 'AQA Paper 2A' },

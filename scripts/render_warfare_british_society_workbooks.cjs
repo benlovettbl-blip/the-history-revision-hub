@@ -165,7 +165,7 @@ async function buildCompressedImageMap(relPaths) {
 const LONDON_WW2_4P_EXTRAS = {
   lesson_17: {
     partAName: 'Evacuation (Operation Pied Piper)',
-    partA: 'Describe one feature of evacuation from London under Operation Pied Piper (1939). [2 marks]',
+    partA: 'Describe one feature of plans for evacuation from London in 1939. [2 marks]',
     partAAnswer: 'One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter.',
     partBName: 'Anderson Shelters & ARP Preparations',
     partB: 'Describe one feature of Anderson shelters and civil precautions issued before bombing hit London. [2 marks]',
@@ -189,13 +189,13 @@ const LONDON_WW2_4P_EXTRAS = {
   },
   lesson_18: {
     partAName: 'Black Saturday (7 September 1940)',
-    partA: 'Describe one feature of the Black Saturday air raid on 7 September 1940. [2 marks]',
+    partA: 'Describe one feature of the Black Saturday air raid on London (1940). [2 marks]',
     partAAnswer: 'One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing.',
     partBName: 'Problems Dealing With Incendiaries',
-    partB: 'Describe one feature of the problems Londoners faced tackling magnesium incendiary bombs. [2 marks]',
+    partB: 'Describe one feature of the problems civilians faced dealing with incendiaries in London (1940–41). [2 marks]',
     partBAnswer: 'One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps.',
     partCName: 'V1 "Doodlebug" & Supersonic V2 Rockets (Deptford 1944)',
-    partC: 'Describe one feature of the V2 rocket attack on Woolworths in Deptford (25 November 1944). [2 marks]',
+    partC: 'Describe one feature of the V2 attack on Deptford (1944). [2 marks]',
     partCAnswer: 'One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more.',
     followUpD: {
       badge: 'SOURCE C',
@@ -213,20 +213,20 @@ const LONDON_WW2_4P_EXTRAS = {
   },
   lesson_19: {
     partAName: 'Use of Tube Stations & Stepney Campaigns',
-    partA: 'Describe one feature of how Tube stations were adapted as air-raid shelters during the Blitz. [2 marks]',
+    partA: 'Describe one feature of how underground stations were adapted as air-raid shelters in London during the Blitz. [2 marks]',
     partAAnswer: 'One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers.',
     partBName: 'Tilbury Arches ("Mickey’s Shelter")',
-    partB: 'Describe one feature of Stepney’s Tilbury Arches ("Mickey’s Shelter"). [2 marks]',
+    partB: 'Describe one feature of ‘Mickey’s shelter’ during the Blitz in London. [2 marks]',
     partBAnswer: 'One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal "Mickey" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms.',
     partCName: 'South Hallsville (1940) & Bethnal Green (1943)',
-    partC: 'Describe one feature of the Bethnal Green Underground shelter disaster (3 March 1943). [2 marks]',
+    partC: 'Describe one feature of the Bethnal Green Underground shelter disaster (1943). [2 marks]',
     partCAnswer: 'One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting.',
     followUpD: {
       badge: 'SOURCE C',
       subtitle: 'Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234)',
       date: 'November 1940',
       extract: 'During nocturnal inspections at Tilbury Arches and Liverpool Street platforms, our medical officers observed three thousand adults and infants sleeping shoulder-to-shoulder beside stagnant damp pools with scarce chemical closets and no diphtheria immunisation—requiring immediate bunks, nurses, and stoves.',
-      stem: 'How could you follow up Source C to find out more about how public protests pushed Whitehall into improving Stepney shelter hygiene?',
+      stem: 'How could you follow up Source C to find out more about how public protests pushed government authorities into improving shelter conditions in East London?',
       followupTable: {
         detail: '“sleeping shoulder-to-shoulder beside stagnant damp pools with scarce chemical closets... requiring immediate bunks, nurses, and stoves.”',
         question: 'How fast did Stepney councils install triple-tier bunks, diphtheria jabs, and nursing posts inside Tilbury Arches after Lord Horder’s November 1940 report?',
@@ -237,7 +237,7 @@ const LONDON_WW2_4P_EXTRAS = {
   },
   lesson_20: {
     partAName: 'Window Blackout Hazards & Wapping Workers',
-    partA: 'Describe one feature of everyday dangers and adjustments under London’s wartime Blackout. [2 marks]',
+    partA: 'Describe one feature of everyday dangers and disruption in wartime London (1939–45). [2 marks]',
     partAAnswer: 'One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white.',
     partBName: 'Continuance of Cinemas, Theatres & Dancehalls',
     partB: 'Describe one feature of leisure activities in London continuing despite air raids (1939–45). [2 marks]',
@@ -250,7 +250,7 @@ const LONDON_WW2_4P_EXTRAS = {
       subtitle: 'National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals)',
       date: 'Autumn 1940',
       extract: 'Even after two delayed-action bombs shattered the Venetian Room roof on 15 October, Dame Myra Hess insisted Beethoven’s Trio resume downstairs at one o’clock inside the reinforced shelter vault, where seven hundred clerks, typists, and uniformed airmen sat sharing shilling sandwiches.',
-      stem: 'How could you follow up Source C to find out more about the scale and appeal of wartime lunchtime concerts and theatres in Central London?',
+      stem: 'How could you follow up Source C to find out more about the continuance of leisure activities and theatre in London during the Blitz?',
       followupTable: {
         detail: '“where seven hundred clerks, typists, and uniformed airmen sat sharing shilling sandwiches.”',
         question: 'How many lunchtime concerts were held at the National Gallery between 1939 and 1945, and what audience feedback did Mass Observation record at West End shows?',
@@ -274,7 +274,7 @@ const LONDON_WW2_4P_EXTRAS = {
       subtitle: 'H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club',
       date: 'March 1942',
       extract: 'Over four thousand three hundred war-emergency allotment strips now cross Hyde Park, Kensington Gardens, and Regent’s Park, while Victoria Park’s council piggery fattens ninety pigs solely upon salvaged canteen swill collected along Bethnal Green and Hackney terraces.',
-      stem: 'How could you follow up Source C to find out more about how much food London’s municipal parks and allotments produced during WWII?',
+      stem: 'How could you follow up Source C to find out more about how public spaces in London were used for food production during the Second World War?',
       followupTable: {
         detail: '“four thousand three hundred war-emergency allotment strips now cross Hyde Park... Victoria Park’s council piggery fattens ninety pigs”',
         question: 'What exact tonnage of potatoes, onions, and pork did Greater London public-park plots yield annually between 1940 and 1945?',
@@ -288,10 +288,10 @@ const LONDON_WW2_4P_EXTRAS = {
     partA: 'Describe one feature of how the British government used propaganda during the Blitz. [2 marks]',
     partAAnswer: 'One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters ("Keep Calm and Carry On", "Carry On London"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble.',
     partBName: 'Press Self-Censorship & Voluntary D-Notices',
-    partB: 'Describe one feature of wartime press censorship and how it affected Londoners. [2 marks]',
+    partB: 'Describe one feature of wartime censorship and how it affected civilians in London. [2 marks]',
     partBAnswer: 'One feature was avoiding crude arrests via confidential "D-Notices" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes.',
     partCName: 'KT 5.2 Local vs National Primary Archives',
-    partC: 'Describe one feature that makes LCC Bomb Damage Maps or Mass Observation valuable to historians. [2 marks]',
+    partC: 'Describe one feature that makes local council records or Mass Observation reports valuable for an enquiry into London during the Blitz. [2 marks]',
     partCAnswer: 'One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries.',
     followUpD: {
       badge: 'SOURCE C',
@@ -518,7 +518,7 @@ const ERA_METADATA = {
       q3: { stem: 'Explain one way in which infantry combat in 1645 differed from infantry combat by 1700. [4 marks]' },
       q4: {
         tariff: 'Question 4 • Explain Why (12 Marks)',
-        stem: 'Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645). [12 marks]',
+        stem: 'Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (1645). [12 marks]',
         stimulus: ['Oliver Cromwell and disciplined Ironsides', 'Prince Rupert’s cavalry indiscipline'],
       },
     },

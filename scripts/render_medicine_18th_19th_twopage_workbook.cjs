@@ -1,7 +1,9 @@
 const fs = require('fs');
 const path = require('path');
-const QRCode = require('qrcode');
-const { renderStandardFrontCover, renderStandardBackCover, renderVersoLessonQr } = require('./components/render_standard_cover.cjs');
+const {
+  buildMedicineThematicWorkbook,
+  compileMedicineThematicWorkbook,
+} = require('./components/render_medicine_thematic_gold.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -218,7 +220,7 @@ const eighteenthNineteenthConfigs = [
       'Edward Jenner; development of smallpox vaccination (1796); opposition from doctors, church, and variolators; government funding and compulsory vaccination (1853).',
     tariff: 'Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]',
     examStem:
-      '‘Edward Jenner’s development of the smallpox vaccine was the most significant breakthrough in the prevention of disease in the period c1700–c1900.’ How far do you agree? [16+4 marks]',
+      '‘Jenner’s development of vaccination was the most significant breakthrough in the prevention of disease in the period c1700–c1900.’ How far do you agree? [16+4 marks]',
     stimulus: ['Inoculation', 'The Public Health Act (1875)'],
     connectives:
       'On the one hand, a major breakthrough was... &bull; For example, ... &bull; This was significant because... &bull; On the other hand, an alternative factor was... &bull; In particular, ... &bull; Overall, the most decisive factor was... because...',
@@ -518,7 +520,7 @@ const eighteenthNineteenthConfigs = [
       'Public health: cholera epidemics; John Snow and Broad Street pump (1854); public health acts (1848 permissive vs 1875 compulsory); Bazalgette and London sewers.',
     tariff: 'Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]',
     examStem:
-      '‘The work of John Snow was the main reason for improvements in public health in the nineteenth century.’ How far do you agree? [16+4 marks]',
+      '‘The work of Snow was the main reason for improvements in public health in the period c1700–c1900.’ How far do you agree? [16+4 marks]',
     stimulus: ['Edwin Chadwick’s 1842 Report', 'The Public Health Act (1875)'],
     connectives:
       'On the one hand, a major breakthrough was... &bull; For example, ... &bull; This was significant because... &bull; On the other hand, an alternative factor was... &bull; In particular, ... &bull; Overall, the most decisive factor was... because...',
@@ -611,673 +613,128 @@ require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('e
 const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
 applyCanonicalStageOverrides('edexcel_medicine', eighteenthNineteenthConfigs);
 
-function renderSpinePage(cfg) {
-  const { pageNum, lessonNum, keyTopicBadge, enquiryQuestion, specAnchor, stages, leftPageQuip, spineMode } =
-    cfg;
-  const isThematic = spineMode === 'thematic';
-
-  const stagesHtml = stages
-    .map((st, sIdx) => {
-      const questionText = st.questionHeading || st.focusClue || st.title;
-      const stageDate = isThematic
-        ? st.theme || st.dates || st.date || ''
-        : st.dates || st.date || '';
-      const badgeHtml = stageDate
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
-        : '';
-
-      return `
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          
-          <!-- Full-Width Banner with Key Question Across Page (Strict Single-Line Fit & Photocopier-Proof High Contrast) -->
-          <div class="stage-banner" style="background: #ffffff; color: #000000; padding: 1.8px 6px; display: flex; align-items: center; border-bottom: 1.4px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                ${st.step || sIdx + 1}
-              </span>
-              ${badgeHtml}
-              <span class="stage-question-text" style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
-              </span>
-            </div>
-          </div>
-
-          <!-- Full-Width Ruled Note-Taking Lines (Trigger-Free Golden Standard) -->
-          <div style="display: flex; flex: 1; min-height: 0; align-items: stretch;">
-            <div class="stage-writing-col">
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-            </div>
-          </div>
-        </div>`;
-    })
-    .join('');
-
-  return `
-  <!-- ------------------------------------------------------------------ -->
-  <!-- LESSON ENQUIRY NOTEBOOK WITH CHRONOLOGICAL SPINE (PAGE ${pageNum})         -->
-  <!-- ------------------------------------------------------------------ -->
-  <div class="page page-container verso-page" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title -->
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; border: 1.2px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ${keyTopicBadge} &bull; ${isThematic ? `${stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              EDEXCEL GCSE (9–1) HISTORY &bull; PAPER 1 (1HI0/11)
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 12.2pt; color: #000000; margin: 1px 0 1px 0; font-weight: 900; line-height: 1.2;">
-            ${enquiryQuestion}
-          </h2>
-        </div>
-        ${renderVersoLessonQr({ unitId: 'edexcel_medicine', lessonId: cfg.id })}
-      </div>
-
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 2px;">
-        <!-- 5 Chronological Stages with Spine on Left and Ruled Lines on Right -->
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, leftPageQuip, 20)}
-    </div>
-  </div>`;
-}
-
-function build18th19thTwoPageWorkbook(unitData, period) {
-  const coverImgBase64 =
-    getBase64Image('units/edexcel_medicine/assets/authentic_18th_19th.jpg') ||
-    getBase64Image('/images/authentic_18th_19th.jpg') ||
-    '';
-
-  let html = `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Key Topic 3: Medicine in 18th and 19th Century Britain Workbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
-  <style>
-    *, *:before, *:after {
-      box-sizing: border-box;
-      -webkit-print-color-adjust: exact !important;
-      print-color-adjust: exact !important;
-    }
-    @page {
-      size: A4 portrait;
-      margin: 10mm 10mm 12mm 10mm;
-    }
-    body {
-      font-family: 'Georgia', 'Garamond', serif;
-      font-size: 8.5pt;
-      line-height: 1.32;
-      color: #000000;
-      margin: 0;
-      padding: 0;
-      background: #ffffff;
-    }
-    h1, h2, h3, h4, h5, h6, strong, th, .sans {
-      font-family: 'Inter', -apple-system, sans-serif;
-    }
-    .page, .page-container {
-      width: 100%;
-      height: 272mm;
-      max-height: 272mm;
-      overflow: hidden;
-      box-sizing: border-box;
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 3mm 4mm;
-      background: #ffffff;
-    }
-    .page:last-child, .page-container:last-child {
-      page-break-after: auto;
-    }
-    .page-body-full {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .task-section {
-      margin-bottom: 5px;
-      padding-bottom: 0;
-    }
-    .task-section-divider {
-      border-bottom: 1.2px solid #000000;
-      padding-bottom: 4px;
-      margin-bottom: 5px;
-    }
-    .task-line {
-      border-bottom: 1.2px solid #000000;
-      height: 7.8mm;
-      min-height: 7.8mm;
-      max-height: 7.8mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-      flex-shrink: 0;
-    }
-    .task-line-flex {
-      border-bottom: 1.2px solid #000000;
-      flex: 1;
-      min-height: 0;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .task-line-dotted {
-      border-bottom: 1.2px dotted #000000;
-      height: 7.4mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .page-footer-strip {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 0.5px solid #d0d0d0;
-      padding-top: 1.5px;
-      margin-top: 2px;
-      font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
-      line-height: 1.15;
-      color: #666666;
-    }
-    .footer-quip {
-      font-style: italic;
-      color: #666666;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .footer-page-num {
-      font-family: 'Inter', sans-serif;
-      font-weight: 700;
-      white-space: nowrap;
-      color: #000000;
-      font-size: 6.8pt;
-    }
-      .stage-writing-col {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
-      box-sizing: border-box;
-    }
-    .ruled-line {
-      height: 8.2mm;
-      border-bottom: 0.8px solid #000000;
-      box-sizing: border-box;
-    }
-    .ruled-line:last-child {
-      border-bottom: none;
-    }
-  </style>
-</head>
-<body>
-`;
-
-  // ====================================================================
-  // PAGE 1: FRONT COVER (Unified 3-Tier Master Architectural Cover)
-  // ====================================================================
-  html += renderStandardFrontCover({
-    unitId: 'edexcel_medicine',
-    paperTitle: 'EDEXCEL GCSE (9–1) HISTORY • PAPER 1: MEDICINE IN BRITAIN, C1250–PRESENT',
-    specCode: 'SPECIFICATION 1HI0/11',
+function buildBookletConfig() {
+  return {
+    eraKey: '18th_19th',
     keyTopicNum: 3,
     dateRange: 'c1700–c1900',
-    title: 'Medicine in 18th &amp; 19th Century Britain',
-    subtitle: 'c1700–c1900: Ideas on Causes, Prevention, Hospital Care, Surgery &amp; Public Health',
-    heroImage: {
-      src: coverImgBase64,
-      alt: 'James Gillray, The Cow-Pock (1802)',
-      objectPosition: 'center 30%',
-      shelfmark: 'HISTORICAL SATIRE ARCHIVE',
-      date: '1802',
-      title: 'James Gillray, The Cow-Pock—or—the Wonderful Effects of the New Inoculation! (1802)',
-      caption: 'Hand-coloured etching lampooning early Victorian fears that Edward Jenner’s cowpox vaccine would cause patients to sprout bovine horns and calves.',
-      sourceTag: 'Primary Visual Evidence',
-      archiveTag: 'The British Museum Department of Prints & Drawings',
-      heightMm: 88,
+    title: 'Medicine in 18th & 19th Century Britain',
+    subtitle: 'c1700–c1900: Ideas on Causes, Prevention, Hospital Care, Surgery & Public Health',
+    totalPages: 20,
+    runningFooterLeft: 'Key Topic 3: Medicine in 18th & 19th Century Britain (c1700–c1900) • Edexcel GCSE (1HI0/11)',
+    runningFooterRight: 'The History Department • The History Revision Hub • Retain for GCSE Revision',
+    cover: {
+      imgRel: 'units/edexcel_medicine/assets/authentic_18th_19th.jpg',
+      isLandscape: true,
+      alt: 'James Gillray, The Cow-Pock—or—the Wonderful Effects of the New Inoculation! (1802)',
+      title: 'The Cow-Pock—or—the Wonderful Effects of the New Inoculation!',
+      creator: 'James Gillray (pub. Hannah Humphrey)',
+      date: '12 June 1802',
+      repository: 'The British Museum (BM 1868,0808.7042)',
+      heading: 'From Georgian Satire to Germ Theory & Public Health',
+      para1:
+        'In 1796, Edward Jenner proved cowpox prevented deadly smallpox—sparking fierce Georgian opposition lampooned in Gillray’s 1802 satire—while John Snow mapped Soho’s 1854 cholera outbreak back to the Broad Street pump.',
+      para2:
+        'Louis Pasteur’s Germ Theory (1861) and Robert Koch’s bacteriology finally shattered miasma, empowering Florence Nightingale’s nursing reforms, Simpson’s chloroform, Lister’s antiseptics, and the compulsory 1875 Public Health Act.',
+      discussionPrompt:
+        'How did science, individual genius, and government compulsion combine to transform medicine between 1700 and 1900?',
     },
-    footerQuip: 'Notes: Key Topic 3 Specification Framework &bull; Retain for revision.',
-    totalPageCount: 20,
-    renderFooterStrip,
-  });
-
-  // ====================================================================
-  // PAGES 2–3: CHRONOLOGY REVISION ANCHOR & CENTER-SPINE MIND-MAP CANVAS
-  // (Pure Specification Headings, Zero Giveaways, Edge-to-Edge Open Space)
-  // ====================================================================
-  const industrialSpineLeft = [
-    {
-      date: '1796',
-      title: 'Edward Jenner &amp; Smallpox Vaccine',
-      kt: 'KT 3.2',
-      leftCue: '◂ Variolation Risk &amp; Opposition',
-      rightCue: 'Cowpox Trial &amp; 1853 Law ▸',
+    spinePart1: {
+      badge: 'CHRONOLOGY SPREAD • PART 1',
+      periodTag: '18TH & 19TH CENTURY • SPECIFICATION ANCHORS (1796–1854)',
+      heading: 'Vaccination, Anaesthetics & Early Public Health Battles',
+      instruction:
+        'At the end of each lesson, review your lesson notes and key terms to branch out your mind-map across the open page (Problems & Opposition to the left • Breakthroughs & Impact to the right).',
+      nodes: [
+        {
+          date: '1796',
+          title: 'Edward Jenner &amp; Smallpox Vaccine',
+          kt: 'KT 3.2',
+          leftCue: '◂ Variolation Risk &amp; Opposition',
+          rightCue: 'Cowpox Trial &amp; 1853 Law ▸',
+        },
+        {
+          date: '1847',
+          title: 'James Simpson &amp; Chloroform',
+          kt: 'KT 3.4',
+          leftCue: '◂ Dosage Fear &amp; Black Period',
+          rightCue: 'Pain-Free Invasive Surgery ▸',
+        },
+        {
+          date: '1848',
+          title: 'First Public Health Act (Permissive)',
+          kt: 'KT 3.5',
+          leftCue: '◂ Laissez-Faire &amp; Ratepayers',
+          rightCue: 'Chadwick Report &amp; Voluntary Act ▸',
+        },
+        {
+          date: '1854',
+          title: 'John Snow &amp; Broad Street Pump',
+          kt: 'KT 3.5',
+          leftCue: '◂ Soho Cholera &amp; Miasma Doubt',
+          rightCue: 'Spot Map &amp; Pump Handle Proof ▸',
+        },
+      ],
     },
-    {
-      date: '1847',
-      title: 'James Simpson &amp; Chloroform',
-      kt: 'KT 3.4',
-      leftCue: '◂ Dosage Fear &amp; Black Period',
-      rightCue: 'Pain-Free Invasive Surgery ▸',
+    spinePart2: {
+      badge: 'CHRONOLOGY SPREAD • PART 2',
+      periodTag: '18TH & 19TH CENTURY • SPECIFICATION ANCHORS (1854–1882)',
+      heading: 'Hospital Reform, Bacteriology, Antisepsis & Compulsory Public Health',
+      instruction:
+        'At the end of each lesson, review your lesson notes and key terms to branch out your mind-map across the open page (Scientific Discovery to the left • Clinical & State Reform to the right).',
+      nodes: [
+        {
+          date: '1854–59',
+          title: 'Florence Nightingale &amp; Nursing',
+          kt: 'KT 3.3',
+          leftCue: '◂ Scutari Squalor &amp; Mortality',
+          rightCue: 'Pavilion Wards &amp; Nurse School ▸',
+        },
+        {
+          date: '1861',
+          title: 'Louis Pasteur’s Germ Theory',
+          kt: 'KT 3.1',
+          leftCue: '◂ Spontaneous Generation Myth',
+          rightCue: 'Swan-Neck Flasks &amp; Microbes ▸',
+        },
+        {
+          date: '1865',
+          title: 'Joseph Lister &amp; Carbolic Spray',
+          kt: 'KT 3.4',
+          leftCue: '◂ Sepsis &amp; Surgeon Resistance',
+          rightCue: 'Antiseptics to Aseptic Theatre ▸',
+        },
+        {
+          date: '1875–82',
+          title: '1875 Health Act &amp; Robert Koch',
+          kt: 'KT 3.5 &bull; 3.1',
+          leftCue: '◂ Koch Stains Specific Bacteria',
+          rightCue: 'Compulsory Sewers &amp; Clean Water ▸',
+        },
+      ],
     },
-    {
-      date: '1848',
-      title: 'First Public Health Act (Permissive)',
-      kt: 'KT 3.5',
-      leftCue: '◂ Laissez-Faire &amp; Ratepayers',
-      rightCue: 'Chadwick Report &amp; Voluntary Act ▸',
-    },
-    {
-      date: '1854',
-      title: 'John Snow &amp; Broad Street Pump',
-      kt: 'KT 3.5',
-      leftCue: '◂ Soho Cholera &amp; Miasma Doubt',
-      rightCue: 'Spot Map &amp; Pump Handle Proof ▸',
-    },
-  ];
+    anchorDates: [
+      { date: '1796', event: 'Edward Jenner vaccinates James Phipps' },
+      { date: '1847', event: 'James Simpson discovers chloroform' },
+      { date: '1854', event: 'Snow’s cholera map; Nightingale at Scutari' },
+      { date: '1861', event: 'Louis Pasteur publishes Germ Theory' },
+      { date: '1865', event: 'Joseph Lister pioneers carbolic spray' },
+      { date: '1875', event: 'Compulsory Second Public Health Act' },
+    ],
+    lessons: eighteenthNineteenthConfigs,
+  };
+}
 
-  const industrialSpineRight = [
-    {
-      date: '1854–59',
-      title: 'Florence Nightingale &amp; Nursing',
-      kt: 'KT 3.3',
-      leftCue: '◂ Scutari Squalor &amp; Mortality',
-      rightCue: 'Pavilion Wards &amp; Nurse School ▸',
-    },
-    {
-      date: '1861',
-      title: 'Louis Pasteur’s Germ Theory',
-      kt: 'KT 3.1',
-      leftCue: '◂ Spontaneous Generation Myth',
-      rightCue: 'Swan-Neck Flasks &amp; Microbes ▸',
-    },
-    {
-      date: '1865',
-      title: 'Joseph Lister &amp; Carbolic Spray',
-      kt: 'KT 3.4',
-      leftCue: '◂ Sepsis &amp; Surgeon Resistance',
-      rightCue: 'Antiseptics to Aseptic Theatre ▸',
-    },
-    {
-      date: '1875–82',
-      title: '1875 Health Act &amp; Robert Koch',
-      kt: 'KT 3.5 &bull; 3.1',
-      leftCue: '◂ Koch Stains Specific Bacteria',
-      rightCue: 'Compulsory Sewers &amp; Clean Water ▸',
-    },
-  ];
-
-  const renderSpineNodes = (nodes) =>
-    nodes
-      .map(
-        (n) => `
-        <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; padding: 6px 0;">
-          <div style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;">
-            <div style="flex: 1; text-align: right; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.25px; white-space: nowrap;">
-              ${n.leftCue}
-            </div>
-            <div style="background: #000000; color: #ffffff; padding: 4.5px 14px; border-radius: 20px; font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 0 0 6px #ffffff; border: 1.5px solid #000000;">
-              <span style="background: #ffffff; color: #000000; padding: 1.5px 6.5px; border-radius: 10px; font-size: 7.1pt; font-weight: 900;">${n.date}</span>
-              <span>${n.title}</span>
-              <span style="font-size: 6.8pt; font-weight: 700; color: #ffffff;">(${n.kt})</span>
-            </div>
-            <div style="flex: 1; text-align: left; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.25px; white-space: nowrap;">
-              ${n.rightCue}
-            </div>
-          </div>
-        </div>`,
-      )
-      .join('');
-
-  html += `
-  <!-- PAGE 2: CHRONOLOGY REVISION ANCHOR PART 1 -->
-  <div class="page page-container verso-page" id="page-2" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="position: relative;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-            CHRONOLOGY SPREAD &bull; PART 1
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            18TH &amp; 19TH CENTURY &bull; SPECIFICATION ANCHORS (1796–1854)
-          </span>
-        </div>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-          Vaccination, Anaesthetics &amp; Early Public Health Battles
-        </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Problems &amp; Opposition to the left &bull; Breakthroughs &amp; Impact to the right).
-        </div>
-      </div>
-
-      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
-        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
-        ${renderSpineNodes(industrialSpineLeft)}
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Specification Spine Continues to Germ Theory, Lister &amp; 1875 Act (Page 3) ➔
-        </span>
-      </div>
-
-      ${renderFooterStrip(2, 'The 18th century relied on empirical observation; the 19th century unlocked the laboratory.', 20)}
-    </div>
-  </div>
-
-  <!-- PAGE 3: CHRONOLOGY REVISION ANCHOR PART 2 -->
-  <div class="page page-container recto-page" id="page-3" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="position: relative;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-            CHRONOLOGY SPREAD &bull; PART 2
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            18TH &amp; 19TH CENTURY &bull; SPECIFICATION ANCHORS (1854–1882)
-          </span>
-        </div>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-          Hospital Reform, Bacteriology, Antisepsis &amp; Compulsory Public Health
-        </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Scientific Discovery to the left &bull; Clinical &amp; State Reform to the right).
-        </div>
-      </div>
-
-      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
-        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
-        ${renderSpineNodes(industrialSpineRight)}
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Key Topic 3 Specification Spine Complete ➔
-        </span>
-      </div>
-
-      ${renderFooterStrip(3, 'Pasteur and Koch unlocked microbiology; Joseph Bazalgette engineered the sewers that saved millions.', 20)}
-    </div>
-  </div>
-`;
-
-  // ====================================================================
-  // PAGES 4–18: 5 DEDICATED THREE-PAGE ENQUIRY MODULES (15 PAGES TOTAL)
-  // Page 1: Chronological Inquiry Spine & Exposition Notes (Left/Right)
-  // Page 2: Extended Writing Part 1 (18 task lines, stimulus, writing frames & vocab @ 8.2pt)
-  // Page 3: Extended Writing Part 2 (16 continuation lines + Question 3 Similarity/Difference [4 marks])
-  // ====================================================================
-  eighteenthNineteenthConfigs.forEach((cfg, idx) => {
-    const spinePageNum = 4 + idx * 3; // 4, 7, 10, 13, 16
-    const questionPart1PageNum = spinePageNum + 1; // 5, 8, 11, 14, 17
-    const questionPart2PageNum = spinePageNum + 2; // 6, 9, 12, 15, 18
-
-    // PAGE 1 OF ENQUIRY: CHRONOLOGICAL INQUIRY SPINE
-    html += renderSpinePage({ ...cfg, pageNum: spinePageNum });
-
-    // PAGE 2 OF ENQUIRY: EXAM QUESTION PART 1 (26 FLEX TASK LINES, TIMELINE MISSION, PROMINENT TYPOGRAPHY)
-    const part1TaskLines = Array.from(
-      { length: 26 },
-      () => '<div class="task-line-flex"></div>',
-    ).join('');
-
-    html += `
-  <div class="page page-container" id="page-${questionPart1PageNum}">
-    <div class="page-body-full">
-      <div>
-        <!-- Exam Header -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 11pt; color: #000000; margin: 0; font-weight: 800;">
-            ${cfg.tariff}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
-            Extended Writing Assessment
-          </span>
-        </div>
-
-        <!-- Question Stem & Stimulus Box -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 5px 8px; background: #ffffff; margin-bottom: 5px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 9.2pt; font-weight: 800; color: #000000; margin-bottom: 4px; line-height: 1.28;">
-            ${cfg.examStem}
-          </div>
-          <div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #000000;">
-            <strong>Stimulus:</strong>
-            <span style="border: 1px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 700;">${cfg.stimulus[0]}</span>
-            <span style="border: 1px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 700;">${cfg.stimulus[1]}</span>
-            <span style="font-style: italic; color: #333333;">(You must also use information of your own)</span>
-          </div>
-        </div>
-
-        <!-- Analytical Connectives (Full Width Scaffolding Standard) -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 2.5px 6px; background: #ffffff; margin-bottom: 3px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; text-transform: uppercase; display: inline-block; margin-right: 4px; color: #000000;">Analytical Connectives:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-style: italic; color: #222222; line-height: 1.2;">${cfg.connectives}</span>
-        </div>
-
-        <!-- Ruled Task Lines Prompt -->
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #222222; margin: 2px 0 2px 0; display: flex; justify-content: space-between;">
-          <span><strong>Write your response in the space provided below:</strong></span>
-          <span style="font-size: 7.0pt; color: #555555; font-weight: 600;">(Response continues on facing page)</span>
-        </div>
-      </div>
-
-      <!-- 26 Ruled Task Lines for Extended Writing (Full Height to Timeline Mission) -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 1px 0 3px 0;">
-${part1TaskLines}
-      </div>
-
-      <!-- Timeline Mission -->
-      <div style="border: 1.5px solid #000000; border-radius: 4px; padding: 4px 8px; background: #ffffff; display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; background: #000000; color: #ffffff; padding: 2px 6px; border-radius: 2px; text-transform: uppercase; white-space: nowrap;">
-            Mind-Map Mission
-          </span>
-          <span style="font-family: 'Georgia', serif; font-size: 7.4pt; line-height: 1.25; color: #000000;">
-            ${cfg.timelineMission}
-          </span>
-        </div>
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; white-space: nowrap;">
-          [ &nbsp;&nbsp; ] Done
-        </div>
-      </div>
-
-      ${renderFooterStrip(questionPart1PageNum, cfg.rightPageQuip, 20)}
-    </div>
-  </div>
-`;
-
-    // PAGE 3 OF ENQUIRY: EXAM QUESTION PART 2 (23 CONTINUATION LINES + QUESTION 3 [4 MARKS] AT BOTTOM)
-    const part2ContinuationLines = Array.from(
-      { length: 23 },
-      () => '<div class="task-line-flex"></div>',
-    ).join('');
-
-    const q3TaskLines = Array.from(
-      { length: 6 },
-      () => '<div class="task-line" style="height: 7.8mm;"></div>',
-    ).join('');
-
-    html += `
-  <div class="page page-container" id="page-${questionPart2PageNum}">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
-      <div>
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 10.5pt; color: #000000; margin: 0; font-weight: 800;">
-            ${cfg.title}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
-            ${cfg.tariff.split(':')[0]} Continued
-          </span>
-        </div>
-
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #333333; margin-bottom: 2px;">
-          Continue your response to ${cfg.tariff.split(':')[0]} below:
-        </div>
-      </div>
-
-      <!-- 23 Continuation Lines (Full Height to Question 3) -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 1px 0 4px 0;">
-        ${part2ContinuationLines}
-      </div>
-
-      <!-- Question 3: Similarity / Difference [4 marks] At Bottom of Page -->
-      <div style="border-top: 2px solid #000000; padding-top: 4px; margin-top: 2px; display: flex; flex-direction: column;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.2pt; text-transform: uppercase; letter-spacing: 0.5px;">
-            &bull; Question 3: Explain One ${cfg.fourMark.type} [4 marks]
-          </strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; border: 1px solid #000000; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            Score: [ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4 ] &bull; 5 Mins
-          </span>
-        </div>
-        <p style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 800; color: #000000; margin: 0 0 2px 0; line-height: 1.25;">
-          ${cfg.fourMark.question}
-        </p>
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-style: italic; color: #475569; margin-bottom: 2px;">
-          ${cfg.fourMark.hint}
-        </div>
-        <div style="display: flex; flex-direction: column; margin: 1px 0 0 0;">
-          ${q3TaskLines}
-        </div>
-      </div>
-
-      ${renderFooterStrip(questionPart2PageNum, cfg.linedRightQuip, 20)}
-    </div>
-  </div>
-`;
-  });
-
-  // ====================================================================
-  // PAGE 19: DEDICATED BRITISH EXERCISE NOTES & REVISION STRATEGY PAGE
-  // ====================================================================
-  html += renderNotesPage(
-    19,
-    'Notes: Record key causal links, essay plans, and teacher feedback for this unit.',
-    20,
-  );
-
-  // ====================================================================
-  // PAGE 20: MASTER BACK COVER (Student Assessment Record & Digital Quizzing Hub)
-  // ====================================================================
-  const eighteenthEnquiries = eighteenthNineteenthConfigs.map((cfg, idx) => ({
-    num: cfg.lessonNum,
-    code: `KT3.${cfg.lessonNum}`,
-    title: cfg.title.replace(/^KT\d+\.\d+:\s*/, ''),
-    enquiryQuestion: cfg.enquiryQuestion,
-    doNowMarks: 10,
-    q3Marks: 4,
-    extType: idx === 4 ? 'Q5/6 Essay' : 'Q4 Explain',
-    extMarks: idx === 4 ? 20 : 12,
-    totalMarks: idx === 4 ? 34 : 26,
-  }));
-
-  const eighteenthQrLessons = eighteenthNineteenthConfigs.map((cfg) => ({
-    label: `KT 3.${cfg.lessonNum}`,
-    url: `https://historyrevisionhub.co.uk/?unit=edexcel_medicine&lesson=${cfg.id}&quiz=true`,
-  }));
-
-  html += renderStandardBackCover({
-    unitId: 'edexcel_medicine',
-    paperTitle: 'EDEXCEL GCSE (9–1) HISTORY • PAPER 1: MEDICINE IN BRITAIN, C1250–PRESENT',
-    keyTopicNum: 3,
-    trackerTitle: 'Student Assessment Record &bull; Key Topic 3 Tracker',
-    trackerSubtitle: 'Paper 1: Medicine in Britain, c1250–present &bull; 18th &amp; 19th Century Britain (c1700–c1900)',
-    enquiries: eighteenthEnquiries,
-    qrLessons: eighteenthQrLessons,
-    footerQuip: 'Retain this student assessment record for parent consultations and GCSE revision monitoring.',
-    totalPageCount: 20,
-    renderFooterStrip,
-  });
-
-  html += `
-</body>
-</html>
-`;
-
-  return html;
+function build18th19thTwoPageWorkbook() {
+  const booklet = buildBookletConfig();
+  const imgBuf = fs.readFileSync(path.join(ROOT_DIR, booklet.cover.imgRel));
+  const coverB64 = `data:image/jpeg;base64,${imgBuf.toString('base64')}`;
+  return buildMedicineThematicWorkbook(booklet, coverB64);
 }
 
 async function main() {
-  console.log(
-    'Rendering 20-Page A4 Pupil Workbook (Dual QR & Assessment Portfolio): Key Topic 3: 18th & 19th Century Britain (c1700–c1900)...',
-  );
-  const puppeteer = require('puppeteer');
-  const customHtml = build18th19thTwoPageWorkbook({}, {});
-
-  const unitDir = path.resolve(__dirname, '../units/edexcel_medicine');
-  const publicUnitDir = path.resolve(__dirname, '../public/units/edexcel_medicine');
-  const pdfsDir = path.resolve(__dirname, '../public/pdfs');
-
-  const unitHtmlPath = path.join(unitDir, 'pupil_workbook_18th_19th.html');
-  const pubHtmlPath = path.join(publicUnitDir, 'pupil_workbook_18th_19th.html');
-  const outPdfPath = path.join(pdfsDir, 'edexcel_medicine_pupil_workbook_18th_19th.pdf');
-  const pubPdfCopy = path.join(publicUnitDir, 'pupil_workbook_18th_19th.pdf');
-
-  fs.writeFileSync(unitHtmlPath, customHtml, 'utf8');
-  fs.writeFileSync(pubHtmlPath, customHtml, 'utf8');
-  console.log(`[OK] HTML written to: ${pubHtmlPath}`);
-
-  console.log('Launching Puppeteer to generate high-resolution print PDF...');
-  const chromePath =
-    process.env.PUPPETEER_EXECUTABLE_PATH ||
-    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
-      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
-      : undefined);
-
-  const browser = await puppeteer.launch({
-    headless: 'new',
-    executablePath: chromePath,
-    args: ['--allow-file-access-from-files', '--disable-web-security', '--no-sandbox'],
-  });
-
-  const page = await browser.newPage();
-  await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
-  await page.setContent(customHtml, { waitUntil: 'networkidle0', timeout: 60000 });
-
-  await page.pdf({
-    path: outPdfPath,
-    format: 'A4',
-    printBackground: true,
-    margin: {
-      top: '0mm',
-      bottom: '0mm',
-      left: '0mm',
-      right: '0mm',
-    },
-  });
-
-  await browser.close();
-  console.log(`[OK] PDF successfully compiled: ${outPdfPath}`);
-
-  fs.copyFileSync(outPdfPath, pubPdfCopy);
-  console.log(`[OK] PDF copy written: ${pubPdfCopy}`);
-
-  const outPdfStandardPath = path.join(pdfsDir, 'edexcel_medicine_pupil_workbook_18th_19th.pdf');
-  fs.copyFileSync(outPdfPath, outPdfStandardPath);
-  console.log(`[OK] PDF standard copy written: ${outPdfStandardPath}`);
+  const booklet = buildBookletConfig();
+  await compileMedicineThematicWorkbook(booklet);
 }
 
 if (require.main === module) {
@@ -1288,6 +745,7 @@ if (require.main === module) {
 }
 
 module.exports = {
+  buildBookletConfig,
   build18th19thTwoPageWorkbook,
   eighteenthNineteenthConfigs,
 };

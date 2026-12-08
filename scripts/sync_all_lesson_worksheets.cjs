@@ -34,6 +34,21 @@ const PAGE_MAP_PATH = path.join(ROOT_DIR, 'src', 'engine', 'workbook_page_map.js
 function buildCanonicalUnitMap(unitId, lessons) {
   const map = {};
 
+  if (unitId === 'aqa_conflict_ww1') {
+    lessons.forEach((l, idx) => {
+      const start = 2 + idx * 2;
+      map[l.id || `lesson_${idx + 1}`] = {
+        page: start,
+        endPage: start + 1,
+        spread: `pp. ${start}–${start + 1}`,
+        booklet: 'Conflict & Tension: First World War Workbook (32p)',
+        unitId,
+        lessonIndex: idx,
+      };
+    });
+    return map;
+  }
+
   if (unitId === 'aqa_conflict_interwar') {
     lessons.forEach((l, idx) => {
       const start = 2 + idx * 2;

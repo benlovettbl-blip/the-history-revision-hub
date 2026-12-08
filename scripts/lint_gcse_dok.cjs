@@ -20,3 +20,25 @@ try {
 } catch (_) {
   process.exit(1);
 }
+
+// Outward Exam-Question Stem Spec-Lock Gate (strict on verified units; warning elsewhere until Waves A-C complete)
+const STRICT_EXAM_STEM_UNITS = new Set([
+  'eee',
+  'henry_viii_ministers',
+  'migrants_britain',
+  'crime_punishment',
+  'warfare_british_society',
+  'edexcel_medicine',
+  'weimar_nazi_germany',
+  'usa',
+  'russia_soviet_union',
+]);
+const examArgs = [path.join(__dirname, 'audit_exam_question_spec_lock.cjs')];
+if (unitId) examArgs.push(unitId);
+if (unitId && STRICT_EXAM_STEM_UNITS.has(unitId)) examArgs.push('--strict');
+
+try {
+  execFileSync(process.execPath, examArgs, { stdio: 'inherit' });
+} catch (_) {
+  process.exit(1);
+}

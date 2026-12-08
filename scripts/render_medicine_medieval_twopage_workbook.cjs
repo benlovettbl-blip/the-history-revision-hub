@@ -1,7 +1,9 @@
 const fs = require('fs');
 const path = require('path');
-const QRCode = require('qrcode');
-const { renderStandardFrontCover, renderStandardBackCover, renderVersoLessonQr } = require('./components/render_standard_cover.cjs');
+const {
+  buildMedicineThematicWorkbook,
+  compileMedicineThematicWorkbook,
+} = require('./components/render_medicine_thematic_gold.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -615,674 +617,128 @@ require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('e
 const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
 applyCanonicalStageOverrides('edexcel_medicine', medievalConfigs);
 
-function renderSpinePage(cfg) {
-  const { pageNum, lessonNum, keyTopicBadge, enquiryQuestion, specAnchor, stages, leftPageQuip, spineMode } =
-    cfg;
-  const isThematic = spineMode === 'thematic';
-
-  const stagesHtml = stages
-    .map((st, sIdx) => {
-      const questionText = st.questionHeading || st.focusClue || st.title;
-      const stageDate = isThematic
-        ? st.theme || st.dates || st.date || ''
-        : st.dates || st.date || '';
-      const badgeHtml = stageDate
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(stageDate)}</span><span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>`
-        : '';
-
-      return `
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          
-          <!-- Full-Width Banner with Key Question Across Page (Strict Single-Line Fit & Photocopier-Proof High Contrast) -->
-          <div class="stage-banner" style="background: #ffffff; color: #000000; padding: 1.8px 6px; display: flex; align-items: center; border-bottom: 1.4px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                ${st.step || sIdx + 1}
-              </span>
-              ${badgeHtml}
-              <span class="stage-question-text" style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
-              </span>
-            </div>
-          </div>
-
-          <!-- Full-Width Ruled Note-Taking Lines (Trigger-Free Golden Standard) -->
-          <div style="display: flex; flex: 1; min-height: 0; align-items: stretch;">
-            <div class="stage-writing-col">
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-            </div>
-          </div>
-        </div>`;
-    })
-    .join('');
-
-  return `
-  <!-- ------------------------------------------------------------------ -->
-  <!-- LESSON ENQUIRY NOTEBOOK WITH CHRONOLOGICAL SPINE (PAGE ${pageNum})         -->
-  <!-- ------------------------------------------------------------------ -->
-  <div class="page page-container verso-page" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title -->
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; border: 1.2px solid #000000; padding: 1.5px 7px; border-radius: 2px;">
-              ${keyTopicBadge} &bull; ${isThematic ? `${stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              EDEXCEL GCSE (9–1) HISTORY &bull; PAPER 1 (1HI0/11)
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 12.2pt; color: #000000; margin: 1px 0 1px 0; font-weight: 900; line-height: 1.2;">
-            ${enquiryQuestion}
-          </h2>
-        </div>
-        ${renderVersoLessonQr({ unitId: 'edexcel_medicine', lessonId: cfg.id })}
-      </div>
-
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 2px;">
-        <!-- 5 Chronological Stages with Spine on Left and Ruled Lines on Right -->
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, leftPageQuip, 20)}
-    </div>
-  </div>`;
-}
-
-function buildMedievalTwoPageWorkbook(unitData, period) {
-  const coverImgBase64 =
-    getBase64Image('public/images/plague_toggenburg_clean.jpg') ||
-    getBase64Image('/images/plague_toggenburg_clean.jpg') ||
-    getBase64Image('units/edexcel_medicine/assets/authentic_medieval.jpg') ||
-    '';
-
-  let html = `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Key Topic 1: Medicine in Medieval Britain, c1250–c1500 Workbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
-  <style>
-    *, *:before, *:after {
-      box-sizing: border-box;
-      -webkit-print-color-adjust: exact !important;
-      print-color-adjust: exact !important;
-    }
-    @page {
-      size: A4 portrait;
-      margin: 10mm 10mm 12mm 10mm;
-    }
-    body {
-      font-family: 'Georgia', 'Garamond', serif;
-      font-size: 8.5pt;
-      line-height: 1.32;
-      color: #000000;
-      margin: 0;
-      padding: 0;
-      background: #ffffff;
-    }
-    h1, h2, h3, h4, h5, h6, strong, th, .sans {
-      font-family: 'Inter', -apple-system, sans-serif;
-    }
-    .page, .page-container {
-      width: 100%;
-      height: 272mm;
-      max-height: 272mm;
-      overflow: hidden;
-      box-sizing: border-box;
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 3mm 4mm;
-      background: #ffffff;
-    }
-    .page:last-child, .page-container:last-child {
-      page-break-after: auto;
-    }
-    .page-body-full {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .task-section {
-      margin-bottom: 5px;
-      padding-bottom: 0;
-    }
-    .task-section-divider {
-      border-bottom: 1.2px solid #000000;
-      padding-bottom: 4px;
-      margin-bottom: 5px;
-    }
-    .task-line {
-      border-bottom: 1.2px solid #000000;
-      height: 7.8mm;
-      min-height: 7.8mm;
-      max-height: 7.8mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-      flex-shrink: 0;
-    }
-    .task-line-flex {
-      border-bottom: 1.2px solid #000000;
-      flex: 1;
-      min-height: 0;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .task-line-dotted {
-      border-bottom: 1.2px dotted #000000;
-      height: 7.4mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
-    }
-    .page-footer-strip {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 0.5px solid #d0d0d0;
-      padding-top: 1.5px;
-      margin-top: 2px;
-      font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
-      line-height: 1.15;
-      color: #666666;
-    }
-    .footer-quip {
-      font-style: italic;
-      color: #666666;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .footer-page-num {
-      font-family: 'Inter', sans-serif;
-      font-weight: 700;
-      white-space: nowrap;
-      color: #000000;
-      font-size: 6.8pt;
-    }
-      .stage-writing-col {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
-      box-sizing: border-box;
-    }
-    .ruled-line {
-      height: 8.2mm;
-      border-bottom: 0.8px solid #000000;
-      box-sizing: border-box;
-    }
-    .ruled-line:last-child {
-      border-bottom: none;
-    }
-  </style>
-</head>
-<body>
-`;
-
-  // ====================================================================
-  // PAGE 1: FRONT COVER (Unified 3-Tier Master Architectural Cover)
-  // ====================================================================
-  html += renderStandardFrontCover({
-    unitId: 'edexcel_medicine',
-    paperTitle: 'EDEXCEL GCSE (9–1) HISTORY • PAPER 1: MEDICINE IN BRITAIN, C1250–PRESENT',
-    specCode: 'SPECIFICATION 1HI0/11',
+function buildBookletConfig() {
+  return {
+    eraKey: 'medieval',
     keyTopicNum: 1,
     dateRange: 'c1250–c1500',
     title: 'Medicine in Medieval Britain, c1250–c1500',
-    subtitle: 'c1250–c1500: Ideas on Causes, Prevention, Treatment, Medical Care &amp; The Black Death',
-    heroImage: {
-      src: coverImgBase64,
-      alt: 'Medieval Plague Sufferers in Bed with Buboes',
-      objectPosition: 'center 30%',
-      shelfmark: 'MS 13076 • FOLIO 24V',
-      date: 'c.1350',
-      title: 'Omne Bonum: Clerics Ministering to Plague Victims with Buboes',
-      caption: 'James le Palmer (fl. 1360–1375) • Fourteenth-century illuminated manuscript showing two plague sufferers bearing bubonic sores in bed while priests administer last rites and prayer.',
-      sourceTag: 'Primary Visual Evidence',
-      archiveTag: 'The British Library Manuscript Collection',
-      heightMm: 88,
+    subtitle: 'c1250–c1500: Ideas on Causes, Prevention, Treatment, Medical Care & The Black Death',
+    totalPages: 20,
+    runningFooterLeft: 'Key Topic 1: Medicine in Medieval Britain (c1250–c1500) • Edexcel GCSE (1HI0/11)',
+    runningFooterRight: 'The History Department • The History Revision Hub • Retain for GCSE Revision',
+    cover: {
+      imgRel: 'public/images/flagellants_doornik_1349.jpg',
+      isLandscape: true,
+      alt: 'The Flagellants at Tournai (1349) performing public penance during the Black Death',
+      title: 'The Flagellants at Tournai (1349), Chroniques de Gilles Li Muisis',
+      creator: 'Gilles Li Muisis, Abbot of Saint-Martin',
+      date: 'c. 1353',
+      repository: 'Bibliothèque Royale de Belgique (KBR MS 13076–77, f. 16v)',
+      heading: 'Faith, Humours & Survival in Medieval Britain',
+      para1:
+        'Across medieval England, the Catholic Church guarded Latin manuscripts and taught that disease was sent by God as a punishment for sin, encouraging prayer, fasting, and pilgrimage.',
+      para2:
+        'University-trained physicians combined Christian belief with Galen’s Four Humours and miasma theory, while communities faced the catastrophic Black Death of 1348–49 through quarantine, flagellation, and herbal remedies.',
+      discussionPrompt:
+        'Why did supernatural and Galenic ideas about illness survive almost unchallenged across c1250–c1500?',
     },
-    footerQuip: 'Notes: Key Topic 1 Specification Framework &bull; Retain for revision.',
-    totalPageCount: 20,
-    renderFooterStrip,
-  });
-
-  // ====================================================================
-  // PAGES 2–3: CHRONOLOGY REVISION ANCHOR & CENTER-SPINE MIND-MAP CANVAS
-  // (Pure Specification Headings, Zero Giveaways, Edge-to-Edge Open Space)
-  // ====================================================================
-  const medievalSpineLeft = [
-    {
-      date: 'c.1250',
-      title: 'Church Control &amp; Galenic Dogma',
-      kt: 'KT 1.1',
-      leftCue: '◂ Sin, Astrology &amp; Censorship',
-      rightCue: 'Pilgrimage, Prayer &amp; Galen ▸',
+    spinePart1: {
+      badge: 'CHRONOLOGY SPREAD • PART 1',
+      periodTag: 'MEDIEVAL BRITAIN • SPECIFICATION ANCHORS (c1250–c1340)',
+      heading: 'Supernatural Dogma, Humoral Theory & Medieval Medical Care',
+      instruction:
+        'At the end of each lesson, review your lesson notes and key terms to branch out your mind-map across the open page (Continuity & Church Control to the left • Treatments & Care to the right).',
+      nodes: [
+        {
+          date: 'c.1250',
+          title: 'Church Control &amp; Galenic Dogma',
+          kt: 'KT 1.1',
+          leftCue: '◂ Sin, Astrology &amp; Censorship',
+          rightCue: 'Pilgrimage, Prayer &amp; Galen ▸',
+        },
+        {
+          date: 'c.1280',
+          title: 'Four Humours &amp; Theory of Opposites',
+          kt: 'KT 1.2',
+          leftCue: '◂ Imbalance &amp; Bad Air (Miasma)',
+          rightCue: 'Opposites &amp; Uroscopy Charts ▸',
+        },
+        {
+          date: 'c.1300',
+          title: 'Phlebotomy, Purging &amp; Regimens',
+          kt: 'KT 1.3',
+          leftCue: '◂ Zodiac Man &amp; Bloodletting',
+          rightCue: 'Herbal Theriac &amp; Regimen Rules ▸',
+        },
+        {
+          date: 'c.1320',
+          title: 'Physicians, Apothecaries &amp; Barbers',
+          kt: 'KT 1.4',
+          leftCue: '◂ Elite University Physicians',
+          rightCue: 'Barbers, Apothecaries &amp; Women ▸',
+        },
+      ],
     },
-    {
-      date: 'c.1280',
-      title: 'Four Humours &amp; Theory of Opposites',
-      kt: 'KT 1.2',
-      leftCue: '◂ Imbalance &amp; Bad Air (Miasma)',
-      rightCue: 'Opposites &amp; Uroscopy Charts ▸',
+    spinePart2: {
+      badge: 'CHRONOLOGY SPREAD • PART 2',
+      periodTag: 'MEDIEVAL BRITAIN • SPECIFICATION ANCHORS (c1340–1350)',
+      heading: '‘Care Not Cure’ Hospitals & The Black Death Crisis (1348–1349)',
+      instruction:
+        'At the end of each lesson, review your lesson notes and key terms to branch out your mind-map across the open page (Perceived Causes & Limits to the left • Responses & Action to the right).',
+      nodes: [
+        {
+          date: 'c.1340',
+          title: 'Monastic Hospitals: ‘Care Not Cure’',
+          kt: 'KT 1.4',
+          leftCue: '◂ Infectious Patients Excluded',
+          rightCue: 'Hospitality, Warmth &amp; Prayer ▸',
+        },
+        {
+          date: '1345',
+          title: 'Planetary Alignment &amp; Miasma Fears',
+          kt: 'KT 1.1 &bull; 1.5',
+          leftCue: '◂ Mars, Jupiter &amp; Saturn Align',
+          rightCue: 'Corrupted Air &amp; Divine Wrath ▸',
+        },
+        {
+          date: '1348',
+          title: 'The Black Death Hits England',
+          kt: 'KT 1.5',
+          leftCue: '◂ Bubonic &amp; Pneumonic Plague',
+          rightCue: 'Flagellants, Lancing &amp; Herbs ▸',
+        },
+        {
+          date: '1349',
+          title: 'Edward III’s Cleanliness &amp; Quarantine',
+          kt: 'KT 1.5',
+          leftCue: '◂ Overflowing Burial Trenches',
+          rightCue: 'Street Cleaning &amp; Quarantine ▸',
+        },
+      ],
     },
-    {
-      date: 'c.1300',
-      title: 'Phlebotomy, Purging &amp; Regimens',
-      kt: 'KT 1.3',
-      leftCue: '◂ Zodiac Man &amp; Bloodletting',
-      rightCue: 'Herbal Theriac &amp; Regimen Rules ▸',
-    },
-    {
-      date: 'c.1320',
-      title: 'Physicians, Apothecaries &amp; Barbers',
-      kt: 'KT 1.4',
-      leftCue: '◂ Elite University Physicians',
-      rightCue: 'Barbers, Apothecaries &amp; Women ▸',
-    },
-  ];
+    anchorDates: [
+      { date: 'c1250', event: 'Church controls learning & Galenic dogma' },
+      { date: 'c1277', event: 'Roger Bacon imprisoned for questioning Galen' },
+      { date: '1345', event: 'Planetary conjunction blamed for plague' },
+      { date: '1348', event: 'Black Death reaches Melcombe Regis (Dorset)' },
+      { date: '1349', event: 'Edward III issues London street-cleaning order' },
+      { date: '1350', event: 'Post-plague demographic & labour crisis' },
+    ],
+    lessons: medievalConfigs,
+  };
+}
 
-  const medievalSpineRight = [
-    {
-      date: 'c.1340',
-      title: 'Monastic Hospitals: ‘Care Not Cure’',
-      kt: 'KT 1.4',
-      leftCue: '◂ Infectious Patients Excluded',
-      rightCue: 'Hospitality, Warmth &amp; Prayer ▸',
-    },
-    {
-      date: '1345',
-      title: 'Planetary Alignment &amp; Miasma Fears',
-      kt: 'KT 1.1 &bull; 1.5',
-      leftCue: '◂ Mars, Jupiter &amp; Saturn Align',
-      rightCue: 'Corrupted Air &amp; Divine Wrath ▸',
-    },
-    {
-      date: '1348',
-      title: 'The Black Death Hits England',
-      kt: 'KT 1.5',
-      leftCue: '◂ Bubonic &amp; Pneumonic Plague',
-      rightCue: 'Flagellants, Lancing &amp; Herbs ▸',
-    },
-    {
-      date: '1349',
-      title: 'Edward III’s Cleanliness &amp; Quarantine',
-      kt: 'KT 1.5',
-      leftCue: '◂ Overflowing Burial Trenches',
-      rightCue: 'Street Cleaning &amp; Quarantine ▸',
-    },
-  ];
-
-  const renderSpineNodes = (nodes) =>
-    nodes
-      .map(
-        (n) => `
-        <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; padding: 6px 0;">
-          <div style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;">
-            <div style="flex: 1; text-align: right; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.25px; white-space: nowrap;">
-              ${n.leftCue}
-            </div>
-            <div style="background: #000000; color: #ffffff; padding: 4.5px 14px; border-radius: 20px; font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 0 0 6px #ffffff; border: 1.5px solid #000000;">
-              <span style="background: #ffffff; color: #000000; padding: 1.5px 6.5px; border-radius: 10px; font-size: 7.1pt; font-weight: 900;">${n.date}</span>
-              <span>${n.title}</span>
-              <span style="font-size: 6.8pt; font-weight: 700; color: #ffffff;">(${n.kt})</span>
-            </div>
-            <div style="flex: 1; text-align: left; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.25px; white-space: nowrap;">
-              ${n.rightCue}
-            </div>
-          </div>
-        </div>`,
-      )
-      .join('');
-
-  html += `
-  <!-- PAGE 2: CHRONOLOGY REVISION ANCHOR PART 1 -->
-  <div class="page page-container verso-page" id="page-2" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="position: relative;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-            CHRONOLOGY SPREAD &bull; PART 1
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            MEDIEVAL BRITAIN &bull; SPECIFICATION ANCHORS (c1250–c1340)
-          </span>
-        </div>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-          Supernatural Dogma, Humoral Theory &amp; Medieval Medical Care
-        </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Continuity &amp; Church Control to the left &bull; Treatments &amp; Care to the right).
-        </div>
-      </div>
-
-      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
-        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
-        ${renderSpineNodes(medievalSpineLeft)}
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Specification Spine Continues to Hospitals &amp; The Black Death (Page 3) ➔
-        </span>
-      </div>
-
-      ${renderFooterStrip(2, 'Roger Bacon spent years in a prison cell for suggesting doctors should actually test things. Remember that when your teacher asks you to write an extra paragraph!', 20)}
-    </div>
-  </div>
-
-  <!-- PAGE 3: CHRONOLOGY REVISION ANCHOR PART 2 -->
-  <div class="page page-container recto-page" id="page-3" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="position: relative;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-            CHRONOLOGY SPREAD &bull; PART 2
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            MEDIEVAL BRITAIN &bull; SPECIFICATION ANCHORS (c1340–1350)
-          </span>
-        </div>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-          ‘Care Not Cure’ Hospitals &amp; The Black Death Crisis (1348–1349)
-        </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #000000; line-height: 1.22;">
-          <strong>REVISION MIND-MAP CANVAS:</strong> At the end of each lesson, use the app's <em>Consolidate Station</em> to retrieve your keywords and branch out your mind-map across the open page (Perceived Causes &amp; Limits to the left &bull; Responses &amp; Action to the right).
-        </div>
-      </div>
-
-      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
-        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
-        ${renderSpineNodes(medievalSpineRight)}
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Key Topic 1 Specification Spine Complete ➔
-        </span>
-      </div>
-
-      ${renderFooterStrip(3, 'King Edward III ordered Londoners to clean human filth off the streets in 1349. Outstanding for civic smell, totally useless against Yersinia pestis fleas.', 20)}
-    </div>
-  </div>
-`;
-
-  // ====================================================================
-  // PAGES 4–18: 5 DEDICATED THREE-PAGE ENQUIRY MODULES (15 PAGES TOTAL)
-  // Page 1: Chronological Inquiry Spine & Exposition Notes (Left/Right)
-  // Page 2: Extended Writing Part 1 (18 task lines, stimulus, writing frames & vocab @ 8.2pt)
-  // Page 3: Extended Writing Part 2 (16 continuation lines + Question 3 Similarity/Difference [4 marks])
-  // ====================================================================
-  medievalConfigs.forEach((cfg, idx) => {
-    const spinePageNum = 4 + idx * 3; // 4, 7, 10, 13, 16
-    const questionPart1PageNum = spinePageNum + 1; // 5, 8, 11, 14, 17
-    const questionPart2PageNum = spinePageNum + 2; // 6, 9, 12, 15, 18
-
-    // PAGE 1 OF ENQUIRY: CHRONOLOGICAL INQUIRY SPINE
-    html += renderSpinePage({ ...cfg, pageNum: spinePageNum });
-
-    // PAGE 2 OF ENQUIRY: EXAM QUESTION PART 1 (26 FLEX TASK LINES, TIMELINE MISSION, PROMINENT TYPOGRAPHY)
-    const part1TaskLines = Array.from(
-      { length: 26 },
-      () => '<div class="task-line-flex"></div>',
-    ).join('');
-
-    html += `
-  <div class="page page-container" id="page-${questionPart1PageNum}">
-    <div class="page-body-full">
-      <div>
-        <!-- Exam Header -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 11pt; color: #000000; margin: 0; font-weight: 800;">
-            ${cfg.tariff}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
-            Extended Writing Assessment
-          </span>
-        </div>
-
-        <!-- Question Stem & Stimulus Box -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 5px 8px; background: #ffffff; margin-bottom: 5px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 9.2pt; font-weight: 800; color: #000000; margin-bottom: 4px; line-height: 1.28;">
-            ${cfg.examStem}
-          </div>
-          <div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #000000;">
-            <strong>Stimulus:</strong>
-            <span style="border: 1px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 700;">${cfg.stimulus[0]}</span>
-            <span style="border: 1px solid #000000; padding: 1px 6px; border-radius: 2px; font-weight: 700;">${cfg.stimulus[1]}</span>
-            <span style="font-style: italic; color: #333333;">(You must also use information of your own)</span>
-          </div>
-        </div>
-
-        <!-- Analytical Connectives (Full Width Scaffolding Standard) -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 2.5px 6px; background: #ffffff; margin-bottom: 3px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; text-transform: uppercase; display: inline-block; margin-right: 4px; color: #000000;">Analytical Connectives:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-style: italic; color: #222222; line-height: 1.2;">${cfg.connectives}</span>
-        </div>
-
-        <!-- Ruled Task Lines Prompt -->
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #222222; margin: 2px 0 2px 0; display: flex; justify-content: space-between;">
-          <span><strong>Write your response in the space provided below:</strong></span>
-          <span style="font-size: 7.0pt; color: #555555; font-weight: 600;">(Response continues on facing page)</span>
-        </div>
-      </div>
-
-      <!-- 26 Ruled Task Lines for Extended Writing (Full Height to Timeline Mission) -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 1px 0 3px 0;">
-${part1TaskLines}
-      </div>
-
-      <!-- Timeline Mission -->
-      <div style="border: 1.5px solid #000000; border-radius: 4px; padding: 4px 8px; background: #ffffff; display: flex; justify-content: space-between; align-items: center; margin-top: 2px;">
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; background: #000000; color: #ffffff; padding: 2px 6px; border-radius: 2px; text-transform: uppercase; white-space: nowrap;">
-            Mind-Map Mission
-          </span>
-          <span style="font-family: 'Georgia', serif; font-size: 7.4pt; line-height: 1.25; color: #000000;">
-            ${cfg.timelineMission}
-          </span>
-        </div>
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; white-space: nowrap;">
-          [ &nbsp;&nbsp; ] Done
-        </div>
-      </div>
-
-      ${renderFooterStrip(questionPart1PageNum, cfg.rightPageQuip, 20)}
-    </div>
-  </div>
-`;
-
-    // PAGE 3 OF ENQUIRY: EXAM QUESTION PART 2 (23 CONTINUATION LINES + QUESTION 3 [4 MARKS] AT BOTTOM)
-    const part2ContinuationLines = Array.from(
-      { length: 23 },
-      () => '<div class="task-line-flex"></div>',
-    ).join('');
-
-    const q3TaskLines = Array.from(
-      { length: 6 },
-      () => '<div class="task-line" style="height: 7.8mm;"></div>',
-    ).join('');
-
-    html += `
-  <div class="page page-container" id="page-${questionPart2PageNum}">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
-      <div>
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 10.5pt; color: #000000; margin: 0; font-weight: 800;">
-            ${cfg.title}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
-            ${cfg.tariff.split(':')[0]} Continued
-          </span>
-        </div>
-
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #333333; margin-bottom: 2px;">
-          Continue your response to ${cfg.tariff.split(':')[0]} below:
-        </div>
-      </div>
-
-      <!-- 23 Continuation Lines (Full Height to Question 3) -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 1px 0 4px 0;">
-        ${part2ContinuationLines}
-      </div>
-
-      <!-- Question 3: Similarity / Difference [4 marks] At Bottom of Page -->
-      <div style="border-top: 2px solid #000000; padding-top: 4px; margin-top: 2px; display: flex; flex-direction: column;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.2pt; text-transform: uppercase; letter-spacing: 0.5px;">
-            &bull; Question 3: Explain One ${cfg.fourMark.type} [4 marks]
-          </strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; border: 1px solid #000000; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            Score: [ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4 ] &bull; 5 Mins
-          </span>
-        </div>
-        <p style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 800; color: #000000; margin: 0 0 2px 0; line-height: 1.25;">
-          ${cfg.fourMark.question}
-        </p>
-        <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-style: italic; color: #475569; margin-bottom: 2px;">
-          ${cfg.fourMark.hint}
-        </div>
-        <div style="display: flex; flex-direction: column; margin: 1px 0 0 0;">
-          ${q3TaskLines}
-        </div>
-      </div>
-
-      ${renderFooterStrip(questionPart2PageNum, cfg.linedRightQuip, 20)}
-    </div>
-  </div>
-`;
-  });
-
-  // ====================================================================
-  // PAGE 19: DEDICATED BRITISH EXERCISE NOTES & REVISION STRATEGY PAGE
-  // ====================================================================
-  html += renderNotesPage(
-    19,
-    'Notes: Record key causal links, essay plans, and teacher feedback for this unit.',
-    20,
-  );
-
-  // ====================================================================
-  // PAGE 20: MASTER BACK COVER (Student Assessment Record & Digital Quizzing Hub)
-  // ====================================================================
-  const medievalEnquiries = medievalConfigs.map((cfg, idx) => ({
-    num: cfg.lessonNum,
-    code: `KT1.${cfg.lessonNum}`,
-    title: cfg.title.replace(/^KT\d+\.\d+:\s*/, ''),
-    enquiryQuestion: cfg.enquiryQuestion,
-    doNowMarks: 10,
-    q3Marks: 4,
-    extType: idx === 4 ? 'Q5/6 Essay' : 'Q4 Explain',
-    extMarks: idx === 4 ? 20 : 12,
-    totalMarks: idx === 4 ? 34 : 26,
-  }));
-
-  const medievalQrLessons = medievalConfigs.map((cfg) => ({
-    label: `KT 1.${cfg.lessonNum}`,
-    url: `https://historyrevisionhub.co.uk/?unit=edexcel_medicine&lesson=${cfg.id}&quiz=true`,
-  }));
-
-  html += renderStandardBackCover({
-    unitId: 'edexcel_medicine',
-    paperTitle: 'EDEXCEL GCSE (9–1) HISTORY • PAPER 1: MEDICINE IN BRITAIN, C1250–PRESENT',
-    keyTopicNum: 1,
-    trackerTitle: 'Student Assessment Record &bull; Key Topic 1 Tracker',
-    trackerSubtitle: 'Paper 1: Medicine in Britain, c1250–present &bull; Medieval Britain (c1250–c1500)',
-    enquiries: medievalEnquiries,
-    qrLessons: medievalQrLessons,
-    footerQuip: 'Retain this student assessment record for parent consultations and GCSE revision monitoring.',
-    totalPageCount: 20,
-    renderFooterStrip,
-  });
-
-  html += `
-</body>
-</html>
-`;
-
-  return html;
+function buildMedievalTwoPageWorkbook() {
+  const booklet = buildBookletConfig();
+  const imgBuf = fs.readFileSync(path.join(ROOT_DIR, booklet.cover.imgRel));
+  const coverB64 = `data:image/jpeg;base64,${imgBuf.toString('base64')}`;
+  return buildMedicineThematicWorkbook(booklet, coverB64);
 }
 
 async function main() {
-  console.log(
-    'Rendering 20-Page A4 Pupil Workbook (Dual QR & Assessment Portfolio): Key Topic 1: Medieval Britain (c1250–c1500)...',
-  );
-  const puppeteer = require('puppeteer');
-  const customHtml = buildMedievalTwoPageWorkbook({}, {});
-
-  const unitDir = path.resolve(__dirname, '../units/edexcel_medicine');
-  const publicUnitDir = path.resolve(__dirname, '../public/units/edexcel_medicine');
-  const pdfsDir = path.resolve(__dirname, '../public/pdfs');
-
-  const unitHtmlPath = path.join(unitDir, 'pupil_workbook_medieval.html');
-  const pubHtmlPath = path.join(publicUnitDir, 'pupil_workbook_medieval.html');
-  const outPdfPath = path.join(pdfsDir, 'edexcel_medicine_pupil_workbook_medieval.pdf');
-  const pubPdfCopy = path.join(publicUnitDir, 'pupil_workbook_medieval.pdf');
-
-  fs.writeFileSync(unitHtmlPath, customHtml, 'utf8');
-  fs.writeFileSync(pubHtmlPath, customHtml, 'utf8');
-  console.log(`[OK] HTML written to: ${pubHtmlPath}`);
-
-  console.log('Launching Puppeteer to generate high-resolution print PDF...');
-  const chromePath =
-    process.env.PUPPETEER_EXECUTABLE_PATH ||
-    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
-      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
-      : undefined);
-
-  const browser = await puppeteer.launch({
-    headless: 'new',
-    executablePath: chromePath,
-    args: ['--allow-file-access-from-files', '--disable-web-security', '--no-sandbox'],
-  });
-
-  const page = await browser.newPage();
-  await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
-  await page.setContent(customHtml, { waitUntil: 'networkidle0', timeout: 60000 });
-
-  await page.pdf({
-    path: outPdfPath,
-    format: 'A4',
-    printBackground: true,
-    margin: {
-      top: '0mm',
-      bottom: '0mm',
-      left: '0mm',
-      right: '0mm',
-    },
-  });
-
-  await browser.close();
-  console.log(`[OK] PDF successfully compiled: ${outPdfPath}`);
-
-  fs.copyFileSync(outPdfPath, pubPdfCopy);
-  console.log(`[OK] PDF copy written: ${pubPdfCopy}`);
-
-  const outPdfStandardPath = path.join(pdfsDir, 'edexcel_medicine_pupil_workbook_medieval.pdf');
-  fs.copyFileSync(outPdfPath, outPdfStandardPath);
-  console.log(`[OK] PDF standard copy written: ${outPdfStandardPath}`);
+  const booklet = buildBookletConfig();
+  await compileMedicineThematicWorkbook(booklet);
 }
 
 if (require.main === module) {
@@ -1293,6 +749,7 @@ if (require.main === module) {
 }
 
 module.exports = {
+  buildBookletConfig,
   buildMedievalTwoPageWorkbook,
   medievalConfigs,
 };

@@ -243,6 +243,19 @@ export const unitSynopses = {
       'Great Society & Women’s Movement (1960–73)',
     ],
   },
+  aqa_conflict_ww1: {
+    period: '1894 – 1918 (AQA 8145/1B/A)',
+    era: 'Early 20th Century • Paper 1B Wider World Depth',
+    specCode: 'AQA 8145/1B/A',
+    examBoard: 'AQA GCSE (9–1)',
+    summary: 'Investigate the alliance system, naval race, Balkan crises, and July 1914 trigger that plunged Europe into total war, the deadlock on the Western and Eastern Fronts, and how Allied offensives, blockade, and German revolution ended the conflict in November 1918.',
+    keyEnquiries: [
+      'Why did Europe’s alliance system and Moroccan/Balkan crises turn Sarajevo into a world war?',
+      'Why did the Schlieffen Plan fail and lock the Western Front into trench stalemate?',
+      'How did battles of attrition at Verdun, the Somme, Passchendaele, and Gallipoli shape the war?',
+      'Why did Russia’s collapse, US entry, the 1918 Spring Offensive, and the Hundred Days bring Armistice?'
+    ]
+  },
   aqa_conflict_interwar: {
     period: '1918 – 1939 (AQA 8145/1B/B)',
     synopsis:
@@ -658,6 +671,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace fifty-five years of German upheaval from Kaiser Wilhelm II’s empire through World War One and the Weimar Republic. Examine how Depression brought Hitler to power and how terror, propaganda, war, and resistance shaped life under Nazi rule.',
   aqa_america_opportunity:
     'Trace America’s sharp contrasts of wealth, crisis, and protest from the Roaring Twenties ‘Boom’, Prohibition, and the Great Depression to the New Deal, post-war suburbs, McCarthyism, Civil Rights, Black Power, the Great Society, and 1970s feminism.',
+  aqa_conflict_ww1:
+    'Investigate the origins, stalemate, and ending of the First World War (1894–1918). Test pre-1914 alliances, the Anglo-German naval race, Balkan crises, trench warfare at Verdun, the Somme, Passchendaele and Gallipoli, US entry, the 1918 Spring Offensive, the Hundred Days, and the Armistice.',
   aqa_conflict_interwar:
     'Explore the twenty-one years between the 1918 Armistice and the outbreak of World War Two. Test the Treaty of Versailles, the League of Nations’ 1930s collapse, Hitler’s aggressive foreign policy, appeasement, and the Nazi-Soviet Pact.',
   aqa_cold_war:

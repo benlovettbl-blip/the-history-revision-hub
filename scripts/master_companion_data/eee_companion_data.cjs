@@ -73,19 +73,19 @@ const EEE_MILESTONES = [
   ],
   // 6: Relations with Spain & Netherlands
   [
-    { date: '1568', title: 'San Juan de Ulúa Attack' },
+    { date: '1568', title: 'Hawkins & Drake Ambushed' },
     { date: '1572', title: 'Sea Beggars Expelled' },
-    { date: '1576', title: 'Spanish Fury at Antwerp' },
     { date: '1577–80', title: 'Drake\'s Circumnavigation' },
-    { date: 'Dec 1584', title: 'Treaty of Joinville' }
+    { date: '1581', title: 'Drake Knighted on Flagship' },
+    { date: '1584–85', title: 'Orange Killed & Antwerp Falls' }
   ],
   // 7: War with Spain
   [
-    { date: 'Jun 1584', title: 'William of Orange Murdered' },
     { date: 'Aug 1585', title: 'Treaty of Nonsuch' },
-    { date: 'Dec 1585', title: 'Leicester in Low Countries' },
-    { date: '1586', title: 'Babington Plot Smashed' },
-    { date: 'Apr 1587', title: 'Drake\'s Cadiz Raid' }
+    { date: 'Late 1585', title: 'Dudley Sent to Flanders' },
+    { date: '1586', title: 'Governor-General Clash' },
+    { date: 'Apr 1587', title: 'Drake\'s Raid on Cadiz' },
+    { date: '1587–88', title: 'Armada Delayed One Year' }
   ],
   // 8: Spanish Armada
   [

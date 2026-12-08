@@ -457,14 +457,17 @@ async function run() {
       const pdfPath = path.join(PDFS_DIR, `weimar_nazi_germany_workbook_markscheme_${ktId}.pdf`);
       const page = await browser.newPage();
       await page.goto('file:///' + pubMsPath.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
-      await page.pdf({
-        path: pdfPath,
+      const pdfBuf = await page.pdf({
         format: 'A4',
         printBackground: true,
         preferCSSPageSize: true,
         timeout: 120000,
       });
       await page.close();
+      const tmpPdf = `${pdfPath}.tmp.${process.pid}`;
+      fs.writeFileSync(tmpPdf, pdfBuf);
+      try { fs.unlinkSync(pdfPath); } catch (_) {}
+      fs.renameSync(tmpPdf, pdfPath);
 
       const szMiB = fs.statSync(pdfPath).size / (1024 * 1024);
       if (szMiB >= 24) {
@@ -494,7 +497,10 @@ async function run() {
   }
   const masterPdfPath = path.join(PDFS_DIR, 'weimar_nazi_germany_workbook_markscheme_MASTER.pdf');
   const masterBytes = await mergedMs.save({ useObjectStreams: true });
-  fs.writeFileSync(masterPdfPath, masterBytes);
+  const tmpMaster = `${masterPdfPath}.tmp.${process.pid}`;
+  fs.writeFileSync(tmpMaster, masterBytes);
+  try { fs.unlinkSync(masterPdfPath); } catch (_) {}
+  fs.renameSync(tmpMaster, masterPdfPath);
   const masterMiB = masterBytes.length / (1024 * 1024);
   if (masterMiB >= 18) {
     throw new Error(`❌ Master Mark Scheme PDF exceeded 18 MiB (${masterMiB.toFixed(2)} MiB)!`);

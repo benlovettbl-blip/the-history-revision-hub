@@ -2782,7 +2782,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why Tsar Nicholas II abdicated in March 1917. [12 marks]",
+            "question": "Explain why Tsar Nicholas II abdicated in February 1917. [12 marks]",
             "stimulus": [
               "The mutiny in the Petrograd Garrison",
               "The Tsar’s absence from Petrograd"
@@ -3161,7 +3161,7 @@
       ],
       "gcse_task": {
         "title": "Paper 3 Practice • The February Revolution, 1917",
-        "question": "Explain why Tsar Nicholas II abdicated in March 1917.",
+        "question": "Explain why Tsar Nicholas II abdicated in February 1917.",
         "marks": 12
       },
       "video": null,
@@ -4159,7 +4159,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why the Provisional Government lost control between March and September 1917. [12 marks]",
+            "question": "Explain why the Provisional Government lost control between February and October 1917. [12 marks]",
             "stimulus": [
               "Dual Control and Soviet Order Number 1",
               "The Kornilov Revolt"
@@ -4538,7 +4538,7 @@
       ],
       "gcse_task": {
         "title": "Paper 3 Practice • The Provisional Government, Dual Control & Kornilov",
-        "question": "Explain why the Provisional Government lost control between March and September 1917.",
+        "question": "Explain why the Provisional Government lost control between February and October 1917.",
         "marks": 12
       },
       "video": null,
@@ -5712,7 +5712,9 @@
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
-              "sentence_starters": "The main difference is that Interpretation 1 argues the Bolsheviks succeeded primarily because the Provisional Government ruined its own authority, whereas Interpretation 2 contends that October 1917 was a carefully planned Bolshevik coup driven by Lenin and Trotsky."
+              "sentence_starters": [
+                "The main difference is that Interpretation 1 argues the Bolsheviks succeeded primarily because the Provisional Government ruined its own authority, whereas Interpretation 2 contends that October 1917 was a carefully planned Bolshevik coup driven by Lenin and Trotsky."
+              ]
             },
             "model_tiers": {
               "tier_1m": {
@@ -5826,7 +5828,9 @@
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
-              "sentence_starters": "One reason the interpretations differ is that the historians placed different weight on the available evidence. Interpretation 2 highlights the Bolsheviks’ disciplined armed Red Guard organisation (similar to Source B) and Lenin’s urgent call to act (seen in Source C), whereas Interpretation 1 focuses on how Provisional Government failures over war and land (criticised in Source C) created a power vacuum."
+              "sentence_starters": [
+                "One reason the interpretations differ is that the historians placed different weight on the available evidence. Interpretation 2 highlights the Bolsheviks’ disciplined armed Red Guard organisation (similar to Source B) and Lenin’s urgent call to act (seen in Source C), whereas Interpretation 1 focuses on how Provisional Government failures over war and land (criticised in Source C) created a power vacuum."
+              ]
             },
             "model_tiers": {
               "tier_1m": {
@@ -7333,7 +7337,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918. [12 marks]",
+            "question": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in 1918. [12 marks]",
             "stimulus": [
               "Collapse of the Russian army",
               "Bolshevik promises of peace"
@@ -7739,7 +7743,7 @@
       ],
       "gcse_task": {
         "title": "Paper 3 Practice • Early Bolshevik Rule & Brest-Litovsk",
-        "question": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918.",
+        "question": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in 1918.",
         "marks": 12
       },
       "video": null,
@@ -10210,7 +10214,7 @@
             "type": "4-mark",
             "marks": 4,
             "source_letter": "D",
-            "question": "Give two things you can infer from Source D about the aims of the Kronstadt sailors in March 1921. [4 marks]",
+            "question": "Give two things you can infer from Source D about the aims of the Kronstadt sailors in 1921. [4 marks]",
             "model": "<p>First, I can infer that the Kronstadt sailors wanted to restore democratic Soviet rule rather than overthrow socialism, shown by calling for “new elections by secret ballot” and free speech for “Left socialist parties.”</p><p>Second, I can infer that the sailors championed rural anger against Bolshevik grain policies, supported by their demand to “Give peasants full freedom over their own land.”</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -11879,7 +11883,9 @@
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
-              "sentence_starters": "The main difference is that Interpretation 1 attributes Bolshevik victory primarily to their central geographic, railway, and industrial advantages, whereas Interpretation 2 stresses the political failures of the Whites and Trotsky’s ruthless reconstruction of the Red Army."
+              "sentence_starters": [
+                "The main difference is that Interpretation 1 attributes Bolshevik victory primarily to their central geographic, railway, and industrial advantages, whereas Interpretation 2 stresses the political failures of the Whites and Trotsky’s ruthless reconstruction of the Red Army."
+              ]
             },
             "model_tiers": {
               "tier_1m": {
@@ -11993,7 +11999,9 @@
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
-              "sentence_starters": "One reason the interpretations differ is that the historians prioritised different evidence. Interpretation 1 highlights Red industrial production and logistics (symbolised by the factories in Source B), while Interpretation 2 draws heavily on White political divisions and failure to win peasants (admitted in Source C)."
+              "sentence_starters": [
+                "One reason the interpretations differ is that the historians prioritised different evidence. Interpretation 1 highlights Red industrial production and logistics (symbolised by the factories in Source B), while Interpretation 2 draws heavily on White political divisions and failure to win peasants (admitted in Source C)."
+              ]
             },
             "model_tiers": {
               "tier_1m": {
@@ -13494,7 +13502,7 @@
             "type": "4-mark",
             "marks": 4,
             "source_letter": "C",
-            "question": "Give two things you can infer from Source C about Vladimir Lenin’s view of Stalin by 1923. [4 marks]",
+            "question": "Give two things you can infer from Source C about Lenin’s view of Stalin by 1923. [4 marks]",
             "model": "<p>First, I can infer that Lenin feared Stalin’s personality made him unfit to hold supreme Party office, shown by calling him “too rude” and warning he lacked “sufficient caution.”</p><p>Second, I can infer that Lenin recognised Stalin’s administrative post already gave him dangerous unchecked control, supported by “unlimited authority concentrated in his hands” and the call to consider “removing Stalin from that post.”</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -13533,7 +13541,7 @@
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why Joseph Stalin emerged as leader of the USSR by 1929. [12 marks]",
+            "question": "Explain why Stalin emerged as leader of the USSR by 1929. [12 marks]",
             "stimulus": [
               "Stalin’s position as General Secretary",
               "Weaknesses of his rivals"
@@ -13939,7 +13947,7 @@
       ],
       "gcse_task": {
         "title": "Paper 3 Practice • The Struggle for Power & Stalin’s Rise",
-        "question": "Explain why Joseph Stalin emerged as leader of the USSR by 1929.",
+        "question": "Explain why Stalin emerged as leader of the USSR by 1929.",
         "marks": 12
       },
       "video": null,
@@ -17804,7 +17812,7 @@
             "type": "4-mark",
             "marks": 4,
             "source_letter": "D",
-            "question": "Give two things you can infer from Source D about life for school pupils in Moscow during the mid-1930s. [4 marks]",
+            "question": "Give two things you can infer from Source D about life for school pupils under the Cult of Stalin during the 1930s. [4 marks]",
             "model": "<p>First, I can infer that Moscow pupils experienced a sharp gap between loud school propaganda and harsh daily reality, shown by classrooms shouting “praises of Stalin” while “queuing outside for bread gets longer” and “teachers whisper who vanished last night.”</p><p>Second, I can infer that constant fear of the NKVD forced teenagers to hide private doubts, supported by fearing her “whole family would be destroyed” over a hidden notebook.</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -17998,7 +18006,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 48)",
             "workbook_source": "capstone",
-            "question": "Study Interpretations 1 and 2. They give different views about the reasons for the Purges and the Great Terror of the 1930s. What is the main difference between these views? [4 marks]",
+            "question": "Study Interpretations 1 and 2. They give different views about the reasons for the purges and use of terror in the 1930s. What is the main difference between these views? [4 marks]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -18019,7 +18027,9 @@
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
-              "sentence_starters": "The main difference is that Interpretation 1 argues the purges were centrally planned and personally directed by Stalin to remove rivals, whereas Interpretation 2 claims the terror was fuelled by war fears and spiralled out of control through local denunciations."
+              "sentence_starters": [
+                "The main difference is that Interpretation 1 argues the purges were centrally planned and personally directed by Stalin to remove rivals, whereas Interpretation 2 claims the terror was fuelled by war fears and spiralled out of control through local denunciations."
+              ]
             },
             "model_tiers": {
               "tier_1m": {
@@ -18052,7 +18062,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 48)",
             "workbook_source": "capstone",
-            "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the Purges and the Great Terror of the 1930s. You may use Sources B and C to help explain your answer. [4 marks]",
+            "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the purges and use of terror in the 1930s. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -18133,7 +18143,9 @@
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
-              "sentence_starters": "One reason the interpretations differ is that the historians focused on different spheres of the purges shown in the sources. Interpretation 1 concentrates on high-level Moscow Show Trials targeting Stalin’s Old Bolshevik rivals (seen in Source C), whereas Interpretation 2 examines provincial NKVD machinery and local charges (illustrated by Source B)."
+              "sentence_starters": [
+                "One reason the interpretations differ is that the historians focused on different spheres of the purges shown in the sources. Interpretation 1 concentrates on high-level Moscow Show Trials targeting Stalin’s Old Bolshevik rivals (seen in Source C), whereas Interpretation 2 examines provincial NKVD machinery and local charges (illustrated by Source B)."
+              ]
             },
             "model_tiers": {
               "tier_1m": {
@@ -18166,7 +18178,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 49–50)",
             "workbook_source": "capstone",
-            "question": "How far do you agree with Interpretation 1 about the reasons for the Purges and the Great Terror of the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "question": "How far do you agree with Interpretation 1 about the reasons for the purges and use of terror in the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
                 "interpNum": "1",
@@ -19191,13 +19203,13 @@
         {
           "id": "russia_lesson_4_1_source_a",
           "letter": "A",
-          "title": "Source A: Soviet State Grain Procurement vs Total Harvest Chart (1928–33)",
+          "title": "Source A: Soviet State Grain Procurement Chart (1930–33)",
           "type": "visual",
           "source_category": "Archival Statistics Chart",
           "provenance": "Data visualised from Soviet archival grain harvest and state procurement records, 1928–33.",
-          "citation": "Data visualised from Soviet archival grain harvest and state procurement records, 1928–33.",
+          "citation": "Data visualised from Soviet archival state grain procurement records, 1930–33.",
           "context": "Compare 1928 (when peasants ate first) against 1932 (when state procurements jumped above 22 million tonnes despite lower output). Class Discussion: Why does Source A make historians call the 1932–33 famine a \"man-made disaster\"?",
-          "source_context": "Compare 1928 (when peasants ate first) against 1932 (when state procurements jumped above 22 million tonnes despite lower output). Class Discussion: Why does Source A make historians call the 1932–33 famine a \"man-made disaster\"?",
+          "source_context": "Compare 1931 (22.8 million tonnes collected) and 1932 (17.8 million tonnes collected, with 4.23 million taken from Ukraine even as famine devastated the countryside). Class Discussion: Why does Source A help historians explain how state procurement targets turned poor harvests into the 1932–33 famine?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
           "question": "What can you infer from Source A about why the 1932–33 famine occurred despite harvests not collapsing completely?",
@@ -19209,7 +19221,7 @@
           "src": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
           "image": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
           "source": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
-          "caption": "Soviet grain procurement figures, 1928–33: notice Moscow kept increasing forced state grain collection even when overall harvests fell during 1931–32 (CC BY-SA).",
+          "caption": "Soviet state grain procurement from the 1930–1933 harvests (in million tons): state grain collection rose from 22.1m in 1930 to 22.8m in 1931, fell to 17.8m in 1932 during severe famine (including 4.2m from the Ukrainian SSR), and climbed back to 22.7m in 1933 (CC BY-SA).",
           "desc": "Economic chart tracking Soviet grain procurement rising sharply between 1928 and 1933 even as total national harvests fell into famine"
         },
         {
@@ -19268,14 +19280,14 @@
           "source_category": "Activist Memoir",
           "provenance": "From The Education of a True Believer by Lev Kopelev, a young Komsomol activist in 1932 Ukraine who later grew horrified by what he did.",
           "citation": "From The Education of a True Believer by Lev Kopelev, a young Komsomol activist in 1932 Ukraine who later grew horrified by what he did.",
-          "context": "Wait to check why Soviet newspapers published zero news of Kharkiv starvation while activists saw bodies along roads. Class Discussion: How did young idealists convince themselves starving mothers were \"hoarders\"?",
-          "source_context": "Wait to check why Soviet newspapers published zero news of Kharkiv starvation while activists saw bodies along roads. Class Discussion: How did young idealists convince themselves starving mothers were \"hoarders\"?",
+          "context": "Soviet newspapers published zero news of starvation around Kharkiv while young Komsomol activists witnessed abandoned huts and corpses beside rural roads. Class Discussion: How did young idealists convince themselves starving mothers were \"hoarders\"?",
+          "source_context": "Soviet newspapers published zero news of starvation around Kharkiv while young Komsomol activists witnessed abandoned huts and corpses beside rural roads. Class Discussion: How did young idealists convince themselves starving mothers were \"hoarders\"?",
           "question_badge": "Source Utility",
           "question_type": "Source Utility",
           "question": "How useful is Source D for understanding both why activists obeyed Moscow and what happened inside Ukrainian villages in 1932–33?",
           "model_answer": "Source D is deeply useful because an eyewitness brigade member confesses how ideological belief blinded young activists into stripping starving families, while vividly corroborating the horrific death toll across Ukrainian villages.",
           "teacher_notes": {
-            "source_context": "Wait to check why Soviet newspapers published zero news of Kharkiv starvation while activists saw bodies along roads. Hinge Question: How did young idealists convince themselves starving mothers were \"hoarders\"?",
+            "source_context": "Soviet newspapers published zero news of starvation around Kharkiv while young Komsomol activists witnessed abandoned huts and corpses beside rural roads. Class Discussion: How did young idealists convince themselves starving mothers were \"hoarders\"?",
             "hinge_question": "How did young idealists convince themselves starving mothers were \"hoarders\"?"
           },
           "content": "“With the rest of my generation I firmly believed the ends justified the means. We took the last grain from weeping mothers and swollen children, convinced they were hiding it—until village streets fell quiet, huts stood abandoned and corpses lay frozen beside snowdrifts.”",
@@ -21047,7 +21059,7 @@
             "type": "4-mark",
             "marks": 4,
             "source_letter": "D",
-            "question": "Give two things you can infer from Source D about working conditions at Magnitogorsk during the First Five-Year Plan. [4 marks]",
+            "question": "Give two things you can infer from Source D about working conditions in towns during the First Five-Year Plan. [4 marks]",
             "model": "<p>First, I can infer that workers endured life-threatening cold and fatal neglect of safety, shown by “illiterate peasants in bark shoes” pouring concrete at “forty degrees below zero without proper gloves or safety harnesses.”</p><p>Second, I can infer that Soviet propaganda masked constant workplace deaths to drive production forward, supported by “loudspeakers blasted triumphant music” even as men “slipped off high steel girders to their deaths.”</p>",
             "scaffolding": {
               "acronym": "Source Inference: Two Supported Deductions (5 mins)",
@@ -24185,7 +24197,9 @@
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
-              "sentence_starters": "The main difference is that Interpretation 1 argues the Five-Year Plans were a dramatic industrial and defensive success, whereas Interpretation 2 emphasises chaotic waste, poor quality, neglected living standards, and brutal human exploitation."
+              "sentence_starters": [
+                "The main difference is that Interpretation 1 argues the Five-Year Plans were a dramatic industrial and defensive success, whereas Interpretation 2 emphasises chaotic waste, poor quality, neglected living standards, and brutal human exploitation."
+              ]
             },
             "model_tiers": {
               "tier_1m": {
@@ -24299,7 +24313,9 @@
               "button_label": "Sentence Starters",
               "acronym_title": "",
               "guidance": "",
-              "sentence_starters": "One reason the interpretations differ is that the historians judged the Plans using different criteria and sources. Interpretation 1 highlights visible industrial output and mega-projects (like Dnieproges in Source B), while Interpretation 2 focuses on everyday chaos and worker suffering (reported in Source C)."
+              "sentence_starters": [
+                "One reason the interpretations differ is that the historians judged the Plans using different criteria and sources. Interpretation 1 highlights visible industrial output and mega-projects (like Dnieproges in Source B), while Interpretation 2 focuses on everyday chaos and worker suffering (reported in Source C)."
+              ]
             },
             "model_tiers": {
               "tier_1m": {

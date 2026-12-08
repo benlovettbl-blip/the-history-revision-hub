@@ -261,6 +261,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'aqa-gcse',
     board: 'AQA',
   },
+  aqa_conflict_ww1: {
+    paperPrefix: 'Paper 1B',
+    title: 'Conflict & Tension: First World War (1894–1918)',
+    shortTitle: 'Conflict & Tension: First World War',
+    stage: 'aqa-gcse',
+    board: 'AQA',
+  },
   aqa_conflict_interwar: {
     paperPrefix: 'Paper 1B',
     title: 'Conflict & Tension: Inter-War Years (1918–1939)',

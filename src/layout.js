@@ -149,6 +149,7 @@ export function refreshSidebarUnits() {
     const aqaGcseUnits = getOrderedUnits([
       'aqa_germany',
       'aqa_america_opportunity',
+      'aqa_conflict_ww1',
       'aqa_conflict_interwar',
       'aqa_cold_war',
       'aqa_health_people',
