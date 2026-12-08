@@ -64,7 +64,8 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   const activeTimers = new Set();
   let activeAudioEl = null;
   let activeUtterance = null;
-  let speakingKind = null; // null | 'word' | 'sentence'
+  let speakingKind = null; // null | 'word' | 'sentence' | 'soundout' | 'def'
+  let soundOutToken = 0;
   let audioUnlockedByGesture = false;
   let displayMenuOpen = false;
   let practiceMode = 'guided'; // 'guided' | 'dictation'
@@ -107,6 +108,8 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   function syncAudioButtonsDom() {
     const wordBtn = stageEl.querySelector('#lf-play-word-btn');
     const sentBtn = stageEl.querySelector('#lf-play-sentence-btn');
+    const soundOutBtn = stageEl.querySelector('#lf-sound-out-btn');
+    const defBtn = stageEl.querySelector('#lf-play-def-btn');
     if (wordBtn) {
       wordBtn.classList.toggle('is-speaking', speakingKind === 'word');
       wordBtn.setAttribute('aria-busy', speakingKind === 'word' ? 'true' : 'false');
@@ -117,13 +120,24 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       sentBtn.setAttribute('aria-busy', speakingKind === 'sentence' ? 'true' : 'false');
       sentBtn.innerHTML = `<i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'Play in Sentence'}`;
     }
+    if (soundOutBtn) {
+      soundOutBtn.classList.toggle('is-speaking', speakingKind === 'soundout');
+      soundOutBtn.setAttribute('aria-busy', speakingKind === 'soundout' ? 'true' : 'false');
+      soundOutBtn.innerHTML = `<i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${speakingKind === 'soundout' ? 'Sounding out...' : 'Sound Out Slowly'}`;
+    }
+    if (defBtn) {
+      defBtn.classList.toggle('is-speaking', speakingKind === 'def');
+      defBtn.setAttribute('aria-busy', speakingKind === 'def' ? 'true' : 'false');
+      defBtn.innerHTML = `<i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'def' ? 'Speaking...' : 'Hear Meaning'}`;
+    }
     const hintEl = stageEl.querySelector('#lf-audio-unlock-hint');
     if (hintEl && audioUnlockedByGesture) {
       hintEl.hidden = true;
     }
   }
 
-  function stopSpeechAndAudio() {
+  function stopSpeechAndAudio(preserveSoundOutToken = false) {
+    if (!preserveSoundOutToken) soundOutToken += 1;
     let hadActiveSynth = false;
     if (activeAudioEl) {
       try {
@@ -167,9 +181,9 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     } catch (_) {}
   }
 
-  function speakText(text, { audioUrl = null, rate = null, kind = 'word', onEnd = null } = {}) {
+  function speakText(text, { audioUrl = null, rate = null, kind = 'word', preserveSoundOutToken = false, onEnd = null } = {}) {
     if (destroyed) return;
-    const hadActiveSynth = stopSpeechAndAudio();
+    const hadActiveSynth = stopSpeechAndAudio(preserveSoundOutToken);
     speakingKind = kind;
     syncAudioButtonsDom();
 
@@ -219,7 +233,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
         const voice = pickBritishVoice();
         if (voice) utter.voice = voice;
         utter.lang = 'en-GB';
-        utter.rate = rate || (cohortCfg.isKs2 || cohortCfg.extraSupport ? 0.9 : 0.94);
+        utter.rate = rate || (cohortCfg.extraSupport ? 0.82 : cohortCfg.isKs2 ? 0.88 : 0.95);
         utter.pitch = 1.0;
         const finishSpeak = () => {
           if (activeUtterance === utter) activeUtterance = null;
@@ -278,6 +292,52 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     const w = currentCard.word;
     const spokenSentence = w.context_cloze.replace(/_____/g, w.term);
     speakText(spokenSentence, { audioUrl: w.audio?.sentence_url || null, kind: 'sentence' });
+  }
+
+  function playDefinitionAloud() {
+    if (!currentCard?.word?.definition) return;
+    speakText(currentCard.word.definition, { rate: 0.82, kind: 'def' });
+  }
+
+  function playSoundOutSlowly() {
+    if (!currentCard?.word) return;
+    const w = currentCard.word;
+    const chunks = (w.chunks || []).map((c) => c.text.replace(/[\-\s]+$/g, '')).filter(Boolean);
+    if (chunks.length === 0) {
+      playCurrentWord();
+      return;
+    }
+    const token = ++soundOutToken;
+    const steps = [
+      ...chunks.map((ch) => ({ text: ch, rate: 0.72 })),
+      { text: w.term, rate: 0.84 },
+    ];
+    let stepIdx = 0;
+    const runNext = () => {
+      if (destroyed || token !== soundOutToken || stepIdx >= steps.length) {
+        if (speakingKind === 'soundout') {
+          speakingKind = null;
+          syncAudioButtonsDom();
+        }
+        return;
+      }
+      const step = steps[stepIdx++];
+      speakText(step.text, {
+        rate: step.rate,
+        kind: 'soundout',
+        preserveSoundOutToken: true,
+        onEnd: () => {
+          if (destroyed || token !== soundOutToken) return;
+          if (stepIdx < steps.length) {
+            addTimer(runNext, 280);
+          } else {
+            speakingKind = null;
+            syncAudioButtonsDom();
+          }
+        },
+      });
+    };
+    runNext();
   }
 
   function buildTileBankForCard(word, activeStage) {
@@ -595,7 +655,21 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     if (assembled.toLowerCase() === currentCard.word.term.toLowerCase()) {
       handleCleanSuccess();
     } else {
-      selectedTileIds = [];
+      if (cohortCfg.extraSupport) {
+        const expectedChunks = currentCard.word.chunks || [];
+        let keepCount = 0;
+        while (
+          keepCount < selectedTileIds.length &&
+          keepCount < expectedChunks.length &&
+          (tileOptions.find((t) => t.id === selectedTileIds[keepCount])?.text || '').toLowerCase() ===
+            (expectedChunks[keepCount]?.text || '').toLowerCase()
+        ) {
+          keepCount += 1;
+        }
+        selectedTileIds = selectedTileIds.slice(0, keepCount);
+      } else {
+        selectedTileIds = [];
+      }
       triggerSurgicalErrorCorrection(assembled);
     }
   }
@@ -944,10 +1018,9 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       const span = w.tricky_span;
       const before = w.term.slice(0, span.start_index);
       const after = w.term.slice(span.end_index);
-      const slotHint =
-        cohortCfg.showStage3CharSlots || currentCard.inTrickyBeat
-          ? `(${span.text.length} letters: ${'_ '.repeat(span.text.length).trim()})`
-          : 'Type missing letters';
+      const slotHint = cohortCfg.showStage3CharSlots
+        ? `(${span.text.length} letters: ${'_ '.repeat(span.text.length).trim()})`
+        : 'Type missing letters...';
       interactionHtml = `
         <form id="lf-type-form" class="lf-form" novalidate>
           <label for="lf-answer-input" class="lf-label">Now type the tricky letters from memory:</label>
@@ -968,6 +1041,11 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           </div>
           <div class="lf-actions-row">
             <button type="submit" id="lf-submit-btn" class="lf-btn-primary">Check Spelling</button>
+            ${
+              cohortCfg.extraSupport || cohortCfg.isKs2
+                ? `<button type="button" id="lf-peek-letter-btn" class="lf-btn-secondary">Peek Next Letter</button>`
+                : ''
+            }
           </div>
         </form>
       `;
@@ -996,6 +1074,11 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           <div class="lf-actions-row">
             <button type="submit" id="lf-submit-btn" class="lf-btn-primary">Check Spelling</button>
             ${
+              cohortCfg.extraSupport || cohortCfg.isKs2
+                ? `<button type="button" id="lf-peek-letter-btn" class="lf-btn-secondary">Peek Next Letter</button>`
+                : ''
+            }
+            ${
               cohortCfg.allowSyllableHint && !showSyllableHint
                 ? `<button type="button" id="lf-syllable-hint-btn" class="lf-btn-secondary">Sound Chunk Hint</button>`
                 : ''
@@ -1006,6 +1089,13 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     }
 
     return `
+      ${
+        cohortCfg.extraSupport
+          ? `<div class="lf-support-banner" role="status">
+              Extra Support On · Slower British voice · Sound Out Slowly · Spoken definitions · Letter helper · Zero trick tiles
+            </div>`
+          : ''
+      }
       <main class="lf-card" aria-label="Active spelling card">
         <div class="lf-stage-banner">
           <span class="lf-stage-title">${escHtml(meta.name)}</span>
@@ -1019,6 +1109,13 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           <button type="button" id="lf-play-sentence-btn" class="lf-audio-btn lf-audio-btn--secondary ${speakingKind === 'sentence' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'sentence' ? 'true' : 'false'}">
             <i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'Play in Sentence'}
           </button>
+          ${
+            cohortCfg.extraSupport || cohortCfg.isKs2
+              ? `<button type="button" id="lf-sound-out-btn" class="lf-audio-btn lf-audio-btn--soundout ${speakingKind === 'soundout' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'soundout' ? 'true' : 'false'}">
+                  <i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${speakingKind === 'soundout' ? 'Sounding out...' : 'Sound Out Slowly'}
+                </button>`
+              : ''
+          }
           ${
             !audioUnlockedByGesture
               ? `<p id="lf-audio-unlock-hint" class="lf-audio-hint">Tap Play Word to hear aloud (uses your browser’s British voice).</p>`
@@ -1039,7 +1136,16 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
                   ${
                     !cohortCfg.showDefinitionByDefault && !showDefinition
                       ? `<button type="button" id="lf-show-def-btn" class="lf-def-btn">Show Definition</button>`
-                      : `<p class="lf-definition-text"><strong>Meaning:</strong> ${escHtml(w.definition)}</p>`
+                      : `<div class="lf-def-row">
+                          <p class="lf-definition-text" style="margin:0;flex:1 1 220px;"><strong>Meaning:</strong> ${escHtml(w.definition)}</p>
+                          ${
+                            cohortCfg.extraSupport || cohortCfg.isKs2
+                              ? `<button type="button" id="lf-play-def-btn" class="lf-hear-def-btn ${speakingKind === 'def' ? 'is-speaking' : ''}">
+                                  <i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'def' ? 'Speaking...' : 'Hear Meaning'}
+                                </button>`
+                              : ''
+                          }
+                        </div>`
                   }
                 </div>`
               : ''
@@ -1163,6 +1269,38 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     stageEl.querySelector('#lf-play-sentence-btn')?.addEventListener('click', () => {
       markGestureUnlocked();
       playCurrentSentence();
+    });
+    stageEl.querySelector('#lf-sound-out-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      playSoundOutSlowly();
+    });
+    stageEl.querySelector('#lf-play-def-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      playDefinitionAloud();
+    });
+
+    stageEl.querySelector('#lf-peek-letter-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      const inputEl = stageEl.querySelector('#lf-answer-input');
+      if (!inputEl || !currentCard?.word) return;
+      const stage = currentCard.inTrickyBeat ? 3 : currentCard.activeStage;
+      const expected = stage === 3 ? currentCard.word.tricky_span?.text || '' : currentCard.word.term || '';
+      if (!expected) return;
+      const typed = String(inputEl.value || '');
+      let prefixLen = 0;
+      while (
+        prefixLen < typed.length &&
+        prefixLen < expected.length &&
+        typed[prefixLen].toLowerCase() === expected[prefixLen].toLowerCase()
+      ) {
+        prefixLen += 1;
+      }
+      const nextLen = Math.min(expected.length, prefixLen + 1);
+      inputEl.value = expected.slice(0, nextLen);
+      currentCard.usedHint = true;
+      arcadeAudio.move();
+      inputEl.focus();
+      inputEl.setSelectionRange?.(nextLen, nextLen);
     });
 
     stageEl.querySelector('#lf-show-def-btn')?.addEventListener('click', () => {
