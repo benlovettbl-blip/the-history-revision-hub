@@ -1375,6 +1375,9 @@ export function renderInteractiveQuiz() {
     cards: allCards,
     currentIndex: 0,
     isFlipped: false,
+    hasFlippedCurrent: false,
+    cardShownAt: Date.now(),
+    cardFlippedAt: 0,
     isWhiteboard: false,
     masteredSet: new Set(),
     learningSet: new Set(),
@@ -1683,12 +1686,12 @@ export function renderInteractiveQuiz() {
             <i class="fa-solid fa-arrow-left"></i> Previous
           </button>
 
-          <!-- Self-Assessment Rating Buttons -->
+          <!-- Self-Assessment Rating Buttons (locked until card is flipped) -->
           <div style="display: flex; align-items: center; gap: 8px;">
-            <button type="button" onclick="window.selfQuizMarkLearning()" style="background: #fef2f2; border: 1.5px solid #fecaca; color: #991b1b; padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#fee2e2';" onmouseout="this.style.background='#fef2f2';" title="Mark as needing review">
+            <button id="fc-btn-learning" type="button" disabled onclick="window.selfQuizMarkLearning()" style="background: #fef2f2; border: 1.5px solid #fecaca; color: #991b1b; padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: not-allowed; opacity: 0.45; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s ease;" onmouseover="if(!this.disabled)this.style.background='#fee2e2';" onmouseout="this.style.background='#fef2f2';" title="Flip the card first to check your answer">
               <i class="fa-solid fa-circle-xmark" style="color: #dc2626;"></i> <span>Still Learning</span>
             </button>
-            <button type="button" onclick="window.selfQuizMarkMastered()" style="background: #ecfdf5; border: 1.5px solid #a7f3d0; color: #065f46; padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#d1fae5';" onmouseout="this.style.background='#ecfdf5';" title="Mark as mastered">
+            <button id="fc-btn-mastered" type="button" disabled onclick="window.selfQuizMarkMastered()" style="background: #ecfdf5; border: 1.5px solid #a7f3d0; color: #065f46; padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: not-allowed; opacity: 0.45; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s ease;" onmouseover="if(!this.disabled)this.style.background='#d1fae5';" onmouseout="this.style.background='#ecfdf5';" title="Flip the card first to check your answer">
               <i class="fa-solid fa-circle-check" style="color: #059669;"></i> <span>Mastered</span>
             </button>
           </div>
@@ -1703,6 +1706,9 @@ export function renderInteractiveQuiz() {
         <div style="max-width: 740px; margin: 14px auto 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; color: #334155; padding: 0 4px;">
           <div>
             Session: <span id="fc-mastered-count" style="color: #059669; font-weight: 800;">0</span> Mastered • <span id="fc-learning-count" style="color: #dc2626; font-weight: 800;">0</span> Review
+          </div>
+          <div id="fc-rating-status" style="color: #4f46e5; font-weight: 600; font-size: 0.78rem;">
+            Flip the card first to check your answer before rating
           </div>
           <div style="color: #475569; font-weight: 500;">
             <i class="fa-regular fa-keyboard" style="margin-right: 4px;"></i> <strong>Space</strong> Flip • <strong>← / →</strong> Next / Prev • <strong>1</strong> Review • <strong>2</strong> Mastered
@@ -1875,7 +1881,44 @@ export function renderInteractiveQuiz() {
 // Self-Quiz Interactive Arena Event Handlers
 // ----------------------------------------------------
 
-window.selfQuizUpdateCardDisplay = function () {
+window.selfQuizSyncRatingButtons = function (statusMsg = '', statusColor = '#4f46e5') {
+  const s = window._selfQuizState;
+  const learnBtn = document.getElementById('fc-btn-learning');
+  const mastBtn = document.getElementById('fc-btn-mastered');
+  const statusEl = document.getElementById('fc-rating-status');
+  const unlocked = Boolean(s && s.hasFlippedCurrent && s.cards && s.cards.length > 0);
+  [learnBtn, mastBtn].forEach((btn) => {
+    if (!btn) return;
+    btn.disabled = !unlocked;
+    btn.style.opacity = unlocked ? '1' : '0.45';
+    btn.style.cursor = unlocked ? 'pointer' : 'not-allowed';
+    btn.title = unlocked
+      ? btn.id === 'fc-btn-mastered'
+        ? 'Mark as mastered'
+        : 'Mark as needing review'
+      : 'Flip the card first to check your answer';
+  });
+  if (statusEl) {
+    if (statusMsg) {
+      statusEl.textContent = statusMsg;
+      statusEl.style.color = statusColor;
+    } else if (!unlocked) {
+      statusEl.textContent = 'Flip the card first to check your answer before rating';
+      statusEl.style.color = '#4f46e5';
+    } else {
+      const xpStat = window.hhGetFlashcardXpStatus?.();
+      if (xpStat?.dailyCapped) {
+        statusEl.textContent = `Flashcard XP cap reached (${xpStat.cap}/${xpStat.cap} today) — try Quick Quiz for more XP!`;
+        statusEl.style.color = '#b45309';
+      } else {
+        statusEl.textContent = 'Rate your recall honestly below';
+        statusEl.style.color = '#059669';
+      }
+    }
+  }
+};
+
+window.selfQuizUpdateCardDisplay = function (preserveStatusMsg = '', preserveStatusColor = '#4f46e5') {
   const s = window._selfQuizState;
   if (!s) return;
 
@@ -1888,17 +1931,21 @@ window.selfQuizUpdateCardDisplay = function () {
   const prevBtn = document.getElementById('fc-btn-prev');
   const nextBtn = document.getElementById('fc-btn-next');
 
-  // Ensure card is flipped to front on card change
+  // Ensure card is flipped to front on card change & reset active-recall timer
   if (cardInner) {
     cardInner.classList.remove('is-flipped');
   }
   s.isFlipped = false;
+  s.hasFlippedCurrent = false;
+  s.cardShownAt = Date.now();
+  s.cardFlippedAt = 0;
 
   if (!s.cards || s.cards.length === 0) {
     if (frontText) frontText.textContent = 'No cards available for the selected topic.';
     if (backText) backText.textContent = 'Please choose another topic or select Complete Course.';
     if (progressBadge) progressBadge.textContent = 'Card 0 of 0';
     if (topicChip) topicChip.textContent = 'No cards';
+    window.selfQuizSyncRatingButtons();
     return;
   }
 
@@ -1916,6 +1963,7 @@ window.selfQuizUpdateCardDisplay = function () {
         ? 'Restart <i class="fa-solid fa-rotate-left"></i>'
         : 'Next <i class="fa-solid fa-arrow-right"></i>';
   }
+  window.selfQuizSyncRatingButtons(preserveStatusMsg, preserveStatusColor);
 };
 
 window.selfQuizFlipCard = function () {
@@ -1926,12 +1974,17 @@ window.selfQuizFlipCard = function () {
   s.isFlipped = !s.isFlipped;
   if (s.isFlipped) {
     cardInner.classList.add('is-flipped');
+    if (!s.hasFlippedCurrent) {
+      s.hasFlippedCurrent = true;
+      s.cardFlippedAt = Date.now();
+    }
   } else {
     cardInner.classList.remove('is-flipped');
   }
+  window.selfQuizSyncRatingButtons();
 };
 
-window.selfQuizNextCard = function () {
+window.selfQuizNextCard = function (preserveStatusMsg = '', preserveStatusColor = '#4f46e5') {
   const s = window._selfQuizState;
   if (!s || !s.cards || s.cards.length === 0) return;
   if (s.currentIndex >= s.cards.length - 1) {
@@ -1939,7 +1992,7 @@ window.selfQuizNextCard = function () {
   } else {
     s.currentIndex++;
   }
-  window.selfQuizUpdateCardDisplay();
+  window.selfQuizUpdateCardDisplay(preserveStatusMsg, preserveStatusColor);
 };
 
 window.selfQuizPrevCard = function () {
@@ -1986,36 +2039,57 @@ window.selfQuizReset = function () {
 window.selfQuizMarkMastered = function () {
   const s = window._selfQuizState;
   if (!s || !s.cards || s.cards.length === 0) return;
-  const wasNew = !s.masteredSet.has(s.currentIndex);
+  if (!s.hasFlippedCurrent) {
+    window.selfQuizSyncRatingButtons('Flip the card first (Space) to check your answer!', '#d97706');
+    return;
+  }
+  const current = s.cards[s.currentIndex];
   s.masteredSet.add(s.currentIndex);
   s.learningSet.delete(s.currentIndex);
   const countEl = document.getElementById('fc-mastered-count');
+  const learnEl = document.getElementById('fc-learning-count');
   if (countEl) countEl.textContent = s.masteredSet.size;
-  if (
-    wasNew &&
-    s.masteredSet.size > 0 &&
-    (s.masteredSet.size % 5 === 0 || s.masteredSet.size === s.cards.length)
-  ) {
-    window.hhRecordRetrievalXp?.({
-      mode: 'flashcards',
-      accuracy: 100,
-      score: Math.min(5, s.masteredSet.size),
-      total: Math.max(5, Math.min(10, s.cards.length)),
-      requestedPts: 15,
+  if (learnEl) learnEl.textContent = s.learningSet.size;
+
+  let nextStatusMsg = '';
+  let nextStatusColor = '#4f46e5';
+  if (current && typeof window.hhRecordFlashcardMastery === 'function') {
+    const res = window.hhRecordFlashcardMastery({
       unitId: s.unitId || '',
-      alsoAwardLocalXp: true,
+      cardKey: `${current.q || ''}||${current.a || ''}`,
+      hasFlipped: s.hasFlippedCurrent,
+      cardShownAt: s.cardShownAt,
+      cardFlippedAt: s.cardFlippedAt,
+      flushDeck: s.masteredSet.size === s.cards.length,
+      minFlushCards: 3,
     });
+    if (res?.reason === 'too_fast') {
+      nextStatusMsg = 'Take a moment to read & check each answer for XP to count';
+      nextStatusColor = '#d97706';
+    } else if (res?.batchAwarded) {
+      nextStatusMsg = `+${res.awardedPts} XP earned for genuine flashcard recall!`;
+      nextStatusColor = '#059669';
+    } else if (res?.dailyCapped) {
+      nextStatusMsg = `Flashcard XP cap reached (${res.dailyCap}/${res.dailyCap} today) — switch to Quick Quiz for more XP!`;
+      nextStatusColor = '#b45309';
+    }
   }
-  window.selfQuizNextCard();
+  window.selfQuizNextCard(nextStatusMsg, nextStatusColor);
 };
 
 window.selfQuizMarkLearning = function () {
   const s = window._selfQuizState;
   if (!s || !s.cards || s.cards.length === 0) return;
+  if (!s.hasFlippedCurrent) {
+    window.selfQuizSyncRatingButtons('Flip the card first (Space) to check your answer!', '#d97706');
+    return;
+  }
   s.learningSet.add(s.currentIndex);
   s.masteredSet.delete(s.currentIndex);
   const countEl = document.getElementById('fc-learning-count');
+  const mastEl = document.getElementById('fc-mastered-count');
   if (countEl) countEl.textContent = s.learningSet.size;
+  if (mastEl) mastEl.textContent = s.masteredSet.size;
   window.selfQuizNextCard();
 };
 

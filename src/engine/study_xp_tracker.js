@@ -31,10 +31,17 @@ const LOCAL_CATCHUP_KEY = 'hh_local_xp_caught_up_v1';
 const READING_CREDITED_KEY = 'hh_reading_xp_credited_v1';
 const READING_PENDING_KEY = 'hh_reading_xp_pending_v1';
 const READING_DAILY_KEY = 'hh_reading_xp_daily_v1';
+const FLASHCARD_DAILY_KEY = 'hh_flashcard_xp_daily_v1';
 
 const DAILY_QUIZ_FULL_CAP = 300;
 const DAILY_QUIZ_SAFETY_MAX = 600;
 const DAILY_ARCADE_CAP = 120;
+const DAILY_FLASHCARD_CAP = 40;
+const FLASHCARD_PTS_PER_BATCH = 10;
+const FLASHCARD_BATCH_SIZE = 5;
+const FLASHCARD_MIN_CARD_MS = 2000;
+const FLASHCARD_MIN_AFTER_FLIP_MS = 600;
+const CLIENT_SUBMIT_COOLDOWN_MS = 20000;
 const REQUIRED_BROWSE_SECONDS = 12;
 const MAX_DAILY_BROWSE_PAGES = 5;
 const MAX_DAILY_READING_STORIES = 4;
@@ -45,6 +52,10 @@ const READING_PTS_PER_STORY = 25;
 function isArcadeRetrievalMode(mode = '') {
   const m = String(mode || '').toLowerCase();
   return m === 'arcade' || m === 'escape_room';
+}
+
+function isFlashcardRetrievalMode(mode = '') {
+  return String(mode || '').toLowerCase() === 'flashcards';
 }
 
 function getTodayIso() {
@@ -65,17 +76,68 @@ function readDailyRetrievalLog() {
             ? Math.max(0, parsed.quizPtsToday)
             : legacyPts,
         arcadePtsToday: Math.max(0, Number(parsed.arcadePtsToday) || 0),
+        flashcardPtsToday: Math.max(0, Number(parsed.flashcardPtsToday) || 0),
+        lastSubmitAt: Math.max(0, Number(parsed.lastSubmitAt) || 0),
         pendingCloud: Array.isArray(parsed.pendingCloud) ? parsed.pendingCloud : [],
       };
     }
   } catch (_) {}
-  return { date: today, ptsToday: 0, quizPtsToday: 0, arcadePtsToday: 0, pendingCloud: [] };
+  return {
+    date: today,
+    ptsToday: 0,
+    quizPtsToday: 0,
+    arcadePtsToday: 0,
+    flashcardPtsToday: 0,
+    lastSubmitAt: 0,
+    pendingCloud: [],
+  };
 }
 
 function writeDailyRetrievalLog(log) {
   try {
     localStorage.setItem(DAILY_RETRIEVAL_KEY, JSON.stringify(log));
   } catch (_) {}
+}
+
+function readDailyFlashcardLog() {
+  const today = getTodayIso();
+  try {
+    const parsed = JSON.parse(localStorage.getItem(FLASHCARD_DAILY_KEY) || 'null');
+    if (parsed && parsed.date === today) {
+      return {
+        date: today,
+        creditedCards: Array.isArray(parsed.creditedCards) ? parsed.creditedCards : [],
+        pendingCount: Math.max(0, Math.floor(Number(parsed.pendingCount) || 0)),
+        ptsToday: Math.max(0, Math.floor(Number(parsed.ptsToday) || 0)),
+      };
+    }
+  } catch (_) {}
+  return { date: today, creditedCards: [], pendingCount: 0, ptsToday: 0 };
+}
+
+function writeDailyFlashcardLog(log) {
+  try {
+    localStorage.setItem(
+      FLASHCARD_DAILY_KEY,
+      JSON.stringify({
+        date: log.date || getTodayIso(),
+        creditedCards: (Array.isArray(log.creditedCards) ? log.creditedCards : []).slice(-400),
+        pendingCount: Math.max(0, Math.floor(Number(log.pendingCount) || 0)),
+        ptsToday: Math.max(0, Math.floor(Number(log.ptsToday) || 0)),
+      }),
+    );
+  } catch (_) {}
+}
+
+function normalizeFlashcardKey(unitId = '', cardKey = '') {
+  const u = String(unitId || 'unit').trim().toLowerCase().slice(0, 40);
+  const k = String(cardKey || '')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase()
+    .slice(0, 120);
+  return k ? `${u}::${k}` : '';
 }
 
 function readDailyStudyLog() {
@@ -110,7 +172,7 @@ function computeExpectedRetrievalPts(mode = 'quiz', accuracy = 100, total = 5, r
   const req = Math.max(0, Math.round(Number(requestedPts) || 0));
   if (m === 'local_catchup') return Math.max(5, Math.min(45, req || 15));
   if (m === 'arcade' || m === 'escape_room') return Math.max(10, Math.min(30, req || 20));
-  if (m === 'flashcards') return total >= 10 ? 20 : 15;
+  if (m === 'flashcards') return FLASHCARD_PTS_PER_BATCH;
   if (accuracy >= 95) return Math.max(25, Math.min(30, req || 25));
   if (accuracy >= 80) return Math.max(20, Math.min(25, req || 20));
   if (accuracy >= 60) return Math.max(15, Math.min(20, req || 15));
@@ -121,6 +183,23 @@ async function postRetrievalSessionToCloud(passport, session) {
   if (isLocalDevWithoutFunctions()) {
     const log = readDailyRetrievalLog();
     const arcadeMode = isArcadeRetrievalMode(session.mode);
+    const flashcardMode = isFlashcardRetrievalMode(session.mode);
+    const nowMs = Date.now();
+    if (session.mode !== 'local_catchup' && nowMs - Number(log.lastSubmitAt || 0) < CLIENT_SUBMIT_COOLDOWN_MS) {
+      return {
+        ok: true,
+        cooldown: true,
+        grantedPts: 0,
+        grantedHousePts: 0,
+        isArcadeMode: arcadeMode,
+        isFlashcardMode: flashcardMode,
+        dailyTotal: arcadeMode
+          ? log.arcadePtsToday
+          : flashcardMode
+            ? log.flashcardPtsToday
+            : log.quizPtsToday,
+      };
+    }
     const expected = computeExpectedRetrievalPts(
       session.mode,
       session.accuracy,
@@ -136,6 +215,12 @@ async function postRetrievalSessionToCloud(passport, session) {
       grantedPts = Math.min(expected, rem);
       dailyCapped = rem <= 0;
       log.arcadePtsToday += grantedPts;
+    } else if (flashcardMode) {
+      const remFc = Math.max(0, DAILY_FLASHCARD_CAP - log.flashcardPtsToday);
+      grantedPts = Math.min(expected, remFc);
+      dailyCapped = remFc <= 0;
+      log.flashcardPtsToday += grantedPts;
+      log.quizPtsToday += grantedPts;
     } else if (log.quizPtsToday < DAILY_QUIZ_FULL_CAP) {
       const remFull = DAILY_QUIZ_FULL_CAP - log.quizPtsToday;
       grantedPts = Math.min(expected, Math.max(10, remFull));
@@ -154,6 +239,7 @@ async function postRetrievalSessionToCloud(passport, session) {
     const nextCombined = log.quizPtsToday + log.arcadePtsToday;
     const grantedHousePts = Math.max(0, Math.floor(nextCombined / 60) - Math.floor(prevCombined / 60));
     log.ptsToday = nextCombined;
+    if (grantedPts > 0) log.lastSubmitAt = nowMs;
     writeDailyRetrievalLog(log);
     if (grantedPts > 0) {
       upsertLocalSchoolMirror({
@@ -172,8 +258,13 @@ async function postRetrievalSessionToCloud(passport, session) {
       grantedHousePts,
       dailyCapped,
       isArcadeMode: arcadeMode,
+      isFlashcardMode: flashcardMode,
       isRepetitionBonus,
-      dailyTotal: arcadeMode ? log.arcadePtsToday : log.quizPtsToday,
+      dailyTotal: arcadeMode
+        ? log.arcadePtsToday
+        : flashcardMode
+          ? log.flashcardPtsToday
+          : log.quizPtsToday,
     };
   }
 
@@ -215,20 +306,26 @@ async function postRetrievalSessionToCloud(passport, session) {
     const log = readDailyRetrievalLog();
     if (typeof data.quizPtsToday === 'number') log.quizPtsToday = data.quizPtsToday;
     if (typeof data.arcadePtsToday === 'number') log.arcadePtsToday = data.arcadePtsToday;
+    if (typeof data.flashcardPtsToday === 'number') log.flashcardPtsToday = data.flashcardPtsToday;
     if (typeof data.dailyTotal === 'number') {
       log.ptsToday =
         typeof data.quizPtsToday === 'number'
           ? data.quizPtsToday + (data.arcadePtsToday || 0)
           : data.dailyTotal;
     }
+    if (Number(data.grantedPts) > 0) {
+      log.lastSubmitAt = Date.now();
+    }
     writeDailyRetrievalLog(log);
     return {
       ok: true,
       duplicate: Boolean(data.duplicate),
+      cooldown: Boolean(data.cooldown),
       grantedPts: Number(data.grantedPts) || 0,
       grantedHousePts: Number(data.grantedHousePts) || 0,
       dailyCapped: Boolean(data.dailyCapped),
       isArcadeMode: Boolean(data.isArcadeMode ?? isArcadeRetrievalMode(session.mode)),
+      isFlashcardMode: Boolean(data.isFlashcardMode ?? isFlashcardRetrievalMode(session.mode)),
       isRepetitionBonus: Boolean(data.isRepetitionBonus),
       dailyTotal: Number(data.dailyTotal) || log.quizPtsToday,
     };
@@ -604,6 +701,7 @@ function showRetrievalXpToast({
   dailyCapped = false,
   dailyTotal = 0,
   isArcadeMode = false,
+  isFlashcardMode = false,
   isRepetitionBonus = false,
   hasPassport = false,
   queuedPts = 0,
@@ -618,11 +716,17 @@ function showRetrievalXpToast({
     return;
   }
   if (dailyCapped || grantedPts <= 0) {
-    if (isArcadeMode) {
+    if (isFlashcardMode) {
+      showRankingsSyncToast({
+        icon: '🃏',
+        headline: `Flashcard XP Cap Reached (${DAILY_FLASHCARD_CAP}/${DAILY_FLASHCARD_CAP} Pts Today)`,
+        subline: 'Switch to Quick Quiz, Gap Fill or Term Match to keep earning full Academic Points!',
+      });
+    } else if (isArcadeMode) {
       showRankingsSyncToast({
         icon: '🕹️',
         headline: `Arcade Cap Reached (${DAILY_ARCADE_CAP}/${DAILY_ARCADE_CAP} Pts Today)`,
-        subline: 'Practise Quizzes, Flashcards or explore Lessons to keep earning Academic Points!',
+        subline: 'Practise Quizzes, Gap Fill or explore Lessons to keep earning Academic Points!',
       });
     } else {
       showRankingsSyncToast({
@@ -641,11 +745,13 @@ function showRetrievalXpToast({
     });
     return;
   }
-  const baseSub = isArcadeMode
-    ? `Auto-banked to School Rankings (${dailyTotal}/${DAILY_ARCADE_CAP} Arcade pts today)`
-    : `Auto-banked to School Rankings (${dailyTotal}/${DAILY_QUIZ_FULL_CAP} full-rate Quiz pts today, then +10/round)`;
+  const baseSub = isFlashcardMode
+    ? `Flashcards banked to School Rankings (${dailyTotal}/${DAILY_FLASHCARD_CAP} Flashcard pts today)`
+    : isArcadeMode
+      ? `Auto-banked to School Rankings (${dailyTotal}/${DAILY_ARCADE_CAP} Arcade pts today)`
+      : `Auto-banked to School Rankings (${dailyTotal}/${DAILY_QUIZ_FULL_CAP} full-rate Quiz pts today, then +10/round)`;
   showRankingsSyncToast({
-    icon: '🏆',
+    icon: isFlashcardMode ? '🃏' : '🏆',
     headline: `🧠 +${grantedPts} Academic Pts${grantedHousePts > 0 ? ` & +${grantedHousePts} House Pt` : ''}!`,
     subline: overtakeNote || baseSub,
     durationMs: overtakeNote ? 5600 : 4200,
@@ -678,6 +784,7 @@ export async function recordRetrievalXp({
     sessionId: `rq_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
   };
 
+  const flashcardMode = isFlashcardRetrievalMode(session.mode);
   const expectedPts = computeExpectedRetrievalPts(
     session.mode,
     cleanAcc,
@@ -685,15 +792,24 @@ export async function recordRetrievalXp({
     cleanReqPts,
   );
 
-  if (alsoAwardLocalXp) {
-    try {
-      awardXp({
-        amount: expectedPts,
-        source: session.mode,
-        unitId: session.unitId,
-        skipCloudSync: true,
-      });
-    } catch (_) {}
+  // Client-side pre-flight anti-spam guard for cooldowns & daily flashcard cap
+  const preLog = readDailyRetrievalLog();
+  const nowMs = Date.now();
+  if (
+    session.mode !== 'local_catchup' &&
+    nowMs - Number(preLog.lastSubmitAt || 0) < CLIENT_SUBMIT_COOLDOWN_MS
+  ) {
+    return { ok: true, cooldown: true, grantedPts: 0 };
+  }
+  if (flashcardMode && preLog.flashcardPtsToday >= DAILY_FLASHCARD_CAP) {
+    showRetrievalXpToast({
+      hasPassport: true,
+      grantedPts: 0,
+      dailyCapped: true,
+      dailyTotal: preLog.flashcardPtsToday,
+      isFlashcardMode: true,
+    });
+    return { ok: true, dailyCapped: true, grantedPts: 0, isFlashcardMode: true };
   }
 
   const passport = loadUnifiedPupilPassport();
@@ -701,18 +817,55 @@ export async function recordRetrievalXp({
 
   if (!hasPassport) {
     const log = readDailyRetrievalLog();
+    const grantedLocal = flashcardMode
+      ? Math.min(expectedPts, Math.max(0, DAILY_FLASHCARD_CAP - log.flashcardPtsToday))
+      : expectedPts;
+    if (grantedLocal <= 0) {
+      showRetrievalXpToast({
+        hasPassport: true,
+        grantedPts: 0,
+        dailyCapped: true,
+        dailyTotal: log.flashcardPtsToday,
+        isFlashcardMode: flashcardMode,
+      });
+      return { ok: true, dailyCapped: true, grantedPts: 0, isFlashcardMode: flashcardMode };
+    }
+    log.lastSubmitAt = nowMs;
+    if (flashcardMode) {
+      log.flashcardPtsToday += grantedLocal;
+    }
     if (log.pendingCloud.length < 10) {
       log.pendingCloud.push(session);
-      writeDailyRetrievalLog(log);
     }
-    showRetrievalXpToast({ hasPassport: false, queuedPts: expectedPts });
-    return { ok: true, queued: true, queuedPts: expectedPts };
+    writeDailyRetrievalLog(log);
+    if (alsoAwardLocalXp) {
+      try {
+        awardXp({
+          amount: grantedLocal,
+          source: session.mode,
+          unitId: session.unitId,
+          skipCloudSync: true,
+        });
+      } catch (_) {}
+    }
+    showRetrievalXpToast({ hasPassport: false, queuedPts: grantedLocal });
+    return { ok: true, queued: true, queuedPts: grantedLocal, grantedPts: grantedLocal };
   }
 
   const prevStanding = snapshotAcademicStanding(passport.callsign);
   const res = await postRetrievalSessionToCloud(passport, session);
   if (res.ok) {
-    if (!res.duplicate) {
+    if (!res.duplicate && !res.cooldown) {
+      if (alsoAwardLocalXp && res.grantedPts > 0) {
+        try {
+          awardXp({
+            amount: res.grantedPts,
+            source: session.mode,
+            unitId: session.unitId,
+            skipCloudSync: true,
+          });
+        } catch (_) {}
+      }
       const overtakeNote = res.grantedPts > 0 ? await computeRivalOvertakeNote(prevStanding, passport.callsign) : '';
       showRetrievalXpToast({
         hasPassport: true,
@@ -721,6 +874,7 @@ export async function recordRetrievalXp({
         dailyCapped: res.dailyCapped,
         dailyTotal: res.dailyTotal,
         isArcadeMode: res.isArcadeMode,
+        isFlashcardMode: res.isFlashcardMode,
         isRepetitionBonus: res.isRepetitionBonus,
         overtakeNote,
       });
@@ -730,12 +884,161 @@ export async function recordRetrievalXp({
 
   if (res.networkError) {
     const log = readDailyRetrievalLog();
-    if (log.pendingCloud.length < 10) {
-      log.pendingCloud.push(session);
+    const grantedOffline = flashcardMode
+      ? Math.min(expectedPts, Math.max(0, DAILY_FLASHCARD_CAP - log.flashcardPtsToday))
+      : expectedPts;
+    if (grantedOffline > 0) {
+      log.lastSubmitAt = nowMs;
+      if (flashcardMode) log.flashcardPtsToday += grantedOffline;
+      if (log.pendingCloud.length < 10) {
+        log.pendingCloud.push(session);
+      }
       writeDailyRetrievalLog(log);
+      if (alsoAwardLocalXp) {
+        try {
+          awardXp({
+            amount: grantedOffline,
+            source: session.mode,
+            unitId: session.unitId,
+            skipCloudSync: true,
+          });
+        } catch (_) {}
+      }
     }
   }
   return res;
+}
+
+/**
+ * Anti-spam flashcard mastery gate shared by Desktop Self-Quiz, Mobile Quiz Arena,
+ * and Quiz Zone Flashcard Frenzy.
+ *
+ * Prevents spamming 'Mastered' / 'Got It' for XP by enforcing:
+ * 1. Flip-first verification (must reveal answer before rating).
+ * 2. Minimum active-recall dwell time (>= 2.0s on card, >= 0.6s after flip).
+ * 3. Daily unique-card deduplication (Reset/Shuffle/Toggle cannot re-farm same cards).
+ * 4. Shared daily Flashcard XP cap (40 pts/day = 4 batches of 5 genuine cards).
+ */
+export function recordFlashcardCardMastery({
+  unitId = '',
+  cardKey = '',
+  hasFlipped = false,
+  cardShownAt = 0,
+  cardFlippedAt = 0,
+  flushDeck = false,
+  minFlushCards = 3,
+} = {}) {
+  const fcLog = readDailyFlashcardLog();
+  const retLog = readDailyRetrievalLog();
+  const effectivePtsToday = Math.max(fcLog.ptsToday, retLog.flashcardPtsToday);
+  if (effectivePtsToday >= DAILY_FLASHCARD_CAP) {
+    return {
+      countedForXp: false,
+      reason: 'daily_cap_reached',
+      batchAwarded: false,
+      awardedPts: 0,
+      dailyCapped: true,
+      dailyPts: effectivePtsToday,
+      dailyCap: DAILY_FLASHCARD_CAP,
+      pendingCount: fcLog.pendingCount,
+      batchSize: FLASHCARD_BATCH_SIZE,
+    };
+  }
+
+  let countedForXp = false;
+  let reason = 'ok';
+
+  if (cardKey) {
+    const now = Date.now();
+    const totalMs = cardShownAt > 0 ? now - cardShownAt : 0;
+    const afterFlipMs = cardFlippedAt > 0 ? now - cardFlippedAt : 0;
+    const normKey = normalizeFlashcardKey(unitId, cardKey);
+
+    if (!hasFlipped) {
+      reason = 'not_flipped';
+    } else if (totalMs < FLASHCARD_MIN_CARD_MS || afterFlipMs < FLASHCARD_MIN_AFTER_FLIP_MS) {
+      reason = 'too_fast';
+    } else if (!normKey || fcLog.creditedCards.includes(normKey)) {
+      reason = 'already_credited_today';
+    } else {
+      fcLog.creditedCards.push(normKey);
+      fcLog.pendingCount += 1;
+      countedForXp = true;
+    }
+  }
+
+  const shouldAwardBatch =
+    fcLog.pendingCount >= FLASHCARD_BATCH_SIZE ||
+    (flushDeck && fcLog.pendingCount >= Math.max(1, minFlushCards));
+
+  let batchAwarded = false;
+  let awardedPts = 0;
+
+  if (shouldAwardBatch) {
+    const remPts = Math.max(0, DAILY_FLASHCARD_CAP - effectivePtsToday);
+    const batchPts = Math.min(FLASHCARD_PTS_PER_BATCH, remPts);
+    const batchCount = fcLog.pendingCount;
+    if (batchPts > 0) {
+      // Only consume batch & fire XP if outside the 20s cooldown; otherwise keep cards banked for the next eligible card
+      const sinceLast = Date.now() - Number(retLog.lastSubmitAt || 0);
+      if (sinceLast >= CLIENT_SUBMIT_COOLDOWN_MS) {
+        fcLog.pendingCount = 0;
+        fcLog.ptsToday = effectivePtsToday + batchPts;
+        batchAwarded = true;
+        awardedPts = batchPts;
+        writeDailyFlashcardLog(fcLog);
+        recordRetrievalXp({
+          mode: 'flashcards',
+          accuracy: 100,
+          score: batchCount,
+          total: batchCount,
+          requestedPts: batchPts,
+          unitId,
+          alsoAwardLocalXp: true,
+        });
+        return {
+          countedForXp,
+          reason: countedForXp ? 'batch_awarded' : reason,
+          batchAwarded: true,
+          awardedPts: batchPts,
+          dailyCapped: fcLog.ptsToday >= DAILY_FLASHCARD_CAP,
+          dailyPts: fcLog.ptsToday,
+          dailyCap: DAILY_FLASHCARD_CAP,
+          pendingCount: 0,
+          batchSize: FLASHCARD_BATCH_SIZE,
+        };
+      } else {
+        reason = countedForXp ? 'cooldown_queued' : reason;
+      }
+    }
+  }
+
+  writeDailyFlashcardLog(fcLog);
+  return {
+    countedForXp,
+    reason,
+    batchAwarded,
+    awardedPts,
+    dailyCapped: effectivePtsToday >= DAILY_FLASHCARD_CAP,
+    dailyPts: effectivePtsToday,
+    dailyCap: DAILY_FLASHCARD_CAP,
+    pendingCount: fcLog.pendingCount,
+    batchSize: FLASHCARD_BATCH_SIZE,
+  };
+}
+
+export function getFlashcardDailyXpStatus() {
+  const fcLog = readDailyFlashcardLog();
+  const retLog = readDailyRetrievalLog();
+  const ptsToday = Math.max(fcLog.ptsToday, retLog.flashcardPtsToday);
+  return {
+    ptsToday,
+    cap: DAILY_FLASHCARD_CAP,
+    remainingPts: Math.max(0, DAILY_FLASHCARD_CAP - ptsToday),
+    pendingCount: fcLog.pendingCount,
+    batchSize: FLASHCARD_BATCH_SIZE,
+    dailyCapped: ptsToday >= DAILY_FLASHCARD_CAP,
+  };
 }
 
 /**
@@ -997,6 +1300,8 @@ export function initStudyXpTracker() {
   window._hhStudyXpTrackerAttached = true;
   window.hhFlushPendingStudyXp = flushPendingStudyXpToCloud;
   window.hhRecordRetrievalXp = recordRetrievalXp;
+  window.hhRecordFlashcardMastery = recordFlashcardCardMastery;
+  window.hhGetFlashcardXpStatus = getFlashcardDailyXpStatus;
   window.hhRecordLiteraryCompanionXp = recordLiteraryCompanionXp;
 
   // 1. Bridge all local `awardXp()` events (Arcade, Escape Rooms, Solo Do Now, Exam Practice) to Cloud Rankings

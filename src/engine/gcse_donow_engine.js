@@ -1539,17 +1539,23 @@ export function renderSoloQuizStageHTML(soloState, options = {}) {
 
   // End-of-Round Revision Receipt Summary Card
   if (soloState.cursor >= soloState.queue.length) {
-    if (!soloState._xpAwarded && typeof window !== 'undefined') {
+    const finishTs = soloState.finishedAt || Date.now();
+    const elapsedMs = Math.max(0, finishTs - (soloState.startedAt || finishTs));
+    if (
+      !soloState._xpAwarded &&
+      typeof window !== 'undefined' &&
+      soloState.firstTryCorrect >= 1 &&
+      elapsedMs >= 4000
+    ) {
       soloState._xpAwarded = true;
       window.hhAwardXp?.({
-        amount: Math.max(10, soloState.firstTryCorrect * 4),
+        amount: Math.min(25, Math.max(10, soloState.firstTryCorrect * 4)),
         source: 'solo_recall',
         unitId,
         lessonId: soloState.lessonId || '',
       });
     }
-    const finishTs = soloState.finishedAt || Date.now();
-    const elapsedStr = formatSoloElapsed(finishTs - (soloState.startedAt || finishTs));
+    const elapsedStr = formatSoloElapsed(elapsedMs);
     const pct = totalInitial > 0 ? Math.round((soloState.firstTryCorrect / totalInitial) * 100) : 100;
     const missedCount = soloState.firstTryMissedIndices.length;
     const completedDate = new Date(finishTs);

@@ -9,7 +9,7 @@ import {
   awardXp,
   renderShareableReceiptHTML,
 } from './mobile_gamification.js';
-import { recordRetrievalXp } from './engine/study_xp_tracker.js';
+import { recordRetrievalXp, recordFlashcardCardMastery } from './engine/study_xp_tracker.js';
 import './mobile_quiz_arena.css';
 import { state } from './state.js';
 import {
@@ -544,6 +544,10 @@ function buildFlashcardsDeck(unitId, unitData, lessonScope = 'all') {
     gotItCount: 0,
     stillLearningCount: 0,
     flipped: false,
+    hasFlippedCurrent: false,
+    cardShownAt: Date.now(),
+    cardFlippedAt: 0,
+    nudgeMsg: '',
     finished: false,
     xpAwarded: 0,
   };
@@ -1400,26 +1404,6 @@ function renderFlashcardsStage(rootEl) {
   }
 
   if (fc.finished || fc.queue.length === 0) {
-    if (!fc.xpAwarded) {
-      fc.xpAwarded = 20;
-      awardXp({
-        amount: 20,
-        source: 'quiz',
-        unitId: arenaSession.unitId,
-        lessonId: getScopedLessonId(),
-        skipCloudSync: true,
-      });
-      if (fc.totalInitial >= 1) {
-        recordRetrievalXp({
-          mode: 'flashcards',
-          accuracy: 100,
-          score: fc.totalInitial,
-          total: fc.totalInitial,
-          requestedPts: 20,
-          unitId: arenaSession.unitId,
-        });
-      }
-    }
     stageEl.innerHTML = renderShareableReceiptHTML({
       title: '\uD83C\uDCCF Flashcard Deck Mastered!',
       subtitle: `${fc.totalInitial} cards secured`,
@@ -1442,6 +1426,7 @@ function renderFlashcardsStage(rootEl) {
   const currentCard = fc.queue[0];
   const progressPct = Math.round((fc.gotItCount / Math.max(1, fc.totalInitial)) * 100);
   const gSummary = getGamificationSummary();
+  const ratingUnlocked = Boolean(fc.hasFlippedCurrent);
 
   stageEl.innerHTML = `
     <div class="hh-mqa-card">
@@ -1477,15 +1462,21 @@ function renderFlashcardsStage(rootEl) {
         </div>
 
         <div class="hh-mqa-fc-hint">
-          ${fc.flipped ? 'Tap card to view term' : 'Tap card to flip'}
+          ${
+            fc.nudgeMsg
+              ? escapeHtml(fc.nudgeMsg)
+              : fc.flipped
+                ? 'Tap card to view term'
+                : 'Tap card to flip & unlock rating'
+          }
         </div>
       </div>
 
       <div class="hh-mqa-fc-actions">
-        <button type="button" class="hh-mqa-fc-btn learning" id="hh-mqa-fc-again">
+        <button type="button" class="hh-mqa-fc-btn learning" id="hh-mqa-fc-again" ${ratingUnlocked ? '' : 'disabled style="opacity:0.45;cursor:not-allowed;"'}>
           <span>Still Learning</span>
         </button>
-        <button type="button" class="hh-mqa-fc-btn gotit" id="hh-mqa-fc-gotit">
+        <button type="button" class="hh-mqa-fc-btn gotit" id="hh-mqa-fc-gotit" ${ratingUnlocked ? '' : 'disabled style="opacity:0.45;cursor:not-allowed;"'}>
           <span>Got It \u2713</span>
         </button>
       </div>
@@ -1499,10 +1490,16 @@ function renderFlashcardsStage(rootEl) {
 
   stageEl.querySelector('#hh-mqa-fc-card')?.addEventListener('click', () => {
     fc.flipped = !fc.flipped;
+    if (fc.flipped && !fc.hasFlippedCurrent) {
+      fc.hasFlippedCurrent = true;
+      fc.cardFlippedAt = Date.now();
+      fc.nudgeMsg = '';
+    }
     renderFlashcardsStage(rootEl);
   });
 
   stageEl.querySelector('#hh-mqa-fc-again')?.addEventListener('click', () => {
+    if (!fc.hasFlippedCurrent) return;
     const card = fc.queue.shift();
     if (card) {
       const insertAt = Math.min(fc.queue.length, 3);
@@ -1510,13 +1507,38 @@ function renderFlashcardsStage(rootEl) {
     }
     fc.stillLearningCount += 1;
     fc.flipped = false;
+    fc.hasFlippedCurrent = false;
+    fc.cardShownAt = Date.now();
+    fc.cardFlippedAt = 0;
+    fc.nudgeMsg = '';
     renderFlashcardsStage(rootEl);
   });
 
   stageEl.querySelector('#hh-mqa-fc-gotit')?.addEventListener('click', () => {
+    if (!fc.hasFlippedCurrent) return;
+    const isLastCard = fc.queue.length === 1;
+    const xpRes = recordFlashcardCardMastery({
+      unitId: arenaSession.unitId,
+      cardKey: `${currentCard.front || ''}||${currentCard.back || ''}`,
+      hasFlipped: fc.hasFlippedCurrent,
+      cardShownAt: fc.cardShownAt,
+      cardFlippedAt: fc.cardFlippedAt,
+      flushDeck: isLastCard,
+      minFlushCards: 3,
+    });
+    if (xpRes?.awardedPts > 0) {
+      fc.xpAwarded += xpRes.awardedPts;
+    }
+    fc.nudgeMsg =
+      xpRes?.reason === 'too_fast'
+        ? 'Read & check each card carefully for XP to count'
+        : '';
     fc.queue.shift();
     fc.gotItCount += 1;
     fc.flipped = false;
+    fc.hasFlippedCurrent = false;
+    fc.cardShownAt = Date.now();
+    fc.cardFlippedAt = 0;
     if (fc.queue.length === 0) {
       fc.finished = true;
     }

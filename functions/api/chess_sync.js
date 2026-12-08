@@ -4757,7 +4757,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const DAILY_QUIZ_FULL_CAP = 300;
       const DAILY_QUIZ_SAFETY_MAX = 600;
       const DAILY_ARCADE_CAP = 120;
+      const DAILY_FLASHCARD_CAP = 40;
       const isArcadeMode = mode === 'arcade' || mode === 'escape_room';
+      const isFlashcardMode = mode === 'flashcards';
 
       const board = await readAndNormalizeSchoolBoard();
       const todayKey = new Date().toISOString().slice(0, 10);
@@ -4768,13 +4770,22 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       }
 
       const daySlotKey = `${todayKey}:${callsign.toLowerCase()}`;
-      const prevRec = rawLedger[daySlotKey] || { pts: 0, quizPts: 0, arcadePts: 0, sessions: [], lastSubmitAt: 0, recentDevices: [] };
+      const prevRec = rawLedger[daySlotKey] || {
+        pts: 0,
+        quizPts: 0,
+        arcadePts: 0,
+        flashcardPts: 0,
+        sessions: [],
+        lastSubmitAt: 0,
+        recentDevices: [],
+      };
       const seenSessions = Array.isArray(prevRec.sessions) ? [...prevRec.sessions] : [];
       const prevQuizPts =
         typeof prevRec.quizPts === 'number'
           ? Math.max(0, prevRec.quizPts)
           : Math.max(0, Number(prevRec.pts) || 0);
       const prevArcadePts = Math.max(0, Number(prevRec.arcadePts) || 0);
+      const prevFlashcardPts = Math.max(0, Number(prevRec.flashcardPts) || 0);
       const prevCombinedPts = prevQuizPts + prevArcadePts;
 
       // 20-second cooldown between quiz submissions to stop rapid/simultaneous multi-device farming
@@ -4787,9 +4798,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
             grantedPts: 0,
             grantedHousePts: 0,
             isArcadeMode,
+            isFlashcardMode,
             quizPtsToday: prevQuizPts,
             arcadePtsToday: prevArcadePts,
-            dailyTotal: isArcadeMode ? prevArcadePts : prevQuizPts,
+            flashcardPtsToday: prevFlashcardPts,
+            dailyTotal: isArcadeMode
+              ? prevArcadePts
+              : isFlashcardMode
+                ? prevFlashcardPts
+                : prevQuizPts,
           }),
           { status: 200, headers: secHeaders },
         );
@@ -4827,8 +4844,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         basePts = Math.max(5, Math.min(45, requestedPts || 15));
       } else if (isArcadeMode) {
         basePts = Math.max(10, Math.min(30, requestedPts || 20));
-      } else if (mode === 'flashcards') {
-        basePts = totalItems >= 10 ? 20 : 15;
+      } else if (isFlashcardMode) {
+        basePts = 10;
       } else if (accuracy >= 95) {
         basePts = Math.max(25, Math.min(30, requestedPts || 25));
       } else if (accuracy >= 80) {
@@ -4844,12 +4861,20 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       let isRepetitionBonus = false;
       let nextQuizPts = prevQuizPts;
       let nextArcadePts = prevArcadePts;
+      let nextFlashcardPts = prevFlashcardPts;
 
       if (isArcadeMode) {
         const remArcade = Math.max(0, DAILY_ARCADE_CAP - prevArcadePts);
         grantedPts = Math.min(basePts, remArcade);
         dailyCapped = remArcade <= 0;
         nextArcadePts = prevArcadePts + grantedPts;
+      } else if (isFlashcardMode) {
+        const remFc = Math.max(0, DAILY_FLASHCARD_CAP - prevFlashcardPts);
+        const remSafety = Math.max(0, DAILY_QUIZ_SAFETY_MAX - prevQuizPts);
+        grantedPts = Math.min(basePts, remFc, remSafety);
+        dailyCapped = remFc <= 0 || remSafety <= 0;
+        nextFlashcardPts = prevFlashcardPts + grantedPts;
+        nextQuizPts = prevQuizPts + grantedPts;
       } else if (prevQuizPts < DAILY_QUIZ_FULL_CAP) {
         const remFull = DAILY_QUIZ_FULL_CAP - prevQuizPts;
         grantedPts = Math.min(basePts, Math.max(10, remFull));
@@ -4865,7 +4890,11 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       }
 
       const nextCombinedPts = nextQuizPts + nextArcadePts;
-      const nextBucketTotal = isArcadeMode ? nextArcadePts : nextQuizPts;
+      const nextBucketTotal = isArcadeMode
+        ? nextArcadePts
+        : isFlashcardMode
+          ? nextFlashcardPts
+          : nextQuizPts;
 
       // Award +1 House Point at every 60 pts combined daily retrieval milestone
       const prevHouseMilestones = Math.floor(prevCombinedPts / 60);
@@ -4877,6 +4906,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         pts: nextCombinedPts,
         quizPts: nextQuizPts,
         arcadePts: nextArcadePts,
+        flashcardPts: nextFlashcardPts,
         sessions: seenSessions.slice(-70),
         lastSubmitAt: nowMs,
         recentDevices: recentDevices.slice(-5),
@@ -4909,11 +4939,17 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           grantedHousePts,
           dailyCapped,
           isArcadeMode,
+          isFlashcardMode,
           isRepetitionBonus,
           quizPtsToday: nextQuizPts,
           arcadePtsToday: nextArcadePts,
+          flashcardPtsToday: nextFlashcardPts,
           dailyTotal: nextBucketTotal,
-          dailyCap: isArcadeMode ? DAILY_ARCADE_CAP : DAILY_QUIZ_FULL_CAP,
+          dailyCap: isArcadeMode
+            ? DAILY_ARCADE_CAP
+            : isFlashcardMode
+              ? DAILY_FLASHCARD_CAP
+              : DAILY_QUIZ_FULL_CAP,
           academicYear: syncRes.board.academicYear,
           weekKey: syncRes.board.weekKey,
           chessClaimWindowUntil: Number(syncRes.board.chessClaimWindowUntil || 0),

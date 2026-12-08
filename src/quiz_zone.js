@@ -7,7 +7,7 @@ import {
   generateQuestionId,
 } from './storage.js';
 import { state } from './state.js';
-import { recordRetrievalXp } from './engine/study_xp_tracker.js';
+import { recordRetrievalXp, recordFlashcardCardMastery } from './engine/study_xp_tracker.js';
 
 export function renderQuizZone(container, unitData) {
   // --- 1. DATA PREPARATION ---
@@ -1058,12 +1058,15 @@ export function renderQuizZone(container, unitData) {
       const flashcardContainer = uiContainer.querySelector('#flashcard-container');
       const actions = uiContainer.querySelector('#flashcard-actions');
       let flipped = false;
+      const cardShownAt = Date.now();
+      let cardFlippedAt = 0;
 
       flashcardContainer.addEventListener('click', () => {
         if (!flipped) {
           flashcardInner.style.transform = 'rotateY(180deg)';
           actions.style.display = 'flex';
           flipped = true;
+          cardFlippedAt = Date.now();
         }
       });
 
@@ -1073,6 +1076,13 @@ export function renderQuizZone(container, unitData) {
           updateLeitnerBox(q.id, false);
           saveProgress();
           recordQuestionResult(q.id, false, q, curUnit);
+        }
+        if (currentIndex === sessionQuestions.length - 1) {
+          recordFlashcardCardMastery({
+            unitId: curUnit,
+            flushDeck: true,
+            minFlushCards: 3,
+          });
         }
         currentIndex++;
         renderCard();
@@ -1085,23 +1095,21 @@ export function renderQuizZone(container, unitData) {
           saveProgress();
           recordQuestionResult(q.id, true, q, curUnit);
         }
+        recordFlashcardCardMastery({
+          unitId: curUnit,
+          cardKey: `${q.q || ''}||${q.a || ''}`,
+          hasFlipped: flipped,
+          cardShownAt,
+          cardFlippedAt,
+          flushDeck: currentIndex === sessionQuestions.length - 1,
+          minFlushCards: 3,
+        });
         currentIndex++;
         renderCard();
       });
     }
 
     function renderFlashcardResults() {
-      if (sessionQuestions.length >= 1) {
-        recordRetrievalXp({
-          mode: 'flashcards',
-          accuracy: 100,
-          score: sessionQuestions.length,
-          total: sessionQuestions.length,
-          requestedPts: sessionQuestions.length >= 10 ? 20 : 15,
-          unitId: curUnit,
-          alsoAwardLocalXp: true,
-        });
-      }
       let resHtml = `
                 <div style="background: white; border-radius: 12px; padding: 40px 30px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); text-align: center;">
                     <div style="font-size: 4rem; color: #f59e0b; margin-bottom: 10px;"><i class="fa-solid fa-bolt"></i></div>
