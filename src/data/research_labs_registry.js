@@ -294,12 +294,12 @@ export const RESEARCH_LABS_GLOBAL_CHANGELOG = [
   {
     date: 'Dec 2026',
     tag: 'Open R&D System',
-    note: 'Standardised all 5 labs onto a single 3-stage lifecycle (Early Prototype → Classroom Trial → Graduating) with collapsed Research & Build Logs and live staff D1 telemetry.',
+    note: 'Standardised active Research Labs onto a single 3-stage lifecycle (Early Prototype → Classroom Trial → Graduating) with collapsed Research & Build Logs and live staff D1 telemetry.',
   },
   {
     date: 'Dec 2026',
-    tag: 'Escape Rooms & Story Prototypes',
-    note: 'Upgraded Mary, Queen of Scots to v4 (3-tier scaffolding + self-debrief), restored 41 Courtyard of Two Keys scenes with an Archival toggle and zero XP, and added tone & balance feedback tags.',
+    tag: 'History Escape Rooms',
+    note: 'Upgraded Mary, Queen of Scots to v4 (3-tier scaffolding + self-debrief) across History Escape Rooms.',
   },
   {
     date: 'Dec 2026',
