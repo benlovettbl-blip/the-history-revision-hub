@@ -880,15 +880,37 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
 
         const isOfflineReady = savedOfflineSet.has(uId);
         const rawThumb = liveUnit.homepage_background || liveUnit.cover_image || '';
-        const thumbUrl = rawThumb ? getAssetUrl(rawThumb, uId) : '';
-        const thumbPos = liveUnit.cover_image_position || 'center 24%';
-        const thumbHtml = thumbUrl
+        const fullThumbUrl = rawThumb ? getAssetUrl(rawThumb, uId) : '';
+        const thumbUrl = fullThumbUrl ? getAssetUrl(`/images/thumbs/${uId}.webp`, uId) : '';
+        const pinnedPositionFallbacks = {
+          the_shoah: 'center 20%',
+          monarchy_religion_power: 'center 12%',
+          first_british_empire: 'center 35%',
+          medieval_england: 'center 30%',
+          eee: 'center 10%',
+          crime_punishment: '24% 38%',
+          edexcel_medicine: 'center 22%',
+          cme_new: 'center 18%',
+          great_war: 'center 52%',
+          great_war_part2: 'center 25%',
+          australia: 'center 70%',
+          weimar_nazi_germany: 'center 20%',
+          russia_soviet_union: 'center 25%',
+          usa: 'center 22%',
+          cold_war: 'center 25%',
+          post_war_britain: 'center 20%',
+          ks2_crime_and_punishment: '24% 38%',
+        };
+        const rawThumbPos = liveUnit.cover_image_position || pinnedPositionFallbacks[uId] || 'center 22%';
+        const thumbPos = String(rawThumbPos).replace(/\bcentre\b/gi, 'center');
+        const thumbHtml = fullThumbUrl
           ? `<div class="hh-pinned-thumb" aria-hidden="true">
-               <img src="${escapeHtml(thumbUrl)}" alt="" loading="lazy" decoding="async" style="object-position: ${escapeHtml(thumbPos)};" />
+               <img class="hh-pinned-thumb-bg" src="${escapeHtml(thumbUrl)}" width="320" height="180" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHtml(fullThumbUrl)}';" style="object-position: ${escapeHtml(thumbPos)};" />
+               <img class="hh-pinned-thumb-fg" src="${escapeHtml(thumbUrl)}" width="320" height="180" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHtml(fullThumbUrl)}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${escapeHtml(thumbPos)}';}" />
              </div>`
           : '';
         return `
-          <div class="hh-pinned-card ${thumbUrl ? 'has-thumb' : ''}" data-group="${escapeHtml(meta.group)}" onclick="window.launchSubApp ? window.launchSubApp('${escapeHtml(uId)}') : window.switchView('lessons', '${escapeHtml(uId)}')">
+          <div class="hh-pinned-card ${fullThumbUrl ? 'has-thumb' : ''}" data-group="${escapeHtml(meta.group)}" onclick="window.launchSubApp ? window.launchSubApp('${escapeHtml(uId)}') : window.switchView('lessons', '${escapeHtml(uId)}')">
             ${thumbHtml}
             <div class="hh-pinned-card-body">
               <div>
@@ -919,6 +941,15 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
       })
       .join('');
 
+    const pinnedLayout =
+      pinnedIds.length === 1
+        ? 'single'
+        : pinnedIds.length === 2
+          ? 'pair'
+          : pinnedIds.length === 4
+            ? 'quad'
+            : 'multi';
+
     pinnedShelfHtml = `
       <section class="hh-pinned-shelf no-print" aria-label="My Pinned Courses">
         <div class="hh-pinned-header">
@@ -940,7 +971,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
             </button>
           </div>
         </div>
-        <div class="hh-pinned-grid">
+        <div class="hh-pinned-grid" data-pinned-count="${pinnedIds.length}" data-pinned-layout="${pinnedLayout}">
           ${cardsHtml}
         </div>
       </section>

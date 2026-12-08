@@ -422,20 +422,22 @@ export function renderDashboard() {
       the_shoah: 'center 20%',
       monarchy_religion_power: 'center 12%',
       first_british_empire: 'center 35%',
+      medieval_england: 'center 30%',
       eee: 'center 10%',
       crime_punishment: '24% 38%',
-      edexcel_medicine: 'center 32%',
-      cme_new: 'center 20%',
-      great_war_part2: 'center 18%',
+      edexcel_medicine: 'center 22%',
+      cme_new: 'center 18%',
+      great_war: 'center 52%',
+      great_war_part2: 'center 25%',
       australia: 'center 70%',
       weimar_nazi_germany: 'center 20%',
       russia_soviet_union: 'center 25%',
-      usa: 'center 25%',
+      usa: 'center 22%',
       cold_war: 'center 25%',
       post_war_britain: 'center 20%',
       ks2_crime_and_punishment: '24% 38%',
     };
-    const bgPos = unit.cover_image_position || positionFallbacks[unit.id] || 'center';
+    const bgPos = String(unit.cover_image_position || positionFallbacks[unit.id] || 'center 22%').replace(/\bcentre\b/gi, 'center');
 
     const isGcse = meta.stage === 'gcse';
     const isAqaGcse = meta.stage === 'aqa-gcse';
