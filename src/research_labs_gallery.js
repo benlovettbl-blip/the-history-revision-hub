@@ -217,6 +217,15 @@ function renderStaffTelemetryHtml(summaryData) {
     ['not_right_for_class', 'Not right'],
   ];
 
+  const labDisplayNames = {
+    'lexicon-forge': 'Lexicon Forge (Spelling Game)',
+    'evidence-audit': 'Evidence Audit',
+    'historians-cut': "Historian's Cut",
+    'cross-archive': 'Cross-Archive',
+    'escape-rooms': 'Escape Rooms',
+    'research-labs-hub': 'Research Labs Hub',
+  };
+
   const labIds = Object.keys(byLabVerdict);
   const labRowsHtml =
     labIds.length > 0
@@ -243,7 +252,7 @@ function renderStaffTelemetryHtml(summaryData) {
             return `
               <div class="hh-rlab-tele-card">
                 <div class="hh-rlab-tele-head">
-                  <strong>${escHtml(lid)}</strong>
+                  <strong>${escHtml(labDisplayNames[lid] || lid)}</strong>
                   <span>${total} signal${total === 1 ? '' : 's'}</span>
                 </div>
                 <div class="hh-rlab-tele-pills">${verdictBadges || extraLegacy || '<span class="hh-rlab-tele-muted">No verdicts yet</span>'}</div>

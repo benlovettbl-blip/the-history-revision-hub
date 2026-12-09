@@ -2713,3 +2713,49 @@ body[data-active-view='rankings'] #header-accessibility-bar {
     padding-bottom: 0 !important;
   }
 }
+
+/* ==========================================================================
+   Games Hub "NEW" Discovery Badge (Promotes Lexicon Forge / Word Builder)
+   ========================================================================== */
+#nav-global-games-hub::after,
+#nav-arcade::after {
+  content: 'NEW';
+  margin-left: auto;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  line-height: 1.25;
+  background: #fbbf24;
+  color: #1e293b;
+  flex-shrink: 0;
+}
+
+#hh-bnav-arcade {
+  position: relative;
+}
+
+#hh-bnav-arcade::after {
+  content: 'NEW';
+  position: absolute;
+  top: 2px;
+  right: 6px;
+  padding: 1px 4px;
+  border-radius: 999px;
+  font-size: 0.52rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  background: #fbbf24;
+  color: #1e293b;
+  pointer-events: none;
+}
+
+body.sen-mode #nav-global-games-hub::after,
+body.sen-mode #nav-arcade::after,
+body.sen-mode #hh-bnav-arcade::after {
+  background: #fef3c7;
+  color: #78350f;
+  border: 1px solid #d97706;
+}

@@ -14,6 +14,7 @@ const VALID_LABS = new Set([
   'cross-archive',
   'escape-rooms',
   'research-labs-hub',
+  'lexicon-forge',
 ]);
 
 const VALID_VERDICTS = new Set([
@@ -39,6 +40,8 @@ const VALID_TAGS = new Set([
   'felt_one_sided',
   'unclear_instructions',
   'technical_glitch',
+  'helped_my_spelling',
+  'fun_to_play',
   // Legacy tags retained for backward compatibility
   'loved_sources',
   'great_for_class',

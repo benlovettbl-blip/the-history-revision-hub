@@ -207,6 +207,19 @@ const VISUAL_SHOWCASES = ESCAPE_ROOMS_CATALOG.map((item) => ({
 
 const ARCADE_GAMES_CATALOG = [
   {
+    id: 'lexicon_forge',
+    emoji: '⚒️',
+    icon: 'fa-spell-check',
+    title: 'Lexicon Forge',
+    subtitle: 'Speech-to-Print Spelling & SPaG',
+    skillLabel: 'Spelling & SPaG',
+    isLatest: true,
+    accent: '#0f766e',
+    desc: 'Hear key terms aloud, snap morpheme and syllable chunks, master tricky spots, and spell from memory with zero timers.',
+    countFn: (p) => `${(p.lexiconForgePool || []).length} Terms`,
+    mount: mountLexiconForge,
+  },
+  {
     id: 'siege',
     emoji: '🏰',
     icon: 'fa-chess-rook',
@@ -291,18 +304,6 @@ const ARCADE_GAMES_CATALOG = [
     desc: 'Rebuild shuffled cause-and-consequence chains or repair broken links to trigger a full domino topple.',
     countFn: (p) => `${p.dominoPool.length} Chains`,
     mount: mountDominoChain,
-  },
-  {
-    id: 'lexicon_forge',
-    emoji: '⚒️',
-    icon: 'fa-spell-check',
-    title: 'Lexicon Forge',
-    subtitle: 'Speech-to-Print Spelling & SPaG',
-    skillLabel: 'Spelling & SPaG',
-    accent: '#0f766e',
-    desc: 'Hear key terms aloud, snap morpheme and syllable chunks, master tricky spots, and spell from memory with zero timers.',
-    countFn: (p) => `${(p.lexiconForgePool || []).length} Terms`,
-    mount: mountLexiconForge,
   },
 ];
 
@@ -707,7 +708,8 @@ export async function renderArcadeView(options = {}) {
     const gameSwitcherOptionsHtml = [
       ...ARCADE_GAMES_CATALOG.filter((rawG) => isArcadeGameAllowedForSchool(rawG.id)).map((rawG) => {
         const g = getArcadeGameMeta(rawG, isKs2Context);
-        return `<option value="${escHtml(g.id)}" ${currentGameId === g.id ? 'selected' : ''}>${g.emoji} ${escHtml(g.title)}</option>`;
+        const latestSuffix = rawG.isLatest ? ' · NEW' : '';
+        return `<option value="${escHtml(g.id)}" ${currentGameId === g.id ? 'selected' : ''}>${g.emoji} ${escHtml(g.title)}${latestSuffix}</option>`;
       }),
     ].join('');
     const masteredPct =
@@ -1129,14 +1131,55 @@ export async function renderArcadeView(options = {}) {
     if (!viewport) return;
 
     const weakSpotWord = isKs2Context ? 'tricky spots' : 'weak spots';
+    const lexiconDef = isArcadeGameAllowedForSchool('lexicon_forge')
+      ? ARCADE_GAMES_CATALOG.find((g) => g.id === 'lexicon_forge')
+      : null;
+    const lexiconGame = lexiconDef ? getArcadeGameMeta(lexiconDef, isKs2Context) : null;
+    const lexiconBest = getArcadePersonalBest(unitId, 'lexicon_forge', currentScope);
     const siegeDef = isArcadeGameAllowedForSchool('siege')
       ? ARCADE_GAMES_CATALOG.find((g) => g.id === 'siege')
       : null;
     const siegeGame = siegeDef ? getArcadeGameMeta(siegeDef, isKs2Context) : null;
     const coreGames = ARCADE_GAMES_CATALOG.filter(
-      (g) => g.id !== 'siege' && isArcadeGameAllowedForSchool(g.id),
+      (g) => g.id !== 'siege' && g.id !== 'lexicon_forge' && isArcadeGameAllowedForSchool(g.id),
     );
     const siegeBest = getArcadePersonalBest(unitId, 'siege', currentScope);
+
+    const lexiconFlagshipHtml = lexiconGame
+      ? `
+        <article class="gh-card gh-card--flagship gh-card--lexicon-forge is-solo" aria-label="Latest game: ${escHtml(lexiconGame.title)}">
+          <div class="gh-lexicon-body">
+            <div class="gh-flagship-meta">
+              <div class="gh-flagship-eyebrow-group">
+                <span class="gh-flagship-eyebrow is-latest-badge">
+                  <i class="fa-solid fa-star" aria-hidden="true"></i>
+                  New · Latest Game
+                </span>
+                <span class="gh-flagship-eyebrow is-lexicon">
+                  <i class="fa-solid fa-spell-check" aria-hidden="true"></i>
+                  ${isKs2Context ? 'Start Here · Listen, Snap & Spell' : 'Start Here · Speech-to-Print Spelling'}
+                </span>
+              </div>
+              ${
+                lexiconBest > 0
+                  ? `<span class="gh-pb-pill has-score"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Best: ${lexiconBest.toLocaleString()}</span>`
+                  : `<span class="gh-lexicon-nudge"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> Audio-First · Zero Timers</span>`
+              }
+            </div>
+            <h3>
+              <button type="button" class="gh-card-launch" data-launch="${escHtml(lexiconGame.id)}">${escHtml(lexiconGame.title)}</button>
+            </h3>
+            <p>${escHtml(lexiconGame.desc)}</p>
+          </div>
+          <footer class="gh-card-footer">
+            <span class="gh-count-meta">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i> ${escHtml(lexiconGame.countFn(pools))}
+            </span>
+            <span class="gh-play-cue">${isKs2Context ? 'Play New Game' : 'Try Latest Game'} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </footer>
+        </article>
+      `
+      : '';
 
     const siegeFlagshipHtml = siegeGame
       ? `
@@ -1203,11 +1246,12 @@ export async function renderArcadeView(options = {}) {
         })
         .join('');
 
-    const hasAnyCoreOrSiege = Boolean(siegeFlagshipHtml || coreGames.length > 0);
+    const hasAnyCoreOrSiege = Boolean(lexiconFlagshipHtml || siegeFlagshipHtml || coreGames.length > 0);
     viewport.innerHTML = `
       ${
-        siegeFlagshipHtml
+        lexiconFlagshipHtml || siegeFlagshipHtml
           ? `<section class="gh-spotlight-row has-one" aria-label="Featured">
+              ${lexiconFlagshipHtml}
               ${siegeFlagshipHtml}
             </section>`
           : ''

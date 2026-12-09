@@ -646,6 +646,154 @@ body.hh-arcade-playing #main-content {
   z-index: 1;
 }
 
+/* Lexicon Forge (Latest Spelling Game) Hero Spotlight Card */
+.gh-card--lexicon-forge {
+  --card-accent: #14b8a6;
+  background: linear-gradient(135deg, #0f766e 0%, #115e59 52%, #0c4a6e 100%);
+  border: 2px solid rgba(251, 191, 36, 0.72);
+  box-shadow: 0 10px 26px rgba(15, 118, 110, 0.24), 0 0 0 1px rgba(94, 234, 212, 0.25) inset;
+  color: #ffffff;
+  padding: 22px 24px;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.gh-card--lexicon-forge.is-solo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 22px;
+}
+
+.gh-card--lexicon-forge.is-solo .gh-card-footer {
+  border-top: 0;
+  padding-top: 0;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.gh-flagship-eyebrow-group {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.gh-flagship-eyebrow.is-latest-badge {
+  background: #fbbf24;
+  border-color: #fde68a;
+  color: #1e293b;
+  font-weight: 900;
+  box-shadow: 0 2px 10px rgba(251, 191, 36, 0.35);
+}
+
+.gh-flagship-eyebrow.is-lexicon {
+  background: rgba(20, 184, 166, 0.24);
+  border-color: rgba(153, 246, 228, 0.5);
+  color: #ccfbf1;
+}
+
+.gh-lexicon-nudge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #ccfbf1;
+  background: rgba(15, 23, 42, 0.26);
+  border: 1px solid rgba(153, 246, 228, 0.3);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.gh-card--lexicon-forge h3 {
+  margin: 0 0 6px 0;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.44rem;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.gh-card--lexicon-forge p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.52;
+  color: #e0f2fe;
+  max-width: 66ch;
+}
+
+.gh-card--lexicon-forge .gh-card-footer {
+  border-top-color: rgba(153, 246, 228, 0.24);
+  color: #ccfbf1;
+}
+
+.gh-card--lexicon-forge .gh-play-cue {
+  color: #0f172a;
+  background: #fde047;
+  border: 1px solid #fef08a;
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.22);
+}
+
+.gh-card--lexicon-forge:has(.gh-card-launch:hover) {
+  border-color: #fde047;
+  box-shadow: 0 14px 32px rgba(15, 118, 110, 0.34);
+}
+
+/* Easy Read calm contrast override for Lexicon Forge spotlight card */
+body.sen-mode .gh-card--lexicon-forge,
+html[data-theme='space'] body.sen-mode .gh-card--lexicon-forge {
+  background: #f0fdfa;
+  border: 2px solid #0f766e;
+  box-shadow: none;
+  color: #134e4a;
+}
+
+body.sen-mode .gh-card--lexicon-forge h3,
+html[data-theme='space'] body.sen-mode .gh-card--lexicon-forge h3 {
+  color: #134e4a;
+}
+
+body.sen-mode .gh-card--lexicon-forge p,
+html[data-theme='space'] body.sen-mode .gh-card--lexicon-forge p {
+  color: #115e59;
+}
+
+body.sen-mode .gh-card--lexicon-forge .gh-flagship-eyebrow.is-latest-badge,
+html[data-theme='space'] body.sen-mode .gh-card--lexicon-forge .gh-flagship-eyebrow.is-latest-badge {
+  background: #fef3c7;
+  border-color: #d97706;
+  color: #78350f;
+  box-shadow: none;
+}
+
+body.sen-mode .gh-card--lexicon-forge .gh-flagship-eyebrow.is-lexicon,
+html[data-theme='space'] body.sen-mode .gh-card--lexicon-forge .gh-flagship-eyebrow.is-lexicon,
+body.sen-mode .gh-card--lexicon-forge .gh-lexicon-nudge,
+html[data-theme='space'] body.sen-mode .gh-card--lexicon-forge .gh-lexicon-nudge {
+  background: #ccfbf1;
+  border-color: #14b8a6;
+  color: #115e59;
+}
+
+body.sen-mode .gh-card--lexicon-forge .gh-card-footer,
+html[data-theme='space'] body.sen-mode .gh-card--lexicon-forge .gh-card-footer {
+  border-top-color: #99f6e4;
+  color: #0f766e;
+}
+
+body.sen-mode .gh-card--lexicon-forge .gh-play-cue,
+html[data-theme='space'] body.sen-mode .gh-card--lexicon-forge .gh-play-cue {
+  background: #0f766e;
+  border-color: #134e4a;
+  color: #ffffff;
+  box-shadow: none;
+}
+
 /* Siege Defense Flagship Card */
 .gh-card--siege {
   --card-accent: #10b981;
@@ -2849,12 +2997,15 @@ html[data-theme='space'] body.sen-mode .gh-card--siege .gh-play-cue {
     grid-template-columns: 1fr;
   }
 
+  .gh-card--lexicon-forge,
+  .gh-card--lexicon-forge.is-solo,
   .gh-card--siege,
   .gh-card--siege.is-solo {
     grid-template-columns: 1fr;
     padding: 16px;
   }
 
+  .gh-card--lexicon-forge.is-solo .gh-card-footer,
   .gh-card--siege.is-solo .gh-card-footer {
     flex-direction: row;
     align-items: center;

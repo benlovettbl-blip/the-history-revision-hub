@@ -25,6 +25,12 @@ import { arcadeAudio, saveArcadePersonalBest } from '../arcade_audio.js';
 import { shuffleList } from '../arcade_data_adapter.js';
 import { resolveAudioUrl } from '../../engine/assets.js';
 import { recordQuestionResult } from '../../storage.js';
+import {
+  isLabFeedbackAllowed,
+  getSentLabVerdict,
+  submitLabFeedback,
+} from '../../engine/lab_feedback_widget.js';
+import { isStaffModeActive } from '../../data/unit_resources_catalog.js';
 
 function escHtml(str) {
   return String(str ?? '')
@@ -48,6 +54,37 @@ const WORD_CLASS_LABELS = {
   opaque_proper_noun: 'Sound & Tricky Spot',
   confusable: 'Meaning & Context',
 };
+
+const QUICK_REACTION_PILLS = [
+  {
+    id: 'helped',
+    label: 'Helped my spelling',
+    icon: 'fa-circle-check',
+    verdict: 'works_well',
+    tags: ['helped_my_spelling'],
+  },
+  {
+    id: 'fun',
+    label: 'Fun to play',
+    icon: 'fa-fire',
+    verdict: 'works_well',
+    tags: ['fun_to_play'],
+  },
+  {
+    id: 'tricky',
+    label: 'A bit tricky',
+    icon: 'fa-puzzle-piece',
+    verdict: 'needs_tweaks',
+    tags: ['too_hard'],
+  },
+  {
+    id: 'confusing',
+    label: 'Confusing',
+    icon: 'fa-circle-question',
+    verdict: 'unclear_what_to_do',
+    tags: ['unclear_instructions'],
+  },
+];
 
 export function mountLexiconForge(stageEl, pools, ctx = {}) {
   const pool = Array.isArray(pools?.lexiconForgePool) ? pools.lexiconForgePool : [];
@@ -92,6 +129,12 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   let bestCleanStreak = 0;
   let sessionResults = [];
   let liveAnnouncement = '';
+  const feedbackCaseId = String(unitId || 'unit')
+    .replace(/[^a-zA-Z0-9_.:-]/g, '_')
+    .slice(0, 120);
+  let feedbackSubmitting = false;
+  let feedbackError = '';
+  let feedbackSentLabel = '';
 
   function addTimer(fn, ms) {
     const id = setTimeout(() => {
@@ -1005,7 +1048,48 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           <button type="button" id="lf-play-another-btn" class="lf-btn-primary">Play Another Burst</button>
           <button type="button" id="lf-summary-wall-btn" class="lf-btn-secondary">View Word Wall</button>
         </div>
+
+        ${renderPostRoundFeedbackHtml()}
       </section>
+    `;
+  }
+
+  function renderPostRoundFeedbackHtml() {
+    if (cohortCfg.isKs2 || !isLabFeedbackAllowed()) return '';
+    const alreadySent = Boolean(feedbackSentLabel || getSentLabVerdict('lexicon-forge', feedbackCaseId));
+    if (alreadySent) {
+      return `
+        <div class="lf-feedback-strip is-sent" role="status" aria-live="polite">
+          <div class="lf-feedback-sent-row">
+            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            <span>Thanks — your anonymous reaction${feedbackSentLabel ? ` (“${escHtml(feedbackSentLabel)}”)` : ''} was recorded.</span>
+          </div>
+        </div>
+      `;
+    }
+    return `
+      <div class="lf-feedback-strip" role="region" aria-label="Quick reaction to Lexicon Forge">
+        <div class="lf-feedback-head">
+          <span class="lf-feedback-title">What did you think of Lexicon Forge?</span>
+          <span class="lf-feedback-meta">1 tap · anonymous</span>
+        </div>
+        <div class="lf-feedback-pills" role="group" aria-label="Tap your reaction">
+          ${QUICK_REACTION_PILLS.map(
+            (pill) => `
+              <button
+                type="button"
+                class="lf-feedback-pill"
+                data-lf-reaction="${escHtml(pill.id)}"
+                ${feedbackSubmitting ? 'disabled' : ''}
+              >
+                <i class="fa-solid ${escHtml(pill.icon)}" aria-hidden="true"></i>
+                <span>${escHtml(pill.label)}</span>
+              </button>
+            `,
+          ).join('')}
+        </div>
+        ${feedbackError ? `<div class="lf-feedback-error" role="status">${escHtml(feedbackError)}</div>` : ''}
+      </div>
     `;
   }
 
@@ -1443,6 +1527,35 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       markGestureUnlocked();
       viewMode = 'wall';
       render();
+    });
+
+    stageEl.querySelectorAll('[data-lf-reaction]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        if (feedbackSubmitting) return;
+        markGestureUnlocked();
+        const pillId = btn.dataset.lfReaction || '';
+        const pill = QUICK_REACTION_PILLS.find((p) => p.id === pillId);
+        if (!pill) return;
+        feedbackSubmitting = true;
+        feedbackError = '';
+        render();
+        try {
+          await submitLabFeedback({
+            labId: 'lexicon-forge',
+            caseId: feedbackCaseId,
+            verdict: pill.verdict,
+            tags: pill.tags,
+            role: isStaffModeActive() ? 'teacher' : 'student',
+          });
+          feedbackSentLabel = pill.label;
+          arcadeAudio.move();
+        } catch (err) {
+          feedbackError = err?.message || 'Could not send right now — please try again.';
+        } finally {
+          feedbackSubmitting = false;
+          if (!destroyed) render();
+        }
+      });
     });
   }
 
