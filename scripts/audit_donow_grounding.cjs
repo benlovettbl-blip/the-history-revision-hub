@@ -21,6 +21,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { selectLessonRetrievalQuestions } = require('./lib/retrieval_selector.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
@@ -232,31 +233,17 @@ function checkAnswerGroundedInStage(answerRaw, stageProse) {
 }
 
 function stratifyQuizForDerivedDoNow(quiz, maxItems = 10) {
-  const buckets = {};
-  (quiz || []).forEach((q) => {
-    const s = parseInt(q.stage, 10) || 1;
-    if (!buckets[s]) buckets[s] = [];
-    buckets[s].push(q);
-  });
-  const stages = Object.keys(buckets)
-    .map(Number)
-    .sort((a, b) => a - b);
-  const out = [];
-  const maxRow = Math.max(...stages.map((s) => buckets[s].length), 0);
-  for (let r = 0; r < maxRow; r++) {
-    for (const s of stages) {
-      if (r < buckets[s].length && out.length < maxItems) {
-        const item = buckets[s][r];
-        out.push({
-          stage: s,
-          question: item.question || item.q,
-          answer: typeof item.answer === 'number' && item.options ? item.options[item.answer] : (item.answer || item.a),
-          explanation: item.explanation || '',
-        });
-      }
-    }
-  }
-  return out;
+  const picked = selectLessonRetrievalQuestions(quiz || [], maxItems);
+  return picked.map((item) => ({
+    stage: parseInt(item.stage, 10) || 1,
+    ...(item.tier ? { tier: item.tier } : {}),
+    question: item.question || item.q,
+    answer:
+      typeof item.answer === 'number' && item.options
+        ? item.options[item.answer]
+        : item.answer || item.a,
+    explanation: item.explanation || '',
+  }));
 }
 
 function auditUnit(unitId, deriveDoNow = false) {
@@ -351,11 +338,18 @@ function auditUnit(unitId, deriveDoNow = false) {
         errors.push(`${qLabel} Missing or invalid stage=${q.stage} (must be 1..${numStages}).`);
       } else {
         stageCounts[stage] = (stageCounts[stage] || 0) + 1;
-        const stageProse = getStagePureNarrative(blocks[stage - 1]);
-        const check = checkAnswerGroundedInStage(aText, stageProse);
+        const isSchema = String(q.tier || q.cognitive_tier || '').toLowerCase().trim() === 'schema';
+        const groundingProse = isSchema
+          ? (Array.isArray(q.stages) && q.stages.length > 0
+              ? q.stages
+                  .map((sn) => getStagePureNarrative(blocks[parseInt(sn, 10) - 1]))
+                  .join(' ')
+              : blocks.map((b) => getStagePureNarrative(b)).join(' '))
+          : getStagePureNarrative(blocks[stage - 1]);
+        const check = checkAnswerGroundedInStage(aText, groundingProse);
         if (!check.grounded) {
           errors.push(
-            `${qLabel} Answer "${aText}" NOT grounded in Stage ${stage} pure narrative (missing tokens: ${(check.missing || []).join(', ')}). Question: "${qText}"`,
+            `${qLabel} Answer "${aText}" NOT grounded in ${isSchema ? 'Lesson' : `Stage ${stage}`} pure narrative (missing tokens: ${(check.missing || []).join(', ')}). Question: "${qText}"`,
           );
         }
         if (secondaryDbLessons && secondaryDbLessons[idx]?.narrative_blocks?.[stage - 1]) {

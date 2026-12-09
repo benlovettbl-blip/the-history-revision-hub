@@ -446,6 +446,7 @@ export function extractCleanQA(
     lessonTitle: finalLessonTitle,
     unitId: finalUnitId,
     stageNum: finalStageNum,
+    tier: q.tier || q.cognitive_tier || null,
     isBaselineStarter,
   };
 }

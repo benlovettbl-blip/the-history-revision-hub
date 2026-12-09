@@ -97,14 +97,16 @@ function extractDistinctiveAnswerPhrases(answerStr, commonTokens) {
   }
 
   const words = cleaned.split(' ').filter(Boolean);
-  for (let i = 0; i < words.length - 1; i++) {
-    const w1 = words[i];
-    const w2 = words[i + 1];
-    if (w1.length >= 4 && w2.length >= 4 && !STOP_WORDS.has(w1) && !STOP_WORDS.has(w2)) {
-      const s1 = lightStem(w1);
-      const s2 = lightStem(w2);
-      if (!commonTokens.has(s1) || !commonTokens.has(s2)) {
-        phrases.add(`${w1} ${w2}`);
+  if (leadWords.length <= 6) {
+    for (let i = 0; i < words.length - 1; i++) {
+      const w1 = words[i];
+      const w2 = words[i + 1];
+      if (w1.length >= 4 && w2.length >= 4 && !STOP_WORDS.has(w1) && !STOP_WORDS.has(w2)) {
+        const s1 = lightStem(w1);
+        const s2 = lightStem(w2);
+        if (!commonTokens.has(s1) || !commonTokens.has(s2)) {
+          phrases.add(`${w1} ${w2}`);
+        }
       }
     }
   }
@@ -220,16 +222,55 @@ function selectNonOverlappingRetrieval(
   const limit = Math.max(1, Number(targetCount) || orderedCandidates.length);
   const commonTokens = buildCommonAnswerTokens(orderedCandidates);
 
+  const explicitSchemaPool = orderedCandidates.filter((item) => classifyRetrievalBand(item) === 2);
+  const nonSchemaPool = orderedCandidates.filter((item) => classifyRetrievalBand(item) < 2);
+
   const selected = [];
   const deferred = [];
 
-  for (const item of orderedCandidates) {
-    if (selected.length >= limit) break;
-    const collides = selected.some((ex) => hasRetrievalCollision(item, ex, commonTokens));
-    if (collides) {
-      deferred.push(item);
-    } else {
-      selected.push(item);
+  if (explicitSchemaPool.length > 0 && limit >= 4) {
+    const desiredSchema =
+      limit <= 6
+        ? Math.min(2, explicitSchemaPool.length)
+        : limit <= 12
+          ? Math.min(3, explicitSchemaPool.length)
+          : Math.min(explicitSchemaPool.length, Math.max(3, Math.round(limit * 0.3)));
+    const nonSchemaTarget = Math.max(1, limit - desiredSchema);
+
+    for (const item of nonSchemaPool) {
+      if (selected.length >= nonSchemaTarget) break;
+      const collides = selected.some((ex) => hasRetrievalCollision(item, ex, commonTokens));
+      if (collides) deferred.push(item);
+      else selected.push(item);
+    }
+
+    let schemaPicked = 0;
+    for (const item of explicitSchemaPool) {
+      if (selected.length >= limit || schemaPicked >= desiredSchema) break;
+      const collides = selected.some((ex) => hasRetrievalCollision(item, ex, commonTokens));
+      if (collides) deferred.push(item);
+      else {
+        selected.push(item);
+        schemaPicked++;
+      }
+    }
+
+    for (const item of [...nonSchemaPool, ...explicitSchemaPool]) {
+      if (selected.length >= limit) break;
+      if (selected.includes(item) || deferred.includes(item)) continue;
+      const collides = selected.some((ex) => hasRetrievalCollision(item, ex, commonTokens));
+      if (collides) deferred.push(item);
+      else selected.push(item);
+    }
+  } else {
+    for (const item of orderedCandidates) {
+      if (selected.length >= limit) break;
+      const collides = selected.some((ex) => hasRetrievalCollision(item, ex, commonTokens));
+      if (collides) {
+        deferred.push(item);
+      } else {
+        selected.push(item);
+      }
     }
   }
 
