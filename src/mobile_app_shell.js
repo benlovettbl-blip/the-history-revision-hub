@@ -34,6 +34,7 @@ export const CANONICAL_COURSES = [
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'russia_soviet_union', title: 'Russia & the Soviet Union (1917–1941)', group: 'gcse', badge: 'Edexcel Paper 3' },
+  { id: 'maos_china', title: 'Mao’s China (1945–1976)', group: 'gcse', badge: 'Edexcel Paper 3' },
   { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'gcse', badge: 'Edexcel Paper 3' },
   { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'gcse', badge: 'Edexcel Paper 3' },
   { id: 'aqa_germany', title: 'Germany: Democracy & Dictatorship (1890–1945)', group: 'gcse', badge: 'AQA Paper 1A' },
@@ -95,6 +96,8 @@ const UNIT_ID_ALIASES = {
   whitechapel: 'crime_punishment',
   weimar: 'weimar_nazi_germany',
   russia: 'russia_soviet_union',
+  china: 'maos_china',
+  mao: 'maos_china',
 };
 
 let deferredInstallPrompt = null;
@@ -558,8 +561,22 @@ function isStandaloneDisplayMode() {
   if (typeof window === 'undefined') return false;
   return Boolean(
     window.navigator.standalone === true ||
-      (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches),
+      (window.matchMedia &&
+        (window.matchMedia('(display-mode: standalone)').matches ||
+          window.matchMedia('(display-mode: minimal-ui)').matches)),
   );
+}
+
+function isMobileOrTabletInstallTarget() {
+  if (typeof window === 'undefined' || typeof navigator === 'undefined') return false;
+  const ua = navigator.userAgent || '';
+  const isMobileOrTabletUa =
+    /Android|iPhone|iPad|iPod|Mobile|Tablet/i.test(ua) ||
+    (navigator.platform === 'MacIntel' && Number(navigator.maxTouchPoints || 0) > 1);
+  const isCoarsePointer =
+    Boolean(window.matchMedia && window.matchMedia('(pointer: coarse)').matches) &&
+    window.innerWidth < 1100;
+  return isMobileOrTabletUa || isCoarsePointer;
 }
 
 function getIosInstallState() {
@@ -600,8 +617,61 @@ export function syncSidebarInstallButton() {
   const btn = document.getElementById('nav-sidebar-install-app');
   if (!btn) return;
   const installable =
-    !isStandaloneDisplayMode() && (Boolean(deferredInstallPrompt) || Boolean(getIosInstallState()));
+    isMobileOrTabletInstallTarget() &&
+    !isStandaloneDisplayMode() &&
+    (Boolean(deferredInstallPrompt) || Boolean(getIosInstallState()));
   btn.style.display = installable ? 'flex' : 'none';
+}
+
+function injectDesktopStandaloneNav() {
+  if (typeof document === 'undefined' || !isStandaloneDisplayMode()) return;
+  if (document.getElementById('hh-desktop-pwa-nav')) return;
+
+  const nav = document.createElement('div');
+  nav.id = 'hh-desktop-pwa-nav';
+  nav.className = 'hh-desktop-pwa-nav no-print';
+  nav.setAttribute('role', 'navigation');
+  nav.setAttribute('aria-label', 'Desktop app navigation');
+  nav.innerHTML = `
+    <button type="button" class="hh-dpwa-btn" data-dpwa-action="back" title="Back" aria-label="Go back">
+      <i class="fa-solid fa-arrow-left"></i>
+    </button>
+    <button type="button" class="hh-dpwa-btn" data-dpwa-action="forward" title="Forward" aria-label="Go forward">
+      <i class="fa-solid fa-arrow-right"></i>
+    </button>
+    <button type="button" class="hh-dpwa-btn" data-dpwa-action="reload" title="Reload page" aria-label="Reload page">
+      <i class="fa-solid fa-rotate-right"></i>
+    </button>
+    <span class="hh-dpwa-sep" aria-hidden="true"></span>
+    <button type="button" class="hh-dpwa-btn" data-dpwa-action="copy-link" title="Copy page link to open in a browser tab" aria-label="Copy page link">
+      <i class="fa-solid fa-link"></i>
+    </button>
+  `;
+
+  nav.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-dpwa-action]');
+    if (!btn) return;
+    const action = btn.getAttribute('data-dpwa-action');
+    if (action === 'back') {
+      window.history.back();
+    } else if (action === 'forward') {
+      window.history.forward();
+    } else if (action === 'reload') {
+      window.location.reload();
+    } else if (action === 'copy-link') {
+      const url = window.location.href;
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard
+          .writeText(url)
+          .then(() => showMobileShellToast('Link copied — paste into any browser tab'))
+          .catch(() => showMobileShellToast('Could not copy link'));
+      } else {
+        showMobileShellToast('Could not copy link');
+      }
+    }
+  });
+
+  document.body.appendChild(nav);
 }
 
 export async function triggerAppInstall() {
@@ -774,7 +844,10 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
   const iosInstallState = !isInstallBannerDismissed() ? getIosInstallState() : null;
   const showIosInstall = Boolean(iosInstallState);
   const showAndroidInstall =
-    !isInstallBannerDismissed() && Boolean(deferredInstallPrompt) && !isStandaloneDisplayMode();
+    isMobileOrTabletInstallTarget() &&
+    !isInstallBannerDismissed() &&
+    Boolean(deferredInstallPrompt) &&
+    !isStandaloneDisplayMode();
 
   // Band 1: Slim Utility Strip (replaces bulky dark gami strip + Personalise Your Hub box)
   const utilityStripHtml = isReturning
@@ -897,6 +970,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           australia: 'center 70%',
           weimar_nazi_germany: 'center 20%',
           russia_soviet_union: 'center 25%',
+          maos_china: 'center 20%',
           usa: 'center 22%',
           cold_war: 'center 25%',
           post_war_britain: 'center 20%',
@@ -1997,6 +2071,7 @@ export function initMobileAppShell() {
 
   const bootDom = () => {
     injectMobileBottomBar();
+    injectDesktopStandaloneNav();
     syncPupilMobileChromeClass();
     syncSidebarInstallButton();
     initVirtualKeyboardGuard();
@@ -2025,6 +2100,7 @@ export function initMobileAppShell() {
   }
 
   window.addEventListener('beforeinstallprompt', (e) => {
+    if (!isMobileOrTabletInstallTarget()) return;
     e.preventDefault();
     deferredInstallPrompt = e;
     syncSidebarInstallButton();

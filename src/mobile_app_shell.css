@@ -7,7 +7,62 @@
 }
 
 #hh-mobile-bottom-nav,
-#hh-mobile-unit-strip {
+#hh-mobile-unit-strip,
+#hh-desktop-pwa-nav {
+  display: none !important;
+}
+
+@media (display-mode: standalone) and (min-width: 933px),
+  (display-mode: minimal-ui) and (min-width: 933px) {
+  #hh-desktop-pwa-nav {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 2px;
+    position: fixed;
+    top: 10px;
+    right: 14px;
+    z-index: 950;
+    padding: 4px 6px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.88);
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.22);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  #hh-desktop-pwa-nav .hh-dpwa-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: #e2e8f0;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  #hh-desktop-pwa-nav .hh-dpwa-btn:hover,
+  #hh-desktop-pwa-nav .hh-dpwa-btn:focus-visible {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    outline: none;
+  }
+
+  #hh-desktop-pwa-nav .hh-dpwa-sep {
+    width: 1px;
+    height: 16px;
+    background: rgba(148, 163, 184, 0.3);
+    margin: 0 3px;
+  }
+}
+
+:fullscreen #hh-desktop-pwa-nav {
   display: none !important;
 }
 
@@ -18,6 +73,7 @@
 
 @media print {
   #hh-mobile-bottom-nav,
+  #hh-desktop-pwa-nav,
   #hh-home-launchpad,
   #hh-mobile-unit-strip,
   #hh-pin-units-modal,
